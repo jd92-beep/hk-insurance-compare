@@ -2,30 +2,30 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-03；資料 SHA-256：`e7bf741012052b93a693a9ce8bd8c1b6a9c8804dce4a6a407b11124d886d3b95`。
+審核日期：2026-12-03；資料 SHA-256：`feb531de431a376b5588e40e1518cb1d526e9817b2beb97a961da402b0ca6819`。
 
-162 款產品、11 類、83 份 PDF；逐項檢查 3064 個保障／citation 引用。
+162 款產品、11 類、117 份 PDF；逐項檢查 3112 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1763 |
-| literal-match | 272 |
+| external-only | 1581 |
+| literal-match | 514 |
 | missing-source | 785 |
-| no-quote | 24 |
+| no-quote | 9 |
 | no-text | 22 |
-| not-found | 198 |
+| not-found | 201 |
 
-同一 quote 被不同保障重用的引用：348。每一項仍需人工核對。
+同一 quote 被不同保障重用的引用：338。每一項仍需人工核對。
 
 ## 每款產品覆核清單
 
 | ID | 類別 | 摘錄吻合 | 缺來源 | 重用摘錄 | 內容最新性 |
 |---|---|---:|---:|---:|---|
 | travel-aig | travel | 1 | 0 | 0 | 未核實 |
-| travel-axa | travel | 0 | 0 | 0 | 未核實 |
-| travel-allianz | travel | 0 | 0 | 0 | 未核實 |
+| travel-axa | travel | 6 | 0 | 0 | 未核實 |
+| travel-allianz | travel | 2 | 0 | 0 | 未核實 |
 | travel-avo | travel | 0 | 0 | 0 | 未核實 |
 | travel-boc-group-insurance | travel | 6 | 5 | 3 | 未核實 |
 | travel-blue-cross | travel | 2 | 0 | 4 | 未核實 |
@@ -36,39 +36,39 @@
 | travel-generali | travel | 0 | 0 | 0 | 未核實 |
 | travel-hsbc | travel | 0 | 0 | 0 | 未核實 |
 | travel-hang-seng | travel | 0 | 0 | 0 | 未核實 |
-| travel-msig | travel | 0 | 0 | 4 | 未核實 |
+| travel-msig | travel | 2 | 0 | 4 | 未核實 |
 | travel-prudential | travel | 0 | 0 | 0 | 未核實 |
 | travel-starr | travel | 0 | 0 | 0 | 未核實 |
 | travel-zurich | travel | 0 | 0 | 2 | 未核實 |
 | travel-bolttech | travel | 18 | 0 | 0 | 未核實 |
-| medical-aia | medical | 0 | 0 | 0 | 未核實 |
-| medical-axa | medical | 0 | 9 | 0 | 未核實 |
-| medical-asia-insurance | medical | 0 | 0 | 0 | 未核實 |
-| medical-avo | medical | 0 | 4 | 2 | 未核實 |
-| medical-boc-group-insurance | medical | 0 | 0 | 0 | 未核實 |
+| medical-aia | medical | 3 | 0 | 0 | 未核實 |
+| medical-axa | medical | 9 | 9 | 0 | 未核實 |
+| medical-asia-insurance | medical | 8 | 0 | 0 | 未核實 |
+| medical-avo | medical | 8 | 4 | 2 | 未核實 |
+| medical-boc-group-insurance | medical | 8 | 0 | 0 | 未核實 |
 | medical-boc-life | medical | 0 | 0 | 2 | 未核實 |
-| medical-blue-cross | medical | 0 | 0 | 0 | 未核實 |
-| medical-bowtie | medical | 0 | 9 | 0 | 未核實 |
+| medical-blue-cross | medical | 8 | 0 | 0 | 未核實 |
+| medical-bowtie | medical | 9 | 9 | 0 | 未核實 |
 | medical-bupa | medical | 0 | 0 | 0 | 未核實 |
-| medical-china-life-overseas | medical | 0 | 0 | 0 | 未核實 |
-| medical-china-taiping | medical | 0 | 0 | 0 | 未核實 |
-| medical-china-taiping-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-chow-tai-fook-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-chubb-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-cigna | medical | 0 | 9 | 0 | 未核實 |
-| medical-dah-sing | medical | 0 | 0 | 0 | 未核實 |
+| medical-china-life-overseas | medical | 8 | 0 | 0 | 未核實 |
+| medical-china-taiping | medical | 8 | 0 | 0 | 未核實 |
+| medical-china-taiping-life | medical | 8 | 0 | 0 | 未核實 |
+| medical-chow-tai-fook-life | medical | 8 | 0 | 0 | 未核實 |
+| medical-chubb-life | medical | 8 | 0 | 0 | 未核實 |
+| medical-cigna | medical | 9 | 9 | 0 | 未核實 |
+| medical-dah-sing | medical | 8 | 0 | 0 | 未核實 |
 | medical-fwd | medical | 0 | 4 | 4 | 未核實 |
-| medical-hsbc-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-hong-kong-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-liberty-international | medical | 0 | 3 | 0 | 未核實 |
-| medical-msig | medical | 0 | 3 | 0 | 未核實 |
+| medical-hsbc-life | medical | 5 | 0 | 0 | 未核實 |
+| medical-hong-kong-life | medical | 8 | 0 | 0 | 未核實 |
+| medical-liberty-international | medical | 7 | 3 | 0 | 未核實 |
+| medical-msig | medical | 8 | 3 | 2 | 未核實 |
 | medical-manulife | medical | 0 | 21 | 0 | 未核實 |
-| medical-prudential | medical | 0 | 0 | 0 | 未核實 |
-| medical-sun-life | medical | 0 | 0 | 4 | 未核實 |
-| medical-well-link-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-yf-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-zurich | medical | 0 | 0 | 0 | 未核實 |
-| medical-bolttech | medical | 0 | 0 | 0 | 未核實 |
+| medical-prudential | medical | 9 | 0 | 0 | 未核實 |
+| medical-sun-life | medical | 9 | 0 | 4 | 未核實 |
+| medical-well-link-life | medical | 8 | 0 | 0 | 未核實 |
+| medical-yf-life | medical | 8 | 0 | 0 | 未核實 |
+| medical-zurich | medical | 9 | 0 | 0 | 未核實 |
+| medical-bolttech | medical | 8 | 0 | 0 | 未核實 |
 | high-end-aia-ceo | high-end-medical | 0 | 1 | 0 | 未核實 |
 | high-end-axa-global-elite | high-end-medical | 0 | 20 | 0 | 未核實 |
 | high-end-bowtie-pink | high-end-medical | 0 | 20 | 0 | 未核實 |
@@ -89,14 +89,14 @@
 | home-boc-group-insurance | home | 0 | 4 | 10 | 未核實 |
 | home-blue-cross | home | 0 | 0 | 0 | 未核實 |
 | home-china-taiping | home | 0 | 1 | 12 | 未核實 |
-| home-chubb | home | 3 | 0 | 12 | 未核實 |
+| home-chubb | home | 10 | 0 | 8 | 未核實 |
 | home-dah-sing | home | 6 | 0 | 11 | 未核實 |
 | home-liberty | home | 0 | 0 | 0 | 未核實 |
-| home-msig | home | 1 | 0 | 9 | 未核實 |
+| home-msig | home | 9 | 0 | 8 | 未核實 |
 | home-onedegree | home | 4 | 9 | 0 | 未核實 |
 | home-qbe | home | 0 | 5 | 9 | 未核實 |
 | home-zurich | home | 2 | 16 | 2 | 未核實 |
-| life-aia | life | 6 | 11 | 5 | 未核實 |
+| life-aia | life | 7 | 11 | 0 | 未核實 |
 | life-axa | life | 19 | 11 | 3 | 未核實 |
 | life-boc-life | life | 2 | 11 | 6 | 未核實 |
 | life-blue | life | 0 | 12 | 0 | 未核實 |
@@ -127,7 +127,7 @@
 | accident-fwd | accident | 0 | 10 | 5 | 未核實 |
 | accident-msig | accident | 2 | 3 | 9 | 未核實 |
 | accident-prudential | accident | 3 | 12 | 0 | 未核實 |
-| accident-zurich | accident | 9 | 6 | 7 | 未核實 |
+| accident-zurich | accident | 11 | 6 | 5 | 未核實 |
 | motor-aig | motor | 0 | 4 | 7 | 未核實 |
 | motor-axa | motor | 0 | 6 | 5 | 未核實 |
 | motor-boc-group-insurance | motor | 0 | 8 | 5 | 未核實 |
@@ -138,15 +138,15 @@
 | motor-qbe | motor | 9 | 7 | 0 | 未核實 |
 | motor-zurich | motor | 16 | 2 | 9 | 未核實 |
 | domestic-helper-axa | domestic-helper | 17 | 2 | 0 | 未核實 |
-| domestic-helper-boc-group-insurance | domestic-helper | 16 | 1 | 0 | 未核實 |
+| domestic-helper-boc-group-insurance | domestic-helper | 18 | 1 | 0 | 未核實 |
 | domestic-helper-blue-cross | domestic-helper | 1 | 4 | 0 | 未核實 |
 | domestic-helper-dah-sing | domestic-helper | 0 | 9 | 4 | 未核實 |
-| domestic-helper-msig | domestic-helper | 0 | 0 | 0 | 未核實 |
+| domestic-helper-msig | domestic-helper | 18 | 0 | 0 | 未核實 |
 | domestic-helper-qbe | domestic-helper | 1 | 4 | 8 | 未核實 |
 | domestic-helper-zurich | domestic-helper | 10 | 3 | 9 | 未核實 |
 | pet-blue-cross | pet | 0 | 5 | 8 | 未核實 |
 | pet-msig | pet | 0 | 7 | 6 | 未核實 |
-| pet-onedegree | pet | 1 | 6 | 8 | 未核實 |
+| pet-onedegree | pet | 3 | 6 | 8 | 未核實 |
 | pet-bolttech | pet | 0 | 0 | 0 | 未核實 |
 | travel-manulife | travel | 0 | 0 | 0 | 未核實 |
 | pet-bowtie | pet | 0 | 15 | 0 | 未核實 |
@@ -167,7 +167,7 @@
 | home-starr | home | 0 | 1 | 0 | 未核實 |
 | pet-prudential | pet | 0 | 0 | 0 | 未核實 |
 | pet-allianz | pet | 0 | 1 | 0 | 未核實 |
-| pet-dah-sing | pet | 16 | 0 | 0 | 未核實 |
+| pet-dah-sing | pet | 19 | 0 | 0 | 未核實 |
 | motor-fwd | motor | 0 | 0 | 0 | 未核實 |
 | motor-blue-cross | motor | 0 | 0 | 0 | 未核實 |
 | domestic-helper-fwd | domestic-helper | 0 | 0 | 0 | 未核實 |
@@ -199,6 +199,7 @@
 | `aia-xtraprotect-hk-en-provisions.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/en/products/health/xtra-protect) |
 | `aig-20240813_auto_direct_comprehensive_brochure_v3.pdf` | 未核實 | — | — |
 | `aig-20250604_travelwise_brochure_co-price_tc-v8.pdf` | 停售產品歷史資料 | 2026-12-02 | [官方入口](https://www.aig.com.hk/personal/travel-insurance) |
+| `allianz-hk-travel-policy-azti21a-20250919.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.allianz-travel.com.hk/zh_HK/policy-wording.html) |
 | `ap-homesafe_protection_insurance_direct_leaflet.pdf` | 未核實 | — | — |
 | `ap-homesafeplusapplicationform.pdf` | 未核實 | — | — |
 | `ap-lovepet_leaflet.pdf` | 未核實 | — | — |
@@ -210,8 +211,10 @@
 | `axa-global-elite-brochure.pdf` | 未核實 | — | — |
 | `axa-smart-medicare-smm.pdf` | 未核實 | — | — |
 | `axa-smarthelper-plus-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/en/domestic-helper) |
+| `axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/en/travel-insurance-protection) |
 | `axahk-lppm377-rdc-smart-elite-term-chi.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.axa.com.hk/zh/smart-elite-term-smart-term) |
 | `blue-21015372-wecare-109-ci-tc.pdf` | 未核實 | — | — |
+| `boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bochk.com/tc/insurance/family/helper.html) |
 | `bocgins-pacompchi.pdf` | 未核實 | — | — |
 | `bocgins-premierhomecomprehensiveinsurancepolicytc.pdf` | 未核實 | — | — |
 | `bocgins-premierhomecomprehensiveinsuranceproposalformtc.pdf` | 未核實 | — | — |
@@ -252,9 +255,11 @@
 | `manulife-manumaster-smm.pdf` | 未核實 | — | — |
 | `msig-h1044_itravel_go_single_20260917.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/itravel-go-single-trip) |
 | `msig-happytails-brochure-eng.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance) |
+| `msig-ihelper-policy-idhcg01-202609.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.msig.hk/Direct/en/domestichelper-insurance) |
 | `msig-ihelper_insurance_brochure_sept_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/ihelper-insurance) |
 | `msig-ihome_insurance_brochure_jul_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/ihome-insurance) |
 | `msig-isafe_accident_brochure_jun_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance) |
+| `msig-itravel-go-single-policy-istcg07-202609.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.msig.hk/Direct/en/travel-insurance) |
 | `odhk-homev8.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/home-insurance) |
 | `odhk-petpolicyv11.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/pet-insurance) |
 | `onedegree-home-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/home-insurance) |
@@ -273,7 +278,36 @@
 | `sunlife-one-five-term-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/) |
 | `sunlife-sunhealth-lovepromise-pb-en-current.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunhealth-lovepromise/) |
 | `sunlife-sunhealth-lovepromise-pb-tc.pdf` | 未核實 | — | — |
+| `vhis-f00049-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-f00049-05-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-f00049-09-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-f00049-13-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-f00049-17-000-01-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00012-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00013-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00014-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00016-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00017-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00018-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00019-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00021-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00023-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00024-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00025-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00026-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00027-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00028-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00029-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00031-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00032-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00035-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00037-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00039-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00040-01-000-02-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00043-01-000-01-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
+| `vhis-s00044-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
 | `vhis-standard-plan-terms.pdf` | 未核實 | — | — |
+| `zurich-breezy-care-accident-individual-pam-dir-002-07-2025.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.zurich.com.hk/zh-hk/products/accident-and-health/personal-accident/breezy-care-personal-accident-insurance-plan) |
 | `zurich-travelcare-policy-2025.pdf` | 未核實 | — | — |
 
 ## 修復順序

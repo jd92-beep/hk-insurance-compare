@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-03",
-  "source_dataset_sha256": "e7bf741012052b93a693a9ce8bd8c1b6a9c8804dce4a6a407b11124d886d3b95",
+  "source_dataset_sha256": "feb531de431a376b5588e40e1518cb1d526e9817b2beb97a961da402b0ca6819",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 83,
-    "coverage_rows": 2086,
+    "pdfs": 117,
+    "coverage_rows": 2087,
     "entry_statuses": {
-      "not-found": 198,
-      "literal-match": 272,
-      "external-only": 1763,
+      "not-found": 201,
+      "literal-match": 514,
+      "external-only": 1581,
       "missing-source": 785,
       "no-text": 22,
-      "no-quote": 24
+      "no-quote": 9
     },
-    "reused_quote_claims": 348
+    "reused_quote_claims": 338
   },
   "category_counts": {
     "travel": 20,
@@ -145,6 +145,21 @@
       }
     },
     {
+      "path": "/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf",
+      "sha256": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44",
+      "bytes": 2331143,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 47,
+      "pdf_metadata_date": "D:20251114104612+08'00'",
+      "text_pages": 47,
+      "version_evidence": {
+        "source_url": "https://www.allianz-travel.com.hk/zh_HK/policy-wording.html",
+        "document_url": "https://allianzprd-2025-wd-h4h7ckehdxgfe8e5.southeastasia-01.azurewebsites.net/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf",
+        "scope": "安聯香港保單條款頁標示的現行 AZTI2.1A；只核所列保障條文、單次計劃條件及不保。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/ap-homesafe_protection_insurance_direct_leaflet.pdf",
       "sha256": "24db48278a50d195f86bc6b009c59dbae301aba44bd8e277b665c01d92f13bd2",
       "bytes": 633527,
@@ -256,6 +271,21 @@
       }
     },
     {
+      "path": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf",
+      "sha256": "7b033be541280d4e4ad752a00848f86c65d5cd0b325751378258967b14ef8890",
+      "bytes": 861371,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 82,
+      "pdf_metadata_date": "D:20250814162858+08'00'",
+      "text_pages": 82,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/en/travel-insurance-protection",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf",
+        "scope": "AXA 香港直銷 STV0324D_V1（N-H901），至尊／至悠／至樂；分銷及代理版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf",
       "sha256": "545079e43004393f1f3aa345f2bdb9aac16286a15101f0be96bea2e3bed2d165",
       "bytes": 1785227,
@@ -278,6 +308,21 @@
       "pages": 6,
       "pdf_metadata_date": "D:20211110175447+08'00'",
       "text_pages": 6
+    },
+    {
+      "path": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf",
+      "sha256": "9ac596c43cc7572dac511ce7de78582e97e5d4e8f83c209eaf8a567c8136a6fc",
+      "bytes": 1313069,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 81,
+      "pdf_metadata_date": "D:20220517102227+08'00'",
+      "text_pages": 81,
+      "version_evidence": {
+        "source_url": "https://www.bochk.com/tc/insurance/family/helper.html",
+        "document_url": "https://www.bochk.com/dam/insurance/domestichelper/revamp/Policyterm_tc.pdf",
+        "scope": "中銀香港分銷，中銀集團保險承保，LDE/LDF/ODE-P-2020-V01；本地家務助理、精選及全面。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/bocgins-pacompchi.pdf",
@@ -736,6 +781,21 @@
       }
     },
     {
+      "path": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf",
+      "sha256": "e3128997e60cfac35cd87fe79a0edfadf2a34fe6c3c87aec1d02ee2f250277a7",
+      "bytes": 801477,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 22,
+      "pdf_metadata_date": "D:20260915095842+08'00'",
+      "text_pages": 22,
+      "version_evidence": {
+        "source_url": "https://insure.msig.hk/Direct/en/domestichelper-insurance",
+        "document_url": "https://insure.msig.hk/direct/upload/pdf/IDHCG01_20260915100224.PDF",
+        "scope": "三井住友香港直銷 iHelper IDHCG01 樣本；按基本／標準／優進保障表，保單附表及英文本適用。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf",
       "sha256": "234ee240e555019d0f490d3b8618da58378e0a605f3660922af1b585862dc510",
       "bytes": 2445632,
@@ -778,6 +838,21 @@
         "document_url": "https://www.msig.com.hk/sites/msig_hk/files/iSafe%20Accident%20Brochure_Jun%202026_1.pdf",
         "scope": "MSIG iSafe June 2026 accident brochure",
         "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "path": "/docs/brochures/msig-itravel-go-single-policy-istcg07-202609.pdf",
+      "sha256": "39a8ae964dd7be09cd4722f5d4f1b66304e96526ec0e765726bc598e2f4b9e51",
+      "bytes": 1819203,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 63,
+      "pdf_metadata_date": "D:20260826165008+08'00'",
+      "text_pages": 63,
+      "version_evidence": {
+        "source_url": "https://insure.msig.hk/Direct/en/travel-insurance",
+        "document_url": "https://insure.msig.hk/direct/upload/pdf/ISTCG07_20260922174832.PDF",
+        "scope": "MSIG 香港網上單次旅遊 ISTCG07；只核計劃A／B／C；全年版本另查。",
+        "checked_at": "2026-12-03"
       }
     },
     {
@@ -997,6 +1072,426 @@
       "text_pages": 31
     },
     {
+      "path": "/docs/brochures/vhis-f00049-01-000-03-zh.pdf",
+      "sha256": "cbd91a3aed07b1a763042769f9cc3436726220facbab4a2ad77df819050418d3",
+      "bytes": 2212820,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 79,
+      "pdf_metadata_date": "D:20250415103805+08'00'",
+      "text_pages": 79,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港滙豐自願醫保認可保單 F00049-01-000-03，所列零自付費級別，2026年11月30日生效版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00049-05-000-03-zh.pdf",
+      "sha256": "cf76b9a649c9564dac5362db550aff71663029dd6e0767fb82bf9e96f849d892",
+      "bytes": 2218313,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 80,
+      "pdf_metadata_date": "D:20250415104644+08'00'",
+      "text_pages": 80,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-05-000-03-PlanDoc-c.pdf",
+        "scope": "香港滙豐自願醫保認可保單 F00049-05-000-03，所列零自付費級別，2026年11月30日生效版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00049-09-000-03-zh.pdf",
+      "sha256": "fa0f3b21439029d4ffab2907075e232155cf0dced86219cf09d56c46ef1111e8",
+      "bytes": 2218849,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 80,
+      "pdf_metadata_date": "D:20250415105850+08'00'",
+      "text_pages": 80,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf",
+        "scope": "香港滙豐自願醫保認可保單 F00049-09-000-03，所列零自付費級別，2026年11月30日生效版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00049-13-000-03-zh.pdf",
+      "sha256": "1ada96d15c5ffb7fc9f8c1075a410e3e9b3dd91eb15a5684c15d98281aa444db",
+      "bytes": 2218597,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 80,
+      "pdf_metadata_date": "D:20250415110536+08'00'",
+      "text_pages": 80,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-13-000-03-PlanDoc-c.pdf",
+        "scope": "香港滙豐自願醫保認可保單 F00049-13-000-03，所列零自付費級別，2026年11月30日生效版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00049-17-000-01-zh.pdf",
+      "sha256": "d68db9630a2301596eb1a937e329ee22829ced7fefc4e7d42176b4b39f43aa74",
+      "bytes": 2217282,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 80,
+      "pdf_metadata_date": "D:20250415111305+08'00'",
+      "text_pages": 80,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-17-000-01-PlanDoc-c.pdf",
+        "scope": "香港滙豐自願醫保認可保單 F00049-17-000-01，所列零自付費級別，2026年11月30日生效版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf",
+      "sha256": "c74b4475e229e6732b769348b00f90e654a9e9c477471680d0df32d4ede0db73",
+      "bytes": 1923106,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 44,
+      "pdf_metadata_date": "D:20230619164040+08'00'",
+      "text_pages": 44,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00012-01-000-03，政府認可名單所連保單（2023年6月23日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00013-01-000-02-zh.pdf",
+      "sha256": "d3dddae112d5d2b865eb178091a5839c077a98a7020048ab46b0c44b692ca08c",
+      "bytes": 2011346,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 49,
+      "pdf_metadata_date": "D:20210226102544+08'00'",
+      "text_pages": 49,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00013/S00013-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00013-01-000-02，政府認可名單所連保單（2026年7月15日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf",
+      "sha256": "1a4c2978aa593dcc43987c63dc839764601dadedd29cac84b08306236fa1241c",
+      "bytes": 1292400,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 50,
+      "pdf_metadata_date": "D:20260119164531+08'00'",
+      "text_pages": 50,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00014-01-000-03，政府認可名單所連保單（2026年1月26日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf",
+      "sha256": "82eafeb0375ead8abf018727ea426ef2a1941a3a9584ec60dc574c6effaff935",
+      "bytes": 1237729,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 47,
+      "pdf_metadata_date": "D:20210226091502+08'00'",
+      "text_pages": 47,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00016-01-000-02，政府認可名單所連保單（2021年4月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf",
+      "sha256": "e748f1e461d38575d99b433f12d4ffaa4956745999cb5997a5c05c519756bf39",
+      "bytes": 1407581,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 61,
+      "pdf_metadata_date": "D:20210301161702+08'00'",
+      "text_pages": 61,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00017-01-000-02，政府認可名單所連保單（2026年11月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf",
+      "sha256": "9c15178f624cc8337d171ab73f136bab8ce0402862f0e3e5c80675e22fc2dfd9",
+      "bytes": 1725306,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 49,
+      "pdf_metadata_date": "D:20210223162347+08'00'",
+      "text_pages": 49,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00018-01-000-02，政府認可名單所連保單（2026年4月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf",
+      "sha256": "7290fcfb7dc3f4c056363c3a8e86d6ed23437eb53886d5bac7c1659c9842b1f7",
+      "bytes": 2030756,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 42,
+      "pdf_metadata_date": "D:20241105113617+08'00'",
+      "text_pages": 42,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00019-01-000-03，政府認可名單所連保單（2024年11月5日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf",
+      "sha256": "e5e47797a44061bb1a33805becc64175e9984c1966f2379c244f72f5209f234f",
+      "bytes": 1074926,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 45,
+      "pdf_metadata_date": "D:20210223162220+08'00'",
+      "text_pages": 45,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00021-01-000-02，政府認可名單所連保單（2021年4月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf",
+      "sha256": "a20396d689e9a5ad1cdd649f0b8971583a7a338c1337ed3281189198313139be",
+      "bytes": 1739133,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 56,
+      "pdf_metadata_date": "D:20230331105451+08'00'",
+      "text_pages": 56,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00023-01-000-03，政府認可名單所連保單（2025年12月29日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf",
+      "sha256": "c92cd5e5a50b0a7d35e42fbbdf56de8c7951957cc7afbab490c5eb73bbef1ac5",
+      "bytes": 2243773,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 60,
+      "pdf_metadata_date": "D:20210223163649+08'00'",
+      "text_pages": 60,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00024-01-000-02，政府認可名單所連保單（2021年3月19日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf",
+      "sha256": "52890e8e1b46417e38ee50c78a0afb6b148d88de2371da07c66264fc82e62589",
+      "bytes": 1468540,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 48,
+      "pdf_metadata_date": "D:20210225082338+08'00'",
+      "text_pages": 48,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00025-01-000-02，政府認可名單所連保單（2026年1月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf",
+      "sha256": "e57a5119cb971302de542a8d3c20d5dfe059ae668bc7f3a9e2f906b7d50097e6",
+      "bytes": 1072424,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 39,
+      "pdf_metadata_date": "D:20201214140449+08'00'",
+      "text_pages": 39,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00026-01-000-02，政府認可名單所連保單（2026年10月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf",
+      "sha256": "6faa0eedfaca271cc8a9aa9fe86f8e99cdb920b8131914b994756acd597f9c47",
+      "bytes": 1125914,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 47,
+      "pdf_metadata_date": "D:20210223163821+08'00'",
+      "text_pages": 47,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00027-01-000-02，政府認可名單所連保單（2021年4月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf",
+      "sha256": "12d73f3796abcaaf3f52dbc5c2852fb3150be85762d7516848ddfa47f6afaab9",
+      "bytes": 1619557,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 50,
+      "pdf_metadata_date": "D:20240612112326+08'00'",
+      "text_pages": 50,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00028-01-000-03，政府認可名單所連保單（2026年11月23日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf",
+      "sha256": "95d4158b6b5a490ca56fe646307f6af8527cf48c057af27dbfe4c0ec804f9f7a",
+      "bytes": 1008517,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 40,
+      "pdf_metadata_date": "D:20210224091359+08'00'",
+      "text_pages": 40,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00029-01-000-02，政府認可名單所連保單（2021年4月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf",
+      "sha256": "d51db3da6ad1a85ac63e539fcba4b6398ab0e664d597e721a820373d4ed0fd2d",
+      "bytes": 1052681,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 44,
+      "pdf_metadata_date": "D:20231207094515+08'00'",
+      "text_pages": 44,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00031-01-000-02，政府認可名單所連保單（2026年7月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf",
+      "sha256": "b08ebf825049405b6d17a764c6f56436950661fd1e3381c5e6ba2709773cc203",
+      "bytes": 2382652,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 49,
+      "pdf_metadata_date": "D:20220707140556+08'00'",
+      "text_pages": 49,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00032-01-000-02，政府認可名單所連保單（2026年1月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf",
+      "sha256": "a251821b240f6e40d79163fedba19a46d31aedadf455da6cae9eabdfb4266eab",
+      "bytes": 1259039,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 40,
+      "pdf_metadata_date": "D:20210310085255+08'00'",
+      "text_pages": 40,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00035-01-000-02，政府認可名單所連保單（2021年4月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf",
+      "sha256": "63ae0f28051c7e0daaf42a9b17f687fb5b0c38dbd2bc0fea05a629ef6038fd8c",
+      "bytes": 1071811,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 58,
+      "pdf_metadata_date": "D:20201006200916+08'00'",
+      "text_pages": 58,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00037-01-000-02，政府認可名單所連保單（2025年9月29日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf",
+      "sha256": "57aec8bc10067d5af2658fcb03ca2ab37111810423ac098d994e537bbbd774ef",
+      "bytes": 900937,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 43,
+      "pdf_metadata_date": "D:20210524151106+08'00'",
+      "text_pages": 43,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00039-01-000-02，政府認可名單所連保單（2021年7月7日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf",
+      "sha256": "a21f5097901f0b4c1907b62c7c4dec0efcb436066be56286b9df9fbb30974aa6",
+      "bytes": 1435217,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 50,
+      "pdf_metadata_date": "D:20201019181348+08'00'",
+      "text_pages": 50,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00040-01-000-02，政府認可名單所連保單（2020年10月30日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf",
+      "sha256": "09f79e8726556a24120ce20d409cb23ceea0efcb580d6bdfb08da5a088d3f7e5",
+      "bytes": 1723199,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 35,
+      "pdf_metadata_date": "D:20201123182332+08'00'",
+      "text_pages": 35,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00043-01-000-01，政府認可名單所連保單（2021年12月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf",
+      "sha256": "54b21f870771afa7aed2c96361c02dde40e620bb0d347cdbd0364006cbf1e58f",
+      "bytes": 1643191,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 52,
+      "pdf_metadata_date": "D:20260923105417+08'00'",
+      "text_pages": 52,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf",
+        "scope": "香港自願醫保標準計劃 S00044-01-000-03，政府認可名單所連保單（2026年10月1日）；只核本項及列明級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/vhis-standard-plan-terms.pdf",
       "sha256": "8f4fa7fe390fafda0882fbaaf301da0ad79efceec52300c9b63acf190859af14",
       "bytes": 1277075,
@@ -1004,6 +1499,21 @@
       "pages": 52,
       "pdf_metadata_date": "D:20220623174809+08'00'",
       "text_pages": 52
+    },
+    {
+      "path": "/docs/brochures/zurich-breezy-care-accident-individual-pam-dir-002-07-2025.pdf",
+      "sha256": "53080ed535a7c25ae41b53b2c799297b3cbe0d2d87ca8d4c718ac64960175496",
+      "bytes": 1426778,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 30,
+      "pdf_metadata_date": "D:20251222151549+08'00'",
+      "text_pages": 30,
+      "version_evidence": {
+        "source_url": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/personal-accident/breezy-care-personal-accident-insurance-plan",
+        "document_url": "https://info.zurich.com.hk/policy/PAM-DIR-002-07-2025.pdf",
+        "scope": "蘇黎世香港 Breezy Care 個人保單 PAM-DIR-002-07-2025，所列幼青／成人／長者欄。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/zurich-travelcare-policy-2025.pdf",
@@ -1119,7 +1629,8 @@
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRcBMbpReVYa4eg7_AXA_HKBNSmartTravellerPlusPB_Eng_20241127.pdf"
       ],
       "counts": {
-        "external-only": 6
+        "literal-match": 6,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -1128,45 +1639,45 @@
           "kind": "coverage",
           "index": 0,
           "item": "直銷｜醫療及相關費用",
-          "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf#page=48",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=48",
           "page": 48,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "直銷｜海外緊急援助",
-          "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf#page=49",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=49",
           "page": 49,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "直銷｜行李及個人財物",
-          "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf#page=50",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=50",
           "page": 50,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "直銷｜行程延誤",
-          "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf#page=51",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=51",
           "page": 51,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "直銷｜取消旅程",
-          "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf#page=51",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=51",
           "page": 51,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -1176,6 +1687,15 @@
           "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRcBMbpReVYa4eg7_AXA_HKBNSmartTravellerPlusPB_Eng_20241127.pdf#page=4",
           "page": 4,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "AXA 直銷 N-H901 一般不保懷孕、流產、分娩及其併發症引起的索償。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=74",
+          "page": 74,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -1193,7 +1713,8 @@
         "https://allianzprd-2025-wd-h4h7ckehdxgfe8e5.southeastasia-01.azurewebsites.net/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf"
       ],
       "counts": {
-        "external-only": 11
+        "external-only": 11,
+        "literal-match": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -1295,6 +1816,24 @@
           "source": "https://allianzprd-2025-wd-h4h7ckehdxgfe8e5.southeastasia-01.azurewebsites.net/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf#page=42",
           "page": 42,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "單次旅程因不可預見原因取消或更改的保障，保單須至少在出發前6天簽發，並須至少在出發前24小時通知公共運輸或住宿供應商。",
+          "source": "/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf#page=42",
+          "page": 42,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "因不可預見原因取消或更改旅程不保投保時已知、可預見、故意或預期的事件。",
+          "source": "/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf#page=42",
+          "page": 42,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -3436,7 +3975,8 @@
         "https://insure.msig.hk/Channels/zh/travel-insurance"
       ],
       "counts": {
-        "external-only": 37
+        "external-only": 36,
+        "literal-match": 2
       },
       "reused_quote_claims": 4,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -3512,9 +4052,9 @@
           "kind": "coverage",
           "index": 7,
           "item": "全球旅遊支援（單次）",
-          "source": "https://www.msig.com.hk/sites/msig_hk/files/H1044_iTravel_Go_%28Single%29_20260917.pdf#page=9",
-          "page": 9,
-          "status": "external-only",
+          "source": "/docs/brochures/msig-itravel-go-single-policy-istcg07-202609.pdf#page=31",
+          "page": 31,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -3780,6 +4320,15 @@
           "source": "https://www.msig.com.hk/sites/msig_hk/files/H1044_iTravel_Go_%28Single%29_20260917.pdf#page=8",
           "page": 8,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 22,
+          "item": "單次計劃A／B因旅遊前已有狀況而需緊急醫護運送或治療後返國，每項上限 HK$50,000；遺體或骨灰返國上限 HK$30,000。計劃C不設上述既有狀況伸延保障。",
+          "source": "/docs/brochures/msig-itravel-go-single-policy-istcg07-202609.pdf#page=31",
+          "page": 31,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -4566,7 +5115,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00081/F00081-01-000-01-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 9
+        "literal-match": 3,
+        "external-only": 7
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4575,9 +5125,9 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00013/S00013-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00013-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4620,9 +5170,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00013/S00013-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00013-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4651,6 +5201,15 @@
           "page": 57,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "標準計劃 S00013-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00013-01-000-02-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -4665,8 +5224,9 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 28,
-        "missing-source": 9
+        "literal-match": 9,
+        "missing-source": 9,
+        "external-only": 20
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4675,27 +5235,27 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4711,18 +5271,18 @@
           "kind": "coverage",
           "index": 4,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4765,9 +5325,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4801,9 +5361,9 @@
           "kind": "coverage",
           "index": 14,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4819,9 +5379,9 @@
           "kind": "coverage",
           "index": 16,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00014/S00014-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5003,6 +5563,15 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "標準計劃 S00014-01-000-03：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00014-01-000-03-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -5021,7 +5590,8 @@
         "https://www.asiainsurance.hk/tc/personal-insurance/medical-insurance"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -5030,36 +5600,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5075,9 +5645,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5102,18 +5672,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00027/S00027-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5133,6 +5703,15 @@
           "page": 19,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00027-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00027-01-000-02-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -5151,7 +5730,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 21,
+        "literal-match": 8,
+        "external-only": 14,
         "missing-source": 4
       },
       "reused_quote_claims": 2,
@@ -5161,45 +5741,45 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5244,9 +5824,9 @@
           "kind": "coverage",
           "index": 9,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5282,9 +5862,9 @@
           "kind": "coverage",
           "index": 13,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf#page=21",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=21",
           "page": 21,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5385,6 +5965,15 @@
           "page": 1,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "標準計劃 S00043-01-000-01：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -5402,7 +5991,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -5411,36 +6001,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5456,9 +6046,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5483,18 +6073,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=24",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=24",
           "page": 24,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5513,6 +6103,15 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00035/S00035-01-000-02-PlanDoc-c.pdf#page=15",
           "page": 15,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00035-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00035-01-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -5636,7 +6235,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -5645,36 +6245,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5690,9 +6290,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5717,18 +6317,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5748,6 +6348,15 @@
           "page": 20,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00032-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00032-01-000-02-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -5765,8 +6374,9 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 24,
-        "missing-source": 9
+        "literal-match": 9,
+        "missing-source": 9,
+        "external-only": 16
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -5775,27 +6385,27 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
-          "page": 34,
-          "status": "external-only",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=35",
+          "page": 35,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
-          "page": 34,
-          "status": "external-only",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=35",
+          "page": 35,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5811,18 +6421,18 @@
           "kind": "coverage",
           "index": 4,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5865,9 +6475,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5901,9 +6511,9 @@
           "kind": "coverage",
           "index": 14,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -5919,9 +6529,9 @@
           "kind": "coverage",
           "index": 16,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00023/S00023-01-000-03-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6067,6 +6677,15 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "標準計劃 S00023-01-000-03：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00023-01-000-03-zh.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -6167,7 +6786,8 @@
         "https://www.chinalife.com.hk/zh-hk/products/insurance/medical-protection"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6176,36 +6796,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6221,9 +6841,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6248,18 +6868,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6279,6 +6899,15 @@
           "page": 18,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00021-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -6296,7 +6925,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 14
+        "literal-match": 8,
+        "external-only": 7
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6305,36 +6935,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6350,9 +6980,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6377,18 +7007,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf#page=28",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=28",
           "page": 28,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6426,6 +7056,15 @@
           "page": 18,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "標準計劃 S00016-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00016-01-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -6443,7 +7082,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6452,36 +7092,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6497,9 +7137,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6524,18 +7164,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf#page=27",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=27",
           "page": 27,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6555,6 +7195,15 @@
           "page": 17,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00039-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00039-01-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -6573,7 +7222,8 @@
         "https://www.ctflife.com.hk/tc/products/health-protection/vhis/"
       ],
       "counts": {
-        "external-only": 13
+        "literal-match": 8,
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6582,36 +7232,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6627,9 +7277,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6654,18 +7304,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00028/S00028-01-000-03-PlanDoc-c.pdf#page=33",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=33",
           "page": 33,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6694,6 +7344,15 @@
           "page": 1,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "標準計劃 S00028-01-000-03：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00028-01-000-03-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -6712,7 +7371,8 @@
         "https://www.chubb.com/hk-zh/personal/health-insurance/vhis.html"
       ],
       "counts": {
-        "external-only": 13
+        "literal-match": 8,
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6721,36 +7381,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6766,9 +7426,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6793,18 +7453,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00044/S00044-01-000-03-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6833,6 +7493,15 @@
           "page": 1,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "標準計劃 S00044-01-000-03：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00044-01-000-03-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -6851,8 +7520,9 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 27,
-        "missing-source": 9
+        "literal-match": 9,
+        "missing-source": 9,
+        "external-only": 19
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6861,27 +7531,27 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6897,18 +7567,18 @@
           "kind": "coverage",
           "index": 4,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6951,9 +7621,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -6987,9 +7657,9 @@
           "kind": "coverage",
           "index": 14,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -7005,9 +7675,9 @@
           "kind": "coverage",
           "index": 16,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00031/S00031-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -7180,6 +7850,15 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "標準計劃 S00031-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00031-01-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -7197,7 +7876,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-StandardPremium-c.pdf"
       ],
       "counts": {
-        "external-only": 14
+        "literal-match": 8,
+        "external-only": 7
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -7206,36 +7886,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -7251,9 +7931,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -7278,18 +7958,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=22",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=22",
           "page": 22,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -7326,6 +8006,15 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-c.pdf#page=15",
           "page": 15,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "標準計劃 S00019-01-000-03：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00019-01-000-03-zh.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -7936,7 +8625,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-13-000-03-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 15
+        "literal-match": 5,
+        "external-only": 10
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -7945,45 +8635,45 @@
           "kind": "coverage",
           "index": 0,
           "item": "銅級｜零自付費保障摘要",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-01-000-03-PlanDoc-c.pdf#page=62",
+          "source": "/docs/brochures/vhis-f00049-01-000-03-zh.pdf#page=62",
           "page": 62,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "銀級｜零自付費保障摘要",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-05-000-03-PlanDoc-c.pdf#page=62",
+          "source": "/docs/brochures/vhis-f00049-05-000-03-zh.pdf#page=62",
           "page": 62,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "金級｜零自付費保障摘要",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf#page=62",
+          "source": "/docs/brochures/vhis-f00049-09-000-03-zh.pdf#page=62",
           "page": 62,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "鉑級｜零自付費保障摘要",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-17-000-01-PlanDoc-c.pdf#page=62",
+          "source": "/docs/brochures/vhis-f00049-17-000-01-zh.pdf#page=62",
           "page": 62,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "鑽級｜零自付費保障摘要",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-13-000-03-PlanDoc-c.pdf#page=62",
+          "source": "/docs/brochures/vhis-f00049-13-000-03-zh.pdf#page=62",
           "page": 62,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8092,7 +8782,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -8101,36 +8792,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8146,9 +8837,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8173,18 +8864,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8203,6 +8894,15 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00037/S00037-01-000-02-PlanDoc-c.pdf#page=25",
           "page": 25,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00037-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00037-01-000-02-zh.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -8223,7 +8923,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 24,
+        "literal-match": 7,
+        "external-only": 18,
         "missing-source": 3
       },
       "reused_quote_claims": 0,
@@ -8233,9 +8934,9 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf#page=42",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=42",
           "page": 42,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8251,9 +8952,9 @@
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf#page=41",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=41",
           "page": 41,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8305,9 +9006,9 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf#page=41",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=41",
           "page": 41,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8377,18 +9078,18 @@
           "kind": "coverage",
           "index": 16,
           "item": "雜項開支（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf#page=41",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=41",
           "page": 41,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 17,
           "item": "主診醫生巡房費（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf#page=41",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=41",
           "page": 41,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8404,9 +9105,9 @@
           "kind": "coverage",
           "index": 19,
           "item": "深切治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00017/S00017-01-000-02-PlanDoc-c.pdf#page=41",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=41",
           "page": 41,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8471,6 +9172,15 @@
           "page": 1,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "標準計劃 S00017-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00017-01-000-02-zh.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -8489,20 +9199,23 @@
         "https://www.msig.com.hk/zh-hant/personal-insurance/vhis"
       ],
       "counts": {
-        "external-only": 36,
+        "literal-match": 8,
+        "external-only": 29,
         "missing-source": 3
       },
-      "reused_quote_claims": 0,
+      "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額（標準適健保）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
-          "flags": []
+          "status": "literal-match",
+          "flags": [
+            "quote-reused-for-different-benefits"
+          ]
         },
         {
           "kind": "coverage",
@@ -8535,9 +9248,9 @@
           "kind": "coverage",
           "index": 4,
           "item": "病房及膳食（標準適健保）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8643,9 +9356,9 @@
           "kind": "coverage",
           "index": 16,
           "item": "訂明非手術癌症治療（標準適健保）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8769,27 +9482,29 @@
           "kind": "coverage",
           "index": 30,
           "item": "每年保障限額（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
-          "flags": []
+          "status": "literal-match",
+          "flags": [
+            "quote-reused-for-different-benefits"
+          ]
         },
         {
           "kind": "coverage",
           "index": 31,
           "item": "雜項開支（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 32,
           "item": "主診醫生巡房費（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8805,9 +9520,9 @@
           "kind": "coverage",
           "index": 34,
           "item": "深切治療（標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=26",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=26",
           "page": 26,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8844,6 +9559,15 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00029/S00029-01-000-02-PlanDoc-c.pdf#page=15",
           "page": 15,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "標準計劃 S00029-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00029-01-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -9188,7 +9912,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 22
+        "literal-match": 9,
+        "external-only": 14
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -9197,45 +9922,45 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9251,9 +9976,9 @@
           "kind": "coverage",
           "index": 6,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9287,9 +10012,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9305,9 +10030,9 @@
           "kind": "coverage",
           "index": 12,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-PlanDoc-c.pdf#page=29",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=29",
           "page": 29,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9390,6 +10115,15 @@
           "page": 1,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "標準計劃 S00026-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00026-01-000-02-zh.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -9412,7 +10146,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-01-000-01-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 69
+        "literal-match": 9,
+        "external-only": 61
       },
       "reused_quote_claims": 4,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -9421,9 +10156,9 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9439,9 +10174,9 @@
           "kind": "coverage",
           "index": 2,
           "item": "終身保障限額（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9457,9 +10192,9 @@
           "kind": "coverage",
           "index": 4,
           "item": "病房及膳食（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9497,9 +10232,9 @@
           "kind": "coverage",
           "index": 8,
           "item": "雜項開支（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9515,9 +10250,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "主診醫生巡房費（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9609,9 +10344,9 @@
           "kind": "coverage",
           "index": 20,
           "item": "深切治療（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9672,9 +10407,9 @@
           "kind": "coverage",
           "index": 27,
           "item": "訂明非手術癌症治療（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -9699,9 +10434,9 @@
           "kind": "coverage",
           "index": 30,
           "item": "精神科治療（港健康標準）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf#page=30",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=30",
           "page": 30,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10045,6 +10780,15 @@
           "page": 46,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "標準計劃 S00018-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -10062,7 +10806,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -10071,36 +10816,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10116,9 +10861,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10143,18 +10888,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf#page=34",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=34",
           "page": 34,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10174,6 +10919,15 @@
           "page": 22,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00040-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -10191,7 +10945,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -10200,36 +10955,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10245,9 +11000,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10272,18 +11027,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10303,6 +11058,15 @@
           "page": 19,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00025-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -10320,7 +11084,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-StandardPremium-c.pdf"
       ],
       "counts": {
-        "external-only": 23
+        "literal-match": 9,
+        "external-only": 15
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -10329,45 +11094,45 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10383,9 +11148,9 @@
           "kind": "coverage",
           "index": 6,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10419,9 +11184,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10437,9 +11202,9 @@
           "kind": "coverage",
           "index": 12,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00024/S00024-01-000-02-PlanDoc-c.pdf#page=39",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=39",
           "page": 39,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10531,6 +11296,15 @@
           "page": 1,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "標準計劃 S00024-01-000-02：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00024-01-000-02-zh.pdf#page=28",
+          "page": 28,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -10548,7 +11322,8 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-StandardPremium-c.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 8,
+        "external-only": 5
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -10557,36 +11332,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "病房及膳食",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "雜項開支",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "主診醫生巡房費",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10602,9 +11377,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "深切治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10629,18 +11404,18 @@
           "kind": "coverage",
           "index": 8,
           "item": "訂明非手術癌症治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "精神科治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=31",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=31",
           "page": 31,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -10659,6 +11434,15 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00012/S00012-01-000-03-PlanDoc-c.pdf#page=18",
           "page": 18,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "標準計劃 S00012-01-000-03：不保以美容或整容為目的的服務；因意外受傷後90日內接受的必要醫療服務不受此項排除。",
+          "source": "/docs/brochures/vhis-s00012-01-000-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -13900,10 +14684,11 @@
         "https://www.chubb.com/hk-zh/personal/home-insurance.html"
       ],
       "counts": {
-        "external-only": 23,
-        "literal-match": 3
+        "external-only": 19,
+        "not-found": 3,
+        "literal-match": 10
       },
-      "reused_quote_claims": 12,
+      "reused_quote_claims": 8,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -13921,19 +14706,17 @@
           "kind": "coverage",
           "index": 1,
           "item": "指定貴重物品",
-          "source": "https://www.chubb.com/hk-zh/personal/home-insurance.html#page=4",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=4",
           "page": 4,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "not-found",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "全日制學生宿舍家居物品",
-          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=4",
+          "page": 4,
           "status": "literal-match",
           "flags": []
         },
@@ -13941,30 +14724,26 @@
           "kind": "coverage",
           "index": 3,
           "item": "家傭的家居物品",
-          "source": "https://www.chubb.com/hk-zh/personal/home-insurance.html#page=4",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=4",
           "page": 4,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "儲物設施內家居物品",
-          "source": "https://www.chubb.com/hk-zh/personal/home-insurance.html#page=4",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=4",
           "page": 4,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "not-found",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "冷凍食品",
-          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=4",
+          "page": 4,
           "status": "literal-match",
           "flags": []
         },
@@ -13972,12 +14751,10 @@
           "kind": "coverage",
           "index": 6,
           "item": "商業設備",
-          "source": "https://www.chubb.com/hk-zh/personal/home-insurance.html#page=4",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=4",
           "page": 4,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "not-found",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -14162,6 +14939,60 @@
           "source": "https://www.chubb.com/hk-zh/personal/home-insurance.html",
           "page": 5,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "損耗、生銹、侵蝕、腐壞及貶值",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "機械、電氣或電子故障",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "家居動物及其他野生動物引致的損失",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "惡意破壞、蓄意行為",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "故意損毀財物的詐騙行為",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "首個生效日期起計首3天內，如香港天文台發出8號或以上熱帶氣旋警告，該熱帶氣旋引致的損失不保。",
+          "source": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -14591,28 +15422,28 @@
         "https://www.msig.com.hk/ihome"
       ],
       "counts": {
-        "external-only": 30,
-        "literal-match": 1
+        "literal-match": 9,
+        "external-only": 24
       },
-      "reused_quote_claims": 9,
+      "reused_quote_claims": 8,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "家居財物（全險）",
-          "source": "https://www.msig.com.hk/zh-hant/node/6031",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "家中貴重財物及珍藏品",
-          "source": "https://www.msig.com.hk/zh-hant/node/6031",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -14628,9 +15459,9 @@
           "kind": "coverage",
           "index": 3,
           "item": "家中金錢、珍藏郵票、錢幣或徽章",
-          "source": "https://www.msig.com.hk/sites/msig_hk/files/iHome%20Insurance%20Brochure_Jul%202026_0.pdf#page=4",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=4",
           "page": 4,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -14648,29 +15479,27 @@
           "kind": "coverage",
           "index": 5,
           "item": "搬遷保障",
-          "source": "https://www.msig.com.hk/zh-hant/node/6031",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "臨時居所／租金損失",
-          "source": "https://www.msig.com.hk/zh-hant/node/6031",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "意外身故",
-          "source": "https://www.msig.com.hk/sites/msig_hk/files/iHome%20Insurance%20Brochure_Jul%202026_0.pdf#page=4",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=4",
           "page": 4,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -14892,6 +15721,24 @@
           "source": "https://www.msig.com.hk/sites/msig_hk/files/iHome%20Insurance%20Brochure_Jul%202026_0.pdf#page=8",
           "page": 8,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "之前發生或已存在的意外、損失、損毀或責任",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "商業或度假屋用途；單位無人居住連續多於30天；違例建築物",
+          "source": "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -15787,11 +16634,11 @@
         "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/easyguard-term-life/EasyGuardTermLife_tc.pdf.coredownload.inline.pdf"
       ],
       "counts": {
-        "literal-match": 6,
+        "literal-match": 7,
         "missing-source": 11,
         "external-only": 11
       },
-      "reused_quote_claims": 5,
+      "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -15801,9 +16648,7 @@
           "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=3",
           "page": 3,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -15812,9 +16657,7 @@
           "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=3",
           "page": 3,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -15829,12 +16672,10 @@
           "kind": "coverage",
           "index": 3,
           "item": "投保年齡",
-          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=2",
+          "page": 2,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -15843,20 +16684,16 @@
           "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=3",
           "page": 3,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "繳費方式",
-          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=2",
+          "page": 2,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -16054,6 +16891,15 @@
           "source": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/easyguard-term-life/EasyGuardTermLife_tc.pdf.coredownload.inline.pdf",
           "page": 7,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "若受保人於保單生效起計一年內自殺身亡，賠償只限已繳保費扣除欠款後的金額，不計利息。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -24273,11 +25119,11 @@
       ],
       "counts": {
         "not-found": 1,
-        "literal-match": 9,
+        "literal-match": 11,
         "missing-source": 6,
         "external-only": 13
       },
-      "reused_quote_claims": 7,
+      "reused_quote_claims": 5,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -24316,9 +25162,7 @@
           "source": "/docs/brochures/info-pam-dir-002-08-2025.pdf#page=6",
           "page": 6,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -24343,13 +25187,11 @@
         {
           "kind": "coverage",
           "index": 6,
-          "item": "長者指定疾病（白內障、認知障礙、青光眼、骨質疏鬆、柏金遜）引致意外受傷津貼",
-          "source": "/docs/brochures/info-pam-dir-002-08-2025.pdf#page=6",
+          "item": "長者指定疾病（白內障、認知障礙、青光眼、骨質疏鬆、柏金遜）引致意外受傷津貼（個人長者）",
+          "source": "/docs/brochures/zurich-breezy-care-accident-individual-pam-dir-002-07-2025.pdf#page=6",
           "page": 6,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -24445,6 +25287,15 @@
           "source": "",
           "page": null,
           "status": "missing-source",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 17,
+          "item": "長者指定疾病引致意外受傷津貼（家庭或大家庭承保長者）",
+          "source": "/docs/brochures/info-pam-dir-002-08-2025.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -24553,6 +25404,15 @@
           "source": "https://info.zurich.com.hk/policy/PAM-DIR-002-07-2025.pdf",
           "page": 12,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "家庭保單一般不保整容手術或購買、使用特殊支架、器具及設備；合理因意外引致者除外。",
+          "source": "/docs/brochures/info-pam-dir-002-08-2025.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -27165,7 +28025,7 @@
         "https://www.bochk.com/tc/insurance/family/helper.html"
       ],
       "counts": {
-        "literal-match": 16,
+        "literal-match": 18,
         "not-found": 7,
         "missing-source": 1
       },
@@ -27176,8 +28036,8 @@
           "kind": "coverage",
           "index": 0,
           "item": "僱主責任保障（僱員補償條例）",
-          "source": "/docs/brochures/bochk-leaflet_tc.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf#page=76",
+          "page": 76,
           "status": "literal-match",
           "flags": []
         },
@@ -27185,8 +28045,8 @@
           "kind": "coverage",
           "index": 1,
           "item": "門診費用",
-          "source": "/docs/brochures/bochk-leaflet_tc.pdf#page=2",
-          "page": 2,
+          "source": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf#page=75",
+          "page": 75,
           "status": "literal-match",
           "flags": []
         },
@@ -27221,8 +28081,8 @@
           "kind": "coverage",
           "index": 5,
           "item": "家傭個人財物保障",
-          "source": "/docs/brochures/bochk-leaflet_tc.pdf#page=2",
-          "page": 2,
+          "source": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf#page=76",
+          "page": 76,
           "status": "literal-match",
           "flags": []
         },
@@ -27230,8 +28090,8 @@
           "kind": "coverage",
           "index": 6,
           "item": "家傭個人責任保障（第三者）",
-          "source": "/docs/brochures/bochk-leaflet_tc.pdf#page=2",
-          "page": 2,
+          "source": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf#page=76",
+          "page": 76,
           "status": "literal-match",
           "flags": []
         },
@@ -27385,6 +28245,24 @@
           "item": "主要不保事項：戰爭/核武/輻射/恐怖主義、自殺、懷孕、酗酒或非處方藥物、愛滋病/HIV、保單生效前已存在的病狀、香港以外事故、精神病或性病、身體檢查等",
           "source": "/docs/brochures/bochk-leaflet_tc.pdf",
           "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "門診、住院及手術、牙科保障有15天等候期，意外引起的索償除外。",
+          "source": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf#page=52",
+          "page": 52,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "牙科保障不保牙橋、牙齒矯正、假牙和牙齒美容（包括鑲嵌貴價金屬）。",
+          "source": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf#page=52",
+          "page": 52,
           "status": "literal-match",
           "flags": []
         }
@@ -27859,7 +28737,7 @@
         "https://www.msig.com.hk/sites/msig_hk/files/iHelper%20Insurance%20Brochure_Sept%202026.pdf"
       ],
       "counts": {
-        "no-quote": 15,
+        "literal-match": 18,
         "external-only": 9
       },
       "reused_quote_claims": 0,
@@ -27869,135 +28747,135 @@
           "kind": "coverage",
           "index": 0,
           "item": "僱員補償保障",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "門診費用",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "手術及住院費用",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "服務中斷保障",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "牙醫費用",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "個人意外保障",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "遣返原居地費用",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "補聘家傭費用",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 8,
           "item": "家傭忠誠責任保障",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "更換及安裝大門門鎖或鐵閘鎖費用",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 10,
           "item": "自動延長保障期（家傭離職未能聘新傭）",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 11,
           "item": "家庭成員受虐保障（含創傷輔導）",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 12,
           "item": "個人物品/金錢損失",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 13,
           "item": "家庭傭工責任保障（第三者）",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=4",
-          "page": 4,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 14,
           "item": "自選癌症及心臟病（升級）保障",
-          "source": "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf#page=5",
-          "page": 5,
-          "status": "no-quote",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -28079,6 +28957,33 @@
           "source": "https://www.msig.com.hk/en/personal-insurance/domestic-helper-insurance",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "門診、手術及住院、服務中斷保障不承保疫苗注射、免疫注射、注射或預防藥品。",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "牙醫費用保障不承保例行檢查、洗牙、磨牙或鑲裝牙冠。",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "門診、手術及住院、服務中斷及牙醫保障由保險生效日起計14天等候期，期間不就上述保障賠償。",
+          "source": "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -29140,7 +30045,7 @@
       "counts": {
         "external-only": 17,
         "missing-source": 6,
-        "literal-match": 1
+        "literal-match": 3
       },
       "reused_quote_claims": 8,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -29375,6 +30280,24 @@
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "先天性疾病",
+          "source": "/docs/brochures/odhk-petpolicyv11.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "口腔或牙科相關疾病一般不保；因意外引致的牙科治療不受此項排除。",
+          "source": "/docs/brochures/odhk-petpolicyv11.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -31169,7 +32092,7 @@
         "https://www.dahsing.com/pdf/wm/WMD_GI_PetSure_provision.pdf"
       ],
       "counts": {
-        "literal-match": 16
+        "literal-match": 19
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -31304,8 +32227,8 @@
           "kind": "coverage",
           "index": 14,
           "item": "預防護理保障（續保適用）",
-          "source": "/docs/brochures/dah-sing-petsure-pet042026.pdf#page=15",
-          "page": 15,
+          "source": "/docs/brochures/dah-sing-petsure-pet042026.pdf#page=22",
+          "page": 22,
           "status": "literal-match",
           "flags": []
         },
@@ -31315,6 +32238,33 @@
           "item": "晶片費用（首個保單年度）",
           "source": "/docs/brochures/dah-sing-petsure-pet042026.pdf#page=15",
           "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "預防護理只適用於續保，每保險期一次；上一期不得有索償，晶片及預防護理索償除外。",
+          "source": "/docs/brochures/dah-sing-petsure-pet042026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "一般不保包括受保寵物已存在的疾病、遺傳或先天性疾病及自出生起已存在的健康異常；完整定義及例外見保單。",
+          "source": "/docs/brochures/dah-sing-petsure-pet042026.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "海外保障不保以尋求寵物醫療或手術治療為目的的旅程或逗留。",
+          "source": "/docs/brochures/dah-sing-petsure-pet042026.pdf#page=22",
+          "page": 22,
           "status": "literal-match",
           "flags": []
         }

@@ -1,6 +1,6 @@
 # 香港保單原文續查｜2026-12-03
 
-Build 20261203.11 以 `391e7da`（Build 20261203.10）嘅逐款清單為基底。先查有可讀候選文件嘅 24 款，再追查其餘 37 款。此紀錄按產品 ID 計數，涵蓋產品摘要嘅保障額、限制及不保事項。個人報價同投保後嘅附表或批註另按各產品版本核對。
+Build 20261203.12 以 `391e7da`（Build 20261203.10）嘅逐款清單為基底。先查有可讀候選文件嘅 24 款，再追查其餘 37 款。此紀錄按產品 ID 計數，涵蓋產品摘要嘅保障額、限制及不保事項。個人報價同投保後嘅附表或批註另按各產品版本核對。
 
 [下載逐款 CSV](2026-12-03-policy-highlights-round-11.csv) 包括香港官網入口、下載結果、已核原文嘅實體頁碼、已更新欄目同每款尚欠文件。上輪線索見 [Build 20261203.10 紀錄](2026-12-03-policy-highlights-followup.md)。
 
@@ -8,11 +8,11 @@ Build 20261203.11 以 `391e7da`（Build 20261203.10）嘅逐款清單為基底�
 
 | 批次 | 逐款追查 | 有新增高亮 | 未取得相符原文 | 保障額高亮 | 限制高亮 | 不保高亮 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 先核有可讀候選 24 款 | 24 | 16 | 8 | 17 | 37 | 19 |
+| 先核有可讀候選 24 款 | 24 | 16 | 8 | 17 | 38 | 20 |
 | 其後追查 37 款 | 37 | 6 | 31 | 11 | 3 | 6 |
-| 合計 | 61 | 22 | 39 | 28 | 40 | 25 |
+| 合計 | 61 | 22 | 39 | 28 | 41 | 26 |
 
-共登記 93 段引文，其中 8 段由人工對照掃描原頁定位。掃描位置同逐字內容都隨文件指紋及頁碼綁定。保單或認可產品嘅已對文字只涵蓋表內範圍；有小冊子而未取得主約嘅產品仍需核主約。TravelWise 嘅高亮只供舊產品比較。
+共登記 95 段引文，其中 8 段由人工對照掃描原頁定位。掃描位置同逐字內容都隨文件指紋及頁碼綁定。保單或認可產品嘅已對文字只涵蓋表內範圍；有小冊子而未取得主約嘅產品仍需核主約。TravelWise 嘅高亮只供舊產品比較。
 
 ## 逐款登記
 
@@ -24,7 +24,7 @@ Build 20261203.11 以 `391e7da`（Build 20261203.10）嘅逐款清單為基底�
 | `medical-manulife` | 指定保單或認可版本部分已核 | 0／13／0 | 只核所列認可編號：F00041 及 F00071 各三個零自付費版本、F00019 普通房、S00034 標準；其他自付費、承保表、舊認可版本及保費待核。 [來源](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00041/F00041-01-000-06-PlanDoc-c.pdf) |
 | `high-end-aia-ceo` | 官方冊子指定條款已核 | 1／1／1 | 已核友邦香港 CEO5／CEOW5 保障表及地域，主約、個別加選，以及其餘級別不保待核。 [來源](https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/ceo-medical-plan-5/CEO5_en.pdf) |
 | `high-end-cigna-global` | 指定保單或認可版本部分已核 | 1／1／2 | 已核香港版 2026-02 保單規則同客戶指南。銀、金、白金適用個別區域、分項、可選模組、承保表及實際保費待核。 [來源](https://www.cignaglobal.com/dvc-pdfs/CWWG-LP19/en/CGHO%20Policy%20Rules%20Hong%20Kong%20EN%2002_2026.pdf) |
-| `high-end-fwd-premier` | 指定保單或認可版本部分已核 | 0／8／1 | 已分開「至．衛一」F00067 同「尊衛您」vPrime，核指定四份認可版本；已修正原本連到 vPrime 嘅產品入口。其他自付費、地域增額、保費及批註待核。 [來源](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-02-PlanDoc-c.pdf) |
+| `high-end-fwd-premier` | 指定保單或認可版本部分已核 | 0／9／2 | 已分開「至．衛一」F00067 同「尊衛您」vPrime，核指定四份認可版本；已修正連到 vPrime 嘅產品入口，並按四份認可保單釐清已有病症例外同首30日限制。其他自付費、地域增額、保費及批註待核。 [來源](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-02-PlanDoc-c.pdf) |
 | `high-end-manulife-supreme` | 未取得相符可驗證原文 | 0／0／0 | 宏利香港 Supreme 搜尋結果係「晉悅」F00041；未證實係目錄所指「宏達」，緊急支援附件及澳門文件不適用。 [來源](https://www.manulife.com.hk/en/individual/products/health/quality-medical-care.html?sa=X&ved=2ahUKEwib68GovuWSAxUx_8kDHVJWM-oQwgUoA3oECDEQEg) |
 | `topup-aia-extra-medic` | 未取得相符可驗證原文 | 0／0／0 | 友邦香港可讀 Super Good Health、其他醫療附加保障及重疾附件均未證實係目錄所指 Extra Medic。 [來源](https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/super-good-health-hospital-&-surgical-rider-2/SuperGoodHealthMedicalRider2_tc.pdf.coredownload.inline.pdf) |
 | `topup-cigna-plus` | 未取得相符可驗證原文 | 0／0／0 | 信諾香港 Cigna Plus「升級醫療保」同 F00012 自願醫保 SMM 都有官方資料；未證實係目錄所指 SMM Plus 僱員補充計劃。 [來源](https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/flexi-smm) |

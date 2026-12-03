@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-03",
-  "source_dataset_sha256": "4da6d8b8898da0b57b4e7be24d2ff2e3bf460539199b0fd5179d580c4cbd88f4",
+  "source_dataset_sha256": "a81873ccce1b6adcdb4cf354a473968ed0abca2f4480f4685f9a371c3fd1fcf6",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
@@ -9,7 +9,7 @@
     "pdfs": 210,
     "coverage_rows": 2088,
     "entry_statuses": {
-      "literal-match": 833,
+      "literal-match": 835,
       "not-found": 176,
       "external-only": 1450,
       "missing-source": 772,
@@ -14093,7 +14093,7 @@
       ],
       "counts": {
         "missing-source": 20,
-        "literal-match": 9
+        "literal-match": 11
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -14299,6 +14299,24 @@
         {
           "kind": "citation",
           "index": 2,
+          "item": "所核四個認可版本：投保時不察覺亦理應不察覺嘅已有病症，首個保單年度首30日不保，第31日起合資格費用按保障限額賠償。",
+          "source": "/docs/brochures/f00067-01-000-02-hk.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "所核四個認可版本：已向富衛披露嘅投保前已有病症，合資格費用按條款賠償，受承保表個別不保項目所限。",
+          "source": "/docs/brochures/f00067-01-000-02-hk.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
           "item": "標準零自付費版列明美容或整容服務一般不保；意外後90日內必要醫療等指定情況例外。",
           "source": "/docs/brochures/f00067-01-000-02-hk.pdf#page=28",
           "page": 28,
@@ -14307,7 +14325,7 @@
         },
         {
           "kind": "citation",
-          "index": 3,
+          "index": 5,
           "item": "標準優越版：指定保障每保單年度 HK$35,000,000（HK$40,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$7,000,000，受條款限制。",
           "source": "/docs/brochures/f00067-09-000-02-hk.pdf#page=74",
           "page": 74,
@@ -14316,7 +14334,7 @@
         },
         {
           "kind": "citation",
-          "index": 4,
+          "index": 6,
           "item": "標準優越版：不設終身保障限額（HK$40,000 自付費認可版）。",
           "source": "/docs/brochures/f00067-09-000-02-hk.pdf#page=22",
           "page": 22,
@@ -14325,7 +14343,7 @@
         },
         {
           "kind": "citation",
-          "index": 5,
+          "index": 7,
           "item": "特等：指定保障每保單年度 HK$16,000,000（HK$120,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$6,000,000，受條款限制。",
           "source": "/docs/brochures/f00067-17-000-02-hk.pdf#page=74",
           "page": 74,
@@ -14334,7 +14352,7 @@
         },
         {
           "kind": "citation",
-          "index": 6,
+          "index": 8,
           "item": "特等：不設終身保障限額（HK$120,000 自付費認可版）。",
           "source": "/docs/brochures/f00067-17-000-02-hk.pdf#page=22",
           "page": 22,
@@ -14343,7 +14361,7 @@
         },
         {
           "kind": "citation",
-          "index": 7,
+          "index": 9,
           "item": "優等：指定保障每保單年度 HK$20,000,000（HK$80,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$6,000,000，受條款限制。",
           "source": "/docs/brochures/f00067-22-000-02-hk.pdf#page=74",
           "page": 74,
@@ -14352,7 +14370,7 @@
         },
         {
           "kind": "citation",
-          "index": 8,
+          "index": 10,
           "item": "優等：不設終身保障限額（HK$80,000 自付費認可版）。",
           "source": "/docs/brochures/f00067-22-000-02-hk.pdf#page=22",
           "page": 22,

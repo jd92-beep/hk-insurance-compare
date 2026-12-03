@@ -2,16 +2,16 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-03；資料 SHA-256：`4da6d8b8898da0b57b4e7be24d2ff2e3bf460539199b0fd5179d580c4cbd88f4`。
+審核日期：2026-12-03；資料 SHA-256：`a81873ccce1b6adcdb4cf354a473968ed0abca2f4480f4685f9a371c3fd1fcf6`。
 
-162 款產品、11 類、210 份 PDF；逐項檢查 3268 個保障／citation 引用。
+162 款產品、11 類、210 份 PDF；逐項檢查 3270 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
 | external-only | 1450 |
-| literal-match | 833 |
+| literal-match | 835 |
 | missing-source | 772 |
 | no-quote | 9 |
 | no-text | 28 |
@@ -74,7 +74,7 @@
 | high-end-bowtie-pink | high-end-medical | 6 | 20 | 0 | 未核實 |
 | high-end-bupa-elite | high-end-medical | 0 | 0 | 0 | 未核實 |
 | high-end-cigna-global | high-end-medical | 4 | 19 | 0 | 未核實 |
-| high-end-fwd-premier | high-end-medical | 9 | 20 | 0 | 未核實 |
+| high-end-fwd-premier | high-end-medical | 11 | 20 | 0 | 未核實 |
 | high-end-manulife-supreme | high-end-medical | 0 | 20 | 0 | 未核實 |
 | high-end-prudential-apex | high-end-medical | 0 | 1 | 0 | 未核實 |
 | topup-aia-extra-medic | top-up-medical | 0 | 1 | 0 | 未核實 |

@@ -1,8 +1,8 @@
 # 香港保單同 PDF 高亮覆核
 
-Build 20261204.01 接續 fff496c（Build 20261203.13）。以同一批 39 個產品 ID 對數，重查保險公司、銀行及保監局資料。產品身份、保障證據、適用渠道及版本、即時報價分開記錄。
+Build 20261204.02 接續 fff496c（Build 20261203.13）。以同一批 39 個產品 ID 對數，重查保險公司、銀行及保監局資料。產品身份、保障證據、適用渠道及版本、即時報價分開記錄。
 
-今輪有 9 個產品記錄修訂，3 款合共新增 19 條高亮、4 份新站內 PDF。39 款中 6 款已有部分已核對高亮，5 款屬封存，仍有 28 款未封存記錄無已核對高亮。有高亮嘅產品按證據逐條核實，完整主約、現行附表、保費及個別批註仍按表列待查。
+今輪有 12 個產品記錄修訂，3 款合共新增 19 條高亮、4 份新站內 PDF。39 款中 6 款已有部分已核對高亮，5 款屬封存，仍有 28 款未封存記錄無已核對高亮。有高亮嘅產品按證據逐條核實，完整主約、現行附表、保費及個別批註仍按表列待查。
 
 [逐款 CSV](2026-12-04-policy-highlights-round-14.csv) · [上輪下載及來源線索](2026-12-03-policy-highlights-round-13.csv) · [更新手冊](../maintenance/check-insurance-updates.md)
 
@@ -18,7 +18,7 @@ Build 20261204.01 接續 fff496c（Build 20261203.13）。以同一批 39 個產
 | `topup-axa-smart-excess` | 版本／身份未核，已糾正網站（沿用上輪紀錄） | 0／0／0 | 安盛香港「守慧」同「智尊守慧」確認係個人自願醫保。團體醫療同「醫保值」並未證實係 Smart Excess；網站已去除無證據嘅85%差額級別及不明投保入口。 [來源](https://www.axa.com.hk/zh/axa-wiseguard-pro-medical-insurance-plan) |
 | `topup-bupa-carepro` | 有精準高亮（沿用上輪紀錄） | 0／0／0 | 保柏官網確認「易增值」係 VTop；已修正 CarePro 入口，按六級保障表、合資格條件及已有病症安排修訂。已核及加高亮 2025 版正文、保障冊子與已公布 2027-01-01 保障表，分開標示版本；按實際合約、成員及續保版本核對。 [來源](https://www.bupa.com.hk/tc/medical-insurance/vtop/) |
 | `topup-cigna-plus` | 版本／身份未核，已糾正網站（沿用上輪紀錄） | 0／0／0 | 信諾官方港版「升級醫療保」PDF 可下載，F00012 亦有獨立認可合約；兩份均未能對應原有 SMM Plus 名稱，移除通往泛用自願醫保頁嘅直接投保連結。 [來源](https://www.cigna.com.hk/en/medical-insurance/plus) |
-| `topup-fwd-supplementary` | 版本／身份未核，已糾正網站（沿用上輪紀錄） | 0／0／0 | 原入口屬「更衛您」vCare。已查「倍衛您」F00069、僱員保障冊子及 EBeyond，均未證實與所稱「補足您」同款，移除錯配。 [來源](https://www.fwd.com.hk/online-insurance/vhis-vbooster/en/) |
+| `topup-fwd-supplementary` | 舊網址失效，已移除 | 0／0／0 | 原入口屬「更衛您」vCare。已查「倍衛您」F00069、僱員保障冊子及 EBeyond，均未證實與所稱「補足您」同款，移除錯配。 另確認原補充醫療來源轉至富衛 /zh/404/，已撤下。 [富衛香港目錄](https://www.fwd.com.hk/online-insurance/vhis-vbooster/en/) |
 | `life-boc-life` | 有精準高亮（沿用上輪紀錄） | 0／0／0 | 取得中銀人壽香港理財顧問渠道 2026年9月版英文／繁中冊子，已核身故賠償、入場年齡、最低投保額同續保／轉換條件。銀行分銷版本及簽發主約（例如自殺及復效）仍待核。 [來源](https://www.boclife.com.hk/tc/product/term-plan-term-life-insurance-plan.html) |
 | `accident-dah-sing` | 銀行冊子及直銷投保書已核，主約待核 | 2／3／2 | 銀行冊子暫時傷殘只列自訂，計劃 A、B 均列不適用。補 75%／104週、無索償增額、總賠償上限等。冊子費率只作參考，現行保費須報價。銀行所連主約回覆 403。 [來源](https://www.dahsing.com/html/tc/insurance/general_insurance/personal_protector_insurance_plan.html) |
 | `motor-dah-sing` | 有精準高亮（沿用上輪紀錄） | 0／0／0 | 確認大新銀行官網現仍直接連到香港分銷版 policy_wordings.pdf；既有鏡像 SHA 與同日下載記錄相符。核第三者、車損、NCD、拖車、取消及指定不保；直銷 MO.pdf 回覆 403，另核。 [來源](https://www.dahsing.com/html/en/insurance/general_insurance/private_motor_car_insurance.html) |
@@ -38,7 +38,7 @@ Build 20261204.01 接續 fff496c（Build 20261203.13）。以同一批 39 個產
 | `motor-china-taiping` | 未取得相符主約（沿用上輪紀錄） | 0／0／0 | 官方汽車頁 110763 有同險種線索，但 412／400 提示同投保入口未交付公開香港主約；缺承保表及計劃版本。 [來源](https://www.hk.cntaiping.com/product/110763.html) |
 | `travel-manulife` | 封存或錯誤分類已核對（沿用上輪紀錄） | 0／0／0 | 已下載當期 Allied World「宏旅保」官方冊子；舊資料只稱「宏利旅遊保障」，未證實同承保人及版本，保留封存。 [來源](https://www.manulife.com.hk/zh-hk/individual/products/others/general-insurance/travel-insurance-and-others.html) |
 | `pet-bowtie` | 封存，承保身份再核 | 0／0／0 | 保監局個別登記只列長期業務 A、D 類。仍未取得可證實香港保泰人壽承保所指產品嘅合約。 [來源](https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf) |
-| `pet-zurich` | 未取得相符主約（沿用上輪紀錄） | 0／0／0 | 蘇黎世香港仍未有同名寵物保單，網上可讀同類結果屬旅保或其他承保公司。 [來源](https://www.zurich.com.hk/zh-hk) |
+| `pet-zurich` | 舊網址失效，已移除 | 0／0／0 | 蘇黎世香港仍未有同名寵物保單，網上可讀同類結果屬旅保或其他承保公司。 本輪確認原網站掛載網址 404，已撤下失效入口。 [蘇黎世香港目錄](https://www.zurich.com.hk/zh-hk) |
 | `pet-avo` | 未取得相符主約（沿用上輪紀錄） | 0／0／0 | Avo 官網可查家居及家傭合約；寵物舊址失效，未能證實同款獨立寵物保障。 [來源](https://www.heyavo.com/) |
 | `motor-directasia` | 香港舊品牌已封存 | 0／0／0 | Hiscox 於2016年完成出售香港業務，立橋公告顯示2017年改名。預設比較及保費排名排除封存記錄，歷史產品頁同手動對照仍可查。已修正比較欄及選單嘅報價提示。舊合約未取。 [Hiscox 交易公告](https://www.hiscoxgroup.com/news/press-releases/2016/31-08-16) · [立橋集團沿革](https://www.welllinkgroup.com/en/%E9%9B%86%E5%9C%98%E7%99%BC%E5%B1%95%E9%87%8C%E7%A8%8B%E7%A2%91) |
 | `motor-bowtie` | 封存，承保身份再核 | 0／0／0 | 保監局個別登記只列長期業務 A、D 類。仍未取得可證實香港保泰人壽承保所指私家車產品嘅合約。 [來源](https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf) |
@@ -48,7 +48,7 @@ Build 20261204.01 接續 fff496c（Build 20261203.13）。以同一批 39 個產
 | `domestic-helper-cntaiping` | 歷史分銷冊子有差異，現行主約待核 | 0／0／0 | 工銀亞洲歷史全職家傭冊子第1頁有多項不同限額。牙科每12個月 HK$2,000、診療 HK$4,000、外科及醫院 HK$30,000。太平香港上輪官網摘要分別列 HK$1,500、HK$2,000、HK$20,000。現行附表、主約、保費待核。 [太平香港摘要](https://www.hk.cntaiping.com/product/110856.html) · [工銀亞洲舊冊子](https://www.icbcasia.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPHelper.pdf#page=1) |
 | `life-generali` | 原產品身份待核 | 0／0／0 | 忠意確認 LionMaster 中文正式名為「智勝保險計劃」。未證實等於記錄所指「精選定期壽險」，保留未核實。 [來源](https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan) |
 | `accident-generali` | 未取得相符主約（沿用上輪紀錄） | 0／0／0 | 忠意香港現有「人身意外保障計劃」及「忠意乘」分開列出，未能證實同舊「智選個人意外保」一樣；已定位合約候選但未能下載。 [來源](https://www.generali.com.hk/EN_US/accident-and-hospital-care/personal-accident-insurance-plan) |
-| `high-end-zurich-medelite` | 未取得相符主約（沿用上輪紀錄） | 0／0／0 | 蘇黎世香港可確認 HealthMultiple、診所寶及認可醫保系列，舊 MedElite 入口失效，未見「智選卓逸」同款合約。 [來源](https://www.zurich.com.hk/en/products/accident-and-health/healthmultiple-medical-insurance-plan) |
+| `high-end-zurich-medelite` | 舊網址失效，已移除 | 0／0／0 | 蘇黎世香港可確認 HealthMultiple、診所寶及認可醫保系列，舊 MedElite 入口失效，未見「智選卓逸」同款合約。 本輪確認原網站掛載網址 404，已撤下失效入口。 [蘇黎世香港目錄](https://www.zurich.com.hk/en/products/accident-and-health) |
 
 ## 網站驗收
 

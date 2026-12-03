@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "3cf66bea7857f9930724ed278131c737c7e6332be3bc9b8062e8fbd221513a86",
+  "source_dataset_sha256": "6d54092cac6a3778759a24ad38c594bb625e18929c99fa99ca3dad5afb26ef48",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
@@ -15597,9 +15597,7 @@
       "name": "FWD富衛「補足您」超額補充醫療（FWD Top-up）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.fwd.com.hk/zh/top-up/"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 18
       },
@@ -33606,7 +33604,6 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.zurich.com.hk/zh-hk/individuals/pet-insurance",
         "https://buy.zurich.com.hk"
       ],
       "counts": {
@@ -36024,9 +36021,7 @@
       "name": "蘇黎世「智選卓逸」醫療保障",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.zurich.com.hk/zh-hk/individuals/health-insurance/medelite"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },

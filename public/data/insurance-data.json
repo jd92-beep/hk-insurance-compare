@@ -1438,11 +1438,11 @@
         },
         {
           "item": "醫療費用（實報實銷；回港90日覆診）",
-          "limit": "詳見保障表；覆診包括註冊中醫/跌打/針灸每日每次 HK$150、最高 HK$3,000",
-          "source_url": "/docs/brochures/hktravelwell-brouchuresingle.pdf#page=7",
-          "document_name": "Chubb TravelWell Protection Plan 安達旅遊保險產品冊子 PDF（chubb.com 官方專頁，2025-2026 現行版）",
-          "page": 7,
-          "quote": "保費表（港幣）… 投保年齡:受保期間首日為0 - 79 歲。• 受保期間首日為65-79 歲之受保人保費為「個人計劃」之1.3 倍。• 「家庭計劃」之保費為「個人計劃」之2.5 倍。… • 保障期：每次旅程最長為180 日。 所有顯示的保費均包含保費徵費。"
+          "limit": "單次 Premier、Smart、Cruise Worldwide 同 Cruise Asia 先有符合條件嘅回港覆診保障，以返港後90日或耗盡保額較早者為準；廣東及澳門計劃無此保障。中醫分項限額按保障表。",
+          "source_url": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf#page=12",
+          "document_name": "安達香港 TravelWell 單次旅遊保險（HKTPS）",
+          "page": 12,
+          "quote": "Follow-up Medical Expenses (applicable to Premier Plan, Smart Plan, Cruise Worldwide Plan and Cruise Asia Plan Only):  If an   Insured Person   incurs   Medical Expenses   outside   Hong Kong   during a   Journey   arising from  Bodily Injury   or   Sickness   and, after returning to   Hong Kong , that   Insured Person   still requires treatment in   Hong Kong   for the same   Bodily Injury   or   Sickness   as given or prescribed by a   Physician  and/or   Chinese Medicine Practitioner ,   The Company   will continue to reimburse the   Insured Person  for:  (1)   reasonable medical expenses incurred for the purpose of Chinese medical treatment and charged by a  Chinese Medicine Practitioner ;  (2)   Any   Medical Expenses   other than as set out at Section B (b)(1) above;  incurred in   Hong Kong , up to ninety (90) days after the   Insured Person ’s return to   Hong Kong , or until the respective   Sum Insured   stated in Section B(b) of the   Schedule of Benefits   has been exhausted, whichever comes first."
         },
         {
           "item": "Chubb Assistance 24小時環球支援",
@@ -1526,11 +1526,11 @@
         },
         {
           "item": "海外醫療費用",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "TravelWell 單次 Premier、Smart、廣東及澳門計劃嘅海外醫療上限分別係 HK$1,200,000、HK$600,000 及 HK$300,000；郵輪及全年另有保障表。",
+          "source_url": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf#page=3",
+          "document_name": "安達香港 TravelWell 單次旅遊保險（HKTPS）",
+          "page": 3,
+          "quote": "(a) Medical Expenses Sum Insured 1,200,000 600,000 300,000"
         },
         {
           "item": "緊急醫療運送 / 遺體運返",
@@ -1557,11 +1557,15 @@
         "只保障由香港出發之旅程；消閒或公幹（行政職務）用途",
         "因不可控原因自動延長保障最多10日",
         "涵蓋休閒活動：熱氣球、跳傘、滑雪、水上活動",
-        "特別活動阻礙保障（主題公園、演唱會、體育賽事、歌劇等）"
+        "特別活動阻礙保障（主題公園、演唱會、體育賽事、歌劇等）",
+        "全年 TravelWell 三個表列計劃嘅海外醫療上限依次為 HK$1,500,000／HK$1,200,000／HK$600,000，受分項及其他保單條件規限。",
+        "全年 TravelWell 每次旅程一般由離港起計最多90日（包括出發當日），亦可喺回港入境後三小時或保險期完結時較早結束。"
       ],
       "exclusions": [
         "保單文件所列之一般不保事項（戰爭、已存在病況、職業運動等，詳見保單條款）",
-        "同一旅程多份安達旅遊保單只按賠償最高之一份赔付"
+        "同一旅程多份安達旅遊保單只按賠償最高之一份赔付",
+        "香港 TravelWell 單次保單一般不保已有病況、先天或遺傳狀況，按保單所定義及適用例外。",
+        "香港 TravelWell 全年保單一般不保已有病況、先天或遺傳狀況，全年的定義及限制按此版本。"
       ],
       "source_urls": [
         "https://www.chubb.com/hk-zh/personal/leisure-travel-insurance.html"
@@ -1673,6 +1677,38 @@
           "page": 6,
           "quote": "如受保人在同一次旅程中購買多於一份由安達保險香港有限公司承保之「安達旅遊保險」，則安達保險香港有限公司只會根據最高保額的一份作出賠償。",
           "url": "https://www.chubb.com/hk-zh/personal/leisure-travel-insurance.html"
+        },
+        {
+          "claim_summary": "香港 TravelWell 單次保單一般不保已有病況、先天或遺傳狀況，按保單所定義及適用例外。",
+          "claim_field": "exclusions[2]",
+          "document": "安達香港 TravelWell 單次旅遊保險（HKTPS）",
+          "url": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf#page=25",
+          "page": 25,
+          "quote": "Any Pre-existing Medical Condition, congenital or heredity condition."
+        },
+        {
+          "claim_summary": "全年 TravelWell 三個表列計劃嘅海外醫療上限依次為 HK$1,500,000／HK$1,200,000／HK$600,000，受分項及其他保單條件規限。",
+          "claim_field": "key_terms[5]",
+          "document": "安達香港 TravelWell 全年旅遊保險（HKTPA）",
+          "url": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf#page=3",
+          "page": 3,
+          "quote": "(a) Medical Expenses Sum Insured 1,500,000 1,200,000 600,000"
+        },
+        {
+          "claim_summary": "全年 TravelWell 每次旅程一般由離港起計最多90日（包括出發當日），亦可喺回港入境後三小時或保險期完結時較早結束。",
+          "claim_field": "key_terms[6]",
+          "document": "安達香港 TravelWell 全年旅遊保險（HKTPA）",
+          "url": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf#page=6",
+          "page": 6,
+          "quote": "ninety (90) days after an  Insured Person ’s departure from   Hong Kong   to embark on a   Journey   (inclusive of the date of departure), or (ii) three (3) hours after an   Insured Person   has passed through   Hong Kong  immigration control point on their return to   Hong Kong ; or (iii) the end of the   Period of Insurance ."
+        },
+        {
+          "claim_summary": "香港 TravelWell 全年保單一般不保已有病況、先天或遺傳狀況，全年的定義及限制按此版本。",
+          "claim_field": "exclusions[3]",
+          "document": "安達香港 TravelWell 全年旅遊保險（HKTPA）",
+          "url": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf#page=21",
+          "page": 21,
+          "quote": "Any Pre-existing Medical Condition, congenital or heredity condition."
         }
       ],
       "trip_type": "both",
@@ -2200,12 +2236,15 @@
       "key_terms": [
         "單次旅遊計劃投保年齡0至79歲；全年計劃0至72歲。",
         "受保人須居住香港並持有效香港身份證。",
-        "單次旅程保障期最長182天；全年計劃每次旅程最長120天。",
+        "忠意旅程安心單次旅程最長182天、全年計劃每次旅程最長120天；提早完成旅程或保單較早到期時按保單定義。",
         "只適用渡假或文職商務旅遊，不適用導遊、領隊或海外全日制留學生。",
-        "17歲或以下人士醫療及意外保障有減額或不適用的限制。"
+        "17歲或以下人士醫療及意外保障有減額或不適用的限制。",
+        "已有病症：取消旅程以投保申請或行程確認較遲者之前作判斷，其他章節以旅程首日前作判斷，連已知或應知病徵及確診／治療條件見原文。"
       ],
       "exclusions": [
-        "不保事項須參閱官方保單條款及受保計劃；全球目的地不包括被制裁國家。"
+        "不保事項須參閱官方保單條款及受保計劃；全球目的地不包括被制裁國家。",
+        "忠意旅程安心一般不保「已有病症」，按保障項目適用唔同判斷日期，見「主要條款」定義。",
+        "保單列明一般不保懷孕、流產、分娩或其相關併發症；完整適用範圍以保單為準。"
       ],
       "source_urls": [
         "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector",
@@ -2313,7 +2352,40 @@
           "quote": "自選附加保障 （只限附加於「單次旅遊計劃」）"
         }
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "忠意旅程安心單次旅程最長182天、全年計劃每次旅程最長120天；提早完成旅程或保單較早到期時按保單定義。",
+          "claim_field": "key_terms[2]",
+          "document": "忠意香港忠意旅程安心保單（BTJ/202505）",
+          "url": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=16",
+          "page": 16,
+          "quote": "一百八十二 (182) 天到期為止（單程旅行計劃）， 或一百二十 (120) 天到期為止（適用於全年旅行計劃），或本 保單的到期日為止（以最先者為準）。"
+        },
+        {
+          "claim_summary": "忠意旅程安心一般不保「已有病症」，按保障項目適用唔同判斷日期，見「主要條款」定義。",
+          "claim_field": "exclusions[1]",
+          "document": "忠意香港忠意旅程安心保單（BTJ/202505）",
+          "url": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=11",
+          "page": 11,
+          "quote": "Medical-related conditions: 1) Pre-existing Conditions;"
+        },
+        {
+          "claim_summary": "已有病症：取消旅程以投保申請或行程確認較遲者之前作判斷，其他章節以旅程首日前作判斷，連已知或應知病徵及確診／治療條件見原文。",
+          "claim_field": "key_terms[5]",
+          "document": "忠意香港忠意旅程安心保單（BTJ/202505）",
+          "url": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=2",
+          "page": 2,
+          "quote": "“Pre-existing Condition”   means a condition that the Insured Person has been diagnosed with or treated for by a Registered Medical Practitioner or sign and symptoms of which the Insured Person was aware or should reasonably have been aware:  -   For Trip Cancellation Section: prior to the application of the Policy or confirmation of travel itinerary whichever is the latest.  -   For all Other Sections: prior to the first day of the Trip."
+        },
+        {
+          "claim_summary": "保單列明一般不保懷孕、流產、分娩或其相關併發症；完整適用範圍以保單為準。",
+          "claim_field": "exclusions[2]",
+          "document": "忠意香港忠意旅程安心保單（BTJ/202505）",
+          "url": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=11",
+          "page": 11,
+          "quote": "pregnancy, miscarriage, childbirth or complications arising from"
+        }
+      ],
       "trip_type": "both",
       "destination_scope": [
         "asia",
@@ -19792,11 +19864,13 @@
         "每種特別疾病及每受保人，同一事件上限HK$600,000／RMB495,000／US$75,000；非嚴重及兒童疾病另設限額，及須扣減其他保單相應賠償。",
         "兒童疾病每疾病每受保人上限：HK$400,000／RMB330,000／US$50,000",
         "增值服務：第二醫療意見、24小時全球緊急救援",
-        "良性病變狀況所衍生的22種嚴重手術：投保額20%，受疾病定義及賠償限制約束。"
+        "良性病變狀況所衍生的22種嚴重手術：投保額20%，受疾病定義及賠償限制約束。",
+        "危疾188小冊子列明，投保及續保應付保費按投保額、年齡、吸煙等適用因素釐定，並非保證不變。"
       ],
       "exclusions": [
         "詳細不保事項載於正式保單文件（官方小冊子提示以保單文件及條款為準）",
-        "非嚴重疾病ICU賠償：如入住中國內地或澳門醫院，須為中銀人壽指定醫院名單內；如入住香港及澳門以外地區ICU，賠償減半"
+        "非嚴重疾病ICU賠償：如入住中國內地或澳門醫院，須為中銀人壽指定醫院名單內；如入住香港及澳門以外地區ICU，賠償減半",
+        "危疾188小冊子列明，按簽發、加簽批單或復效較遲者起計首60日內首次出現相關病徵或首次確診嘅指定疾病不保；意外引致有例外。"
       ],
       "source_urls": [
         "https://www.bochk.com/dam/insurance/life/CI188/CI188Tc.pdf",
@@ -19903,6 +19977,22 @@
           "page": 3,
           "quote": "本計劃提供22種因良性病變狀況而衍生的嚴重手術之保障",
           "url": "https://www.bochk.com/dam/insurance/life/CI188/CI188Tc.pdf"
+        },
+        {
+          "claim_summary": "危疾188小冊子列明，按簽發、加簽批單或復效較遲者起計首60日內首次出現相關病徵或首次確診嘅指定疾病不保；意外引致有例外。",
+          "claim_field": "exclusions[2]",
+          "document": "中銀人壽香港危疾188終身保險計劃小冊子",
+          "url": "/docs/brochures/boc-life-hk-ci188-brochure-tc.pdf#page=13",
+          "page": 13,
+          "quote": "起計首 60 日等候期內患上的首次出現  或顯現有關病徵或狀況或任何首次診斷的任何嚴重疾病、特別疾病、非嚴重疾病或兒童疾病，將不獲任何保障。本條款不適用於  由意外事件導致的嚴重疾病、特別疾病、非嚴重疾病或兒童疾病。"
+        },
+        {
+          "claim_summary": "危疾188小冊子列明，投保及續保應付保費按投保額、年齡、吸煙等適用因素釐定，並非保證不變。",
+          "claim_field": "key_terms[10]",
+          "document": "中銀人壽香港危疾188終身保險計劃小冊子",
+          "url": "/docs/brochures/boc-life-hk-ci188-brochure-tc.pdf#page=13",
+          "page": 13,
+          "quote": "本計劃在投保及續保時的應付保費是根據以下之因素 （如適用） 而釐定，包括但不限於：投保額、性別、投保年齡、吸煙習慣、保費  繳費年期、核保等級、風險類別及居住地而釐定，並非保證不變。"
         }
       ],
       "review_notes": [
@@ -22594,42 +22684,42 @@
         {
           "item": "意外身故及永久傷殘",
           "limit": "計劃1 HK$500,000 / 計劃2 HK$1,000,000 / 計劃3 HK$1,500,000 / 計劃4 HK$2,000,000",
-          "source_url": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=1",
-          "document_name": "藍十字「個人意外保險」產品單張（Personal_Accident_Leaflet_Chi.pdf）",
+          "source_url": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "document_name": "藍十字香港 360° 系列個人意外保險小冊子",
           "page": 1,
-          "quote": "1. 意外身故及永久傷殘 500,000 1,000,000 1,500,000 2,000,000"
+          "quote": "Accidental Death & Permanent Disablement 500,000 1,000,000 1,500,000 2,000,000"
         },
         {
           "item": "雙倍賠償（以付費乘客身份乘搭持牌公共交通工具意外身故之額外保障）",
           "limit": "HK$500,000 / 1,000,000 / 1,500,000 / 2,000,000（即合計最高 HK$4,000,000）",
-          "source_url": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=2",
-          "document_name": "藍十字「個人意外保險」產品單張（Personal_Accident_Leaflet_Chi.pdf）",
-          "page": 2,
-          "quote": "年繳保費（HK$） 保費類別 計劃1 計劃2 計劃3 計劃4 個人 576 1,056 1,536 2,016"
+          "source_url": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "document_name": "藍十字香港 360° 系列個人意外保險小冊子",
+          "page": 1,
+          "quote": "Double Indemnity (additional benefit on Accidental Death only) 500,000 1,000,000 1,500,000 2,000,000"
         },
         {
           "item": "每天住院入息保障（每年最長180天）",
           "limit": "每天 HK$300 / 500 / 700 / 900",
-          "source_url": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=1",
-          "document_name": "藍十字「個人意外保險」產品單張（Personal_Accident_Leaflet_Chi.pdf）",
+          "source_url": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "document_name": "藍十字香港 360° 系列個人意外保險小冊子",
           "page": 1,
-          "quote": "每天住院入息保障每天高達 HK$900 萬一不幸因意外受傷而入院，於住院期間每天可獲高達HK$900的現金津貼，以彌補因暫時失去工作能力而蒙受收入上的損失。"
+          "quote": "Daily Hospital Income Benefit (up to max. of 180 days per year) 300 per day 500 per day 700 per day 900 per day"
         },
         {
           "item": "意外醫療費用",
           "limit": "HK$6,000 / 12,000 / 15,000 / 18,000",
-          "source_url": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=2",
-          "document_name": "藍十字「個人意外保險」產品單張（Personal_Accident_Leaflet_Chi.pdf）",
-          "page": 2,
-          "quote": "4. 意外醫療費用 6,000 12,000 15,000 18,000"
+          "source_url": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "document_name": "藍十字香港 360° 系列個人意外保險小冊子",
+          "page": 1,
+          "quote": "Accidental Medical Expenses 6,000 per year 12,000 per year 15,000 per year 18,000 per year"
         },
         {
           "item": "中醫跌打師/針灸師治療費用（每天每次診症最高 HK$100）",
           "limit": "每年 HK$300 / 500 / 700 / 900",
-          "source_url": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=2",
-          "document_name": "藍十字「個人意外保險」產品單張（Personal_Accident_Leaflet_Chi.pdf）",
-          "page": 2,
-          "quote": "5. 中醫跌打師/針灸師治療費用（每天每次診症最高$100） 每年 300 每年 500 每年 700 每年 900"
+          "source_url": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "document_name": "藍十字香港 360° 系列個人意外保險小冊子",
+          "page": 1,
+          "quote": "Chinese Bonesetter / Acupuncturist Treatment Expenses 300 per year 500 per year 700 per year 900 per year"
         },
         {
           "item": "雙倍 / 三倍賠償",
@@ -22728,7 +22818,8 @@
         "子女：2–18歲或19–23歲未婚全日制學生，必須與父母一同投保且只可投保計劃1",
         "投保人必須年滿18歲並同時為受保人",
         "全球意外保障",
-        "即時網上投保"
+        "即時網上投保",
+        "藍十字個人意外保險小冊子列明跌打或針灸每次診症每日最多 HK$100，另有該計劃每年限額。"
       ],
       "exclusions": [
         "官網單張未逐項列出；詳盡條款及所有不保事項以保單為準（官網提供「條款及細則」文件下載）",
@@ -22832,6 +22923,14 @@
           "page": null,
           "quote": "1. 任何受保人曾否有身體缺陷，視力或聽覺受損，或任何精神疾病？ 是 否 2. 任何受保人曾否在過去3年內索取同類型保險賠償？ 是 否 3. 任何受保人於申請意外或旅遊保險時曾否被拒投保、拒絕續保，或續保時被附加特別條款？ 是 否",
           "url": "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/Application"
+        },
+        {
+          "claim_summary": "藍十字個人意外保險小冊子列明跌打或針灸每次診症每日最多 HK$100，另有該計劃每年限額。",
+          "claim_field": "key_terms[5]",
+          "document": "藍十字香港 360° 系列個人意外保險小冊子",
+          "url": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=2",
+          "page": 2,
+          "quote": "Limit per visit per day HK$100"
         }
       ],
       "original_price": 576,
@@ -24659,11 +24758,11 @@
         },
         {
           "item": "自身汽車損毀",
-          "limit": "全保：按投保額賠償",
-          "source_url": "/docs/brochures/aig-20240813_auto_direct_comprehensive_brochure_v3.pdf#page=3",
-          "document_name": "AIG 汽車全保產品小冊子（20240813_auto_direct_comprehensive_brochure_v3.pdf）",
+          "limit": "全保小冊子列明自身車輛損毀受投保額上限約束；實際賠償、自負額及其他限制按對應保單同承保表。",
+          "source_url": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf#page=3",
+          "document_name": "AIG 香港 Auto Select 汽車全保小冊子",
           "page": 3,
-          "quote": "Windscreen Protection 擋風玻璃保障 … $2,000 $4,000"
+          "quote": "Own Damage  自身汽車損毁  N/ A  不適用  N/ A  不適用  N/ A  不適用  N/ A  不適用  N/ A  不適用  N/ A  不適用  N/ A  不適用  Yes  適用  $500 Per Day  每日 $500 Yes  適用  Up to SI  投保額"
         },
         {
           "item": "醫療費用",
@@ -24708,10 +24807,10 @@
         {
           "item": "無索償折扣（NCD）保障",
           "limit": "全保：HK$50,000 或投保額之 15%，以較少者為準",
-          "source_url": "/docs/brochures/aig-20240813_auto_direct_comprehensive_brochure_v3.pdf#page=2",
-          "document_name": "AIG 香港官方「汽車綜合全保」產品頁（aig.com.hk/zh/personal/auto）",
-          "page": 2,
-          "quote": "無索償折扣保障-高達港幣$50,000或投保額之15%，以較少者為準"
+          "source_url": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf#page=3",
+          "document_name": "AIG 香港 Auto Select 汽車全保小冊子",
+          "page": 3,
+          "quote": "$50,000 or 15% of sum insured, whichever is the less"
         },
         {
           "item": "遺失車匙保障",
@@ -24769,7 +24868,8 @@
         "24 小時網上索償平台，可隨時提交索償申請",
         "24 小時緊急諮詢熱線：2603 9467",
         "由 AIG（美亞保險）承保；保障內容根據不同計劃有所不同，以保單條款及細則為準",
-        "官方網站另載投保報價資料須知（所需文件及核保資料）"
+        "官方網站另載投保報價資料須知（所需文件及核保資料）",
+        "AIG Auto Select 小冊子所列保障摘要須配合正式保單條款、條件及不保事項。"
       ],
       "exclusions": [
         "詳細不保事項詳列於保單之內（官方頁聲明：如有任何差異，均以保單內之條款細則為準）"
@@ -24849,6 +24949,14 @@
           "page": null,
           "quote": "#以上資料只供參考之用。保障內容將根據不同計劃有所不同，有關保障計劃的保障範圍及不承保事項將詳列於保單之內，如有任何差異，均以保單內之條款細則為準。",
           "url": "https://www.aig.com.hk/zh/personal/auto"
+        },
+        {
+          "claim_summary": "AIG Auto Select 小冊子所列保障摘要須配合正式保單條款、條件及不保事項。",
+          "claim_field": "key_terms[4]",
+          "document": "AIG 香港 Auto Select 汽車全保小冊子",
+          "url": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf#page=3",
+          "page": 3,
+          "quote": "This brochure provides only a summary of the policy benefits."
         }
       ],
       "official_buy_url": "https://www.aig.com.hk/zh/personal/car-insurance-quote",
@@ -25896,10 +26004,10 @@
         {
           "item": "第三者責任 - 財物損失",
           "limit": "標準綜合保單 HK$2,000,000；尊貴保單 HK$5,000,000",
-          "source_url": "/docs/brochures/libertyinsurance-brochure_privilege_motor.pdf#page=7",
-          "document_name": "利寶尊貴汽車保險產品冊子（Brochure_Privilege_Motor.pdf，NOV 2024，中英對照）",
-          "page": 7,
-          "quote": "第三者責任 • 身體受傷 • 物品損失 X 一億港元 二百萬港元 … 一億港元 五百萬港元"
+          "source_url": "/docs/brochures/liberty-hk-privilege-motor-brochure.pdf#page=3",
+          "document_name": "利寶香港尊貴汽車保險小冊子",
+          "page": 3,
+          "quote": "Third-Party Legal Liability •   Bodily Injury •   Property Damage  Coverage/Limit (HK$)  Summary of Benefits  Standard Comprehensive Policy's Benefits  HK$100M HK$2M Own Damage  Privilege Policy's Exclusive Benefits  HK$100M HK$5M"
         },
         {
           "item": "汽車自身受損",
@@ -25944,10 +26052,10 @@
         {
           "item": "個人物品損失（汽車於香港遭爆竊）",
           "limit": "尊貴保單獨有：保單期內 HK$20,000、每項財物 HK$5,000",
-          "source_url": "/docs/brochures/libertyinsurance-brochure_privilege_motor.pdf#page=7",
-          "document_name": "利寶尊貴汽車保險產品冊子（Brochure_Privilege_Motor.pdf，NOV 2024，中英對照）",
-          "page": 7,
-          "quote": "第三者責任 • 身體受傷 • 物品損失 X 一億港元 二百萬港元 … 一億港元 五百萬港元"
+          "source_url": "/docs/brochures/liberty-hk-privilege-motor-brochure.pdf#page=3",
+          "document_name": "利寶香港尊貴汽車保險小冊子",
+          "page": 3,
+          "quote": "Vehicle Break-in within Hong Kong •   HK$20,000 per Policy Period •   HK$5,000 per Item"
         },
         {
           "item": "24小時尊貴汽車禮賓服務",
@@ -27699,26 +27807,26 @@
         {
           "item": "僱主責任（僱員補償條例及普通法）",
           "limit": "每宗事故 HK$100,000,000（所有計劃）",
-          "source_url": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf#page=5",
-          "document_name": "「家傭寶」家庭傭工保障計劃產品單張（大新保險，WMD_GI_MaidSure）",
-          "page": 5,
-          "quote": "海外家庭傭工 1年 基本計劃 450 綜合計劃 680；2年 800 1,088；本地家務助理 1年 300、2年 500；陪月員 3個月 500"
+          "source_url": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf#page=3",
+          "document_name": "大新香港「樂融傭」家傭保障小冊子",
+          "page": 3,
+          "quote": "海外家庭傭工 （年齡須介乎18至65歲） 每宗事故 100,000,000 每宗事故 100,000,000"
         },
         {
           "item": "門診醫療",
           "limit": "標準：每年 HK$2,000（西醫每日每次 HK$100）；綜合：每年 HK$4,500（每日每次 HK$150）；跌打/物理治療每日每次 HK$100、每年 HK$500",
-          "source_url": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf#page=3",
-          "document_name": "「家傭寶」家庭傭工保障計劃產品單張（大新保險，WMD_GI_MaidSure）",
+          "source_url": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf#page=3",
+          "document_name": "大新香港「樂融傭」家傭保障小冊子",
           "page": 3,
-          "quote": "門診醫療 家傭因患病或意外受傷而須在港接受門診醫療的費用 每保單年最高保障額 每保單年 2,000 每保單年 4,500 註冊西醫治療 每日每次就診最高保障額 每日每次 100 每日每次 150 註冊跌打或物理治療 每日每次就診最高保障額 每日每次 100 每日每次 100 每保單年最高保障額 每保單年 500 每保單年 500"
+          "quote": "每保單年2,000   I   每保單年4,500 每日每次100   I   每日每次150 每日每次100  I   每日每次100 每保單年500   每保單年500"
         },
         {
           "item": "住院醫療",
           "limit": "每年 HK$30,000（住房膳食每日 HK$300；住院雜費每宗 HK$10,000；手術每項 HK$10,000；麻醉每項 HK$2,500；手術室每項 HK$1,250）",
-          "source_url": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf#page=3",
-          "document_name": "「家傭寶」家庭傭工保障計劃產品單張（大新保險，WMD_GI_MaidSure）",
+          "source_url": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf#page=3",
+          "document_name": "大新香港「樂融傭」家傭保障小冊子",
           "page": 3,
-          "quote": "住院醫療 家傭因患病或意外受傷而在港住院的醫療費用 每保單年最高保障額 每保單年 30,000 每保單年 30,000 每日住房及膳食 每日 300 每日 300 每次住院的住院雜費 每宗事故 10,000 每宗事故 10,000 手術(包括日症病人的手術或日間手術費用) 每項手術 10,000 每項手術 10,000"
+          "quote": "每保單年30,000   每保單年30,000 每日300   每日300 每宗事故10,000   每宗事故10,000 每項手術10,000   每項手術10,000 每項手術2,500   每項手術2,500  I 每項手術1,250   每項手術1,250"
         },
         {
           "item": "牙科醫療（口腔手術、膿腫、X光、拔牙或補牙）",

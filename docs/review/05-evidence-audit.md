@@ -2,22 +2,22 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-03；資料 SHA-256：`8e5dfcbb6d74c1c3096b789d5a3371082d5c1b4abb1ae35f6752627821403ca2`。
+審核日期：2026-12-03；資料 SHA-256：`cf7100c7c9e9d25c051a5e20e92dc18d82c4f54231a3bb65b2789ddb9b5a0b52`。
 
-162 款產品、11 類、168 份 PDF；逐項檢查 3193 個保障／citation 引用。
+162 款產品、11 類、176 份 PDF；逐項檢查 3205 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
 | external-only | 1468 |
-| literal-match | 728 |
-| missing-source | 778 |
+| literal-match | 750 |
+| missing-source | 777 |
 | no-quote | 9 |
 | no-text | 21 |
-| not-found | 189 |
+| not-found | 180 |
 
-同一 quote 被不同保障重用的引用：309。每一項仍需人工核對。
+同一 quote 被不同保障重用的引用：304。每一項仍需人工核對。
 
 ## 每款產品覆核清單
 
@@ -30,10 +30,10 @@
 | travel-boc-group-insurance | travel | 10 | 3 | 2 | 未核實 |
 | travel-blue-cross | travel | 4 | 0 | 4 | 未核實 |
 | travel-cntaiping | travel | 0 | 1 | 0 | 未核實 |
-| travel-chubb | travel | 2 | 3 | 10 | 未核實 |
+| travel-chubb | travel | 8 | 2 | 9 | 未核實 |
 | travel-dah-sing | travel | 8 | 6 | 0 | 未核實 |
 | travel-fwd | travel | 18 | 0 | 0 | 未核實 |
-| travel-generali | travel | 0 | 0 | 0 | 未核實 |
+| travel-generali | travel | 4 | 0 | 0 | 未核實 |
 | travel-hsbc | travel | 6 | 0 | 0 | 未核實 |
 | travel-hang-seng | travel | 3 | 0 | 0 | 未核實 |
 | travel-msig | travel | 2 | 0 | 4 | 未核實 |
@@ -110,7 +110,7 @@
 | life-za-insure | life | 0 | 13 | 5 | 未核實 |
 | critical-illness-aia | critical-illness | 0 | 10 | 8 | 未核實 |
 | critical-illness-axa | critical-illness | 0 | 11 | 6 | 未核實 |
-| critical-illness-boc-life | critical-illness | 7 | 7 | 7 | 未核實 |
+| critical-illness-boc-life | critical-illness | 9 | 7 | 7 | 未核實 |
 | critical-illness-blue | critical-illness | 0 | 11 | 0 | 未核實 |
 | critical-illness-bowtie | critical-illness | 3 | 12 | 0 | 未核實 |
 | critical-illness-fwd | critical-illness | 0 | 9 | 7 | 未核實 |
@@ -121,26 +121,26 @@
 | accident-aia | accident | 8 | 11 | 0 | 未核實 |
 | accident-axa | accident | 8 | 5 | 5 | 未核實 |
 | accident-boc-group-insurance | accident | 5 | 7 | 5 | 未核實 |
-| accident-blue-cross | accident | 4 | 11 | 0 | 未核實 |
+| accident-blue-cross | accident | 6 | 11 | 0 | 未核實 |
 | accident-chubb | accident | 4 | 9 | 4 | 未核實 |
 | accident-dah-sing | accident | 1 | 4 | 11 | 未核實 |
 | accident-fwd | accident | 0 | 10 | 5 | 未核實 |
 | accident-msig | accident | 9 | 3 | 5 | 未核實 |
 | accident-prudential | accident | 3 | 12 | 0 | 未核實 |
 | accident-zurich | accident | 11 | 6 | 5 | 未核實 |
-| motor-aig | motor | 0 | 4 | 7 | 未核實 |
+| motor-aig | motor | 3 | 4 | 6 | 未核實 |
 | motor-axa | motor | 0 | 6 | 5 | 未核實 |
 | motor-boc-group-insurance | motor | 0 | 8 | 5 | 未核實 |
 | motor-china-taiping | motor | 0 | 12 | 3 | 未核實 |
 | motor-dah-sing | motor | 11 | 4 | 7 | 未核實 |
-| motor-liberty | motor | 0 | 2 | 10 | 未核實 |
+| motor-liberty | motor | 2 | 2 | 8 | 未核實 |
 | motor-msig | motor | 0 | 6 | 5 | 未核實 |
 | motor-qbe | motor | 9 | 7 | 0 | 未核實 |
 | motor-zurich | motor | 16 | 2 | 9 | 未核實 |
 | domestic-helper-axa | domestic-helper | 17 | 2 | 0 | 未核實 |
 | domestic-helper-boc-group-insurance | domestic-helper | 18 | 1 | 0 | 未核實 |
 | domestic-helper-blue-cross | domestic-helper | 1 | 4 | 0 | 未核實 |
-| domestic-helper-dah-sing | domestic-helper | 0 | 9 | 4 | 未核實 |
+| domestic-helper-dah-sing | domestic-helper | 3 | 9 | 3 | 未核實 |
 | domestic-helper-msig | domestic-helper | 18 | 0 | 0 | 未核實 |
 | domestic-helper-qbe | domestic-helper | 4 | 4 | 7 | 未核實 |
 | domestic-helper-zurich | domestic-helper | 12 | 3 | 9 | 未核實 |
@@ -199,6 +199,7 @@
 | `aia-xtraprotect-hk-en-provisions.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/en/products/health/xtra-protect) |
 | `aig-20240813_auto_direct_comprehensive_brochure_v3.pdf` | 未核實 | — | — |
 | `aig-20250604_travelwise_brochure_co-price_tc-v8.pdf` | 停售產品歷史資料 | 2026-12-02 | [官方入口](https://www.aig.com.hk/personal/travel-insurance) |
+| `aig-hk-auto-select-brochure-v3.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口]() |
 | `allianz-hk-travel-policy-azti21a-20250919.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.allianz-travel.com.hk/zh_HK/policy-wording.html) |
 | `ap-homesafe_protection_insurance_direct_leaflet.pdf` | 未核實 | — | — |
 | `ap-homesafeplusapplicationform.pdf` | 未核實 | — | — |
@@ -221,8 +222,10 @@
 | `blue-21015372-wecare-109-ci-tc.pdf` | 未核實 | — | — |
 | `blue-cross-hk-homesafe-plus-brochure-20251204.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bluecross.com.hk/ch/HomeInsurance/HomeSafe-Protection-Plus-Online/Information) |
 | `blue-cross-hk-lovepet-policy-pcp-052024.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bluecross.com.hk/ch/LovePet/Information) |
+| `blue-cross-hk-personal-accident-brochure-en.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/BenefitSchedule) |
 | `blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bluecross.com.hk/en/smartProDrive/Information) |
 | `blue-cross-hk-travelsmart-policy-202511.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bluecross.com.hk/en/Travel-Smart/Application) |
+| `boc-life-hk-ci188-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口]() |
 | `boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bochk.com/tc/insurance/family/helper.html) |
 | `bocgins-pacompchi.pdf` | 未核實 | — | — |
 | `bocgins-premierhomecomprehensiveinsurancepolicytc.pdf` | 未核實 | — | — |
@@ -245,9 +248,12 @@
 | `cdn-product_20brochure_20-_20za_20life-tc.pdf` | 未核實 | — | — |
 | `chinalife-superior-wealth-plus-c234-c237-tc.pdf` | 未核實 | — | — |
 | `chubb-hk-personal-accident-life-benefit-p22-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.chubb.com/hk-en/personal/personal-accident-insurance.html) |
+| `chubb-hk-travelwell-annual-hktpa-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html) |
+| `chubb-hk-travelwell-single-hktps-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html) |
 | `chubb-mhg-brochure-2022-revamp.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.chubb.com/hk-zh/personal/home-insurance.html) |
 | `chubb-p22_paadd_personal_accident_tc_0723.pdf` | 未核實 | — | — |
 | `cigna-vhis-flexi-superior.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `dah-sing-hk-maidsure-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.dahsing.com/html/en/insurance/general_insurance/domestic_helper_insurance.html) |
 | `dah-sing-petsure-pet042026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.dahsing.com/html/tc/insurance/general_insurance/pet_insurance.html) |
 | `dahsing-wmd_gi_homesure.pdf` | 未核實 | — | — |
 | `dahsing-wmd_gi_journeysure.pdf` | 未核實 | — | — |
@@ -262,6 +268,7 @@
 | `fwd-mytravel-tmt-b-2026-003-current-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) |
 | `fwd-mytravel_insurance_brochure_updated.pdf` | 未核實 | — | — |
 | `fwd-vprime-premier.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `generali-hk-bravo-travel-protector-btj-202505.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.generali.com.hk/EN_US/travel-and-study-aboard/bravo-travel-protector) |
 | `hang-seng-hk-chubb-travelsure-single-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.hangseng.com/zh-cn/personal/insurance-mpf/travel-ins/travelsure/) |
 | `hk-axa-web-2024-arbv0lprevya4d3b_h726ashz-smarthomeplus-brochure-direct--eng--shz-b-0920d-e-c-h726a-.pdf` | 未核實 | — | — |
 | `hk-axa-web-2b54400f-0a48-4ae9-b32a-c7f99c7790b4_h902_stv_-_smarttraveller_plus_-_policy__28agent_broker_29_-_stv0324a_v1__28n-h902_29.pdf` | 未核實 | — | — |
@@ -275,6 +282,7 @@
 | `info-zhm-dir-002-04-2023.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.zurich.com.hk/zh-hk/products/home/breezy-home-insurance-plan-householder) |
 | `info-zpp-002-07-2022.pdf` | 未核實 | — | — |
 | `liberty-hk-home-protector-plus-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.libertyinternational.com/hk-en/home-protector-plus) |
+| `liberty-hk-privilege-motor-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口]() |
 | `libertyinsurance-brochure_privilege_motor.pdf` | 未核實 | — | — |
 | `manulife-hk-manuterm-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html) |
 | `manulife-hk-thankful-care-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html) |

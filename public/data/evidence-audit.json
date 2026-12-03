@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-03",
-  "source_dataset_sha256": "8e5dfcbb6d74c1c3096b789d5a3371082d5c1b4abb1ae35f6752627821403ca2",
+  "source_dataset_sha256": "cf7100c7c9e9d25c051a5e20e92dc18d82c4f54231a3bb65b2789ddb9b5a0b52",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 168,
+    "pdfs": 176,
     "coverage_rows": 2087,
     "entry_statuses": {
-      "not-found": 189,
-      "literal-match": 728,
+      "not-found": 180,
+      "literal-match": 750,
       "external-only": 1468,
-      "missing-source": 778,
+      "missing-source": 777,
       "no-text": 21,
       "no-quote": 9
     },
-    "reused_quote_claims": 309
+    "reused_quote_claims": 304
   },
   "category_counts": {
     "travel": 20,
@@ -142,6 +142,21 @@
         "document_url": "",
         "scope": "June 2025 TravelWise brochure retained for historical reference. AIG says the product is unavailable and cannot be renewed; older contracts use their issued terms.",
         "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "path": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf",
+      "sha256": "80786d8329d4c970920b6a6bd9caf1544b9284b8cd2357d62ebd61eab75148f1",
+      "bytes": 2150147,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 3,
+      "pdf_metadata_date": "D:20240813162223+08'00'",
+      "text_pages": 3,
+      "version_evidence": {
+        "source_url": "",
+        "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20240813_auto_direct_comprehensive_brochure_v3.pdf",
+        "scope": "AIG 香港 Auto Select 汽車全保官方小冊子；第三者保險只適用表列欄位，完整保單及批註另查。",
+        "checked_at": "2026-12-03"
       }
     },
     {
@@ -415,6 +430,21 @@
       }
     },
     {
+      "path": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf",
+      "sha256": "1745953a9beb461ddbca3549920e392a73f5a5e0ce25666f5d1a1f3d91c5621c",
+      "bytes": 209868,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 2,
+      "pdf_metadata_date": "D:20240524154009+08'00'",
+      "text_pages": 2,
+      "version_evidence": {
+        "source_url": "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/BenefitSchedule",
+        "document_url": "https://ap.bluecross.com.hk/shared/leaflets/Personal_Accident_Leaflet_Eng.pdf",
+        "scope": "藍十字香港個人意外保險官網小冊子，級別1至4，完整主約及不保事項另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf",
       "sha256": "455ca1dbf9bc7a302e45e2f4dc256310b8ba510ebe6bb470f75a6e21150b8c0c",
       "bytes": 1164060,
@@ -441,6 +471,21 @@
         "source_url": "https://www.bluecross.com.hk/en/Travel-Smart/Application",
         "document_url": "https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf",
         "scope": "藍十字香港官方投保域名公開嘅 TravelSmart 保單（11/2025），只核所引條款。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/boc-life-hk-ci188-brochure-tc.pdf",
+      "sha256": "f24b238da6c289c056a60d8b3de8d22b871aaf97cf8f29ee99cec31bc49855b9",
+      "bytes": 3070259,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 17,
+      "pdf_metadata_date": "D:20260615101122+08'00'",
+      "text_pages": 16,
+      "version_evidence": {
+        "source_url": "",
+        "document_url": "https://www.bochk.com/dam/insurance/life/CI188/CI188Tc.pdf",
+        "scope": "中銀人壽香港危疾188小冊子，摯守護係另一計劃；保單未核部分另查。",
         "checked_at": "2026-12-03"
       }
     },
@@ -733,6 +778,36 @@
       }
     },
     {
+      "path": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf",
+      "sha256": "f30d2b481cd906e0e5aed47cf0990b1dc1b740fca74fd5704769d66e8e8a49ba",
+      "bytes": 1009133,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 49,
+      "pdf_metadata_date": "D:20251103175447+05'30'",
+      "text_pages": 49,
+      "version_evidence": {
+        "source_url": "https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html",
+        "document_url": "https://edocs.chubbtravelinsurance.com/app/documents/alias/HKTPA_PW/download",
+        "scope": "安達官方 edocs 香港全年 TravelWell 保單（英文正文印行 08/2025）；保障表及既有病症期限只適用於全年版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf",
+      "sha256": "b53b96612bde6a9d29be785c8aba475c0144be99c388b787c19989440a1b7014",
+      "bytes": 1449084,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 56,
+      "pdf_metadata_date": "D:20250814161517+08'00'",
+      "text_pages": 56,
+      "version_evidence": {
+        "source_url": "https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html",
+        "document_url": "https://edocs.chubbtravelinsurance.com/app/documents/alias/HKTPS_PW_EN/download",
+        "scope": "安達官方 edocs 香港單次 TravelWell 保單（英文正文印行 08/2025）；Premier、Smart、廣東及澳門同郵輪按各表列。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf",
       "sha256": "b6aeb7dc32a7206e941cdcfd077ceb368071c2fdf1d6be29fdcc787158801156",
       "bytes": 3632817,
@@ -768,6 +843,21 @@
         "source_url": "https://www.vhis.gov.hk/public/data/flexi-plans.csv",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00016/F00016-06-000-04-PlanDoc-e.pdf",
         "scope": "F00016-06-000-04 Standard Ward - HKD0 Deductible. Government registry effective date 1 July 2026. Evidence applies to this certified level.",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf",
+      "sha256": "31c0019057bf5a83decca0d7c5cff5ce65906b055805e8bce61cef2cfb2f140b",
+      "bytes": 3208055,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 10,
+      "pdf_metadata_date": "D:20240604172459+08'00'",
+      "text_pages": 5,
+      "version_evidence": {
+        "source_url": "https://www.dahsing.com/html/en/insurance/general_insurance/domestic_helper_insurance.html",
+        "document_url": "https://www.dahsing.com/pdf/wm/WMD_GI_MaidSure.pdf",
+        "scope": "大新銀行香港分銷、大新保險承保 MaidSure 小冊子，海外家傭標準及綜合兩欄；其他保障類別及正式保單另查。",
         "checked_at": "2026-12-03"
       }
     },
@@ -924,6 +1014,21 @@
         "source_url": "https://www.vhis.gov.hk/public/data/flexi-plans.csv",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-02-PlanDoc-c.pdf",
         "scope": "F00067-01-000-02 Standard (HKD0 Deductible). Government registry effective date 2 June 2025. Evidence applies to this certified level.",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf",
+      "sha256": "86ef4fad30ab252c4461d9a03b389d3777eff8f7c6ac7de4cb6145724ee810c2",
+      "bytes": 1753854,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 31,
+      "pdf_metadata_date": "D:20250516023853Z",
+      "text_pages": 31,
+      "version_evidence": {
+        "source_url": "https://www.generali.com.hk/EN_US/travel-and-study-aboard/bravo-travel-protector",
+        "document_url": "https://repository.generali.com.hk/bravo/short/p/share_files/Product_provision/Product_Provision_Generali_Travel_Policy_Insurance_Policy_zh.pdf",
+        "scope": "忠意香港投保文件庫 Bravo Travel Protector 保單 BTJ/202505；按保單附表選項，與其他 Generali 旅保分開。",
         "checked_at": "2026-12-03"
       }
     },
@@ -1089,6 +1194,21 @@
         "source_url": "https://www.libertyinternational.com/hk-en/home-protector-plus",
         "document_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740",
         "scope": "利寶香港官網 Home Protector Plus 小冊子，核對 Plan 1、2、3 保障表。完整保單及批註仍待。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/liberty-hk-privilege-motor-brochure.pdf",
+      "sha256": "46e42c884e44f42dec3e36737aaecded3beb8f8232429d2e903b62685cf98310",
+      "bytes": 1369196,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 8,
+      "pdf_metadata_date": "D:20260312164131+08'00'",
+      "text_pages": 8,
+      "version_evidence": {
+        "source_url": "",
+        "document_url": "https://www.libertyinternational.com/get-document/72beb793-8619-450b-93df-ed97548ec000",
+        "scope": "利寶香港 Privilege Motor 官網小冊子，尊貴同標準綜合保單表欄及各自限額分開。",
         "checked_at": "2026-12-03"
       }
     },
@@ -3542,12 +3662,12 @@
         "https://www.chubb.com/hk-zh/personal/leisure-travel-insurance.html"
       ],
       "counts": {
-        "not-found": 10,
-        "literal-match": 2,
-        "missing-source": 3,
+        "not-found": 9,
+        "literal-match": 8,
+        "missing-source": 2,
         "external-only": 13
       },
-      "reused_quote_claims": 10,
+      "reused_quote_claims": 9,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -3565,12 +3685,10 @@
           "kind": "coverage",
           "index": 1,
           "item": "醫療費用（實報實銷；回港90日覆診）",
-          "source": "/docs/brochures/hktravelwell-brouchuresingle.pdf#page=7",
-          "page": 7,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -3682,9 +3800,9 @@
           "kind": "coverage",
           "index": 12,
           "item": "海外醫療費用",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -3820,6 +3938,42 @@
           "source": "https://www.chubb.com/hk-zh/personal/leisure-travel-insurance.html",
           "page": 6,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "香港 TravelWell 單次保單一般不保已有病況、先天或遺傳狀況，按保單所定義及適用例外。",
+          "source": "/docs/brochures/chubb-hk-travelwell-single-hktps-policy.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "全年 TravelWell 三個表列計劃嘅海外醫療上限依次為 HK$1,500,000／HK$1,200,000／HK$600,000，受分項及其他保單條件規限。",
+          "source": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "全年 TravelWell 每次旅程一般由離港起計最多90日（包括出發當日），亦可喺回港入境後三小時或保險期完結時較早結束。",
+          "source": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "香港 TravelWell 全年保單一般不保已有病況、先天或遺傳狀況，全年的定義及限制按此版本。",
+          "source": "/docs/brochures/chubb-hk-travelwell-annual-hktpa-policy.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -4292,7 +4446,8 @@
         "https://www.generali.com.hk/file-library/2397afd2-6099-45e9-b657-59e9889a1ad1/.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "external-only": 12,
+        "literal-match": 4
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4403,6 +4558,42 @@
           "source": "https://www.generali.com.hk/file-library/ef32648f-e3c9-4aff-9f2e-a00f7bd0a515/BravoTravelProtector_brochure_0824_Chi_final.pdf#page=2",
           "page": 2,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "忠意旅程安心單次旅程最長182天、全年計劃每次旅程最長120天；提早完成旅程或保單較早到期時按保單定義。",
+          "source": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "忠意旅程安心一般不保「已有病症」，按保障項目適用唔同判斷日期，見「主要條款」定義。",
+          "source": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "已有病症：取消旅程以投保申請或行程確認較遲者之前作判斷，其他章節以旅程首日前作判斷，連已知或應知病徵及確診／治療條件見原文。",
+          "source": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "保單列明一般不保懷孕、流產、分娩或其相關併發症；完整適用範圍以保單為準。",
+          "source": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -21653,7 +21844,7 @@
       ],
       "counts": {
         "external-only": 16,
-        "literal-match": 7,
+        "literal-match": 9,
         "missing-source": 7
       },
       "reused_quote_claims": 7,
@@ -21941,6 +22132,24 @@
           "source": "https://www.bochk.com/dam/insurance/life/CI188/CI188Tc.pdf",
           "page": 3,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "危疾188小冊子列明，按簽發、加簽批單或復效較遲者起計首60日內首次出現相關病徵或首次確診嘅指定疾病不保；意外引致有例外。",
+          "source": "/docs/brochures/boc-life-hk-ci188-brochure-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "危疾188小冊子列明，投保及續保應付保費按投保額、年齡、吸煙等適用因素釐定，並非保證不變。",
+          "source": "/docs/brochures/boc-life-hk-ci188-brochure-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -24605,8 +24814,7 @@
         "https://ap.bluecross.com.hk/shared/leaflets/Personal_Accident_Leaflet_Chi.pdf"
       ],
       "counts": {
-        "literal-match": 4,
-        "not-found": 1,
+        "literal-match": 6,
         "missing-source": 11,
         "external-only": 11
       },
@@ -24617,7 +24825,7 @@
           "kind": "coverage",
           "index": 0,
           "item": "意外身故及永久傷殘",
-          "source": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=1",
+          "source": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
           "page": 1,
           "status": "literal-match",
           "flags": []
@@ -24626,8 +24834,8 @@
           "kind": "coverage",
           "index": 1,
           "item": "雙倍賠償（以付費乘客身份乘搭持牌公共交通工具意外身故之額外保障）",
-          "source": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=2",
-          "page": 2,
+          "source": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "page": 1,
           "status": "literal-match",
           "flags": []
         },
@@ -24635,7 +24843,7 @@
           "kind": "coverage",
           "index": 2,
           "item": "每天住院入息保障（每年最長180天）",
-          "source": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=1",
+          "source": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
           "page": 1,
           "status": "literal-match",
           "flags": []
@@ -24644,17 +24852,17 @@
           "kind": "coverage",
           "index": 3,
           "item": "意外醫療費用",
-          "source": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
+          "source": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "中醫跌打師/針灸師治療費用（每天每次診症最高 HK$100）",
-          "source": "/docs/brochures/ap-personal_accident_leaflet_chi.pdf#page=2",
-          "page": 2,
+          "source": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=1",
+          "page": 1,
           "status": "literal-match",
           "flags": []
         },
@@ -24854,6 +25062,15 @@
           "source": "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/Application",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "藍十字個人意外保險小冊子列明跌打或針灸每次診症每日最多 HK$100，另有該計劃每年限額。",
+          "source": "/docs/brochures/blue-cross-hk-personal-accident-brochure-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -26678,11 +26895,12 @@
         "https://www.aig.com.hk/zh/campaign-pages/tips-to-get-a-car-insurance-quote"
       ],
       "counts": {
-        "not-found": 11,
+        "not-found": 9,
+        "literal-match": 3,
         "missing-source": 4,
         "external-only": 8
       },
-      "reused_quote_claims": 7,
+      "reused_quote_claims": 6,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -26707,12 +26925,10 @@
           "kind": "coverage",
           "index": 2,
           "item": "自身汽車損毀",
-          "source": "/docs/brochures/aig-20240813_auto_direct_comprehensive_brochure_v3.pdf#page=3",
+          "source": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf#page=3",
           "page": 3,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -26771,9 +26987,9 @@
           "kind": "coverage",
           "index": 8,
           "item": "無索償折扣（NCD）保障",
-          "source": "/docs/brochures/aig-20240813_auto_direct_comprehensive_brochure_v3.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
+          "source": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -26904,6 +27120,15 @@
           "source": "https://www.aig.com.hk/zh/personal/auto",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "AIG Auto Select 小冊子所列保障摘要須配合正式保單條款、條件及不保事項。",
+          "source": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -27936,11 +28161,12 @@
         "https://www.libertyinsurance.com.hk/zh/DrivetoChina"
       ],
       "counts": {
-        "not-found": 13,
+        "not-found": 11,
+        "literal-match": 2,
         "missing-source": 2,
         "external-only": 10
       },
-      "reused_quote_claims": 10,
+      "reused_quote_claims": 8,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -27958,12 +28184,10 @@
           "kind": "coverage",
           "index": 1,
           "item": "第三者責任 - 財物損失",
-          "source": "/docs/brochures/libertyinsurance-brochure_privilege_motor.pdf#page=7",
-          "page": 7,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/liberty-hk-privilege-motor-brochure.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -28018,12 +28242,10 @@
           "kind": "coverage",
           "index": 7,
           "item": "個人物品損失（汽車於香港遭爆竊）",
-          "source": "/docs/brochures/libertyinsurance-brochure_privilege_motor.pdf#page=7",
-          "page": 7,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/liberty-hk-privilege-motor-brochure.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -29757,40 +29979,39 @@
         "https://www.dahsing.com/pdf/wm/WMD_GI_MaidSure.pdf"
       ],
       "counts": {
-        "not-found": 6,
+        "literal-match": 3,
+        "not-found": 3,
         "missing-source": 9,
         "external-only": 7
       },
-      "reused_quote_claims": 4,
+      "reused_quote_claims": 3,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "僱主責任（僱員補償條例及普通法）",
-          "source": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf#page=5",
-          "page": 5,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "門診醫療",
-          "source": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf#page=3",
+          "source": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf#page=3",
           "page": 3,
-          "status": "not-found",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "住院醫療",
-          "source": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf#page=3",
+          "source": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf#page=3",
           "page": 3,
-          "status": "not-found",
+          "status": "literal-match",
           "flags": []
         },
         {

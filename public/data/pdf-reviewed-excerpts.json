@@ -97,11 +97,6 @@
       "scope": "香港 Plan 1 保障表及投保額；傷項比例另見保單合約",
       "checked_at": "2026-12-03"
     },
-    "107bcf16f6ced485": {
-      "source": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_en.pdf",
-      "scope": "香港小冊子｜完全永久傷殘所需持續時間及1%賠償",
-      "checked_at": "2026-12-03"
-    },
     "1e912d3412488fcd": {
       "source": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_en.pdf",
       "scope": "香港 Plan 1 保障表｜每宗意外、分項及每日診療次數",
@@ -115,11 +110,20 @@
     "9502b783f122aa21": {
       "source": "https://www.aia.com.hk/content/dam/hk-ecom/en/pdf/provisions/xtra_protect.pdf",
       "scope": "香港產品頁保單合約｜個別傷項比例表；可按保單表逐項核對",
-      "checked_at": "2026-12-03"
+      "checked_at": "2026-12-03",
+      "highlight_segments": [
+        "Loss of life 100%",
+        "Permanent total Loss of Hearing of (a) both ears 75% (b) one ear 25%"
+      ]
     },
     "b76c0aaf448d4e62": {
       "source": "https://www.aia.com.hk/content/dam/hk-ecom/en/pdf/provisions/xtra_protect.pdf",
       "scope": "香港產品頁保單合約｜受保損傷180日及賠償比例",
+      "checked_at": "2026-12-03"
+    },
+    "ab8d00f0fb4e6ebb": {
+      "source": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_en.pdf",
+      "scope": "香港小冊子｜完全永久傷殘所需持續時間及1%賠償",
       "checked_at": "2026-12-03"
     }
   },
@@ -232,7 +236,11 @@
     "f8b9a0e1f2ec5668": {
       "source": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/BTP/JourneySure%20Travel%20Insurance%20Product%20Leaflet.pdf",
       "scope": "香港智優遊小冊子｜休閒運動及水深、爬山高度",
-      "checked_at": "2026-12-03"
+      "checked_at": "2026-12-03",
+      "highlight_segments": [
+        "保障旅程中之消閒或業餘活動 ，包括滑雪 、 滑水、急流飄筏、熱氣球、跳傘、笨豬跳、水肺 潛水、攀石及爬山等",
+        "水肺潛水以不超過3 0 米為限；攀石／爬山則以不超過5 ,0 0 0 米為限。"
+      ]
     }
   },
   "critical-illness-sun-life": {

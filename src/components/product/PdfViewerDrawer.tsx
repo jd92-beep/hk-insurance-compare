@@ -52,7 +52,8 @@ export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName,
         )}
       </SheetHeader>
       {!target ? <p role="alert" className="p-6">來源連結無效或不安全，未有載入。</p> : target.local ?
-        <Suspense fallback={<p role="status" className="p-6">正在載入 PDF 閱讀器…</p>}><PdfEvidenceViewer url={target.url} page={target.page} quote={quote} highlightVerified={!!entry?.review} selectionKey={entry?.fingerprint} /></Suspense> :
+        <Suspense fallback={<p role="status" className="p-6">正在載入 PDF 閱讀器…</p>}><PdfEvidenceViewer url={target.url} page={target.page} quote={quote} highlightVerified={!!entry?.review}
+          highlightSegments={entry?.review?.highlight_segments} selectionKey={entry?.fingerprint} /></Suspense> :
         <div className="p-6 text-ink-soft">呢個來源係外部網站，未有可定位嘅本地 PDF。請用上方連結核對原文；本站未驗證該網站有否限制內嵌。</div>}
     </SheetContent>
   </Sheet>;

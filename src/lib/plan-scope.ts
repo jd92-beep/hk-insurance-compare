@@ -15,6 +15,22 @@ export function comparableTiers(product: Product): PlanTierItem[] {
 }
 
 const normalize = (text: string) => text.normalize("NFKC").trim().replace(/\s+/g, " ");
+function splitOutsideParentheses(text: string, delimiters: string): string[] {
+  const parts: string[] = [];
+  let current = "";
+  let depth = 0;
+  for (const character of text) {
+    if (character === "(") depth++;
+    if (character === ")") depth = Math.max(0, depth - 1);
+    if (!depth && delimiters.includes(character)) {
+      parts.push(current);
+      current = "";
+    } else {
+      current += character;
+    }
+  }
+  return [...parts, current];
+}
 const currency = "(?:HK\\$|HKD|US\\$|USD|CNY|RMB|港幣|港元|\\$)";
 const amount = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:[萬億])?";
 const uncovered = "不適用|不承保|不保|未核實|待核實";
@@ -33,7 +49,10 @@ function labelMap(tiers: readonly PlanTierItem[]) {
     const short = tier.name.split(/\s+(?=[A-Za-z])|[(（]/, 1)[0];
     const names = [tier.name, short, tier.fullName.split(/[（(]/, 1)[0], tier.code ?? ""];
     const alias = tier.name.match(/^(?:Plan\s*|計劃\s*)([A-Z]|\d{1,2})\b/i);
-    if (alias) names.push(`計劃 ${alias[1]}`, `計劃${alias[1]}`, `Plan ${alias[1]}`);
+    if (alias) {
+      names.push(`計劃 ${alias[1]}`, `計劃${alias[1]}`, `Plan ${alias[1]}`);
+      if (/^[A-Z]$/i.test(alias[1])) names.push(alias[1]);
+    }
     for (const name of [...names]) {
       const bare = name.trim().replace(/(?:計劃|保單|保險|保障)$/, "");
       if (bare !== name && /^[\u3400-\u9FFF]{2,}$/.test(bare)) names.push(bare);
@@ -60,7 +79,7 @@ function namedClause(text: string, labels: ReadonlyMap<string, string | null>) {
 }
 
 function labelledClauses(text: string, labels: ReadonlyMap<string, string | null>) {
-  const pieces = text.split(/[/、]/).map(part => part.trim());
+  const pieces = splitOutsideParentheses(text, "/、").map(part => part.trim());
   const named = pieces.map(part => namedClause(part, labels));
   if (pieces.length > 1 && named.every(piece => piece !== null)) return named;
   const first = namedClause(text, labels);
@@ -104,7 +123,7 @@ function legendAtStart(text: string, labels: ReadonlyMap<string, string | null>,
 }
 
 function listValue(text: string, index: number, count: number) {
-  const values = text.split("/").map(part => part.trim());
+  const values = splitOutsideParentheses(text, "/").map(part => part.trim());
   if (values.length !== count) return null;
   const firstCurrency = new RegExp(currency, "i").exec(values[0]);
   const prefix = firstCurrency ? values[0].slice(0, firstCurrency.index).trim() : "";
@@ -125,7 +144,7 @@ function listValue(text: string, index: number, count: number) {
 export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly PlanTierItem[], field: Field = "coverage"): ScopedPlanText | null {
   if (!text?.trim() || /^\s*(?:未核實|待核實|未收錄|未提供)/.test(text)) return null;
   const labels = new Map([...labelMap(tiers)].sort(([a], [b]) => b.length - a.length));
-  const chunks = text.normalize("NFKC").split(/[;。\n]+/).map(normalize).filter(Boolean);
+  const chunks = splitOutsideParentheses(text.normalize("NFKC"), ";。\n").map(normalize).filter(Boolean);
   const parts: string[] = [];
   const shared: string[] = [];
   let inherited: string[] | undefined;

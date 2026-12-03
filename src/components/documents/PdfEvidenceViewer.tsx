@@ -21,13 +21,14 @@ interface ViewerProps {
   page: number;
   quote?: string;
   highlightVerified?: boolean;
+  highlightSegments?: readonly string[];
   selectionKey?: string;
 }
 
 export default function PdfEvidenceViewer(props: ViewerProps) {
   return <DocumentSession key={props.url} {...props} />;
 }
-function DocumentSession({ url, page, quote = "", highlightVerified = false, selectionKey }: ViewerProps) {
+function DocumentSession({ url, page, quote = "", highlightVerified = false, highlightSegments, selectionKey }: ViewerProps) {
   const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
   const [error, setError] = useState("");
   const [zoom, setZoom] = useState(1);
@@ -51,15 +52,16 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, sel
   }, [url]);
   if (error) return <p role="alert" className="p-6 text-red">{error}</p>;
   if (!pdf) return <p role="status" className="p-6 text-ink-soft">正在核對 PDF 文件版本…</p>;
-  return <SelectedReference key={JSON.stringify([selectionKey, page, quote, highlightVerified])}
-    pdf={pdf} page={page} quote={quote} highlightVerified={highlightVerified} zoom={zoom} setZoom={setZoom} />;
+  return <SelectedReference key={JSON.stringify([selectionKey, page, quote, highlightVerified, highlightSegments])}
+    pdf={pdf} page={page} quote={quote} highlightVerified={highlightVerified} highlightSegments={highlightSegments} zoom={zoom} setZoom={setZoom} />;
 }
 
-function SelectedReference({ pdf, page, quote, highlightVerified, zoom, setZoom }: {
+function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegments, zoom, setZoom }: {
   pdf: PDFDocumentProxy;
   page: number;
   quote: string;
   highlightVerified: boolean;
+  highlightSegments?: readonly string[];
   zoom: number;
   setZoom: (change: (zoom: number) => number) => void;
 }) {
@@ -82,17 +84,19 @@ function SelectedReference({ pdf, page, quote, highlightVerified, zoom, setZoom 
     </div>
     {!valid && <p role="alert" className="bg-amber/10 p-3 text-sm">引用頁碼 {current} 超出文件範圍；現顯示第 1 頁，唔會冒認已定位。</p>}
     <PdfPage pdf={pdf} page={shown} quote={valid && shown === page ? quote : ""}
-      highlightVerified={highlightVerified} zoom={zoom} locateRequest={locateRequest} />
+      highlightVerified={highlightVerified} highlightSegments={valid && shown === page ? highlightSegments : undefined}
+      zoom={zoom} locateRequest={locateRequest} />
   </div>;
 }
 
 interface HighlightRect { x: number; y: number; width: number; height: number }
 
-function PdfPage({ pdf, page, quote, highlightVerified, zoom, locateRequest }: {
+function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, zoom, locateRequest }: {
   pdf: PDFDocumentProxy;
   page: number;
   quote: string;
   highlightVerified: boolean;
+  highlightSegments?: readonly string[];
   zoom: number;
   locateRequest: number;
 }) {
@@ -100,7 +104,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, zoom, locateRequest }: {
   const locatedRequest = useRef<number | null>(null);
   const [width, setWidth] = useState(0);
   const [paint, setPaint] = useState<{ key: string; status: string; rects: HighlightRect[] }>();
-  const paintKey = JSON.stringify([page, quote, highlightVerified, width, zoom]);
+  const paintKey = JSON.stringify([page, quote, highlightVerified, highlightSegments, width, zoom]);
   const currentPaint = paint?.key === paintKey ? paint : undefined;
 
   useLayoutEffect(() => {
@@ -142,25 +146,39 @@ function PdfPage({ pdf, page, quote, highlightVerified, zoom, locateRequest }: {
       textLayer = new TextLayer({ textContentSource: content, container: text, viewport });
       await Promise.all([rendered, textLayer.render()]).then(([outcome]) => { if (active && !outcome.ok) throw outcome.error; });
       if (!active) return;
-      const found = findQuote(textLayer.textContentItemsStr, quote);
+      const runs = textLayer.textContentItemsStr;
+      const found = findQuote(runs, quote);
       if (found.status === "matched" && !highlightVerified) {
         setPaint({ key: paintKey, status: "搵到相同文字，呢段摘錄同保障摘要嘅對應仍待覆核。暫未高亮。", rects: [] });
         return;
       }
+      const spans = found.status === "matched" && highlightSegments?.length
+        ? highlightSegments.map(segment => findQuote(runs, segment))
+        : [found];
+      const failed = spans.find(span => span.status !== "matched");
+      if (failed) {
+        setPaint({ key: paintKey, status: STATUS[failed.status], rects: [] });
+        return;
+      }
       const boxes: HighlightRect[] = [];
-      if (found.status === "matched" && found.start && found.end) {
-        const start = textLayer.textDivs[found.start.run]?.firstChild, end = textLayer.textDivs[found.end.run]?.firstChild;
-        if (start?.nodeType === Node.TEXT_NODE && end?.nodeType === Node.TEXT_NODE) {
-          const range = document.createRange(); range.setStart(start, found.start.offset); range.setEnd(end, found.end.offset);
+      for (const span of spans) {
+        const from = span.start, to = span.end;
+        const start = from && textLayer.textDivs[from.run]?.firstChild;
+        const end = to && textLayer.textDivs[to.run]?.firstChild;
+        if (from && to && start?.nodeType === Node.TEXT_NODE && end?.nodeType === Node.TEXT_NODE) {
+          const range = document.createRange(); range.setStart(start, from.offset); range.setEnd(end, to.offset);
           const origin = text.getBoundingClientRect();
-          for (const r of range.getClientRects()) if (r.width > 0 && r.height > 0) boxes.push({ x: r.left - origin.left, y: r.top - origin.top, width: r.width, height: r.height });
+          const spanRects = [...range.getClientRects()].filter(r => r.width > 0 && r.height > 0);
+          if (spanRects.length) {
+            for (const r of spanRects) boxes.push({ x: r.left - origin.left, y: r.top - origin.top, width: r.width, height: r.height });
+            continue;
+          }
         }
+        setPaint({ key: paintKey, status: "文字吻合，暫未能定位畫面。請用原檔核對。", rects: [] });
+        return;
       }
       if (!active) return;
-      const status = found.status === "matched" && boxes.length === 0
-        ? "文字吻合，暫未能定位畫面。請用原檔核對。"
-        : STATUS[found.status];
-      setPaint({ key: paintKey, status, rects: boxes });
+      setPaint({ key: paintKey, status: STATUS.matched, rects: boxes });
     };
     work().catch(err => {
       if (active && err?.name !== "RenderingCancelledException") {
@@ -168,7 +186,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, zoom, locateRequest }: {
       }
     });
     return () => { active = false; render?.cancel(); textLayer?.cancel(); };
-  }, [pdf, page, quote, highlightVerified, width, zoom, paintKey]);
+  }, [pdf, page, quote, highlightVerified, highlightSegments, width, zoom, paintKey]);
   return <div ref={host} className="min-w-0 flex-1 overflow-auto bg-slate-100 [scrollbar-gutter:stable]" data-lenis-prevent>
     <p role="status" data-pdf-match-status className="sticky left-0 border-b bg-paper p-3 text-sm text-ink-soft">
       {currentPaint?.status ?? "正在繪製及核對原文…"}

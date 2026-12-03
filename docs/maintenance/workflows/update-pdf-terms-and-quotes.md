@@ -77,6 +77,7 @@
 2. 有頁碼但冇高亮，先睇 `/data-quality?product=<ID>` 同 [審核 JSON](../../../public/data/evidence-audit.json) 嘅相應列。遇到 `not-found`，開同一份 PDF 搜原文片段，再視覺核對新頁碼；跨頁或掃描頁可以用文字擷取／OCR 找位置，再對返原檔。找中其他頁只係候選。只有原文支持網站摘要、版次同範圍清楚，先更正頁碼或摘錄。多次命中用同頁具辨識度嘅上下文；證據分開在兩份文件時，清楚分開摘要及來源，逐條核對。
 3. 喺 [catalogue](../../../public/data/insurance-data.json) 填好相同條款嘅來源、實體頁、逐字引文和摘要。主要條款／不保嘅 `citations[].claim_field` 對應 `key_terms`／`exclusions`，`claim_summary` 要同產品頁當行文字一致。[引文選擇規則](../../../src/components/product/citation/clause-source.ts) 會將來源未能對上的行帶去同一款產品嘅來源清單，並顯示待核。
 4. 有直接證據先在 [高亮核對記錄](../../../public/data/pdf-reviewed-excerpts.json) 登記。先確認鏡像指紋已生成，再用下面指令查正確 `reviewKey`。用產品 ID 為第一層鍵、`reviewKey` 為第二層鍵，填 `source`（官方文件網址）、`scope`（適用市場、文件、級別及覆核範圍）同 `checked_at`（實際查閱日）。摘要、級別、引文、頁碼、文件版本或鏡像 bytes 有變，就用新證據重新核對，移除舊鍵。維護檢查會抓失效嘅核對記錄及非唯一文字命中。
+5. 同一頁嘅證據若散落喺兩個位置，例如活動條款同深度限制，可喺核對記錄用 `highlight_segments` 列出要標示嘅逐字段落。逐段確認屬同一項保障，並喺完整引文同指定頁唯一出現。實測產品頁、分類表格抽屜同 PDF 中心，確認夾喺中間嘅保費、其他保障或其他損傷項目無被標示。
 
 ```sh
 node --experimental-strip-types scripts/check_pdf_excerpts.mjs --ref travel-fwd coverage 1

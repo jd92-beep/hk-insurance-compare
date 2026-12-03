@@ -430,7 +430,7 @@ export default function Documents() {
                   </summary>
                   <p className="mb-2 text-ink-soft">{selected.review.scope} · {selected.review.checked_at}</p>
                   <blockquote className="max-h-40 overflow-auto border-l-2 border-jade pl-3 py-1 text-ink leading-relaxed bg-paper-2/50 rounded-r">
-                    {selected.quote}
+                    {selected.review.highlight_segments?.join(" … ") ?? selected.quote}
                   </blockquote>
                 </details>
               )}
@@ -484,7 +484,7 @@ export default function Documents() {
                 fallback={<p role="status" className="p-6 text-sm text-ink-faint">正在載入 PDF 閱讀器…</p>}
               >
                 <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
-                  highlightVerified={!!selected?.review} selectionKey={selected?.fingerprint} />
+                  highlightVerified={!!selected?.review} highlightSegments={selected?.review?.highlight_segments} selectionKey={selected?.fingerprint} />
               </Suspense>
             </div>
           ) : (

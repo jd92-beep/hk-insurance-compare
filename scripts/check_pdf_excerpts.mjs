@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { evidenceEntries, sourceTarget } from '../src/lib/pdf-evidence.ts';
+import { evidenceEntries, findQuote, sourceTarget } from '../src/lib/pdf-evidence.ts';
 
 const read = path => readFileSync(new URL(path, import.meta.url));
 const catalogue = read('../public/data/insurance-data.json');
@@ -28,6 +28,13 @@ if (process.argv[2] === '--ref') {
       assert.equal(sourceTarget(review.source)?.local, false, `${id} 要有 HTTPS 官方來源`);
       const result = productsById.get(id)?.find(row => row.kind === entry.kind && row.index === entry.index);
       assert.equal(result?.status, 'literal-match', `${id} ${entry.kind}[${entry.index}] 嘅原文要喺指定頁出現一次`);
+      if (review.highlight_segments !== undefined) {
+        assert.ok(Array.isArray(review.highlight_segments) && review.highlight_segments.length > 0);
+        assert.equal(new Set(review.highlight_segments).size, review.highlight_segments.length);
+        for (const segment of review.highlight_segments) {
+          assert.equal(findQuote([entry.quote], segment).status, 'matched', `${id} 嘅高亮片段要喺已核對摘錄內唯一出現`);
+        }
+      }
       total++;
     }
   }

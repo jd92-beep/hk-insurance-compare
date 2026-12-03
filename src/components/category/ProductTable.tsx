@@ -16,6 +16,7 @@ import { toast } from "sonner";
 import type { CoverageItem, Product } from "@/types/insurance";
 import type { FeatureMatchResult } from "@/lib/feature-filters";
 import PdfViewerDrawer from "@/components/product/PdfViewerDrawer";
+import { sourceHref } from "@/lib/pdf-evidence";
 import { useCompare } from "@/providers/CompareProvider";
 import { cn } from "@/lib/utils";
 
@@ -50,7 +51,7 @@ function TableCoverageItem({
   color: string;
   onOpenDoc: (c: CoverageItem, productId: string) => void;
 }) {
-  const hasDoc = Boolean(item.source_url);
+  const href = sourceHref(item.source_url, item.page);
   const pageText = item.page != null ? `P.${item.page}` : null;
 
   return (
@@ -60,7 +61,7 @@ function TableCoverageItem({
         style={{ background: color }}
       />
       <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5">
-        {hasDoc ? (
+        {href ? (
           <div className="inline-flex flex-wrap items-center gap-1">
             <button
               type="button"
@@ -86,7 +87,7 @@ function TableCoverageItem({
               </span>
             )}
             <a
-              href={item.source_url}
+              href={href}
               target={`doc_viewer_${productId.replace(/[^a-zA-Z0-9_-]/g, "_")}`}
               rel="noreferrer"
               onClick={(e) => e.stopPropagation()}
@@ -229,12 +230,14 @@ export default function ProductTable({
     limitText?: string;
     quote?: string;
     productId?: string;
+    coverageIndex?: number;
   }>({
     isOpen: false,
   });
 
   const handleOpenDoc = (c: CoverageItem, productId: string) => {
-    if (!c.source_url) return;
+    if (!sourceHref(c.source_url, c.page)) return;
+    const coverageIndex = products.find(product => product.id === productId)?.coverage.indexOf(c);
     setActiveDoc({
       isOpen: true,
       pdfUrl: c.source_url,
@@ -244,6 +247,7 @@ export default function ProductTable({
       limitText: c.limit,
       quote: c.quote,
       productId,
+      coverageIndex,
     });
   };
 
@@ -482,6 +486,7 @@ export default function ProductTable({
         limitText={activeDoc.limitText}
         quote={activeDoc.quote}
         productId={activeDoc.productId}
+        coverageIndex={activeDoc.coverageIndex}
       />
     </div>
   );

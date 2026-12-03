@@ -7,6 +7,7 @@ export interface ReviewedExcerpt {
   source: string;
   scope: string;
   checked_at: string;
+  highlight_segments?: readonly string[];
 }
 const reviews: Readonly<Record<string, Readonly<Record<string, ReviewedExcerpt>>>> = reviewedExcerpts;
 

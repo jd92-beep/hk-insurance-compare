@@ -55,3 +55,31 @@ test('other tiers, channels and options are never a selected tier fallback', () 
   assert.equal(scopePlanText('產品保費 HK$580 起',tiers[0],tiers,'premium'),null);
   assert.equal(comparableTiers(get('travel-starr')).some(tier=>tier.name.includes('Bupa')), false);
 });
+
+test('abbreviated B and C amounts belong to their own MSIG columns', () => {
+  const product = get('travel-msig');
+  assert.deepEqual(values(product, '計劃A HK$3,000／B HK$2,000／C HK$500'), [
+    'HK$3,000', 'HK$2,000', 'HK$500', null,
+  ]);
+});
+
+test('conditions inside one plan stay in that plan even when separated by semicolons or slashes', () => {
+  const product = get('domestic-helper-msig');
+  const [basic, standard, enhanced] = values(product, product.coverage[2].limit);
+  assert.equal(basic, null);
+  assert.match(standard, /25,000.*15,000.*包括日間手術/);
+  assert.doesNotMatch(standard, /HK\$30,000|HK\$20,000/);
+  assert.match(enhanced, /30,000.*20,000.*包括日間手術/);
+  assert.doesNotMatch(enhanced, /HK\$25,000|HK\$15,000/);
+});
+
+test('MSIG iHelper assigns both policy periods to the published premium for each plan', () => {
+  const product = get('domestic-helper-msig');
+  const tiers = comparableTiers(product);
+  const base = tiers.map(tier => scopePlanText(product.premium_range, tier, tiers, 'premium')?.text);
+  assert.deepEqual(base, [
+    '1年 HK$380/2年 HK$688(未包括保監局徵費)',
+    '1年 HK$568/2年 HK$1,028(未包括保監局徵費)',
+    '1年 HK$750/2年 HK$1,350(未包括保監局徵費)',
+  ]);
+});

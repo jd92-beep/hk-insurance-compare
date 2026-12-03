@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "89c666feb3f89fab0301312804571c8a92126e8e6821ce944b37249f75ecbb17",
+  "source_dataset_sha256": "37c48cd6e39e90c03756f75b4004b34bd70326a4cdab1dbe02192e6b62fac50e",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
@@ -33693,12 +33693,10 @@
     {
       "id": "pet-zurich",
       "category": "pet",
-      "name": "蘇黎世「伴侶寵物保障」",
+      "name": "蘇黎世香港寵物保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://buy.zurich.com.hk"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -33719,13 +33717,10 @@
     {
       "id": "pet-avo",
       "category": "pet",
-      "name": "Avo 寵物保障計劃",
+      "name": "Avo 香港寵物保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.avo.com.hk/zh-hk/pet-insurance",
-        "https://www.heyavo.com/zh-hk/products/pet"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -33882,12 +33877,10 @@
     {
       "id": "domestic-helper-starr",
       "category": "domestic-helper",
-      "name": "司達保險「家家傭」僱傭保障",
+      "name": "司達香港家傭保險（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.starrinsurance.com.hk/"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -35216,12 +35209,10 @@
     {
       "id": "home-starr",
       "category": "home",
-      "name": "司達保險「泰安心」家居保",
+      "name": "司達香港家居保險（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.starrinsurance.com.hk/"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -35387,12 +35378,10 @@
     {
       "id": "pet-allianz",
       "category": "pet",
-      "name": "安聯「安聯寵物保」",
+      "name": "安聯香港寵物保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.allianz.com.hk/zh-hk/personal/pet-insurance.html"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -36201,12 +36190,10 @@
     {
       "id": "life-chubb-life",
       "category": "life",
-      "name": "安達人壽「康健定期壽險」",
+      "name": "安達人壽香港定期壽險（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.chubb.com/hk-en/personal/term-life-insurance.html"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -36227,12 +36214,10 @@
     {
       "id": "critical-illness-chubb-life",
       "category": "critical-illness",
-      "name": "安達人壽「摯為您危疾保」",
+      "name": "安達人壽香港危疾保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.chubb.com/hk-en/personal/critical-illness-protection.html"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -36253,12 +36238,10 @@
     {
       "id": "critical-illness-za-insure",
       "category": "critical-illness",
-      "name": "眾安人壽「ZA 危疾保」",
+      "name": "眾安人壽香港危疾保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://insure.za.group/v2/hk"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -36279,12 +36262,10 @@
     {
       "id": "accident-generali",
       "category": "accident",
-      "name": "忠意保險「智選個人意外保」",
+      "name": "忠意香港個人意外保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.generali.com.hk/EN_US/accident-and-hospital-care/personal-accident-insurance-plan"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -36305,12 +36286,10 @@
     {
       "id": "accident-sun-life",
       "category": "accident",
-      "name": "永明金融「自在生活意外保」",
+      "name": "永明香港意外保障（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.sunlife.com.hk/en/insurance/health/accident-and-disability/"
-      ],
+      "source_candidates": [],
       "counts": {
         "missing-source": 1
       },
@@ -36331,7 +36310,7 @@
     {
       "id": "high-end-zurich-medelite",
       "category": "high-end-medical",
-      "name": "蘇黎世「智選卓逸」醫療保障",
+      "name": "蘇黎世香港高端醫療（原產品名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [],

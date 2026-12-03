@@ -2,22 +2,22 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`371357bdee5fe463df76127c498dfb53ea9521a37e00025dbc2656aac6ca11cb`。
+審核日期：2026-12-04；資料 SHA-256：`78e9e1e2edd69d1edf0529168965d9f93bc633fb235eb9dc1c106d90bb145879`。
 
-162 款產品、11 類、232 份 PDF；逐項檢查 3354 個保障／citation 引用。
+162 款產品、11 類、235 份 PDF；逐項檢查 3399 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1440 |
-| literal-match | 926 |
-| missing-source | 764 |
+| external-only | 1448 |
+| literal-match | 969 |
+| missing-source | 758 |
 | no-quote | 9 |
 | no-text | 49 |
 | not-found | 166 |
 
-同一 quote 被不同保障重用的引用：259。每一項仍需人工核對。
+同一 quote 被不同保障重用的引用：258。每一項仍需人工核對。
 
 ## 每款產品覆核清單
 
@@ -29,7 +29,7 @@
 | travel-avo | travel | 14 | 0 | 0 | 未核實 |
 | travel-boc-group-insurance | travel | 10 | 3 | 2 | 未核實 |
 | travel-blue-cross | travel | 4 | 0 | 4 | 未核實 |
-| travel-cntaiping | travel | 0 | 1 | 0 | 未核實 |
+| travel-cntaiping | travel | 9 | 1 | 0 | 未核實 |
 | travel-chubb | travel | 8 | 2 | 9 | 未核實 |
 | travel-dah-sing | travel | 8 | 6 | 0 | 未核實 |
 | travel-fwd | travel | 18 | 0 | 0 | 未核實 |
@@ -85,7 +85,7 @@
 | topup-fwd-supplementary | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-prudential-mediextra | top-up-medical | 4 | 0 | 0 | 未核實 |
 | home-axa | home | 4 | 2 | 9 | 未核實 |
-| home-avo | home | 6 | 6 | 4 | 未核實 |
+| home-avo | home | 9 | 6 | 3 | 未核實 |
 | home-boc-group-insurance | home | 1 | 4 | 9 | 未核實 |
 | home-blue-cross | home | 3 | 0 | 0 | 未核實 |
 | home-china-taiping | home | 3 | 1 | 0 | 未核實 |
@@ -99,7 +99,7 @@
 | life-aia | life | 7 | 11 | 0 | 未核實 |
 | life-axa | life | 19 | 11 | 3 | 未核實 |
 | life-boc-life | life | 2 | 11 | 2 | 未核實 |
-| life-blue | life | 0 | 11 | 0 | 未核實 |
+| life-blue | life | 0 | 7 | 0 | 未核實 |
 | life-bowtie | life | 3 | 12 | 3 | 未核實 |
 | life-china-life-overseas | life | 18 | 12 | 0 | 未核實 |
 | life-fwd | life | 2 | 8 | 6 | 未核實 |
@@ -111,7 +111,7 @@
 | critical-illness-aia | critical-illness | 3 | 10 | 8 | 未核實 |
 | critical-illness-axa | critical-illness | 3 | 11 | 3 | 未核實 |
 | critical-illness-boc-life | critical-illness | 9 | 7 | 7 | 未核實 |
-| critical-illness-blue | critical-illness | 0 | 9 | 0 | 未核實 |
+| critical-illness-blue | critical-illness | 0 | 8 | 0 | 未核實 |
 | critical-illness-bowtie | critical-illness | 3 | 12 | 0 | 未核實 |
 | critical-illness-fwd | critical-illness | 4 | 9 | 7 | 未核實 |
 | critical-illness-hsbc-life | critical-illness | 5 | 14 | 0 | 未核實 |
@@ -176,7 +176,7 @@
 | life-chubb-life | life | 0 | 1 | 0 | 未核實 |
 | critical-illness-chubb-life | critical-illness | 0 | 1 | 0 | 未核實 |
 | critical-illness-za-insure | critical-illness | 0 | 1 | 0 | 未核實 |
-| accident-generali | accident | 0 | 1 | 0 | 未核實 |
+| accident-generali | accident | 31 | 0 | 0 | 未核實 |
 | accident-sun-life | accident | 0 | 1 | 0 | 未核實 |
 | high-end-zurich-medelite | high-end-medical | 0 | 1 | 0 | 未核實 |
 | high-end-sun-life-prestige | high-end-medical | 3 | 0 | 0 | 未核實 |
@@ -258,6 +258,7 @@
 | `bupa-vhis-f00040-plandoc-c.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
 | `bupaglobal-elite-hkx-20250616-membership-guide.pdf` | 未核實 | — | — |
 | `cdn-product_20brochure_20-_20za_20life-tc.pdf` | 未核實 | — | — |
+| `china-taiping-hk-comprehensive-travel-2019-policy.pdf` | 未核實 | — | — |
 | `china-taiping-hk-domestic-care-proposal-072013.pdf` | 未核實 | — | — |
 | `china-taiping-hk-private-motor-policy-specimen.pdf` | 未核實 | — | — |
 | `china-taiping-icbc-domestic-care-2021-leaflet.pdf` | 未核實 | — | — |
@@ -300,6 +301,8 @@
 | `fwd-mytravel-tmt-b-2026-003-current-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) |
 | `fwd-mytravel_insurance_brochure_updated.pdf` | 未核實 | — | — |
 | `fwd-vprime-premier.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `generali-hk-bravo-ipa-benefits-and-premium.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://bravo.generali.com.hk/ipa1?lang=en) |
+| `generali-hk-bravo-ipa-ipz-202407.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://bravo.generali.com.hk/ipa1?lang=en) |
 | `generali-hk-bravo-travel-protector-btj-202505.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.generali.com.hk/EN_US/travel-and-study-aboard/bravo-travel-protector) |
 | `generali-hk-domestic-helper-dhip-202407.pdf` | 未核實 | — | — |
 | `hang-seng-hk-chubb-travelsure-single-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.hangseng.com/zh-cn/personal/insurance-mpf/travel-ins/travelsure/) |

@@ -1267,36 +1267,123 @@
       "category": "travel",
       "insurer": "China Taiping",
       "insurer_zh": "中國太平",
-      "product_name": "China Taiping Hong Kong Travel Insurance (identity unconfirmed)",
-      "product_name_zh": "中國太平香港旅遊保險（原收錄名稱待核）",
+      "product_name": "Taiping Comprehensive Travel Insurance Scheme (historical wording available)",
+      "product_name_zh": "中國太平「太平旅遊寶」（舊版條款參考）",
       "plan_tiers": [],
       "premium_range": "保費未核實",
       "premium_available": false,
-      "premium_notes": "須確認產品正式名稱、旅程類型及適用渠道，才能核對相符保費。",
+      "premium_notes": "尚未核到現行直銷費率或相符承保表。舊冊子費率不納入保費比較。",
       "key_terms": [
-        "須確認與原收錄名稱對應的香港保單、條款版號和承保表。"
+        "2019版：除承保表另註明，旅程須由香港出發。",
+        "2019版：尊貴、優越及標準計劃單次最多連續182日，中國計劃單次最多連續60日。",
+        "2019版：全年多次旅程須在保險期內由香港出發及返回香港，每次最多連續100日。",
+        "2019版：如不返回香港，單程保障以預定到達最終目的地後7日或原定保險期屆滿嘅較早者為準。",
+        "2019版：國際救援醫生同主診醫生認為須入院，而受保人未能繳付按金，可按條文獲墊支或擔保最多 USD6,500；可被要求提供信用擔保。",
+        "2019版：個人責任索償須盡快書面通知，事發後最遲14日。"
       ],
       "exclusions": [
-        "未取得與此紀錄相符的保單，主要不保事項待核。"
+        "2019版：一般不保包括已有病狀，連先天性或遺傳狀況。",
+        "2019版：一般不保包括戰爭、侵略、內亂同直接參與暴亂或恐怖活動；須按完整條文分辨相應情況。",
+        "2019版：已知道或應該知道有機會令行程取消或縮短嘅情況，必須在知情前已投保。"
       ],
-      "source_urls": [],
-      "documents_found": [],
+      "source_urls": [
+        "https://www.cntaiping.com/upload/cms/hk/202406/13154320wgqg.pdf",
+        "https://hkyingtak.com.hk/wp-content/uploads/2025/02/%E9%99%84%E4%BB%B6-%E6%96%B0%E5%A4%AA%E5%B9%B3%E6%97%85%E9%81%8A%E4%BF%9D%E6%A2%9D%E6%AC%BE.pdf"
+      ],
+      "documents_found": [
+        "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+        "太平集團官網香港《新太平旅遊寶》舊冊子"
+      ],
       "coverage": [
         {
-          "item": "保障金額及條件",
-          "limit": "未核實：原資料未能與相符香港保單、計劃級別及承保表對上。",
-          "quote": ""
+          "item": "現行保障及賠償額",
+          "limit": "未核實：請按所持保障表核對。下列有原文高亮嘅條款屬2019歷史版本。"
         }
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "2019版：除承保表另註明，旅程須由香港出發。",
+          "claim_field": "key_terms[0]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=10",
+          "page": 10,
+          "quote": "除非「承保表」內特別註明，否則本「保單」只適用於由「香港」出發的旅程。"
+        },
+        {
+          "claim_summary": "2019版：尊貴、優越及標準計劃單次最多連續182日，中國計劃單次最多連續60日。",
+          "claim_field": "key_terms[1]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=10",
+          "page": 10,
+          "quote": "尊貴計劃 、 優越計劃及標準計劃 ， 最長保險期為連續一百  八十二 (182) 天 ；  ii)   中國計劃 最長保險期為連續 六十 ( 60 ) 天 。"
+        },
+        {
+          "claim_summary": "2019版：全年多次旅程須在保險期內由香港出發及返回香港，每次最多連續100日。",
+          "claim_field": "key_terms[2]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=10",
+          "page": 10,
+          "quote": "全年多次旅遊保障，只適用於在「保險期」內由「香港」出發及  返回「香港」 ，且不超過 連續 一百   (100) 天的多次來回旅程。"
+        },
+        {
+          "claim_summary": "2019版：如不返回香港，單程保障以預定到達最終目的地後7日或原定保險期屆滿嘅較早者為準。",
+          "claim_field": "key_terms[3]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=11",
+          "page": 11,
+          "quote": "倘「被保險人」不返回「香港」，保障將不遲於由「被保險人」到達最 終目的預定時間後七 (7) 天或原定「保險期」屆滿時終止，二者以較早者  為準。"
+        },
+        {
+          "claim_summary": "2019版：國際救援醫生同主診醫生認為須入院，而受保人未能繳付按金，可按條文獲墊支或擔保最多 USD6,500；可被要求提供信用擔保。",
+          "claim_field": "key_terms[4]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=9",
+          "page": 9,
+          "quote": "在「被保險人」的主診醫生及國際救援之醫生的共同建議下，認為「被  保險人」 需入住 「 醫院 」 ，而 「被保險人」 又無法支付住院按金的情況下，  國際救援將墊支高達美金   6,500   元之住院按金或作為該筆住院按金之擔  保人，唯國際救援 有權在 墊支 前要求 「被保險人」或其家屬 / 代表 提供有  效的信用 擔保。"
+        },
+        {
+          "claim_summary": "2019版：個人責任索償須盡快書面通知，事發後最遲14日。",
+          "claim_field": "key_terms[5]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=12",
+          "page": 12,
+          "quote": "個人責任提出之索償，則須儘早以書  面通知 「本公司」 ，最遲亦不得 在導致索償之事件發生後超過十  四 (14) 天 。"
+        },
+        {
+          "claim_summary": "2019版：一般不保包括已有病狀，連先天性或遺傳狀況。",
+          "claim_field": "exclusions[0]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=12",
+          "page": 12,
+          "quote": "任何「已存在的病狀」包括先天性或遺傳狀況。"
+        },
+        {
+          "claim_summary": "2019版：一般不保包括戰爭、侵略、內亂同直接參與暴亂或恐怖活動；須按完整條文分辨相應情況。",
+          "claim_field": "exclusions[1]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=12",
+          "page": 12,
+          "quote": "騷亂或罷工、戰爭 ( 不論已宣戰與否 ) 、侵略、外敵行動、內戰、革命、  內亂 ； 直接參與罷工 、 暴亂 、 內亂 或 「 恐怖活動 」 。"
+        },
+        {
+          "claim_summary": "2019版：已知道或應該知道有機會令行程取消或縮短嘅情況，必須在知情前已投保。",
+          "claim_field": "exclusions[2]",
+          "document": "中國太平香港《新太平旅遊寶保險單條款》2019 年版（公開歷史副本）",
+          "url": "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=10",
+          "page": 10,
+          "quote": "只有在 「被保險人」 知道或應該知道任何可能導致 取消 旅程或 縮短旅程  的情況 之前 投保 本「保單」 ，保 障才生效。"
+        }
+      ],
       "record_status": "unverified",
       "review_notes": [
         "2026-12-02：移除欠缺當前可核實證據的價格、優惠及全國住院支援承諾；原保額和資格仍待核實。",
         "2026-12-02：移除保障表中未核實的內地醫院免押金及醫療金額主張；相關計劃和條款待逐項核對。",
         "2026-12-04：原稱「樂悠遊」未能從相符香港保單證實。原引用含家居產品文件，已撤下未能核對的金額、無限額、計劃級別及購買入口。核到「萬事太平旅遊寶」和其他渠道產品，身份及條款分開。",
-        "2026-12-04：美亞香港公開條款明列「教協樂悠遊」承保人。太平香港「萬事太平旅遊寶」公開條款及另一渠道「太平旅遊寶」冊子各有自己的名稱及承保範圍，未將其保障或價錢套用入原紀錄。"
+        "2026-12-04：美亞香港公開條款明列「教協樂悠遊」承保人。太平香港「萬事太平旅遊寶」公開條款及另一渠道「太平旅遊寶」冊子各有自己的名稱及承保範圍，未將其保障或價錢套用入原紀錄。",
+        "2026-12-04：太平香港英文官網首頁列太平旅遊寶，舊頁110848與首頁所連111136未能直接開啟。已核對太平集團官方香港舊冊子及2019旅行社公開太平保單，歷史 182／60／100 日等條款有逐行原文；2023 年旅行社冊子只列三個全球計劃。現行比較金額及保費維持待核。"
       ],
-      "note": "原收錄稱「樂悠遊」。美亞香港早期保單列「教協樂悠遊」由美亞承保；中國太平香港另有「太平旅遊寶」及「萬事太平旅遊寶」等產品。須確認舊記錄具體對應邊一份香港保單。"
+      "note": "太平香港列出「太平旅遊寶」。本站提供2019版條款作版本參考；最新適用保障表、保費及投保渠道待核。舊收錄「樂悠遊」未能確認同款，另有郵輪專用「太平樂悠郵」。",
+      "source_document_version": "2019 版第1至13頁（歷史副本）；現行保單及承保表未確認"
     },
     {
       "id": "travel-chubb",
@@ -13609,12 +13696,12 @@
           "quote": "個人電腦設備、遊戲主機及配件  自選保障   （電子產品）  每保單年度   10,000  a)   個人電腦設備、遊戲主機   每件   3,000 （   3   件為限 ）  b)   配件   每項物品及總額   1,000"
         },
         {
-          "item": "自選：毛孩保障／美食家／WFH／家傭+／兒童保障／戶外擺設／樓宇",
-          "limit": "各設自訂保障額（詳見官網自選保障列表及保單條款）",
+          "item": "其他家居自選保障",
+          "limit": "官網列美食家、WFH、家傭+、兒童保障、戶外擺設及樓宇等自選項目，按住戶類型及所選保障適用。",
           "source_url": "https://www.heyavo.com/zh-hk/products/home",
           "document_name": "Avo 安我保險「家居保障」產品頁",
           "page": null,
-          "quote": "基本 710.00 港元/年 簡單入門之選，為你提供基本必要家居保險保障，包括家居財物、清理碎礫及臨時居所費用等 ｜ 升級 熱門 800.00 港元/年 最靈活選擇，可彈性調整保額及自由組合多款自選保障，真正為你而設的家居保險"
+          "quote": ""
         },
         {
           "item": "業主（出租）計劃：租金損失、業主法律責任、清理碎礫",
@@ -13679,6 +13766,30 @@
           "document_name": "",
           "page": null,
           "quote": ""
+        },
+        {
+          "item": "自選：寵物臨時居所（毛孩保障）",
+          "limit": "自住「毛孩保障」自選項目，每保單年度最高 HK$30,000，每日最高 HK$1,000，須符合家居不宜居住及適用條款。",
+          "quote": "寵物臨時居所   自選保障   （毛孩保障）   每保單年度   30,000  每日   1,000",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 1
+        },
+        {
+          "item": "自選：寵物主人法律責任（毛孩保障）",
+          "limit": "自住「毛孩保障」分項最高 HK$500,000，按在港意外造成合資格第三者損傷或財物損壞嘅法律責任。",
+          "quote": "寵物主人法律責任   自選保障   （毛孩保障）   分項上限   500,000",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=2",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 2
+        },
+        {
+          "item": "自選：寵物意外身故（毛孩保障）",
+          "limit": "自住「毛孩保障」每隻寵物 HK$5,000，每保單年度上限 HK$10,000，只限保單指定意外。",
+          "quote": "意外死亡   -   寵物   自選保障   （毛孩保障）   每保單年度   10,000  每隻寵物   5,000",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=2",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 2
         }
       ],
       "premium_range": "官網即時報價；保費主要隨自訂保額及自選保障增減，而非單位呎數",
@@ -13794,7 +13905,8 @@
         "buy_url": "https://www.heyavo.com/zh-hk/products/home"
       },
       "review_notes": [
-        "2026-10-02：隔離 7 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。"
+        "2026-10-02：隔離 7 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
+        "2026-12-04：按香港自住 HOM-O 保障表逐項拆開毛孩保障嘅寵物臨時居所、主人法律責任及意外身故。只在家居自選保障中展示。"
       ],
       "record_status": "unverified"
     },
@@ -17230,14 +17342,6 @@
           "quote": ""
         },
         {
-          "item": "意外身故雙倍賠償",
-          "limit": "簽收保單或收到保單簽發通知，以較早者起計嘅緊接21個曆日內，保單持有人可經 Blue 客戶服務平台申請取消，退回已繳保費及徵費。",
-          "source_url": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=1",
-          "document_name": "Blue 香港 TL3 保單條款 BBNTLR31-PPEN-260519",
-          "page": 1,
-          "quote": "whichever is the earlier"
-        },
-        {
           "item": "末期疾病保障",
           "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
           "source_url": "",
@@ -17279,35 +17383,35 @@
         },
         {
           "item": "保障年期 / 續保",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "保障期可選5、10、15或20年，或者至65歲；合資格續保條件另見 TL3 保證續保。",
+          "source_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=1",
+          "document_name": "Blue 香港 TL3 產品概要 BBNTLR31-PSEN-260519",
+          "page": 1,
+          "quote": "Policy Benefit Term 5/10/15/20 years, or to age 65"
         },
         {
           "item": "投保 / 繕發年齡",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "投保年齡18至65歲，須持香港身份證並有香港住宅地址；須在香港投保。",
+          "source_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=2",
+          "document_name": "Blue 香港 TL3 產品概要 BBNTLR31-PSEN-260519",
+          "page": 2,
+          "quote": "Hong Kong identity card holders with a residential address in Hong Kong"
         },
         {
           "item": "保單貨幣",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "保單以港元計。",
+          "source_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=1",
+          "document_name": "Blue 香港 TL3 產品概要 BBNTLR31-PSEN-260519",
+          "page": 1,
+          "quote": "Policy Currency Hong Kong Dollars"
         },
         {
           "item": "保費結構 / 繳費",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "保費繳付期同所選保障期，可以月繳或年繳；實際保費由承保人報價。",
+          "source_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=1",
+          "document_name": "Blue 香港 TL3 產品概要 BBNTLR31-PSEN-260519",
+          "page": 1,
+          "quote": "Premium Payment Term Same as selected Policy Benefit Term"
         },
         {
           "item": "非吸煙者保費特惠",
@@ -17327,11 +17431,11 @@
         },
         {
           "item": "TL3 冷靜期取消",
-          "limit": "產品概要列明冷靜期內可取消保單並退回已繳保費及徵費；具體開始日期及提交方式按產品概要和保單條款。",
-          "source_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=2",
-          "document_name": "WeCare Term Life Protection Plan TL3 Product Summary (BBNTLR31-PSEN-260519, Hong Kong, 19 May 2026)",
-          "page": 2,
-          "quote": "You have the right to cancel the Policy and obtain a refund of any premium(s) and levy paid"
+          "limit": "保單送達或收到簽發通知（以較早者為準）後緊接21個曆日內，保單持有人可經 Blue 客戶服務平台取消，按條款退回已繳保費及徵費。",
+          "source_url": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=1",
+          "document_name": "Blue 香港 TL3 保單條款 BBNTLR31-PPEN-260519",
+          "page": 1,
+          "quote": "whichever is the earlier"
         }
       ],
       "premium_range": "官網設即時報價器（輸入年齡、性別、吸煙狀況、保障額及年期即時報價）",
@@ -17339,7 +17443,7 @@
       "premium_notes": "TL3 保費於同一繳付期不變，續保時按受保人年齡及適用費率調整；個人實際保費須向 Blue 報價。",
       "key_terms": [
         "純定期人壽，無儲蓄成分",
-        "保障期內保費固定，續保時按年齡重新釐定",
+        "同一保費繳付期內保費固定；續保時按受保人當時年齡及 Blue 適用費率調整。",
         "Blue Insurance Limited 為香港首間獲保監局發牌網上人壽保險公司",
         "TL3 自動續保：於受保人96歲前的保障期末續保，最高保障至100歲；續保須繳保費，詳見條款。",
         "第5.2條：除首期保費外，保費到期日起有30個曆日寬限期；寬限期內索償可扣除逾期保費。寬限期後仍未付，保單可由首個欠繳到期日起終止。",
@@ -17394,10 +17498,10 @@
         {
           "claim_summary": "TL3 260519 第3.1條：由簽發或復效（以較遲者為準）起計36個月內自殺身故，不付身故賠償；只退回自保單生效或復效（以較遲者為準）起所繳的總保費，扣除任何欠款。",
           "claim_field": "exclusions[0]",
-          "document": "Blue 香港 TL3 保單條款（260519；官網索引）",
-          "page": null,
-          "url": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf",
-          "quote": ""
+          "document": "Blue 香港 TL3 保單條款 BBNTLR31-PPEN-260519",
+          "page": 2,
+          "url": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
+          "quote": "within thirty six (36) months"
         },
         {
           "claim_summary": "第5.2條：除首期保費外，保費到期日起有30個曆日寬限期；寬限期內索償可扣除逾期保費。寬限期後仍未付，保單可由首個欠繳到期日起終止。",
@@ -17423,7 +17527,8 @@
         "2026-12-02：缺少對應官方證據或與現行資料衝突的舊主張已移除；其他未逐項核實的資料仍需覆核。",
         "2026-12-02：隔離跨產品重複的通用保障及條款描述，適用性未按本產品和版本證實；原值保留於覆核存檔。其餘保障、保費及不保事項尚未全部逐項核實。",
         "2026-12-04：Blue 香港 TL3 260519 索引確認自殺條款包括欠款扣減；2023年摘要列24個月屬較舊版本。260519 原檔未能下載，未加站內高亮。",
-        "2026-12-04：按 TL3 260519 正文索引核對冷靜期、欠繳寬限及復效條件。原檔受阻，外部引用只供核對相應版本。"
+        "2026-12-04：按 TL3 260519 正文索引核對冷靜期、欠繳寬限及復效條件。原檔受阻，外部引用只供核對相應版本。",
+        "2026-12-04：移除誤載冷靜期內容嘅「意外身故雙倍賠償」項目，合併返正確條款。按260519版概要核投保年齡、身份、幣種、年期及繳費頻率；保單正文為 BBNTLR31-PPEN-260519。實際保費仍須經個人報價。"
       ],
       "record_status": "unverified"
     },
@@ -20638,11 +20743,11 @@
         },
         {
           "item": "深切治療（ICU）",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "其他疾病可符合特別疾病保障，須使用侵入性生命維持儀器連續至少120小時並符合合資格深切治療定義。與其他特別疾病相關時，同一情況按條款只付該特別疾病所對應一項。",
+          "source_url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=35",
+          "document_name": "Blue 香港 WeCare 109% 保單樣本 BBNRCR00-PPEN-260707",
+          "page": 35,
+          "quote": "for one hundred and twenty (120) or more consecutive hours"
         },
         {
           "item": "心臟及中風額外保障",
@@ -20697,15 +20802,16 @@
         "保單貨幣：港元",
         "等候期：60個曆日",
         "網上投保：只須回答簡單健康問題，免驗身，最快即日生效",
-        "特別疾病賠償後1年內因該疾病引致之危疾，危疾賠償會扣除已付特別疾病賠償",
+        "危疾賠償須按主約扣減已付或應付嘅特別疾病賠償：相關特別疾病引致或促成危疾，或已為其他疾病（深切治療）支付賠償，而危疾在指定一年限期內確診。",
         "WeCare 109%：合資格良性腫瘤（經手術切除）列為特別疾病，賠償以保單條款為準。",
         "WeCare 109%：危疾賠償已付或應付時計劃自動終止。",
         "第2.5條：簽發或復效（以較遲者為準）滿一年後，繳費期內被裁員或遣散且符合條件，可申請延長寬限期至下期保費到期日起最多一年。同一保單只可行使一次。",
-        "第2.5條：須喺工作終止後30個曆日內提交有效證明，之前須連續受僱最少6個月；延長寬限期內嘅索償可扣除逾期保費。"
+        "第2.5條：須喺工作終止後30個曆日內提交有效證明，之前須連續受僱最少6個月；延長寬限期內嘅索償可扣除逾期保費。",
+        "第4.1條：盡快提出索償；指定身故、危疾或特別疾病嘅證明須於身故或確診日起90個曆日內提交。"
       ],
       "exclusions": [
-        "WeCare 109%：危疾／特別疾病等候期為60個曆日，按保單所列起算日及病徵條款處理。",
-        "詳細不保事項載於保單條款（Blue 官網提供保單條款下載）",
+        "危疾或特別疾病徵兆或病徵如在保單簽發或最近復效（以較遲者為準）後60個曆日內出現，第3.2條列明不付該危疾或特別疾病保障。",
+        "第3.3條：由已有或先天病況、受酒精或指定藥物影響、HIV等因素引致或促成嘅危疾或特別疾病不保；合資格處方用藥、指定輸血或職業感染及恩恤身故按例外條款。",
         "第2.5條：失業延繳保費安排不適用於自僱、自願離職式裁減或因紀律處分而終止受僱。",
         "第3節：如喺中國內地醫院確診危疾或特別疾病，須為按條款指定嘅三級甲等醫院。其他地區要求按保單。"
       ],
@@ -20744,12 +20850,12 @@
           "url": "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-insurance-plan"
         },
         {
-          "claim_summary": "WeCare 109%：危疾／特別疾病等候期為60個曆日，按保單所列起算日及病徵條款處理。",
+          "claim_summary": "危疾或特別疾病徵兆或病徵如在保單簽發或最近復效（以較遲者為準）後60個曆日內出現，第3.2條列明不付該危疾或特別疾病保障。",
           "claim_field": "exclusions[0]",
-          "document": "Blue 香港 WeCare 109% 產品概要（2026-11-12；官網索引）",
-          "page": null,
-          "url": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
-          "quote": ""
+          "document": "Blue 香港 WeCare 109% 保單樣本 BBNRCR00-PPEN-260707",
+          "page": 4,
+          "url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
+          "quote": "within sixty (60) calendar days from"
         },
         {
           "claim_summary": "第2.5條：簽發或復效（以較遲者為準）滿一年後，繳費期內被裁員或遣散且符合條件，可申請延長寬限期至下期保費到期日起最多一年。同一保單只可行使一次。",
@@ -20782,6 +20888,22 @@
           "page": 5,
           "url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
           "quote": "third level first class"
+        },
+        {
+          "claim_summary": "第3.3條：由已有或先天病況、受酒精或指定藥物影響、HIV等因素引致或促成嘅危疾或特別疾病不保；合資格處方用藥、指定輸血或職業感染及恩恤身故按例外條款。",
+          "claim_field": "exclusions[1]",
+          "document": "Blue 香港 WeCare 109% 保單樣本 BBNRCR00-PPEN-260707",
+          "page": 5,
+          "url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "quote": "No benefit (except Compassionate Death Benefit) shall be payable"
+        },
+        {
+          "claim_summary": "第4.1條：盡快提出索償；指定身故、危疾或特別疾病嘅證明須於身故或確診日起90個曆日內提交。",
+          "claim_field": "key_terms[13]",
+          "document": "Blue 香港 WeCare 109% 保單樣本 BBNRCR00-PPEN-260707",
+          "page": 5,
+          "url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "quote": "within ninety (90) calendar days"
         }
       ],
       "official_buy_url": "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan",
@@ -20791,7 +20913,8 @@
         "2026-12-02：缺少對應官方證據或與現行資料衝突的舊主張已移除；其他未逐項核實的資料仍需覆核。",
         "2026-12-04：移除前版本混入的 3-in-1 90日不保；改以 WeCare 109% 官方摘要60日等候期及同款樣本恩恤身故條款。兩份原檔下載仍受阻。",
         "2026-12-04：按 Blue 香港同款產品頁核對期滿回贈資格，移除錯列嘅三合一文件名及2021年版本標籤。現行概要同主約原檔仍待下載。",
-        "2026-12-04：按 260707 樣本及 20261112 產品概要交叉核對失業延繳及內地確診醫院限制。原 PDF 仍待取；保費維持須個人報價。"
+        "2026-12-04：按 260707 樣本及 20261112 產品概要交叉核對失業延繳及內地確診醫院限制。原 PDF 仍待取；保費維持須個人報價。",
+        "2026-12-04：已核60日等候期由簽發或最近復效兩者較後日期起計，亦核合資格深切治療120小時、索償90日及指定不保。兩份現行官方原檔仍回覆403，只維持外部引用。"
       ],
       "record_status": "unverified",
       "source_document_version": "BBNRCR00-PSEN-20261112（產品概要索引；完整現行主約待核）",
@@ -31071,12 +31194,24 @@
       "premium_range": "保費未核實",
       "premium_notes": "未找到與此香港產品相符的現行官方保費表或報價。",
       "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。",
+        "安我「毛孩保障」屬家居保障嘅自選項目。此頁所指獨立寵物保單、保障額及保費仍待核實。"
       ],
       "exclusions": [],
       "documents_found": [],
-      "source_urls": [],
-      "citations": [],
+      "source_urls": [
+        "https://www.heyavo.com/zh-hk/products/home"
+      ],
+      "citations": [
+        {
+          "claim_summary": "安我「毛孩保障」屬家居保障嘅自選項目。此頁所指獨立寵物保單、保障額及保費仍待核實。",
+          "claim_field": "key_terms[1]",
+          "document": "安我香港家居保障官方產品頁",
+          "page": null,
+          "url": "https://www.heyavo.com/zh-hk/products/home",
+          "quote": "寵物、美酒都有保障"
+        }
+      ],
       "coverage": [
         {
           "item": "保障資料",
@@ -31087,11 +31222,12 @@
       "review_notes": [
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
         "2026-12-02：搜尋未找到與本記錄名稱相符的香港官方產品文件；原保障、保費及優惠欠缺相應來源，已隔離。未找到文件不代表產品已停售。",
-        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。"
+        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。",
+        "2026-12-04：舊寵物產品頁回覆404。已用安我香港家居保單及 HOM-O 保障表確認「毛孩保障」係自選家居保障。消委會566期原始表實際列安我為家傭保障、OneDegree 為寵物保險；此調查不足以判斷安我有冇提供其他年代嘅獨立寵物計劃。"
       ],
       "record_status": "unverified",
       "premium_available": false,
-      "note": "舊記錄列為獨立寵物計劃。已核 Avo 香港有獨立家居保障原文；未取得對應嘅寵物保單。"
+      "note": "未核實舊記錄所指獨立寵物保單。安我有「毛孩保障」，屬家居保障嘅自選項目，保障及條款見安我家居計劃。"
     },
     {
       "id": "pet-fwd",
@@ -32177,7 +32313,8 @@
         "第4.1條：須在可行下盡快提出索償及交證明，索償證明須於索償事故起計90日內提交。",
         "TA3.PP.01 第8.6條：永久遷離香港，或在港外連續逗留180日或以上，須在變更後30個工作日內通知 Blue；按該條款終止保障及退還未滿期保費。",
         "第2.7條：加保生效後30日內確診指定傳染病，該項利益受上一保障期保額2%上限限制。",
-        "第8.5條：更改職務、工作狀況、職業或兼職須在變更後30個工作日內通知 Blue。按新職業能否承保，保費、條款或保單效力可受影響。"
+        "第8.5條：更改職務、工作狀況、職業或兼職須在變更後30個工作日內通知 Blue。按新職業能否承保，保費、條款或保單效力可受影響。",
+        "永久完全傷殘定義：自診斷起連續至少180日，完全無法從事有報酬工作或無法在無協助下完成最少3項指定日常活動。"
       ],
       "exclusions": [
         "除恩恤身故保障外，保單列明的不保事項包括故意自傷或自殺、違法行為、戰爭或暴亂、受酒精或藥物影響，以及投保前已有病症。",
@@ -32205,10 +32342,10 @@
         },
         {
           "claim_field": "premium_range",
-          "claim_summary": "保費受職業與保額影響；無固定數字示例",
+          "claim_summary": "Blue PA1 摘要：保費受職業影響，摘要列明年齡不影響費率；實際保費亦按保額與個人報價。",
           "document": "WeCare PA1 product summary TA3.PS.01",
           "page": 3,
-          "quote": "Premium depends on occupation and sum assured.",
+          "quote": "The premium rate will depend on the Life Assured’s occupation and is not affected by age.",
           "url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=3"
         },
         {
@@ -32258,40 +32395,48 @@
           "page": 8,
           "url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
           "quote": "within thirty (30) working days from the date of change."
+        },
+        {
+          "claim_summary": "永久完全傷殘定義：自診斷起連續至少180日，完全無法從事有報酬工作或無法在無協助下完成最少3項指定日常活動。",
+          "claim_field": "key_terms[7]",
+          "document": "Blue 香港 WeCare 個人意外保障計劃 1 保單 TA3.PP.01",
+          "page": 11,
+          "url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=11",
+          "quote": "performing at least 3 of the following daily activities, without assistance"
         }
       ],
       "coverage": [
         {
           "item": "意外身故",
-          "limit": "意外傷害後180日內身故，賠償保額100%，另按條款支付恩恤身故保障。",
-          "source_url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=1",
-          "document_name": "WeCare PA1 product summary TA3.PS.01",
-          "page": 1,
-          "quote": "Accidental death within 180 days: 100% of sum assured."
+          "limit": "意外後180日內身故，按承保表或批註所列最新保額100%減欠款賠付，另付恩恤身故保障。",
+          "source_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=2",
+          "document_name": "Blue 香港 WeCare 個人意外保障計劃 1 保單 TA3.PP.01",
+          "page": 2,
+          "quote": "beneficiary together with Compassionate Death Benefit"
         },
         {
           "item": "指定意外肢體缺失",
-          "limit": "意外後180日內兩肢、雙眼視力或一肢及一眼視力的全部及永久喪失，賠償保額100%；並非所有部分傷殘均受保。",
-          "source_url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=1",
-          "document_name": "WeCare PA1 product summary TA3.PS.01",
-          "page": 1,
-          "quote": "Total and permanent loss of two limbs, sight in both eyes, or one limb and sight in one eye."
+          "limit": "意外後180日內手腕或腳踝以上兩肢、雙眼視力、或一眼視力同一肢全部且不可恢復地喪失或失去使用功能，按最新保額100%減欠款賠付。",
+          "source_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=2",
+          "document_name": "Blue 香港 WeCare 個人意外保障計劃 1 保單 TA3.PP.01",
+          "page": 2,
+          "quote": "two limbs, at or above wrist or ankle joints"
         },
         {
           "item": "永久完全傷殘",
-          "limit": "符合不能從事任何有報酬工作或無法獨立完成指定6項日常活動中3項等條件，並持續至少180日，可獲保額100%。",
-          "source_url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=1",
-          "document_name": "WeCare PA1 product summary TA3.PS.01",
-          "page": 1,
-          "quote": "Disability must persist continuously for at least 180 days from diagnosis."
+          "limit": "須符合意外後180日內發生永久完全傷殘，按最新保額100%減欠款賠付。傷殘定義另要求自診斷起持續至少180日，並符合工作能力或日常活動限制。",
+          "source_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=2",
+          "document_name": "Blue 香港 WeCare 個人意外保障計劃 1 保單 TA3.PP.01",
+          "page": 2,
+          "quote": "Total Permanent Disability within one hundred eighty"
         },
         {
           "item": "嚴重燒傷",
-          "limit": "意外導致第三級燒傷，面積不少於全身20%，可獲保額100%；須符合條款。",
-          "source_url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=2",
-          "document_name": "WeCare PA1 product summary TA3.PS.01",
+          "limit": "意外造成全身體表面積至少20%第三級燒傷，按最新保額100%減欠款賠付。",
+          "source_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=2",
+          "document_name": "Blue 香港 WeCare 個人意外保障計劃 1 保單 TA3.PP.01",
           "page": 2,
-          "quote": "Third degree burns to at least 20% of the body surface: 100% of sum assured."
+          "quote": "percent (20%) of total body surface area"
         },
         {
           "item": "指定意外身故雙倍保障",
@@ -32311,11 +32456,11 @@
         },
         {
           "item": "恩恤身故保障",
-          "limit": "現行保單保障期內已繳總保費105%，減任何欠款；賠償按保單第2.1條同受益人條文處理。",
+          "limit": "現行保單保障期內已繳總保費105%減欠款，按第2.1條同受益人條款賠付。",
           "source_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=1",
-          "document_name": "Blue 個人意外保障計劃1英文條款 TA3.PP.01",
+          "document_name": "Blue 香港 WeCare 個人意外保障計劃 1 保單 TA3.PP.01",
           "page": 1,
-          "quote": ""
+          "quote": "of Total Premiums Paid for the current Policy Benefit Term, less any indebtedness"
         }
       ],
       "insurer_zh": "Blue 保險",
@@ -32327,7 +32472,8 @@
         "2026-12-02：Blue產品頁及所連結PDF的可讀擷取為2026-11-07快取；即日直接下載受阻，最新文件版本仍需向保險公司確認。",
         "2026-12-04：同款 TA3.PP.01 官方索引第4頁已覆核時限及第3.1條適用範圍；原檔連結回覆403，未加站內高亮。",
         "2026-12-04：按 Blue 香港官方索引第8及9頁核對居住地限制；原始 PDF 仍回覆403。",
-        "2026-12-04：按 TA3.PP.01 逐項更正雙倍身故海外條件、指定傳染病起算及職業變更告知時限。舊產品概要例示以該版本為準；現行承保表及原檔待查。"
+        "2026-12-04：按 TA3.PP.01 逐項更正雙倍身故海外條件、指定傳染病起算及職業變更告知時限。舊產品概要例示以該版本為準；現行承保表及原檔待查。",
+        "2026-12-04：意外身故、斷肢、永久傷殘及燒傷改按主約第2頁嘅保障額、欠款扣減及資格；恩恤身故按第1頁，傷殘定義按第11頁。原檔直接下載仍回覆403，保留外部頁碼。"
       ]
     },
     {
@@ -33994,32 +34140,313 @@
       "id": "accident-generali",
       "category": "accident",
       "insurer": "Generali",
-      "product_name": "Generali personal accident protection (original product unverified)",
-      "product_name_zh": "忠意香港個人意外保障（原產品名稱待核）",
-      "plan_tiers": [],
-      "premium_range": "保費未核實",
-      "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
-      "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+      "product_name": "Generali Personal Accident Insurance Plan",
+      "product_name_zh": "忠意「人身意外保障計劃」",
+      "plan_tiers": [
+        "計劃一 (Plan 1)",
+        "計劃二 (Plan 2)",
+        "計劃三 (Plan 3)"
       ],
-      "exclusions": [],
-      "documents_found": [],
-      "source_urls": [],
-      "citations": [],
+      "premium_range": "計劃一：年繳 HK$765／HK$1,090／HK$1,675（依次為職業類別1、2、3）；計劃二：年繳 HK$1,133／HK$1,605／HK$2,475（依次為職業類別1、2、3）；計劃三：年繳 HK$1,585／HK$2,235／HK$3,450（依次為職業類別1、2、3）",
+      "premium_notes": "忠意公開冊子成人標準年費，依次係職業類別1、2、3。實際保費及徵費按忠意報價。",
+      "key_terms": [
+        "所有計劃均適用：成人18至65歲可投保，須經忠意批准先可續保至70歲；子女須為1至17歲且未婚及未就業。",
+        "所有計劃均適用：意外後12個月內導致身故、損失或傷殘，按 A1 賠償表賠付。",
+        "所有計劃均適用：同一宗意外涉及多個 A1 傷項，只賠當中百分比最高一項。",
+        "所有計劃均適用：A2 按承保表賠償合資格意外醫療，如其他來源可補償，忠意只處理剩餘金額。",
+        "所有計劃均適用：境外緊急醫療運送同遺體運返須由指定救援服務安排；其他來源可償付嘅費用按條文處理。",
+        "所有計劃均適用：家居額外保障須在承保表所列住所發生並符合 A1；公共地方、車房、花園、天台、外屋及工作場所除外。承保表無列地址則不適用。",
+        "所有計劃均適用：二、三級燒傷按受傷面積賠 20% 至 100%，最低為體表面積 4.5%；同一傷害嘅 A1 按條文扣減已付燒傷賠償。",
+        "所有計劃均適用：殮葬費用只適用於意外傷害於一個曆月內直接引致身故，按承保表向遺產或法律代表付款。",
+        "所有計劃均適用：意外住院入息須符合最少5日等候條件，合資格則由首日計，最長26週。",
+        "所有計劃均適用：可能引致索償嘅事故應在30日內書面通知，意外身故須即時通知。遲報按保單合理可行例外處理。",
+        "所有計劃均適用：索償證明須於有關損失起計90日內提交。",
+        "所有計劃均適用：續保按當時保費及忠意同意；保費、保障及條款可調整，亦可按條款不獲邀續保。",
+        "所有計劃均適用：冊子所述 A7 意外住院每週入息不適用於1至17歲子女。",
+        "所有計劃均適用：夫妻同級同時投保，冊子所述贈送子女保障為 A1、A2、A4 嘅20%，A3、A5、A6 全額，A7 除外。"
+      ],
+      "exclusions": [
+        "所有計劃均適用：戰爭及主動參與暴動、罷工或內亂引致損失不保。",
+        "所有計劃均適用：航空活動一般不保；乘客乘搭、登上或離開持牌飛機可按指定條件獲例外。",
+        "所有計劃均適用：自殺、企圖自殺或蓄意自傷，以及受酒精或非處方藥物影響引致嘅損失不保。",
+        "所有計劃均適用：保單把已有病症列為不保；定義同時寫明連續受保12個月後嘅適用例外，仍受其他保障及不保條款規限。",
+        "所有計劃均適用：職業或可帶來收入嘅運動不保；賽事、登山及比賽須按第 o 項，另有商業潛水等離岸活動不保。"
+      ],
+      "documents_found": [
+        "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+        "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子"
+      ],
+      "source_urls": [
+        "https://bravo.generali.com.hk/ipa1?lang=zh",
+        "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan",
+        "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_Provision_Generali_Personal_Accident_Insurance_Policy.pdf",
+        "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_leaflet_IPA.pdf"
+      ],
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：成人18至65歲可投保，須經忠意批准先可續保至70歲；子女須為1至17歲且未婚及未就業。",
+          "claim_field": "key_terms[0]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=5",
+          "page": 5,
+          "quote": "The insurance under this Policy shall only cover a) For adult – between eighteen (18) and sixty-five (65) years old, renewable up to seventy (70) years old subject to prior approval by the Company; b) For child – must be unmarried and unemployed, between one (1) years old+ and seventeen (17) years old."
+        },
+        {
+          "claim_summary": "所有計劃均適用：意外後12個月內導致身故、損失或傷殘，按 A1 賠償表賠付。",
+          "claim_field": "key_terms[1]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=2",
+          "page": 2,
+          "quote": "A1) Accidental Death and Permanent Disablement  The Company agrees that if during the period of insurance the Insured Person sustains Injury as defined herein shall within twelve (12) consecutive months result in death, loss or disablement, the Company   will   pay   the   Insured   Person   the   appropriate compensation for the Event stated in the Compensation Table below."
+        },
+        {
+          "claim_summary": "所有計劃均適用：同一宗意外涉及多個 A1 傷項，只賠當中百分比最高一項。",
+          "claim_field": "key_terms[2]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=3",
+          "page": 3,
+          "quote": "Compensation shall not be payable for more than one Event as stated in the Compensation Table in respect of the same Accident. Should more than one Event occur from the same Accident, the Company shall only be liable for the Event with the greater Percentage of Sum Insured."
+        },
+        {
+          "claim_summary": "所有計劃均適用：A2 按承保表賠償合資格意外醫療，如其他來源可補償，忠意只處理剩餘金額。",
+          "claim_field": "key_terms[3]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=3",
+          "page": 3,
+          "quote": "Provided that in the event of an Insured Person becoming entitled to a refund of all or part of such expenses from any other source, the Company will only be liable for the  excess of the amount recoverable from such other source."
+        },
+        {
+          "claim_summary": "所有計劃均適用：境外緊急醫療運送同遺體運返須由指定救援服務安排；其他來源可償付嘅費用按條文處理。",
+          "claim_field": "key_terms[4]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "This   Policy   will   not   cover   any   transfer,   evacuation   or repatriation that is not arrange by the Emergency Assistance Provider and no benefit will be payable of such expenses   that are recoverable from any other sources or insurance policies."
+        },
+        {
+          "claim_summary": "所有計劃均適用：家居額外保障須在承保表所列住所發生並符合 A1；公共地方、車房、花園、天台、外屋及工作場所除外。承保表無列地址則不適用。",
+          "claim_field": "key_terms[5]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "A4) Home Accident Indemnity  The Company will pay the additional Sum Insured for Event 1-20 as  stated in the Compensation Table when such Event is payable under  Benefit A1) Accidental Death and Permanent Disablement for loss  sustained while happening within the premises of residence of the  Insured Person as stated in the Schedule. Such premises shall  exclude any public area, garage, garden, roof, outbuilding and  working place. If no Residential Address is stated in the Schedule,  the benefit is not applicable."
+        },
+        {
+          "claim_summary": "所有計劃均適用：二、三級燒傷按受傷面積賠 20% 至 100%，最低為體表面積 4.5%；同一傷害嘅 A1 按條文扣減已付燒傷賠償。",
+          "claim_field": "key_terms[6]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "Burns, Second Degree or Third Degree  On 45% or more of body surface   100%  On 27% or more of body surface   60%  On 18% or more of body surface   50%  On 9% or more of body surface   30%  On 4.5% or more of body surface   20%  COMPENSATION  a)   Compensation shall not be payable for more than one of the above Events in respect of the same Injury. Should more than one of the Events occur from the same Injury, the Company shall only be liable for the greatest Compensation.  b)   The Compensation payable for Benefit A1) Accidental Death  and Permanent Disablement (Event 1 - 20) as stated in the  Compensation   Table,   if   any,   shall   be   reduced   by   any  compensation payable under this Burns Benefit in respect of  the same Injury."
+        },
+        {
+          "claim_summary": "所有計劃均適用：殮葬費用只適用於意外傷害於一個曆月內直接引致身故，按承保表向遺產或法律代表付款。",
+          "claim_field": "key_terms[7]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "A6) Funeral Expenses  If as a result of an Accident, the Insured Person sustains an Injury which directly and independently of all other causes shall within one (1) calendar month result in Death, the Company will pay to the Insured Person’s estate or legal representative the Sum Insured stated in the Schedule of Benefits."
+        },
+        {
+          "claim_summary": "所有計劃均適用：意外住院入息須符合最少5日等候條件，合資格則由首日計，最長26週。",
+          "claim_field": "key_terms[8]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "This benefit will not be payable for a period longer than  twenty-six (26) weeks; and  b) This benefit will be payable if such hospitalization has lasted for a  period not less than the Waiting Period of the first five (5) days,  then the payment of the benefit will start of the first day."
+        },
+        {
+          "claim_summary": "所有計劃均適用：可能引致索償嘅事故應在30日內書面通知，意外身故須即時通知。遲報按保單合理可行例外處理。",
+          "claim_field": "key_terms[9]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=5",
+          "page": 5,
+          "quote": "Written notice of claim should be given to the Company within thirty (30) days after occurrence of any event likely to give rise to a claim under this Policy. However immediate notice must be given to the Company in the event of Accidental Death."
+        },
+        {
+          "claim_summary": "所有計劃均適用：索償證明須於有關損失起計90日內提交。",
+          "claim_field": "key_terms[10]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=5",
+          "page": 5,
+          "quote": "Affirmative proof of loss must be furnished to the Company at its said office in case of a claim within ninety (90) days after the date of relevant loss."
+        },
+        {
+          "claim_summary": "所有計劃均適用：續保按當時保費及忠意同意；保費、保障及條款可調整，亦可按條款不獲邀續保。",
+          "claim_field": "key_terms[11]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=6",
+          "page": 6,
+          "quote": "This Policy will be renewed from the anniversary date with the consent of the Company by payment of premium in advance at the Company’s premium rate in force at the time of renewal. However, the Company’s   reserve the rights   to make adjustment on the premium rates, benefits, terms and conditions of this Policy or not invite renewal at the Company’s discretion."
+        },
+        {
+          "claim_summary": "所有計劃均適用：冊子所述 A7 意外住院每週入息不適用於1至17歲子女。",
+          "claim_field": "key_terms[12]",
+          "document": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=8",
+          "page": 8,
+          "quote": "Benefit A7 is not applicable for children (Age: 1 to 17 years old)."
+        },
+        {
+          "claim_summary": "所有計劃均適用：夫妻同級同時投保，冊子所述贈送子女保障為 A1、A2、A4 嘅20%，A3、A5、A6 全額，A7 除外。",
+          "claim_field": "key_terms[13]",
+          "document": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=8",
+          "page": 8,
+          "quote": "If a couple applies together, each child will be entitled to receive 20% of sum insured for Benefit A1, A2, A4 and 100% of sum insured for A3, A5 & A6. No cover for Benefit A7."
+        },
+        {
+          "claim_summary": "所有計劃均適用：戰爭及主動參與暴動、罷工或內亂引致損失不保。",
+          "claim_field": "exclusions[0]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "War, invasion, act of foreign enemy, hostilities, or any warlike operations (whether war be declared or not), Civil War, revolution, rebellion,   insurrection,   military   or   usurped   power   direct participation in a riot, strike, civil commotion;"
+        },
+        {
+          "claim_summary": "所有計劃均適用：航空活動一般不保；乘客乘搭、登上或離開持牌飛機可按指定條件獲例外。",
+          "claim_field": "exclusions[1]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "flying or taking part in any other aerial activities except whilst traveling as a passenger in, boarding or alighting from a licensed aircraft and not as pilot or aircrew nor for the purpose of any trade or technical operation in or on the aircraft."
+        },
+        {
+          "claim_summary": "所有計劃均適用：自殺、企圖自殺或蓄意自傷，以及受酒精或非處方藥物影響引致嘅損失不保。",
+          "claim_field": "exclusions[2]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "suicide, attempted suicide or intentional self inflicted injury while sane or insane;  g)   childbirth, miscarriage, abortion, birth control, infertilization or pregnancy   notwithstanding   that   such   event   may   have   been accelerated or induced by injury;  h)   Acquired Immune Deficiency Syndrome (AIDS), any disease or Injury commencing in the presence of a sero-positive test for HIV and any related disease(s);   venereal   or   sexually transmitted diseases;  i)   psychosis,   sleep   disturbance   disorder,   mental   or   nervous disorders, treatment of alcoholism, or drug abuse or any other complications arising there from or from any drug accident;  j)   the influence of alcohol or any non-prescribed drug;"
+        },
+        {
+          "claim_summary": "所有計劃均適用：保單把已有病症列為不保；定義同時寫明連續受保12個月後嘅適用例外，仍受其他保障及不保條款規限。",
+          "claim_field": "exclusions[3]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=2",
+          "page": 2,
+          "quote": "Such  pre-existing conditions shall be covered provided that the Insured  Person(s)   has   been   insured   under   this   Policy for   twelve   (12) consecutive months."
+        },
+        {
+          "claim_summary": "所有計劃均適用：職業或可帶來收入嘅運動不保；賽事、登山及比賽須按第 o 項，另有商業潛水等離岸活動不保。",
+          "claim_field": "exclusions[4]",
+          "document": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=4",
+          "page": 4,
+          "quote": "engaging in a sport in a professional capacity or where You would or could earn income or remuneration from engaging in such sport, racing of any kind (except on foot) or mountaineering and competition.  p)   testing of any kind of conveyance; engaging in offshore activities like commercial diving, oil rigging, mining or aerial photography;"
+        },
+        {
+          "claim_summary": "成人職業類別1冊子年費：計劃一 HK$765、計劃二 HK$1,133、計劃三 HK$1,585",
+          "claim_field": "premium_range",
+          "document": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "page": 6,
+          "quote": "Class 1 765 1,133 1,585"
+        },
+        {
+          "claim_summary": "成人職業類別2冊子年費：計劃一 HK$1,090、計劃二 HK$1,605、計劃三 HK$2,235",
+          "claim_field": "premium_range",
+          "document": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "page": 6,
+          "quote": "Class 2 1,090 1,605 2,235"
+        },
+        {
+          "claim_summary": "成人職業類別3冊子年費：計劃一 HK$1,675、計劃二 HK$2,475、計劃三 HK$3,450",
+          "claim_field": "premium_range",
+          "document": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "page": 6,
+          "quote": "Class 3 1,675 2,475 3,450"
+        }
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "意外身故及永久傷殘",
+          "limit": "計劃一：最高 HK$500,000；計劃二：最高 HK$750,000；計劃三：最高 HK$1,000,000；受個別傷殘賠償比例限制。",
+          "quote": "Accidental Death & Permanent Total or Partial Disablement 500,000   750,000   1,000,000",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
+        },
+        {
+          "item": "意外醫療費用",
+          "limit": "計劃一：每宗意外最高 HK$5,000；計劃二：每宗意外最高 HK$10,000；計劃三：每宗意外最高 HK$20,000；受分項限額及醫療條件限制。",
+          "quote": "Accidental Medical Expenses 5,000   10,000   20,000  (每宗意外   Max. per accident)",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
+        },
+        {
+          "item": "跌打及針灸",
+          "limit": "所有計劃均適用：每日每次 HK$150，每宗意外最高 HK$1,500，每保單年度最高 HK$2,000，受意外醫療保障總額限制。",
+          "quote": "Chinese Bonesetter or Acupuncturist  -   subject to HK$150 per visit per day, maximum HK$1,500 per Accident and HK$2,000 per Policy year",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=3",
+          "document_name": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "page": 3
+        },
+        {
+          "item": "物理治療及脊醫",
+          "limit": "所有計劃均適用：每日每次 HK$500，每保單年度最高 HK$2,000，受意外醫療保障總額限制。",
+          "quote": "physiotherapy or chiropractor  -   subject to HK$500 per visit per day, maximum HK$2,000  per Policy year as stated in the Schedule of Benefits.",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf#page=3",
+          "document_name": "忠意香港「人身意外保障計劃」保單 IPZ/202407",
+          "page": 3
+        },
+        {
+          "item": "緊急醫療運送及遺體運返",
+          "limit": "所有計劃均適用：冊子列不設金額上限，限境外意外及合資格緊急支援安排。",
+          "quote": "Emergency Medical Evacuation & Repatriation of Remains (For Accident only) 不設上限 Unlimited",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
+        },
+        {
+          "item": "家居意外保障",
+          "limit": "計劃一：額外保障額 HK$250,000；計劃二：額外保障額 HK$375,000；計劃三：額外保障額 HK$500,000；須符合指定住所及 A1 賠償條件。",
+          "quote": "Home Accident Indemnity   250,000   375,000   500,000",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
+        },
+        {
+          "item": "二級及三級燒傷保障",
+          "limit": "所有計劃均適用：最高 HK$50,000，按燒傷面積及條款百分比賠償。",
+          "quote": "Burns Benefit (2 nd or 3 rd Degree) 50,000",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
+        },
+        {
+          "item": "殮葬費用",
+          "limit": "所有計劃均適用：保障額 HK$5,000，須符合意外身故時限。",
+          "quote": "Funeral Expenses 5,000",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
+        },
+        {
+          "item": "意外住院每週入息",
+          "limit": "計劃一：每週最高 HK$2,000；計劃二：每週最高 HK$2,500；計劃三：每週最高 HK$3,000；須符合住院條款，子女不適用。",
+          "quote": "Accidental Weekly Hospital Income Benefit 2,000 ( 每週   per week) 2,500 ( 每週   per week) 3,000 ( 每週   per week)",
+          "source_url": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf#page=6",
+          "document_name": "忠意香港 Bravo 報價渠道「人身意外保障計劃」雙語冊子",
+          "page": 6
         }
       ],
       "insurer_zh": "忠意保險",
-      "premium_available": false,
-      "record_status": "unverified",
+      "premium_available": true,
+      "record_status": "active",
       "review_notes": [
         "2026-12-02：官方有人身意外計劃，未確認與「智選個人意外保」為同一產品。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。",
-        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。"
+        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。",
+        "2026-12-04：香港 Bravo 報價頁直接列出同一香港分行承保嘅人身意外保障計劃、三個計劃、IPZ/202407 正文及雙語費率冊子。本站現按這兩份文件展示同一渠道項目，保留舊收錄於覆核存檔。另一「忠意乘」採用 BPA/202407，保障額及承保情況另計。",
+        "2026-12-04：A4 家居意外按保單正文適用於承保表住所內可按 A1 賠償嘅指定身故或永久傷殘，冊子例子只簡述身故。A2 條文同指定費用定義用語有不同時限；由承保人按正式承保表及完整條文處理。"
       ],
-      "note": "舊記錄稱「智選個人意外保」。忠意香港現有「人身意外保障計劃」及「忠意乘」，原保單同兩個計劃嘅對應待查。"
+      "note": "此頁收錄忠意香港 Bravo 直銷渠道嘅「人身意外保障計劃」。取代網站原先身份待核嘅「智選個人意外保」資料；歷史名稱同保單關係仍待查。",
+      "official_buy_url": "https://bravo.generali.com.hk/ipa1?lang=zh",
+      "source_document_version": "IPZ/202407（香港忠意 Bravo 報價渠道所連保單樣本）",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "accident-sun-life",

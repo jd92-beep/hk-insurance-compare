@@ -4,8 +4,8 @@ import { getDocument, GlobalWorkerOptions, TextLayer } from "pdfjs-dist/legacy/b
 import type { PDFDocumentProxy, RenderTask } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/legacy/build/pdf.worker.min.mjs?url";
 import "pdfjs-dist/web/pdf_viewer.css";
-import { findQuote } from "@/lib/pdf-evidence";
-import type { QuoteResult } from "@/lib/pdf-evidence";
+import { findQuote, isScanRegion } from "@/lib/pdf-evidence";
+import type { PdfPageRegion, QuoteResult } from "@/lib/pdf-evidence";
 
 GlobalWorkerOptions.workerSrc = workerUrl;
 const STATUS: Record<QuoteResult["status"], string> = {
@@ -22,13 +22,14 @@ interface ViewerProps {
   quote?: string;
   highlightVerified?: boolean;
   highlightSegments?: readonly string[];
+  scanRegions?: readonly PdfPageRegion[];
   selectionKey?: string;
 }
 
 export default function PdfEvidenceViewer(props: ViewerProps) {
   return <DocumentSession key={props.url} {...props} />;
 }
-function DocumentSession({ url, page, quote = "", highlightVerified = false, highlightSegments, selectionKey }: ViewerProps) {
+function DocumentSession({ url, page, quote = "", highlightVerified = false, highlightSegments, scanRegions, selectionKey }: ViewerProps) {
   const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
   const [error, setError] = useState("");
   const [zoom, setZoom] = useState(1);
@@ -52,16 +53,17 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, hig
   }, [url]);
   if (error) return <p role="alert" className="p-6 text-red">{error}</p>;
   if (!pdf) return <p role="status" className="p-6 text-ink-soft">正在核對 PDF 文件版本…</p>;
-  return <SelectedReference key={JSON.stringify([selectionKey, page, quote, highlightVerified, highlightSegments])}
-    pdf={pdf} page={page} quote={quote} highlightVerified={highlightVerified} highlightSegments={highlightSegments} zoom={zoom} setZoom={setZoom} />;
+  return <SelectedReference key={JSON.stringify([selectionKey, page, quote, highlightVerified, highlightSegments, scanRegions])}
+    pdf={pdf} page={page} quote={quote} highlightVerified={highlightVerified} highlightSegments={highlightSegments} scanRegions={scanRegions} zoom={zoom} setZoom={setZoom} />;
 }
 
-function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegments, zoom, setZoom }: {
+function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegments, scanRegions, zoom, setZoom }: {
   pdf: PDFDocumentProxy;
   page: number;
   quote: string;
   highlightVerified: boolean;
   highlightSegments?: readonly string[];
+  scanRegions?: readonly PdfPageRegion[];
   zoom: number;
   setZoom: (change: (zoom: number) => number) => void;
 }) {
@@ -85,26 +87,26 @@ function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegme
     {!valid && <p role="alert" className="bg-amber/10 p-3 text-sm">引用頁碼 {current} 超出文件範圍；現顯示第 1 頁，唔會冒認已定位。</p>}
     <PdfPage pdf={pdf} page={shown} quote={valid && shown === page ? quote : ""}
       highlightVerified={highlightVerified} highlightSegments={valid && shown === page ? highlightSegments : undefined}
+      scanRegions={valid && shown === page ? scanRegions : undefined}
       zoom={zoom} locateRequest={locateRequest} />
   </div>;
 }
 
-interface HighlightRect { x: number; y: number; width: number; height: number }
-
-function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, zoom, locateRequest }: {
+function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanRegions, zoom, locateRequest }: {
   pdf: PDFDocumentProxy;
   page: number;
   quote: string;
   highlightVerified: boolean;
   highlightSegments?: readonly string[];
+  scanRegions?: readonly PdfPageRegion[];
   zoom: number;
   locateRequest: number;
 }) {
   const host = useRef<HTMLDivElement>(null), layer = useRef<HTMLDivElement>(null), canvas = useRef<HTMLCanvasElement>(null);
   const locatedRequest = useRef<number | null>(null);
   const [width, setWidth] = useState(0);
-  const [paint, setPaint] = useState<{ key: string; status: string; rects: HighlightRect[] }>();
-  const paintKey = JSON.stringify([page, quote, highlightVerified, highlightSegments, width, zoom]);
+  const [paint, setPaint] = useState<{ key: string; status: string; rects: PdfPageRegion[] }>();
+  const paintKey = JSON.stringify([page, quote, highlightVerified, highlightSegments, scanRegions, width, zoom]);
   const currentPaint = paint?.key === paintKey ? paint : undefined;
 
   useLayoutEffect(() => {
@@ -148,6 +150,20 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, zoom,
       if (!active) return;
       const runs = textLayer.textContentItemsStr;
       const found = findQuote(runs, quote);
+      if (highlightVerified && (found.status === "no-text" || found.status === "not-found") &&
+          scanRegions?.length && scanRegions.every(isScanRegion)) {
+        setPaint({
+          key: paintKey,
+          status: "已定位人手核對嘅掃描原文。請按保單條文核對適用範圍。",
+          rects: scanRegions.map(region => ({
+            x: region.x * viewport.width,
+            y: region.y * viewport.height,
+            width: region.width * viewport.width,
+            height: region.height * viewport.height,
+          })),
+        });
+        return;
+      }
       if (found.status === "matched" && !highlightVerified) {
         setPaint({ key: paintKey, status: "搵到相同文字，呢段摘錄同保障摘要嘅對應仍待覆核。暫未高亮。", rects: [] });
         return;
@@ -160,7 +176,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, zoom,
         setPaint({ key: paintKey, status: STATUS[failed.status], rects: [] });
         return;
       }
-      const boxes: HighlightRect[] = [];
+      const boxes: PdfPageRegion[] = [];
       for (const span of spans) {
         const from = span.start, to = span.end;
         const start = from && textLayer.textDivs[from.run]?.firstChild;
@@ -186,7 +202,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, zoom,
       }
     });
     return () => { active = false; render?.cancel(); textLayer?.cancel(); };
-  }, [pdf, page, quote, highlightVerified, highlightSegments, width, zoom, paintKey]);
+  }, [pdf, page, quote, highlightVerified, highlightSegments, scanRegions, width, zoom, paintKey]);
   return <div ref={host} className="min-w-0 flex-1 overflow-auto bg-slate-100 [scrollbar-gutter:stable]" data-lenis-prevent>
     <p role="status" data-pdf-match-status className="sticky left-0 border-b bg-paper p-3 text-sm text-ink-soft">
       {currentPaint?.status ?? "正在繪製及核對原文…"}

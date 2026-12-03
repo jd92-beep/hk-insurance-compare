@@ -3,13 +3,30 @@ import { mirroredPdfHash } from "./pdf-integrity.ts";
 import type { Product } from "@/types/insurance";
 import reviewedExcerpts from "../../public/data/pdf-reviewed-excerpts.json" with { type: "json" };
 
+export interface PdfPageRegion {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
+
 export interface ReviewedExcerpt {
   source: string;
   scope: string;
   checked_at: string;
   highlight_segments?: readonly string[];
+  scan_regions?: readonly PdfPageRegion[];
 }
 const reviews: Readonly<Record<string, Readonly<Record<string, ReviewedExcerpt>>>> = reviewedExcerpts;
+
+/** Fractions of the rendered page, measured from its top-left corner. */
+export function isScanRegion(region: unknown): region is PdfPageRegion {
+  if (!region || typeof region !== "object") return false;
+  const { x, y, width, height } = region as PdfPageRegion;
+  return [x, y, width, height].every(Number.isFinite)
+    && x >= 0 && y >= 0 && width > 0 && height > 0
+    && x + width <= 1 && y + height <= 1;
+}
 
 export function sourceTarget(value?: unknown, explicitPage?: number | null): { url: string; page: number; local: boolean } | null {
   if (typeof value !== "string" || !value || value.includes("\\") || [...value].some(char => char.charCodeAt(0) < 32)) return null;

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { evidenceEntries, findQuote, sourceTarget } from '../src/lib/pdf-evidence.ts';
+import { evidenceEntries, findQuote, isScanRegion, sourceTarget } from '../src/lib/pdf-evidence.ts';
 
 const read = path => readFileSync(new URL(path, import.meta.url));
 const catalogue = read('../public/data/insurance-data.json');
@@ -27,7 +27,15 @@ if (process.argv[2] === '--ref') {
       assert.ok(review.scope?.trim() && /^\d{4}-\d{2}-\d{2}$/.test(review.checked_at), `${id} 要有核查範圍及日期`);
       assert.equal(sourceTarget(review.source)?.local, false, `${id} 要有 HTTPS 官方來源`);
       const result = productsById.get(id)?.find(row => row.kind === entry.kind && row.index === entry.index);
-      assert.equal(result?.status, 'literal-match', `${id} ${entry.kind}[${entry.index}] 嘅原文要喺指定頁出現一次`);
+      if (review.scan_regions !== undefined) {
+        assert.ok(['no-text', 'not-found'].includes(result?.status), `${id} 只可使用已視讀頁面位置處理無法搜尋嘅摘錄`);
+        assert.equal(review.highlight_segments, undefined, `${id} 掃描高亮須以原頁位置定位`);
+        assert.ok(Array.isArray(review.scan_regions) && review.scan_regions.length > 0 && review.scan_regions.every(isScanRegion),
+          `${id} 掃描高亮位置必須完全位於頁面之內`);
+        assert.equal(findQuote([], entry.quote).status, 'no-text', `${id} 掃描頁須有足夠嘅逐字摘錄`);
+      } else {
+        assert.equal(result?.status, 'literal-match', `${id} ${entry.kind}[${entry.index}] 嘅原文要喺指定頁出現一次`);
+      }
       if (review.highlight_segments !== undefined) {
         assert.ok(Array.isArray(review.highlight_segments) && review.highlight_segments.length > 0);
         assert.equal(new Set(review.highlight_segments).size, review.highlight_segments.length);

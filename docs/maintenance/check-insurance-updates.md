@@ -3,7 +3,7 @@
 由 repo 根目錄開始。只講「check update」時，按目前全庫嘅產品、PDF 鏡像及相關網站展示做核查。指定公司、產品、類別或文件，就查指定範圍及其他引用同一份證據嘅記錄。核查交付前後差異及待核事項；已要求更正或更新時，再按證據修改本地資料。發佈權限見 [AGENTS.md](../../AGENTS.md)。
 
 - 想知上次改過咩、實際點樣查，睇 [網站改動及核查交接](../review/2026-12-03-insurance-update-handover.md)。
-- 想繼續補齊未有高亮嘅產品，睇 [最新逐款結果及未完成原因](../review/2026-12-03-policy-highlights-followup.md)。原有工作清單見 [Build 20261203.08 核對紀錄](../review/2026-12-03-unreviewed-highlights.md)。
+- 想繼續補齊未有高亮嘅產品，睇 [最新逐款結果及未完成原因](../review/2026-12-03-policy-highlights-round-11.md)。上一輪見 [Build 20261203.10 核對紀錄](../review/2026-12-03-policy-highlights-followup.md)。
 - 逐份文件操作，包括版本、實體頁碼、逐字引文、OCR 同 PDF 中心實測，睇 [PDF 及引文操作](workflows/update-pdf-terms-and-quotes.md)。
 - 有關報價及優惠、停賣或新增產品，睇 [維護入口](README.md) 下面嘅專項流程。
 

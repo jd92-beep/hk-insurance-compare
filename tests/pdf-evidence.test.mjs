@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { sourceTarget, sourceHref, findQuote, evidenceEntries, evidenceHref, resolveEvidence } from '../src/lib/pdf-evidence.ts';
+import { sourceTarget, sourceHref, findQuote, isScanRegion, evidenceEntries, evidenceHref, resolveEvidence } from '../src/lib/pdf-evidence.ts';
 
 test('document addresses reject script URLs, protocol-relative paths and traversal', () => {
   for (const value of ['javascript:alert(1)', '//evil.test/a.pdf', '/docs/brochures/../secret.pdf', '/docs/brochures/%2e%2e/secret.pdf', '/docs/brochures/a%2fb.pdf', '/docs/brochures/a\\b.pdf']) assert.equal(sourceTarget(value), null);
@@ -20,6 +20,13 @@ test('only a unique normalized literal quotation is highlighted across text runs
   assert.equal(findQuote(['long quotationlong quotation'], 'long quotation').status, 'ambiguous');
   assert.equal(findQuote([''], 'long quotation').status, 'no-text');
   assert.equal(findQuote(['some words'], '').status, 'no-quote');
+});
+test('reviewed scan regions must be finite, non-empty and inside the page', () => {
+  const region = { x: 0.1, y: 0.5, width: 0.8, height: 0.03 };
+  assert.equal(isScanRegion(region), true);
+  for (const invalid of [null, {}, { ...region, x: -0.1 }, { ...region, x: 0.5 }, { ...region, y: Infinity }, { ...region, height: 0 }]) {
+    assert.equal(isScanRegion(invalid), false);
+  }
 });
 test('evidence deep links are bound to record content, not arbitrary query text', () => {
   const product = { id: 'test', coverage: [{ item: '醫療', limit: 'HK$1,000', source_url: '/docs/brochures/a.pdf', page: 2, quote: 'Medical expenses HK$1,000' }], citations: [] };

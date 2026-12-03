@@ -484,7 +484,8 @@ export default function Documents() {
                 fallback={<p role="status" className="p-6 text-sm text-ink-faint">正在載入 PDF 閱讀器…</p>}
               >
                 <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
-                  highlightVerified={!!selected?.review} highlightSegments={selected?.review?.highlight_segments} selectionKey={selected?.fingerprint} />
+                  highlightVerified={!!selected?.review} highlightSegments={selected?.review?.highlight_segments}
+                  scanRegions={selected?.review?.scan_regions} selectionKey={selected?.fingerprint} />
               </Suspense>
             </div>
           ) : (

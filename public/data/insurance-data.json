@@ -84,9 +84,9 @@
           "item": "緊急醫療費用",
           "limit": "歷史單張資料：基本／優悠／超卓：HK$500,000／$800,000／$1,000,000。",
           "source_url": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
-          "document_name": "AIG 旅遊智易保歷史產品單張（本地文件；日期及是否適用現有保單須核對）",
+          "document_name": "美亞香港 TravelWise 旅遊智易保歷史產品單張（2025/06）",
           "page": 2,
-          "quote": "醫療費用 $500,000 $800,000 $1,000,000"
+          "quote": "1.   緊急醫療費用及援助  2 $500,000  不設限額 不設限額  $5,000  不適用 不適用  $800,000  不設限額 不設限額  $5,000 $30,000 $30,000 $1,000,000"
         },
         {
           "item": "緊急醫療運送及運返費用",
@@ -153,7 +153,8 @@
         "上述資料引述歷史產品單張，不能當成現行其他美亞旅遊保險的保障。"
       ],
       "exclusions": [
-        "舊保單不保事項與所持保單版本、保障及附加條款有關，請向美亞查詢；未重新核實的舊摘要已移除。"
+        "舊保單不保事項與所持保單版本、保障及附加條款有關，請向美亞查詢；未重新核實的舊摘要已移除。",
+        "歷史 TravelWise 小冊子列明指定醫療索償需要合資格醫生報告及收據正本；舊保單實際條款以所持版本為準。"
       ],
       "source_urls": [
         "https://www.aig.com.hk/personal/travel-insurance"
@@ -161,7 +162,16 @@
       "documents_found": [
         "美亞保險「旅遊智易保」產品單張（2025/2026 最新第8版）"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "歷史 TravelWise 小冊子列明指定醫療索償需要合資格醫生報告及收據正本；舊保單實際條款以所持版本為準。",
+          "claim_field": "exclusions[1]",
+          "document": "美亞香港 TravelWise 旅遊智易保歷史產品單張（2025/06）",
+          "url": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=4",
+          "page": 4,
+          "quote": "未能提供合資格醫生之醫療報告及收據正本"
+        }
+      ],
       "trip_type": "both",
       "destination_scope": [
         "gba",
@@ -8943,13 +8953,26 @@
       "premium_notes": "舊快照列出的2024-07-22至2025-06-30優惠已過期，已移除。其他保費獎勵及續保保費須另行核對。",
       "key_terms": [
         "保證每年續保，終身保障",
-        "未知的投保前已有病症於保單生效30日後受保",
+        "不同宏利自願醫保產品對未知已有病況設有各自安排，須按完整認可編號及生效年度核對。",
         "涵蓋8歲或以後確診的先天性疾病",
         "21日冷靜期；每名受保人每年扣稅上限HK$8,000",
         "妊娠併發症於保單生效12個月後受保",
         "住院免找數服務、代繳住院費用服務",
         "增值服務：美國第二醫療意見、國際醫療援助、醫療專案經理（癌症及大型手術）",
-        "內地三級公立醫院及宏利指定卓越醫院網絡"
+        "內地三級公立醫院及宏利指定卓越醫院網絡",
+        "晉悅精選零港元自付費版（F00041-01-000-06）指定項目合計年度限額為 HK$12,000,000、終身限額 HK$60,000,000。",
+        "晉悅智選零港元自付費版（F00041-06-000-03）指定項目合計年度限額為 HK$5,000,000、終身限額 HK$20,000,000。",
+        "晉悅優選零港元自付費版（F00041-10-000-01）指定項目合計年度限額為 HK$30,000,000、終身限額 HK$120,000,000。",
+        "晉逸附加保障精選零港元自付費版（F00071-01-000-03）指定項目合計年度限額為 HK$12,000,000、終身限額 HK$60,000,000。",
+        "晉逸附加保障智選零港元自付費版（F00071-09-000-03）指定項目合計年度限額為 HK$5,000,000、終身限額 HK$20,000,000。",
+        "晉逸附加保障優選零港元自付費版（F00071-17-000-01）指定項目合計年度限額為 HK$30,000,000、終身限額 HK$120,000,000。",
+        "病房及膳食。標準計劃 S00034 每日 HK$750，每保單年度最多180日。",
+        "雜項開支。標準計劃 S00034 每保單年度 HK$14,000。",
+        "主診醫生巡房費。標準計劃 S00034 每日 HK$750，每保單年度最多180日。",
+        "專科醫生費。標準計劃 S00034 每保單年度 HK$4,300，受表列註解限制。",
+        "深切治療。標準計劃 S00034 每日 HK$3,500，每保單年度最多25日。",
+        "標準計劃 S00034 的基本保障(a)至(l)每保單年度合計限額為 HK$420,000。",
+        "全護航普通房版指定項目無合計年度及終身限額，各項仍按保障表。"
       ],
       "exclusions": [
         "一般自願醫保不保事項（以保單條款為準）",
@@ -9050,6 +9073,110 @@
           "page": null,
           "quote": "標準計劃認可編號 S00034；靈活計劃認可編號 F00019、F00041、F00071（截至 2026-09-02）",
           "url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html"
+        },
+        {
+          "claim_summary": "晉悅精選零港元自付費版（F00041-01-000-06）指定項目合計年度限額為 HK$12,000,000、終身限額 HK$60,000,000。",
+          "claim_field": "key_terms[8]",
+          "document": "宏利晉悅精選零自付費香港認可保單（F00041-01-000-06）",
+          "url": "/docs/brochures/f00041-01-000-06-hk.pdf#page=54",
+          "page": 54,
+          "quote": "每年保障限額  每 保單年度 $12,000,000  保障限額重置   (18)   每 保單最多一次  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (i) – (ii) 及  III.   額外保障之保障項目 (i) – (xv)   的 終身保障限額  $60,000,000"
+        },
+        {
+          "claim_summary": "晉悅智選零港元自付費版（F00041-06-000-03）指定項目合計年度限額為 HK$5,000,000、終身限額 HK$20,000,000。",
+          "claim_field": "key_terms[9]",
+          "document": "宏利晉悅智選零自付費香港認可保單（F00041-06-000-03）",
+          "url": "/docs/brochures/f00041-06-000-03-hk.pdf#page=54",
+          "page": 54,
+          "quote": "每年保障限額  每 保單年度 $5,000,000  保障限額重置   (16)   每 保單最多一次  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (i) 及  III.   額外保障之保障項目 (i) – (xv)   的 終身保障限額  $20,000,000"
+        },
+        {
+          "claim_summary": "晉悅優選零港元自付費版（F00041-10-000-01）指定項目合計年度限額為 HK$30,000,000、終身限額 HK$120,000,000。",
+          "claim_field": "key_terms[10]",
+          "document": "宏利晉悅優選零自付費香港認可保單（F00041-10-000-01）",
+          "url": "/docs/brochures/f00041-10-000-01-hk.pdf#page=54",
+          "page": 54,
+          "quote": "每年保障限額  每 保單年度 $30,000,000  保障限額重置   (18)   每 保單最多一次  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (i) – (ii) 及  III.   額外保障之保障項目 (i) – (xv)   的 終身保障限額  $120,000,000"
+        },
+        {
+          "claim_summary": "晉逸附加保障精選零港元自付費版（F00071-01-000-03）指定項目合計年度限額為 HK$12,000,000、終身限額 HK$60,000,000。",
+          "claim_field": "key_terms[11]",
+          "document": "宏利晉逸附加保障精選零自付費香港認可保單（F00071-01-000-03）",
+          "url": "/docs/brochures/f00071-01-000-03-hk.pdf#page=56",
+          "page": 56,
+          "quote": "每年保障限額  每 保單年度 $12,000,000  保障限額重置   (18)   每 保單最多一次  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (i) – (ii) 及  III.   額外保障之保障項目 (i) – (xv)   的 終身保障限額  $60,000,000"
+        },
+        {
+          "claim_summary": "晉逸附加保障智選零港元自付費版（F00071-09-000-03）指定項目合計年度限額為 HK$5,000,000、終身限額 HK$20,000,000。",
+          "claim_field": "key_terms[12]",
+          "document": "宏利晉逸附加保障智選零自付費香港認可保單（F00071-09-000-03）",
+          "url": "/docs/brochures/f00071-09-000-03-hk.pdf#page=56",
+          "page": 56,
+          "quote": "每年保障限額  每 保單年度 $5,000,000  保障限額重置   (16)   每 保單最多一次  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (i) 及  III.   額外保障之保障項目 (i) – (xv)   的 終身保障限額  $20,000,000"
+        },
+        {
+          "claim_summary": "晉逸附加保障優選零港元自付費版（F00071-17-000-01）指定項目合計年度限額為 HK$30,000,000、終身限額 HK$120,000,000。",
+          "claim_field": "key_terms[13]",
+          "document": "宏利晉逸附加保障優選零自付費香港認可保單（F00071-17-000-01）",
+          "url": "/docs/brochures/f00071-17-000-01-hk.pdf#page=56",
+          "page": 56,
+          "quote": "每年保障限額  每 保單年度 $30,000,000  保障限額重置   (18)   每 保單最多一次  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (i) – (ii) 及  III.   額外保障之保障項目 (i) – (xv)   的 終身保障限額  $120,000,000"
+        },
+        {
+          "claim_summary": "病房及膳食。標準計劃 S00034 每日 HK$750，每保單年度最多180日。",
+          "claim_field": "key_terms[14]",
+          "document": "宏利愛守護標準自願醫保認可保單（S00034-01-000-03）",
+          "url": "/docs/brochures/s00034-01-000-03-hk.pdf#page=34",
+          "page": 34,
+          "quote": "(a)病房及膳食每日$750每保單年度最多180日"
+        },
+        {
+          "claim_summary": "雜項開支。標準計劃 S00034 每保單年度 HK$14,000。",
+          "claim_field": "key_terms[15]",
+          "document": "宏利愛守護標準自願醫保認可保單（S00034-01-000-03）",
+          "url": "/docs/brochures/s00034-01-000-03-hk.pdf#page=34",
+          "page": 34,
+          "quote": "(b)雜項開支每保單年度$14,000"
+        },
+        {
+          "claim_summary": "主診醫生巡房費。標準計劃 S00034 每日 HK$750，每保單年度最多180日。",
+          "claim_field": "key_terms[16]",
+          "document": "宏利愛守護標準自願醫保認可保單（S00034-01-000-03）",
+          "url": "/docs/brochures/s00034-01-000-03-hk.pdf#page=34",
+          "page": 34,
+          "quote": "(c)主診醫生巡房費每日$750每保單年度最多180日"
+        },
+        {
+          "claim_summary": "專科醫生費。標準計劃 S00034 每保單年度 HK$4,300，受表列註解限制。",
+          "claim_field": "key_terms[17]",
+          "document": "宏利愛守護標準自願醫保認可保單（S00034-01-000-03）",
+          "url": "/docs/brochures/s00034-01-000-03-hk.pdf#page=34",
+          "page": 34,
+          "quote": "(d)專科醫生費(2)每保單年度$4,300"
+        },
+        {
+          "claim_summary": "深切治療。標準計劃 S00034 每日 HK$3,500，每保單年度最多25日。",
+          "claim_field": "key_terms[18]",
+          "document": "宏利愛守護標準自願醫保認可保單（S00034-01-000-03）",
+          "url": "/docs/brochures/s00034-01-000-03-hk.pdf#page=34",
+          "page": 34,
+          "quote": "(e)深切治療每日$3,500每保單年度最多25日"
+        },
+        {
+          "claim_summary": "標準計劃 S00034 的基本保障(a)至(l)每保單年度合計限額為 HK$420,000。",
+          "claim_field": "key_terms[19]",
+          "document": "宏利愛守護標準自願醫保認可保單（S00034-01-000-03）",
+          "url": "/docs/brochures/s00034-01-000-03-hk.pdf#page=34",
+          "page": 34,
+          "quote": "(a)–(l)的每年保障限額每保單年度$420,000"
+        },
+        {
+          "claim_summary": "全護航普通房版指定項目無合計年度及終身限額，各項仍按保障表。",
+          "claim_field": "key_terms[20]",
+          "document": "宏利全護航普通房香港認可保單（F00019-01-000-07）",
+          "url": "/docs/brochures/f00019-01-000-07-hk.pdf#page=54",
+          "page": 54,
+          "quote": "每年保障限額  無  I.   基本保障之保障項目 (a) – (l) 、  II.   其他保障之保障項目 (a) – (d) 及  III.   額外保障之保障項目 (a) – (e)   的  終身保障限額  無"
         }
       ],
       "official_buy_url": "https://www.manulife.com.hk/zh-hk/individual/products/health/vhis/voluntary-health-insurance-scheme/manulife-supreme-vhis-flexi-plan.html",
@@ -10642,30 +10769,54 @@
       "category": "high-end-medical",
       "insurer": "AIA",
       "insurer_zh": "友邦保險",
-      "product_name": "AIA CEO medical plan (version unconfirmed)",
-      "product_name_zh": "友邦 CEO 醫療計劃（版本待核實）",
-      "plan_tiers": [],
+      "product_name": "AIA CEO Medical Plan 5 / CEO Medical Plan (Worldwide) 5",
+      "product_name_zh": "友邦「至尊醫療計劃5」／「至尊醫療計劃（環球）5」",
+      "plan_tiers": [
+        "至尊醫療計劃5",
+        "至尊醫療計劃（環球）5"
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "指定項目年度及終身保障限額",
+          "limit": "兩個計劃均適用：以保單貨幣計，指定項目年度／終身限額為港元 HK$20,000,000／HK$50,000,000，或美元 US$2,500,000／US$6,250,000。",
+          "source_url": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=7",
+          "document_name": "友邦香港至尊醫療計劃5／環球5小冊子",
+          "page": 7,
+          "quote": "Core benefits HK$ US$50,000,0006,250,00020,000,0002,500,000"
         }
       ],
       "premium_range": "需向保險公司查詢",
       "premium_available": false,
       "premium_notes": "產品及版本仍待確認，實際保費須向保險公司查詢。",
       "key_terms": [
-        "產品身分及條款待核實，請向保險公司查詢。"
+        "按保障表，環球5地域為全球；至尊醫療計劃5一般保障地域不包括美國，緊急治療地域為全球。"
       ],
       "exclusions": [
-        "不保事項待核實；請索取相符產品的現行保單條款。"
+        "主要不保包括故意自傷等；須按主約、批註及其他列明不保事項。"
       ],
       "source_urls": [
         "https://www.aia.com.hk/en/help-and-support/product-brochures-individuals"
       ],
       "documents_found": [],
       "note": "原資料混合不同計劃名稱，保障及產品版本待確認。",
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "按保障表，環球5地域為全球；至尊醫療計劃5一般保障地域不包括美國，緊急治療地域為全球。",
+          "claim_field": "key_terms[0]",
+          "document": "友邦香港至尊醫療計劃5／環球5小冊子",
+          "url": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=7",
+          "page": 7,
+          "quote": "Worldwide Worldwide excluding the United States Worldwide"
+        },
+        {
+          "claim_summary": "主要不保包括故意自傷等；須按主約、批註及其他列明不保事項。",
+          "claim_field": "exclusions[0]",
+          "document": "友邦香港至尊醫療計劃5／環球5小冊子",
+          "url": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=11",
+          "page": 11,
+          "quote": "self-destruction, intentional self-inflicted injury or drug abuse"
+        }
+      ],
       "review_notes": [
         "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
@@ -11226,18 +11377,18 @@
       "product_name": "Cigna Global Health Options (Silver / Gold / Platinum)",
       "product_name_zh": "信諾環球「個人健康保」（Cigna Global Health Options）",
       "plan_tiers": [
-        "白金計劃 Platinum（每年無限額，全球頂級保障）",
-        "金計劃 Gold（保障額待核實）",
-        "銀計劃 Silver（保障額待核實）"
+        "白金計劃",
+        "金計劃",
+        "銀計劃"
       ],
       "coverage": [
         {
           "item": "每年保障限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "銀計劃：每受保人每承保期 US$1,000,000（合資格費用，受分項限額所限）；金計劃：每受保人每承保期 US$2,000,000（合資格費用，受分項限額所限）；白金計劃：合資格費用全額支付（受分項限額所限）。",
+          "source_url": "/docs/brochures/high-end-cigna-global-guide-hk.pdf#page=17",
+          "document_name": "信諾香港 CGHO 客戶保障指南",
+          "page": 17,
+          "quote": "Annual overall benefit maximum - per beneficiary per period of cover  This includes claims paid across all sections of International Medical Insurance.  Silver   Gold   Platinum $1,000,000 €800,000 £650,000 $2,000,000 €1,600,000 £1,300,000 Paid in full"
         },
         {
           "item": "終身保障限額",
@@ -11396,11 +11547,13 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "舊保障表未有逐條官方證據；保障內容及保費待核實。"
+        "舊保障表未有逐條官方證據；保障內容及保費待核實。",
+        "按條款需事先批准嘅治療，應先聯絡信諾取得確認。"
       ],
       "exclusions": [
         "未獲批核之非急症治療",
-        "實驗性醫療或美容手術"
+        "以改變或改善外觀為目的嘅美容／重建治療及其併發症一般不保；疾病、傷害或手術直接引致且醫療必需有例外。",
+        "除已獲同意承保，已有病況及其引致或相關病況／症狀嘅治療不保。"
       ],
       "source_urls": [
         "https://www.cignaglobal.com/"
@@ -11409,7 +11562,32 @@
         "Cigna Global Customer Benefit Guide"
       ],
       "note": "獨立國際高端醫療保險，適合外派高管、跨國家庭與留學人士。",
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "除已獲同意承保，已有病況及其引致或相關病況／症狀嘅治療不保。",
+          "claim_field": "exclusions[2]",
+          "document": "Cigna Global Health Options 香港保單規則（2026年2月）",
+          "url": "/docs/brochures/high-end-cigna-global-hk.pdf#page=19",
+          "page": 19,
+          "quote": "Unless otherwise agreed, treatment for: a)   a pre-existing condition; or b)   any condition or symptoms which result from, or are related to, a pre-existing condition."
+        },
+        {
+          "claim_summary": "以改變或改善外觀為目的嘅美容／重建治療及其併發症一般不保；疾病、傷害或手術直接引致且醫療必需有例外。",
+          "claim_field": "exclusions[1]",
+          "document": "Cigna Global Health Options 香港保單規則（2026年2月）",
+          "url": "/docs/brochures/high-end-cigna-global-hk.pdf#page=22",
+          "page": 22,
+          "quote": "Any form of cosmetic or reconstructive treatment and any complication thereof, the purpose of which is to alter or improve appearance even for psychological reasons, unless that treatment is medically necessary and is a direct result of an illness or an injury suffered by the beneficiary, or as a result of surgery."
+        },
+        {
+          "claim_summary": "按條款需事先批准嘅治療，應先聯絡信諾取得確認。",
+          "claim_field": "key_terms[1]",
+          "document": "Cigna Global Health Options 香港保單規則（2026年2月）",
+          "url": "/docs/brochures/high-end-cigna-global-hk.pdf#page=25",
+          "page": 25,
+          "quote": "Prior   authorisation/Prior   approval   -   refers to   the   formal   process   of   contacting   us   to obtain confirmation that the medical treatment"
+        }
+      ],
       "official_buy_url": "https://www.cignaglobal.com/",
       "promo": null,
       "review_notes": [
@@ -11423,17 +11601,18 @@
       "category": "high-end-medical",
       "insurer": "FWD",
       "insurer_zh": "富衛保險",
-      "product_name": "FWD Premier Medical / vPrime with FWD Private Care",
-      "product_name_zh": "FWD富衛「至尊醫療計劃」／「至．衛一（配臻一醫護管理）」",
+      "product_name": "FWD vTheOne Medical Plan",
+      "product_name_zh": "富衛「至．衛一」醫療計劃（配臻一醫護管理）",
       "plan_tiers": [
-        "環球私家房（保障額待核實）",
-        "泛亞私家房（保障額待核實）",
-        "亞洲半私家房（保障額待核實）"
+        "標準",
+        "標準優越版",
+        "特等",
+        "優等"
       ],
       "coverage": [
         {
           "item": "每年保障限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+          "limit": "標準：HK$12,000,000（HK$0 自付費）；標準優越版：HK$35,000,000（HK$40,000 自付費）；特等：HK$16,000,000（HK$120,000 自付費）；優等：HK$20,000,000（HK$80,000 自付費）。大中華額外限額及適用範圍見各版本條款。",
           "source_url": "",
           "document_name": "",
           "page": null,
@@ -11441,7 +11620,7 @@
         },
         {
           "item": "終身保障限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+          "limit": "標準：不設終身限額（HK$0 自付費）；標準優越版：不設終身限額（HK$40,000 自付費）；特等：不設終身限額（HK$120,000 自付費）；優等：不設終身限額（HK$80,000 自付費）。年度限額與地區限制仍適用。",
           "source_url": "",
           "document_name": "",
           "page": null,
@@ -11596,21 +11775,102 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "舊保障表未有逐條官方證據；保障內容及保費待核實。"
+        "舊保障表未有逐條官方證據；保障內容及保費待核實。",
+        "標準：指定保障每保單年度 HK$12,000,000（HK$0 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$4,000,000，受條款限制。",
+        "標準：不設終身保障限額（HK$0 自付費認可版）。",
+        "標準優越版：指定保障每保單年度 HK$35,000,000（HK$40,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$7,000,000，受條款限制。",
+        "標準優越版：不設終身保障限額（HK$40,000 自付費認可版）。",
+        "特等：指定保障每保單年度 HK$16,000,000（HK$120,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$6,000,000，受條款限制。",
+        "特等：不設終身保障限額（HK$120,000 自付費認可版）。",
+        "優等：指定保障每保單年度 HK$20,000,000（HK$80,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$6,000,000，受條款限制。",
+        "優等：不設終身保障限額（HK$80,000 自付費認可版）。"
       ],
       "exclusions": [
         "投保前已有疾病",
-        "非醫療所需檢查"
+        "標準零自付費版列明美容或整容服務一般不保；意外後90日內必要醫療等指定情況例外。"
       ],
       "source_urls": [
-        "https://www.fwd.com.hk/zh/medical/"
+        "https://www.fwd.com.hk/online-insurance/vhis-vtheone/"
       ],
       "documents_found": [
         "FWD高端醫療產品單張"
       ],
       "note": "富衛旗艦高端醫療系列。",
-      "citations": [],
-      "official_buy_url": "https://www.fwd.com.hk/online-insurance/vhis-vprime-medical-plan/",
+      "citations": [
+        {
+          "claim_summary": "標準：指定保障每保單年度 HK$12,000,000（HK$0 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$4,000,000，受條款限制。",
+          "claim_field": "key_terms[1]",
+          "document": "富衛至．衛一標準香港認可保單（F00067-01-000-02）",
+          "url": "/docs/brochures/f00067-01-000-02-hk.pdf#page=74",
+          "page": 74,
+          "quote": "每年保障限額  (i)   每 保單年度   12,000,000  港元  (ii)   如上述 (i) 所指明的 每年保障限額已用盡，於 大中華  ( 3 )   所招致的 合資格費用及 / 或其他費用則可獲額外賠 償每 保單年度   4,000,000  港元"
+        },
+        {
+          "claim_summary": "標準：不設終身保障限額（HK$0 自付費認可版）。",
+          "claim_field": "key_terms[2]",
+          "document": "富衛至．衛一標準香港認可保單（F00067-01-000-02）",
+          "url": "/docs/brochures/f00067-01-000-02-hk.pdf#page=22",
+          "page": 22,
+          "quote": "本條款及保障内所有保障均不設終身保障限額"
+        },
+        {
+          "claim_summary": "標準零自付費版列明美容或整容服務一般不保；意外後90日內必要醫療等指定情況例外。",
+          "claim_field": "exclusions[1]",
+          "document": "富衛至．衛一標準香港認可保單（F00067-01-000-02）",
+          "url": "/docs/brochures/f00067-01-000-02-hk.pdf#page=28",
+          "page": 28,
+          "quote": "以美容或整容為 目 的 的 服 務 ， 惟 受 保 人 因 意 外 而 受 傷 ， 並 於 意 外 後 九 十   (90) 日 内 接 受 的 必要 醫療服務 則不屬此項"
+        },
+        {
+          "claim_summary": "標準優越版：指定保障每保單年度 HK$35,000,000（HK$40,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$7,000,000，受條款限制。",
+          "claim_field": "key_terms[3]",
+          "document": "富衛至．衛一標準優越版香港認可保單（F00067-09-000-02）",
+          "url": "/docs/brochures/f00067-09-000-02-hk.pdf#page=74",
+          "page": 74,
+          "quote": "每年保障限額  (i)   每 保單年度   35,000,000  港元  (ii)   如上述 (i) 所指明的 每年保障限額已用盡，於 大中華  ( 3 )   所招致的 合資格費用及 / 或其他費用則可獲額外賠 償每 保單年度   7,000,000  港元"
+        },
+        {
+          "claim_summary": "標準優越版：不設終身保障限額（HK$40,000 自付費認可版）。",
+          "claim_field": "key_terms[4]",
+          "document": "富衛至．衛一標準優越版香港認可保單（F00067-09-000-02）",
+          "url": "/docs/brochures/f00067-09-000-02-hk.pdf#page=22",
+          "page": 22,
+          "quote": "本條款及保障内所有保障均不設終身保障限額"
+        },
+        {
+          "claim_summary": "特等：指定保障每保單年度 HK$16,000,000（HK$120,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$6,000,000，受條款限制。",
+          "claim_field": "key_terms[5]",
+          "document": "富衛至．衛一特等香港認可保單（F00067-17-000-02）",
+          "url": "/docs/brochures/f00067-17-000-02-hk.pdf#page=74",
+          "page": 74,
+          "quote": "每年保障限額  (i)   每 保單年度   16,000,000  港元  (ii)   如上述 (i) 所指明的 每年保障限額已用盡，於 大中華 ( 2 )  所招致的 合資格費用及 / 或其他費用則可獲額外賠償 每 保單年度   6,000,000  港元"
+        },
+        {
+          "claim_summary": "特等：不設終身保障限額（HK$120,000 自付費認可版）。",
+          "claim_field": "key_terms[6]",
+          "document": "富衛至．衛一特等香港認可保單（F00067-17-000-02）",
+          "url": "/docs/brochures/f00067-17-000-02-hk.pdf#page=22",
+          "page": 22,
+          "quote": "本條款及保障内所有保障均不設終身保障限額"
+        },
+        {
+          "claim_summary": "優等：指定保障每保單年度 HK$20,000,000（HK$80,000 自付費認可版），用盡後於大中華招致嘅合資格費用另可獲每年 HK$6,000,000，受條款限制。",
+          "claim_field": "key_terms[7]",
+          "document": "富衛至．衛一優等香港認可保單（F00067-22-000-02）",
+          "url": "/docs/brochures/f00067-22-000-02-hk.pdf#page=74",
+          "page": 74,
+          "quote": "每年保障限額  (i)   每 保單年度   20,000,000  港元  (ii)   如上述 (i) 所指明的 每年保障限額已用盡，於 大中華  ( 2 )   所招致的 合資格費用及 / 或其他費用則可獲額外賠 償每 保單年度   6,000,000  港元"
+        },
+        {
+          "claim_summary": "優等：不設終身保障限額（HK$80,000 自付費認可版）。",
+          "claim_field": "key_terms[8]",
+          "document": "富衛至．衛一優等香港認可保單（F00067-22-000-02）",
+          "url": "/docs/brochures/f00067-22-000-02-hk.pdf#page=22",
+          "page": 22,
+          "quote": "本條款及保障内所有保障均不設終身保障限額"
+        }
+      ],
+      "official_buy_url": "https://www.fwd.com.hk/online-insurance/vhis-vtheone/",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。"
@@ -12795,30 +13055,63 @@
       "category": "top-up-medical",
       "insurer": "Prudential",
       "insurer_zh": "保誠保險",
-      "product_name": "Prudential supplementary medical coverage (identity unconfirmed)",
-      "product_name_zh": "保誠補充醫療保障（產品待核實）",
-      "plan_tiers": [],
+      "product_name": "PRUChoice MediExtra – Basic Top Up Medical Plan",
+      "product_name_zh": "保誠精選「健康寶」補充醫療保障（PRUChoice MediExtra）",
+      "plan_tiers": [
+        "基本補充醫療",
+        "自選住院及手術計劃：私家房／半私家房／普通房"
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "基本補充醫療",
+          "limit": "可補僱員團體醫保未全數賠償嘅部份合資格住院醫療費用；按扣除、比例及所投病房級別。",
+          "source_url": "/docs/brochures/topup-prudential-mediextra-hk.pdf#page=3",
+          "document_name": "保誠香港 PRUChoice MediExtra 官方小冊子",
+          "page": 3,
+          "quote": "MediExtra Basic Top Up Medical Plan can meet part of the actual medical costs which are not fully reimbursed by group medical insurance."
         }
       ],
       "premium_range": "需向保險公司查詢",
       "premium_available": false,
       "premium_notes": "產品及版本待確認；實際保費須向保險公司查詢。",
       "key_terms": [
-        "原產品名稱及保障資料待核實。"
+        "根據冊子，離職時申請自選住院及手術保障一般須45日內辦理並符合條件；續保時申請另有規則。",
+        "合資格自選保障申請銜接時可獲豁免健康聲明；已有病況起算見保誠條文。"
       ],
       "exclusions": [
-        "不保事項及條件待核實。"
+        "小冊子列明起保前已有傷病及生育相關費用一般不保；自選保障如合資格延續，按冊子及保單指定起算。"
       ],
       "source_urls": [
         "https://www.prudential.com.hk/"
       ],
       "documents_found": [],
       "note": "尚未找到與原產品名稱及保障相符的現行官方保單文件。",
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "根據冊子，離職時申請自選住院及手術保障一般須45日內辦理並符合條件；續保時申請另有規則。",
+          "claim_field": "key_terms[0]",
+          "document": "保誠香港 PRUChoice MediExtra 官方小冊子",
+          "url": "/docs/brochures/topup-prudential-mediextra-hk.pdf#page=3",
+          "page": 3,
+          "quote": "it would need to be within 45 days upon resignation and leaving your employment, when you are no longer covered by a group medical insurance."
+        },
+        {
+          "claim_summary": "小冊子列明起保前已有傷病及生育相關費用一般不保；自選保障如合資格延續，按冊子及保單指定起算。",
+          "claim_field": "exclusions[0]",
+          "document": "保誠香港 PRUChoice MediExtra 官方小冊子",
+          "url": "/docs/brochures/topup-prudential-mediextra-hk.pdf#page=2",
+          "page": 2,
+          "quote": "Illness or injury which originated before the effective date •   Pregnancy, miscarriage, abortion, childbirth, birth control and treatment of infertility"
+        },
+        {
+          "claim_summary": "合資格自選保障申請銜接時可獲豁免健康聲明；已有病況起算見保誠條文。",
+          "claim_field": "key_terms[1]",
+          "document": "保誠香港 PRUChoice MediExtra 官方小冊子",
+          "url": "/docs/brochures/topup-prudential-mediextra-hk.pdf#page=3",
+          "page": 3,
+          "quote": "the need for a health declaration will be waived, and any pre-existing condition under the Optional Medical and Surgical Plan shall be counted from the effective date of the Basic Top Up Medical Plan at the time of purchase."
+        }
+      ],
       "review_notes": [
         "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-02：未找到可核實原 MediExtra 產品及其保障的相符官方資料；原數值引用另一產品簡介封面，已隔離，不能用來判斷保障或是否停售。"
@@ -12890,10 +13183,10 @@
         {
           "item": "臨時住宿",
           "limit": "HK$90,000/年（每日 HK$1,500）",
-          "source_url": "/docs/brochures/hk-axa-web-2024-arbv0lprevya4d3b_h726ashz-smarthomeplus-brochure-direct--eng--shz-b-0920d-e-c-h726a-.pdf#page=2",
-          "document_name": "AXA SmartHome Plus Product Brochure 產品冊子 (現行官方直售版 SHZ-B-0920D-E)",
-          "page": 2,
-          "quote": "1.2 Alternative Accommodation a. Temporary accommodation while your home is uninhabitable due to accidental loss of or damage to your home contents … 90,000 1,500 per day"
+          "source_url": "/docs/brochures/home-axa-hk.pdf#page=8",
+          "document_name": "AXA SmartHome Plus 香港直銷保單（SHZ0523D V1）",
+          "page": 8,
+          "quote": "We will not pay more than HKD90,000 in the aggregate for all claims during any one period of insurance."
         },
         {
           "item": "颱風庇護住宿及膳食津貼",
@@ -12970,8 +13263,8 @@
         "業主自住、業主出租、租客均可投保，計劃A/B適用業主，計劃C/D適用租客"
       ],
       "exclusions": [
-        "損耗、刮花、鏽蝕、機械或電力故障等不可保風險",
-        "住所連續無人居住超過30日",
+        "家居財物章節列明刮花、凹痕、損耗、折舊、腐爛、真菌、蟲害及氣候等引致嘅損失不保，詳見條文。",
+        "家居財物章節內，住所連續無人居住超過30日時，條文列出嘅盜竊、企圖盜竊或指定設備漏水損失不保；其他章節同事故按保單各條款。",
         "僭建物",
         "分租/劏房單位內之盜竊",
         "無法解釋或神秘失蹤",
@@ -13075,6 +13368,22 @@
           "page": 8,
           "quote": "Unexplained or mysterious disappearance • Loss of or damage to contact lenses, mobile phones and smart watch … Loss of or damage to sports equipment while in use … Loss or damage due to IT/cyber risk",
           "url": "https://www.axa.com.hk/zh/home-insurance-protection"
+        },
+        {
+          "claim_summary": "家居財物章節內，住所連續無人居住超過30日時，條文列出嘅盜竊、企圖盜竊或指定設備漏水損失不保；其他章節同事故按保單各條款。",
+          "claim_field": "exclusions[1]",
+          "document": "AXA SmartHome Plus 香港直銷保單（SHZ0523D V1）",
+          "url": "/docs/brochures/home-axa-hk.pdf#page=11",
+          "page": 11,
+          "quote": "caused by theft or attempted theft from Your Home while Your Home has been Unoccupied for a period exceeding 30 consecutive days;  9   caused by escape of water from a fixed water, drainage or heating installation, or any washing machine or water bed while Your Home has been Unoccupied for a period exceeding  30 consecutive days;"
+        },
+        {
+          "claim_summary": "家居財物章節列明刮花、凹痕、損耗、折舊、腐爛、真菌、蟲害及氣候等引致嘅損失不保，詳見條文。",
+          "claim_field": "exclusions[0]",
+          "document": "AXA SmartHome Plus 香港直銷保單（SHZ0523D V1）",
+          "url": "/docs/brochures/home-axa-hk.pdf#page=11",
+          "page": 11,
+          "quote": "scratching, denting, wear and tear, depreciation, rot, fungus, insects, moth, vermin, atmosphere or climatic condition"
         }
       ],
       "official_buy_url": "https://www.axa.com.hk/zh/home-insurance-protection",
@@ -17261,11 +17570,11 @@
       "coverage": [
         {
           "item": "身故賠償",
-          "limit": "100% 賠付高於已繳保費之身故金：發放【有效保額、累積到期已繳保費、身故日保證現金價值】三者之較高者（保證不少於已繳保費），另加累積非保證紅利及利息、累積保證可支取現金及利息（扣除保單負債）",
-          "source_url": "/docs/brochures/chinalife-superior-wealth-plus-c234-c237-tc.pdf#page=2",
-          "document_name": "中國人壽（海外）盈豐寶終身保險計劃（升級版）產品手冊 (C234-C237)",
+          "limit": "有效保額、累積到期已繳保費扣除已派付嘅保證現金券、身故時保證現金價值，三者取最高。股息、累積金額及欠款按條款另計。",
+          "source_url": "/docs/brochures/life-china-life-overseas-en-hk.pdf#page=2",
+          "document_name": "中國人壽（海外）盈豐寶終身保險升級版香港小冊子（C230–C233）",
           "page": 2,
-          "quote": "受益人將獲得身故賠償"
+          "quote": "the beneficiary will receive a death benefit, which is equal to the sum assured or the accumulated premiums due and paid less the accumulated guaranteed cash coupons paid or the guaranteed cash value at the date of death of the insured, whichever is higher"
         },
         {
           "item": "保證可支取現金",
@@ -17393,12 +17702,13 @@
       "premium_notes": "官方產品冊子參考例子：40歲非吸煙女性，保額HK$500,000，年繳保費 — 6年供款HK$93,200/年；8年HK$74,600/年；12年HK$51,300/年；18年HK$35,900/年（未計保費徵費）。",
       "key_terms": [
         "分紅終身壽險，提供保證現金價值 + 保證可支取現金 + 非保證紅利",
-        "欠繳保費時自動保費貸款（貸款餘額超過保證現金價值時保單失效）",
+        "指定小冊子載明寬限期過後未繳到期保費，按條件以保單作自動保費貸款。",
         "21天冷靜期內可取消保單並收回已繳保費（未嘗索償）",
         "預繳保費提取收取提取款項2%（最低HK$100/US$12.5）",
         "由中國人壽保險（海外）股份有限公司承保；投資以債券及固定收入資產為主",
         "保證現金價值：終身人壽計劃提供保證現金價值、每年週年紅利及終期紅利儲蓄累積",
-        "保單價值與賠償機制：終身儲蓄分紅壽險，身故賠償享保費防跌保證（絕不少於已繳保費總額），退保可提取保證現金價值及非保證紅利"
+        "保單價值與賠償機制：終身儲蓄分紅壽險，身故賠償享保費防跌保證（絕不少於已繳保費總額），退保可提取保證現金價值及非保證紅利",
+        "按 C230–C233 小冊子，保障期至受保人100歲。"
       ],
       "exclusions": [
         "不保事項及限制（包括不可爭議條款、自殺及欺詐）詳見「保單規章」及利益保障條款"
@@ -17502,6 +17812,22 @@
           "page": 4,
           "quote": "不保事項及限制的詳盡條 款及細則",
           "url": "/docs/brochures/chinalife-superior-wealth-plus-c234-c237-tc.pdf#page=4"
+        },
+        {
+          "claim_summary": "按 C230–C233 小冊子，保障期至受保人100歲。",
+          "claim_field": "key_terms[7]",
+          "document": "中國人壽（海外）盈豐寶終身保險升級版香港小冊子（C230–C233）",
+          "url": "/docs/brochures/life-china-life-overseas-en-hk.pdf#page=3",
+          "page": 3,
+          "quote": "Benefit term: To age 100 of the insured"
+        },
+        {
+          "claim_summary": "指定小冊子載明寬限期過後未繳到期保費，按條件以保單作自動保費貸款。",
+          "claim_field": "key_terms[1]",
+          "document": "中國人壽（海外）盈豐寶終身保險升級版香港小冊子（C230–C233）",
+          "url": "/docs/brochures/life-china-life-overseas-en-hk.pdf#page=4",
+          "page": 4,
+          "quote": "If the due premium remains unpaid upon the expiry of the grace period, an automatic premium loan will be taken out"
         }
       ],
       "official_buy_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/life-protection",
@@ -17841,11 +18167,11 @@
       "coverage": [
         {
           "item": "身故賠償",
-          "limit": "100% 賠付自選受保保額（提供定期人壽保障直至 80 歲，投保額可達數千萬港元；不幸身故一筆過免稅現金賠償予指定受益人，非退還已繳保費）",
-          "source_url": "https://retailbank.hsbc.com.hk/ins1/zh-cn/life-protection-plans/",
-          "document_name": "滙豐香港官方「人壽保障計劃」分類頁（retailbank.hsbc.com.hk/ins1/zh-cn/life-protection-plans/）",
-          "page": null,
-          "quote": "尊尚定期寿险计划 提供定期人寿保障直至80岁，为您和家人提供所需的财务支援及保障"
+          "limit": "尊尚定期壽險按保障額扣除任何未繳到期保費後向受益人支付。投保及保障年期按指定級別。",
+          "source_url": "/docs/brochures/life-hsbc-life-hk.pdf#page=17",
+          "document_name": "滙豐香港尊尚定期壽險計劃官方小冊子",
+          "page": 17,
+          "quote": "Beneficiary(ies) will receive the Death Benefit, which is equivalent to the Sum Insured less any outstanding premiums."
         },
         {
           "item": "終身壽險計劃",
@@ -17975,7 +18301,7 @@
         "保證現金價值：終身人壽計劃提供保證現金價值、每年週年紅利及終期紅利儲蓄累積"
       ],
       "exclusions": [
-        "不保事項詳見各計劃產品冊子及保單條款及細則"
+        "尊尚定期壽險冊子列明，首年自殺按繕發或復效日計算，賠償責任受退款條文限制；其他計劃須分開核實。"
       ],
       "source_urls": [
         "https://retailbank.hsbc.com.hk/ins1/zh-cn/life-protection-plans/",
@@ -18049,6 +18375,14 @@
           "page": null,
           "quote": "上述产品特点、利益及风险内容受条款及细则约束，请参阅相关产品册子、单张、保单，以了解详情。",
           "url": "https://retailbank.hsbc.com.hk/ins1/zh-cn/life-protection-plans/"
+        },
+        {
+          "claim_summary": "尊尚定期壽險冊子列明，首年自殺按繕發或復效日計算，賠償責任受退款條文限制；其他計劃須分開核實。",
+          "claim_field": "exclusions[0]",
+          "document": "滙豐香港尊尚定期壽險計劃官方小冊子",
+          "url": "/docs/brochures/life-hsbc-life-hk.pdf#page=21",
+          "page": 21,
+          "quote": "If the Life Insured dies by suicide, whether  s a n e o r i n s a n e, w i t h i n o n e ye a r of t h e  Issue Date or from the ef fective date of  reinstatement"
         }
       ],
       "promo": {
@@ -18874,11 +19208,11 @@
       "coverage": [
         {
           "item": "身故賠償",
-          "limit": "100% 賠付自選受保保額（每名 18 至 45 歲受保人最高總保額 HK$10,000,000，網上投保免體檢；不幸身故一筆過免稅現金發放予指定受益人，非退還已繳保費；扣除未繳付的應付保費如有）",
-          "source_url": "/docs/brochures/cdn-product_20brochure_20-_20za_20life-tc.pdf#page=2",
-          "document_name": "ZA 人壽保產品小冊子 Product Brochure - ZA Life-TC.pdf（cdn.zaticdn.com 官方托管）",
+          "limit": "受保人於保單有效期間身故，按保單資料頁或批註最新保額，扣除欠款後支付。",
+          "source_url": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=2",
+          "document_name": "ZA 人壽保香港現行保單條款（繁體中文版）",
           "page": 2,
-          "quote": "身故賠償 保額的100%，並扣除未繳付的應付保費（如有）"
+          "quote": "若受保人在保單生效期間身故，我們將按第   2.1   項條款向受益人支付  保單資料頁或批註上最新列明的保額並扣除任何欠款。"
         },
         {
           "item": "最高保額",
@@ -18890,11 +19224,11 @@
         },
         {
           "item": "免核保加保",
-          "limit": "結婚、生仔、買樓等人生里程碑可免核保加保",
-          "source_url": "/docs/brochures/cdn-product_20brochure_20-_20za_20life-tc.pdf#page=2",
-          "document_name": "ZA 人壽保產品小冊子 Product Brochure - ZA Life-TC.pdf（cdn.zaticdn.com 官方托管）",
-          "page": 2,
-          "quote": "受保人踏入以下任何一個人生里程碑時，投保人可選擇增加保額：1. 受保人結婚；2. 受保人的親生子女出生；或3. 受保人為新購買的住宅物業首次申請按揭。每次保額的增幅不多於：1. 港元1,500,000；或2. 原保額的50%；以較低者為準"
+          "limit": "指定人生事件可免再次核保加額，須保單生效滿兩年，一生最多兩次，並於60歲後首個保單周年日或之前行使；其他條件見保單。",
+          "source_url": "/docs/brochures/life-za-insure-published-en-hk.pdf#page=3",
+          "document_name": "ZA人壽保香港現行保單條款（英文版）",
+          "page": 3,
+          "quote": "You may only exercise this Life-stage Option up to a maximum of two (2) times per life time of the Insured Person. (ii)   You may only exercise this Life-stage Option two (2) years after the Policy Effective Date. (iii)   You may only exercise this Life-stage Option on or before the Policy Anniversary following the Insured Person’s sixtieth (60 th ) birthday."
         },
         {
           "item": "核保",
@@ -18962,11 +19296,11 @@
         },
         {
           "item": "保障年期 / 續保",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "現行繁體保單列明，受保人年滿85歲後首個保單週年日為其中一個終止情況。",
+          "source_url": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=6",
+          "document_name": "ZA 人壽保香港現行保單條款（繁體中文版）",
+          "page": 6,
+          "quote": "受保人年滿八十五（ 85 ）歲後的首個保單週年日。  在保單終止生效日後"
         },
         {
           "item": "投保 / 繕發年齡",
@@ -19013,11 +19347,13 @@
         "保額高達HK$1,000萬（18-45歲受保人）",
         "伴你成長：人生里程碑免核保加保",
         "全程網上投保及索償，ZA Insure 為香港保監局授權全數碼化保險公司（眾安科技國際全資企業）",
-        "冷靜期內退保可獲退回已繳保費及徵費"
+        "冷靜期內退保可獲退回已繳保費及徵費",
+        "每次加額上限為 HK$1,500,000 或保單所列原保額／調低後保額50%，以較低者為準。",
+        "指定人生事件須於180日內通知並提交證明。"
       ],
       "exclusions": [
         "嚴重病歷可能拒保：如人類免疫力缺乏症、嚴重心臟病（心絞痛、冠心病、先天性冠狀動脈異常、心室性心搏過速或心室顫動等）或器官衰竭（肝功能衰竭、腎功能衰竭等）",
-        "不保事項詳見產品小冊子及保單條款"
+        "按香港產品頁所連繁體版，自保單生效或最近復效日起計兩年內因自殺身故，只退還按條款計算嘅已繳保費及徵費並扣除欠款。"
       ],
       "source_urls": [
         "https://insure.za.group/hk/productdetail?goodsId=223035",
@@ -19101,6 +19437,30 @@
           "page": 3,
           "quote": "主要不保事項：如受保人於保單生效日或最後一次保單復效日起計兩年內自殺，且保單仍然有效，身故賠償將限於退還已繳交的保費（不附利息）並扣除任何您未償還的欠款。",
           "url": "https://cdn.zaticdn.com/life/common/website/v2/Product%20Brochure%20-%20ZA%20Life-TC.pdf"
+        },
+        {
+          "claim_summary": "按香港產品頁所連繁體版，自保單生效或最近復效日起計兩年內因自殺身故，只退還按條款計算嘅已繳保費及徵費並扣除欠款。",
+          "claim_field": "exclusions[1]",
+          "document": "ZA 人壽保香港現行保單條款（繁體中文版）",
+          "url": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=6",
+          "page": 6,
+          "quote": "保單生效日或 最後一次 保單復效日起計 兩（ 2 ） 年內因自  殺而身故， 且保單仍然有效 ， 不論其自殺時神志是否清醒，我們的責  任只限於退還所有已繳付的保費 及 徵費 （由保單生效日或 最後一次 保  單復效日起計，以較遲者為準）並扣除任何欠款。"
+        },
+        {
+          "claim_summary": "每次加額上限為 HK$1,500,000 或保單所列原保額／調低後保額50%，以較低者為準。",
+          "claim_field": "key_terms[5]",
+          "document": "ZA人壽保香港現行保單條款（英文版）",
+          "url": "/docs/brochures/life-za-insure-published-en-hk.pdf#page=3",
+          "page": 3,
+          "quote": "HK$ 1,500,000; or (ii)   50 %   of the original Sum Insured at the Policy Effective Date or the decreased Sum Insured pursuant to provision 3.1; whichever is lower."
+        },
+        {
+          "claim_summary": "指定人生事件須於180日內通知並提交證明。",
+          "claim_field": "key_terms[6]",
+          "document": "ZA人壽保香港現行保單條款（英文版）",
+          "url": "/docs/brochures/life-za-insure-published-en-hk.pdf#page=4",
+          "page": 4,
+          "quote": "notification of the Milestone Events within one hundred and eighty (180) days from the date of the Milestone Events"
         }
       ],
       "official_buy_url": "https://insure.za.group/hk/productdetail?goodsId=223035",
@@ -19121,11 +19481,10 @@
       "insurer": "AIA",
       "insurer_zh": "友邦保險",
       "product_name": "On Your Side Insurance Plan 2 / On Your Side Insurance Plan 2 – First Gift",
-      "product_name_zh": "「自在人生」危疾保障計劃2 / 「自在人生」危疾保障計劃2 – 首護摯愛（On Your Side 危疾保障系列，2025年11月推出）",
+      "product_name_zh": "「愛伴航」保險計劃2／「愛伴航–首護摯寶」保險計劃2",
       "plan_tiers": [
-        "On Your Side Insurance Plan 2",
-        "On Your Side Insurance Plan 2 – First Gift（可於孕期投保，保障初生嬰兒，加設兒童疾病保障）",
-        "同系列另有 Essence – On Your Side Insurance Plan（基本版，涵蓋58種危疾＋3大危疾額外賠償）"
+        "愛伴航保險計劃2（On Your Side Insurance Plan 2）",
+        "愛伴航–首護摯寶保險計劃2（On Your Side Insurance Plan 2 – First Gift）"
       ],
       "coverage": [
         {
@@ -19284,11 +19643,13 @@
         "首創保費豁免（配偶）：配偶於75歲前身故，豁免基本計劃餘下保費",
         "首創唐氏綜合症保費豁免及臍帶血幹細胞移植賠償（First Gift 版）",
         "寬限期延長：指定事件（非自願失業、結婚、生育等）可延長寬限期至365日（Essence 版）",
-        "免找數服務：One-Stop Oncology Service、Care Concierge 等增值服務（非合約保證）"
+        "免找數服務：One-Stop Oncology Service、Care Concierge 等增值服務（非合約保證）",
+        "官方小冊子列明58種危疾（57種嚴重及1種非嚴重）、44種早期危疾及13種嚴重兒童疾病。"
       ],
       "exclusions": [
-        "除身故賠償外，Plan 2 的主要不保事項包括首次出現於保單簽發前或簽發後90天內的相關病徵或情況（此90日條款只適用Plan 2）；另包括愛滋病或HIV感染引致的暴發性病毒性肝炎或癌症、自我傷害，以及投保前已存在但未有於申請或健康聲明中披露的疾病。完整定義及其他不保事項以保單為準。",
-        "First Gift的適用條款及其他保障的不保事項須按產品文件及保單獨立核實。"
+        "除身故賠償之外，小冊子列明未披露已存在疾病、自致傷害等不保。簽發前或後90日內首次出現病徵或相關手術不保條文只適用於愛伴航2（按小冊子列明），首護摯寶另查。",
+        "First Gift的適用條款及其他保障的不保事項須按產品文件及保單獨立核實。",
+        "按香港小冊子，保單生效起計一年內自殺身故，責任只限退還已付保費扣除欠款，無利息；正式合約以所簽保單為準。"
       ],
       "source_urls": [
         "https://www.aia.com.hk/en/products/health/on-your-side-insurance-plan-2",
@@ -19400,6 +19761,30 @@
           "page": 11,
           "quote": "Annual premium: US$4,650",
           "url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/en/on-your-side-plan-2/OnYourSideInsurancePlan2_en.pdf.coredownload.inline.pdf"
+        },
+        {
+          "claim_summary": "官方小冊子列明58種危疾（57種嚴重及1種非嚴重）、44種早期危疾及13種嚴重兒童疾病。",
+          "claim_field": "key_terms[8]",
+          "document": "友邦香港愛伴航保險計劃2／首護摯寶官方小冊子",
+          "url": "/docs/brochures/critical-illness-aia-hk.pdf#page=3",
+          "page": 3,
+          "quote": "涵蓋 58 種危疾（包括 57 種嚴重疾病及 1 種非嚴 重疾病） 、 44 種早期危疾及 13 種嚴重兒童疾病"
+        },
+        {
+          "claim_summary": "除身故賠償之外，小冊子列明未披露已存在疾病、自致傷害等不保。簽發前或後90日內首次出現病徵或相關手術不保條文只適用於愛伴航2（按小冊子列明），首護摯寶另查。",
+          "claim_field": "exclusions[0]",
+          "document": "友邦香港愛伴航保險計劃2／首護摯寶官方小冊子",
+          "url": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "quote": "任何保單繕發前或保單繕發後 90 日內首次出現徵狀 / 病徵 的疾病或因此而引致的手術（只適用於 「愛伴航」保險計 劃 2 ）； • 任何直接或間接因愛滋病（ AIDS ）或人體免疫力缺乏病 毒（ HIV ）感染導致受保人罹患的暴發性病毒性肝炎或 癌病； •   自致之傷害；及 •   任何於保單繕發日前已存在的疾病，而該疾病並沒有在投 保申請書或健康聲明內透露。"
+        },
+        {
+          "claim_summary": "按香港小冊子，保單生效起計一年內自殺身故，責任只限退還已付保費扣除欠款，無利息；正式合約以所簽保單為準。",
+          "claim_field": "exclusions[2]",
+          "document": "友邦香港愛伴航保險計劃2／首護摯寶官方小冊子",
+          "url": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "quote": "若受保人於保單生效起計 1 年內自殺身亡，我們就此保單的賠 償責任只限退還扣除所有未償還的欠款後的已付保費（不包括 利息）。"
         }
       ],
       "official_buy_url": "https://www.aia.com.hk/zh-hk/products/health/on-your-side-insurance-plan-2",
@@ -19430,21 +19815,19 @@
       "insurer": "AXA",
       "insurer_zh": "安盛",
       "product_name": "TotalAssure Plus Critical Illness Plan / TotalAssure Plus Critical Illness Plan – BabyPro",
-      "product_name_zh": "「愛護同行」危疾保障計劃（加強版）/「愛護同行（加強版）– 愛寶保」（TotalAssure Plus 危疾保障系列）",
+      "product_name_zh": "「愛唯守危疾保險（升級版）」／「愛唯守危疾保險（升級版）– 愛寶保」",
       "plan_tiers": [
-        "TotalAssure Plus Critical Illness Plan",
-        "TotalAssure Plus Critical Illness Plan – BabyPro（懷孕18週起可投保，保障準媽媽及初生嬰兒）",
-        "TotalAssure（基本版）",
-        "其他危疾產品：MultiPro / MultiPro Plus 危疾保障系列、CareForAll 危疾保障計劃、HealthVital II / HealthSelect II 大病保障計劃"
+        "愛唯守危疾保險（升級版）",
+        "愛唯守危疾保險（升級版）– 愛寶保"
       ],
       "coverage": [
         {
           "item": "危疾保障（涵蓋135種疾病，由輕微至嚴重病症）",
-          "limit": "總保障高達保額1,300%",
-          "source_url": "https://www.axa.com.hk/en/critical-illness-protection",
-          "document_name": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
+          "limit": "兩個計劃均適用：總保障高達保額1,300%，實際賠償按疾病、項目及條款。",
+          "source_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness",
+          "document_name": "AXA 香港愛唯守（升級版）產品頁",
           "page": null,
-          "quote": "Starting at HKD 1,055.3/month* ... TotalAssure Plus Critical Illness Plan / TotalAssure Plus Critical Illness Plan – BabyPro"
+          "quote": "總保障高達保額的1300%"
         },
         {
           "item": "持續賠償（癌症、中風、嚴重腦退化）",
@@ -19456,11 +19839,11 @@
         },
         {
           "item": "預防性保障：常見早期風險狀況預先保障",
-          "limit": "詳見產品冊子",
-          "source_url": "https://www.axa.com.hk/en/critical-illness-protection",
-          "document_name": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
-          "page": null,
-          "quote": "Starting at HKD 1,055.3/month* ... TotalAssure Plus Critical Illness Plan / TotalAssure Plus Critical Illness Plan – BabyPro"
+          "limit": "產品說明書列明指定早期擴張型心肌病、指定大腸息肉及乳房癌前病變三類早期風險。",
+          "source_url": "/docs/brochures/critical-illness-axa-hk.pdf#page=3",
+          "document_name": "安盛愛唯守（升級版）及愛寶保產品說明書（2611C）",
+          "page": 3,
+          "quote": "心肌病（早期擴張型）、大腸息肉（鋸齒狀腺瘤／息肉）及乳房癌前病變"
         },
         {
           "item": "兒童特殊需要及照顧者支援",
@@ -19481,14 +19864,6 @@
         {
           "item": "一站式儲蓄及保障（分紅計劃）",
           "limit": "保證現金價值＋非保證紅利",
-          "source_url": "https://www.axa.com.hk/en/critical-illness-protection",
-          "document_name": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
-          "page": null,
-          "quote": "Starting at HKD 1,055.3/month* ... TotalAssure Plus Critical Illness Plan / TotalAssure Plus Critical Illness Plan – BabyPro"
-        },
-        {
-          "item": "MultiPro Plus 附加資料：62種嚴重疾病首次賠償＋心臟病及中風各1次額外賠償；期滿無索償退回100%已繳總保費",
-          "limit": "詳見產品冊子",
           "source_url": "https://www.axa.com.hk/en/critical-illness-protection",
           "document_name": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
           "page": null,
@@ -19571,26 +19946,22 @@
           "limit": "未核實：跨產品重複的通用描述未能證實適用於此計劃；請核對官方保單。"
         }
       ],
-      "premium_range": "官方網站示例：TotalAssure Plus 由每月 HKD1,055.3 起；CareForAll 由每月 HKD306.0 起；HealthVital II 由每月 HKD555.8 起",
-      "premium_available": true,
-      "premium_notes": "分紅終身危疾計劃；實際保費按年齡、性別、吸煙狀況、保額及供款期而定，完整保費率表需向理財顧問索取；AXA 官網設「Estimate My Plan」網上估算工具",
+      "premium_range": "需向安盛索取此計劃報價",
+      "premium_available": false,
+      "premium_notes": "按實際投保年齡、性別、吸煙狀況、保額及供款期向安盛索取報價。",
       "key_terms": [
         "保障期：終身（保障至100歲）",
         "BabyPro 版：懷孕18週起可投保，涵蓋孕婦及初生嬰兒",
         "多重賠償：支援多次索償及持續賠償（癌症、中風、嚴重腦退化）",
-        "CareForAll：簡易核保，只需3條健康問題、免驗身；涵蓋4種主要危疾（癌症、心臟病、中風、嚴重腦退化）；適合已有健康狀況或曾患危疾已康復人士",
-        "MultiPro 系列：期滿無索償退回100%已繳總保費",
-        "增值服務：AXA BetterMe 健康平台、CountOnMe 支援計劃（非合約保證）"
+        "增值服務：AXA BetterMe 健康平台、CountOnMe 支援計劃（非合約保證）",
+        "保證現金價值與非保證終期紅利分開；終期紅利須實際有宣派。"
       ],
       "exclusions": [
         "詳細不保事項載於產品冊子及保單條款（AXA 官網提示網頁資料並非完整條款）",
-        "同類危疾產品一般不包括：等候期內出現病徵之疾病、投保前已存在疾病、自殘、HIV/愛滋病相關疾病等（以保單條款為準）"
+        "產品說明書主要不保包括定義所列已有狀況及條款所列 HIV 相關疾病；須按正式條文及列明例外。"
       ],
       "source_urls": [
-        "https://www.axa.com.hk/en/total-assure-plus-critical-illness",
-        "https://www.axa.com.hk/en/critical-illness-protection",
-        "https://www.axa.com.hk/en/care-for-all-critical-illness-plan",
-        "https://www.axa.com.hk/en/multipro-series"
+        "https://www.axa.com.hk/zh/total-assure-plus-critical-illness"
       ],
       "documents_found": [
         "TotalAssure Plus / TotalAssure Plus – BabyPro 產品冊子（官網提供下載）",
@@ -19601,22 +19972,6 @@
         "Claims Data Insights E-Booklet"
       ],
       "citations": [
-        {
-          "claim_field": "premium_range",
-          "claim_summary": "TotalAssure Plus 每月保費 HKD1,055.3 起",
-          "document": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
-          "page": null,
-          "quote": "Starting at HKD 1,055.3/month* ... TotalAssure Plus Critical Illness Plan / TotalAssure Plus Critical Illness Plan – BabyPro",
-          "url": "https://www.axa.com.hk/en/critical-illness-protection"
-        },
-        {
-          "claim_field": "premium_range",
-          "claim_summary": "CareForAll 每月 HKD306.0 起；HealthVital II 每月 HKD555.8 起",
-          "document": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
-          "page": null,
-          "quote": "CareForAll Critical Illness Plan ... Starting at HKD306.0/month* ... HealthVital II Major Illness Plan ... Starting at HKD 555.8 /month*",
-          "url": "https://www.axa.com.hk/en/critical-illness-protection"
-        },
         {
           "claim_field": "coverage",
           "claim_summary": "涵蓋135種疾病（72種輕微至63種嚴重疾病）",
@@ -19658,14 +20013,6 @@
           "url": "https://www.axa.com.hk/en/total-assure-plus-critical-illness"
         },
         {
-          "claim_field": "key_terms",
-          "claim_summary": "CareForAll 簡易核保：只需回答最少3條健康問題、涵蓋4種主要危疾",
-          "document": "AXA 官網「危疾保障」產品總覽頁 (Critical Illness Insurance & Protection)",
-          "page": null,
-          "quote": "Required only to answer as few as 3 simple health underwriting questions - Cover 4 essential critical illnesses – Cancer, Heart Attack, Stroke, Severe Dementias",
-          "url": "https://www.axa.com.hk/en/critical-illness-protection"
-        },
-        {
           "claim_field": "exclusions",
           "claim_summary": "保單日期或復效日起60日內出現病徵、接受治療或確診受保疾病不獲賠償",
           "document": "TotalAssure Plus Critical Illness Plan / TotalAssure Plus – BabyPro 產品冊子 (LPPM907 Product Brochure, AXA 官網 PDF)",
@@ -19680,14 +20027,26 @@
           "page": 38,
           "quote": "for any covered illnesses or Special Education Need (as the case may be) resulting directly or indirectly from, or caused or contributed by (in whole or in part) any of the following: (a) any Pre-Existing Conditions (as defined below); (b) Human Immunodeficiency Virus (HIV) and/or any HIV-related illness including Acquired Immune Deficiency Syndrome (AIDS) ... (c) any self-inflicted injury or suicide, whether sane or insane; (d) intoxication by alcohol or drugs not prescribed by a medical practitioner; (e) any criminal act",
           "url": "https://www.axa.com.hk/total-assure-plus-critical-illness-pb-en"
+        },
+        {
+          "claim_summary": "產品說明書主要不保包括定義所列已有狀況及條款所列 HIV 相關疾病；須按正式條文及列明例外。",
+          "claim_field": "exclusions[1]",
+          "document": "安盛愛唯守（升級版）及愛寶保產品說明書（2611C）",
+          "url": "/docs/brochures/critical-illness-axa-hk.pdf#page=38",
+          "page": 38,
+          "quote": "任何前已存在的情況 （定義如下） ；或 (b) 人類免疫缺陷病毒 （HIV） 及／或任何HIV有關的疾病"
+        },
+        {
+          "claim_summary": "保證現金價值與非保證終期紅利分開；終期紅利須實際有宣派。",
+          "claim_field": "key_terms[4]",
+          "document": "安盛愛唯守（升級版）及愛寶保產品說明書（2611C）",
+          "url": "/docs/brochures/critical-illness-axa-hk.pdf#page=2",
+          "page": 2,
+          "quote": "提供保證現金價值及終期紅利(如有)"
         }
       ],
       "official_buy_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness",
-      "promo": {
-        "tag": "最新優惠",
-        "note": "首年保費回贈高達 20% 起，特設多次癌症與中風保障",
-        "buy_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness"
-      },
+      "promo": null,
       "review_notes": [
         "2026-10-02：隔離 8 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-02：隔離跨產品重複的通用保障及條款描述，適用性未按本產品和版本證實；原值保留於覆核存檔。其餘保障、保費及不保事項尚未全部逐項核實。"
@@ -20657,11 +21016,14 @@
         "MyCover：投保年齡15日–70歲；投保額HK$300,000–HK$2,500,000（61–70歲上限HK$1,500,000）；每年續保或10年續保期，保證續保至85歲前",
         "MyCover 網上投保：只須回答2條簡單問題，免驗身，最快30分鐘完成",
         "增值服務：樂活復康服務、臻一尊貴優才醫護管理團隊、養和癌症個案及復康規劃諮詢、第二醫療意見、免費身體檢查（非合約保證）",
-        "承保公司：富衛人壽保險（百慕達）有限公司"
+        "承保公司：富衛人壽保險（百慕達）有限公司",
+        "指定先天性疾病若保單前或發出後首90日內未見徵狀，而其後演變成受保危疾等，可按條件賠償。",
+        "索償事件發生後須按冊子於90日通知富衛；申請細節按正式主約。"
       ],
       "exclusions": [
         "詳細不保事項載於產品小冊子及保單條款（富衛官網提示網站資料不含全部不保事項）",
-        "同類危疾產品一般不包括：等候期內出現病徵之疾病、投保前已存在疾病、自殘、HIV/愛滋病相關疾病等（以保單條款為準）"
+        "危疾緻尚保及升級版指定額外權益不保蓄意自傷、企圖自殺及刑事犯罪，適用權益按冊子及主約；MyCover 有獨立條款。",
+        "官網冊子列明，簽發起13個月內自殺身故，只退還已繳保費、不付利息，並扣除列明徵費、欠款同已付權益。"
       ],
       "source_urls": [
         "https://www.fwd.com.hk/zh/critical-illness/crisis-onemaster-series/",
@@ -20748,6 +21110,38 @@
           "page": null,
           "quote": "The product information in this website is for reference only and does not contain the full terms and conditions, key product risks and full list of exclusions of the policy. For the details of benefits and key product risks, please refer to the brochure; and for exact terms and conditions and the full list of exclusions, please refer to the policy provisions of the Plan.",
           "url": "https://www.fwd.com.hk/zh/critical-illness/crisis-onemaster-series/"
+        },
+        {
+          "claim_summary": "危疾緻尚保及升級版指定額外權益不保蓄意自傷、企圖自殺及刑事犯罪，適用權益按冊子及主約；MyCover 有獨立條款。",
+          "claim_field": "exclusions[1]",
+          "document": "富衛香港危疾緻尚保及危疾緻尚保（升級版）小冊子",
+          "url": "/docs/brochures/critical-illness-fwd-hk.pdf#page=20",
+          "page": 20,
+          "quote": "蓄意自我毀傷或企圖自殺，不論當時神智是否清醒，或是否受藥物或酒精影響。 3. 參與任何刑事犯罪。"
+        },
+        {
+          "claim_summary": "官網冊子列明，簽發起13個月內自殺身故，只退還已繳保費、不付利息，並扣除列明徵費、欠款同已付權益。",
+          "claim_field": "exclusions[2]",
+          "document": "富衛香港危疾緻尚保及危疾緻尚保（升級版）小冊子",
+          "url": "/docs/brochures/critical-illness-fwd-hk.pdf#page=20",
+          "page": 20,
+          "quote": "若被保人在保單簽發日起13個月內因自殺身亡 ，無論其精神正常與否， 富衛之賠償責任，僅限於退回所有不連利息之 已繳付保費，扣除任何欠付之保費徵費，而總欠款及已賠償權益亦將扣除。"
+        },
+        {
+          "claim_summary": "指定先天性疾病若保單前或發出後首90日內未見徵狀，而其後演變成受保危疾等，可按條件賠償。",
+          "claim_field": "key_terms[7]",
+          "document": "富衛香港危疾緻尚保及危疾緻尚保（升級版）小冊子",
+          "url": "/docs/brochures/critical-illness-fwd-hk.pdf#page=5",
+          "page": 5,
+          "quote": "若被保人之先天性疾病的徵狀及病徵在保單發出前及保單發出後首90日內 未獲發現，而此先天性疾病演變成受保主要危疾、嚴重疾病或兒童疾病， 本計劃亦會提供保障"
+        },
+        {
+          "claim_summary": "索償事件發生後須按冊子於90日通知富衛；申請細節按正式主約。",
+          "claim_field": "key_terms[8]",
+          "document": "富衛香港危疾緻尚保及危疾緻尚保（升級版）小冊子",
+          "url": "/docs/brochures/critical-illness-fwd-hk.pdf#page=20",
+          "page": 20,
+          "quote": "您必須在導致申請索償的事件發生後90日內通知我們"
         }
       ],
       "official_buy_url": "https://www.fwd.com.hk/zh/critical-illness/crisis-onemaster-series/",
@@ -20777,19 +21171,19 @@
       "coverage": [
         {
           "item": "嚴重危疾（涵蓋76種，包括癌症、心臟病、中風）",
-          "limit": "一筆過賠償100%保障額",
-          "source_url": "https://retailbank.hsbc.com.hk/ins/en/campaign/chillout-getcovered/",
-          "document_name": "HSBC 官網「Chill out, you’re covered」推廣頁（HSBC Swift Guard Critical Illness Plan）",
-          "page": null,
-          "quote": "HSBC Swift Guard Critical Illness Plan Covers 76 critical illnesses, including cancer, heart disease and stroke."
+          "limit": "符合條款嘅危疾，保障額100%扣除任何欠款；預繳保費安排另按保單計算。",
+          "source_url": "/docs/brochures/critical-illness-hsbc-life-hk.pdf#page=37",
+          "document_name": "滙豐迅衛危疾保障計劃保單（SCIP-E-V01 (0522)）",
+          "page": 37,
+          "quote": "Critical Illness Benefit equals to 100% Sum Insured less any Indebtedness."
         },
         {
-          "item": "保費回贈：整個保單期內無任何已付或應付索償，於第10個保單年度期滿時退回已繳總保費101%（保證）",
-          "limit": "已繳總保費101%",
-          "source_url": "https://retailbank.hsbc.com.hk/ins/en/campaign/chillout-getcovered/",
-          "document_name": "HSBC 官網「Chill out, you’re covered」推廣頁（HSBC Swift Guard Critical Illness Plan）",
-          "page": null,
-          "quote": "HSBC Swift Guard Critical Illness Plan Covers 76 critical illnesses, including cancer, heart disease and stroke."
+          "item": "第10個保單年度期滿價值",
+          "limit": "主約第 A22 條列明為已繳基本保費101%，前提包括未曾支付或須支付身故或危疾賠償，並扣除欠款；提早退保按年期另計。",
+          "source_url": "/docs/brochures/critical-illness-hsbc-life-hk.pdf#page=36",
+          "document_name": "滙豐迅衛危疾保障計劃保單（SCIP-E-V01 (0522)）",
+          "page": 36,
+          "quote": "At the end of 10th Policy Year 101%"
         },
         {
           "item": "保障額範圍",
@@ -20914,10 +21308,12 @@
         "投保渠道：滙豐網站／個人網上理財／手機App",
         "身故賠償及淨現金價值按已繳總保費計算（詳見保單條款）",
         "承傳：保單權益人須承受滙豐人壽信貸風險；早期退保可能蒙受損失",
-        "承保公司：滙豐人壽保險（國際）有限公司（百慕達註冊），由香港上海滙豐銀行代理銷售"
+        "承保公司：滙豐人壽保險（國際）有限公司（百慕達註冊），由香港上海滙豐銀行代理銷售",
+        "危疾徵狀於保單繕發或最近復效較遲日起90個曆日內出現，主約不支付危疾賠償。"
       ],
       "exclusions": [
-        "詳細不保事項載於產品冊子及保單條款（滙豐官網提示以產品冊子及保單條款為準）"
+        "主約危疾定義排除已知已有病況；以繕發日、保單日或最近復效生效日之較遲者為準。",
+        "保單列有首年自殺限制；適用起算點及退款計算請按第 A4 條。"
       ],
       "source_urls": [
         "https://www.hsbc.com.hk/zh-hk/insurance/products/critical-illness/swift-guard/"
@@ -20973,6 +21369,30 @@
           "page": null,
           "quote": "Please refer to the respective product brochure for detailed features and the policy provisions for the detailed terms and conditions.",
           "url": "https://retailbank.hsbc.com.hk/ins/en/campaign/chillout-getcovered/"
+        },
+        {
+          "claim_summary": "危疾徵狀於保單繕發或最近復效較遲日起90個曆日內出現，主約不支付危疾賠償。",
+          "claim_field": "key_terms[7]",
+          "document": "滙豐迅衛危疾保障計劃保單（SCIP-E-V01 (0522)）",
+          "url": "/docs/brochures/critical-illness-hsbc-life-hk.pdf#page=37",
+          "page": 37,
+          "quote": "No Critical Illness Benefit shall be payable if the sign(s) and/or symptom(s) of any Critical Illness manifested itself/themselves within ninety (90) calendar days from a)   the Policy Issue Date; or b)   the date of last reinstatement of the Policy, whichever is later."
+        },
+        {
+          "claim_summary": "主約危疾定義排除已知已有病況；以繕發日、保單日或最近復效生效日之較遲者為準。",
+          "claim_field": "exclusions[0]",
+          "document": "滙豐迅衛危疾保障計劃保單（SCIP-E-V01 (0522)）",
+          "url": "/docs/brochures/critical-illness-hsbc-life-hk.pdf#page=38",
+          "page": 38,
+          "quote": "Any known Pre-existing Condition from which the Life Insured was suffering prior to the Issue Date, the Policy Date or the effective date of last reinstatement, whichever is the latest;"
+        },
+        {
+          "claim_summary": "保單列有首年自殺限制；適用起算點及退款計算請按第 A4 條。",
+          "claim_field": "exclusions[1]",
+          "document": "滙豐迅衛危疾保障計劃保單（SCIP-E-V01 (0522)）",
+          "url": "/docs/brochures/critical-illness-hsbc-life-hk.pdf#page=27",
+          "page": 27,
+          "quote": "If the Life Insured dies by suicide, whether sane or insane, within one year of the Issue Date"
         }
       ],
       "promo": {
@@ -21033,11 +21453,11 @@
         },
         {
           "item": "癌症確診保障、癌症持續治療保障、心臟病/中風持續守護保障",
-          "limit": "賠償可短至每年發放（等候期最少1年，最多10次索償），總賠償最高達名義金額1,000%",
-          "source_url": "https://www.manulife.com.hk/content/dam/insurance/hk/en/documents/products/health/incomeguard-critical-illness-protector.pdf#page=4",
-          "document_name": "IncomeGuard Critical Illness Protector 產品單張 (incomeguard-critical-illness-protector.pdf，宏利官網)",
-          "page": 4,
-          "quote": "Up to 121 critical illnesses and diseases ... • 60 major critical illnesses – including cancer, heart attack and stroke • 44 early stage critical illnesses – including carcinoma-in-situ and early thyroid cancer • 17 juvenile diseases – including Autism and intellectual impairment due to sickness or injury"
+          "limit": "指定額外癌症、心臟病及中風賠償每次可達名義金額100%，最快每年索償，按各自等候期、次數及保障至85歲等條件。",
+          "source_url": "/docs/brochures/critical-illness-manulife-2-hk.pdf#page=5",
+          "document_name": "宏利香港宏健守護危疾入息保險計劃小冊子",
+          "page": 5,
+          "quote": "up to 100% of the notional amount (see note 8) available as often as annually until age 85 of the life insured"
         },
         {
           "item": "市場首創：心臟病/中風持續治療保障（嚴重危疾賠償後因同一危疾接受指定複雜或大型手術）",
@@ -21154,11 +21574,12 @@
         "IncomeShield 簡易核保：只需回答3條健康問題（主要針對過去2年健康狀況）",
         "IncomeShield 末期癌症預支保障：一次過預支名義金額100%",
         "增值服務：CancerCompanion（康健護理專線、專屬醫療專案經理、第二醫療意見、癌症藥物支援服務）—非合約保證",
-        "承保公司：宏利人壽保險（國際）有限公司（百慕達註冊）"
+        "承保公司：宏利人壽保險（國際）有限公司（百慕達註冊）",
+        "首十年合資格額外危疾賠償按指定實付保障額計算，詳見小冊子示例及保單條件。"
       ],
       "exclusions": [
         "詳細不保事項載於產品單張「重要事項」及保單條款（宏利官網提示投保前須細閱保單條文）",
-        "同類宏利危疾產品一般不保事項包括：投保前已存在疾病、自殺條款、HIV/愛滋病相關疾病等（以保單條款為準）"
+        "小冊子指定在生賠償不保自殺、企圖自殺、蓄意自傷及指定 HIV 相關危疾；從事職業感染、輸血或襲擊等列明例外按主約。"
       ],
       "source_urls": [
         "https://www.manulife.com.hk/en/individual/products/health/critical-illness-protection/incomeguard-critical-illness-protector.html",
@@ -21269,6 +21690,22 @@
           "page": 10,
           "quote": "HK$46,070 x 9 years",
           "url": "https://www.manulife.com.hk/content/dam/insurance/hk/en/documents/products/health/incomeguard-critical-illness-protector.pdf"
+        },
+        {
+          "claim_summary": "小冊子指定在生賠償不保自殺、企圖自殺、蓄意自傷及指定 HIV 相關危疾；從事職業感染、輸血或襲擊等列明例外按主約。",
+          "claim_field": "exclusions[1]",
+          "document": "宏利香港宏健守護危疾入息保險計劃小冊子",
+          "url": "/docs/brochures/critical-illness-manulife-2-hk.pdf#page=23",
+          "page": 23,
+          "quote": "Directly or indirectly by acquired immune deficiency syndrome (AIDS), aids related complex (ARC), or infection by human immunodeficiency virus (HIV), except the ‘occupationally acquired HIV’, ‘AIDS due to blood transfusion’ and ‘HIV due to assault’ as stated in the section ‘definition of major  critical illness’ under the policy provisions;  Suicide, attempted suicide or intentionally self-inflicted injury, whether sane or insane;"
+        },
+        {
+          "claim_summary": "首十年合資格額外危疾賠償按指定實付保障額計算，詳見小冊子示例及保單條件。",
+          "claim_field": "key_terms[7]",
+          "document": "宏利香港宏健守護危疾入息保險計劃小冊子",
+          "url": "/docs/brochures/critical-illness-manulife-2-hk.pdf#page=4",
+          "page": 4,
+          "quote": "100% of the amount of the benefit paid for such illness and/or disease (during the first10 policy years)"
         }
       ],
       "official_buy_url": "https://www.manulife.com.hk/zh-hk/individual/products/health/critical-illness-protection/incomeguard-critical-illness-protector.html",
@@ -23581,11 +24018,11 @@
         },
         {
           "item": "意外所造成的疤痕保障（市場首創；兩計劃均有）",
-          "limit": "原有投保額20%，最高 HK$300,000",
-          "source_url": "/docs/brochures/fwd-mysafe-accident-policy.pdf#page=1",
-          "document_name": "FWD 官網產品頁：MySafe Accident Protection Plan（fwd.com.hk/online-insurance/mysafe-accident-protection-plan）",
-          "page": 1,
-          "quote": "Accidental Death and Dismemberment Benefit (Initial Sum Insured) Up to HK$1,500,000 Up to HK$1,500,000"
+          "limit": "合資格意外疤痕按原始保額20%作一次性預支付款，屬意外身故及斷肢保障嘅預支；以條款限額為準。",
+          "source_url": "/docs/brochures/accident-fwd-hk.pdf#page=9",
+          "document_name": "富衛香港 MySafe 標準及雙倍計劃官方小冊子",
+          "page": 9,
+          "quote": "one-time payment of 20% of the Initial Sum Insured as an advanced payment of the Accidental Death and Dismemberment Benefit  1"
         },
         {
           "item": "身故體恤保障",
@@ -23707,10 +24144,12 @@
         "基本計劃（Standalone），網上投保",
         "標準計劃毋須健康問題（經指定渠道）；簡易投保",
         "網上申請人領取保單文件、冷靜期取消、更改受益人或退保須親臨富衛保險綜合服務中心",
-        "如需更高保障額產品需經顧問投保"
+        "如需更高保障額產品需經顧問投保",
+        "MySafe 標準計劃須於引起索償嘅事件後90日內通知富衛，逾期可以被拒絕。"
       ],
       "exclusions": [
-        "意外身故及斷肢、永久完全傷殘、意外疤痕及雙倍賠償不保事項包括：自殺或自我傷害（不論精神狀態）；保單權益人、受保人或受益人參與非法行為引致索償；災難性事件（受保人被動參與戰爭除外）。完整條款以保單為準。"
+        "小冊子列明指定意外保障排除自殺、自傷及投保人、受保人或受益人參與違法活動所致索償；其他不保事項以保單為準。",
+        "標準計劃嘅意外身故及斷肢、意外疤痕保障，不賠因受保人企圖自殺或自傷引致嘅索償，不論精神狀態。"
       ],
       "source_urls": [
         "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/en/",
@@ -23819,6 +24258,30 @@
           "page": 18,
           "quote": "Suicide or a self-inflicted act by the Insured regardless of the Insured’s mental state.",
           "url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltf45095a84026097a/FWD_MySafe_EN.pdf"
+        },
+        {
+          "claim_summary": "小冊子列明指定意外保障排除自殺、自傷及投保人、受保人或受益人參與違法活動所致索償；其他不保事項以保單為準。",
+          "claim_field": "exclusions[0]",
+          "document": "富衛香港 MySafe 標準及雙倍計劃官方小冊子",
+          "url": "/docs/brochures/accident-fwd-hk.pdf#page=18",
+          "page": 18,
+          "quote": "Suicide or a self-inflicted act by the Insured regardless of the Insured’s mental state. (2) A claim arises because you, the Insured, or the beneficiary participated in an unlawful act"
+        },
+        {
+          "claim_summary": "標準計劃嘅意外身故及斷肢、意外疤痕保障，不賠因受保人企圖自殺或自傷引致嘅索償，不論精神狀態。",
+          "claim_field": "exclusions[1]",
+          "document": "富衛香港 MySafe 意外保障標準計劃保單（MSA1 V032022H）",
+          "url": "/docs/brochures/accident-fwd-contract-other-hk.pdf#page=13",
+          "page": 13,
+          "quote": "We will not pay any accidental death and dismemberment benefit and scar due to accident benefit if the claim arises from an attempted suicide or a self-inflicted act by the insured regardless of the insured’s mental state."
+        },
+        {
+          "claim_summary": "MySafe 標準計劃須於引起索償嘅事件後90日內通知富衛，逾期可以被拒絕。",
+          "claim_field": "key_terms[4]",
+          "document": "富衛香港 MySafe 意外保障標準計劃保單（MSA1 V032022H）",
+          "url": "/docs/brochures/accident-fwd-contract-other-hk.pdf#page=13",
+          "page": 13,
+          "quote": "We must be advised within 90 days after the event leading to the claim. If we are not advised in this time frame, we may refuse the claim."
         }
       ],
       "original_price": 600,
@@ -24985,18 +25448,18 @@
         {
           "item": "第三者死亡或身體受傷法律責任",
           "limit": "HK$100,000,000（兩個計劃均適用）",
-          "source_url": "https://axa-prod.s3.amazonaws.com/axahk%2Fe59e663e-02e8-4eaf-b602-17f509934fd0_imotor-policy_en.pdf#page=19",
-          "document_name": "AXA 安盛 iMotor 保險 - 保單合約（imotor-policy_en.pdf，中英對照）",
-          "page": 19,
-          "quote": "第三者死亡或身體受傷 - 第 10.1.1 段 $100,000,000"
+          "source_url": "/docs/brochures/motor-axa-hk.pdf#page=22",
+          "document_name": "AXA iMotor 香港直銷保單（VC11122(B)_V1 N-H424）",
+          "page": 22,
+          "quote": "第三者死亡或身體受傷–第10.1.1段$100,000,000"
         },
         {
           "item": "第三者財產損毀法律責任",
           "limit": "HK$2,000,000（兩個計劃均適用）",
-          "source_url": "https://axa-prod.s3.amazonaws.com/axahk%2Fe59e663e-02e8-4eaf-b602-17f509934fd0_imotor-policy_en.pdf#page=19",
-          "document_name": "AXA 安盛 iMotor 保險 - 保單合約（imotor-policy_en.pdf，中英對照）",
-          "page": 19,
-          "quote": "第三者財產損毀 - 第 10.1.2 段 $2,000,000"
+          "source_url": "/docs/brochures/motor-axa-hk.pdf#page=22",
+          "document_name": "AXA iMotor 香港直銷保單（VC11122(B)_V1 N-H424）",
+          "page": 22,
+          "quote": "第三者財產損毀 – 第 10.1.2 段 $ $2,000,000"
         },
         {
           "item": "自身汽車損失或毀壞（包括電動車電池、配件及零件）",
@@ -25008,11 +25471,11 @@
         },
         {
           "item": "受保駕駛者及乘客醫療費用",
-          "limit": "每個保單年度高達 HK$4,000（只限綜合保險）",
-          "source_url": "https://axa-prod.s3.amazonaws.com/axahk%2Fe59e663e-02e8-4eaf-b602-17f509934fd0_imotor-policy_en.pdf#page=19",
-          "document_name": "AXA 安盛 iMotor 保險 - 保單合約（imotor-policy_en.pdf，中英對照）",
-          "page": 19,
-          "quote": "第 (III)部份保險 醫療費用的彌償 每宗事故的保險單彌償限額 - 第 15 段 $4,000"
+          "limit": "綜合保險，保單第15段每宗事故醫療彌償上限 HK$4,000，適用資格及費用按條文。",
+          "source_url": "/docs/brochures/motor-axa-hk.pdf#page=22",
+          "document_name": "AXA iMotor 香港直銷保單（VC11122(B)_V1 N-H424）",
+          "page": 22,
+          "quote": "醫療費用的彌償每宗事故的保險單彌償限額–第15段$4,000"
         },
         {
           "item": "受保駕駛者人身意外（死亡或完全永久傷殘）",
@@ -25024,11 +25487,11 @@
         },
         {
           "item": "擋風玻璃維修或更換",
-          "limit": "高達 HK$5,000，賠償不影響無賠償折扣（NCD）",
-          "source_url": "https://www.axa.com.hk/zh/car-insurance-protection",
-          "document_name": "AXA 安盛 iMotor 保險官方產品頁（axa.com.hk/zh/car-insurance-protection）",
-          "page": null,
-          "quote": "維修或更換損毀 擋風玻璃 的費用，高達5,000港元，該賠償將不會影響您的無賠償折扣"
+          "limit": "擋風玻璃或車窗意外破損，在車輛無其他損毀時，按每保險期合計最多 HK$5,000；詳見延伸條文。",
+          "source_url": "/docs/brochures/motor-axa-hk.pdf#page=10",
+          "document_name": "AXA iMotor 香港直銷保單（VC11122(B)_V1 N-H424）",
+          "page": 10,
+          "quote": "We will pay a maximum of $5,000 in aggregate per Period of Insurance for repair or replacement of any glass in the windscreen, or in the windows of the Car, following accidental breakage of such glass, provided that there is no other damage to the Car."
         },
         {
           "item": "緊急拖車服務",
@@ -25040,11 +25503,11 @@
         },
         {
           "item": "租用代用車輛費用",
-          "limit": "車輛修理中或被盜竊時提供（只限綜合保險）",
-          "source_url": "https://axa-prod.s3.amazonaws.com/axahk%2Fe59e663e-02e8-4eaf-b602-17f509934fd0_imotor-policy_en.pdf#page=19",
-          "document_name": "AXA 安盛 iMotor 保險 - 保單合約（imotor-policy_en.pdf，中英對照）",
-          "page": 19,
-          "quote": "第三者死亡或身體受傷 - 第 10.1.1 段 $100,000,000"
+          "limit": "綜合保險的合資格租車費，每宗事故或每保險期最高 HK$4,000，每日不逾 HK$1,000。",
+          "source_url": "/docs/brochures/motor-axa-hk.pdf#page=10",
+          "document_name": "AXA iMotor 香港直銷保單（VC11122(B)_V1 N-H424）",
+          "page": 10,
+          "quote": "The maximum limit of this benefit is $4,000 per Accident or per Period of Insurance and limit per day not to exceed $1,000."
         },
         {
           "item": "24小時緊急服務熱線",
@@ -25114,7 +25577,7 @@
         "可透過 Emma by AXA 手機應用程式提交索償，文件齊全後 7 個工作天內處理"
       ],
       "exclusions": [
-        "詳細不保事項以 AXA 安盛 iMotor 保單合約為準（官網摘要頁未完整列出）",
+        "自身車輛損毀章節列明折舊、磨損、機械或電力故障等不保；完整內容及批註以保單為準。",
         "記名司機人身意外保障：受傷時年齡須介乎 18 至 70 歲，每保險期每名記名司機最高賠償總額 HK$100,000（保單條款 21.4）"
       ],
       "source_urls": [
@@ -25217,6 +25680,14 @@
           "page": null,
           "quote": "要了解詳細的條款、條件及不保事項，請下載 AXA 安盛 iMotor 保單文件。",
           "url": "https://www.axa.com.hk/zh/car-insurance-protection"
+        },
+        {
+          "claim_summary": "自身車輛損毀章節列明折舊、磨損、機械或電力故障等不保；完整內容及批註以保單為準。",
+          "claim_field": "exclusions[0]",
+          "document": "AXA iMotor 香港直銷保單（VC11122(B)_V1 N-H424）",
+          "url": "/docs/brochures/motor-axa-hk.pdf#page=4",
+          "page": 4,
+          "quote": "depreciation wear and tear mechanical or electrical breakdown failure or breakage"
         }
       ],
       "official_buy_url": "https://www.axa.com.hk/zh/car-insurance-protection",
@@ -25245,10 +25716,10 @@
         {
           "item": "第三者人身傷亡賠償責任",
           "limit": "最高 HK$100,000,000（兩個計劃均適用）",
-          "source_url": "https://www.bochk.com/tc/insurance/travel/motor.html",
-          "document_name": "中銀香港官方「汽車保險-私家車」產品頁（bochk.com）",
-          "page": null,
-          "quote": "保障您因使用受保車輛時所產生的第三者人身傷亡(最高保障額為港幣100,000,000元)或/及財物損壞的賠償責任(最高保障額為港幣2,000,000元)。"
+          "source_url": "/docs/brochures/motor-boc-group-insurance-1-hk.pdf#page=2",
+          "document_name": "中銀香港分銷 私家車正式保單 Car_Policy",
+          "page": 2,
+          "quote": "(i) in respect of death of or bodily injury to any person pursuant to sub-paragraph 9 (i), the amount of Hong Kong Dollar One Hundred Million; and"
         },
         {
           "item": "第三者財物損壞賠償責任",
@@ -25260,11 +25731,11 @@
         },
         {
           "item": "受保車輛的損失或損毀",
-          "limit": "只限綜合保險；最高賠償額為賠償限額或合理市場價值（以較低者為準）",
-          "source_url": "https://www.bochk.com/tc/insurance/travel/motor.html",
-          "document_name": "中銀香港官方「汽車保險-私家車」產品頁（bochk.com）",
-          "page": null,
-          "quote": "綜合保險 保障您受保車輛的損失或損毀，最高賠償額為賠償限額或合理市場價值(以較低者為準)。"
+          "limit": "只限綜合保險。受保車身損失或損毀嘅賠償，以事故當時合理市值或承保表上受保人申報估值較低者為上限；適用墊底費另計。",
+          "source_url": "/docs/brochures/motor-boc-group-insurance-1-hk.pdf#page=2",
+          "document_name": "中銀香港分銷 私家車正式保單 Car_Policy",
+          "page": 2,
+          "quote": "The Company's indemnity pursuant to this paragraph 5(a) is limited to: (i) the reasonable market value of the Motor Car at the time of its loss or damage; or (ii) the Insured's Estimated Value of the Motor Car as specified in the Schedule, whichever is the lesser amount."
         },
         {
           "item": "擋風玻璃意外損毀保障",
@@ -25379,7 +25850,7 @@
         "核能災難",
         "恐怖主義",
         "罷工、暴動或革命等行為",
-        "後果損失",
+        "自身車損保障第7節不保後果損失。",
         "折舊損耗",
         "輪胎損毀（除非汽車其他部份同時遭受損毀）",
         "因協議而產生的責任"
@@ -25451,6 +25922,14 @@
           "page": null,
           "quote": "本計劃及附加利益保障(如有)受相關保單的條款所限制，各項條款及細則以中銀集團保險繕發的正式保單為準。各項保障項目及承保範圍、條款及不承保事項，請參閱保單。",
           "url": "https://www.bochk.com/tc/insurance/travel/motor.html"
+        },
+        {
+          "claim_summary": "自身車損保障第7節不保後果損失。",
+          "claim_field": "exclusions[6]",
+          "document": "中銀香港分銷 私家車正式保單 Car_Policy",
+          "url": "/docs/brochures/motor-boc-group-insurance-1-hk.pdf#page=2",
+          "page": 2,
+          "quote": "(a) consequential loss;"
         }
       ],
       "official_buy_url": "https://www.bocgins.com/index.html?target=motor",
@@ -26759,11 +27238,11 @@
         },
         {
           "item": "自身車輛損毀、火險及盜竊險",
-          "limit": "只限全保",
-          "source_url": "/docs/brochures/edge-nev_fs_zh.pdf#page=2",
-          "document_name": "蘇黎世私家汽車保險計劃產品小冊子（nev_fs_zh.pdf，文件編號 ZPP-003-06-2024C，zurich.com.hk 官方 CDN）",
-          "page": 2,
-          "quote": "第三者人身傷亡 100,000,000港元"
+          "limit": "只限綜合保障，自身車輛損毀賠償一般以事故當時合理市值或承保表估值較低者為限，並須扣除適用墊底費。",
+          "source_url": "/docs/brochures/info-zpp-002-07-2022.pdf#page=1",
+          "document_name": "蘇黎世香港私家車保單 ZPP-002-07-2022",
+          "page": 1,
+          "quote": "the reasonable market value of the Motor Car at the time of its loss or damage; or  (ii)   the Insured’s estimated value of the Motor Car as specified in the Schedule; whichever is the lesser amount."
         },
         {
           "item": "汽車個人意外保障",
@@ -31466,18 +31945,18 @@
       "id": "home-fwd",
       "category": "home",
       "insurer": "FWD",
-      "product_name": "FWD Home Care",
-      "product_name_zh": "富衛「易安家」家居保",
+      "product_name": "Easy HomeCare (FWD Financial / bolttech)",
+      "product_name_zh": "易安心家居保（富衛金融分銷／保特保險承保）",
       "plan_tiers": [
-        "計劃級別未核實"
+        "易安心家居保"
       ],
       "premium_range": "保費未核實",
       "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
       "key_terms": [
-        "產品身份及保障條款未核實，請向保險公司查詢。"
+        "冊子列明適用於實用面積1,000平方呎或以下嘅家居；按保特保單及承保表。"
       ],
       "exclusions": [
-        "不保事項未核實，請向保險公司索取完整保單條款。"
+        "小冊子主要不保包括因住所連續60日無人居住所致損失，以及外遊超過90日所產生嘅損失或個人責任；完整不保須查保單。"
       ],
       "documents_found": [
         "富衛香港官方「易安家」家居保險專頁（2025-2026 最新版，fwd.com.hk）",
@@ -31486,11 +31965,48 @@
       "source_urls": [
         "https://www.fwd.com.hk/online-insurance/easy-home-insurance/en"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "小冊子主要不保包括因住所連續60日無人居住所致損失，以及外遊超過90日所產生嘅損失或個人責任；完整不保須查保單。",
+          "claim_field": "exclusions[0]",
+          "document": "保特保險易安心家居保小冊子",
+          "url": "/docs/brochures/home-fwd-published-hk.pdf#page=3",
+          "page": 3,
+          "quote": "因住所連續60天未有人居住之損失     外遊超過90天所產生之損失或個人責任"
+        },
+        {
+          "claim_summary": "冊子列明適用於實用面積1,000平方呎或以下嘅家居；按保特保單及承保表。",
+          "claim_field": "key_terms[0]",
+          "document": "保特保險易安心家居保小冊子",
+          "url": "/docs/brochures/home-fwd-published-hk.pdf#page=3",
+          "page": 3,
+          "quote": "Up to 1,000 square feet 1,000 平方尺或以內   420 元"
+        }
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "家居財物",
+          "limit": "最高 HK$500,000；各分項另有限額。",
+          "source_url": "/docs/brochures/home-fwd-published-hk.pdf#page=3",
+          "document_name": "保特保險易安心家居保小冊子",
+          "page": 3,
+          "quote": "Household Contents 家居財物 500,000 元"
+        },
+        {
+          "item": "個人責任",
+          "limit": "最高 HK$5,000,000。",
+          "quote": "Personal Liability 個人責任 5,000,000 元",
+          "source_url": "/docs/brochures/home-fwd-published-hk.pdf#page=3",
+          "document_name": "保特保險易安心家居保小冊子",
+          "page": 3
+        },
+        {
+          "item": "臨時住所保障",
+          "limit": "受保意外損毀令家居不宜居住時，每日最高 HK$1,000，每年最高 HK$50,000。",
+          "quote": "臨時住所保障  家居因意外損毀以致不宜居住 ， 需另覓臨時住 所之費用 每天 1,000 元 每年 50,000 元",
+          "source_url": "/docs/brochures/home-fwd-published-hk.pdf#page=2",
+          "document_name": "保特保險易安心家居保小冊子",
+          "page": 2
         }
       ],
       "insurer_zh": "富衛保險",
@@ -32969,13 +33485,15 @@
         "單次計劃受保年齡6個月至75歲、最長90日；全年計劃18至70歲、每次最長60日",
         "18歲以下或70歲以上，海外醫療及人身意外另設較低限額",
         "單次計劃在指定交通延誤或疾病等情況下可自動延長保障最多15日；確診新冠肺炎另有條件及最多21日延長",
-        "計劃由香港出發，適用常規旅遊或文職／行政商務旅遊，完整條款以保單為準"
+        "計劃由香港出發，適用常規旅遊或文職／行政商務旅遊，完整條款以保單為準",
+        "回港後連續90日內須為同一傷病覆診，並須已於旅程期間先向註冊醫生求診；金額仍受保障表及總額限制。"
       ],
       "exclusions": [
         "已有病症包括先天或遺傳狀況；詳情及適用保障以保單為準",
         "職業運動、部分競速、超過5,000米高山遠足或30米深度以下潛水等列明活動不保",
         "恐怖主義不保適用於多數保障，但醫療、人身意外、全球緊急支援及外遊警示延伸保障有例外；以條款為準",
-        "小冊子另列傳染病、檢疫、已知事件及其他不保事項；完整內容以保單為準"
+        "小冊子另列傳染病、檢疫、已知事件及其他不保事項；完整內容以保單為準",
+        "第1節醫療不保美容手術、指定視力矯正用品或助聽器、醫療器材及配件等，適用範圍以條文為準。"
       ],
       "documents_found": [
         "亞洲保險「亞洲卓越旅遊保」產品小冊子 APU V5 (0) 042026（香港）"
@@ -33016,26 +33534,42 @@
           "page": 8,
           "quote": "計劃 A 1,700 計劃 B 2,850",
           "url": "https://www.asiainsurance.hk/_files/ugd/41a1da_83a05c91c66b425f89d9b915ff1e096b.pdf#page=8"
+        },
+        {
+          "claim_summary": "回港後連續90日內須為同一傷病覆診，並須已於旅程期間先向註冊醫生求診；金額仍受保障表及總額限制。",
+          "claim_field": "key_terms[4]",
+          "document": "亞洲卓越旅遊保香港保單樣本（華僑銀行分銷）",
+          "url": "/docs/brochures/travel-asia-insurance-hk.pdf#page=3",
+          "page": 3,
+          "quote": "or Sickness within 90 consecutive days after the Insured Person’s return to Hong Kong from the Journey, provided that the medical treatment for such Bodily Injury or Sickness has first been sought from a Registered Medical Practitioner during the Journey prior to his return to Hong Kong."
+        },
+        {
+          "claim_summary": "第1節醫療不保美容手術、指定視力矯正用品或助聽器、醫療器材及配件等，適用範圍以條文為準。",
+          "claim_field": "exclusions[4]",
+          "document": "亞洲卓越旅遊保香港保單樣本（華僑銀行分銷）",
+          "url": "/docs/brochures/travel-asia-insurance-hk.pdf#page=3",
+          "page": 3,
+          "quote": "any expenses related to cosmetic surgery, apparatus to correct visual acuity or refractive error, contact lenses, glasses or hearing aids, and medical equipment and accessories;"
         }
       ],
       "coverage": [
         {
           "item": "海外醫療費用及回港覆診",
-          "limit": "計劃A HK$500,000／計劃B HK$1,000,000；兩項合計上限；18歲以下或70歲以上海外醫療上限分別為 HK$250,000／350,000",
-          "source_url": "https://www.asiainsurance.hk/_files/ugd/41a1da_83a05c91c66b425f89d9b915ff1e096b.pdf#page=6",
-          "document_name": "亞洲保險「亞洲卓越旅遊保」產品小冊子 APU V5 (0) 042026（香港）",
-          "page": 6,
-          "quote": "(A)   醫療費用 1",
+          "limit": "計劃A：海外醫療與合資格回港覆診合計每人最高 HK$500,000（保險期開始時未滿18歲或超過70歲為 HK$250,000）；計劃B：海外醫療與合資格回港覆診合計每人最高 HK$1,000,000（保險期開始時未滿18歲或超過70歲為 HK$350,000）。華僑銀行渠道保單第1節。",
+          "source_url": "/docs/brochures/travel-asia-insurance-hk.pdf#page=3",
+          "document_name": "亞洲卓越旅遊保香港保單樣本（華僑銀行分銷）",
+          "page": 3,
+          "quote": "In any circumstances, the maximum amount payable under this Section for an Insured Person shall not exceed HK$500,000 for Plan A or HK$1,000,000 for Plan B. For Insured Person aged below 18 years or over 70 upon the commencement date of the Period of Insurance, the maximum amount of benefit payable shall be limited to HK$250,000 for Plan A and HK$350,000 for Plan B respectively.",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港官方網站連結的小冊子保障摘要；完整保單未核實"
         },
         {
           "item": "回港後覆診費用",
-          "limit": "計劃A HK$50,000／計劃B HK$100,000；須於回港後連續90日內，並受醫療費用合計上限及分項限制",
-          "source_url": "https://www.asiainsurance.hk/_files/ugd/41a1da_83a05c91c66b425f89d9b915ff1e096b.pdf#page=6",
-          "document_name": "亞洲保險「亞洲卓越旅遊保」產品小冊子 APU V5 (0) 042026（香港）",
+          "limit": "計劃A：最高 HK$50,000（外地已就醫，回港後連續90日內同一傷病覆診，受第1節合計限額所限）；計劃B：最高 HK$100,000（外地已就醫，回港後連續90日內同一傷病覆診，受第1節合計限額所限）。",
+          "source_url": "/docs/brochures/travel-asia-insurance-insurer-current-hk.pdf#page=6",
+          "document_name": "亞洲保險亞洲卓越旅遊保香港保障表（APU V5 (0) 042026）",
           "page": 6,
-          "quote": "受保人曾於外地就醫，回港後連續90日內須",
+          "quote": "(B)   回港覆診費用  受保人曾於外地就醫，回港後連續 90 日內須 繼續覆診之醫療費用，包括:  50,000   100,000",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港官方網站連結的小冊子保障摘要；完整保單未核實"
         },
@@ -33510,14 +34044,16 @@
       "premium_notes": "官方產品頁未提供公開保費率表；投保渠道以保險顧問為主。未核實完整官方保費表前唔入站內保費比較。",
       "key_terms": [
         "基本計劃與附加保障2 分開：豁免保費及無須健康問題投保只適用於基本計劃（官方產品頁）",
-        "附加保障2：受保人於意外當日為15歲或以下將不會獲發完全傷殘賠償（官方備註4）",
+        "附加保障2嘅完全傷殘須喺意外後180日內由受傷引致，傷殘持續12個月後才開始支付。意外當日15歲或以下不獲此賠償。",
         "意外相關賠償以意外發生日後180日內因受傷引致為條件",
         "醫療保障：意外發生日後365日內之相關開支；緊急牙科治療為意外起計2星期內（官方備註5）",
-        "額外服務：國際醫療援助及中國內地入院按金保證由第三者提供，非宏利代理（官方備註7–8）"
+        "額外服務：國際醫療援助及中國內地入院按金保證由第三者提供，非宏利代理（官方備註7–8）",
+        "附加保障2就意外身故、喪失功能或傷殘及完全傷殘嘅最高總賠償額為保障額100%，續保獎賞另計。"
       ],
       "exclusions": [
         "完整不保事項以基本計劃及附加保障產品單張、保單條款為準（本記錄未逐項抄錄）",
-        "官方頁說明完整條款載於保單文件；產品網頁並非保單"
+        "官方頁說明完整條款載於保單文件；產品網頁並非保單",
+        "附加保障2列明因受保人蓄意自傷或自殺引致嘅受傷不獲此保障，不論事發時精神狀態。"
       ],
       "source_urls": [
         "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/take-care-personal-accident-plan-benefit-2.html",
@@ -33539,6 +34075,30 @@
           "page": null,
           "quote": "就每次意外提供高達6%的名義金額/保障額…續保時每年遞增5%，最高可達25%",
           "url": "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/take-care-personal-accident-plan-benefit-2.html"
+        },
+        {
+          "claim_summary": "附加保障2就意外身故、喪失功能或傷殘及完全傷殘嘅最高總賠償額為保障額100%，續保獎賞另計。",
+          "claim_field": "key_terms[5]",
+          "document": "宏利香港「萬無一失」個人意外附加保障2產品單張（MKTPP112C 02/2026）",
+          "url": "/docs/brochures/accident-manulife-take-care-1-hk.pdf#page=6",
+          "page": 6,
+          "quote": "本計劃就任何意外身故賠償、喪失功能或傷殘賠償及完全傷殘賠償之最高總賠償額（不包括續保獎賞）為保障額之100%。"
+        },
+        {
+          "claim_summary": "附加保障2嘅完全傷殘須喺意外後180日內由受傷引致，傷殘持續12個月後才開始支付。意外當日15歲或以下不獲此賠償。",
+          "claim_field": "key_terms[1]",
+          "document": "宏利香港「萬無一失」個人意外附加保障2產品單張（MKTPP112C 02/2026）",
+          "url": "/docs/brochures/accident-manulife-take-care-1-hk.pdf#page=6",
+          "page": 6,
+          "quote": "完全傷殘賠償保障會就意外發生日後180日內由受傷引致受保人完全傷殘提供賠償，惟有關賠償將於其傷殘持續12個月後開始。如受保人於意外發生日為15歲或以下將不會獲發此賠償。"
+        },
+        {
+          "claim_summary": "附加保障2列明因受保人蓄意自傷或自殺引致嘅受傷不獲此保障，不論事發時精神狀態。",
+          "claim_field": "exclusions[2]",
+          "document": "宏利香港「萬無一失」個人意外附加保障2產品單張（MKTPP112C 02/2026）",
+          "url": "/docs/brochures/accident-manulife-take-care-1-hk.pdf#page=8",
+          "page": 8,
+          "quote": "不論事發時精神是否健全，受保人蓄意自我傷害或自殺；"
         }
       ],
       "record_status": "unverified",

@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "671ae2f05de9dcdea7a04b6fb110df88f22b681b4bba7044ff332c1aa308d0e1",
+  "source_dataset_sha256": "c6843ed11c1d6f4f0847ced7c202fdcc61da73e52d11aadc92bfea597f83ef5a",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 242,
-    "coverage_rows": 2105,
+    "pdfs": 247,
+    "coverage_rows": 2095,
     "entry_statuses": {
-      "literal-match": 1061,
+      "literal-match": 1127,
       "not-found": 166,
       "external-only": 1449,
-      "missing-source": 736,
+      "missing-source": 698,
       "no-text": 49,
       "no-quote": 9
     },
@@ -127,6 +127,21 @@
         "document_url": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/easyguard-term-life/EasyGuardTermLife_tc.pdf",
         "scope": "EasyGuard Term Life brochure, Traditional Chinese",
         "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "path": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf",
+      "sha256": "98d165e977fd92046bce3ac298bb3ca8ddc5f81edbb6762993958b42d87ecf4c",
+      "bytes": 2979788,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 18,
+      "pdf_metadata_date": "D:20231127095821+08'00'",
+      "text_pages": 17,
+      "version_evidence": {
+        "source_url": "https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan",
+        "document_url": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_tc_hk.pdf.coredownload.inline.pdf",
+        "scope": "友邦香港員工福利產品頁所連「友心意」2 繁中香港版冊。只用香港版及公開利益一覽，實際承保文件與保費另核。",
+        "checked_at": "2026-12-04"
       }
     },
     {
@@ -432,6 +447,36 @@
         "source_url": "https://www.axa.com.hk/zh/downloads/medical",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
         "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf",
+      "sha256": "cadc7df01f1468cc9a8bd03d14d1c44363f5f2f58cca9809c2eb14770e0bcb15",
+      "bytes": 287320,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 4,
+      "pdf_metadata_date": "D:20250822181451+08'00'",
+      "text_pages": 4,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/smart-start-medical-insurance",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcQHNYClf9ni7K_HPPM803PT-RDCSmartStartMedicalInsuranceStandardpremiumschedule_HK-Chi-.pdf",
+        "scope": "安盛香港智輕鬆醫療標準保費表，只比較第2和第4頁有附加額外醫療保障嘅組合。表列年費，實際報價及其他計劃成本另核。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf",
+      "sha256": "b10511f06453cd770b0fd45d1246b1ad2d3cba6bf61ca958a0cada633d7bdbbc",
+      "bytes": 1321085,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 12,
+      "pdf_metadata_date": "D:20250818163539+08'00'",
+      "text_pages": 12,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/smart-start-medical-insurance",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcPnNYClf9ni7J_HPPM803-RDCSmartStartMedicalInsuranceProductBrochure_Chi.pdf",
+        "scope": "安盛香港智輕鬆醫療保障繁中冊子。第8頁係自選額外醫療保障，只用表列經濟保障基礎。正式主約及批註另核。",
         "checked_at": "2026-12-04"
       }
     },
@@ -1429,6 +1474,21 @@
       }
     },
     {
+      "path": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf",
+      "sha256": "3031d98496b5a2e5249a8e3658c6af8601b00188859a221d8f8d3d9489c3b3f3",
+      "bytes": 4728435,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 27,
+      "pdf_metadata_date": "D:20260925163005+08'00'",
+      "text_pages": 27,
+      "version_evidence": {
+        "source_url": "https://www.fwd.com.hk/en/medical-cover/ebeyond-medical-insurance-solution/",
+        "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt08b9fb2c2ca1f183/EBeyond-Medical-Insurance-Solution-EN.pdf",
+        "scope": "富衛香港智員善 EBeyond 官網所連冊子。只核智．升 EBoost 保障表及同冊 2026-07-06 生效 EBoost 費率，第13至14頁保障，第26至27頁保費。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
       "path": "/docs/brochures/fwd-hk-myterm-plus-brochure-zh.pdf",
       "sha256": "dfc72de2bd1b23dd698f7a50861dbbe834626d0ba17ad68b24f9cb4ef4ebf257",
       "bytes": 1032620,
@@ -2218,6 +2278,21 @@
         "document_url": "https://odhk.blob.core.windows.net/pet/LatestPetCEOPlanProductBrochure_ZH.pdf",
         "scope": "OneDegree Pet CEO brochure, Traditional Chinese",
         "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "path": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf",
+      "sha256": "cf939ca624ab8ca67ac0a5d50e3894858757ef0fcbe107aae9b55106864980fd",
+      "bytes": 4408140,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 39,
+      "pdf_metadata_date": "D:20260716153544Z",
+      "text_pages": 39,
+      "version_evidence": {
+        "source_url": "https://www.prudential.com.hk/tc/products/health/medical/premierflex-medical-plan/",
+        "document_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/premierflex-medical-plan-product-brochure.pdf",
+        "scope": "保誠香港高端醫療自由行計劃香港繁中冊。保障年／終身上限按港元或美元保單分列，門診寶另收費。正式主約及批註另核。",
+        "checked_at": "2026-12-04"
       }
     },
     {
@@ -15133,14 +15208,15 @@
     {
       "id": "high-end-prudential-apex",
       "category": "high-end-medical",
-      "name": "保誠高端醫療計劃（產品待核實）",
+      "name": "保誠「高端醫療自由行計劃」",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.prudential.com.hk/tc/health-insurance/"
+        "https://www.prudential.com.hk/tc/products/health/medical/premierflex-medical-plan/",
+        "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/premierflex-medical-plan-product-brochure.pdf"
       ],
       "counts": {
-        "missing-source": 1
+        "literal-match": 18
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -15148,10 +15224,163 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "保障資料",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每年最高保障限額",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 1,
+          "item": "終身最高保障限額",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 2,
+          "item": "計劃保障地區",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 3,
+          "item": "每保單年度自付額",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 4,
+          "item": "香港及澳門受保房級",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 5,
+          "item": "訂明診斷成像",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 6,
+          "item": "大型或複雜手術後門診",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "所有計劃均適用：至少15日可投保，最高69歲。可按條件選為基本計劃或附加保障，保單貨幣可選港元或美元。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "所有計劃均適用：於每個保單週年日有權續保，須符合當時保費、保障表及條件。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "計劃4：受保人過去12個月喺美國住最少183日，而持有人拒絕改全球不含美國計劃時，續保保證不適用。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "計劃1：香港、澳門及台灣只保指定癌症、心臟病發作及中風相關合資格治療，純粹因意外需要治療按例外條款。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=28",
+          "page": 28,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "計劃4：美國就醫遇過去12個月居美最少183日，或欠指定非意外住院／日間手術預先批核，適用賠償減50%。健康及身故保障另計。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=28",
+          "page": 28,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "所有計劃均適用：自選門診寶只保指定中、港、澳治療或相關服務，按門診寶條款確認。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=33",
+          "page": 33,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "所有計劃均適用：區域外指定意外治療按保障表；區域外非意外治療一般不保。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=33",
+          "page": 33,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "所有計劃均適用：生效或復效以較後者為準，之前已有受傷、疾病或其症狀按合約不保。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "所有計劃均適用：生效日起30日內確診或出現病徵一般不保，因受傷治療按例外。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "所有計劃均適用：基本醫療保障一般牙科不保，合資格意外牙科治療按指定保障。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "保費按每年續保時年齡同風險級別釐定，包括自付額、級別、國籍同居住地，費率非保證。",
+          "source": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -15159,14 +15388,15 @@
     {
       "id": "topup-aia-extra-medic",
       "category": "top-up-medical",
-      "name": "友邦額外醫療保障（產品待核實）",
+      "name": "友邦「友心意」醫療保障計劃2",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.aia.com.hk/en/help-and-support/product-brochures-individuals"
+        "https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan",
+        "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_tc_hk.pdf.coredownload.inline.pdf"
       ],
       "counts": {
-        "missing-source": 1
+        "literal-match": 15
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -15174,10 +15404,136 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "保障資料",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每病症保障限額",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 1,
+          "item": "網絡專用額外每病症限額",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 2,
+          "item": "每病症非網絡墊底費",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 3,
+          "item": "病房級別",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 4,
+          "item": "一般網絡及非網絡賠償比例",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 5,
+          "item": "指定網絡日間手術",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 6,
+          "item": "VIP 額外保障",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "所有計劃均適用：須屬友邦團體醫保成員，投保年齡15日至69歲，可按條件終身續保。高於原團體房級嘅申請須核保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "所有計劃均適用：香港或澳門政府醫院合資格服務可按網絡保障同墊底費處理（除網絡日間手術），受當地身份證及公眾醫院收費條件規限。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "所有計劃均適用：保費到期後31日仍未交，保單終止。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "所有計劃均適用：非醫療所需嘅治療、檢驗、服務或物品不保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "所有計劃均適用：生效之前90日曾診療、諮詢或獲處方嘅既有病況一般不保，連續獲友邦團體醫保及／或友心意2最少12個月按例外處理。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "所有計劃均適用：17歲前顯現或確診嘅先天性殘疾不保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "友邦冊子列年繳或月繳；實際須向友邦核對。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "所有計劃均適用：成員須持香港身份證，合資格團體醫保公司於投保及／或最近保單週年日最少8名全職員工。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -15185,12 +15541,16 @@
     {
       "id": "topup-axa-smart-excess",
       "category": "top-up-medical",
-      "name": "安盛香港補充醫療（原產品名稱待核）",
+      "name": "安盛「智輕鬆醫療保障」自選額外醫療",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [],
+      "source_candidates": [
+        "https://www.axa.com.hk/zh/smart-start-medical-insurance",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcPnNYClf9ni7J_HPPM803-RDCSmartStartMedicalInsuranceProductBrochure_Chi.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcQHNYClf9ni7K_HPPM803PT-RDCSmartStartMedicalInsuranceStandardpremiumschedule_HK-Chi-.pdf"
+      ],
       "counts": {
-        "missing-source": 18
+        "literal-match": 15
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -15198,163 +15558,136 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "每年最高賠償限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每次住院額外醫療上限",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
-          "item": "公司醫保 Shortfall 填補",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "額外醫療自負額",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
-          "item": "SMM 超額醫療差額賠償比率",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "額外住院費賠償比例",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
-          "item": "離職或退休保證轉保權",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "病房及膳食額外保障",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
-          "item": "免核保加入條件",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "醫生巡房額外保障",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
-          "item": "額外醫療總限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "深切治療額外保障",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
+          "index": 0,
+          "item": "所有計劃均適用：額外醫療保障需選購並付額外保費，賠償限於智輕鬆保障後合資格嘅指定住院費。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "所有計劃均適用：同一傷病再住院，須之間完全恢復正常活動最少90日而毋須應診，否則視為同一次。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "所有計劃均適用：適用續保條件下可續至100歲。繕發14日至65歲，須核保，可年繳、半年繳或月繳。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "所有計劃均適用：非醫療必需住院、治療、手術或醫療服務，及超合理收費嘅部分按條款不保。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "所有計劃均適用：保單、附加保障生效或復效日以最遲者為準，該日之前已有病況或慢性已有病況復發按冊子不保。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "所有計劃均適用：一般牙科不保，合資格意外受傷按例外處理；假牙及相關費用除外。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
           "index": 6,
-          "item": "病房及膳食差額補償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "基本計劃連自選額外醫療，已屆30歲標準年繳：男 HK$2,466、女 HK$3,455，未計徵費。",
+          "source": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 7,
-          "item": "主要醫療及外科手術差額補償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "附加契約連自選額外醫療，已屆30歲標準年繳：男 HK$2,366、女 HK$3,355，未計徵費及其他相聯基本計劃保費。",
+          "source": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 8,
-          "item": "專科醫生巡房費及雜項補償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 9,
-          "item": "出院後專科覆診及物理治療",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 10,
-          "item": "門診手術及日間護理",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 11,
-          "item": "訂明癌症藥物及治療補充",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 12,
-          "item": "先進診斷成像檢測（CT/MRI/PET）",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 13,
-          "item": "緊急醫療運送",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 14,
-          "item": "陪床費 / 親屬陪床津貼",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 15,
-          "item": "涵蓋已有病症特別條款",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 16,
-          "item": "自付費（墊底費）抵銷機制",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 17,
-          "item": "保證續保年齡",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "標準保費表以年繳列示，未計徵費。半年繳或月繳另用對應倍數。",
+          "source": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -16021,12 +16354,15 @@
     {
       "id": "topup-fwd-supplementary",
       "category": "top-up-medical",
-      "name": "富衛香港補充醫療（原產品名稱待核）",
+      "name": "富衛「智員善」智．升補充醫療計劃",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [],
+      "source_candidates": [
+        "https://www.fwd.com.hk/en/medical-cover/ebeyond-medical-insurance-solution/",
+        "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt08b9fb2c2ca1f183/EBeyond-Medical-Insurance-Solution-EN.pdf"
+      ],
       "counts": {
-        "missing-source": 18
+        "literal-match": 18
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -16034,163 +16370,163 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "每年最高賠償限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每年住院及手術保障限額",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
-          "item": "公司醫保 Shortfall 填補",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每年自付費",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
-          "item": "SMM 超額醫療差額賠償比率",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "病房級別",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
-          "item": "離職或退休保證轉保權",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "醫療賠償比例",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
-          "item": "免核保加入條件",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "病房及膳食",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
-          "item": "額外醫療總限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "深切治療",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
-          "item": "病房及膳食差額補償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "住院或日間手術前後門診",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
-          "item": "主要醫療及外科手術差額補償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "身故恩恤",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
+          "index": 0,
+          "item": "所有計劃均適用：合資格僱員、配偶或子女須已連續受保最少12個月，每人終身限申請一次，合資格團體至少10人。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "所有計劃均適用：申請通常須喺團體保單續保後60日、起保後60日（按公司批准），或保障終止前後30日內。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "所有計劃均適用：下次生日年齡1至70歲可投保（至少15日），可按冊子條件每年續保至下次生日101歲。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "所有計劃均適用：繳費逾期有30日寬限，仍未付會由首個欠費到期日終止。寬限期須先補繳方可獲賠。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "所有計劃均適用：冊子列住院、手術等保障相關地域原則為全球，精神科、特定網絡保障及香港私家醫院降房現金有指定限制。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "所有計劃均適用：非醫療需要嘅治療、程序、藥物、檢測及服務不保。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "所有計劃均適用：只為診斷檢查或專職醫療服務住院通常不保；醫生建議且無法有效以日間病人方式進行嘅醫療需要按條文例外。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "所有計劃均適用：美容用途通常不保，因意外受傷而且於90日內接受醫療服務按例外處理。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
           "index": 8,
-          "item": "專科醫生巡房費及雜項補償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "EBoost 公布標準保費表自2026年7月6日生效，港元金額未計保監局徵費。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 9,
-          "item": "出院後專科覆診及物理治療",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 10,
-          "item": "門診手術及日間護理",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 11,
-          "item": "訂明癌症藥物及治療補充",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 12,
-          "item": "先進診斷成像檢測（CT/MRI/PET）",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 13,
-          "item": "緊急醫療運送",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 14,
-          "item": "陪床費 / 親屬陪床津貼",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 15,
-          "item": "涵蓋已有病症特別條款",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 16,
-          "item": "自付費（墊底費）抵銷機制",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 17,
-          "item": "保證續保年齡",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "下次生日30歲嘅標準年費為A HK$1,825、B HK$3,660、C HK$6,650；分別列月繳 HK$164.25、HK$329.40、HK$598.50。",
+          "source": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
           "flags": []
         }
       ]

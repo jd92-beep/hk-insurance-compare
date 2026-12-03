@@ -55,23 +55,24 @@ test('selling-point summaries retain all tier and age qualifications',()=>{
 test('confirmed dead purchase links remain disabled unless a reviewed replacement exists',()=>{
  const changes=JSON.parse(readFileSync('docs/review/2026-10-02-purchase-links.json','utf8'));
  const reviewedReplacements={
-  'travel-prudential':'https://www.prudential.com.hk/tc/products/travel-and-leisure/pruchoice-travel-insurance-series/',
-  'pet-prudential':'https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/',
-  'motor-fwd':'https://www.fwd.com.hk/online-insurance/motor-smart-plus/en/',
-  'motor-blue-cross':'https://www.bluecross.com.hk/en/smartProDrive/Information',
-  'domestic-helper-fwd':'https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/',
-  'domestic-helper-hsbc':'https://www.hsbc.com.hk/insurance/products/home/helper/',
-  'life-chubb-life':'https://www.chubb.com/hk-zh/personal/wisechoice-term-life-protector.html',
-  'critical-illness-chubb-life':'https://www.chubb.com/hk-zh/personal/cie.html',
-  'accident-sun-life':'https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/',
+  'travel-prudential':['https://www.prudential.com.hk/tc/products/travel-and-leisure/pruchoice-travel-insurance-series/','2026-12-02'],
+  'pet-prudential':['https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/','2026-12-02'],
+  'motor-fwd':['https://www.fwd.com.hk/online-insurance/motor-smart-plus/en/','2026-12-02'],
+  'motor-blue-cross':['https://www.bluecross.com.hk/en/smartProDrive/Information','2026-12-02'],
+  'domestic-helper-fwd':['https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/','2026-12-02'],
+  'domestic-helper-hsbc':['https://www.hsbc.com.hk/insurance/products/home/helper/','2026-12-02'],
+  'life-chubb-life':['https://www.chubb.com/hk-zh/personal/wisechoice-term-life-protector.html','2026-12-04'],
+  'critical-illness-chubb-life':['https://www.chubb.com/hk-zh/personal/cie.html','2026-12-04'],
+  'accident-sun-life':['https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/','2026-12-04'],
+  'topup-aia-extra-medic':['https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan','2026-12-04'],
  };
  for(const row of changes){
-  const product=get(row.id);const replacement=reviewedReplacements[row.id];
+  const product=get(row.id);const [replacement, reviewedOn]=reviewedReplacements[row.id] ?? [];
   assert.equal(purchaseUrl(product),replacement || row.new || undefined);
   if(replacement){
    assert.notEqual(replacement,row.old);
    assert.ok(product.source_urls.includes(replacement));
-   assert.ok(product.review_notes.some(note=>/2026-12-0[24]/.test(note)));
+   assert.ok(product.review_notes.some(note=>note.includes(reviewedOn)));
   }
  }
 });

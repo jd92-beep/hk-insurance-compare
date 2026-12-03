@@ -9166,7 +9166,6 @@
         "自願醫保靈活計劃（靈活自主醫保計劃）",
         "自願醫保靈活計劃（摯稱心計劃）",
         "自願醫保標準計劃（自主醫保計劃）",
-        "高端醫療自由行計劃",
         "自願醫保認可產品全覽（vhis.gov.hk認可產品名單）：標準計劃認可編號 S00026；靈活計劃認可編號 F00013、F00050、F00068"
       ],
       "coverage": [
@@ -9386,7 +9385,8 @@
       "review_notes": [
         "2026-12-02：按S00026-01-000-02現行保費表核對所列示例；其他級別、保障及不保事項仍須逐項核對。",
         "2026-12-02：原部分保障以共通標準條款頁面作為不同產品的來源，未能支持產品及級別的具體數值；有關項目已隔離。已核對的其他項目及保費證據保留。",
-        "2026-12-02：已核對保誠自主醫保計劃（S00026-01-000-02）第29頁保障表；數字只適用於標準計劃，靈活計劃及完整不保事項仍待分開核對。"
+        "2026-12-02：已核對保誠自主醫保計劃（S00026-01-000-02）第29頁保障表；數字只適用於標準計劃，靈活計劃及完整不保事項仍待分開核對。",
+        "2026-12-04：保誠高端醫療自由行計劃另在高端醫療入口收錄。此頁比較的各自願醫保產品各有認可編號及保障表。"
       ],
       "record_status": "unverified"
     },
@@ -12242,244 +12242,537 @@
       "category": "high-end-medical",
       "insurer": "Prudential",
       "insurer_zh": "保誠保險",
-      "product_name": "Prudential high-end medical plan (identity unconfirmed)",
-      "product_name_zh": "保誠高端醫療計劃（產品待核實）",
-      "plan_tiers": [],
+      "product_name": "Prudential PremierFlex Medical Plan",
+      "product_name_zh": "保誠「高端醫療自由行計劃」",
+      "plan_tiers": [
+        "計劃1（大中華指定保障）",
+        "計劃2（大中華）",
+        "計劃3（全球不含美國）",
+        "計劃4（全球）"
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "每年最高保障限額",
+          "limit": "計劃1：HK$5,000,000 或 US$625,000；計劃2：HK$8,000,000 或 US$1,000,000；計劃3：HK$20,000,000 或 US$2,500,000；計劃4：HK$30,000,000 或 US$3,750,000；所有計劃均適用：健康及身故保障另計。",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 20,
+          "quote": "高端醫療自由行計劃 之每年最高  保障限額 （適用於所有保障項目 ，  惟健康保障及身故保障除外）  625,000 美元   ／  5,000,000 港元  1,000,000 美元   ／  8,000,000 港元  2,500,000 美元   ／  20,000,000 港元  3,750,000 美元   ／  30,000,000 港元"
+        },
+        {
+          "item": "終身最高保障限額",
+          "limit": "計劃1：HK$24,000,000 或 US$3,000,000；計劃2：HK$24,000,000 或 US$3,000,000；計劃3：HK$60,000,000 或 US$7,500,000；計劃4：HK$70,000,000 或 US$8,750,000；所有計劃均適用：健康及身故保障另計。",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 20,
+          "quote": "高端醫療自由行計劃 之終身賠償  保障限額 8 （適用於所有保障項目 ， 惟健康保障及身故保障除外）  3,000,000 美元   ／  24,000,000 港元  3,000,000 美元   ／  24,000,000 港元  7,500,000 美元   ／  60,000,000 港元  8,750,000 美元   ／  70,000,000 港元"
+        },
+        {
+          "item": "計劃保障地區",
+          "limit": "計劃1：大中華（香港、澳門及台灣只保障指定疾病）；計劃2：大中華；計劃3：全球（美國除外）；計劃4：全球",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 20,
+          "quote": "保障地區 1  大中華 2  （香港 、 澳門及  台灣只保障指定  的疾病） 3  大中華 2   全球  （美國除外）   全球"
+        },
+        {
+          "item": "每保單年度自付額",
+          "limit": "計劃1：預設內地 HK$10,000／US$1,250，境外 HK$30,000／US$3,750；計劃2：可選零自付額，或內地 HK$10,000／US$1,250、境外 HK$30,000／US$3,750；計劃3：可選零自付額，或內地 HK$10,000／US$1,250、境外 HK$30,000／US$3,750；計劃4：可選零自付額，或內地 HK$10,000／US$1,250、境外 HK$30,000／US$3,750；所有計劃均適用：健康及身故保障另計。",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 20,
+          "quote": "自付額 （每個保單年度）  （適用於所有保障項目 ，惟健康保障 及身故保障除外）  計劃 1  預設選項 計劃 2 至 4 ， 可選擇以下選項 選項 1   選項 2  中國內地   1,250 美元   ／  10,000 港元   0 美元   ／ 0 港元   1,250 美元   ／ 10,000 港元 中國內地以外   3,750 美元   ／  30,000 港元"
+        },
+        {
+          "item": "香港及澳門受保房級",
+          "limit": "計劃1：半私家病房；計劃2：半私家病房；計劃3：半私家病房；計劃4：私家病房",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=20",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 20,
+          "quote": "香港及澳門 半私家病房 6 私家病房 7"
+        },
+        {
+          "item": "訂明診斷成像",
+          "limit": "所有計劃均適用：按醫療需要、自付額及相應每年同終身上限全數保障合資格項目。",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=22",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 22,
+          "quote": "訂明診斷成像檢測 10,11 全數保障 12"
+        },
+        {
+          "item": "大型或複雜手術後門診",
+          "limit": "所有計劃均適用：合資格大型或複雜手術後，365日內同一原因相關跟進，每類指定醫療專業人士每日最多一次。",
+          "source_url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=24",
+          "document_name": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "page": 24,
+          "quote": "出院後或接受 日間手術後 365 日內的所有 跟進門診診治及   ／ 或治療  （須於住院期間接受的外科 手術或日間手術為 「複雜」 或 「大型」 手術） 20 •   保障包括註冊醫生 、 註冊  物理治療師、 註冊職業  治療師、 註冊言語治療師及 註冊脊椎治療師的跟進  門診診治及   ／ 或治療  •   上述每類健康專業人士之 診治及   ／ 或治療每日最多 1 次"
         }
       ],
-      "premium_range": "需向保險公司查詢",
+      "premium_range": "按保障地域、級別及自付額向保誠報價",
       "premium_available": false,
-      "premium_notes": "產品及版本仍待確認，實際保費須向保險公司查詢。",
+      "premium_notes": "實際保費按年齡、居住地、計劃級別、國籍和自付額等因素定價，同續保時風險級別調整。",
       "key_terms": [
-        "產品身分及條款待核實，請向保險公司查詢。"
+        "所有計劃均適用：至少15日可投保，最高69歲。可按條件選為基本計劃或附加保障，保單貨幣可選港元或美元。",
+        "所有計劃均適用：於每個保單週年日有權續保，須符合當時保費、保障表及條件。",
+        "計劃4：受保人過去12個月喺美國住最少183日，而持有人拒絕改全球不含美國計劃時，續保保證不適用。",
+        "計劃1：香港、澳門及台灣只保指定癌症、心臟病發作及中風相關合資格治療，純粹因意外需要治療按例外條款。",
+        "計劃4：美國就醫遇過去12個月居美最少183日，或欠指定非意外住院／日間手術預先批核，適用賠償減50%。健康及身故保障另計。"
       ],
       "exclusions": [
-        "不保事項待核實；請索取相符產品的現行保單條款。"
+        "所有計劃均適用：自選門診寶只保指定中、港、澳治療或相關服務，按門診寶條款確認。",
+        "所有計劃均適用：區域外指定意外治療按保障表；區域外非意外治療一般不保。",
+        "所有計劃均適用：生效或復效以較後者為準，之前已有受傷、疾病或其症狀按合約不保。",
+        "所有計劃均適用：生效日起30日內確診或出現病徵一般不保，因受傷治療按例外。",
+        "所有計劃均適用：基本醫療保障一般牙科不保，合資格意外牙科治療按指定保障。"
       ],
       "source_urls": [
-        "https://www.prudential.com.hk/tc/health-insurance/"
+        "https://www.prudential.com.hk/tc/products/health/medical/premierflex-medical-plan/",
+        "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/premierflex-medical-plan-product-brochure.pdf"
       ],
-      "documents_found": [],
-      "note": "原資料混合多個名稱，無法確認是否同一產品。",
-      "citations": [],
+      "documents_found": [
+        "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP"
+      ],
+      "note": "此頁核對保誠香港「高端醫療自由行計劃」四個計劃。舊稱 Apex 未有相符保誠香港主約，Now Health WorldCare Apex 係其他公司嘅產品。",
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：至少15日可投保，最高69歲。可按條件選為基本計劃或附加保障，保單貨幣可選港元或美元。",
+          "claim_field": "key_terms[0]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "quote": "投保年齡   ／ 貨幣選項 保費供款年期   ／ 保障年期   投保年齡   貨幣選項 Δ 高端醫療  自由行計劃  •   終身  （只適用於本計劃為基本計劃時）  •   基本計劃之保障年期  （只適用於本計劃為附加保障時） 詳情請參閱以下 「計劃終止」 部分  0 至 69 歲 港元   ／ 美元  「門診寶」  （如適用）   與 高端醫療自由行計劃 之保障年期相同   0 至 69 歲 於簽署申請書時受保人必須最少出生滿 15 日 。  Δ  附加保障計劃必須和基本計劃採用同一貨幣。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：於每個保單週年日有權續保，須符合當時保費、保障表及條件。",
+          "claim_field": "key_terms[1]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "quote": "我們保證您有權於每個保單周年日為本計劃續保，惟需符合於續保時適用之保費率 、  條款及細則及保障表的條件。"
+        },
+        {
+          "claim_summary": "計劃4：受保人過去12個月喺美國住最少183日，而持有人拒絕改全球不含美國計劃時，續保保證不適用。",
+          "claim_field": "key_terms[2]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "quote": "如投保 高端醫療自由行計劃 的計劃 4   —   保障地區為 「全球」 ， 而受保人在過去 12 個月內 在美國居住至少 183 日 ， 若保單持有人拒絕將計劃級別更改為計劃 3   —   保障地區為  「全球 （美國除外） 」 ， 則續保保證將不適用。"
+        },
+        {
+          "claim_summary": "計劃1：香港、澳門及台灣只保指定癌症、心臟病發作及中風相關合資格治療，純粹因意外需要治療按例外條款。",
+          "claim_field": "key_terms[3]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=28",
+          "page": 28,
+          "quote": "對於香港 、 澳門及台灣的保障 ，僅限於在香港 、 澳門及台灣純粹因受保人治療受保癌症 、 心臟病發作及中風而直接提供  屬醫療需要的住院 、 日間手術、 治療、檢查及   ／ 或服務所產生合資格的醫療開支及   ／ 或費用。惟純粹因為在香港 、 澳門及 台灣因意外而直接提供屬醫療需要的住院 、 日間手術、 治療、檢查及   ／ 或服務則除外。"
+        },
+        {
+          "claim_summary": "計劃4：美國就醫遇過去12個月居美最少183日，或欠指定非意外住院／日間手術預先批核，適用賠償減50%。健康及身故保障另計。",
+          "claim_field": "key_terms[4]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=28",
+          "page": 28,
+          "quote": "我們將於以下情況將應付保障金額下調 50% （健康保障及身故保障除外） ： (I)   受保人於美國住院 ，進行日間手術、接受  治療及   ／ 或醫療服務時， 於過去 12 個月內在美國居住最少 183 日 ； 及   ／ 或 (II)   受保人並未就於美國住院或進行日間手術  獲得我們的預先批核 ，除非有關住院或日間手術由意外直接引致 。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：自選門診寶只保指定中、港、澳治療或相關服務，按門診寶條款確認。",
+          "claim_field": "exclusions[0]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=33",
+          "page": 33,
+          "quote": "於 「門診寶」 下 ，任何在中國內地 、香港及澳門以外地區所進行的診治、醫療治療及   ／ 或 服務， 以及任何由註冊醫生 、 註冊物理治療師或註冊職業治療師在中國內地 、香港及澳門 以外地區建議購買及   ／ 或租賃的耐用醫療設備， 我們將不會支付任何保障。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：區域外指定意外治療按保障表；區域外非意外治療一般不保。",
+          "claim_field": "exclusions[1]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=33",
+          "page": 33,
+          "quote": "保障地區範圍外的治療限制  •   在住院方面 ， 我們會支付您於計劃保障地區範圍內入住受保病房之合資格醫療費用。  •   如您於保障地區範圍外因發生意外而須住院 、 日間手術、 治療、檢查及   ／ 或服務， 我們將 按照計劃的保障表所列明支付合資格的醫療開支及   ／ 或費用。  •   如您非因意外所致而在保障地區範圍外住院 、 日間手術、 治療、檢查及   ／ 或服務， 我們將 不支付任何保障。  •   於 「門診寶」 下 ，任何在中國內地 、香港及澳門以外地區所進行的診治、醫療治療及   ／ 或 服務， 以及任何由註冊醫生 、 註冊物理治療師或註冊職業治療師在中國內地 、香港及澳門 以外地區建議購買及   ／ 或租賃的耐用醫療設備， 我們將不會支付任何保障。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：生效或復效以較後者為準，之前已有受傷、疾病或其症狀按合約不保。",
+          "claim_field": "exclusions[2]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=30",
+          "page": 30,
+          "quote": "受傷或疾病 （或其徵狀及病徵） 於本計劃生效的日期， 或就復效之情況而言 ， 於該復效之生效日期 （以較後者為準）  （ 「生效日期」 ） 前已存在 ； 或"
+        },
+        {
+          "claim_summary": "所有計劃均適用：生效日起30日內確診或出現病徵一般不保，因受傷治療按例外。",
+          "claim_field": "exclusions[3]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=30",
+          "page": 30,
+          "quote": "受保人於生效日期起計 30 日內被註冊醫生診斷患上之疾病 ， 或出現其徵狀及病徵 ，惟因受傷而接受治療則除外；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：基本醫療保障一般牙科不保，合資格意外牙科治療按指定保障。",
+          "claim_field": "exclusions[4]",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=30",
+          "page": 30,
+          "quote": "接受牙科治療或外科手術 （於治療保障內之意外牙科治療所列明的保障除外）"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "保費按每年續保時年齡同風險級別釐定，包括自付額、級別、國籍同居住地，費率非保證。",
+          "document": "保誠香港《高端醫療自由行計劃》保障冊 MKTX/QB0358C (12/24)_MCVIP",
+          "url": "/docs/brochures/prudential-hk-premierflex-medical-plan-tc.pdf#page=32",
+          "page": 32,
+          "quote": "高端醫療自由行計劃 及 「門診寶」 的保費率將根據保單續保時受保人所屬的風險級別  （包括但不限於年齡、 自付額 、 計劃級別、國籍及居住國家） 及當時年齡而按年調整，  並非保證不變。"
+        }
+      ],
       "review_notes": [
         "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
-        "2026-12-02：未找到支持原 Apex 名稱及保障的相符官方文件；原連結指向另一項自願醫保，不能用作此產品來源。原保障數值及錯誤引文已隔離。"
+        "2026-12-02：未找到支持原 Apex 名稱及保障的相符官方文件；原連結指向另一項自願醫保，不能用作此產品來源。原保障數值及錯誤引文已隔離。",
+        "2026-12-04：按保誠香港官方頁直接連出嘅「高端醫療自由行計劃」冊整理目前比較資料，該計劃分四個地區、兩種貨幣，並可選「門診寶」。香港冊及澳門冊為不同來源。",
+        "2026-12-04：實際主約、個人適用批註和正式保費待覆核。網站一般自願醫保系列連結另列適用產品。"
       ],
-      "record_status": "unverified"
+      "record_status": "active",
+      "official_buy_url": "https://www.prudential.com.hk/tc/products/health/medical/premierflex-medical-plan/",
+      "source_document_version": "MKTX/QB0358C (12/24)_MCVIP；香港官網所連繁中39頁冊",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "topup-aia-extra-medic",
       "category": "top-up-medical",
       "insurer": "AIA",
       "insurer_zh": "友邦保險",
-      "product_name": "AIA supplementary medical coverage (identity unconfirmed)",
-      "product_name_zh": "友邦額外醫療保障（產品待核實）",
-      "plan_tiers": [],
+      "product_name": "StepUp Medical Protection Plan 2",
+      "product_name_zh": "友邦「友心意」醫療保障計劃2",
+      "plan_tiers": [
+        "計劃一（普通房）",
+        "計劃二（半私家房）",
+        "計劃三（標準私家房）",
+        "計劃四（VIP標準私家房）"
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "每病症保障限額",
+          "limit": "計劃一：HK$100,000；計劃二：HK$200,000；計劃三：HK$500,000；計劃四：HK$1,000,000；所有計劃均適用：一般適用保障表第1至16項，VIP指定額外保障按項目限制。",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 9,
+          "quote": "每病症限額  適用於  •   第 1 至 16 項；及  •   第 20 至 24 項 （計劃四 （ VIP 計劃） 尊享的額外保障）  100,000   200,000   500,000   1,000,000"
+        },
+        {
+          "item": "網絡專用額外每病症限額",
+          "limit": "計劃一：HK$50,000；計劃二：HK$100,000；計劃三：HK$100,000；計劃四：HK$200,000；所有計劃均適用：按合資格網絡及適用保障項目計。",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 9,
+          "quote": "額外每病症限額 （網絡專用）  適用於  •   第 1 至 16 項；及  •   第 20 至 24 項 （計劃四 （ VIP 計劃） 尊享的額外保障）  50,000   100,000   100,000   200,000"
+        },
+        {
+          "item": "每病症非網絡墊底費",
+          "limit": "計劃一：HK$5,000；計劃二：HK$15,000；計劃三：HK$28,000；計劃四：HK$45,000；所有計劃均適用：表列網絡同類項目墊底費為 HK$0。",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 9,
+          "quote": "墊底費 12  （每病症）  適用於  •   第 1 至 14 項；及  •   第 17 至 18 項；及  •   第 20 至 23 項 （計劃四 （ VIP 計劃） 尊享的額外保障）  0   5,000   0   15,000   0   28,000   0   45,000"
+        },
+        {
+          "item": "病房級別",
+          "limit": "計劃一：普通房；計劃二：半私家房；計劃三：標準私家房；計劃四：標準私家房",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 9,
+          "quote": "病房級別 普通房 半私家房 標準私家房 標準私家房"
+        },
+        {
+          "item": "一般網絡及非網絡賠償比例",
+          "limit": "所有計劃均適用：適用項目一般網絡90%、非網絡80%，按適用墊底費及保障上限。第16項網絡日間手術按另表。",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 9,
+          "quote": "賠償百分比 12  適用於  •   第 1 至 15 項；及  •   第 17 至 18 項；及  •   第 20 至 22 項 （計劃四 （ VIP 計劃） 尊享的額外保障） 醫療網絡   非醫療網絡   醫療網絡   非醫療網絡   醫療網絡   非醫療網絡   醫療網絡   非醫療網絡  90%   80%   90%   80%   90%   80%   90%   80%"
+        },
+        {
+          "item": "指定網絡日間手術",
+          "limit": "所有計劃均適用：按第16項合資格網絡日間手術賠償100%，墊底費HK$0；非網絡渠道按其他適用項目條款核對。",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 9,
+          "quote": "賠償百分比  適用於第 16 項   100%   不適用   100%   不適用   100%   不適用   100%   不適用  墊底費  適用於第 16 項   0   不適用   0   不適用   0   不適用   0   不適用"
+        },
+        {
+          "item": "VIP 額外保障",
+          "limit": "計劃一：不適用；計劃二：不適用；計劃三：不適用；計劃四：包括康復、善終關懷、重建手術、住院及日間手術現金，按各分項限額",
+          "source_url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=7",
+          "document_name": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "page": 7,
+          "quote": "計劃四（VIP計劃）尊享的 額外保障  •   康復惠益  •   善終關懷服務惠益  •   重建手術惠益  •   住院現金惠益  •   日間手術現金惠益"
         }
       ],
-      "premium_range": "需向保險公司查詢",
+      "premium_range": "向友邦按團體醫保資格、級別及年齡報價",
       "premium_available": false,
-      "premium_notes": "產品及版本仍待確認，實際保費須向保險公司查詢。",
+      "premium_notes": "可年繳或月繳，續保保費可按適用因素調整。公開保障表未列個人標準費率。",
       "key_terms": [
-        "產品身分及條款待核實，請向保險公司查詢。"
+        "所有計劃均適用：須屬友邦團體醫保成員，投保年齡15日至69歲，可按條件終身續保。高於原團體房級嘅申請須核保。",
+        "所有計劃均適用：香港或澳門政府醫院合資格服務可按網絡保障同墊底費處理（除網絡日間手術），受當地身份證及公眾醫院收費條件規限。",
+        "所有計劃均適用：保費到期後31日仍未交，保單終止。",
+        "所有計劃均適用：成員須持香港身份證，合資格團體醫保公司於投保及／或最近保單週年日最少8名全職員工。"
       ],
       "exclusions": [
-        "不保事項待核實；請索取相符產品的現行保單條款。"
+        "所有計劃均適用：非醫療所需嘅治療、檢驗、服務或物品不保。",
+        "所有計劃均適用：生效之前90日曾診療、諮詢或獲處方嘅既有病況一般不保，連續獲友邦團體醫保及／或友心意2最少12個月按例外處理。",
+        "所有計劃均適用：17歲前顯現或確診嘅先天性殘疾不保。"
       ],
       "source_urls": [
-        "https://www.aia.com.hk/en/help-and-support/product-brochures-individuals"
+        "https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan",
+        "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_tc_hk.pdf.coredownload.inline.pdf"
       ],
-      "documents_found": [],
-      "note": "額外醫療保障可出現在不同產品或團體安排中；原紀錄未證明是獨立產品。",
-      "citations": [],
+      "documents_found": [
+        "友邦香港《「友心意」醫療保障計劃2》產品簡介"
+      ],
+      "note": "此頁收錄香港友邦「友心意」醫療保障計劃2，適用於合資格友邦團體醫療保險成員。舊 EC2 MediCare 係另一個產品；香港同澳門版文件各自適用。",
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：須屬友邦團體醫保成員，投保年齡15日至69歲，可按條件終身續保。高於原團體房級嘅申請須核保。",
+          "claim_field": "key_terms[0]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=7",
+          "page": 7,
+          "quote": "投保資格   AIA 團體醫療保險計劃成員  投保年齡（受保人）   15 日至 69 歲  續保   終身  醫療核保   毋須醫療核保 （在指定的遞交申請時段內，如選擇申請高於受保人在   AIA   團體醫療保險計劃下所享的病房級別的計劃， 須接受醫療核保。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：香港或澳門政府醫院合資格服務可按網絡保障同墊底費處理（除網絡日間手術），受當地身份證及公眾醫院收費條件規限。",
+          "claim_field": "key_terms[1]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=5",
+          "page": 5,
+          "quote": "以網絡保障的賠償及墊底費（網絡日間手術賠償除外）用於香港或澳門政府醫院的合資格醫療費用只適用於在費用產生時為香港身份證持有人（於香港 產生的費用）或澳門身份證持有人（於澳門產生的費用）的受保人。詳情請參閱備註 10 。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：保費到期後31日仍未交，保單終止。",
+          "claim_field": "key_terms[2]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "quote": "若您於保費到期日後 31 日內仍未 繳交保費，保單將會被終止，同時您／ 受保人也會失去保障。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：非醫療所需嘅治療、檢驗、服務或物品不保。",
+          "claim_field": "exclusions[0]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "quote": "任何非醫療所需的治療、檢驗、服務或物品。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：生效之前90日曾診療、諮詢或獲處方嘅既有病況一般不保，連續獲友邦團體醫保及／或友心意2最少12個月按例外處理。",
+          "claim_field": "exclusions[1]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "quote": "任何受保人於 「友心意 2 」 保障生效 90 日前接受醫療、診 斷、諮詢或處方藥物的任何疾病，如受保人已連續獲 AIA 團 體醫療保單及／ 或 「友心意 2 」 保障達合共 12 個月，則不在此 限。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：17歲前顯現或確診嘅先天性殘疾不保。",
+          "claim_field": "exclusions[2]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "quote": "任何在受保人 17 歲前所顯現或已被診斷的先天性殘疾。"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "友邦冊子列年繳或月繳；實際須向友邦核對。",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=7",
+          "page": 7,
+          "quote": "保費繳付模式 年繳／ 月繳"
+        },
+        {
+          "claim_summary": "所有計劃均適用：成員須持香港身份證，合資格團體醫保公司於投保及／或最近保單週年日最少8名全職員工。",
+          "claim_field": "key_terms[3]",
+          "document": "友邦香港《「友心意」醫療保障計劃2》產品簡介",
+          "url": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "quote": "擁有 8 名或以上全職僱員）  身份證明  •   AIA 團體醫療保險計劃成員於遞交申請時必須為香港身份證持有人。"
+        }
+      ],
       "review_notes": [
         "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
-        "2026-12-02：未找到能確定 Extra Medic 單一產品身分及原保障的現行官方文件；其他計劃的 SMM 保障不能代用。原保障數值及錯誤引文已隔離。"
+        "2026-12-02：未找到能確定 Extra Medic 單一產品身分及原保障的現行官方文件；其他計劃的 SMM 保障不能代用。原保障數值及錯誤引文已隔離。",
+        "2026-12-04：以友邦香港官網及僱員自選保障下載區目前列嘅「友心意」醫療保障計劃2香港冊重新建立資料。原稱「Extra Medic」無可核實相符主約。EC2 MediCare 歷史冊同「健康之寶」2 附加契約為各自產品。個人主約、批註及報價待核。"
       ],
-      "record_status": "unverified"
+      "record_status": "active",
+      "official_buy_url": "https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan",
+      "source_document_version": "友邦香港產品頁所連繁中 18 頁香港版產品簡介",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "topup-axa-smart-excess",
       "category": "top-up-medical",
       "insurer": "AXA",
       "insurer_zh": "安盛保險",
-      "product_name": "AXA supplementary medical (original product unverified)",
-      "product_name_zh": "安盛香港補充醫療（原產品名稱待核）",
-      "plan_tiers": [],
+      "product_name": "Smart Start Medical Insurance – Optional Supplementary Major Medical Benefit",
+      "product_name_zh": "安盛「智輕鬆醫療保障」自選額外醫療",
+      "plan_tiers": [
+        "基本計劃",
+        "附加契約"
+      ],
       "coverage": [
         {
-          "item": "每年最高賠償限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "每次住院額外醫療上限",
+          "limit": "所有計劃均適用：自選額外醫療附加保障每次住院最高 HK$105,000。",
+          "source_url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "document_name": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "page": 8,
+          "quote": "住院保障 每次住院 a 1. 最高賠償 105,000 港元"
         },
         {
-          "item": "公司醫保 Shortfall 填補",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "額外醫療自負額",
+          "limit": "所有計劃均適用：自選額外醫療附加保障每次住院自負額 HK$8,000。",
+          "source_url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "document_name": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "page": 8,
+          "quote": "2. 自負額 8,000 港元"
         },
         {
-          "item": "SMM 超額醫療差額賠償比率",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "額外住院費賠償比例",
+          "limit": "所有計劃均適用：從指定實際住院費扣除智輕鬆已賠款同適用自負額後，賠合資格餘額75%，受保障上限約束。",
+          "source_url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "document_name": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "page": 8,
+          "quote": "3.   實際住院開支在扣除 「 智輕鬆醫療保障 」  的賠償額 （即列於上表的每次住院之  住院保障） 及自負額後 （如適用） ，賠償  餘額之百分比，惟受限於最高賠償金額 h  75%"
         },
         {
-          "item": "離職或退休保證轉保權",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "病房及膳食額外保障",
+          "limit": "所有計劃均適用：由第121日開始，每日最高 HK$680。",
+          "source_url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "document_name": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "page": 8,
+          "quote": "每日病房及膳食費 i （由第 121 日開始） 680 港元 / 日"
         },
         {
-          "item": "免核保加入條件",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "醫生巡房額外保障",
+          "limit": "所有計劃均適用：由第121日開始，每日最高 HK$650。",
+          "source_url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "document_name": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "page": 8,
+          "quote": "醫生巡房費 i （由第 121 日開始） 650 港元 / 日"
         },
         {
-          "item": "額外醫療總限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "病房及膳食差額補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "主要醫療及外科手術差額補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "專科醫生巡房費及雜項補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "出院後專科覆診及物理治療",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "門診手術及日間護理",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "訂明癌症藥物及治療補充",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "先進診斷成像檢測（CT/MRI/PET）",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "緊急醫療運送",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "陪床費 / 親屬陪床津貼",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "涵蓋已有病症特別條款",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "自付費（墊底費）抵銷機制",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "保證續保年齡",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "深切治療額外保障",
+          "limit": "所有計劃均適用：由第16日開始每日最高 HK$2,200，受適用地域日額限制。",
+          "source_url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "document_name": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "page": 8,
+          "quote": "深切治療 i （由第 16 日開始） 2,200 港元 / 日"
         }
       ],
-      "premium_range": "需向保險公司報價",
+      "premium_range": "保費按投保形式及已屆年齡計，含自選保障嘅標準年費見例子",
       "premium_available": false,
-      "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
+      "premium_notes": "基本計劃：已屆30歲連同額外醫療附加保障嘅標準年費：男 HK$2,466、女 HK$3,455（未計徵費）；附加契約：已屆30歲連同額外醫療附加保障嘅標準年費：男 HK$2,366、女 HK$3,355（未計徵費及其他基本計劃費用）",
       "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+        "所有計劃均適用：額外醫療保障需選購並付額外保費，賠償限於智輕鬆保障後合資格嘅指定住院費。",
+        "所有計劃均適用：同一傷病再住院，須之間完全恢復正常活動最少90日而毋須應診，否則視為同一次。",
+        "所有計劃均適用：適用續保條件下可續至100歲。繕發14日至65歲，須核保，可年繳、半年繳或月繳。"
       ],
-      "exclusions": [],
-      "source_urls": [],
-      "documents_found": [],
-      "note": "舊記錄稱「守慧附加差額」；安盛香港官方「守慧」屬自願醫保，原補充醫療產品及發行渠道待確認。",
-      "citations": [],
-      "official_buy_url": "",
+      "exclusions": [
+        "所有計劃均適用：非醫療必需住院、治療、手術或醫療服務，及超合理收費嘅部分按條款不保。",
+        "所有計劃均適用：保單、附加保障生效或復效日以最遲者為準，該日之前已有病況或慢性已有病況復發按冊子不保。",
+        "所有計劃均適用：一般牙科不保，合資格意外受傷按例外處理；假牙及相關費用除外。"
+      ],
+      "source_urls": [
+        "https://www.axa.com.hk/zh/smart-start-medical-insurance",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcPnNYClf9ni7J_HPPM803-RDCSmartStartMedicalInsuranceProductBrochure_Chi.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcQHNYClf9ni7K_HPPM803PT-RDCSmartStartMedicalInsuranceStandardpremiumschedule_HK-Chi-.pdf"
+      ],
+      "documents_found": [
+        "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+        "安盛香港《智輕鬆醫療保障》標準保費表 HPPM 803PT-RDC"
+      ],
+      "note": "此頁核對「智輕鬆醫療保障」嘅自選額外醫療附加保障，須附於智輕鬆醫療保障。冊子列同一經濟保障組合，兩種繕發形式按不同保費表。",
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：額外醫療保障需選購並付額外保費，賠償限於智輕鬆保障後合資格嘅指定住院費。",
+          "claim_field": "key_terms[0]",
+          "document": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=4",
+          "page": 4,
+          "quote": "「 智輕鬆醫療保障 」 更備有自選額外醫療附加保障，當您的住院費用超出 「 智輕鬆醫療保障 」 的金額時，此附加保障便會  賠償部份實報實銷的指定住院費用。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：同一傷病再住院，須之間完全恢復正常活動最少90日而毋須應診，否則視為同一次。",
+          "claim_field": "key_terms[1]",
+          "document": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
+          "page": 8,
+          "quote": "除非被保人在兩次住院之間已完全恢復正常活動 90 日或以上，並在此期間不需要接受應診，否則，被保人因同一宗傷病而必須住院兩次或  以上，本公司只會當作一次住院辦理。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：適用續保條件下可續至100歲。繕發14日至65歲，須核保，可年繳、半年繳或月繳。",
+          "claim_field": "key_terms[2]",
+          "document": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=6",
+          "page": 6,
+          "quote": "保費繳付年期   直至 100 歲  保險保障期   直至 100 歲 1  繕發年齡   14 天   – –   65 歲  保費 #   n   根據被保人的已屆年齡調整  n   保費並非保證  保單貨幣   「 智輕鬆醫療保障 」 以基本計劃繕發：港元  「 智輕鬆醫療保障 」 以附加契約繕發：港元   /   美元  繳付方式   年繳   /   半年繳   /   月繳  保單申請   須進行核保  保單續保   保證每年續保至被保人 100 歲為止 2"
+        },
+        {
+          "claim_summary": "所有計劃均適用：非醫療必需住院、治療、手術或醫療服務，及超合理收費嘅部分按條款不保。",
+          "claim_field": "exclusions[0]",
+          "document": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "quote": "非醫療必需的住院、治療、手術、供應物或其他醫療服務；或  n   任何超過一般合理收費的收費；或"
+        },
+        {
+          "claim_summary": "所有計劃均適用：保單、附加保障生效或復效日以最遲者為準，該日之前已有病況或慢性已有病況復發按冊子不保。",
+          "claim_field": "exclusions[1]",
+          "document": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "quote": "在保單日期或附加契約生效日期或任何復效日期 （以日期較後者為準） 前的前已存在情況或復發的慢性前已存在  情況。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：一般牙科不保，合資格意外受傷按例外處理；假牙及相關費用除外。",
+          "claim_field": "exclusions[2]",
+          "document": "安盛香港《智輕鬆醫療保障》產品說明書 HPPM 803-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "quote": "牙齒護理或手術，但在不涉及任何其他因素下直接因受保傷害而必須進行的牙齒護理或手術除外 （假牙及有關  費用不包括在內） ；或"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "基本計劃連自選額外醫療，已屆30歲標準年繳：男 HK$2,466、女 HK$3,455，未計徵費。",
+          "document": "安盛香港《智輕鬆醫療保障》標準保費表 HPPM 803PT-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=2",
+          "page": 2,
+          "quote": "30 2,466 3,455"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "附加契約連自選額外醫療，已屆30歲標準年繳：男 HK$2,366、女 HK$3,355，未計徵費及其他相聯基本計劃保費。",
+          "document": "安盛香港《智輕鬆醫療保障》標準保費表 HPPM 803PT-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=4",
+          "page": 4,
+          "quote": "30 2,366 3,355"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "標準保費表以年繳列示，未計徵費。半年繳或月繳另用對應倍數。",
+          "document": "安盛香港《智輕鬆醫療保障》標準保費表 HPPM 803PT-RDC",
+          "url": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=4",
+          "page": 4,
+          "quote": "此標準保費表並未包括由保險業監管局徵收的保費徵費。半年繳及月繳保費  之計算為年繳保費乘以適用之保費繳付方式倍數。"
+        }
+      ],
+      "official_buy_url": "https://www.axa.com.hk/zh/smart-start-medical-insurance",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
-        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。",
+        "2026-12-04：現用安盛香港官網「智輕鬆醫療保障」嘅自選額外醫療保障作比較。舊稱「守慧附加差額」無單獨產品證據。「醫保值」屬保費儲備附加契約，「守慧」標準自願醫保係另一產品。",
+        "2026-12-04：保費用標準表內「連同額外醫療附加保障」兩份年費欄。此為組合保費，實際受保及自選保障價格按個人條款。另核主約。"
       ],
-      "record_status": "unverified"
+      "record_status": "active",
+      "source_document_version": "HPPM 803-RDC 保障冊；HPPM 803PT-RDC 香港標準保費表",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "topup-bowtie-combat",
@@ -13162,174 +13455,195 @@
       "category": "top-up-medical",
       "insurer": "FWD",
       "insurer_zh": "富衛保險",
-      "product_name": "FWD supplementary medical (original product unverified)",
-      "product_name_zh": "富衛香港補充醫療（原產品名稱待核）",
-      "plan_tiers": [],
+      "product_name": "EBeyond Medical Insurance Solution – EBoost Plan",
+      "product_name_zh": "富衛「智員善」智．升補充醫療計劃",
+      "plan_tiers": [
+        "計劃A（標準普通房）",
+        "計劃B（標準半私家房）",
+        "計劃C（標準私家房）"
+      ],
       "coverage": [
         {
-          "item": "每年最高賠償限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "每年住院及手術保障限額",
+          "limit": "計劃A：網絡 HK$200,000／非網絡 HK$150,000；計劃B：網絡 HK$350,000／非網絡 HK$300,000；計劃C：網絡 HK$700,000／非網絡 HK$600,000；所有計劃均適用：包括住院、手術及其他醫療第1至8項，按保單年度計。",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "Annual benefit limit for I. Hospitalisation benefits, II. Surgical benefits and benefit items 1 to 8 of III. Other medical benefits  Network:  $200,000 per Policy Year  Non-network:  $150,000 per Policy Year  Network:  $350,000 per Policy Year  Non-network:  $300,000 per Policy Year  Network:  $700,000 per Policy Year  Non-network:  $600,000 per Policy Year"
         },
         {
-          "item": "公司醫保 Shortfall 填補",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "每年自付費",
+          "limit": "計劃A：每保單年度 HK$30,000；計劃B：每保單年度 HK$60,000；計劃C：每保單年度 HK$90,000；所有計劃均適用：計入住院、手術及適用其他醫療。",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "Deductible 4  for I. Hospitalisation benefits, II. Surgical benefits and III. Other medical benefits $30,000 per Policy Year   $60,000 per Policy Year   $90,000 per Policy Year"
         },
         {
-          "item": "SMM 超額醫療差額賠償比率",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "病房級別",
+          "limit": "計劃A：標準普通房；計劃B：標準半私家房；計劃C：標準私家房",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "Entitled ward class 13 Standard Ward Room Standard Semi-Private Room Standard Private Room"
         },
         {
-          "item": "離職或退休保證轉保權",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "醫療賠償比例",
+          "limit": "所有計劃均適用：住院、手術及其他醫療第1至8項，網絡90%、非網絡80%；受年度保障、自付費及條款限制。",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "Reimbursement percentage for I. Hospitalisation benefits, II. Surgical benefits and benefit items 1 to 8 of III. Other medical benefits  Network:   90%;   Non-network:   80%"
         },
         {
-          "item": "免核保加入條件",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "病房及膳食",
+          "limit": "所有計劃均適用：每保單年度最多150日，須符合適用自付費、賠償比例及房級。",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "1) Room and board (Maximum 150 days per Policy Year)"
         },
         {
-          "item": "額外醫療總限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "深切治療",
+          "limit": "所有計劃均適用：每保單年度最多30日，須符合適用自付費、賠償比例及限額。",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "2) Intensive care (Maximum 30 days per Policy Year)"
         },
         {
-          "item": "病房及膳食差額補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "住院或日間手術前後門診",
+          "limit": "所有計劃均適用：每宗一次術前或緊急門診、出院或手術後45日內最多10次覆診，每日最多一次。",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 13,
+          "quote": "Subject to 1 visit per day • 1 prior outpatient visit or Emergency consultation per Confinement/Day Case Procedure • 10 follow-up outpatient visits per Confinement/Day Case Procedure (within 45 days after discharge from Hospital or completion of Day Case Procedure)"
         },
         {
-          "item": "主要醫療及外科手術差額補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "專科醫生巡房費及雜項補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "出院後專科覆診及物理治療",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "門診手術及日間護理",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "訂明癌症藥物及治療補充",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "先進診斷成像檢測（CT/MRI/PET）",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "緊急醫療運送",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "陪床費 / 親屬陪床津貼",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "涵蓋已有病症特別條款",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "自付費（墊底費）抵銷機制",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "保證續保年齡",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "身故恩恤",
+          "limit": "計劃A：HK$10,000；計劃B：HK$15,000；計劃C：HK$20,000",
+          "source_url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=14",
+          "document_name": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "page": 14,
+          "quote": "1) Death benefit $10,000 $15,000 $20,000"
         }
       ],
-      "premium_range": "需向保險公司報價",
+      "premium_range": "按合資格團體保障、級別及年齡報價（附官方標準保費例子）",
       "premium_available": false,
-      "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
+      "premium_notes": "計劃A：以計算保費嘅下次生日30歲為例，年繳 HK$1,825，月繳 HK$164.25，未計徵費；計劃B：以計算保費嘅下次生日30歲為例，年繳 HK$3,660，月繳 HK$329.40，未計徵費；計劃C：以計算保費嘅下次生日30歲為例，年繳 HK$6,650，月繳 HK$598.50，未計徵費",
       "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+        "所有計劃均適用：合資格僱員、配偶或子女須已連續受保最少12個月，每人終身限申請一次，合資格團體至少10人。",
+        "所有計劃均適用：申請通常須喺團體保單續保後60日、起保後60日（按公司批准），或保障終止前後30日內。",
+        "所有計劃均適用：下次生日年齡1至70歲可投保（至少15日），可按冊子條件每年續保至下次生日101歲。",
+        "所有計劃均適用：繳費逾期有30日寬限，仍未付會由首個欠費到期日終止。寬限期須先補繳方可獲賠。",
+        "所有計劃均適用：冊子列住院、手術等保障相關地域原則為全球，精神科、特定網絡保障及香港私家醫院降房現金有指定限制。"
       ],
-      "exclusions": [],
-      "source_urls": [],
-      "documents_found": [],
-      "note": "舊記錄稱「補足您」。原入口對應富衛另一款自願醫保。未能確認原補充醫療產品、級別或渠道。",
-      "citations": [],
-      "official_buy_url": "",
+      "exclusions": [
+        "所有計劃均適用：非醫療需要嘅治療、程序、藥物、檢測及服務不保。",
+        "所有計劃均適用：只為診斷檢查或專職醫療服務住院通常不保；醫生建議且無法有效以日間病人方式進行嘅醫療需要按條文例外。",
+        "所有計劃均適用：美容用途通常不保，因意外受傷而且於90日內接受醫療服務按例外處理。"
+      ],
+      "source_urls": [
+        "https://www.fwd.com.hk/en/medical-cover/ebeyond-medical-insurance-solution/",
+        "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt08b9fb2c2ca1f183/EBeyond-Medical-Insurance-Solution-EN.pdf"
+      ],
+      "documents_found": [
+        "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表"
+      ],
+      "note": "此頁比較現行「智員善」智．升（EBoost），用於補充合資格團體醫保。智．承（EBridge）屬另一保障方式。「補足您」舊資料仍待找到同款保單。",
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：合資格僱員、配偶或子女須已連續受保最少12個月，每人終身限申請一次，合資格團體至少10人。",
+          "claim_field": "key_terms[0]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=7",
+          "page": 7,
+          "quote": "Eligibility   • Eligible Members 1  (including employees and dependants (spouses and children) insured under the Eligible Group Medical Insurance Scheme 1  for at least 12 consecutive months. • Enrollment in the Plan is limited to once per lifetime for each Eligible Member 1 . • At least 10 members under the Eligible Group Medical Insurance Scheme 1 ."
+        },
+        {
+          "claim_summary": "所有計劃均適用：申請通常須喺團體保單續保後60日、起保後60日（按公司批准），或保障終止前後30日內。",
+          "claim_field": "key_terms[1]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=7",
+          "page": 7,
+          "quote": "Application submission period  • Within 60 days from the Eligible Group Medical Insurance Scheme 1  policy"
+        },
+        {
+          "claim_summary": "所有計劃均適用：下次生日年齡1至70歲可投保（至少15日），可按冊子條件每年續保至下次生日101歲。",
+          "claim_field": "key_terms[2]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=7",
+          "page": 7,
+          "quote": "Issue age (age next birthday)   Age 1 (from 15 days) – 70 Benefit term (age next birthday)   Guaranteed yearly Renewable 7  to Age 101"
+        },
+        {
+          "claim_summary": "所有計劃均適用：繳費逾期有30日寬限，仍未付會由首個欠費到期日終止。寬限期須先補繳方可獲賠。",
+          "claim_field": "key_terms[3]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "quote": "FWD allows a grace period of 30 days after the premium due date for payment of each premium. This Policy shall continue to be in effect during the grace period but no benefits shall be payable unless the premium is paid. If a premium is still unpaid at the expiration of the grace period, the Policy will be terminated from the date of the first unpaid premium was due. Please note that once the Policy is terminated on this basis, you will lose all of your benefits."
+        },
+        {
+          "claim_summary": "所有計劃均適用：冊子列住院、手術等保障相關地域原則為全球，精神科、特定網絡保障及香港私家醫院降房現金有指定限制。",
+          "claim_field": "key_terms[4]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=13",
+          "page": 13,
+          "quote": "Worldwide (Except for psychiatric treatments, network benefits 11 , and cash benefit for room and board Confinement below entitled ward class in a private Hospital in Hong Kong, all benefits shall be applicable worldwide.)"
+        },
+        {
+          "claim_summary": "所有計劃均適用：非醫療需要嘅治療、程序、藥物、檢測及服務不保。",
+          "claim_field": "exclusions[0]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "quote": "Expenses incurred for treatments, procedures, medications, tests or services which are not Medically Necessary."
+        },
+        {
+          "claim_summary": "所有計劃均適用：只為診斷檢查或專職醫療服務住院通常不保；醫生建議且無法有效以日間病人方式進行嘅醫療需要按條文例外。",
+          "claim_field": "exclusions[1]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "quote": "Expenses incurred for the whole or part of the Confinement solely for the purpose of diagnostic procedures or allied health services, including but not limited to physiotherapy, occupational therapy and speech therapy, unless such procedure or service is recommended by a Registered Medical Practitioner for Medically Necessary investigation or treatment of a Disability which cannot be effectively performed in a setting for providing Medical Services to a Day Patient."
+        },
+        {
+          "claim_summary": "所有計劃均適用：美容用途通常不保，因意外受傷而且於90日內接受醫療服務按例外處理。",
+          "claim_field": "exclusions[2]",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=17",
+          "page": 17,
+          "quote": "beautification or cosmetic purposes, unless necessitated by Injury caused by an Accident and the Insured Person receives the Medical Services within ninety (90) days of the Accident;"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "EBoost 公布標準保費表自2026年7月6日生效，港元金額未計保監局徵費。",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=26",
+          "page": 26,
+          "quote": "EBeyond Medical Insurance Solution - EBoost Plan  (2026 年 7 月 6 日起生效   Effective from 6 July, 2026)  標準保費表   (   港元   )  Standard Premium Schedule (HKD)  5  此標準保費表並未包括由保險業監管局徵收的保費徵費。  This Standard Premium Schedule does not include levy which is collected by the Insurance Authority."
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "下次生日30歲嘅標準年費為A HK$1,825、B HK$3,660、C HK$6,650；分別列月繳 HK$164.25、HK$329.40、HK$598.50。",
+          "document": "富衛香港《智員善醫療保險方案》保障冊連 2026-07-06 標準保費表",
+          "url": "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf#page=26",
+          "page": 26,
+          "quote": "30 1,825 164.25 3,660 329.40 6,650 598.50"
+        }
+      ],
+      "official_buy_url": "https://www.fwd.com.hk/en/medical-cover/ebeyond-medical-insurance-solution/",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-04：原補充醫療來源轉到富衛的 /zh/404/ 頁，已撤下。仍未取得同款香港保單。",
-        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。",
+        "2026-12-04：按富衛香港「智員善」官方冊子核對 EBoost 計劃 A、B、C。富衛英文產品頁目前連出嘅 PDF 與另在官方 CDN 搜尋所得 2026_0924 英文檔 SHA-256 相同。公布費率，生效 2026-07-06。主約及個人報價按實際文件。"
       ],
-      "record_status": "unverified"
+      "record_status": "active",
+      "source_document_version": "富衛香港官網所連 27 頁冊子；標準保費表 2026-07-06 生效",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "topup-prudential-mediextra",

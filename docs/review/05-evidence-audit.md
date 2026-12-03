@@ -2,17 +2,17 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`671ae2f05de9dcdea7a04b6fb110df88f22b681b4bba7044ff332c1aa308d0e1`。
+審核日期：2026-12-04；資料 SHA-256：`c6843ed11c1d6f4f0847ced7c202fdcc61da73e52d11aadc92bfea597f83ef5a`。
 
-162 款產品、11 類、242 份 PDF；逐項檢查 3470 個保障／citation 引用。
+162 款產品、11 類、247 份 PDF；逐項檢查 3498 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
 | external-only | 1449 |
-| literal-match | 1061 |
-| missing-source | 736 |
+| literal-match | 1127 |
+| missing-source | 698 |
 | no-quote | 9 |
 | no-text | 49 |
 | not-found | 166 |
@@ -76,13 +76,13 @@
 | high-end-cigna-global | high-end-medical | 4 | 19 | 0 | 未核實 |
 | high-end-fwd-premier | high-end-medical | 11 | 20 | 0 | 未核實 |
 | high-end-manulife-supreme | high-end-medical | 0 | 20 | 0 | 未核實 |
-| high-end-prudential-apex | high-end-medical | 0 | 1 | 0 | 未核實 |
-| topup-aia-extra-medic | top-up-medical | 0 | 1 | 0 | 未核實 |
-| topup-axa-smart-excess | top-up-medical | 0 | 18 | 0 | 未核實 |
+| high-end-prudential-apex | high-end-medical | 18 | 0 | 0 | 未核實 |
+| topup-aia-extra-medic | top-up-medical | 15 | 0 | 0 | 未核實 |
+| topup-axa-smart-excess | top-up-medical | 15 | 0 | 0 | 未核實 |
 | topup-bowtie-combat | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-bupa-carepro | top-up-medical | 9 | 14 | 0 | 未核實 |
 | topup-cigna-plus | top-up-medical | 20 | 0 | 0 | 未核實 |
-| topup-fwd-supplementary | top-up-medical | 0 | 18 | 0 | 未核實 |
+| topup-fwd-supplementary | top-up-medical | 18 | 0 | 0 | 未核實 |
 | topup-prudential-mediextra | top-up-medical | 4 | 0 | 0 | 未核實 |
 | home-axa | home | 4 | 2 | 9 | 未核實 |
 | home-avo | home | 9 | 6 | 3 | 未核實 |
@@ -198,6 +198,7 @@
 | `accident-manulife-take-care-1-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/take-care-personal-accident-plan-benefit-2.html) |
 | `aia-ceo-medical-plan-5-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/zh-hk/products/health/ceo-medical-plan-5-series) |
 | `aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/zh-hk/products/life/easyguard-term-life-plan) |
+| `aia-hk-stepup-2-medical-protection-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan) |
 | `aia-onyoursideinsuranceplan2_en.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/en/products/health/on-your-side-insurance-plan-2) |
 | `aia-xtraprotect-hk-en-202604.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/en/products/health/xtra-protect) |
 | `aia-xtraprotect-hk-en-provisions.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/en/products/health/xtra-protect) |
@@ -222,6 +223,8 @@
 | `axa-hk-global-elite-inpatient-claim-mar26.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.axa.com.hk/zh/downloads/medical) |
 | `axa-hk-global-elite-outpatient-claim-mar26.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.axa.com.hk/zh/downloads/medical) |
 | `axa-hk-global-elite-preauth-mar26.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.axa.com.hk/zh/downloads/medical) |
+| `axa-hk-smart-start-standard-premium-hk-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.axa.com.hk/zh/smart-start-medical-insurance) |
+| `axa-hk-smart-start-with-smm-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.axa.com.hk/zh/smart-start-medical-insurance) |
 | `axa-hk-smartprotect-plus-direct-n-h797b.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/en/smart-protect-plus) |
 | `axa-smart-medicare-smm.pdf` | 未核實 | — | — |
 | `axa-smarthelper-plus-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/en/domestic-helper) |
@@ -297,6 +300,7 @@
 | `f00071-01-000-03-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/flexi-plan.html) |
 | `f00071-09-000-03-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/flexi-plan.html) |
 | `f00071-17-000-01-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/flexi-plan.html) |
+| `fwd-hk-ebeyond-eboost-current-en.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.fwd.com.hk/en/medical-cover/ebeyond-medical-insurance-solution/) |
 | `fwd-hk-myterm-plus-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口]() |
 | `fwd-mysafe-accident-policy.pdf` | 未核實 | — | — |
 | `fwd-myterm-pb-tc.pdf` | 未核實 | — | — |
@@ -355,6 +359,7 @@
 | `odhk-petpolicyv11.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/pet-insurance) |
 | `onedegree-home-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/home-insurance) |
 | `onedegree-pet-ceo-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/pet-insurance) |
+| `prudential-hk-premierflex-medical-plan-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.prudential.com.hk/tc/products/health/medical/premierflex-medical-plan/) |
 | `prudential-hk-pruchoice-furkid-care-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/) |
 | `prudential-hk-pruchoice-home-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-home-series/) |
 | `prudential-hk-pruchoice-travel-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.prudential.com.hk/tc/products/travel-and-leisure/pruchoice-travel-insurance-series/) |

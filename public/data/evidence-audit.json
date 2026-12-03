@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "c6843ed11c1d6f4f0847ced7c202fdcc61da73e52d11aadc92bfea597f83ef5a",
+  "source_dataset_sha256": "2d5d8b3d00e72b3209ae3415faef6fb94c355726f3eeb4182bb2084bcf4a4ff1",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 247,
-    "coverage_rows": 2095,
+    "pdfs": 248,
+    "coverage_rows": 2082,
     "entry_statuses": {
-      "literal-match": 1127,
-      "not-found": 166,
+      "literal-match": 1146,
+      "not-found": 168,
       "external-only": 1449,
-      "missing-source": 698,
+      "missing-source": 678,
       "no-text": 49,
       "no-quote": 9
     },
@@ -1975,6 +1975,21 @@
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Life%20Protection-TC.pdf",
         "scope": "香港 ZA 人壽保產品頁直接連出嘅繁體版；不適用於早期 ZA Life 保單版本。",
         "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf",
+      "sha256": "4ca525921a849d4008b66913a7b3aebac9a1f9340a7d3838b86e654692ba96d2",
+      "bytes": 1215766,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 27,
+      "pdf_metadata_date": "D:20251208150628+08'00'",
+      "text_pages": 26,
+      "version_evidence": {
+        "source_url": "https://www.dbs.com.hk/personal-zh/insurance/health-and-medical/manumaster-healthcare-series",
+        "document_url": "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuMaster_MM_Leaflet_DBS_C.pdf",
+        "scope": "宏利承保、星展香港分銷嘅晉領中文冊。標準屬舊保單，正式合約另核。銀行冊第13頁保障、第22至25頁2025-12-29生效年費。",
+        "checked_at": "2026-12-04"
       }
     },
     {
@@ -15013,12 +15028,16 @@
     {
       "id": "high-end-manulife-supreme",
       "category": "high-end-medical",
-      "name": "宏利香港高端醫療（原產品名稱待核）",
+      "name": "宏利「晉領醫療保障系列」星展香港版",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [],
+      "source_candidates": [
+        "https://www.dbs.com.hk/personal-zh/insurance/health-and-medical/manumaster-healthcare-series",
+        "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuMaster_MM_Leaflet_DBS_C.pdf"
+      ],
       "counts": {
-        "missing-source": 20
+        "literal-match": 19,
+        "not-found": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -15026,181 +15045,190 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "每年保障限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每年最高保障限額",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
-          "item": "終身保障限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "個人終身賠償限額",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
-          "item": "病房及膳食",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "保障地區",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
-          "item": "主要醫療費用（住院及手術）",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "每年自付額",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
-          "item": "全球出院免找數直付",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "指定私家看護日數",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
-          "item": "訂明癌症藥物及非手術治療",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "精神疾病治療",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
-          "item": "先進診斷成像檢測（CT/MRI/PET）",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "標準住院房級",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
+          "index": 0,
+          "item": "卓越計劃：指定美國治療若過去12個月居美至少183日，或美國住院／門診手術未獲預批且非意外或緊急情況，適用賠償減50%。身故保障另計。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "所有計劃均適用：住院入住高於標準私家級別病房，按冊子住院及手術應賠付金額調整至25%。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "所有計劃均適用：15日至70歲可投保。保單幣種可選港元或美元。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "所有計劃均適用：一年保障，每保單週年日續保。宏利保留續保時更改保障、條款及費率嘅權利。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "所有計劃均適用：較舊標準計劃只留歷史參考；現有保單如申請轉入標準，按宏利當時行政規則。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "所有計劃均適用：除意外受傷，醫療保障須符合30日等候期。生效起算按申請／簽發、復效及適用批註或保障更改日期。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "所有計劃均適用：基本計劃書面取消冷靜期21個曆日，由保單或通知書交付以較早者計。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
           "index": 7,
-          "item": "緊急醫療運送及遺體運返",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "所有計劃均適用：受保前已存在嘅受傷或疾病不保。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 8,
-          "item": "出院後護理及物理治療",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "所有計劃均適用：一般牙科不保，符合緊急治療保障指明嘅意外牙齒創傷按例外。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 9,
-          "item": "陪床費 / 親屬陪床津貼",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "所有計劃均適用：一般妊娠、生產、終止妊娠同生育相關項目不保，指定妊娠併發症按合約例外。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 10,
-          "item": "SMM 超額賠償比率",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "所有計劃均適用：非必須醫療活動及超過合理慣常費用按冊子不保。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 11,
-          "item": "額外醫療總限額",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "銀行冊列2025年12月29日起港元標準年費。按最近生日年齡改變，表列費用可調整。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 12,
-          "item": "離職 / 退休保證轉保個人醫保權限",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "卓越計劃 30歲標準年費，對應自付額港元0／8,000／22,800，分別為 HK$47,869／HK$31,968／HK$22,890。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=23",
+          "page": 23,
+          "status": "not-found",
           "flags": []
         },
         {
-          "kind": "coverage",
+          "kind": "citation",
           "index": 13,
-          "item": "自付費（墊底費）選項及無索償折扣",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 14,
-          "item": "保障地域",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 15,
-          "item": "門診手術及日間護理",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 16,
-          "item": "門診透析（洗腎費用）",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 17,
-          "item": "精神科治療保障",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 18,
-          "item": "重建手術保障",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 19,
-          "item": "專屬健康管家與全球第二醫療意見",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "優越計劃 30歲標準年費，對應自付額港元0／8,000／22,800，分別為 HK$30,543／HK$19,873／HK$13,634。",
+          "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=23",
+          "page": 23,
+          "status": "not-found",
           "flags": []
         }
       ]

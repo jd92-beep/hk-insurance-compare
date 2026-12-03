@@ -146,6 +146,7 @@ export const PDF_DOCUMENT_HASHES: Readonly<Record<string, string>> = {
   "/docs/brochures/life-hsbc-life-hk.pdf": "2b9df814d5c4dc56658254b85b609abf94d8b3d9566988588d4ad786aa059ae6",
   "/docs/brochures/life-za-insure-published-en-hk.pdf": "86536f622ce1942e349ccc65dc4268209c86aa6c3895de8a4a4c51dc77276641",
   "/docs/brochures/life-za-insure-published-tc-hk.pdf": "66e1475d914faf73ac802bba5c7e63fed342ec7dd0207743312224160701374e",
+  "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf": "4ca525921a849d4008b66913a7b3aebac9a1f9340a7d3838b86e654692ba96d2",
   "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf": "5301917031946f223942ff62ca2b2aff10bdc284b8a62ce456171086c3a24a0d",
   "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf": "12feb8128480449d111b1465c3f2ff78bf93f73e06c771219180266bbb6cfcca",
   "/docs/brochures/manulife-manumaster-smm.pdf": "bb66fa4dc559d02909750fed6552b5c7730690a7b449811663e4ea1c233e2fc5",

@@ -2,20 +2,20 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`c6843ed11c1d6f4f0847ced7c202fdcc61da73e52d11aadc92bfea597f83ef5a`。
+審核日期：2026-12-04；資料 SHA-256：`2d5d8b3d00e72b3209ae3415faef6fb94c355726f3eeb4182bb2084bcf4a4ff1`。
 
-162 款產品、11 類、247 份 PDF；逐項檢查 3498 個保障／citation 引用。
+162 款產品、11 類、248 份 PDF；逐項檢查 3499 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
 | external-only | 1449 |
-| literal-match | 1127 |
-| missing-source | 698 |
+| literal-match | 1146 |
+| missing-source | 678 |
 | no-quote | 9 |
 | no-text | 49 |
-| not-found | 166 |
+| not-found | 168 |
 
 同一 quote 被不同保障重用的引用：258。每一項仍需人工核對。
 
@@ -75,7 +75,7 @@
 | high-end-bupa-elite | high-end-medical | 17 | 0 | 0 | 未核實 |
 | high-end-cigna-global | high-end-medical | 4 | 19 | 0 | 未核實 |
 | high-end-fwd-premier | high-end-medical | 11 | 20 | 0 | 未核實 |
-| high-end-manulife-supreme | high-end-medical | 0 | 20 | 0 | 未核實 |
+| high-end-manulife-supreme | high-end-medical | 19 | 0 | 0 | 未核實 |
 | high-end-prudential-apex | high-end-medical | 18 | 0 | 0 | 未核實 |
 | topup-aia-extra-medic | top-up-medical | 15 | 0 | 0 | 未核實 |
 | topup-axa-smart-excess | top-up-medical | 15 | 0 | 0 | 未核實 |
@@ -338,6 +338,7 @@
 | `life-hsbc-life-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.hsbc.com.hk/insurance/products/life/) |
 | `life-za-insure-published-en-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.za.group/v2/en/product-detail/223035) |
 | `life-za-insure-published-tc-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.za.group/v2/hk/product-detail/223035) |
+| `manulife-hk-dbs-manumaster-tc-202601.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.dbs.com.hk/personal-zh/insurance/health-and-medical/manumaster-healthcare-series) |
 | `manulife-hk-manuterm-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html) |
 | `manulife-hk-thankful-care-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html) |
 | `manulife-manumaster-smm.pdf` | 未核實 | — | — |

@@ -154,7 +154,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
           scanRegions?.length && scanRegions.every(isScanRegion)) {
         setPaint({
           key: paintKey,
-          status: "已定位人手核對嘅掃描原文。請按保單條文核對適用範圍。",
+          status: "已定位人手核對嘅原文位置。請按保單條文核對適用範圍。",
           rects: scanRegions.map(region => ({
             x: region.x * viewport.width,
             y: region.y * viewport.height,

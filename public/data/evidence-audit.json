@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "b6edc4c0822d4a8416d741694c41587e3ef1e70b75dfedeb4d4a2f99a0580c2a",
+  "source_dataset_sha256": "371357bdee5fe463df76127c498dfb53ea9521a37e00025dbc2656aac6ca11cb",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
     "pdfs": 232,
-    "coverage_rows": 2080,
+    "coverage_rows": 2081,
     "entry_statuses": {
       "literal-match": 926,
-      "not-found": 165,
+      "not-found": 166,
       "external-only": 1440,
-      "missing-source": 765,
-      "no-text": 36,
+      "missing-source": 764,
+      "no-text": 49,
       "no-quote": 9
     },
     "reused_quote_claims": 259
@@ -16943,13 +16943,16 @@
         "https://www.hk.cntaiping.com/product/110849.html",
         "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
         "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
-        "https://insudoc.com/dl/3312.pdf"
+        "https://insudoc.com/dl/3312.pdf",
+        "https://www.kaifung.hk/insurance/home/",
+        "https://www.kaifung.hk/wp-content/download/brochure/home/taiping.pdf"
       ],
       "counts": {
-        "external-only": 14,
+        "no-text": 15,
+        "external-only": 2,
         "missing-source": 1,
-        "no-text": 2,
-        "literal-match": 3
+        "literal-match": 3,
+        "not-found": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -16958,117 +16961,117 @@
           "kind": "coverage",
           "index": 0,
           "item": "家居財物全險",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "家居第三者責任",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "全球個人責任（免費附加）",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "寵物（貓狗）第三者責任",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "車位第三者責任",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "盜竊後果：金錢損失",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "新屋搬遷",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "室內裝修保障",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 8,
           "item": "臨時住宿",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "清理碎礫",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 10,
           "item": "冷凍食品",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 11,
           "item": "銀行/櫃員機提款被劫",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 12,
           "item": "高爾夫球保障（計劃一）",
-          "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         },
         {
@@ -17132,6 +17135,24 @@
           "source": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=1",
           "page": 1,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "工銀2021年冊子嘅審閱期起算文字有差異：中文列保單起期日後30日內，英文列收到保單後30日內；兩者都列明須書面交回及未索償。適用起算日要向承保人確認。",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=2",
+          "page": 2,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "啟豐代理所連冊子列出同名「居安心」，其第1頁家居財物水損及其他意外墊底費跟2021年工銀冊子有別。保單適用嘅渠道同墊底費須以實際承保表為準。",
+          "source": "https://www.kaifung.hk/wp-content/download/brochure/home/taiping.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -19991,8 +20012,8 @@
         "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf"
       ],
       "counts": {
-        "external-only": 11,
-        "missing-source": 12
+        "external-only": 14,
+        "missing-source": 11
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -20046,9 +20067,9 @@
           "kind": "coverage",
           "index": 5,
           "item": "意外身故雙倍賠償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
           "flags": []
         },
         {
@@ -20201,6 +20222,24 @@
           "item": "TL3 260519 第3.1條：由簽發或復效（以較遲者為準）起計36個月內自殺身故，不付身故賠償；只退回自保單生效或復效（以較遲者為準）起所繳的總保費，扣除任何欠款。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf",
           "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "第5.2條：除首期保費外，保費到期日起有30個曆日寬限期；寬限期內索償可扣除逾期保費。寬限期後仍未付，保單可由首個欠繳到期日起終止。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "第7.2條：因欠繳終止後24個月內可申請復效，須按要求提交可保證明及清繳保費連利息，由 Blue 批核；終止至復效之間無保障。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=4",
+          "page": 4,
           "status": "external-only",
           "flags": []
         }
@@ -23449,7 +23488,7 @@
         "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf"
       ],
       "counts": {
-        "external-only": 10,
+        "external-only": 14,
         "missing-source": 9
       },
       "reused_quote_claims": 0,
@@ -23623,6 +23662,42 @@
           "item": "WeCare 109%：危疾／特別疾病等候期為60個曆日，按保單所列起算日及病徵條款處理。",
           "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
           "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "第2.5條：簽發或復效（以較遲者為準）滿一年後，繳費期內被裁員或遣散且符合條件，可申請延長寬限期至下期保費到期日起最多一年。同一保單只可行使一次。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "第2.5條：須喺工作終止後30個曆日內提交有效證明，之前須連續受僱最少6個月；延長寬限期內嘅索償可扣除逾期保費。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "第2.5條：失業延繳保費安排不適用於自僱、自願離職式裁減或因紀律處分而終止受僱。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "第3節：如喺中國內地醫院確診危疾或特別疾病，須為按條款指定嘅三級甲等醫院。其他地區要求按保單。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "page": 5,
           "status": "external-only",
           "flags": []
         }
@@ -34628,7 +34703,7 @@
         "https://www.generali.com.hk/file-library/667e6bc8-4970-4144-a777-6eacdbd835cc/2026Q4Customerpromotionoffer_ENTC.pdf"
       ],
       "counts": {
-        "external-only": 6
+        "external-only": 9
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -34647,6 +34722,15 @@
           "index": 1,
           "item": "主要器官功能損害",
           "source": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 2,
+          "item": "早期或非嚴重疾病保障",
+          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
           "page": null,
           "status": "external-only",
           "flags": []
@@ -34682,6 +34766,24 @@
           "kind": "citation",
           "index": 3,
           "item": "產品冊子另列故意自傷、藥物或酒精濫用及若干刑事行為等主要不保。身故保障如涉及自殺，須另按冊子及所持保單之指定條款處理。",
+          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "再次中風或心臟病發作索償，冊子要求新一次病況與先前相關索償無關，並相隔最少一年；保單定義及索償條件另計。",
+          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "轉換權益須過首個保單週年日、受保人在世及未滿70歲，新保額不可高於現有保額。已支付或應支付索償嘅保單不適用；轉換後舊保單終止。",
           "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
           "page": null,
           "status": "external-only",
@@ -34812,7 +34914,7 @@
         "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf"
       ],
       "counts": {
-        "external-only": 13
+        "external-only": 15
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -34857,8 +34959,8 @@
           "kind": "coverage",
           "index": 4,
           "item": "指定意外身故雙倍保障",
-          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=2",
-          "page": 2,
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=3",
+          "page": 3,
           "status": "external-only",
           "flags": []
         },
@@ -34866,8 +34968,8 @@
           "kind": "coverage",
           "index": 5,
           "item": "指定傳染病",
-          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=2",
-          "page": 2,
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=3",
+          "page": 3,
           "status": "external-only",
           "flags": []
         },
@@ -34931,6 +35033,24 @@
           "item": "TA3.PP.01 第8.6條：永久遷離香港或在港外連續逗留180日或以上，如無通知 Blue，保險公司按條款可拒絕索償同終止保單。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=9",
           "page": 9,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "第2.7條：加保生效後30日內確診指定傳染病，該項利益受上一保障期保額2%上限限制。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "第8.5條：更改職務、工作狀況、職業或兼職須在變更後30個工作日內通知 Blue。按新職業能否承保，保費、條款或保單效力可受影響。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
+          "page": 8,
           "status": "external-only",
           "flags": []
         }

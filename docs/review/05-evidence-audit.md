@@ -2,9 +2,9 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`b6edc4c0822d4a8416d741694c41587e3ef1e70b75dfedeb4d4a2f99a0580c2a`。
+審核日期：2026-12-04；資料 SHA-256：`371357bdee5fe463df76127c498dfb53ea9521a37e00025dbc2656aac6ca11cb`。
 
-162 款產品、11 類、232 份 PDF；逐項檢查 3341 個保障／citation 引用。
+162 款產品、11 類、232 份 PDF；逐項檢查 3354 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
@@ -12,10 +12,10 @@
 |---|---:|
 | external-only | 1440 |
 | literal-match | 926 |
-| missing-source | 765 |
+| missing-source | 764 |
 | no-quote | 9 |
-| no-text | 36 |
-| not-found | 165 |
+| no-text | 49 |
+| not-found | 166 |
 
 同一 quote 被不同保障重用的引用：259。每一項仍需人工核對。
 
@@ -99,7 +99,7 @@
 | life-aia | life | 7 | 11 | 0 | 未核實 |
 | life-axa | life | 19 | 11 | 3 | 未核實 |
 | life-boc-life | life | 2 | 11 | 2 | 未核實 |
-| life-blue | life | 0 | 12 | 0 | 未核實 |
+| life-blue | life | 0 | 11 | 0 | 未核實 |
 | life-bowtie | life | 3 | 12 | 3 | 未核實 |
 | life-china-life-overseas | life | 18 | 12 | 0 | 未核實 |
 | life-fwd | life | 2 | 8 | 6 | 未核實 |

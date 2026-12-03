@@ -10873,24 +10873,96 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "安盛香港索償中心分別列出寰宇特選、寰宇特選 II 同臻尚環球。已找到寰宇特選 II 冊子；此記錄指寰宇特選，須核對所持保單版本。"
+        "安盛香港索償中心分別列出寰宇特選、寰宇特選 II 同臻尚環球。已找到寰宇特選 II 冊子；此記錄指寰宇特選，須核對所持保單版本。",
+        "安盛 MAR26 預先授權表：申請應於入院或治療前至少5個工作日提交。收妥文件後，安盛會於2個工作日內或入院／治療前（以較早者為準）告知進度。",
+        "安盛 MAR26 表格：指定網絡醫療機構可獲安盛直接支付預先授權上限內合資格費用；評估後如有差額，會另行通知。",
+        "安盛 MAR26 住院索償表嘅文件清單列明出院報告副本。",
+        "安盛 MAR26 住院索償表：提交嘅證明正本及收據不獲退回，可按表格選項索取核實副本。",
+        "安盛 MAR26 門診索償表嘅文件清單列明分項費用明細正本或核證副本。",
+        "安盛 MAR26 門診索償表：物理治療、脊醫或整骨醫生嗰一欄列明需要轉介信，承保資格以原版合約為準。",
+        "安盛 MAR26 牙科索償表嘅文件清單列明分項費用明細正本或核證副本。填表前先查自己保單嘅牙科承保資格。"
       ],
       "exclusions": [],
       "source_urls": [
         "https://www.axa.com.hk/zh/downloads/medical",
-        "https://axahk.cdn.axa-contento-118412.eu/axahk%2F9ffcf93b-0db0-4215-abdf-2efbb399a63e_acr-ge-medical-claim-form-out-patient.pdf"
+        "https://www.axa.com.hk/zh/pre-authorisation",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEVqYofJOwHRWi_AXAGEGRIP-MAR26_MedicalClaimForm-InPatient--V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEWaYofJOwHRWj_AXAGEGROP-MAR26_MedicalClaimForm-OutPatient--V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEPaYofJOwHRWg_AXAGEGRDE-MAR26_MedicalClaimForm-Dental--V1.pdf"
       ],
       "documents_found": [
-        "安盛香港官方門診索償表格（列明適用於寰宇特選原版等計劃）"
+        "安盛香港預先授權申請表 GEGR/PA-MAR26（適用於寰宇特選原版等計劃）",
+        "安盛香港住院索償申請表 GEGR/IP-MAR26（適用於寰宇特選原版等計劃）",
+        "安盛香港門診索償申請表 GEGR/OP-MAR26（適用於寰宇特選原版等計劃）",
+        "安盛香港牙科索償申請表 GEGR/DE-MAR26（適用於寰宇特選原版等計劃）"
       ],
-      "note": "安盛香港索償中心列有「寰宇特選」原版。適用地區、指定醫院直付資格及不保事項須按原版保單。",
-      "citations": [],
+      "note": "安盛香港仍提供適用於「寰宇特選」原版嘅預先授權、住院、門診及牙科索償表。原版保障上限、不保事項、保費及新單狀態待核。",
+      "citations": [
+        {
+          "claim_summary": "安盛 MAR26 預先授權表：申請應於入院或治療前至少5個工作日提交。收妥文件後，安盛會於2個工作日內或入院／治療前（以較早者為準）告知進度。",
+          "claim_field": "key_terms[1]",
+          "document": "安盛香港預先授權申請表 GEGR/PA-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "page": 1,
+          "quote": "Please complete and send this form to us at least 5 working days prior to admission / treatment by email or fax. Once we receive all necessary documents, we will update you on the progress within 2 working days or prior to the admission / treatment (whichever is earlier)."
+        },
+        {
+          "claim_summary": "安盛 MAR26 表格：指定網絡醫療機構可獲安盛直接支付預先授權上限內合資格費用；評估後如有差額，會另行通知。",
+          "claim_field": "key_terms[2]",
+          "document": "安盛香港預先授權申請表 GEGR/PA-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "page": 1,
+          "quote": "Upon discharge/after treatment, we will settle the bill directly with the designated network hospital/healthcare facility for eligible medical expenses within your pre-authorised limit. Once we completed the claims assessment, if there is any shortfall, a shortfall advice with details will be sent to you."
+        },
+        {
+          "claim_summary": "安盛 MAR26 住院索償表嘅文件清單列明出院報告副本。",
+          "claim_field": "key_terms[3]",
+          "document": "安盛香港住院索償申請表 GEGR/IP-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf#page=3",
+          "page": 3,
+          "quote": "Hospital Discharge Summary (copy)"
+        },
+        {
+          "claim_summary": "安盛 MAR26 住院索償表：提交嘅證明正本及收據不獲退回，可按表格選項索取核實副本。",
+          "claim_field": "key_terms[4]",
+          "document": "安盛香港住院索償申請表 GEGR/IP-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf#page=3",
+          "page": 3,
+          "quote": "The original supporting document(s) including receipt(s) will not be returned."
+        },
+        {
+          "claim_summary": "安盛 MAR26 門診索償表嘅文件清單列明分項費用明細正本或核證副本。",
+          "claim_field": "key_terms[5]",
+          "document": "安盛香港門診索償申請表 GEGR/OP-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf#page=2",
+          "page": 2,
+          "quote": "Itemized Detailed Bill with Cost Breakdown (original/certified copy)"
+        },
+        {
+          "claim_summary": "安盛 MAR26 門診索償表：物理治療、脊醫或整骨醫生嗰一欄列明需要轉介信，承保資格以原版合約為準。",
+          "claim_field": "key_terms[6]",
+          "document": "安盛香港門診索償申請表 GEGR/OP-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf#page=2",
+          "page": 2,
+          "quote": "Chiropractor / Osteopath *Referral Letter is Required"
+        },
+        {
+          "claim_summary": "安盛 MAR26 牙科索償表嘅文件清單列明分項費用明細正本或核證副本。填表前先查自己保單嘅牙科承保資格。",
+          "claim_field": "key_terms[7]",
+          "document": "安盛香港牙科索償申請表 GEGR/DE-MAR26",
+          "url": "/docs/brochures/axa-hk-global-elite-dental-claim-mar26.pdf#page=2",
+          "page": 2,
+          "quote": "Itemized Detailed Bill with Cost Breakdown (original/certified copy)"
+        }
+      ],
       "official_buy_url": "",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-04：官方索償文件列寰宇特選（Global Elite Health Plan）原名。原版承保條件、保費、完整不保事項仍待查；原有大灣區及亞太直付描述未有同版依據，已撤下。",
-        "2026-12-04：官方索償中心確認此原版產品名；網站只列已確認索償表，原版適用不保事項及費率仍待核。"
+        "2026-12-04：官方索償中心確認此原版產品名；網站只列已確認索償表，原版適用不保事項及費率仍待核。",
+        "2026-12-04：官方下載中心直接連出 MAR26 四份表格，逐份確認原版產品名及流程。仍欠原版正式保單、保障表及保費。"
       ],
       "record_status": "unverified"
     },
@@ -11241,18 +11313,23 @@
         "HKX 香港個人投保表列合資格每名付費家長最多兩名未滿10歲子女可免基本保費，須同住並由該家長合法管養；核保附加費另計。",
         "2025年香港會員指南：產科屬自選。須查承保證書是否已加選，以及列明適用於產科項目的自付額。",
         "2026年7月香港冊子：Elite 日常門診部分嘅專科診症及醫生收費每保單年度最多60次，並受相應門診上限。",
-        "2026年7月香港冊子：住院同日間治療需要預先批核。選用標準醫療網絡後到網絡外醫院，或者只選半私家房但入住私家房，冊子列適用50%共同保險；以指南及承保證書為準。"
+        "2026年7月香港冊子：住院同日間治療需要預先批核。選用標準醫療網絡後到網絡外醫院，或者只選半私家房但入住私家房，冊子列適用50%共同保險；以指南及承保證書為準。",
+        "Elite 指定續保通知：牙科同助聽器／視光共用同一分項上限，承保範圍按適用指南。",
+        "Elite 指定續保通知：自選產科保障下嘅輔助生育治療上限 US$10,200 或 HK$79,550；是否已選及適用等候期須查承保證書同當期指南。",
+        "Elite 指定續保通知：只跟標準香港網絡而喺網絡外使用醫療服務，適用50%網絡共同保險；日期及網絡須按適用指南核對。"
       ],
       "exclusions": [
         "2025年香港會員指南：保柏可承保已披露的既有病症（或加費），也可排除指定既有病症或加限制。個別限制列於承保證書。",
         "2025年香港會員指南：非醫療必需、旨在改變外觀的指定手術及治療不保。",
-        "2026年7月香港冊子列明 Elite 另有不保事項，包括指定類別中藥、矯正視力嘅治療／設備／手術，以及承保地域以外嘅治療。"
+        "2026年7月香港冊子列明 Elite 另有不保事項，包括指定類別中藥、矯正視力嘅治療／設備／手術，以及承保地域以外嘅治療。",
+        "Elite 指定續保通知：因蓄意或罔顧後果參與或企圖參與違法行為直接或間接引致嘅治療不保，包括道路交通違法行為；按通知所列生效安排。"
       ],
       "source_urls": [
         "https://www.bupaglobal.com/en/private-health-insurance/hk",
         "https://www.bupaglobal.com/en/global-intermediary-newsroom/download-centre",
         "https://docs.navigator-insurance.com/dl/7131.pdf",
-        "https://docs.navigator-insurance.com/dl/7606.pdf"
+        "https://docs.navigator-insurance.com/dl/7606.pdf",
+        "https://www.insudoc.com/dl/7144.pdf"
       ],
       "documents_found": [
         "Bupa Global Health Plans 香港產品頁（Elite）"
@@ -11314,13 +11391,46 @@
           "page": 12,
           "url": "https://docs.navigator-insurance.com/dl/7606.pdf#page=12",
           "quote": ""
+        },
+        {
+          "claim_summary": "Elite 指定續保通知：牙科同助聽器／視光共用同一分項上限，承保範圍按適用指南。",
+          "claim_field": "key_terms[5]",
+          "document": "保柏環球香港 Elite 續保變更通知 HKX-ELIT-CHGS-EN-XXXX-2505-0057720",
+          "url": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=1",
+          "page": 1,
+          "quote": "dental treatment and hearing aids/optical treatment share a benefit limit and do not have separate limits."
+        },
+        {
+          "claim_summary": "Elite 指定續保通知：自選產科保障下嘅輔助生育治療上限 US$10,200 或 HK$79,550；是否已選及適用等候期須查承保證書同當期指南。",
+          "claim_field": "key_terms[6]",
+          "document": "保柏環球香港 Elite 續保變更通知 HKX-ELIT-CHGS-EN-XXXX-2505-0057720",
+          "url": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=2",
+          "page": 2,
+          "quote": "We now pay for assisted fertility treatment up to USD 10,200 or HKD 79,550 as part of the optional maternity and childbirth cover."
+        },
+        {
+          "claim_summary": "Elite 指定續保通知：只跟標準香港網絡而喺網絡外使用醫療服務，適用50%網絡共同保險；日期及網絡須按適用指南核對。",
+          "claim_field": "key_terms[7]",
+          "document": "保柏環球香港 Elite 續保變更通知 HKX-ELIT-CHGS-EN-XXXX-2505-0057720",
+          "url": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=2",
+          "page": 2,
+          "quote": "a network co-insurance of 50% will apply if you choose a provider outside the Standard network."
+        },
+        {
+          "claim_summary": "Elite 指定續保通知：因蓄意或罔顧後果參與或企圖參與違法行為直接或間接引致嘅治療不保，包括道路交通違法行為；按通知所列生效安排。",
+          "claim_field": "exclusions[3]",
+          "document": "保柏環球香港 Elite 續保變更通知 HKX-ELIT-CHGS-EN-XXXX-2505-0057720",
+          "url": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=2",
+          "page": 2,
+          "quote": "We will not pay for treatment which arises, directly or indirectly, as result of your deliberate or reckless participation (whether actual or attempted) in any illegal act, including road traffic offenses."
         }
       ],
       "review_notes": [
         "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-02：原紀錄混合 Elite／Ultimate 並以另一項 Bupa VHIS 文件充當來源；現只列香港產品頁可核實的 Elite 摘要。保單手冊、不保事項及個人保費尚待逐項確認。",
         "2026-12-04：已核保柏香港 2025-06-16 會員指南及 2026 年投保表的文件身份；指南逐條區分適用版本，未能確認更近期指南或每份承保證書。",
-        "2026-12-04：增補2026年7月香港產品冊子。基本保費仍以個人報價，選購項目及限制須查當期會員指南和承保證書。"
+        "2026-12-04：增補2026年7月香港產品冊子。基本保費仍以個人報價，選購項目及限制須查當期會員指南和承保證書。",
+        "2026-12-04：另核 HKX-ELIT-CHGS-EN-XXXX-2505-0057720 續保通知，批次變更與2026年新單冊子分開。當期完整個人會員指南仍待查。"
       ],
       "record_status": "unverified",
       "official_buy_url": "https://www.bupaglobal.com/en/private-health-insurance/hk"
@@ -14220,13 +14330,16 @@
           "quote": ""
         }
       ],
-      "premium_range": "未核實現行保費；請向中國太平香港查詢",
+      "premium_range": "現行保費待核，請向中國太平香港報價",
       "premium_available": false,
-      "premium_notes": "官方投保書保費表（按實用面積）：800呎或以下 一年期 計劃一 HK$1,200／計劃二 HK$800／計劃三 HK$400（兩年期 HK$2,280／1,520／760）；801–1,200呎 一年期 HK$1,600／1,000／500（兩年期 HK$3,040／1,900／950）；超過1,200呎另議。樓齡超過40年、獨立屋、半獨立屋、村屋承保條件另議。",
+      "premium_notes": "已定位舊版家居投保書。現行基本保費、自選項目加費、實用面積分級及適用繳費期，以中國太平香港當期書面報價為準。",
       "key_terms": [
         "已找到工銀亞洲舊分銷冊子。審閱期、申報限制、承保前提同墊底費須按所持版本核對；現行保障及保費待核。",
         "2021年工銀亞洲冊子：起保後30日內書面通知並交回保單，且無索償記錄，方可按冊子所列安排取消及退回保費。",
-        "2021年工銀亞洲冊子：樓齡超過40年、獨立屋、半獨立屋或村屋，承保條件另議。"
+        "2021年工銀亞洲冊子：樓齡超過40年、獨立屋、半獨立屋或村屋，承保條件另議。",
+        "舊投保書申報：處所純作投保人自住、按表格所列建築結構，連續空置不可多於14日。現行條件須另查。",
+        "舊投保書：填表唔表示保單已生效，仍須由中國太平香港審批同意。",
+        "舊投保書列樓齡超過40年須另議承保條件；現行核保安排待查。"
       ],
       "exclusions": [
         "尚未取得相符現行保單。舊冊子或投保書無法確認現行不保事項。"
@@ -14234,84 +14347,14 @@
       "source_urls": [
         "https://www.hk.cntaiping.com/product/110849.html",
         "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf"
+        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
+        "https://insudoc.com/dl/3312.pdf"
       ],
       "documents_found": [
-        "中國太平「居安心保險計劃」官方產品規格及現行投保條款（hk.cntaiping.com 2025-2026 現行版）"
+        "工銀亞洲「居安心」歷史分銷冊子",
+        "中國太平香港「居安心」歷史投保書 DCIS/PF-072013"
       ],
       "citations": [
-        {
-          "claim_field": "premium_range",
-          "claim_summary": "保費 HK$400–3,040（1–2年期，按實用面積）",
-          "document": "中國太平保險（香港）「居安心保險計劃」官方最新產品規格頁",
-          "page": 1,
-          "quote": "實用面積(平方英尺) 一年期 二年期 … 800呎或以下 $1,200 $2,280 $800 $1,520 $400 $760；801 - 1,200呎 $1,600 $3,040 $1,000 $1,900 $500 $950；超過1,200呎 另議",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "coverage",
-          "claim_summary": "家居財物全險：計劃一 HK$1,200,000／計劃二 HK$800,000／計劃三 HK$300,000（貴重物品每件限額及總值另列）",
-          "document": "中國太平「居安心保險計劃」產品頁",
-          "page": null,
-          "quote": "1.家居財物全險 全面保障家具財物，因意外導致之損毀或減失 • 貴重物品* 每件限額 • 貴重物品* 總值 $1,200,000 $20,000 $300,000 ｜ $800,000 $10,000 $200,000 ｜ $300,000 $3,000 $100,000 水損: $500 其他意外: $300",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "coverage",
-          "claim_summary": "家居第三者責任：HK$10,000,000／5,000,000／2,000,000",
-          "document": "中國太平「居安心保險計劃」產品頁",
-          "page": null,
-          "quote": "2. 家居第三者責任 保障投保人在承保單位引致第三者財產損失，或身體傷亡而需負責之法律責任 $10,000,000 $5,000,000 $2,000,000",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "coverage",
-          "claim_summary": "全球個人責任（免費附加，短期外遊不超過30日）：HK$1,000,000／500,000／100,000",
-          "document": "中國太平「居安心保險計劃」產品頁",
-          "page": null,
-          "quote": "a. 全球個人責任 保障投保人離開香港，往海外短暫旅遊時，(不超過連續30日)因意外引致第三者財產損失或身體傷亡而需負責之個人法律責任。1,000,000 500,000 100,000",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "coverage",
-          "claim_summary": "臨時居所：HK$60,000／30,000／20,000（每日上限 2,000／1,500／1,000）",
-          "document": "中國太平「居安心保險計劃」產品頁",
-          "page": null,
-          "quote": "5. 臨時居所 保障家居因承保意外導致不能居住。a. 另覓臨時居所之合理費用 60,000（最多30日，每日最多2,000）30,000（最多20日，每日最多1,500）20,000（最多20日，每日最多1,000）",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "key_terms",
-          "claim_summary": "30天免費保單審閱期（無索償可取消並全數退保費）",
-          "document": "中國太平「居安心保險計劃」產品頁",
-          "page": null,
-          "quote": "30天免費保單審閱期 接獲保單後，您仍可享有充裕時間審閱保單細節。若有任何不滿，您只需於保單起期日後30天內以書面通知並將保單退回「中國太平保險(香港)有限公司」，如保單仍未有索償記錄，即會根據指示取消，已繳保費，亦可獲全數退回。",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "key_terms",
-          "claim_summary": "投保處所須純作自住用途、鋼筋三合土結構、不得連續空置超過14天",
-          "document": "中國太平保險（香港）「居安心保險計劃」官方最新產品規格頁",
-          "page": 4,
-          "quote": "投保人聲明 1. 本投保處所是由投保人純粹用作住宅並作為自住用途。2. 本投保處所全部為鋼筋三合土建築結構。3. 本投保處所除偶然全家外出外，經常保持有人居住，並無空置14天以上無人居住的情況。",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "key_terms",
-          "claim_summary": "室內裝修保障：工程金額 HK$500,000／施工60日內自動提供，超過須申報並可能收附加保費",
-          "document": "中國太平「居安心保險計劃」產品頁",
-          "page": null,
-          "quote": "4. 室內裝修保障 室內裝修工程若不超過下列之工程金額及施工日期，本保單可以自動提供下列保障，無須逐一申報。… 超過右列工程金額或施工日期，必須逐次向保險公司申報，保險公司可能收取附加保費。500,000 60日",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
-        {
-          "claim_field": "exclusions",
-          "claim_summary": "樓齡超過40年須另行核保（承保條件另議）",
-          "document": "中國太平保險（香港）「居安心保險計劃」官方最新產品規格頁",
-          "page": 1,
-          "quote": "保險處所所在大廈建築年份：(樓齡超過40年，承保條件另議) (Building years over 40 to be considered separately)",
-          "url": "https://www.hk.cntaiping.com/product/110849.html"
-        },
         {
           "claim_summary": "2021年工銀亞洲冊子：起保後30日內書面通知並交回保單，且無索償記錄，方可按冊子所列安排取消及退回保費。",
           "claim_field": "key_terms[1]",
@@ -14327,13 +14370,38 @@
           "url": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
           "page": 1,
           "quote": "如投保地址樓齡超過40年、獨立屋、半獨立屋、村屋承保條件另議。"
+        },
+        {
+          "claim_summary": "舊投保書申報：處所純作投保人自住、按表格所列建築結構，連續空置不可多於14日。現行條件須另查。",
+          "claim_field": "key_terms[3]",
+          "document": "中國太平香港「居安心」舊投保書 DCIS/PF-072013",
+          "url": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=4",
+          "page": 4,
+          "quote": "The Premises have been occupied by the Proposer solely for the dwelling purpose. 2.   本投保處所全部為鋼筋三合土建築結構。  The Premises is built of brick or concrete and roofed with concrete. 3.   本投保處所除偶然全家外出外，經常保持有人居住，並無空置   14   天以上無人居住的情況。  The Premises will not be unoccupied for more than fourteen consecutive days."
+        },
+        {
+          "claim_summary": "舊投保書：填表唔表示保單已生效，仍須由中國太平香港審批同意。",
+          "claim_field": "key_terms[4]",
+          "document": "中國太平香港「居安心」舊投保書 DCIS/PF-072013",
+          "url": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=4",
+          "page": 4,
+          "quote": "I understand that the Policy does not become effective until this proposal had been examined and agreed by China Taiping Insurance (HK) Co. Ltd."
+        },
+        {
+          "claim_summary": "舊投保書列樓齡超過40年須另議承保條件；現行核保安排待查。",
+          "claim_field": "key_terms[5]",
+          "document": "中國太平香港「居安心」舊投保書 DCIS/PF-072013",
+          "url": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=1",
+          "page": 1,
+          "quote": "Building years over 40 to be considered separately"
         }
       ],
       "official_buy_url": "https://www.hk.cntaiping.com/product/110849.html",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 1 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
-        "2026-12-04：取得工銀官方媒體庫的2021年香港分銷冊子，已對到相符產品及附帶條件；直銷主約及當期保費、保障額待核。"
+        "2026-12-04：取得工銀官方媒體庫的2021年香港分銷冊子，已對到相符產品及附帶條件；直銷主約及當期保費、保障額待核。",
+        "2026-12-04：舊引用嘅費率表與 DCIS/PF-072013 歷史投保書相符。撤下被標作現行嘅報價數字及未有相符版面支持嘅舊引文，保留兩條已核實工銀舊冊子引文。"
       ],
       "record_status": "unverified"
     },
@@ -23811,11 +23879,11 @@
         },
         {
           "item": "衣物和個人財物損壞（每宗意外）",
-          "limit": "HK$2,000",
-          "source_url": "/docs/brochures/dahsinginsurance-proposal_form.pdf#page=2",
-          "document_name": "大新保險「心意保」個人意外保障計劃投保申請書（proposal_form.pdf）",
-          "page": 2,
-          "quote": "Types of Plan 計劃類別 A B DIY自訂 Total Annual Premium (per Person) 每年保費(每人) ☐ 900 ☐ 1,700 ☐ ______"
+          "limit": "大新銀行冊子：計劃A 同 B 每宗意外上限 HK$2,000；自訂計劃須有醫療費用保障先適用，每宗意外上限 HK$2,000。",
+          "source_url": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "document_name": "大新銀行分銷「心意保」香港產品冊子（2024）",
+          "page": 3,
+          "quote": "2,000 醫療費用有被承保時"
         },
         {
           "item": "跌打/物理治療/脊醫費用（每次 HK$150，每日1次）",
@@ -23926,7 +23994,8 @@
         "失蹤推定及自動續保細節，須查閱同渠道簽發保單。",
         "由大新銀行作持牌保險代理分銷（FA3022）",
         "大新銀行2024年冊子的參考年保費為 A 計劃 HK$900、B 計劃 HK$1,700，自訂個別計算。71歲或以上只限續保；現行保費按報價。",
-        "PAP032024 第8條：如意外可能引致索償，應於事故後30日內向大新提交意外及受傷詳情，並盡快取得和遵從適當醫療意見。"
+        "PAP032024 第8條：如意外可能引致索償，應於事故後30日內向大新提交意外及受傷詳情，並盡快取得和遵從適當醫療意見。",
+        "大新銀行冊子：計劃A／B 無索償額外保障按生效時18至70歲同適用承保表。未滿18歲嘅保單年度唔計入增額。"
       ],
       "exclusions": [
         "投保書聲明不得從事：競速（徒步或游泳除外）、離地30呎或以上高空工作、機組/船員、水底或地底工作、商業潛水、職業體育或藉運動賺取收入、進入/工作於建築工地、武裝部隊或紀律部隊、維修或操作機械（診所/美容/髮型屋/辦公室日常除外）、金屬加工或焊接、爆炸品處理、電單車或商業駕駛、演員/專業體育教練/戰地記者/娛樂場所（酒吧、夜總會、卡拉OK、麻雀館）",
@@ -24117,6 +24186,14 @@
           "page": 7,
           "url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf#page=7",
           "quote": ""
+        },
+        {
+          "claim_summary": "大新銀行冊子：計劃A／B 無索償額外保障按生效時18至70歲同適用承保表。未滿18歲嘅保單年度唔計入增額。",
+          "claim_field": "key_terms[9]",
+          "document": "大新銀行分銷「心意保」香港產品冊子（2024）",
+          "url": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "quote": "「無索償額外保障」只適用於在保單生效日時已屆滿18歲至70歲的受保人。 b. 「無索償額外保障」不會將受保人的已屆年齡為18歲以下的保單年度納入考慮。因此，「無索償額外保障」將在他／她屆滿18歲時開始，並且不會 將以前年度的索賠記錄計算在內。"
         }
       ],
       "official_buy_url": "https://www.dahsing.com/html/tc/insurance/general_insurance/personal_protector_insurance_plan.html",
@@ -24125,7 +24202,8 @@
         "2026-10-02：隔離 3 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-02：部分舊主張欠缺此計劃專屬證據而隔離；具體活動及保障須依保單核實。",
         "2026-12-04：銀行冊子資料按渠道獨立標示；直銷 042024 及銀行冊子不作即時報價。銀行正式保單的原有及標題網址均未能下載。",
-        "2026-12-04：以大新銀行所連 PAP032024 官方索引核對意外通知及全球緊急援助限制。此連結原檔仍回覆403，新增為外部原文連結。"
+        "2026-12-04：以大新銀行所連 PAP032024 官方索引核對意外通知及全球緊急援助限制。此連結原檔仍回覆403，新增為外部原文連結。",
+        "2026-12-04：核對銀行冊子第3頁，補回自訂計劃衣物財物損失嘅前提及無索償增額計齡條件；銀行主約仍待原檔。"
       ],
       "record_status": "unverified"
     },

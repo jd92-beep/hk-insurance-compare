@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "37c48cd6e39e90c03756f75b4004b34bd70326a4cdab1dbe02192e6b62fac50e",
+  "source_dataset_sha256": "b6edc4c0822d4a8416d741694c41587e3ef1e70b75dfedeb4d4a2f99a0580c2a",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 226,
+    "pdfs": 232,
     "coverage_rows": 2080,
     "entry_statuses": {
-      "literal-match": 910,
-      "not-found": 166,
-      "external-only": 1449,
+      "literal-match": 926,
+      "not-found": 165,
+      "external-only": 1440,
       "missing-source": 765,
       "no-text": 36,
       "no-quote": 9
     },
-    "reused_quote_claims": 260
+    "reused_quote_claims": 259
   },
   "category_counts": {
     "travel": 20,
@@ -374,6 +374,66 @@
       "pages": 16,
       "pdf_metadata_date": "D:20170912150716+08'00'",
       "text_pages": 16
+    },
+    {
+      "path": "/docs/brochures/axa-hk-global-elite-dental-claim-mar26.pdf",
+      "sha256": "4c859575b59873dcc57aa6d195e330154763d88fc1987b60c318a8082671116d",
+      "bytes": 345061,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 7,
+      "pdf_metadata_date": "D:20260310122156+08'00'",
+      "text_pages": 7,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEPaYofJOwHRWg_AXAGEGRDE-MAR26_MedicalClaimForm-Dental--V1.pdf",
+        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf",
+      "sha256": "b62c491ed0079df0fee0bbfada6326a22e8dc39d563305e52002d5516d536306",
+      "bytes": 308015,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 10,
+      "pdf_metadata_date": "D:20260310122258+08'00'",
+      "text_pages": 10,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEVqYofJOwHRWi_AXAGEGRIP-MAR26_MedicalClaimForm-InPatient--V1.pdf",
+        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf",
+      "sha256": "fa0f011a67e8d8af908230291797b6a72309c31d7fb3d81e64ce6b6867059be9",
+      "bytes": 267988,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 5,
+      "pdf_metadata_date": "D:20260310122241+08'00'",
+      "text_pages": 5,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEWaYofJOwHRWj_AXAGEGROP-MAR26_MedicalClaimForm-OutPatient--V1.pdf",
+        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf",
+      "sha256": "25aa537416d0ef9f9c551bdc578f35b13ac9d4741845e70dfebfb8114cc8667e",
+      "bytes": 255639,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 6,
+      "pdf_metadata_date": "D:20260310122212+08'00'",
+      "text_pages": 6,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
+        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
+        "checked_at": "2026-12-04"
+      }
     },
     {
       "path": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf",
@@ -808,6 +868,15 @@
       "text_pages": 17
     },
     {
+      "path": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf",
+      "sha256": "a13248f5ec85fad571eb793e883f91a65390aa030d58192aff29e6518f271682",
+      "bytes": 116544,
+      "latest_version_status": "unverified",
+      "pages": 2,
+      "pdf_metadata_date": "D:20250522112357+00'00'",
+      "text_pages": 2
+    },
+    {
       "path": "/docs/brochures/bupa-vhis-f00040-plandoc-c.pdf",
       "sha256": "30e5d3df719e26e1a5874f9e09a9f0bd8ce68392dd31d79c1d24b256e5931f8e",
       "bytes": 1968713,
@@ -838,6 +907,15 @@
       "latest_version_status": "unverified",
       "pages": 5,
       "pdf_metadata_date": "D:20251219150227+08'00'",
+      "text_pages": 5
+    },
+    {
+      "path": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf",
+      "sha256": "e207e6f29563dbccb0d6171b860fa80193c5be87c248008ba61e15a77f2f75d2",
+      "bytes": 1396282,
+      "latest_version_status": "unverified",
+      "pages": 5,
+      "pdf_metadata_date": "D:20151108161649+08'00'",
       "text_pages": 5
     },
     {
@@ -13393,10 +13471,15 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.axa.com.hk/zh/downloads/medical",
-        "https://axahk.cdn.axa-contento-118412.eu/axahk%2F9ffcf93b-0db0-4215-abdf-2efbb399a63e_acr-ge-medical-claim-form-out-patient.pdf"
+        "https://www.axa.com.hk/zh/pre-authorisation",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEVqYofJOwHRWi_AXAGEGRIP-MAR26_MedicalClaimForm-InPatient--V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEWaYofJOwHRWj_AXAGEGROP-MAR26_MedicalClaimForm-OutPatient--V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEPaYofJOwHRWg_AXAGEGRDE-MAR26_MedicalClaimForm-Dental--V1.pdf"
       ],
       "counts": {
-        "missing-source": 20
+        "missing-source": 20,
+        "literal-match": 7
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -13579,6 +13662,69 @@
           "source": "",
           "page": null,
           "status": "missing-source",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "安盛 MAR26 預先授權表：申請應於入院或治療前至少5個工作日提交。收妥文件後，安盛會於2個工作日內或入院／治療前（以較早者為準）告知進度。",
+          "source": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "安盛 MAR26 表格：指定網絡醫療機構可獲安盛直接支付預先授權上限內合資格費用；評估後如有差額，會另行通知。",
+          "source": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "安盛 MAR26 住院索償表嘅文件清單列明出院報告副本。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "安盛 MAR26 住院索償表：提交嘅證明正本及收據不獲退回，可按表格選項索取核實副本。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "安盛 MAR26 門診索償表嘅文件清單列明分項費用明細正本或核證副本。",
+          "source": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "安盛 MAR26 門診索償表：物理治療、脊醫或整骨醫生嗰一欄列明需要轉介信，承保資格以原版合約為準。",
+          "source": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "安盛 MAR26 牙科索償表嘅文件清單列明分項費用明細正本或核證副本。填表前先查自己保單嘅牙科承保資格。",
+          "source": "/docs/brochures/axa-hk-global-elite-dental-claim-mar26.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -13846,10 +13992,11 @@
         "https://www.bupaglobal.com/en/private-health-insurance/hk",
         "https://www.bupaglobal.com/en/global-intermediary-newsroom/download-centre",
         "https://docs.navigator-insurance.com/dl/7131.pdf",
-        "https://docs.navigator-insurance.com/dl/7606.pdf"
+        "https://docs.navigator-insurance.com/dl/7606.pdf",
+        "https://www.insudoc.com/dl/7144.pdf"
       ],
       "counts": {
-        "literal-match": 13,
+        "literal-match": 17,
         "external-only": 3
       },
       "reused_quote_claims": 0,
@@ -13997,6 +14144,42 @@
           "source": "https://docs.navigator-insurance.com/dl/7606.pdf#page=12",
           "page": 12,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "Elite 指定續保通知：牙科同助聽器／視光共用同一分項上限，承保範圍按適用指南。",
+          "source": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "Elite 指定續保通知：自選產科保障下嘅輔助生育治療上限 US$10,200 或 HK$79,550；是否已選及適用等候期須查承保證書同當期指南。",
+          "source": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "Elite 指定續保通知：只跟標準香港網絡而喺網絡外使用醫療服務，適用50%網絡共同保險；日期及網絡須按適用指南核對。",
+          "source": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "Elite 指定續保通知：因蓄意或罔顧後果參與或企圖參與違法行為直接或間接引致嘅治療不保，包括道路交通違法行為；按通知所列生效安排。",
+          "source": "/docs/brochures/bupa-global-hk-elite-renewal-notice-202505.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -16759,12 +16942,14 @@
       "source_candidates": [
         "https://www.hk.cntaiping.com/product/110849.html",
         "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
-        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf"
+        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
+        "https://insudoc.com/dl/3312.pdf"
       ],
       "counts": {
-        "external-only": 23,
+        "external-only": 14,
         "missing-source": 1,
-        "no-text": 2
+        "no-text": 2,
+        "literal-match": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -16907,87 +17092,6 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "保費 HK$400–3,040（1–2年期，按實用面積）",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": 1,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 1,
-          "item": "家居財物全險：計劃一 HK$1,200,000／計劃二 HK$800,000／計劃三 HK$300,000（貴重物品每件限額及總值另列）",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 2,
-          "item": "家居第三者責任：HK$10,000,000／5,000,000／2,000,000",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 3,
-          "item": "全球個人責任（免費附加，短期外遊不超過30日）：HK$1,000,000／500,000／100,000",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 4,
-          "item": "臨時居所：HK$60,000／30,000／20,000（每日上限 2,000／1,500／1,000）",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 5,
-          "item": "30天免費保單審閱期（無索償可取消並全數退保費）",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 6,
-          "item": "投保處所須純作自住用途、鋼筋三合土結構、不得連續空置超過14天",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": 4,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 7,
-          "item": "室內裝修保障：工程金額 HK$500,000／施工60日內自動提供，超過須申報並可能收附加保費",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 8,
-          "item": "樓齡超過40年須另行核保（承保條件另議）",
-          "source": "https://www.hk.cntaiping.com/product/110849.html",
-          "page": 1,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 9,
           "item": "2021年工銀亞洲冊子：起保後30日內書面通知並交回保單，且無索償記錄，方可按冊子所列安排取消及退回保費。",
           "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
           "page": 1,
@@ -16996,11 +17100,38 @@
         },
         {
           "kind": "citation",
-          "index": 10,
+          "index": 1,
           "item": "2021年工銀亞洲冊子：樓齡超過40年、獨立屋、半獨立屋或村屋，承保條件另議。",
           "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
           "page": 1,
           "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "舊投保書申報：處所純作投保人自住、按表格所列建築結構，連續空置不可多於14日。現行條件須另查。",
+          "source": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "舊投保書：填表唔表示保單已生效，仍須由中國太平香港審批同意。",
+          "source": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "舊投保書列樓齡超過40年須另議承保條件；現行核保安排待查。",
+          "source": "/docs/brochures/china-taiping-hk-domestic-care-proposal-072013.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -26609,12 +26740,12 @@
         "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf"
       ],
       "counts": {
-        "literal-match": 11,
-        "not-found": 5,
+        "literal-match": 13,
+        "not-found": 4,
         "external-only": 19,
         "missing-source": 4
       },
-      "reused_quote_claims": 5,
+      "reused_quote_claims": 4,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -26666,12 +26797,10 @@
           "kind": "coverage",
           "index": 5,
           "item": "衣物和個人財物損壞（每宗意外）",
-          "source": "/docs/brochures/dahsinginsurance-proposal_form.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -26976,6 +27105,15 @@
           "source": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf#page=7",
           "page": 7,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 21,
+          "item": "大新銀行冊子：計劃A／B 無索償額外保障按生效時18至70歲同適用承保表。未滿18歲嘅保單年度唔計入增額。",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         }
       ]

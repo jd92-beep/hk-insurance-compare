@@ -2,17 +2,17 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`78e9e1e2edd69d1edf0529168965d9f93bc633fb235eb9dc1c106d90bb145879`。
+審核日期：2026-12-04；資料 SHA-256：`671ae2f05de9dcdea7a04b6fb110df88f22b681b4bba7044ff332c1aa308d0e1`。
 
-162 款產品、11 類、235 份 PDF；逐項檢查 3399 個保障／citation 引用。
+162 款產品、11 類、242 份 PDF；逐項檢查 3470 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1448 |
-| literal-match | 969 |
-| missing-source | 758 |
+| external-only | 1449 |
+| literal-match | 1061 |
+| missing-source | 736 |
 | no-quote | 9 |
 | no-text | 49 |
 | not-found | 166 |
@@ -81,7 +81,7 @@
 | topup-axa-smart-excess | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-bowtie-combat | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-bupa-carepro | top-up-medical | 9 | 14 | 0 | 未核實 |
-| topup-cigna-plus | top-up-medical | 0 | 18 | 0 | 未核實 |
+| topup-cigna-plus | top-up-medical | 20 | 0 | 0 | 未核實 |
 | topup-fwd-supplementary | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-prudential-mediextra | top-up-medical | 4 | 0 | 0 | 未核實 |
 | home-axa | home | 4 | 2 | 9 | 未核實 |
@@ -173,11 +173,11 @@
 | domestic-helper-fwd | domestic-helper | 4 | 0 | 0 | 未核實 |
 | domestic-helper-cntaiping | domestic-helper | 3 | 0 | 2 | 未核實 |
 | life-generali | life | 0 | 1 | 0 | 未核實 |
-| life-chubb-life | life | 0 | 1 | 0 | 未核實 |
-| critical-illness-chubb-life | critical-illness | 0 | 1 | 0 | 未核實 |
-| critical-illness-za-insure | critical-illness | 0 | 1 | 0 | 未核實 |
+| life-chubb-life | life | 12 | 0 | 0 | 未核實 |
+| critical-illness-chubb-life | critical-illness | 14 | 0 | 0 | 未核實 |
+| critical-illness-za-insure | critical-illness | 17 | 0 | 0 | 未核實 |
 | accident-generali | accident | 31 | 0 | 0 | 未核實 |
-| accident-sun-life | accident | 0 | 1 | 0 | 未核實 |
+| accident-sun-life | accident | 29 | 0 | 0 | 未核實 |
 | high-end-zurich-medelite | high-end-medical | 0 | 1 | 0 | 未核實 |
 | high-end-sun-life-prestige | high-end-medical | 3 | 0 | 0 | 未核實 |
 | travel-asia-insurance | travel | 1 | 0 | 0 | 未核實 |
@@ -265,10 +265,13 @@
 | `china-taiping-icbc-hk-domestic-helper-archive.pdf` | 未核實 | — | — |
 | `chinalife-superior-wealth-plus-c234-c237-tc.pdf` | 未核實 | — | — |
 | `chubb-hk-personal-accident-life-benefit-p22-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.chubb.com/hk-en/personal/personal-accident-insurance.html) |
+| `chubb-hk-serene-care-critical-illness-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.chubb.com/hk-zh/personal/cie.html) |
 | `chubb-hk-travelwell-annual-hktpa-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html) |
 | `chubb-hk-travelwell-single-hktps-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html) |
+| `chubb-hk-wisechoice-term-life-p149-tc-0723.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.chubb.com/hk-zh/personal/wisechoice-term-life-protector.html) |
 | `chubb-mhg-brochure-2022-revamp.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.chubb.com/hk-zh/personal/home-insurance.html) |
 | `chubb-p22_paadd_personal_accident_tc_0723.pdf` | 未核實 | — | — |
+| `cigna-hk-plus-medical-benefit-schedule-en.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.cigna.com.hk/en/medical-insurance/plus) |
 | `cigna-vhis-flexi-superior.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
 | `critical-illness-aia-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/zh-hk/products/health/on-your-side-insurance-plan-2) |
 | `critical-illness-axa-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/zh/total-assure-plus-critical-illness) |
@@ -373,6 +376,8 @@
 | `starr-hk-travel-insurance-policy-specimen-202312.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.starrinsurance.com.hk/product/travel-insurance/123869) |
 | `sun-life-hk-one-five-year-term-ii-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/) |
 | `sun-life-hk-sunplus-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/sunplus/) |
+| `sunlife-hk-stand-by-you-brochure-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/) |
+| `sunlife-hk-stand-by-you-surgery-schedule.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/) |
 | `sunlife-one-five-term-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/) |
 | `sunlife-sunhealth-lovepromise-pb-en-current.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunhealth-lovepromise/) |
 | `sunlife-sunhealth-lovepromise-pb-tc.pdf` | 未核實 | — | — |
@@ -421,6 +426,8 @@
 | `vhis-s00043-01-000-01-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
 | `vhis-s00044-01-000-03-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/en/consumer_corner/list-plans.html) |
 | `vhis-standard-plan-terms.pdf` | 未核實 | — | — |
+| `za-hk-cancer-protection-policy-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://insure.za.group/v2/hk/product-detail/223030) |
+| `za-hk-cancer-protection-summary-tc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://insure.za.group/v2/hk/product-detail/223030) |
 | `zurich-breezy-care-accident-individual-pam-dir-002-07-2025.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.zurich.com.hk/zh-hk/products/accident-and-health/personal-accident/breezy-care-personal-accident-insurance-plan) |
 | `zurich-hk-care-critical-illness-ncb-provisions.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan) |
 | `zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.zurich.com.hk/en/products/travel/getzgoplus) |

@@ -3,7 +3,7 @@
 由 repo 根目錄開始。只講「check update」時，按目前全庫嘅產品、PDF 鏡像及相關網站展示做核查。指定公司、產品、類別或文件，就查指定範圍及其他引用同一份證據嘅記錄。核查交付前後差異及待核事項；已要求更正或更新時，再按證據修改本地資料。發佈權限見 [AGENTS.md](../../AGENTS.md)。
 
 - 想知上次改過咩、實際點樣查，睇 [網站改動及核查交接](../review/2026-12-03-insurance-update-handover.md)。
-- 想繼續補齊未有高亮嘅產品，睇 [最新逐款結果及未完成原因](../review/2026-12-04-policy-highlights-round-21.md)。上一輪見 [Build 20261204.08 核對紀錄](../review/2026-12-04-policy-highlights-round-20.md)。
+- 想繼續補齊未有高亮嘅產品，睇 [最新逐款結果及未完成原因](../review/2026-12-04-policy-highlights-round-22.md)。上一輪見 [Build 20261204.09 核對紀錄](../review/2026-12-04-policy-highlights-round-21.md)。
 - 逐份文件操作，包括版本、實體頁碼、逐字引文、OCR 同 PDF 中心實測，睇 [PDF 及引文操作](workflows/update-pdf-terms-and-quotes.md)。
 - 有關報價及優惠、停賣或新增產品，睇 [維護入口](README.md) 下面嘅專項流程。
 
@@ -80,7 +80,7 @@ npm run audit:sources -- --output "$review_dir/source-scan" --baseline "/實際�
 | 產品身份及銷售 | 中英文名、承保人、品牌／分銷商、香港版、級別、單次／全年／主約／附加、公司是否接新單、續保／停售日期和影響渠道 | `id`、`category`、`insurer`／`insurer_zh`、`product_name`／`product_name_zh`、`plan_tiers`、`record_status`、`review_notes` |
 | 保障表 | 每項嘅原文標題、最高額度／分項限額、幣種、每次／每程／每年／終身、自負額、共同保險、等候期、年齡、地域、觸發及例外，同一合計額有冇分開用 | `coverage[].item`、`limit`、`source_url`、`document_name`、`page`、`quote` |
 | 主要條款、不保及定義 | 保單定義、何時生效、受保資格、等待期、既有病症、地域／活動、賠償時點、續保、批註例外。用「明確不保／有條件／本輪未能核實」貼近原證據 | `key_terms`、`exclusions`、`citations[]` 嘅 `claim_field`、`claim_summary`、`document`、`page`、`quote`、`url` |
-| 基本／參考保費 | 選定相同級別、年齡算法、性別／吸煙狀況、保額、房型、自負額、地域、日數和付款期；記低徵費、附加保費、報價日或保費表生效日。官網只提供實時計算時，保留要報價嘅狀態 | `premium_available`、`premium_range`、`premium_notes`。舊 `original_price`／`discounted_price` 未有同一基準時不可作現行價錢或排名 |
+| 基本／參考保費 | 選定相同級別、年齡算法、性別／吸煙狀況、保額、房型、自負額、地域、日數和付款期；記低徵費、附加保費、報價日或保費表生效日。官網只提供實時計算，或者冊子金額表未註明繳付頻率時，保留要報價嘅狀態。歷史推廣例子按當時條件另記 | `premium_available`、`premium_range`、`premium_notes`。舊 `original_price`／`discounted_price` 未有同一基準時不可作現行價錢或排名 |
 | 優惠 | 官網條款頁核對起訖、香港時間、渠道、對象、指定產品、是否只限第一年／指定保費、代碼及例外。公開條款有效同優惠仲顯示分別實測 | `promo` 內 `valid_from`、`valid_until`、`reviewed_at`、`source_url`、`conditions`、`code`、`buy_url` |
 | 投保及文件連結 | 點開相符產品入口和下載，確認無跳錯地區／產品／渠道或假404。確定失效後按需要停用，逐一查 `official_buy_url` 和可作回退嘅 `promo.buy_url`，若兩者都無適用入口則一併停用 | `official_buy_url`、`promo.buy_url`、`source_urls`、`documents_found` |
 | 版本、行程搜尋條件 | 登記保單／費率表各自日期和版號，旅保有證據才填單次／全年、地區或必要條件 | `source_document_version`、`last_verified_at`、`review_notes`、`trip_type`、`destination_scope` |

@@ -12947,174 +12947,215 @@
       "category": "top-up-medical",
       "insurer": "Cigna",
       "insurer_zh": "信諾環球",
-      "product_name": "Cigna supplementary medical (original product unverified)",
-      "product_name_zh": "信諾香港補充醫療（原產品名稱待核）",
-      "plan_tiers": [],
+      "product_name": "Cigna Plus Medical Plan",
+      "product_name_zh": "信諾環球「升級醫療保」",
+      "plan_tiers": [
+        "計劃1（私家房）",
+        "計劃2（半私家房）",
+        "計劃3（普通房）"
+      ],
       "coverage": [
         {
-          "item": "每年最高賠償限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "每年保障限額",
+          "limit": "所有計劃均適用：每保單年度住院及手術共用最高 HK$1,000,000，另有自付費、賠付比例及分項限制。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=6",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 6,
+          "quote": "Hospital Room & Board (maximum 270 days per Policy Year) $1,000,000 (Pays 90% of Hospital and Surgical Benefits after an annual Deductible 3 . If the hospitalization is incurred outside Hong Kong, the percentage will be 50%)"
         },
         {
-          "item": "公司醫保 Shortfall 填補",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "地域賠償比例",
+          "limit": "所有計劃均適用：按公式先扣相同住院其他保單已賠金額或年度自付費（兩者較高者），香港住院90%、香港以外50%，再按實際房級作調整。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=9",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 9,
+          "quote": "Amount of eligible medical expenses incurred  LESS (-)   (the medical expenses of same hospital confinement is reimbursed by another party or by us under another insurance plan or the deductible (per Policy Year) under this policy, whichever is the larger)}   TIMES(x)   reimbursement percentage (Hospitalization within Hong Kong: 90%; Hospitalization outside Hong Kong: 50%)  TIMES(x)   adjustment factor in room type confined (if applicable)."
         },
         {
-          "item": "SMM 超額醫療差額賠償比率",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "每年自付費選項",
+          "limit": "計劃1：HK$30,000、40,000、50,000、60,000、80,000、100,000、150,000、200,000；計劃2：HK$30,000、40,000、50,000、60,000、80,000、100,000、150,000；計劃3：HK$30,000、40,000、50,000、60,000、80,000、100,000。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=5",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 5,
+          "quote": "Annual Deductible Options Plan Level Plan 1 (Private) Plan 2 (Semi-Private) Plan 3 (Ward) HK$ Deductible options (per Policy Year) 1  •   $30,000 •   $40,000 •   $50,000 •   $60,000 •   $80,000 •   $100,000 •   $150,000 •   $200,000 •   $30,000 •   $40,000 •   $50,000 •   $60,000 •   $80,000 •   $100,000 •   $150,000 •   $30,000 •   $40,000 •   $50,000 •   $60,000 •   $80,000 •   $100,000 Remarks:"
         },
         {
-          "item": "離職或退休保證轉保權",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "病房級別及升級折算",
+          "limit": "計劃1：私家房；計劃2：半私家房，私家房住院以50%調整；計劃3：普通房，半私家房以50%，私家房以25%調整。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=9",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 9,
+          "quote": "PLAN LEVEL ROOM TYPE CONFINED ADJUSTMENT FACTOR  Semi-Private   Private   50% Ward   Semi-Private   50% Ward   Private   25%"
         },
         {
-          "item": "免核保加入條件",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "病房及膳食",
+          "limit": "所有計劃均適用：每保單年度最多270日，受相應房級及住院手術共用上限限制。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=6",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 6,
+          "quote": "Hospital Room & Board (maximum 270 days per Policy Year)"
         },
         {
-          "item": "額外醫療總限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "私家看護費用",
+          "limit": "所有計劃均適用：每保單年度最多120日，受住院手術共用上限限制。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=6",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 6,
+          "quote": "Private Nursing Expenses (maximum 120 days per Policy Year)"
         },
         {
-          "item": "病房及膳食差額補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "麻醉師及手術室費用",
+          "limit": "所有計劃均適用：兩項各受應付外科手術費用35%限制。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=6",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 6,
+          "quote": "Anaesthetist’s Expenses (subject to 35% of Surgical Expenses payable) Operation Theatre Expenses (subject to 35% of Surgical Expenses payable)"
         },
         {
-          "item": "主要醫療及外科手術差額補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "專科醫生巡房費及雜項補償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "出院後專科覆診及物理治療",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "門診手術及日間護理",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "訂明癌症藥物及治療補充",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "先進診斷成像檢測（CT/MRI/PET）",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "緊急醫療運送",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "陪床費 / 親屬陪床津貼",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "涵蓋已有病症特別條款",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "自付費（墊底費）抵銷機制",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
-        },
-        {
-          "item": "保證續保年齡",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "item": "住院前後門診",
+          "limit": "所有計劃均適用：每保單年度最高 HK$10,000，入院前30日同出院後30日各最多2次。",
+          "source_url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=6",
+          "document_name": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "page": 6,
+          "quote": "Pre-admission and Post-Hospitalization Outpatient Expenses 2 (subject to maximum limit of HK$10,000 per Policy Year)"
         }
       ],
-      "premium_range": "需向保險公司報價",
+      "premium_range": "實際保費須按所選計劃及自付費向信諾報價",
       "premium_available": false,
-      "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
+      "premium_notes": "月繳或年繳；保費按年齡、性別、吸煙及所選計劃等條件計算，可於續保時調整。",
       "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+        "所有計劃均適用：住院前後門診入院前30日及出院後30日各最多2次。",
+        "所有計劃均適用：投保由15日至75歲，按上次生日計；係獨立個人住院保障，保單無現金價值。",
+        "所有計劃均適用：首年保障期12個月，按續保條件可續至100歲。保費按當時年齡並可每年調整。",
+        "所有計劃均適用：每份保單初期12個月；信諾仍簽發此產品且已付續保費時可按條文續保，續保時保費、條款及保障表可改。",
+        "所有計劃均適用：每人只可持有一張信諾 Cigna Plus Medical Plan 系列保單，包括 Cigna Plus 或舊 HealthFirst TopUp。",
+        "所有計劃均適用：首期以外保費有30日寬限；逾期仍未繳會由到期日失效。"
       ],
-      "exclusions": [],
-      "source_urls": [],
-      "documents_found": [],
-      "note": "舊記錄稱 SMM Plus。信諾「升級醫療保」、F00012 靈活計劃（附加醫療保障），以及安達承接並重新命名嘅舊「信諾醫療保上保」，各有獨立文件；原記錄身份待確認。",
-      "citations": [],
-      "official_buy_url": "",
+      "exclusions": [
+        "所有計劃均適用：冊子一般不保投保前已有病況；已完整申報且經信諾同意不列作不保嘅病況按例外處理。",
+        "所有計劃均適用：冊子列套房、VIP房或豪華房住院不賠。",
+        "所有計劃均適用：一般牙科不保，冊子例外限因受傷住院期間由醫生提供嘅緊急治療；出院後跟進不保。",
+        "所有計劃均適用：懷孕、生產、流產、中止懷孕及相關併發症，按冊子一般不保條款。",
+        "所有計劃均適用：非醫療需要嘅治療、檢查、服務或用品不保。"
+      ],
+      "source_urls": [
+        "https://www.cigna.com.hk/en/medical-insurance/plus",
+        "https://www.cigna.com.hk/iwov-resources/docs/en/product/Plus_GI_BenefitSchedule_EN.pdf"
+      ],
+      "documents_found": [
+        "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI"
+      ],
+      "note": "此頁收錄信諾香港直銷 Cigna Plus Medical Plan。舊資料「SMM Plus」身份待核；舊醫療保上保及認可靈活計劃 F00012 均有自己嘅文件。",
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：住院前後門診入院前30日及出院後30日各最多2次。",
+          "claim_field": "key_terms[0]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=6",
+          "page": 6,
+          "quote": "It is applicable to up to 2 pre-admission and 2 post-hospitalization clinic visits which take place within 30 days before the admission or 30 days after discharge."
+        },
+        {
+          "claim_summary": "所有計劃均適用：投保由15日至75歲，按上次生日計；係獨立個人住院保障，保單無現金價值。",
+          "claim_field": "key_terms[1]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=5",
+          "page": 5,
+          "quote": "Issue age (at last birthday)   15 days to age 75  Plan type  This product is a standalone individual policy which aims to provide hospitalization benefits. It is an indemnity insurance policy without cash value."
+        },
+        {
+          "claim_summary": "所有計劃均適用：首年保障期12個月，按續保條件可續至100歲。保費按當時年齡並可每年調整。",
+          "claim_field": "key_terms[2]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=5",
+          "page": 5,
+          "quote": "1 year and annually renewable. The plan provides a protection period of 1 year and guaranteed renewable up to age 100 of Person Insured, with payment period until the end of protection period. Premium rate will increase with age, and yearly adjustable."
+        },
+        {
+          "claim_summary": "所有計劃均適用：每份保單初期12個月；信諾仍簽發此產品且已付續保費時可按條文續保，續保時保費、條款及保障表可改。",
+          "claim_field": "key_terms[3]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=10",
+          "page": 10,
+          "quote": "The policy will be effective for an initial period of 12 months and thereafter guaranteed and automatically renewable, for successive periods of 12 months each provided that we continue to issue new policy(ies)under the “Cigna Plus Medical Plan”, and upon payment of the premium at time of renewal. The Company reserves the right to revise the terms of the policy and/or the premium and/or benefit schedule upon each renewal."
+        },
+        {
+          "claim_summary": "所有計劃均適用：每人只可持有一張信諾 Cigna Plus Medical Plan 系列保單，包括 Cigna Plus 或舊 HealthFirst TopUp。",
+          "claim_field": "key_terms[4]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=9",
+          "page": 9,
+          "quote": "Person Insured can only be covered under one single “Cigna Plus Medical Plan Series” policy. The series include “Cigna Plus Medical Plan”, “Cigna HealthFirst TopUp Medical Plan”"
+        },
+        {
+          "claim_summary": "所有計劃均適用：首期以外保費有30日寬限；逾期仍未繳會由到期日失效。",
+          "claim_field": "key_terms[5]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=9",
+          "page": 9,
+          "quote": "Except for the initial premium payment, there will be a grace period of 30 days after any premium due date. Your policy will remain effective during this grace period. If any premium is not paid at the end of the grace period, your policy will lapse on the premium due date and you will lose the insurance coverage."
+        },
+        {
+          "claim_summary": "所有計劃均適用：冊子一般不保投保前已有病況；已完整申報且經信諾同意不列作不保嘅病況按例外處理。",
+          "claim_field": "exclusions[0]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=10",
+          "page": 10,
+          "quote": "Notwithstanding the foregoing, “Pre-existing Medical Conditions” shall not include Bodily Injury or Sickness which: (a)   has been fully disclosed in the Application Form; and (b)   the Company agrees not to classify as an exclusion under the Policy."
+        },
+        {
+          "claim_summary": "所有計劃均適用：冊子列套房、VIP房或豪華房住院不賠。",
+          "claim_field": "exclusions[1]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=9",
+          "page": 9,
+          "quote": "The benefit will not be payable for hospitalization in class of suite / VIP / deluxe room of a hospital."
+        },
+        {
+          "claim_summary": "所有計劃均適用：一般牙科不保，冊子例外限因受傷住院期間由醫生提供嘅緊急治療；出院後跟進不保。",
+          "claim_field": "exclusions[2]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=13",
+          "page": 13,
+          "quote": "Dental care and treatment, except emergency treatments by a physician during hospital confinement due to bodily injury. Follow-up treatment after hospital confinement shall not be covered;"
+        },
+        {
+          "claim_summary": "所有計劃均適用：懷孕、生產、流產、中止懷孕及相關併發症，按冊子一般不保條款。",
+          "claim_field": "exclusions[3]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=13",
+          "page": 13,
+          "quote": "Pregnancy, childbirth, and miscarriage of or abortion or complications arising from any of them even though such loss may have been accelerated or induced by bodily injury or sickness;"
+        },
+        {
+          "claim_summary": "所有計劃均適用：非醫療需要嘅治療、檢查、服務或用品不保。",
+          "claim_field": "exclusions[4]",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=13",
+          "page": 13,
+          "quote": "Any treatment, investigation, service or supplies which is/are not medically necessary;"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "保費按所選級別、受保人年齡、性別及吸煙狀況，簽發及每次續保時按適用費率。",
+          "document": "信諾環球香港《Cigna Plus Medical Plan》保障冊 CA/Brochure/0023/0725_E_GI",
+          "url": "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf#page=9",
+          "page": 9,
+          "quote": "The premium level corresponding to the plan level you select is determined based on the age, sex and smoking habit of the Person Insured at policy commencement and at the time of renewal upon each anniversary date of the policy."
+        }
+      ],
+      "official_buy_url": "https://www.cigna.com.hk/en/medical-insurance/plus",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。",
-        "2026-12-04：安達香港《產品名稱更新列表》列舊 Cigna HealthFirst TopUp Medical Plan（信諾醫療保上保）。此歷史名稱未有證據可同 SMM Plus 合併。"
+        "2026-12-04：安達香港《產品名稱更新列表》列舊 Cigna HealthFirst TopUp Medical Plan（信諾醫療保上保）。此歷史名稱未有證據可同 SMM Plus 合併。",
+        "2026-12-04：按信諾現行香港直銷頁正式名稱，整理「升級醫療保」三個房級、年度自付費、賠付及不保。官方冊把 Cigna Plus 和舊 Cigna HealthFirst TopUp 同列一個系列，限制同一人只持有一張相應系列保單。各產品保障及費率分開。",
+        "2026-12-04：信諾第25D條一般業務擬轉移文件按具名計劃及投保或續保截點劃範圍。信諾「升級醫療保」英文名稱未見於已公布擬轉移名單，官網產品冊仍列信諾環球承保。個人主約、批註及正式保費待核。"
       ],
-      "record_status": "unverified"
+      "record_status": "active",
+      "source_document_version": "CA/Brochure/0023/0725_E_GI（香港官網所連英文保障冊）",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "topup-fwd-supplementary",
@@ -34044,54 +34085,294 @@
       "id": "life-chubb-life",
       "category": "life",
       "insurer": "Chubb Life",
-      "product_name": "Chubb Life term life (original product unverified)",
-      "product_name_zh": "安達人壽香港定期壽險（原產品名稱待核）",
-      "plan_tiers": [],
-      "premium_range": "保費未核實",
-      "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
-      "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+      "product_name": "WiseChoice Term Life Protector",
+      "product_name_zh": "安達人壽「優選定期壽險計劃」",
+      "plan_tiers": [
+        "1年期",
+        "5年期",
+        "10年期"
       ],
-      "exclusions": [],
-      "documents_found": [],
-      "source_urls": [],
-      "citations": [],
+      "premium_range": "實際年繳保費須向安達人壽報價",
+      "premium_notes": "港元年繳。5年同10年選項各自於當期續保年期內保費保證不變，期末可調整。",
+      "key_terms": [
+        "所有計劃均適用：投保年齡18至65歲，按最接近生日計。",
+        "所有計劃均適用：可於65歲前轉換至安達當時指定嘅終身人壽分紅或儲蓄計劃，毋須可保證明。",
+        "所有計劃均適用：轉換須繳原保費至轉換日，並提交文件款項。部分轉換後餘額須達當時最低門檻，先可繼續受保。",
+        "所有計劃均適用：賠付保單利益前會扣除逾期保費同累積利息。",
+        "所有計劃均適用：首次交付保單或相應通知較早者起計21個曆日冷靜期，若第21日非工作日則延至下一個工作日。",
+        "所有計劃均適用：支付末期疾病保障後，基本計劃及保障終止。"
+      ],
+      "exclusions": [
+        "所有計劃均適用：由保單簽發日起1年內自殺身故，按冊子所列終止保障，退已繳保費扣適用金額及欠款。"
+      ],
+      "documents_found": [
+        "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD"
+      ],
+      "source_urls": [
+        "https://www.chubb.com/hk-zh/personal/wisechoice-term-life-protector.html",
+        "https://www.chubb.com/content/dam/chubb-sites/chubb/hk-en/pdf/wisechoice_p149_tc_0723.pdf"
+      ],
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：投保年齡18至65歲，按最接近生日計。",
+          "claim_field": "key_terms[0]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=2",
+          "page": 2,
+          "quote": "受保人的投保年齡 18 – 65 歲"
+        },
+        {
+          "claim_summary": "所有計劃均適用：可於65歲前轉換至安達當時指定嘅終身人壽分紅或儲蓄計劃，毋須可保證明。",
+          "claim_field": "key_terms[1]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=1",
+          "page": 1,
+          "quote": "在 「優選定期壽險計劃」 生效期間，您可將保單轉換為 本公司於轉換時所提供並由本公司確定的終身人壽分 紅保險計劃或儲蓄計劃   2 。此轉換權益可以在受保人  65   歲之前行使，毋須提交受保人的可受保證明。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：轉換須繳原保費至轉換日，並提交文件款項。部分轉換後餘額須達當時最低門檻，先可繼續受保。",
+          "claim_field": "key_terms[2]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=2",
+          "page": 2,
+          "quote": "的應繳保費必須繳付至轉換日 ，而本公司必須收到新保單所需之一切文件及款項。當新保單生效後，任何所轉換的定期壽險立即 終止。若您只將 「優選定期壽險計劃」 的部分保障額轉換，餘下之保障額如要繼續生效 ，必須合乎本公司所訂於轉換之時適用的最低標準，否則 「優選 定期壽險計劃」 將於新保單生效時終止。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：賠付保單利益前會扣除逾期保費同累積利息。",
+          "claim_field": "key_terms[3]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=2",
+          "page": 2,
+          "quote": "本公司將會先扣除任何逾期保費及累積利息 ， 方再支付保單的任何利益。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：首次交付保單或相應通知較早者起計21個曆日冷靜期，若第21日非工作日則延至下一個工作日。",
+          "claim_field": "key_terms[4]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=3",
+          "page": 3,
+          "quote": "您可於緊接保單交付予您或您的指定代表 ，或緊接該有關可以領取保單以及冷靜期 屆滿日的通知書交付予您或您的指定代表 之日起計的 21 個曆日的期間(以較先者為 準)，向安達人壽保險香港有限公司（地 址為香港銅鑼灣告士打道 311 號皇室大廈安 達人壽大樓 35 樓)提交簽署聲明及退還保 單（如有)，以取消保單。若第 21 個曆日 當天並非工作天，則冷靜期包括隨後的首 個工作天。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：支付末期疾病保障後，基本計劃及保障終止。",
+          "claim_field": "key_terms[5]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=3",
+          "page": 3,
+          "quote": "已支付末期疾病保障。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：由保單簽發日起1年內自殺身故，按冊子所列終止保障，退已繳保費扣適用金額及欠款。",
+          "claim_field": "exclusions[0]",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=3",
+          "page": 3,
+          "quote": "若受保人從保單簽發日起計   1   年內自殺身 故 ，不論當時神志清醒與否，本公司將終 止保險保障。我們將退回所有已繳保費 （不 包括任何利息） ，及扣除本公司根據保單 給您發放的任何金額及任何未償還貸款及 其累積利息 。"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "5年及10年選項保費於各自當期續保期內保證不變，期後書面通知可調整。",
+          "document": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=2",
+          "page": 2,
+          "quote": "5   年╱ 10   年：保費在續保年期內保證維持不變。本公司保留權利在續保年期完結 時檢討保費並在事先以書面通知保單持有人的情況下作出調整。"
+        }
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "身故保障",
+          "limit": "所有計劃均適用：保障期內身故可獲保障額100%，按條款扣除欠繳保費及累積利息。",
+          "source_url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=1",
+          "document_name": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "page": 1,
+          "quote": "若受保人身故， 「優選定期壽險計劃」 將提供基本保 障。在計劃生效期內，若受保人身故，本公司將支付 保障額的   100 % 作為身故賠償   1 。"
+        },
+        {
+          "item": "末期疾病保障",
+          "limit": "所有計劃均適用：確診末期疾病且預期壽命不多於12個月時，可按條款一次性預支100%保障額。",
+          "source_url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=1",
+          "document_name": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "page": 1,
+          "quote": "如受保人被診斷患有末期疾病，且預期壽命尚餘不 多 於   12   個 月， 本 公 司 將 一 次 性 預 先 支 付 保 障 額 的  100 % 1 。"
+        },
+        {
+          "item": "可續保保障期",
+          "limit": "1年期：可續保至100歲；5年期：可續保至85歲；10年期：可續保至85歲。",
+          "source_url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=2",
+          "document_name": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "page": 2,
+          "quote": "續保年期   保費繳付期及保障年期  1   年   直至受保人年滿   100   歲  5   年 *   直至受保人年滿   85   歲  10   年 *"
+        },
+        {
+          "item": "投保額選項",
+          "limit": "所有計劃均適用：18至45歲可選HK$500,000、HK$1,000,000、HK$2,000,000或HK$4,000,000；46至55歲最高HK$2,000,000；56至65歲最高HK$1,000,000。",
+          "source_url": "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf#page=2",
+          "document_name": "安達人壽香港《優選定期壽險計劃》產品冊 P149/TC/0723/HD",
+          "page": 2,
+          "quote": "投保年齡   保障額  18 – 45   HK$ 500,000   ╱   HK$ 1,000,000   ╱  HK$ 2,000,000   ╱   HK$ 4,000,000 46 – 55   HK$ 500,000   ╱   HK$ 1,000,000   ╱  HK$ 2,000,000 56 – 65   HK$ 500,000   ╱   HK$ 1,000,000"
         }
       ],
       "insurer_zh": "安達人壽",
       "review_notes": [
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
         "2026-12-02：官方列有多款定期壽險，未確認舊紀錄對應哪一款。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。",
-        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。"
+        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。",
+        "2026-12-04：以官網正式名稱「優選定期壽險計劃」及直接連出嘅 P149/TC/0723/HD 重新建立此比較記錄。原先「康健定期壽險」名稱未有同款保單確認。另有安達特選定期壽險計劃 PTL，採不同續保選項。",
+        "2026-12-04：保障額、續保、轉換、主要不保及付款方式按香港產品冊核對。主約樣本、批註、個人報價尚待核對。"
       ],
-      "record_status": "unverified",
+      "record_status": "active",
       "premium_available": false,
-      "note": "舊記錄稱「康健定期壽險」。安達香港官網另列「優選定期壽險計劃」；安達舊名新名表亦未證實原名稱。"
+      "note": "網站現收錄安達香港官網列明嘅優選定期壽險計劃。舊稱「康健定期壽險」嘅保單身份仍待查。",
+      "official_buy_url": "https://www.chubb.com/hk-zh/personal/wisechoice-term-life-protector.html",
+      "source_document_version": "P149/TC/0723/HD（2023年7月；香港官網目前連出）",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "critical-illness-chubb-life",
       "category": "critical-illness",
       "insurer": "Chubb Life",
-      "product_name": "Chubb Life critical illness protection (original product unverified)",
-      "product_name_zh": "安達人壽香港危疾保障（原產品名稱待核）",
-      "plan_tiers": [],
-      "premium_range": "保費未核實",
-      "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
-      "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+      "product_name": "Serene Care Critical Illness Protector",
+      "product_name_zh": "安達人壽「康護無憂危疾保障計劃」",
+      "plan_tiers": [
+        "每年續保",
+        "8年繳費",
+        "12年繳費",
+        "18年繳費",
+        "22年繳費"
       ],
-      "exclusions": [],
-      "documents_found": [],
-      "source_urls": [],
-      "citations": [],
+      "premium_range": "美元保單，實際保費須向安達人壽報價",
+      "premium_notes": "按所選供款期、受保條件及安達適用費率報價。保費非保證；冊子另列保單收費。",
+      "key_terms": [
+        "所有計劃均適用：指定器官原位癌或Ta期最多兩次，第二次須屬不同器官類別，每人同款保單累計限US$50,000。",
+        "所有計劃均適用：嚴重或非嚴重疾病索償須首次確診起60天內書面通知，180天內提交表格及證明。",
+        "所有計劃均適用：簽發、最近復效或其後批註日期以最遲者起計首60日係等候期。"
+      ],
+      "exclusions": [
+        "所有計劃均適用：事前已有情況通常不保。簽發日前已申報而經安達同意承保者按例外處理。",
+        "所有計劃均適用：等候期內已見病因、病徵或已存在嘅情況、疾病或受傷，按冊子不保規定。",
+        "所有計劃均適用：直接或間接由戰爭、侵略、相關軍事行動及恐怖活動引致嘅疾病按冊子不保。"
+      ],
+      "documents_found": [
+        "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM"
+      ],
+      "source_urls": [
+        "https://www.chubb.com/hk-zh/personal/cie.html",
+        "https://www.chubb.com/content/dam/chubb-sites/chubb/hk-en/pdf/cie_pb_tc.pdf"
+      ],
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：指定器官原位癌或Ta期最多兩次，第二次須屬不同器官類別，每人同款保單累計限US$50,000。",
+          "claim_field": "key_terms[0]",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=17",
+          "page": 17,
+          "quote": "就指定器官的原位癌或Ta期 : (i)   同一受保人在所有 康護無憂 保單下的非嚴重疾病保障的賠償總額， 以50,000美元為限﹔ (ii)   我們將支付非嚴重疾病保障最多2次 ，但指定器官的原位癌或Ta期的每個器官類別只獲支付1次。合資格的第2次之指定器官的 原位癌或Ta期必須為不同器官類別， 方可獲得賠償。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：嚴重或非嚴重疾病索償須首次確診起60天內書面通知，180天內提交表格及證明。",
+          "claim_field": "key_terms[1]",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=20",
+          "page": 20,
+          "quote": "就嚴重疾病保障／非嚴重疾病保障的索償，您或索償人須於 受保人經首次診斷患有相關的疾病當天起計60天內書面通知 本公司有關之索償。您或索償人須於首次診斷當天起計180天內 自費提供填妥的索償表格及所有相關索償證明。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：簽發、最近復效或其後批註日期以最遲者起計首60日係等候期。",
+          "claim_field": "key_terms[2]",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=20",
+          "page": 20,
+          "quote": "「等候期」 指從保單簽發日或保單的上一個復效日期或任何其後 附加批註的日期（以最後者為準）起首60日。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：事前已有情況通常不保。簽發日前已申報而經安達同意承保者按例外處理。",
+          "claim_field": "exclusions[0]",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "已存在的情況，但不包括若受保人之已存在的情況於 簽發日前，已向本公司申報並獲本公司同意就該已存在 的情況提供保障；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：等候期內已見病因、病徵或已存在嘅情況、疾病或受傷，按冊子不保規定。",
+          "claim_field": "exclusions[1]",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "任何於等候期內已存在或正存在，或其病因或病徵或 症狀已存在或正存在或已然明顯，或受保人已患有或 正患有的任何情況、疾病或受傷。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：直接或間接由戰爭、侵略、相關軍事行動及恐怖活動引致嘅疾病按冊子不保。",
+          "claim_field": "exclusions[2]",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "因戰爭 （宣戰與否） 、侵略、外敵行動、內亂 、 革命、參軍 、 起義、篡權、任何軍事行動、恐怖主義或恐怖份子活動；"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "按冊子繳款頻率繳付嘅固定保單費為年繳 US$25、半年 US$15、季繳 US$8.5 或月繳 US$2.75；保費另計。",
+          "document": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=16",
+          "page": 16,
+          "quote": "保費繳付模式  每年 每半年 每季 每 月  保單收費  25美元 15美元 8.5美元 2.75美元"
+        }
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "嚴重疾病保障",
+          "limit": "所有計劃均適用：保障額100%，減已付或應付非嚴重疾病保障，加合資格還原及多繳保費，再扣除負債。嚴重疾病只賠一次。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=17",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 17,
+          "quote": "嚴重疾病保障金額相等於 ： a.   保障額的100%；減 b.   任何已支付或需支付的非嚴重疾病保障；加 c.   任何需支付的還原保障；加 d.   任何多出的已繳保費；減 e.   任何負債（如有） 。 嚴重疾病保障只會支付1次。"
+        },
+        {
+          "item": "非嚴重疾病保障",
+          "limit": "所有計劃均適用：每次保障額30%扣負債，全保單累計最多保障額90%。同一疾病一般只賠一次，指定病症與深切治療按條款。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=17",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 17,
+          "quote": "每次非嚴重疾病保障的金額相等於保障額的30%減任何負債（如有） 。於保單下所支付的所有非嚴重疾病保障的賠償總額以保障額 的90%為限。除了以下指定的情況外，每個相關的非嚴重疾病只獲支付1次非嚴重疾病保障："
+        },
+        {
+          "item": "還原保障",
+          "limit": "所有計劃均適用：有效嚴重疾病或身故索償時可申請一次還原。合資格早期賠償與首次嚴重疾病確診或身故須相隔至少一年。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=17",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 17,
+          "quote": "在保單生效期間，若任何非嚴重疾病保障曾獲支付，當您提交有效的嚴重疾病保障或身故賠償索償時，您可同時索償1次還原保障。 於嚴重疾病保障／身故賠償需支付的情況下 ，還原保障將還原相等於 ： a.   任何與受保人經診斷患上嚴重疾病的首次診斷日相隔至少1年之非嚴重疾病所獲支付的非嚴重疾病保障總額的賠償；或 b.   任何與受保人的身故日期相隔至少1年之非嚴重疾病所獲支付的非嚴重疾病保障總額的賠償， 以適用者為準。"
+        },
+        {
+          "item": "深切治療（72小時）",
+          "limit": "所有計劃均適用：合資格留醫及侵入性維生支持各須至少72小時。每人跨同款保單合計最高US$50,000，在香港或澳門以外合資格留醫另限保額10%。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=17",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 17,
+          "quote": "就深切治療（72 小時） ，同一受保人在所有 康護無憂 保單下的非嚴重疾病保障的賠償總額， 以50,000美元為限； 倘若合資格的 深切治療部留醫不是在香港或澳門，賠償額以保障額的10%為限。"
+        },
+        {
+          "item": "深切治療（120小時）連複雜手術",
+          "limit": "所有計劃均適用：合資格深切治療部留醫及侵入性維生支持均至少120小時，同一次住院曾接受指定複雜手術。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=15",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 15,
+          "quote": "是指 1次合資格的深切治療部留醫並使用侵入性 維生支持，兩者均持續120小時或以上， 及於同1次住院內確實已接受複雜手術。"
+        },
+        {
+          "item": "百歲賞金",
+          "limit": "每年續保：不適用；8年繳費：100%保障額；12年繳費：100%保障額；18年繳費：100%保障額；22年繳費：100%保障額；須保單生效且屆滿時仍在生。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=7",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 7,
+          "quote": "只適用於限期保費繳付期的保單  歡度百歲人生   慶祝非凡旅程  活到100歲是非凡的里程碑， 亦是一生健康的獎勵，值得為此送上一份特別獎賞。 若保單仍然生效 ，而受保人於保障屆滿日仍然在生 ，我們會支付相等於保障額100% 的百歲賞金 7 。"
+        },
+        {
+          "item": "投保年齡",
+          "limit": "每年續保：最高65歲；8年繳費：最高65歲；12年繳費：最高65歲；18年繳費：最高60歲；22年繳費：最高55歲；所有計劃均適用：最低15天。",
+          "source_url": "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf#page=16",
+          "document_name": "安達人壽香港《康護無憂危疾保障計劃》冊子 P190/PB/AGY_BKG/TC/0125/CM",
+          "page": 16,
+          "quote": "投保年齡  0 （15天） –65歲 0 （15天） –65歲 0 （15天） –60歲 0 （15天） –55歲  保費繳付期  每年續保至100歲 # 8／12年 18年 22年"
         }
       ],
       "insurer_zh": "安達人壽",
@@ -34099,42 +34380,216 @@
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
         "2026-12-02：官方列有多款危疾計劃，未確認舊紀錄對應哪一款。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。",
         "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。",
-        "2026-12-04：按保誠香港官方理賠報告同富衛製作、由持牌保險代理 HKTIA公開嘅冊子分清兩個相近名稱。安達香港自願醫保產品只保留作辨認線索。"
+        "2026-12-04：按保誠香港官方理賠報告同富衛製作、由持牌保險代理 HKTIA公開嘅冊子分清兩個相近名稱。安達香港自願醫保產品只保留作辨認線索。",
+        "2026-12-04：以可查正本冊子嘅安達純危疾基本計劃「康護無憂」重建此比較入口。保誠「摯為您」、富衛「摯衛您」及安達「每種守護」有獨立文件。此頁只對應 CIE／CCE 可核對嘅冊子條款。",
+        "2026-12-04：核對保費繳付選項、賠償公式、深切治療、還原、等候期及主要不保。個人主約、批註、個別臨床定義同正式保費以安達提供文件為準。"
       ],
-      "record_status": "unverified",
+      "record_status": "active",
       "premium_available": false,
-      "note": "舊記錄稱「摯為您危疾保」。保誠香港有「摯為您」危疾終身保；香港富衛「摯衛您危疾保險計劃」嘅英文名係 Critical IllnessCare。原記錄無已對應嘅安達危疾保單。"
+      "note": "此比較入口現收錄安達香港現售純危疾基本計劃「康護無憂」。歷史「摯為您」名稱屬保誠另一產品。",
+      "official_buy_url": "https://www.chubb.com/hk-zh/personal/cie.html",
+      "source_document_version": "P190/PB/AGY_BKG/TC/0125/CM（2025年1月；香港官網所連）",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "critical-illness-za-insure",
       "category": "critical-illness",
       "insurer": "ZA Insure",
-      "product_name": "ZA Insure critical illness protection (original product unverified)",
-      "product_name_zh": "眾安人壽香港危疾保障（原產品名稱待核）",
-      "plan_tiers": [],
-      "premium_range": "保費未核實",
-      "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
-      "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+      "product_name": "ZA Cancer Protection",
+      "product_name_zh": "眾安人壽「ZA 癌症保」",
+      "plan_tiers": [
+        "1年期",
+        "5年期",
+        "10年期"
       ],
-      "exclusions": [],
-      "documents_found": [],
-      "source_urls": [],
-      "citations": [],
+      "premium_range": "用眾安人壽直銷報價器核對實際保費",
+      "premium_notes": "保障期可選1年、5年或10年，繳費期與保障期相同。保費按年齡、性別、吸煙、核保結果及保障期，續保可調整。",
+      "key_terms": [
+        "所有計劃均適用：18至65歲可投保，按上次生日計齡；所選保障期同保費繳付期相同，可月繳或年繳。",
+        "所有計劃均適用：原位癌或初期癌症一共只可賠一次；即使同時確診兩者仍只賠一次。",
+        "所有計劃均適用：癌症、原位癌或初期癌症確診後90日內及保單生效時申請索償；逾期須符合合理可行例外。",
+        "所有計劃均適用：在中國內地確診，須提交指定內地醫院嘅醫療證明。",
+        "所有計劃均適用：保費到期後有30日寬限；寬限期內索償會扣欠費，寬限結束仍未付款可由首次欠費到期日失效。",
+        "所有計劃均適用：欠繳失效後一年內可在受保人在生時申請復效，須提交可保證明、補繳並獲批准。",
+        "所有計劃均適用：直銷文件列收到合約及保單資料頁起30日內可取消及退已繳保費與徵費，此權利不適用於續保。",
+        "所有計劃均適用：保單於受保人年滿85歲後首個保單週年日終止。",
+        "ZA 心中保係眾安人壽另一份獨立保單。ZA Bank 所列 Z-Protect Pro 由忠意人壽承保，各計劃有自己嘅保障及適用條款。"
+      ],
+      "exclusions": [
+        "所有計劃均適用：生效或最近復效（以較遲者為準）之前或起計60日內出現或診斷出病徵者，按條款不保。",
+        "所有計劃均適用：引致或促成癌症、原位癌或初期癌症嘅投保前已有病症不保。",
+        "所有計劃均適用：非由註冊醫生處方藥物中毒、酒精濫用及確診時或之前已有 HIV 感染按條款處理。"
+      ],
+      "documents_found": [
+        "眾安人壽香港《ZA 癌症保》直銷保單條款",
+        "眾安人壽香港《ZA 癌症保》直銷產品概要"
+      ],
+      "source_urls": [
+        "https://insure.za.group/v2/hk/product-detail/223030",
+        "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Cancer%20Protection-TC.pdf",
+        "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210120/Product%20Brochure%20-%20ZA%20Cancer_ZH_2895.pdf"
+      ],
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：18至65歲可投保，按上次生日計齡；所選保障期同保費繳付期相同，可月繳或年繳。",
+          "claim_field": "key_terms[0]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷產品概要",
+          "url": "/docs/brochures/za-hk-cancer-protection-summary-tc.pdf#page=1",
+          "page": 1,
+          "quote": "投保年齡   1   18   –   65  最高受保年齡   1   85  保單保障期   1   年╱ 5   年╱ 10   年  保費繳付 期   與保單保障期相同  保費繳付模式   月繳╱年繳"
+        },
+        {
+          "claim_summary": "所有計劃均適用：原位癌或初期癌症一共只可賠一次；即使同時確診兩者仍只賠一次。",
+          "claim_field": "key_terms[1]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=4",
+          "page": 4,
+          "quote": "本保單下的原位癌或初期癌症保障只能索償及支付一次。為免存疑，  如受保人同時患上原位癌及初期癌症，這保障只可被索償一次。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：癌症、原位癌或初期癌症確診後90日內及保單生效時申請索償；逾期須符合合理可行例外。",
+          "claim_field": "key_terms[2]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=3",
+          "page": 3,
+          "quote": "您須於被診斷為癌症、原位癌或初期癌症起計九十（ 90 ）日內，並在  本保單生效時提出索償。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：在中國內地確診，須提交指定內地醫院嘅醫療證明。",
+          "claim_field": "key_terms[3]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=4",
+          "page": 4,
+          "quote": "若受保人在中國內地經註冊醫生診斷證實患上癌症、原位癌或初  期癌症，必須提供由指定中國內地醫院提供的醫療證明文件。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：保費到期後有30日寬限；寬限期內索償會扣欠費，寬限結束仍未付款可由首次欠費到期日失效。",
+          "claim_field": "key_terms[4]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=5",
+          "page": 5,
+          "quote": "我們將給予您由每期保費到期日起計三十（ 30 ）日的繳付保費寬限  期。  如在寬限期完結前保費仍未繳付，本保單將由首次欠繳保費的到期日  起即時失敗。如在寬限期內提出索償，任何欠繳之保費將會從第   2   項  條款下應付的保障金額中扣除。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：欠繳失效後一年內可在受保人在生時申請復效，須提交可保證明、補繳並獲批准。",
+          "claim_field": "key_terms[5]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=5",
+          "page": 5,
+          "quote": "如本保單因欠繳保費而失效 ，您可在受保人仍然在生的情況下，於失  效日起計一（ 1 ）年內申請復效本保單。您須符合下列要求方可為保  單復效 ：  (i)   以書面通知或其他我們接受的方式向我們呈交復效申請；  (ii)   呈交令我們滿意的受保人之可保性之證明，而您須支付相關的  費用；及  (iii)   補交所有過期的保費。  我們將有絕對酌情權決定是否接納任何的復效申請 。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：直銷文件列收到合約及保單資料頁起30日內可取消及退已繳保費與徵費，此權利不適用於續保。",
+          "claim_field": "key_terms[6]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=2",
+          "page": 2,
+          "quote": "您可在收到此合約及保單資料頁起計三十（ 30 ）日內，行使取消保單  的權利並獲全數退還已繳保費 及 徵費 。此取消保單的權利不適用於續  保 。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：保單於受保人年滿85歲後首個保單週年日終止。",
+          "claim_field": "key_terms[7]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=7",
+          "page": 7,
+          "quote": "受保人年滿八十五（85）歲後的首個保單週年日。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：生效或最近復效（以較遲者為準）之前或起計60日內出現或診斷出病徵者，按條款不保。",
+          "claim_field": "exclusions[0]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=6",
+          "page": 6,
+          "quote": "b)   於本保單的保單生效日或最後一次保單復效日（以較遲者為準）  之前或在保單生效日或最後一次保單復效日（以較遲者為準）起  計六十（ 60 ） 日內出現或診斷出病徵或症狀的任何癌症、原位癌  或初期癌症；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：引致或促成癌症、原位癌或初期癌症嘅投保前已有病症不保。",
+          "claim_field": "exclusions[1]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=6",
+          "page": 6,
+          "quote": "a)   受保人在保單生效日或 最後一次 保單復效日（以較遲者為準）前  任何投保前已有病症 ；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：非由註冊醫生處方藥物中毒、酒精濫用及確診時或之前已有 HIV 感染按條款處理。",
+          "claim_field": "exclusions[2]",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=6",
+          "page": 6,
+          "quote": "c)   並非經註冊醫生處方的藥物中毒或酒精濫用；或  d)   於確診癌症、原位癌或初期癌症當日或之前已存在的人體免疫力  缺乏病毒   (HIV)   感染。"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "每個保費繳付期內保費不變，續保按受保人當時年齡及適用費率調整。",
+          "document": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=5",
+          "page": 5,
+          "quote": "在每個於保單資料頁內訂明的保費繳付期期內，保費保證維持不變。  本保單將於 保單保障期 完結後自動續保。在續保時，保費將會根據本  公司屆時此類保單之保費表及受保人屆時之年齡而調整。"
+        },
+        {
+          "claim_summary": "ZA 心中保係眾安人壽另一份獨立保單。ZA Bank 所列 Z-Protect Pro 由忠意人壽承保，各計劃有自己嘅保障及適用條款。",
+          "claim_field": "key_terms[8]",
+          "document": "ZA Bank 香港保險產品及承保人資料",
+          "page": null,
+          "url": "https://app.za.group/hk/banca/integrate",
+          "quote": ""
+        }
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "癌症保障",
+          "limit": "所有計劃均適用：按最新保額扣已付原位癌或初期癌症賠償同欠繳應付保費，賠付癌症保障後保單終止。",
+          "source_url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=3",
+          "document_name": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "page": 3,
+          "quote": "若受保人在本保單生效期內經註冊醫生診斷證實患上癌症（釋義內的  不保事項除外） ，我們將向您支付保單資料頁或批註上最新列明的保  額並扣除任何已支付之原位癌╱初期癌症保障賠償及任何 未繳付的應  付保費 。  癌症保障被支付後，本保單將會自動終止並且本公司於本保單下的責  任將獲解除。"
+        },
+        {
+          "item": "原位癌或初期癌症",
+          "limit": "所有計劃均適用：預支最新保額20%或HK$300,000（以低者為準），未有已付或應付嘅癌症保障先可按定義索償。",
+          "source_url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=3",
+          "document_name": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "page": 3,
+          "quote": "若受保人在本保單生效期內經註冊醫生診斷證實患上原位癌或初期癌  症（釋義內的不保事項除外） ，並且本保單下沒有已付或應付的癌症  保障，我們將向您預支保單資料頁或批註上最新列明的保額的百分之  二十或港元   300,000 （以較低者為準） 。"
+        },
+        {
+          "item": "恩恤身故保障",
+          "limit": "所有計劃均適用：受保期間身故可獲HK$5,000減未繳付嘅應付保費。",
+          "source_url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=2",
+          "document_name": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "page": 2,
+          "quote": "若受保人在保單生效期間身故，我們將按第   2.1   項條款向受益人支付  港元   5,000   並扣除任何 未繳付的應付保費 。"
+        },
+        {
+          "item": "保費豁免",
+          "limit": "所有計劃均適用：獲付原位癌或初期癌症保障後，豁免本保單其後應付保費。",
+          "source_url": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=3",
+          "document_name": "眾安人壽香港《ZA 癌症保》直銷保單條款",
+          "page": 3,
+          "quote": "原位癌或初期癌症保障被支付後，所有本保單下其後應付的保費將會  被豁免。"
+        },
+        {
+          "item": "最低及最高投保額",
+          "limit": "所有計劃均適用：每張保單最低HK$100,000；每人18–45歲上限HK$2,500,000，46–55歲HK$2,000,000，56–60歲HK$1,000,000，61–65歲HK$500,000。",
+          "source_url": "/docs/brochures/za-hk-cancer-protection-summary-tc.pdf#page=1",
+          "document_name": "眾安人壽香港《ZA 癌症保》直銷產品概要",
+          "page": 1,
+          "quote": "最低保額（以每張保單計算）   港元   100,000  最高保額（以每名受保人計  算）  18   –   45   歲   1 :   港元   2,500,000  46   –   55   歲   1 :   港元   2,000,000  56   –   60   歲   1 :   港元   1,000,000  61   –   65   歲   1 :   港元   500,000"
         }
       ],
       "insurer_zh": "眾安人壽",
       "premium_available": false,
-      "record_status": "unverified",
+      "record_status": "active",
       "review_notes": [
         "2026-12-02：官方列有癌症及心臟病／中風產品，未確認與舊紀錄泛稱的危疾保相同。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。",
-        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。"
+        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。",
+        "2026-12-04：按眾安人壽現行官網直銷223030嘅保單及概要，把舊「ZA 危疾保」產品頁更正為已核實嘅「ZA 癌症保」。心中保為另一份獨立保單。ZA Bank 所列 Z-Protect Pro 危疾保由忠意人壽承保。",
+        "2026-12-04：直銷與 ZA Bank 產品文件入口分開紀錄；此頁引用直銷保單。保費須按個人報價，現有保單請對返資料頁、保障期及批註。"
       ],
-      "note": "舊記錄稱「ZA 危疾保」。眾安人壽官方分開列出癌症及心臟病／中風產品，未能配對原綜合危疾紀錄。"
+      "note": "此頁收錄眾安人壽香港獨立癌症保。ZA 心中保另有獨立保單；ZA Bank 所售 Z-Protect Pro 由忠意人壽承保。",
+      "official_buy_url": "https://insure.za.group/v2/hk/product-detail/223030",
+      "source_document_version": "香港直銷產品 223030 所連 11 頁繁中保單條款",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "accident-generali",
@@ -34452,33 +34907,292 @@
       "id": "accident-sun-life",
       "category": "accident",
       "insurer": "Sun Life",
-      "product_name": "Sun Life accident protection (original product unverified)",
-      "product_name_zh": "永明香港意外保障（原產品名稱待核）",
-      "plan_tiers": [],
-      "premium_range": "保費未核實",
-      "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
-      "key_terms": [
-        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
+      "product_name": "Stand-by-you",
+      "product_name_zh": "香港永明「常守護意外保障計劃」",
+      "plan_tiers": [
+        "計劃1",
+        "計劃2",
+        "計劃3",
+        "計劃4"
       ],
-      "exclusions": [],
-      "documents_found": [],
-      "source_urls": [],
-      "citations": [],
+      "premium_range": "按香港永明正式報價確認保費及繳付頻率",
+      "premium_notes": "計劃1：HK$1,288（15日至17歲）／HK$1,988（18至70歲）／HK$2,988（71至79歲）（冊子表列金額，繳款週期待報價確認）；計劃2：HK$2,288（15日至17歲）／HK$3,588（18至70歲）／HK$5,388（71至79歲）（冊子表列金額，繳款週期待報價確認）；計劃3：HK$4,388（15日至17歲）／HK$6,788（18至70歲）／HK$10,088（71至79歲）（冊子表列金額，繳款週期待報價確認）；計劃4：HK$6,188（15日至17歲）／HK$9,488（18至70歲）／HK$14,288（71至79歲）（冊子表列金額，繳款週期待報價確認）",
+      "key_terms": [
+        "所有計劃均適用：15日至75歲可投保，適用保障最長至80歲，繳費可年繳或月繳。",
+        "所有計劃均適用：指定交通工具付費乘客、客運升降機（有例外）、行人交通意外、公眾地方火警或香港天災水浸／山泥傾瀉，可按條款獲指定雙倍保障。",
+        "所有計劃均適用：雙倍保障下意外醫療總限可加倍，相關治療分項限額及次數維持原安排。",
+        "所有計劃均適用：意外醫療費用須於意外後365日內，另受分項限額與合資格治療約束。",
+        "所有計劃均適用：續保須按時繳費，永明仍可按條文於保單週年日或事前30日書面通知修改或終止。",
+        "所有計劃均適用：到期未繳保費有31日寬限；屆滿未繳會自到期日失效。",
+        "所有計劃均適用：意外住院及深切治療現金，各按每宗意外最多90日。出院後90日內再住院按條文可合併為同一宗意外。",
+        "所有計劃均適用：意外身故及斷肢、嚴重燒傷、永久完全傷殘及骨折合計達保障額100%，保單自動終止。",
+        "所有計劃均適用：手術分類表將前十字韌帶重建列為大型手術。實際運動手術現金仍須符合指定運動、年齡及醫療條款。"
+      ],
+      "exclusions": [
+        "所有計劃均適用：冊子主要不保包括戰爭、恐怖主義、違法或拒捕，恩恤身故保障按例外條款。",
+        "所有計劃均適用：航空活動通常不保；按條文合資格私人或商用飛機付費乘客例外。",
+        "所有計劃均適用：職業或可牟利運動、深於40米嘅潛水、高於海拔5,000米嘅體育活動同飛躍道按條文不保。",
+        "所有計劃均適用：既有情況通常不保；牙科限意外損傷天然牙齒而醫療上需要嘅指定護理，假牙及相關費用除外。"
+      ],
+      "documents_found": [
+        "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+        "香港永明常守護意外保障計劃官網所連手術表"
+      ],
+      "source_urls": [
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/",
+        "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_PB_TC.pdf",
+        "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Schedule%20of%20Surgical%20Procedures.pdf"
+      ],
+      "citations": [
+        {
+          "claim_summary": "所有計劃均適用：15日至75歲可投保，適用保障最長至80歲，繳費可年繳或月繳。",
+          "claim_field": "key_terms[0]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=11",
+          "page": 11,
+          "quote": "投保年齡   15 日至 75 歲 保障年期   至 80 歲 保費繳付期   每年續保 保費繳付模式   年繳╱月繳"
+        },
+        {
+          "claim_summary": "所有計劃均適用：指定交通工具付費乘客、客運升降機（有例外）、行人交通意外、公眾地方火警或香港天災水浸／山泥傾瀉，可按條款獲指定雙倍保障。",
+          "claim_field": "key_terms[1]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=6",
+          "page": 6,
+          "quote": "雙倍賠償保障  在特定的意外情況下，您將獲得意外身故及斷肢保障、嚴重燒傷保障或永久 完全傷殘保障 （以應付者為準） 的雙倍賠償。同時，就該意外受傷或傷殘 而言，意外醫療支出保障的最高賠償限額也會翻倍 1 ，為您在面對難以掌控的 情況時，提供額外的保障。這些情況 2 是：  •   以需付費之乘客身分乘搭公共交通工具時發生意外，如乘搭巴士、的士、 渡輪和公共小巴等  •   乘搭客用升降機時發生意外 （不包括礦場或建築地盤）  •   在交通意外中以行人身分受傷  •   公共建築物如戲院、酒店和學校等起火  •   在香港境內因天然山泥傾瀉或水浸受傷"
+        },
+        {
+          "claim_summary": "所有計劃均適用：雙倍保障下意外醫療總限可加倍，相關治療分項限額及次數維持原安排。",
+          "claim_field": "key_terms[2]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=6",
+          "page": 6,
+          "quote": "意外醫療支出保障下的物理治療、脊椎治療、跌打和針灸的分項限制維持不變，分項限制包括賠償限額、每日最多診症次數及每次意外 最多診症次數。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：意外醫療費用須於意外後365日內，另受分項限額與合資格治療約束。",
+          "claim_field": "key_terms[3]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=8",
+          "page": 8,
+          "quote": "於發生意外後 365 日內，就各項與該意外相關的醫療費用獲得償付 6 ，受限於意外醫療支出 保障的最高賠償額及下列分項限制："
+        },
+        {
+          "claim_summary": "所有計劃均適用：續保須按時繳費，永明仍可按條文於保單週年日或事前30日書面通知修改或終止。",
+          "claim_field": "key_terms[4]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=17",
+          "page": 17,
+          "quote": "此保單為每年續保計劃但並非保證續保。只要您於保費到期日時已經繳付保費，我們將會在保單周年日為此保單自動續保 另一個保單年度。我們保留在保單周年日或續保前 30 日以書面形式通知您的情況下，修訂保單的保障、保費、限制及條 款和細則 （如適用） ，以及終止保單並退還未到期保費的權利。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：到期未繳保費有31日寬限；屆滿未繳會自到期日失效。",
+          "claim_field": "key_terms[5]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=17",
+          "page": 17,
+          "quote": "如於保費到期日或之前您仍未繳付保費，我們會給予自保費到期日起計 31 日的寬限期，期間此保單仍然會維持生效。在寬 限期屆滿時，若我們尚未收訖有關保費，此保單將會於保費到期日自動失效。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：意外住院及深切治療現金，各按每宗意外最多90日。出院後90日內再住院按條文可合併為同一宗意外。",
+          "claim_field": "key_terms[6]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=18",
+          "page": 18,
+          "quote": "此兩項保障均設有每宗意外賠償限制，最多為 90 日。如果受保人因單一或多次意 外而需多次住院，且其後每次住院均發生在上次出院後 90 日內，則此等住院將被視為同一次意外所致，無論每次住院之 原因為何。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：意外身故及斷肢、嚴重燒傷、永久完全傷殘及骨折合計達保障額100%，保單自動終止。",
+          "claim_field": "key_terms[7]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=18",
+          "page": 18,
+          "quote": "當意外身故及斷肢保障、嚴重燒傷保障、永久及完全傷殘保障及骨折保障的已付或應付總額達到保單保障額的 100% ， 保單將會自動終止。"
+        },
+        {
+          "claim_summary": "所有計劃均適用：手術分類表將前十字韌帶重建列為大型手術。實際運動手術現金仍須符合指定運動、年齡及醫療條款。",
+          "claim_field": "key_terms[8]",
+          "document": "香港永明常守護意外保障計劃官網所連手術表",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-surgery-schedule.pdf#page=12",
+          "page": 12,
+          "quote": "前十字韌帶重建術 大型"
+        },
+        {
+          "claim_summary": "所有計劃均適用：冊子主要不保包括戰爭、恐怖主義、違法或拒捕，恩恤身故保障按例外條款。",
+          "claim_field": "exclusions[0]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "除恩恤身故保障外，我們將不會就直接或間接因下列任何情況所致的或由其而引起的索償發放任何賠償：  1.   戰爭 （不論宣戰或未宣戰） 、叛亂、內戰、任何恐怖主義行為或任何戰爭行動，不論受保人是否積極參與這些活動；  2.   抵觸或試圖抵觸法律之行為或拒捕；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：航空活動通常不保；按條文合資格私人或商用飛機付費乘客例外。",
+          "claim_field": "exclusions[1]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "受保人進入、離開、操作、維修或乘坐任何飛機、空中裝置或運輸工具，惟以作為獲得適當許可的私人飛機及／或商用飛 機的付費乘客 （並非作為飛行員、操作員或機組人員） 除外；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：職業或可牟利運動、深於40米嘅潛水、高於海拔5,000米嘅體育活動同飛躍道按條文不保。",
+          "claim_field": "exclusions[2]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "受保人以專業身分從事某項運動或將能夠透過從事此類運動而賺取收入或報酬；  7.   從事以下運動或活動：  a.   40 米以上的深海潛水；  b.   於海拔 5,000 公尺以上的體育活動；或  c.   飛躍道；"
+        },
+        {
+          "claim_summary": "所有計劃均適用：既有情況通常不保；牙科限意外損傷天然牙齒而醫療上需要嘅指定護理，假牙及相關費用除外。",
+          "claim_field": "exclusions[3]",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=19",
+          "page": 19,
+          "quote": "意外發生前存在的任何已存在的情況、任何身體缺陷或虛弱；  16.   牙科護理或手術治療，除非因意外受傷而需要維持天然牙齒健康 （不包括假牙和相關費用） ；或"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "同一指定年齡組別保費為定額，保費金額非保證。",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=11",
+          "page": 11,
+          "quote": "保費結構 同一指定年齡組別的保費為定額但非保證"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "兒童（15日至17歲）冊子所列四個計劃金額為 計劃1：HK$1,288；計劃2：HK$2,288；計劃3：HK$4,388；計劃4：HK$6,188。表內未列付款頻率。",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=11",
+          "page": 11,
+          "quote": "兒童 (15日至17歲) 1,288 2,288 4,388 6,188"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "成年（18歲至70歲）冊子所列四個計劃金額為 計劃1：HK$1,988；計劃2：HK$3,588；計劃3：HK$6,788；計劃4：HK$9,488。表內未列付款頻率。",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=11",
+          "page": 11,
+          "quote": "成年 (18歲至70歲) 1,988 3,588 6,788 9,488"
+        },
+        {
+          "claim_field": "premium_notes",
+          "claim_summary": "樂齡（71歲至79歲）冊子所列四個計劃金額為 計劃1：HK$2,988；計劃2：HK$5,388；計劃3：HK$10,088；計劃4：HK$14,288。表內未列付款頻率。",
+          "document": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=11",
+          "page": 11,
+          "quote": "樂齡 (71歲至79歲) 2,988 5,388 10,088 14,288"
+        }
+      ],
       "coverage": [
         {
-          "item": "保障資料",
-          "limit": "未核實：尚未確認與本紀錄相符的現行香港產品及保障文件。"
+          "item": "基本保障額（意外身故、斷肢等）",
+          "limit": "計劃1：最高 HK$500,000；計劃2：最高 HK$1,000,000；計劃3：最高 HK$2,000,000；計劃4：最高 HK$3,000,000；受指定保障共同上限及傷項比例限制。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "保障額 500,000 1,000,000 2,000,000 3,000,000"
+        },
+        {
+          "item": "意外醫療費用",
+          "limit": "計劃1：每宗意外最高 HK$20,000；計劃2：每宗意外最高 HK$40,000；計劃3：每宗意外最高 HK$80,000；計劃4：每宗意外最高 HK$120,000；受分項限額及醫療條件限制。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "意外醫療支出保障（每宗意外）20,000 40,000 80,000 120,000 分項限制："
+        },
+        {
+          "item": "非手術後復康治療分項",
+          "limit": "計劃1：每次 HK$500，每宗最多8次（每日最多一次）；計劃2：每次 HK$800，每宗最多10次（每日最多一次）；計劃3：每次 HK$1,000，每宗最多10次（每日最多一次）；計劃4：每次 HK$1,200，每宗最多10次（每日最多一次）；受意外醫療總限額限制。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "分項限制： 物理治療   /   脊椎治療   /   跌打   /   針灸  (   每日最多一次診症   )  每次診症 500  每宗意外 8 次 每次診症 800  每宗意外 10 次 每次診症 1,000  每宗意外 10 次 每次診症 1,200  每宗意外 10 次"
+        },
+        {
+          "item": "復康治療補貼",
+          "limit": "計劃1：每宗意外最高 HK$1,000；計劃2：每宗意外最高 HK$2,000；計劃3：每宗意外最高 HK$4,000；計劃4：每宗意外最高 HK$6,000；只處理合資格非手術後復康剩餘費用。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "復康治療補貼（每宗意外）1,000 2,000 4,000 6,000"
+        },
+        {
+          "item": "意外住院現金",
+          "limit": "計劃1：每日 HK$500（每宗意外最多90日）；計劃2：每日 HK$1,000（每宗意外最多90日）；計劃3：每日 HK$2,000（每宗意外最多90日）；計劃4：每日 HK$3,000（每宗意外最多90日）",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "意外住院現金 （每宗意外）   每日 500  最多 90 日 每日 1,000  最多 90 日 每日 2,000  最多 90 日 每日 3,000  最多 90 日"
+        },
+        {
+          "item": "醫療用品津貼",
+          "limit": "計劃1：每宗意外最高 HK$2,000；計劃2：每宗意外最高 HK$4,000；計劃3：每宗意外最高 HK$6,000；計劃4：每宗意外最高 HK$8,000；須符合指定同一意外已付保障條件。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "醫療用品津貼（每宗意外）2,000 4,000 6,000 8,000"
+        },
+        {
+          "item": "恩恤身故保障",
+          "limit": "計劃1：保障額 HK$5,000；計劃2：保障額 HK$10,000；計劃3：保障額 HK$20,000；計劃4：保障額 HK$30,000",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "恩恤身故保障 5,000 10,000 20,000 30,000"
+        },
+        {
+          "item": "教育基金",
+          "limit": "計劃1：最高 HK$100,000（兒童保障；每保單一次）；計劃2：最高 HK$200,000（兒童保障；每保單一次）；計劃3：最高 HK$400,000（兒童保障；每保單一次）；計劃4：最高 HK$600,000（兒童保障；每保單一次）",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=13",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 13,
+          "quote": "教育基金 100,000 200,000 400,000 600,000"
+        },
+        {
+          "item": "運動手術現金（複雜或大型）",
+          "limit": "計劃1：每宗最高 HK$10,000（成年保障；指定運動及符合醫療需要）；計劃2：每宗最高 HK$20,000（成年保障；指定運動及符合醫療需要）；計劃3：每宗最高 HK$40,000（成年保障；指定運動及符合醫療需要）；計劃4：每宗最高 HK$60,000（成年保障；指定運動及符合醫療需要）",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=13",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 13,
+          "quote": "運動手術現金 （每宗意外）  •   複雜   /   大型：   10,000   20,000   40,000   60,000"
+        },
+        {
+          "item": "深切治療現金",
+          "limit": "計劃1：每日 HK$500（樂齡保障；每宗意外最多90日）；計劃2：每日 HK$1,000（樂齡保障；每宗意外最多90日）；計劃3：每日 HK$2,000（樂齡保障；每宗意外最多90日）；計劃4：每日 HK$3,000（樂齡保障；每宗意外最多90日）",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=13",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 13,
+          "quote": "深切治療現金 （每宗意外）   每日 500  最多 90 日 每日 1,000  最多 90 日 每日 2,000  最多 90 日 每日 3,000  最多 90 日"
+        },
+        {
+          "item": "指定意外雙倍賠償",
+          "limit": "所有計劃均適用：指定意外可按條款倍增適用身故及斷肢、嚴重燒傷或永久完全傷殘保障，同宗意外醫療總限亦加倍。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=6",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 6,
+          "quote": "在特定的意外情況下，您將獲得意外身故及斷肢保障、嚴重燒傷保障或永久 完全傷殘保障 （以應付者為準） 的雙倍賠償。同時，就該意外受傷或傷殘 而言，意外醫療支出保障的最高賠償限額也會翻倍 1"
+        },
+        {
+          "item": "骨折保障上限",
+          "limit": "所有計劃均適用：骨折最高賠償為各計劃保障額20%。意外身故及斷肢、嚴重燒傷、永久完全傷殘及骨折共用同一保障額。",
+          "source_url": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=12",
+          "document_name": "香港永明《常守護意外保障計劃》繁中冊子 9010295-C/08-2025",
+          "page": 12,
+          "quote": "在此保障一覽表中，意外身故及斷肢保障、嚴重燒傷保障、永久及完全傷殘保障各自所列明的 「保障額」 ， 及骨折保障則列明為 「保障額的 20% 」 。即無論發生多少次意外，上述所有保障的共同最高賠償金額受限於保單 的同一及唯一保障額，而骨折保障的賠償上限為保障額的 20% 。"
         }
       ],
       "insurer_zh": "香港永明金融",
       "review_notes": [
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
         "2026-12-02：官方有其他意外保計劃，未確認與「自在生活意外保」為同一產品。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。",
-        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。"
+        "2026-12-04：清除未證實係同款現行版嘅網站文件標籤，原名及身份線索留於逐款核對紀錄。",
+        "2026-12-04：以永明香港現行常守護產品頁（網址尾有斜線）直接連出嘅繁中冊子及手術分類表核對。此比較入口現展示常守護四個計劃；舊「自在生活」名稱未有保單可對應。",
+        "2026-12-04：冊子分開列4個級別、3個年齡組別嘅保費。同冊列年繳或月繳，但金額表未標付款頻率，已保留冊子「保費」金額原貌並維持正式報價待核。完整主約及批註按持有文件。"
       ],
-      "record_status": "unverified",
+      "record_status": "active",
       "premium_available": false,
-      "note": "舊記錄稱「自在生活意外保」。永明香港官網列「常守護」同意外附加保障；原名稱與香港保單嘅對應待查。"
+      "note": "此頁收錄香港永明現行「常守護意外保障計劃」。歷史資料「自在生活意外保」同本計劃嘅關係仍待證實。",
+      "official_buy_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/",
+      "source_document_version": "9010295-C/08-2025；官網連出的繁中產品冊及手術分類表",
+      "last_verified_at": "2026-12-04"
     },
     {
       "id": "high-end-zurich-medelite",

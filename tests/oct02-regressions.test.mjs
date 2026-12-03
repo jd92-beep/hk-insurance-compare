@@ -61,10 +61,17 @@ test('confirmed dead purchase links remain disabled unless a reviewed replacemen
   'motor-blue-cross':'https://www.bluecross.com.hk/en/smartProDrive/Information',
   'domestic-helper-fwd':'https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/',
   'domestic-helper-hsbc':'https://www.hsbc.com.hk/insurance/products/home/helper/',
+  'life-chubb-life':'https://www.chubb.com/hk-zh/personal/wisechoice-term-life-protector.html',
+  'critical-illness-chubb-life':'https://www.chubb.com/hk-zh/personal/cie.html',
+  'accident-sun-life':'https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/',
  };
  for(const row of changes){
   const product=get(row.id);const replacement=reviewedReplacements[row.id];
   assert.equal(purchaseUrl(product),replacement || row.new || undefined);
-  if(replacement){assert.ok(product.source_urls.includes(replacement));assert.ok(product.review_notes.some(n=>n.includes('2026-12-02')));}
+  if(replacement){
+   assert.notEqual(replacement,row.old);
+   assert.ok(product.source_urls.includes(replacement));
+   assert.ok(product.review_notes.some(note=>/2026-12-0[24]/.test(note)));
+  }
  }
 });

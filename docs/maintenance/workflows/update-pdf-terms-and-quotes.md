@@ -89,7 +89,7 @@ node --experimental-strip-types scripts/check_pdf_excerpts.mjs --ref travel-fwd 
 
 在 [pdf-version-evidence.json](../../review/pdf-version-evidence.json) 用 `/docs/brochures/<檔名>.pdf` 作鍵。`source_url` 係官方產品頁或認可名單，`document_url` 係下載所得嘅最終 PDF 網址。`scope` 記渠道、語言、級別、文件類型同已確認嘅適用期。`sha256` 係對上嘅本機檔案指紋，`checked_at` 係實際查閱日。按上述結果揀 `status`。
 
-- `matches-current-official-link` 只記該查閱日及範圍內嘅官方連結同檔案相符。
+- `matches-current-official-link` 只記該查閱日及範圍內嘅官方連結同檔案相符。 官網可以提早發布下一年度保障表，例如保柏 VTop 2027年1月1日版。分開記查閱日、版號同適用日；比較現行保障用對應版本，新版原文標明起用日。
 - `historical-product-withdrawn` 要有停售證據。無法提供現行 `document_url` 時保留空字串。
 - 其他結果寫入本輪版本清單，參考 [上輪 CSV](../../review/2026-12-03-pdf-version-register.csv)。生成審核表會維持 `unverified`。改咗檔案 bytes 要重新核實，再寫入新 SHA-256。
 

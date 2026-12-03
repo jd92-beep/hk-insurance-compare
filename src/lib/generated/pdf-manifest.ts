@@ -103,6 +103,7 @@ export const PDF_DOCUMENT_HASHES: Readonly<Record<string, string>> = {
   "/docs/brochures/fwd-mytravel_insurance_brochure_updated.pdf": "fd8bd27baa383211c0bda018c9b23f9b509c1d25ea80f02fee65df41815b0ce3",
   "/docs/brochures/fwd-vprime-premier.pdf": "c86d11166b8a6ae290fc9961606d90e501cb731e352fc834be352e728888b1a6",
   "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf": "86ef4fad30ab252c4461d9a03b389d3777eff8f7c6ac7de4cb6145724ee810c2",
+  "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf": "c43653225a369d5a63a204d52f37c06f0c24f0147062d70138284d8056375ed7",
   "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf": "21a26807a15aa6dd61032571311f5702958a9a8cc4bd64c761f7084a0c68180b",
   "/docs/brochures/high-end-aia-ceo-en-hk.pdf": "cf093c9547548f512b6a8668f03a498e6066047a6242c8d79e9e263e808eef6e",
   "/docs/brochures/high-end-bupa-elite-app-hk.pdf": "a67cf937681bced2a44daf9fe1a7ad6583ba83c41a8febd9646a481622b7a396",

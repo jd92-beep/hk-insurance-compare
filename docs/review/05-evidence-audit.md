@@ -2,16 +2,16 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`40e6fba8ec3913f8bd8e7e625af55dba35df7bad4737d975102cf0de8015dda6`。
+審核日期：2026-12-04；資料 SHA-256：`89c666feb3f89fab0301312804571c8a92126e8e6821ce944b37249f75ecbb17`。
 
-162 款產品、11 類、225 份 PDF；逐項檢查 3323 個保障／citation 引用。
+162 款產品、11 類、226 份 PDF；逐項檢查 3335 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1458 |
-| literal-match | 889 |
+| external-only | 1449 |
+| literal-match | 910 |
 | missing-source | 765 |
 | no-quote | 9 |
 | no-text | 36 |
@@ -154,7 +154,7 @@
 | pet-avo | pet | 0 | 1 | 0 | 未核實 |
 | pet-fwd | pet | 5 | 0 | 0 | 未核實 |
 | domestic-helper-starr | domestic-helper | 0 | 1 | 0 | 未核實 |
-| domestic-helper-generali | domestic-helper | 0 | 0 | 0 | 未核實 |
+| domestic-helper-generali | domestic-helper | 21 | 0 | 0 | 未核實 |
 | domestic-helper-hsbc | domestic-helper | 3 | 0 | 0 | 未核實 |
 | motor-directasia | motor | 0 | 1 | 0 | 未核實 |
 | motor-bowtie | motor | 0 | 15 | 0 | 未核實 |
@@ -295,6 +295,7 @@
 | `fwd-mytravel_insurance_brochure_updated.pdf` | 未核實 | — | — |
 | `fwd-vprime-premier.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
 | `generali-hk-bravo-travel-protector-btj-202505.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.generali.com.hk/EN_US/travel-and-study-aboard/bravo-travel-protector) |
+| `generali-hk-domestic-helper-dhip-202407.pdf` | 未核實 | — | — |
 | `hang-seng-hk-chubb-travelsure-single-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.hangseng.com/zh-cn/personal/insurance-mpf/travel-ins/travelsure/) |
 | `high-end-aia-ceo-en-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/en/products/health/ceo-medical-plan-5-series) |
 | `high-end-bupa-elite-app-hk.pdf` | 未核實 | — | — |

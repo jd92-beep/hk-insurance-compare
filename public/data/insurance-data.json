@@ -31147,112 +31147,215 @@
         "僱員補償為基本保障；指定個人意外及住院保障隨基本保障提供，門診須額外繳費並列入承保表。",
         "補聘和臨時家傭費用均附帶有效索償等條件。",
         "官網英文主約版本為 DHIP / 202407；保費及個別附表須向忠意香港查詢。",
-        "第2節休息日個人意外保障於家傭60歲生日當日或緊接其後嘅續保日終止；同一事故只會支付身故或永久傷殘其中一項。"
+        "第2節休息日個人意外保障於家傭60歲生日當日或緊接其後嘅續保日終止；同一事故只會支付身故或永久傷殘其中一項。",
+        "第4節自選嘅家傭盜竊保障：因受保家居財物被竊、指定配件損壞而要換鎖，每宗最高 HK$500，整項保障每保險期最高 HK$8,000。",
+        "第2節永久傷殘按承保表保額同保單傷殘賠償表所列百分比計算。",
+        "第3節住院保障於家傭60歲生日當日或緊接之後嘅續保日終止。",
+        "第4節自選門診於家傭60歲生日當日或緊接之後嘅續保日終止。"
       ],
       "exclusions": [
-        "保單一般不保投保申請日期前已存在的損傷、疾病或病症；詳見所有適用條款。",
-        "住院及自選門診部分不保投保生效首15日或之前發生的疾病；該兩部分另列心臟病、癌症等不保項目。",
-        "個人意外部分適用休息日及香港地域等條件；指定專業運動及高風險活動不保。",
-        "第2節個人意外不保工作日嘅事故，亦不保已受第1節僱員補償保障嘅傷亡；另有限制指定運動、活動及相關病況。"
+        "一般不保事項包括投保申請日期前已存在嘅傷患、疾病或病症。",
+        "第3節住院：不保保險生效前或起保後第15日或之前已出現嘅疾病。",
+        "第4節自選門診：不保保險生效前或起保後第15日或之前已出現嘅疾病。",
+        "第2節不保工作日意外或由第1節僱員補償已承保嘅傷亡，另有疾病、指定運動及高風險活動限制。",
+        "第3節住院另有指定不保，包括精神或神經疾病、先天性異常或畸形、心臟病及癌症。",
+        "第4節自選門診另有指定不保，包括精神或神經疾病、先天性異常或畸形、心臟病及癌症。"
       ],
       "documents_found": [
-        "忠意香港官方家傭安心保專頁（2025-2026 版，generali.com.hk）",
-        "Generali Maid Insurance Policy Wording"
+        "忠意香港家庭僱傭保險單 DHIP / 202407（香港英文同版副本）",
+        "忠意香港家庭僱傭保險產品小冊子（官網連結，未標生效日期）"
       ],
       "source_urls": [
         "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance",
-        "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf"
+        "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf",
+        "https://www.insudoc.com/dl/7191.pdf"
       ],
       "citations": [
         {
-          "claim_field": "exclusions",
-          "claim_summary": "投保前已有病症、住院及門診15日疾病不保和相關不保事項",
-          "document": "Domestic Helper Insurance Policy DHIP/202407",
+          "claim_summary": "休息日意外身故及永久傷殘：忠意香港產品頁列最高 HK$100,000。",
+          "claim_field": "coverage[1]",
+          "document": "忠意香港家庭僱傭保險官方產品頁",
           "page": null,
-          "quote": "Disease originating before or on the fifteenth day; pre-existing injury or sickness before proposal.",
-          "url": "https://www.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf"
+          "url": "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance",
+          "quote": ""
+        },
+        {
+          "claim_summary": "產品小冊子參考：住院上限 HK$25,000、手術每宗最高 HK$12,500、雜項每日最高 HK$250。實際以承保表為準。",
+          "claim_field": "coverage[3]",
+          "document": "忠意家庭僱傭保險產品小冊子（官網連結，未標生效日期）",
+          "page": null,
+          "url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
+          "quote": ""
+        },
+        {
+          "claim_summary": "第4節自選嘅家傭盜竊保障：因受保家居財物被竊、指定配件損壞而要換鎖，每宗最高 HK$500，整項保障每保險期最高 HK$8,000。",
+          "claim_field": "key_terms[4]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "quote": "The Company will also indemnify the Insured up to HK$500 any one Accident for the costs of replacing lock due to theft of Insured’s Home Contents incurring damage to door / cabinet / drawer. The Company will not pay more than HK$8,000 for Fidelity Protection during any one Period of Insurance."
+        },
+        {
+          "claim_summary": "第2節永久傷殘按承保表保額同保單傷殘賠償表所列百分比計算。",
+          "claim_field": "key_terms[5]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=6",
+          "page": 6,
+          "quote": "The Company will pay the respective percentage of the Sum Insured specified in the Schedule as described below."
         },
         {
           "claim_summary": "僱員補償為基本保障；指定個人意外及住院保障隨基本保障提供，門診須額外繳費並列入承保表。",
           "claim_field": "key_terms[0]",
-          "document": "忠意香港家庭僱傭保險英文主約 DHIP / 202407",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=1",
           "page": 1,
-          "url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=1",
-          "quote": ""
+          "quote": "Section 1 - Employees’ Compensation is the primary cover of this Policy, coverage under this Section is operative on payment of Premium as stated in the Schedule. Section 2 - Personal Accident is provided, together with Section 1, at no extra Premium. Section 3 - Hospitalisation Expenses is provided, together with Section 1, at no extra Premium. Section 4 - Out-patient (Clinical) Expenses is an optional cover of this Policy and is operative only if so specified in the Schedule on payment of extra Premium."
         },
         {
           "claim_summary": "第2節休息日個人意外保障於家傭60歲生日當日或緊接其後嘅續保日終止；同一事故只會支付身故或永久傷殘其中一項。",
           "claim_field": "key_terms[3]",
-          "document": "忠意香港家傭保單 DHIP / 202407（官方可讀索引）",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=7",
           "page": 7,
-          "url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
-          "quote": ""
+          "quote": "The Company will only pay for either Item 1 - Death or Item 2 - Permanent Disability in respect of any one Accident. c)   Any benefit payable under this Section will be paid to the Domestic Helper or to the Domestic Helper’s legal personal representatives. Receipt of the benefit by the Domestic Helper or the legal personal representatives will discharge the Company’s liability under this Section. This insurance will not be assignable and may not be made subject to any lien or charge or trust.  d)   The cover under this Section will cease on the renewal date of this Policy coincident with or immediately following the Domestic Helper’s 60 th  birthday."
         },
         {
-          "claim_summary": "第2節個人意外不保工作日嘅事故，亦不保已受第1節僱員補償保障嘅傷亡；另有限制指定運動、活動及相關病況。",
+          "claim_summary": "第3節住院保障於家傭60歲生日當日或緊接之後嘅續保日終止。",
+          "claim_field": "key_terms[6]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "quote": "The cover under this Section will cease on the renewal date of this Policy coincident with or immediately following the Domestic Helper’s 60th birthday."
+        },
+        {
+          "claim_summary": "第4節自選門診於家傭60歲生日當日或緊接之後嘅續保日終止。",
+          "claim_field": "key_terms[7]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "quote": "The cover under this extension will cease on the renewal date of this Policy coincident with or immediately following the Domestic Helper’s 60th birthday."
+        },
+        {
+          "claim_summary": "一般不保事項包括投保申請日期前已存在嘅傷患、疾病或病症。",
+          "claim_field": "exclusions[0]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=10",
+          "page": 10,
+          "quote": "pre-existing injury, disease, illness or sickness prior to the date of Proposal to this insurance."
+        },
+        {
+          "claim_summary": "第3節住院：不保保險生效前或起保後第15日或之前已出現嘅疾病。",
+          "claim_field": "exclusions[1]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "quote": "disease, illness or sickness which originated before or on the fifteenth (15th) day from the inception of this insurance."
+        },
+        {
+          "claim_summary": "第4節自選門診：不保保險生效前或起保後第15日或之前已出現嘅疾病。",
+          "claim_field": "exclusions[2]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=10",
+          "page": 10,
+          "quote": "disease, illness or sickness which originated before or on the fifteenth (15th) day from the inception of this insurance."
+        },
+        {
+          "claim_summary": "第2節不保工作日意外或由第1節僱員補償已承保嘅傷亡，另有疾病、指定運動及高風險活動限制。",
           "claim_field": "exclusions[3]",
-          "document": "忠意香港家傭保單 DHIP / 202407（官方可讀索引）",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=7",
           "page": 7,
-          "url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
-          "quote": ""
+          "quote": "EXCLUSIONS   (applicable to Section 2) This Section will not cover death, Disabilities or expenses arising directly or indirectly from  a)   disease, illness or sickness of any kind.  b)   physical or mental defect or infirmity of any kind. c)   the Domestic Helper engaging in any kind of sport in a professional capacity or where the Domestic Helper would or could earn any remuneration from engaging in such sport.  d)   the Domestic Helper engaging in or taking part in the following activities: 1)   racing or competition of any kind (other than on foot or whilst swimming or whilst sailing within Hong Kong territorial waters), or 2)   mountaineering or rock climbing using ropes or guides, pot-holing, or 3)   underwater activities necessitating the use of underwater breathing apparatus, or 4)   parachuting, sky diving, hand-gliding, ballooning, or 5)   bungee jumping of any kind, or 6)   winter sports of any kind (other than ice-skating),   or 7)   motor cycling as driver or passenger, or 8)   any other dangerous sports or activities.  e)   Accident or bodily injury 1)   insured by Section 1 - Employees’ Compensation of this Policy; or 2)   occurring during the working days of the Domestic Helper."
+        },
+        {
+          "claim_summary": "第3節住院另有指定不保，包括精神或神經疾病、先天性異常或畸形、心臟病及癌症。",
+          "claim_field": "exclusions[4]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "quote": "nervous or mental disease or disorder, venereal disease, congenital anomalies and deformities, infertility, sterilisation, heart disease or cancer."
+        },
+        {
+          "claim_summary": "第4節自選門診另有指定不保，包括精神或神經疾病、先天性異常或畸形、心臟病及癌症。",
+          "claim_field": "exclusions[5]",
+          "document": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "quote": "nervous or mental disease or disorder, venereal disease, congenital anomalies and deformities, infertility, sterilisation, heart disease or cancer."
         }
       ],
       "coverage": [
         {
           "item": "僱員補償",
-          "limit": "工作期間及因工作引起的僱員補償法律責任；按條例、保單及保單附表。",
-          "source_url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "document_name": "忠意家庭僱傭保險產品小冊子（官網連結，未標生效日期）",
-          "page": null,
-          "quote": "Liability under Employees’ Compensation Ordinance as required by the Ordinance."
+          "limit": "家傭因工作受傷、患病或死亡所引致嘅僱主法律責任，按《僱員補償條例》、適用法律、保單及承保表。",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=2",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "page": 2,
+          "quote": "shall sustain bodily injury or death by Accident occurring or Disease contracted during the Period of Insurance within the Geographical Area and arising out of and in the course of his employment by the Insured in the Business THE COMPANY WILL subject to Policy Limit of Indemnity and to the terms exceptions and conditions contained in or endorsed on this Policy (all of which are hereinafter collectively referred to as “the Terms of this Policy”) indemnify the Insured against his legal liability in respect of such bodily injury or death under the Ordinance and independently of the Ordinance"
         },
         {
           "item": "休息日意外身故及永久傷殘",
-          "limit": "香港休息日發生嘅指定意外，須於事故後12個月內引致身故或指定永久傷殘；產品頁列最高 HK$100,000。永久傷殘按承保表及傷殘比例計算。",
-          "source_url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=6",
-          "document_name": "忠意香港家傭保單 DHIP / 202407（官方可讀索引）",
+          "limit": "香港休息日受保意外後12個月內身故或永久傷殘。金額按承保表；傷殘另按傷殘比例。忠意香港產品頁列最高 HK$100,000。",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=6",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
           "page": 6,
-          "quote": ""
+          "quote": "Item 1 - Death  The Company will pay the benefit in accordance with the Sum Insured specified in the Schedule if the Domestic Helper sustains death as a direct result of Accidental bodily injury caused by external violent and visible means in Hong Kong during the rest days and during the Period of Insurance provided that the death occurs within twelve (12) months of the date of Accident."
         },
         {
           "item": "意外牙科",
           "limit": "香港休息日受保意外造成嘅牙科治療，每保險期最高 HK$2,500；須由香港合資格註冊牙醫治療，已由其他渠道賠付嘅費用只按餘額處理。",
-          "source_url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
-          "document_name": "忠意香港家傭保單 DHIP / 202407（官方可讀索引）",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=7",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
           "page": 7,
-          "quote": ""
+          "quote": "Accidental Dental Expenses  The Company will, subject to the terms, exclusions and conditions, pay the reasonable and necessary dental expenses up to HK$2,500 for any one Period of Insurance actually incurred by the Domestic Helper for oral treatment as a direct result of Accidental bodily injury caused by external violent and visible means in Hong Kong during the rest days and during the Period of Insurance provided that such treatment is received in Hong Kong from legally qualified and registered dentists. If the Domestic Helper is entitled to benefit payable under any other sources or insurance policies, the benefit payable will be limited to the balance of expenses not covered by such other sources or insurance policies."
         },
         {
           "item": "住院及手術",
-          "limit": "最高HK$25,000；手術每次事故HK$12,500，雜項住院開支每日HK$250；須符合醫療需要和條款。",
-          "source_url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "document_name": "忠意家庭僱傭保險產品小冊子（官網連結，未標生效日期）",
-          "page": null,
-          "quote": "Hospitalisation HK$25,000; surgery HK$12,500 per event; miscellaneous expenses HK$250 per day."
+          "limit": "第3節合資格香港住院及手術開支以承保表為準。產品小冊子參考：住院上限 HK$25,000，手術每宗最高 HK$12,500，雜項住院開支每日最高 HK$250。",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "page": 8,
+          "quote": "pay the reasonable and necessary hospitalisation expenses actually incurred in Hong Kong by the Domestic Helper during the Period of Insurance while as a registered in-patient being confined in the Hospital for treatment or surgery."
         },
         {
           "item": "遣送及補聘",
-          "limit": "符合死亡、受傷或醫療原因的遣送費用最高HK$25,000；有有效遣送索償並符合條件時，補聘家傭最高HK$5,000。",
-          "source_url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "document_name": "忠意家庭僱傭保險產品小冊子（官網連結，未標生效日期）",
-          "page": null,
-          "quote": "Repatriation HK$25,000; replacement helper HK$5,000 following a valid repatriation claim."
+          "limit": "每保險期合資格遣送上限 HK$25,000。嚴重傷病須由註冊醫生證明無法工作；適用指定交通及香港出發條件。獲有效遣送索償後，合資格補聘家傭開支每保險期最高 HK$5,000。",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "page": 8,
+          "quote": "Repatriation Expenses  The Company will, subject to the terms, exclusions and conditions, pay the reasonable and necessary expenses actually incurred up to HK$25,000 for any one Period of Insurance in respect of 1)   the repatriation of the Domestic Helper to the country of origin in the event of serious sickness or injury resulting in the Domestic Helper’s being certified by legally qualified and registered medical practitioners as medically unfit to work, provided that such repatriation will be on a scheduled flight (economy class) and will include any transportation for ambulance transfer to and from the airport; or 2)   the Domestic Helper’s post-mortem treatment and transportation of mortal remains to the airport nearest to the place of burial in the Domestic Helper’s country of origin. This Extra Benefit does not cover nor apply to any event which is caused directly or indirectly by or which results from any repatriation or transportation of mortal remains originating outside Hong Kong. Claim for the expenses must be supported by official receipts from recognised service providers.  Replacement Helper Expenses  The Company will pay the reasonable and necessary expenses actually incurred up to HK$5,000 for any one Period of Insurance to employ a new domestic helper if the Insured repatriates the Domestic Helper or returns the mortal remains to the Domestic Helper’s country of origin and a valid claim is payable under the Extra Benefit - “Repatriation Expenses” of this Section."
         },
         {
           "item": "臨時家傭費用",
-          "limit": "符合受保住院超過連續3日及有效住院索償等條件，由第4日起每日最高HK$250，總額最高HK$5,000。",
-          "source_url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "document_name": "忠意家庭僱傭保險產品小冊子（官網連結，未標生效日期）",
-          "page": null,
-          "quote": "Temporary helper HK$5,000, up to HK$250 a day from day four of qualifying hospitalisation."
+          "limit": "合資格住院超過連續3日而住院索償有效，由第4日起每日最高 HK$250，每保險期最高 HK$5,000。",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "page": 8,
+          "quote": "Temporary Domestic Helper Expenses  The Company will pay the reasonable and necessary expenses actually incurred up to HK$250 per day and a maximum of HK$5,000 for any one Period of Insurance to hire a temporary domestic helper during the period that the Domestic Helper being confined in the Hospital as a registered in-patient for treatment or surgery, provided that the period of hospitalisation is longer than three (3) consecutive days and a valid claim in respect of hospitalisation expenses is payable under this Section. The Company will not pay any expense for the first three (3) days of each period that the Domestic Helper being confined in the Hospital."
         },
         {
           "item": "門診（自選）",
-          "limit": "自選門診總額 HK$5,000。指定香港診所醫療每次最高 HK$200；跌打有獨立限額。須額外投保並受承保表及保單限制。",
-          "source_url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=9",
-          "document_name": "忠意香港家庭僱傭保險英文主約 DHIP / 202407",
+          "limit": "自選門診每保險期最高 HK$5,000，須額外投保及列入承保表。合資格香港診所診療每日每次最高 HK$200；跌打每日每次最高 HK$100，每保單年最高 HK$500。",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
           "page": 9,
-          "quote": ""
+          "quote": "Section 4 - Out-patient (Clinical) Expenses (Optional Cover)  Section 4 is an optional cover of this Policy. It is operative only if so specified in the Schedule.  COVER  The Company will pay the reasonable and necessary clinical expenses actually incurred in Hong Kong by the Domestic Helper during the Period of Insurance from a clinic for medical treatment carried out by a legally qualified and registered medical practitioner, up to a maximum of HK$200 per visit per day. This also covers bonesetters’ fees up to HK$100 per visit per day with a maximum of HK$500 per policy year. The Company will not pay more than HK$5,000 for Out-Patient Expenses during the Period of Insurance."
+        },
+        {
+          "item": "借貸保障（第4節自選門診附加保障）",
+          "limit": "第4節自選保障生效時，因家傭身故或完全永久傷殘而無法償還、有證明文件嘅借款，每保險期最高 HK$10,000。",
+          "quote": "Loan Protection  The amount of any financial loan the Insured makes to the Domestic Helper which cannot be repaid due to death or Permanent Total Disability of the Domestic Helper provided that satisfactory documented evidence of the loan is provided. The Company will not pay more than HK$10,000 for Loan Protection during any one Period of insurance.",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "page": 9
+        },
+        {
+          "item": "家傭盜竊（第4節自選門診附加保障）",
+          "limit": "第4節自選保障生效時，合資格家居財物遭家傭於受僱處所盜竊，每宗最高 HK$3,000，須符合承保財物和報案條件。",
+          "quote": "Fidelity Protection  The Company will provide indemnity to the Insured for loss of Insured’s Home Contents due to theft from the place of employment by the Domestic Helper during the employment of the Domestic Helper with the Insured. The Company shall pay up to HK$3,000 any one Accident of Home Contents.",
+          "source_url": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "document_name": "忠意香港家庭僱傭保險單 DHIP / 202407",
+          "page": 9
         }
       ],
       "insurer_zh": "忠意保險",
@@ -31262,7 +31365,8 @@
       "review_notes": [
         "2026-12-02：根據官網所連結產品小冊子及保單DHIP/202407核對所列保障與不保事項；小冊子未標生效日期，舊紀錄與現行產品的歷史對應及現行保費尚未確認。",
         "2026-12-02：小冊子及保單可讀擷取分別為2026-09-08及2026-10-09快取；即日直接下載受阻，最新文件及保費仍需向保險公司確認。",
-        "2026-12-04：官方索引第6–7頁核到第2節意外、年齡終止、傷殘金額及牙科分項。原檔仍回覆403，未加站內高亮。"
+        "2026-12-04：官方索引第6–7頁核到第2節意外、年齡終止、傷殘金額及牙科分項。原檔仍回覆403，未加站內高亮。",
+        "2026-12-04：公開副本已對照忠意香港官方索引同版 DHIP / 202407，用實體頁碼高亮。官方連結仍回覆403；個別保費、承保表及批註待核。"
       ]
     },
     {

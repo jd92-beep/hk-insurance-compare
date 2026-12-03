@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "40e6fba8ec3913f8bd8e7e625af55dba35df7bad4737d975102cf0de8015dda6",
+  "source_dataset_sha256": "89c666feb3f89fab0301312804571c8a92126e8e6821ce944b37249f75ecbb17",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 225,
-    "coverage_rows": 2078,
+    "pdfs": 226,
+    "coverage_rows": 2080,
     "entry_statuses": {
-      "literal-match": 889,
+      "literal-match": 910,
       "not-found": 166,
-      "external-only": 1458,
+      "external-only": 1449,
       "missing-source": 765,
       "no-text": 36,
       "no-quote": 9
@@ -1391,6 +1391,15 @@
         "scope": "忠意香港投保文件庫 Bravo Travel Protector 保單 BTJ/202505；按保單附表選項，與其他 Generali 旅保分開。",
         "checked_at": "2026-12-03"
       }
+    },
+    {
+      "path": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf",
+      "sha256": "c43653225a369d5a63a204d52f37c06f0c24f0147062d70138284d8056375ed7",
+      "bytes": 416065,
+      "latest_version_status": "unverified",
+      "pages": 13,
+      "pdf_metadata_date": "D:20240606205152+08'00'",
+      "text_pages": 13
     },
     {
       "path": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf",
@@ -33904,10 +33913,12 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance",
-        "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf"
+        "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf",
+        "https://www.insudoc.com/dl/7191.pdf"
       ],
       "counts": {
-        "external-only": 11
+        "literal-match": 21,
+        "external-only": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33916,70 +33927,88 @@
           "kind": "coverage",
           "index": 0,
           "item": "僱員補償",
-          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "休息日意外身故及永久傷殘",
-          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=6",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=6",
           "page": 6,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "意外牙科",
-          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=7",
           "page": 7,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "住院及手術",
-          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "遣送及補聘",
-          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "臨時家傭費用",
-          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "門診（自選）",
-          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=9",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
           "page": 9,
-          "status": "external-only",
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 7,
+          "item": "借貸保障（第4節自選門診附加保障）",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 8,
+          "item": "家傭盜竊（第4節自選門診附加保障）",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 0,
-          "item": "投保前已有病症、住院及門診15日疾病不保和相關不保事項",
-          "source": "https://www.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf",
+          "item": "休息日意外身故及永久傷殘：忠意香港產品頁列最高 HK$100,000。",
+          "source": "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance",
           "page": null,
           "status": "external-only",
           "flags": []
@@ -33987,28 +34016,118 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "僱員補償為基本保障；指定個人意外及住院保障隨基本保障提供，門診須額外繳費並列入承保表。",
-          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=1",
-          "page": 1,
+          "item": "產品小冊子參考：住院上限 HK$25,000、手術每宗最高 HK$12,500、雜項每日最高 HK$250。實際以承保表為準。",
+          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
+          "page": null,
           "status": "external-only",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 2,
-          "item": "第2節休息日個人意外保障於家傭60歲生日當日或緊接其後嘅續保日終止；同一事故只會支付身故或永久傷殘其中一項。",
-          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
-          "page": 7,
-          "status": "external-only",
+          "item": "第4節自選嘅家傭盜竊保障：因受保家居財物被竊、指定配件損壞而要換鎖，每宗最高 HK$500，整項保障每保險期最高 HK$8,000。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 3,
-          "item": "第2節個人意外不保工作日嘅事故，亦不保已受第1節僱員補償保障嘅傷亡；另有限制指定運動、活動及相關病況。",
-          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
+          "item": "第2節永久傷殘按承保表保額同保單傷殘賠償表所列百分比計算。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "僱員補償為基本保障；指定個人意外及住院保障隨基本保障提供，門診須額外繳費並列入承保表。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "第2節休息日個人意外保障於家傭60歲生日當日或緊接其後嘅續保日終止；同一事故只會支付身故或永久傷殘其中一項。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=7",
           "page": 7,
-          "status": "external-only",
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "第3節住院保障於家傭60歲生日當日或緊接之後嘅續保日終止。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "第4節自選門診於家傭60歲生日當日或緊接之後嘅續保日終止。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "一般不保事項包括投保申請日期前已存在嘅傷患、疾病或病症。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "第3節住院：不保保險生效前或起保後第15日或之前已出現嘅疾病。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "第4節自選門診：不保保險生效前或起保後第15日或之前已出現嘅疾病。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "第2節不保工作日意外或由第1節僱員補償已承保嘅傷亡，另有疾病、指定運動及高風險活動限制。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "第3節住院另有指定不保，包括精神或神經疾病、先天性異常或畸形、心臟病及癌症。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "第4節自選門診另有指定不保，包括精神或神經疾病、先天性異常或畸形、心臟病及癌症。",
+          "source": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
           "flags": []
         }
       ]

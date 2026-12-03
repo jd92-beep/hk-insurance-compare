@@ -65,6 +65,7 @@ test('confirmed dead purchase links remain disabled unless a reviewed replacemen
   'critical-illness-chubb-life':['https://www.chubb.com/hk-zh/personal/cie.html','2026-12-04'],
   'accident-sun-life':['https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/','2026-12-04'],
   'topup-aia-extra-medic':['https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan','2026-12-04'],
+  'life-generali':['https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan','2026-12-04'],
  };
  for(const row of changes){
   const product=get(row.id);const [replacement, reviewedOn]=reviewedReplacements[row.id] ?? [];

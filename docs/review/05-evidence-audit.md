@@ -2,20 +2,20 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`2d5d8b3d00e72b3209ae3415faef6fb94c355726f3eeb4182bb2084bcf4a4ff1`。
+審核日期：2026-12-04；資料 SHA-256：`a13760529fe943999230f7c7ab02a2951fe35222f6fb30a07087aa8b969d2794`。
 
-162 款產品、11 類、248 份 PDF；逐項檢查 3499 個保障／citation 引用。
+162 款產品、11 類、253 份 PDF；逐項檢查 3523 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1449 |
-| literal-match | 1146 |
-| missing-source | 678 |
+| external-only | 1440 |
+| literal-match | 1176 |
+| missing-source | 677 |
 | no-quote | 9 |
 | no-text | 49 |
-| not-found | 168 |
+| not-found | 172 |
 
 同一 quote 被不同保障重用的引用：258。每一項仍需人工核對。
 
@@ -75,7 +75,7 @@
 | high-end-bupa-elite | high-end-medical | 17 | 0 | 0 | 未核實 |
 | high-end-cigna-global | high-end-medical | 4 | 19 | 0 | 未核實 |
 | high-end-fwd-premier | high-end-medical | 11 | 20 | 0 | 未核實 |
-| high-end-manulife-supreme | high-end-medical | 19 | 0 | 0 | 未核實 |
+| high-end-manulife-supreme | high-end-medical | 21 | 0 | 0 | 未核實 |
 | high-end-prudential-apex | high-end-medical | 18 | 0 | 0 | 未核實 |
 | topup-aia-extra-medic | top-up-medical | 15 | 0 | 0 | 未核實 |
 | topup-axa-smart-excess | top-up-medical | 15 | 0 | 0 | 未核實 |
@@ -158,7 +158,7 @@
 | domestic-helper-hsbc | domestic-helper | 3 | 0 | 0 | 未核實 |
 | motor-directasia | motor | 0 | 1 | 0 | 未核實 |
 | motor-bowtie | motor | 0 | 15 | 0 | 未核實 |
-| critical-illness-generali | critical-illness | 0 | 0 | 0 | 未核實 |
+| critical-illness-generali | critical-illness | 21 | 0 | 0 | 未核實 |
 | accident-bowtie | accident | 4 | 0 | 0 | 未核實 |
 | accident-blue | accident | 0 | 0 | 0 | 未核實 |
 | home-hsbc | home | 3 | 0 | 0 | 未核實 |
@@ -172,7 +172,7 @@
 | motor-blue-cross | motor | 4 | 0 | 0 | 未核實 |
 | domestic-helper-fwd | domestic-helper | 4 | 0 | 0 | 未核實 |
 | domestic-helper-cntaiping | domestic-helper | 3 | 0 | 2 | 未核實 |
-| life-generali | life | 0 | 1 | 0 | 未核實 |
+| life-generali | life | 7 | 0 | 0 | 未核實 |
 | life-chubb-life | life | 12 | 0 | 0 | 未核實 |
 | critical-illness-chubb-life | critical-illness | 14 | 0 | 0 | 未核實 |
 | critical-illness-za-insure | critical-illness | 17 | 0 | 0 | 未核實 |
@@ -311,7 +311,11 @@
 | `generali-hk-bravo-ipa-benefits-and-premium.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://bravo.generali.com.hk/ipa1?lang=en) |
 | `generali-hk-bravo-ipa-ipz-202407.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://bravo.generali.com.hk/ipa1?lang=en) |
 | `generali-hk-bravo-travel-protector-btj-202505.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.generali.com.hk/EN_US/travel-and-study-aboard/bravo-travel-protector) |
+| `generali-hk-customer-promotion-q4-2026-entc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone) |
 | `generali-hk-domestic-helper-dhip-202407.pdf` | 未核實 | — | — |
+| `generali-hk-lionguardian-plusone-202610-entc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone) |
+| `generali-hk-lionguardian-plusone-psychiatric-hospitals-202610.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone) |
+| `generali-hk-lionmaster-202610-entc.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan) |
 | `hang-seng-hk-chubb-travelsure-single-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.hangseng.com/zh-cn/personal/insurance-mpf/travel-ins/travelsure/) |
 | `high-end-aia-ceo-en-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/en/products/health/ceo-medical-plan-5-series) |
 | `high-end-bupa-elite-app-hk.pdf` | 未核實 | — | — |
@@ -339,6 +343,7 @@
 | `life-za-insure-published-en-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.za.group/v2/en/product-detail/223035) |
 | `life-za-insure-published-tc-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.za.group/v2/hk/product-detail/223035) |
 | `manulife-hk-dbs-manumaster-tc-202601.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.dbs.com.hk/personal-zh/insurance/health-and-medical/manumaster-healthcare-series) |
+| `manulife-hk-manumaster-adviser-tc-202602.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/quality-medical-care/manumaster-healthcare-series.html) |
 | `manulife-hk-manuterm-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html) |
 | `manulife-hk-thankful-care-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html) |
 | `manulife-manumaster-smm.pdf` | 未核實 | — | — |

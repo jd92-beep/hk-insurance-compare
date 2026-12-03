@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "2d5d8b3d00e72b3209ae3415faef6fb94c355726f3eeb4182bb2084bcf4a4ff1",
+  "source_dataset_sha256": "a13760529fe943999230f7c7ab02a2951fe35222f6fb30a07087aa8b969d2794",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 248,
-    "coverage_rows": 2082,
+    "pdfs": 253,
+    "coverage_rows": 2087,
     "entry_statuses": {
-      "literal-match": 1146,
-      "not-found": 168,
-      "external-only": 1449,
-      "missing-source": 678,
+      "literal-match": 1176,
+      "not-found": 172,
+      "external-only": 1440,
+      "missing-source": 677,
       "no-text": 49,
       "no-quote": 9
     },
@@ -1615,6 +1615,21 @@
       }
     },
     {
+      "path": "/docs/brochures/generali-hk-customer-promotion-q4-2026-entc.pdf",
+      "sha256": "08901744a4a6ff6a187dc46ee0a79781789674b8b0aa19601f25e300901036fd",
+      "bytes": 398819,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 4,
+      "pdf_metadata_date": "D:20260915163544+08'00'",
+      "text_pages": 4,
+      "version_evidence": {
+        "source_url": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+        "document_url": "https://www.generali.com.hk//file-library/4db86e36-9ae3-446c-9b0d-f84acd2a86cf/2026Q4Customerpromotionoffer_ENTC.pdf",
+        "scope": "忠意香港2026年10至12月指定渠道優惠，香港加愛無限按同一文件第2及3頁。回贈另按生效條件計。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
       "path": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf",
       "sha256": "c43653225a369d5a63a204d52f37c06f0c24f0147062d70138284d8056375ed7",
       "bytes": 416065,
@@ -1622,6 +1637,51 @@
       "pages": 13,
       "pdf_metadata_date": "D:20240606205152+08'00'",
       "text_pages": 13
+    },
+    {
+      "path": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf",
+      "sha256": "5fbb39dcdbaad4ea9c4932c1a77c838a0c6c6f7a58efd340f5f0e150dced7b34",
+      "bytes": 847138,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 14,
+      "pdf_metadata_date": "D:20260916113348+08'00'",
+      "text_pages": 13,
+      "version_evidence": {
+        "source_url": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+        "document_url": "https://www.generali.com.hk//file-library/6b64b86f-1184-4791-8472-bc0f990e37f6/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+        "scope": "忠意香港加愛無限 OCT26 產品冊，只核冊子公開內容，主約、疾病定義、批註及個人報價另核。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/generali-hk-lionguardian-plusone-psychiatric-hospitals-202610.pdf",
+      "sha256": "3e49ef9158d02253f64975dda7e4cf7ce06c084d645024477097d423694ae7da",
+      "bytes": 1287672,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 1,
+      "pdf_metadata_date": "D:20260916143054+08'00'",
+      "text_pages": 1,
+      "version_evidence": {
+        "source_url": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+        "document_url": "https://www.generali.com.hk//file-library/cad77e7f-fcac-49db-bc24-59870941dcbb/LionGuardianPlusOneInsurancePlan-DesignatedHospitalsforSeverePsychiatricIllnessFlyer_ENTC_OCT26.pdf",
+        "scope": "只核忠意加愛無限嚴重精神疾病指定醫院名單。須符合主約內應付條件，按索償時適用名單。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf",
+      "sha256": "7052d39bfa8f3fa52520baf54ff5c3a87d968cfaf25c650c0d0cdd7f92edb92a",
+      "bytes": 1561392,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 6,
+      "pdf_metadata_date": "D:20260916112937+08'00'",
+      "text_pages": 6,
+      "version_evidence": {
+        "source_url": "https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan",
+        "document_url": "https://www.generali.com.hk//file-library/1e700424-6f88-4851-863d-a1cce7c5549e/LionMasterInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+        "scope": "忠意香港智勝定期壽險 ENTC OCT26 產品冊。只核現行公開冊，正式合同及適用費率另核。",
+        "checked_at": "2026-12-04"
+      }
     },
     {
       "path": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf",
@@ -1989,6 +2049,21 @@
         "source_url": "https://www.dbs.com.hk/personal-zh/insurance/health-and-medical/manumaster-healthcare-series",
         "document_url": "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuMaster_MM_Leaflet_DBS_C.pdf",
         "scope": "宏利承保、星展香港分銷嘅晉領中文冊。標準屬舊保單，正式合約另核。銀行冊第13頁保障、第22至25頁2025-12-29生效年費。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-manumaster-adviser-tc-202602.pdf",
+      "sha256": "3c0cca046b2190dbb0a4b2e1049b5677f17c52fce6d9eed64b73954fe1ef95be",
+      "bytes": 2497100,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 20,
+      "pdf_metadata_date": "D:20260114104751+08'00'",
+      "text_pages": 19,
+      "version_evidence": {
+        "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/health/quality-medical-care/manumaster-healthcare-series.html",
+        "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/manumaster-product-brochure.pdf",
+        "scope": "宏利香港直接連出的理財顧問冊，獨立交叉核對已載嘅星展保障；冊內無星展收費。",
         "checked_at": "2026-12-04"
       }
     },
@@ -15033,10 +15108,12 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.dbs.com.hk/personal-zh/insurance/health-and-medical/manumaster-healthcare-series",
-        "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuMaster_MM_Leaflet_DBS_C.pdf"
+        "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuMaster_MM_Leaflet_DBS_C.pdf",
+        "https://www.manulife.com.hk/zh-hk/individual/products/health/quality-medical-care/manumaster-healthcare-series.html",
+        "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/manumaster-product-brochure.pdf"
       ],
       "counts": {
-        "literal-match": 19,
+        "literal-match": 21,
         "not-found": 2
       },
       "reused_quote_claims": 0,
@@ -15229,6 +15306,24 @@
           "source": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf#page=23",
           "page": 23,
           "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "宏利香港顧問冊同樣列卓越年度 HK$22,000,000、優越年度 HK$20,000,000，星展保費另按星展渠道。",
+          "source": "/docs/brochures/manulife-hk-manumaster-adviser-tc-202602.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "宏利香港理財顧問冊同樣只供現時新申請比較卓越及優越。舊標準級及繼續或改級安排按宏利規則。",
+          "source": "/docs/brochures/manulife-hk-manumaster-adviser-tc-202602.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -35354,16 +35449,18 @@
     {
       "id": "critical-illness-generali",
       "category": "critical-illness",
-      "name": "忠意人壽「加愛無限保險計劃」",
+      "name": "忠意「加愛無限保險計劃」",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
-        "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-        "https://www.generali.com.hk/file-library/667e6bc8-4970-4144-a777-6eacdbd835cc/2026Q4Customerpromotionoffer_ENTC.pdf"
+        "https://www.generali.com.hk//file-library/6b64b86f-1184-4791-8472-bc0f990e37f6/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+        "https://www.generali.com.hk//file-library/cad77e7f-fcac-49db-bc24-59870941dcbb/LionGuardianPlusOneInsurancePlan-DesignatedHospitalsforSeverePsychiatricIllnessFlyer_ENTC_OCT26.pdf",
+        "https://www.generali.com.hk//file-library/4db86e36-9ae3-446c-9b0d-f84acd2a86cf/2026Q4Customerpromotionoffer_ENTC.pdf"
       ],
       "counts": {
-        "external-only": 9
+        "literal-match": 21,
+        "not-found": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -35371,82 +35468,199 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "危疾保障",
-          "source": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
-          "page": null,
-          "status": "external-only",
+          "item": "嚴重疾病保障",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
-          "item": "主要器官功能損害",
-          "source": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
-          "page": null,
-          "status": "external-only",
+          "item": "早期或非嚴重疾病保障",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
-          "item": "早期或非嚴重疾病保障",
-          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-          "page": null,
-          "status": "external-only",
+          "item": "身故保障",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 3,
+          "item": "保費豁免",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 4,
+          "item": "指定主要器官功能損害",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 0,
-          "item": "官網說明賠償額達投保額100%時豁免未來保費，按保單條款。",
-          "source": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
-          "page": null,
-          "status": "external-only",
+          "item": "新且無關癌症首次可按最少1年間距。曾患癌症復發、擴散或持續時，須符合最少3年間距。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 1,
-          "item": "新而與所有先前癌症無關嘅合資格再次癌症索償，須與所有先前癌症確診日期相距至少1年。若屬任何先前癌症復發、轉移或持續，須相隔至少3年。",
-          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-          "page": null,
-          "status": "external-only",
+          "item": "中風再索償相隔至少1年，下一次同之前所有中風須無關。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 2,
-          "item": "產品冊子列明已存在嘅病徵或症狀不保，亦包括由簽發或復效（以較遲者為準）起計60日內首次出現嘅情況。各病種按保單定義和個別不保事項。",
-          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-          "page": null,
-          "status": "external-only",
+          "item": "心臟病發作再索償相隔至少1年，下一次同之前所有心臟病須無關。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 3,
-          "item": "產品冊子另列故意自傷、藥物或酒精濫用及若干刑事行為等主要不保。身故保障如涉及自殺，須另按冊子及所持保單之指定條款處理。",
-          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-          "page": null,
-          "status": "external-only",
+          "item": "其他指定嚴重疾病通常每項只賠一次，不能獨立生活及末期疾病於首宗嚴重疾病理賠後終止。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 4,
-          "item": "再次中風或心臟病發作索償，冊子要求新一次病況與先前相關索償無關，並相隔最少一年；保單定義及索償條件另計。",
-          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-          "page": null,
-          "status": "external-only",
+          "item": "原位癌及冠狀動脈成形術最多兩次。其他每項指定早期或非嚴重疾病通常一次。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 5,
-          "item": "轉換權益須過首個保單週年日、受保人在世及未滿70歲，新保額不可高於現有保額。已支付或應支付索償嘅保單不適用；轉換後舊保單終止。",
-          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
-          "page": null,
-          "status": "external-only",
+          "item": "早期或非嚴重疾病合共達投保額100%或首次嚴重疾病應賠或已賠，即終止較早疾病保障。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "投保年齡由出生滿15日到70歲。保費及保障按冊子可持續至100歲。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "首個保單週年後至70歲前，受保人在生及保單生效可按條件申請轉換其他指定人壽產品，毋須額外可保證明。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "首期以外每期保費到期有30日寬限，期間保持生效。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "嚴重精神疾病指定香港醫院，包括青山、九龍及葵涌醫院，具體治療及住院資格按主約確認。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-psychiatric-hospitals-202610.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "發單或復效以較後日期為準，之前存在情況或起計60日內首次出現病徵或症狀按冊子不保。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "自殺、企圖自殺或自我傷殘、藥物酒精或物質濫用、刑事行為列為冊子主要不保。個別疾病按適用主約。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "保單簽發或復效日以較後者起計首年自殺身故，只退適用已繳保費扣保障與債項，不計利息。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "美元保單最低投保額 US$12,500；費率每年續期並非保證。",
+          "source": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "2026年10月1日至12月31日由指定代理或經紀申請，須2027年2月28日或之前成功簽發。",
+          "source": "/docs/brochures/generali-hk-customer-promotion-q4-2026-entc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "加愛無限指定保費回贈只適用年繳保單，並須喺第二保單年度入賬時仍年繳。",
+          "source": "/docs/brochures/generali-hk-customer-promotion-q4-2026-entc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "2026年第四季指定渠道年繳回贈，年化保費低於US$500為25%，US$500或以上為50%，按條款於第二保單年度入賬。",
+          "source": "/docs/brochures/generali-hk-customer-promotion-q4-2026-entc.pdf#page=2",
+          "page": 2,
+          "status": "not-found",
           "flags": []
         }
       ]
@@ -37093,12 +37307,16 @@
     {
       "id": "life-generali",
       "category": "life",
-      "name": "忠意香港定期壽險（原產品名稱待核）",
+      "name": "忠意「智勝保險計劃」",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [],
+      "source_candidates": [
+        "https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan",
+        "https://www.generali.com.hk//file-library/1e700424-6f88-4851-863d-a1cce7c5549e/LionMasterInsurancePlan_ProductBrochure_ENTC_OCT26.pdf"
+      ],
       "counts": {
-        "missing-source": 1
+        "not-found": 3,
+        "literal-match": 7
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -37106,10 +37324,91 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "保障資料",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "item": "身故保障",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=4",
+          "page": 4,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 1,
+          "item": "最低投保額",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=4",
+          "page": 4,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 2,
+          "item": "投保年齡（上次生日）",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=4",
+          "page": 4,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 3,
+          "item": "保障年期",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "所有計劃均適用：保單生效及於保證保費期內，80歲前可申請轉投忠意指定人壽產品毋須可保證明，新保額不得高於原額。須符合當時條件及獲批准，已有額外保費或額外不保保單不適用。",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "所有計劃均適用：已簽署書面取消須喺21日冷靜期內直接交回，按保單交付或通知書較早者起計。",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "所有計劃均適用：於保費年期到期保費須繳付。寬限期完結未全付到期費用，保單及身故保障終止。",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "所有計劃均適用：簽發或復效以較後者起一年內自殺，按冊子限退已繳保費、不計利息，再扣已賠額和欠款。曾復效按復效後已繳保費計。",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "保證保費年期可選10年、20年或至90歲，期內費率保持不變。",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "保證保費年期之後每年按當時適用費率續保，續保費待忠意報價。",
+          "source": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         }
       ]

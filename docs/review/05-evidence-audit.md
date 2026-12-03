@@ -2,16 +2,16 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-03；資料 SHA-256：`feb531de431a376b5588e40e1518cb1d526e9817b2beb97a961da402b0ca6819`。
+審核日期：2026-12-03；資料 SHA-256：`dc670f92f63eecde20ccc19e0a46f15c71313c6283479f97b244051b72de6dd0`。
 
-162 款產品、11 類、117 份 PDF；逐項檢查 3112 個保障／citation 引用。
+162 款產品、11 類、120 份 PDF；逐項檢查 3116 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1581 |
-| literal-match | 514 |
+| external-only | 1567 |
+| literal-match | 532 |
 | missing-source | 785 |
 | no-quote | 9 |
 | no-text | 22 |
@@ -26,7 +26,7 @@
 | travel-aig | travel | 1 | 0 | 0 | 未核實 |
 | travel-axa | travel | 6 | 0 | 0 | 未核實 |
 | travel-allianz | travel | 2 | 0 | 0 | 未核實 |
-| travel-avo | travel | 0 | 0 | 0 | 未核實 |
+| travel-avo | travel | 14 | 0 | 0 | 未核實 |
 | travel-boc-group-insurance | travel | 6 | 5 | 3 | 未核實 |
 | travel-blue-cross | travel | 2 | 0 | 4 | 未核實 |
 | travel-cntaiping | travel | 0 | 1 | 0 | 未核實 |
@@ -183,7 +183,7 @@
 | travel-asia-insurance | travel | 0 | 0 | 0 | 未核實 |
 | life-zurich-term | life | 0 | 0 | 0 | 未核實 |
 | critical-illness-zurich-care | critical-illness | 0 | 0 | 0 | 未核實 |
-| accident-manulife-thankful-care | accident | 0 | 0 | 0 | 未核實 |
+| accident-manulife-thankful-care | accident | 4 | 0 | 0 | 未核實 |
 | accident-manulife-take-care | accident | 0 | 0 | 0 | 未核實 |
 
 ## PDF 版本核查
@@ -208,6 +208,8 @@
 | `ap-travelsmart_leaflet_chi.pdf` | 未核實 | — | — |
 | `assets-global-65ae2d5da5418c07ad1ed950_p3_zu.pdf` | 未核實 | — | — |
 | `avo-travel-policy-wording-zh.pdf` | 未核實 | — | — |
+| `avo-worldwide-travel-trs01-benefit-schedule-202608.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.heyavo.com/zh-hk/products/travel) |
+| `avo-worldwide-travel-trs01-policy-202608.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.heyavo.com/zh-hk/products/travel) |
 | `axa-global-elite-brochure.pdf` | 未核實 | — | — |
 | `axa-smart-medicare-smm.pdf` | 未核實 | — | — |
 | `axa-smarthelper-plus-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/en/domestic-helper) |
@@ -252,6 +254,7 @@
 | `info-zhm-dir-002-04-2023.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.zurich.com.hk/zh-hk/products/home/breezy-home-insurance-plan-householder) |
 | `info-zpp-002-07-2022.pdf` | 未核實 | — | — |
 | `libertyinsurance-brochure_privilege_motor.pdf` | 未核實 | — | — |
+| `manulife-hk-thankful-care-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html) |
 | `manulife-manumaster-smm.pdf` | 未核實 | — | — |
 | `msig-h1044_itravel_go_single_20260917.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/itravel-go-single-trip) |
 | `msig-happytails-brochure-eng.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance) |

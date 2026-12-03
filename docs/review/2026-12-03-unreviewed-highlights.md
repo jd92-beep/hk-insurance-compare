@@ -4,8 +4,8 @@
 
 | 本輪結果 | 產品 | 可確認嘅範圍 |
 | --- | ---: | --- |
-| 已新增精準高亮 | 35 | 273 條，包括 226 條保障、4 條主要條款、43 條不保。每條都有指定版本、頁碼同原文。其餘條款仍按各自證據狀態顯示。 |
-| 有可讀候選入口 | 92 | 已重查網站宣告嘅入口，仍欠逐項條款對照或候選文件身份確認。 |
+| 已新增精準高亮 | 37 | 291 條，包括 240 條保障、5 條主要條款、46 條不保。每條都有指定版本、頁碼同原文。其餘條款仍按各自證據狀態顯示。 |
+| 有可讀候選入口 | 90 | 已重查網站宣告嘅入口，仍欠逐項條款對照或候選文件身份確認。 |
 | 宣告入口讀取失敗 | 16 | 有阻擋、失效網址或網絡錯誤。另找嘅候選連結留在清單，待確認產品及版本。 |
 | 歷史或已停售記錄 | 5 | 核對以原適用範圍及舊版本為準。現行新投保狀態只採用已獲證實嘅資料。 |
 
@@ -17,6 +17,7 @@
 - 安達 MyHomeGuard 香港小冊子保障表列明 A、B、C 及自選計劃嘅冷凍食品限額均為 HK$10,000，亦將儲物設施限額逐級列明。附錄所列嘅首三日熱帶氣旋不保已加上原文。 [安達香港產品頁](https://www.chubb.com/hk-zh/personal/home-insurance.html) · [安達小冊子](https://www.chubb.com/content/dam/chubb-sites/chubb-com/hk-en/personal/home-insurance/documents/pdf/mhg-brochure-2022-revamp-agent-version_20220928.pdf#page=4)
 - 蘇黎世 Breezy Care 長者指定疾病所致意外津貼按所持保單區分。個人長者每宗 HK$1,000、每保單年度 HK$2,000；家庭保單所列受保長者每宗 HK$1,500、每保單年度 HK$3,000。 [蘇黎世產品及文件](https://www.zurich.com.hk/zh-hk/products/accident-and-health/personal-accident/breezy-care-personal-accident-insurance-plan)
 - 友邦守康易定期壽險已按香港版本補正身故賠償、保單貨幣及首年自殺條款。冊子載明首年自殺只退還扣除欠款後嘅已繳保費，一切按正式合約。 [香港產品頁及小冊子](https://www.aia.com.hk/zh-hk/products/life/easyguard-term-life-plan)
+- Avo 全球暢行單次旅遊用 TRS01 保障表核對 Lite／Plus 所列十一項保障，例如海外醫療總額、個人行李分項及電話保障。緊急支援事先書面審批及一般不保另連相應條文。 [Avo 香港產品頁及文件](https://www.heyavo.com/zh-hk/products/travel)
 - 自願醫保以政府當日名單所列認可編號、級別和對應保單 PDF 核對。一個系列有多個級別時，只批已找到直接證據嘅條款。滙豐五個零自付費版本按各自保障表核對，並無將每款文件套落其他自付費級別。 [標準計劃清單](https://www.vhis.gov.hk/public/data/standard-plans.csv) · [靈活計劃清單](https://www.vhis.gov.hk/public/data/flexi-plans.csv)
 
 ## 如何追溯

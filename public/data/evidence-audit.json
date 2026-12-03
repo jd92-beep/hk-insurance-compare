@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-03",
-  "source_dataset_sha256": "feb531de431a376b5588e40e1518cb1d526e9817b2beb97a961da402b0ca6819",
+  "source_dataset_sha256": "dc670f92f63eecde20ccc19e0a46f15c71313c6283479f97b244051b72de6dd0",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 117,
+    "pdfs": 120,
     "coverage_rows": 2087,
     "entry_statuses": {
       "not-found": 201,
-      "literal-match": 514,
-      "external-only": 1581,
+      "literal-match": 532,
+      "external-only": 1567,
       "missing-source": 785,
       "no-text": 22,
       "no-quote": 9
@@ -236,6 +236,36 @@
       "pages": 16,
       "pdf_metadata_date": "D:20260703121459+08'00'",
       "text_pages": 16
+    },
+    {
+      "path": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf",
+      "sha256": "dde9e0564ac75167f5786153bc39b926bed765473a35f6084034369b37297633",
+      "bytes": 616554,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 2,
+      "pdf_metadata_date": "D:20260617151723+08'00'",
+      "text_pages": 2,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+        "document_url": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01",
+        "scope": "安我香港官網 TRS01，單次旅遊 Lite／Plus 保障列表 BEN-PES-01082026-TRC-E。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf",
+      "sha256": "9aed3ea1f20bd57502f52bc20f8e65043185383f1ef0afebacd2b618934d160f",
+      "bytes": 4832475,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 16,
+      "pdf_metadata_date": "D:20260703121459+08'00'",
+      "text_pages": 16,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+        "document_url": "https://www.heyavo.com/v0/products/TRS/document?name=policy_wording_zh&plan=TRS01",
+        "scope": "安我香港官網 TRS01 全球暢行旅遊保單一般不保；適用附加保障條文須另外核對。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/axa-global-elite-brochure.pdf",
@@ -740,6 +770,21 @@
       "pages": 8,
       "pdf_metadata_date": "D:20260312164131+08'00'",
       "text_pages": 8
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf",
+      "sha256": "12feb8128480449d111b1465c3f2ff78bf93f73e06c771219180266bbb6cfcca",
+      "bytes": 2653191,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 13,
+      "pdf_metadata_date": "D:20260409133454+08'00'",
+      "text_pages": 13,
+      "version_evidence": {
+        "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html",
+        "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/thankful-care.pdf",
+        "scope": "宏利香港相伴無憂個人意外保險官網繁體小冊子，所列保障、現金保障及主要不保。正式保單另核。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/manulife-manumaster-smm.pdf",
@@ -1850,7 +1895,7 @@
         "https://www.heyavo.com/v0/products/TRS/document?name=policy_wording_zh&plan=TRS01"
       ],
       "counts": {
-        "external-only": 11
+        "literal-match": 14
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -1859,99 +1904,126 @@
           "kind": "coverage",
           "index": 0,
           "item": "醫療費用保障",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=1",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=1",
           "page": 1,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "回港覆診醫療費用",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=1",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=1",
           "page": 1,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "人身意外",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=1",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=1",
           "page": 1,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "緊急醫療救援及運送",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=1",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=1",
           "page": 1,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "遺失或損毀的個人行李",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "手提電話及電子產品",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "旅程取消或阻礙",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "旅程延誤津貼",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 8,
           "item": "行李延誤津貼",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "海外租車自負額",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 10,
           "item": "個人責任",
-          "source": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01#page=2",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "緊急支援及入院按金保證須事先取得保險公司書面批核。",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "Lite 不保手提電話、智能手錶、平板電腦或手提電腦；Plus 設每期一件及 HK$1,000 限額。",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "保單一般不保在海拔5,000米以上高山遠足或超過30米水深潛水；如購附加保障，仍須核對其有否修訂不保事項。",
+          "source": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -33333,7 +33405,8 @@
         "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection.html"
       ],
       "counts": {
-        "external-only": 4
+        "literal-match": 4,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33342,27 +33415,27 @@
           "kind": "coverage",
           "index": 0,
           "item": "意外身故／喪失功能或傷殘／完全傷殘賠償",
-          "source": "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "指定意外事故雙倍賠償",
-          "source": "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "非意外身故／退保或失效現金保障",
-          "source": "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -33372,6 +33445,15 @@
           "source": "https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/thankful-care.html",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "因蓄意自我傷害或自殺造成的受傷，不獲意外身故、喪失功能或傷殘、或完全傷殘賠償。",
+          "source": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
           "flags": []
         }
       ]

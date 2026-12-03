@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-03",
-  "source_dataset_sha256": "dc670f92f63eecde20ccc19e0a46f15c71313c6283479f97b244051b72de6dd0",
+  "source_dataset_sha256": "8e5dfcbb6d74c1c3096b789d5a3371082d5c1b4abb1ae35f6752627821403ca2",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 120,
+    "pdfs": 168,
     "coverage_rows": 2087,
     "entry_statuses": {
-      "not-found": 201,
-      "literal-match": 532,
-      "external-only": 1567,
-      "missing-source": 785,
-      "no-text": 22,
+      "not-found": 189,
+      "literal-match": 728,
+      "external-only": 1468,
+      "missing-source": 778,
+      "no-text": 21,
       "no-quote": 9
     },
-    "reused_quote_claims": 338
+    "reused_quote_claims": 309
   },
   "category_counts": {
     "travel": 20,
@@ -229,6 +229,36 @@
       "text_pages": 9
     },
     {
+      "path": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf",
+      "sha256": "c7cfc8d788697b6e787ed280b61f6a1adbeb66173a72f84eeb3eca5251203678",
+      "bytes": 562957,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 2,
+      "pdf_metadata_date": "D:20260617123710+08'00'",
+      "text_pages": 2,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/home",
+        "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-O",
+        "scope": "香港安我自住家居保障 HOM-O，按官網所連保障列表。出租同租客方案另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-home-hom-o-policy-zh.pdf",
+      "sha256": "d61d46f7a73d0cf1f8b6054a9940ee020ea644b924885f99b465f86124b8c194",
+      "bytes": 4082435,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 16,
+      "pdf_metadata_date": "D:20260702143831+08'00'",
+      "text_pages": 16,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/home",
+        "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_zh&plan=HOM-O",
+        "scope": "香港安我自住家居保障 HOM-O 官網所連保單，依法定承保表及選購保障。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/avo-travel-policy-wording-zh.pdf",
       "sha256": "9aed3ea1f20bd57502f52bc20f8e65043185383f1ef0afebacd2b618934d160f",
       "bytes": 4832475,
@@ -275,6 +305,21 @@
       "pages": 16,
       "pdf_metadata_date": "D:20170912150716+08'00'",
       "text_pages": 16
+    },
+    {
+      "path": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf",
+      "sha256": "1fcebffd978e36cf2d8e78f38e23e8ee3ff20bee65cad85cba133c00a7dac38c",
+      "bytes": 634570,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 32,
+      "pdf_metadata_date": "D:20250814163836+08'00'",
+      "text_pages": 32,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/en/smart-protect-plus",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbw8rpReVYa4d5n_H797bAPP-SmartProtectPlus-Policy-DirectOnline--APP0523O_V1-N-H797b-.pdf",
+        "scope": "安盛香港 SmartProtect Plus 直銷基本及簡易計劃 N-H797b；表列限額只適用於已標示嘅方案。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/axa-smart-medicare-smm.pdf",
@@ -340,6 +385,66 @@
       "text_pages": 6
     },
     {
+      "path": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf",
+      "sha256": "8cb8c33d830c655977ba03fa956f794482c2864f655698d5e2aca790f272002c",
+      "bytes": 724712,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 16,
+      "pdf_metadata_date": "D:20260514104154+08'00'",
+      "text_pages": 16,
+      "version_evidence": {
+        "source_url": "https://www.bluecross.com.hk/ch/HomeInsurance/HomeSafe-Protection-Plus-Online/Information",
+        "document_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf",
+        "scope": "藍十字香港家居至專寶+ 小冊子；基本「家居至專寶」同完整保單另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf",
+      "sha256": "7110a9378ddb4196dd308ca02b8e6cafba8d9a488280a7da085ed826bbe18e3d",
+      "bytes": 754882,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 15,
+      "pdf_metadata_date": "D:20240402174419+08'00'",
+      "text_pages": 15,
+      "version_evidence": {
+        "source_url": "https://www.bluecross.com.hk/ch/LovePet/Information",
+        "document_url": "https://ap.bluecross.com.hk/shared/tncs/LovePet_Insurance_TnC.pdf",
+        "scope": "藍十字香港 LovePet PCP/05/2024 保單，A／B／C 實際賠償額按適用保單資料頁及保額表。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf",
+      "sha256": "455ca1dbf9bc7a302e45e2f4dc256310b8ba510ebe6bb470f75a6e21150b8c0c",
+      "bytes": 1164060,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 34,
+      "pdf_metadata_date": "D:20250924174558+08'00'",
+      "text_pages": 34,
+      "version_evidence": {
+        "source_url": "https://www.bluecross.com.hk/en/smartProDrive/Information",
+        "document_url": "https://ap.bluecross.com.hk/shared/tncs/SmartPro_Drive_Comprehensive_TC.pdf",
+        "scope": "藍十字香港綜合車保文件含 VAP2510A 批註；其他車保及承保表以各自版本為準。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf",
+      "sha256": "61d965d1e9b25456b61aedb2753d13bba776ef53e0dd203412280ef4b842dfbc",
+      "bytes": 1641586,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 46,
+      "pdf_metadata_date": "D:20251016115748+08'00'",
+      "text_pages": 46,
+      "version_evidence": {
+        "source_url": "https://www.bluecross.com.hk/en/Travel-Smart/Application",
+        "document_url": "https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf",
+        "scope": "藍十字香港官方投保域名公開嘅 TravelSmart 保單（11/2025），只核所引條款。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/boc-smart-domestic-helper-policy-lde-ldf-ode-2020-v01.pdf",
       "sha256": "9ac596c43cc7572dac511ce7de78582e97e5d4e8f83c209eaf8a567c8136a6fc",
       "bytes": 1313069,
@@ -391,6 +496,21 @@
       "text_pages": 16
     },
     {
+      "path": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf",
+      "sha256": "4109bc2f876e0ec1de5ca975e3c7edb4c1486854ffaee371f9c35c6ca21f5ad8",
+      "bytes": 710637,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 42,
+      "pdf_metadata_date": "D:20250915160359+08'00'",
+      "text_pages": 42,
+      "version_evidence": {
+        "source_url": "https://www.bochk.com/tc/insurance/medical/accident.html",
+        "document_url": "https://www.bochk.com/dam/insurance/PA/PAA_Policy_CN.pdf",
+        "scope": "中銀香港分銷人身意外綜合保障保單 V06，按職業類別及計劃列明。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/bochk-leaflet_tc.pdf",
       "sha256": "9772a6b2ffb0e2ef9f67755e4ce13dc802a05ea42014c3c10245597355916919",
       "bytes": 635622,
@@ -403,6 +523,21 @@
         "document_url": "https://www.bochk.com/dam/insurance/domestichelper/revamp/leaflet_tc.pdf",
         "scope": "BOCHK domestic helper brochure, Traditional Chinese",
         "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "path": "/docs/brochures/bochk-premier-home-comprehensive-policy.pdf",
+      "sha256": "83ad1f182313ee82791fcebd28fdda912130f55f642aa2275b2638a243c30930",
+      "bytes": 791864,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 23,
+      "pdf_metadata_date": "D:20200526102538+08'00'",
+      "text_pages": 23,
+      "version_evidence": {
+        "source_url": "https://www.bochk.com/tc/insurance/family/premier.html",
+        "document_url": "https://www.bochk.com/dam/insurance/home/Homecompinsurance.pdf",
+        "scope": "中銀香港家居安全綜合保險官網所連保單；此處保障表只限列明計劃。",
+        "checked_at": "2026-12-03"
       }
     },
     {
@@ -430,6 +565,51 @@
       "text_pages": 4
     },
     {
+      "path": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf",
+      "sha256": "7aaad84c7962e7e01503c6a70dc9afd6ca94a5edb280187a19ddc9284f3549a8",
+      "bytes": 547402,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 7,
+      "pdf_metadata_date": "D:20260928161953+08'00'",
+      "text_pages": 7,
+      "version_evidence": {
+        "source_url": "https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/",
+        "document_url": "https://bolttechinsurance.hk/brochure/HelperCare.pdf",
+        "scope": "富衛香港代理／保特保險承保嘅家傭全保小冊子，正式主約及批註仍須核對。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf",
+      "sha256": "04706af24b2bf0a11662b3f02cafddc73178d79b0205cd66a43477cb01d39cdd",
+      "bytes": 410711,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 4,
+      "pdf_metadata_date": "D:20260928162545+08'00'",
+      "text_pages": 4,
+      "version_evidence": {
+        "source_url": "https://www.fwd.com.hk/online-insurance/motor-smart-plus/en/",
+        "document_url": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf",
+        "scope": "富衛香港代理／保特保險承保嘅智駕保 Plus 小冊子，只核綜合及第三者計劃保障表。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf",
+      "sha256": "30e1bf051d716921352abc473d589f5009908d5042d3d7b8506a8493ea14e461",
+      "bytes": 694442,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 7,
+      "pdf_metadata_date": "D:20260928163727+08'00'",
+      "text_pages": 7,
+      "version_evidence": {
+        "source_url": "https://www.fwd.com.hk/online-insurance/pets-insurance/",
+        "document_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf",
+        "scope": "保特保險承保嘅香港毛孩寵物保，經富衛金融分銷嘅官網小冊子；直銷或其他代理版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/bolttechinsurance-petinsurance.pdf",
       "sha256": "30e1bf051d716921352abc473d589f5009908d5042d3d7b8506a8493ea14e461",
       "bytes": 694442,
@@ -445,6 +625,21 @@
       }
     },
     {
+      "path": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf",
+      "sha256": "6385fef485af678472a992c73852f874dcc8022ff7b91101d624f4d073ba6cfe",
+      "bytes": 1046857,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 35,
+      "pdf_metadata_date": "D:20240122144321+08'00'",
+      "text_pages": 35,
+      "version_evidence": {
+        "source_url": "https://www.bowtie.com.hk/zh/insurance/accidental",
+        "document_url": "https://www.bowtie.com.hk/assets/product/touch-wood-protector/Terms-and-Conditions-Touchwood-Protector-03-ZH.pdf",
+        "scope": "保泰香港觸木保條款03版；核對受保意外後治療、賠償表及指定危險活動。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/bowtie-pink-vhis.pdf",
       "sha256": "df438f21ed4279e3a8b9448aba6dc87b6c80c84dce8a3621bdc6f4d9bd75c78f",
       "bytes": 1834757,
@@ -456,6 +651,36 @@
         "source_url": "https://www.vhis.gov.hk/public/data/flexi-plans.csv",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00060/F00060-01-000-07-PlanDoc-c.pdf",
         "scope": "F00060-01-000-07 Semi-Private Room - HKD0 Deductible. Government registry effective date 23 March 2026. Evidence applies to this certified level.",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/bowtie-term-ci-04-zh.pdf",
+      "sha256": "b5132f95ea17c5ded48c15227333090da3b1845087b2590da9b658461fa880c0",
+      "bytes": 1063408,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 29,
+      "pdf_metadata_date": "D:20240905020252+08'00'",
+      "text_pages": 29,
+      "version_evidence": {
+        "source_url": "https://www.bowtie.com.hk/zh/insurance/critical-illness",
+        "document_url": "https://www.bowtie.com.hk/assets/product/term-ci/Terms-and-Conditions_Term-CI-04-ZH.pdf",
+        "scope": "Bowtie 香港保泰危疾保基本計劃04版；多重及早期版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf",
+      "sha256": "2ab1de4fef41d5664e23cb3c3b5ec5a3b036629b949ba9a3ef391201d836115d",
+      "bytes": 941001,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 23,
+      "pdf_metadata_date": "D:20240730175112+08'00'",
+      "text_pages": 23,
+      "version_evidence": {
+        "source_url": "https://www.bowtie.com.hk/zh/insurance/term-life",
+        "document_url": "https://www.bowtie.com.hk/assets/product/term-life/Terms-and-Conditions-Term-Life-05-ZH-20240913.pdf",
+        "scope": "Bowtie 香港一年期人壽保 05 版，分開較長保費年期及附加保障。",
         "checked_at": "2026-12-03"
       }
     },
@@ -491,6 +716,21 @@
       "pages": 4,
       "pdf_metadata_date": "D:20210223060410+08'00'",
       "text_pages": 4
+    },
+    {
+      "path": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf",
+      "sha256": "7b4803fcd56f741b8aa59ee63d6703becd3bdeb82029e1cddbfb0aa4d62eff96",
+      "bytes": 185148,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 12,
+      "pdf_metadata_date": "D:20200922005721Z",
+      "text_pages": 11,
+      "version_evidence": {
+        "source_url": "https://www.chubb.com/hk-en/personal/personal-accident-insurance.html",
+        "document_url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/hk-en/personal/personal-accident-insurance/documents/pdf/p22--personal-accident-benefit-eng.pdf",
+        "scope": "安達人壽香港 Personal Accident Benefit 附加保障文件；避免套用到安達一般保險獨立意外險。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf",
@@ -607,6 +847,21 @@
       "text_pages": 3
     },
     {
+      "path": "/docs/brochures/fwd-hk-myterm-plus-brochure-zh.pdf",
+      "sha256": "dfc72de2bd1b23dd698f7a50861dbbe834626d0ba17ad68b24f9cb4ef4ebf257",
+      "bytes": 1032620,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 17,
+      "pdf_metadata_date": "D:20230604225818+08'00'",
+      "text_pages": 17,
+      "version_evidence": {
+        "source_url": "",
+        "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt5de7382c12bba9dd/647dc1d1f478a9a7f77f09f8/FWD_MyTerm_Plus_TC_Final.pdf",
+        "scope": "富衛香港自主保升級版小冊子；基本自主保及承譽不共用條款。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/fwd-mysafe-accident-policy.pdf",
       "sha256": "13d044b45cba000ed2f47561349b9d5e5f9d0ef6e3836914066dad4637d2ad86",
       "bytes": 6076360,
@@ -673,6 +928,21 @@
       }
     },
     {
+      "path": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf",
+      "sha256": "21a26807a15aa6dd61032571311f5702958a9a8cc4bd64c761f7084a0c68180b",
+      "bytes": 1266095,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 46,
+      "pdf_metadata_date": "D:20260316163846+08'00'",
+      "text_pages": 46,
+      "version_evidence": {
+        "source_url": "https://www.hangseng.com/zh-cn/personal/insurance-mpf/travel-ins/travelsure/",
+        "document_url": "https://www.hangseng.com/content/dam/wpb/hase/rwd/personal/insurance-and-mpf/pdfs/policywording_single_travelsure.pdf",
+        "scope": "恒生香港 Travelsure 單次旅程保單；全年及中國全年條款另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/hk-axa-web-2024-arbv0lprevya4d3b_h726ashz-smarthomeplus-brochure-direct--eng--shz-b-0920d-e-c-h726a-.pdf",
       "sha256": "99c89c070edba740d75f70f4889479ed3da1fdf8100d1435f7a934a1afd81a76",
       "bytes": 1949987,
@@ -707,6 +977,51 @@
       "pages": 15,
       "pdf_metadata_date": "D:20211208120342+08'00'",
       "text_pages": 15
+    },
+    {
+      "path": "/docs/brochures/hsbc-hk-helpershield-policy.pdf",
+      "sha256": "a98c4f3f4da197bc76479b71a91391859d709561efc8dd08c56a5dda113eb0bb",
+      "bytes": 1529414,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 23,
+      "pdf_metadata_date": "D:20220815123744+08'00'",
+      "text_pages": 23,
+      "version_evidence": {
+        "source_url": "https://www.hsbc.com.hk/insurance/products/home/helper/",
+        "document_url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/products/home/helper/helpershield-insurance-policy.pdf",
+        "scope": "滙豐香港家傭產品頁所連保單，外籍家傭 Basic／Comprehensive 限額；本地及陪月計劃另計。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf",
+      "sha256": "1b5acba0c5798cf1b08bd28082cf24c02bc7bb1f33f6c72bc7cf77813562a5fc",
+      "bytes": 2748904,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 25,
+      "pdf_metadata_date": "D:20230802111227+08'00'",
+      "text_pages": 25,
+      "version_evidence": {
+        "source_url": "https://www.hsbc.com.hk/insurance/products/home/homesurance/",
+        "document_url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/the-policy.pdf",
+        "scope": "滙豐香港 ResidenceSurance 產品頁所連保單；自住及出租款額分開。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf",
+      "sha256": "646fd1e1b25999708c508a39ab180c8fb96ba96ac12c3a2718133a8af8cc021e",
+      "bytes": 1536751,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 26,
+      "pdf_metadata_date": "D:20240607193703+08'00'",
+      "text_pages": 26,
+      "version_evidence": {
+        "source_url": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
+        "document_url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/travel/the-policy.pdf",
+        "scope": "滙豐香港保障頁本次連出保單，適用於 2024-06-23 起之投保；大灣區、基本及標準計劃。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/info-pam-dir-002-08-2025.pdf",
@@ -763,6 +1078,21 @@
       "text_pages": 14
     },
     {
+      "path": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf",
+      "sha256": "c42cd99d191b82f33f2e8aa6e0561776fa6acd2126320f662a6b9874eccc275a",
+      "bytes": 353352,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 7,
+      "pdf_metadata_date": "D:20250107114113+08'00'",
+      "text_pages": 7,
+      "version_evidence": {
+        "source_url": "https://www.libertyinternational.com/hk-en/home-protector-plus",
+        "document_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740",
+        "scope": "利寶香港官網 Home Protector Plus 小冊子，核對 Plan 1、2、3 保障表。完整保單及批註仍待。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/libertyinsurance-brochure_privilege_motor.pdf",
       "sha256": "46e42c884e44f42dec3e36737aaecded3beb8f8232429d2e903b62685cf98310",
       "bytes": 1369196,
@@ -770,6 +1100,21 @@
       "pages": 8,
       "pdf_metadata_date": "D:20260312164131+08'00'",
       "text_pages": 8
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf",
+      "sha256": "5301917031946f223942ff62ca2b2aff10bdc284b8a62ce456171086c3a24a0d",
+      "bytes": 619438,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 6,
+      "pdf_metadata_date": "D:20260113173452+08'00'",
+      "text_pages": 6,
+      "version_evidence": {
+        "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html",
+        "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/life/manu-term.pdf",
+        "scope": "宏利香港 ManuTerm 官網繁體單張；正式保單條款及復效條件另需核對。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf",
@@ -823,6 +1168,36 @@
         "document_url": "https://www.msig.com.hk/sites/msig_hk/files/HappyTails-Brochure-ENG.pdf",
         "scope": "MSIG Happy Tails product brochure, English",
         "checked_at": "2026-12-02"
+      }
+    },
+    {
+      "path": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf",
+      "sha256": "65974be66aa0c2a3993f31292b5ea3d289f52c2f2dfd0d7d26a213bfdcb755f3",
+      "bytes": 892083,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 16,
+      "pdf_metadata_date": "D:20250513160926+08'00'",
+      "text_pages": 16,
+      "version_evidence": {
+        "source_url": "https://hk.aonhappytails.com/",
+        "document_url": "https://hk.aonhappytails.com/getmedia/d5e3dd2c-ef4c-4998-b76e-2ed3d89b3ee0/PETBR0A_protected.pdf",
+        "scope": "MSIG 香港 Happy Tails 官網所連 PETBR0A，指定遺傳疾病及不保事項；實際保額依各計劃。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf",
+      "sha256": "d10cf4a694fc5f2bc82e6abfece159a07ce7470b3535c6bb6fd84eabf3b4f775",
+      "bytes": 3900834,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 12,
+      "pdf_metadata_date": "D:20260908154510+08'00'",
+      "text_pages": 12,
+      "version_evidence": {
+        "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
+        "document_url": "https://www.msig.com.hk/sites/msig_hk/files/iSafe%20Accident%20Brochure_Jun%202026_1.pdf",
+        "scope": "MSIG 香港 iSafe 意外保險官網 2026-06 產品冊子，按成人 A／B 同家庭 A 父母及子女分欄。",
+        "checked_at": "2026-12-03"
       }
     },
     {
@@ -961,6 +1336,66 @@
       }
     },
     {
+      "path": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf",
+      "sha256": "8f6605459d7c3e129b3dc20b25e7102a879d8185d19f4299c4c487f2714977ba",
+      "bytes": 2658473,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 12,
+      "pdf_metadata_date": "D:20250415170729+08'00'",
+      "text_pages": 12,
+      "version_evidence": {
+        "source_url": "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/",
+        "document_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf",
+        "scope": "保誠香港官網所連 Furkid Care 貓犬產品冊子，按指定保障及等候期；帶有附加批註嘅保單另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf",
+      "sha256": "597e9fc9d3c9634c5ee6fc76002d29feffba665d3eb59a7f80c36b412b19c1da",
+      "bytes": 2009566,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 13,
+      "pdf_metadata_date": "D:20250401181407+08'00'",
+      "text_pages": 13,
+      "version_evidence": {
+        "source_url": "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-home-series/",
+        "document_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf",
+        "scope": "香港官網小康／卓爾家居產品小冊子之保障表；Home Deluxe 及實際承保表另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/prudential-hk-pruchoice-travel-brochure.pdf",
+      "sha256": "e6d3e737f2449118934c96fbc1ce43883dda837cdd30ce5e098033eedf32d4cf",
+      "bytes": 1715540,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 8,
+      "pdf_metadata_date": "D:20260730120959+08'00'",
+      "text_pages": 8,
+      "version_evidence": {
+        "source_url": "https://www.prudential.com.hk/tc/products/travel-and-leisure/pruchoice-travel-insurance-series/",
+        "document_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruchoice-travel-product-brochure.pdf",
+        "scope": "保誠香港 PRUChoice Travel 小冊子；Travel Lite、郵輪及不同單次／全年文件另核。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf",
+      "sha256": "0fe64bc194d542fb5cea79225ebc3e34f11ae191164e07112c89fe6b345fdab8",
+      "bytes": 2228788,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 30,
+      "pdf_metadata_date": "D:20260605174018+08'00'",
+      "text_pages": 30,
+      "version_evidence": {
+        "source_url": "https://www.prudential.com.hk/en/products/health/critical-illness/pruhealth-critical-illness-extended-care-iii/",
+        "document_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruhealth-critical-illness-extended-care-iii-product-brochure.pdf",
+        "scope": "保誠香港 PRUHealth 危疾加護保 III 官網產品冊子，長期主約及批註需另核。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/prudential-prucare-accident-cover-series-product-brochure.pdf",
       "sha256": "25e8e84c77a6cd79d80d20a6c5bbd77de19a5df8adaa5664e39a83a4e038bc60",
       "bytes": 1937181,
@@ -1033,6 +1468,36 @@
       "text_pages": 9
     },
     {
+      "path": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf",
+      "sha256": "27a05d5939b321fe924cff2bf5d6e2f066cc0d30c2350fa3b04ef3fe0e4ad5a7",
+      "bytes": 174352,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 4,
+      "pdf_metadata_date": "D:20170727164804+08'00'",
+      "text_pages": 4,
+      "version_evidence": {
+        "source_url": "",
+        "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/domestic-helper-protector-plan.pdf",
+        "scope": "QBE 香港產品頁所連 UWD.BDMH.V4.1705 保障及不保事項摘要；完整承保表及批註仍待核對。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/qbe-hk-home-insurance-policy-wording-mil.pdf",
+      "sha256": "2d21b293ca80d0649e8fcc7d97a093c4278afdd7bcc06338bc5b7c1c18637ef8",
+      "bytes": 871952,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 16,
+      "pdf_metadata_date": "",
+      "text_pages": 15,
+      "version_evidence": {
+        "source_url": "",
+        "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/home-insurance-renewal/qbe_home_policy_wording_mil.pdf",
+        "scope": "QBE 香港個人家居產品頁所連條款；保額按承保表。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/qbe-home-plus-protection-brochure.pdf",
       "sha256": "af560af982b042220ad047f63411de31e2a08798390a00eaf035b6635c7e95b3",
       "bytes": 4295385,
@@ -1078,6 +1543,51 @@
       "text_pages": 15
     },
     {
+      "path": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf",
+      "sha256": "2f0ffe37f627e71e4a9c214112de2e6bbdd4898584e54441264ff99789e108b5",
+      "bytes": 7978719,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 32,
+      "pdf_metadata_date": "D:20240409165025+08'00'",
+      "text_pages": 29,
+      "version_evidence": {
+        "source_url": "https://www.starrinsurance.com.hk/product/travel-insurance/123869",
+        "document_url": "https://www.starrinsurance.com.hk/static/products/pdf/Download_Product_Brochure_and_Policy_Specimen_122023_2.pdf",
+        "scope": "Starr 香港產品頁提供嘅保單樣本；今輪只核對同頁所引不保事項。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf",
+      "sha256": "4de89cb9516856baa825e75039cf3ab44f62988e0a338bbf5bd1884e247bc781",
+      "bytes": 2116984,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 8,
+      "pdf_metadata_date": "D:20250730161251+08'00'",
+      "text_pages": 8,
+      "version_evidence": {
+        "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/",
+        "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/One_Five_Term_TC.pdf",
+        "scope": "永明香港一年及五年定期壽險 II 小冊子；一年／五年及獨立／附約分開，SunPlus 保障另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf",
+      "sha256": "61da4566e09ff365ca3e66344d6c6458b8ceabe1bd45f8e0b31dbfae67eddb4f",
+      "bytes": 1454066,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 8,
+      "pdf_metadata_date": "D:20260812172452+08'00'",
+      "text_pages": 8,
+      "version_evidence": {
+        "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/sunplus/",
+        "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunPlus_PB_TC.pdf",
+        "scope": "永明香港 SunPlus 小冊子；今輪只核基本 SunPlus 同恩恤保障所列條件。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
       "path": "/docs/brochures/sunlife-one-five-term-tc.pdf",
       "sha256": "4de89cb9516856baa825e75039cf3ab44f62988e0a338bbf5bd1884e247bc781",
       "bytes": 2116984,
@@ -1115,6 +1625,81 @@
       "pages": 31,
       "pdf_metadata_date": "D:20250918173829+08'00'",
       "text_pages": 31
+    },
+    {
+      "path": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf",
+      "sha256": "2d0287efb67beaf2f4617dc6f26a10ddff8b6ca7e3f248ba1ec398527cf474a0",
+      "bytes": 1598755,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 67,
+      "pdf_metadata_date": "D:20251215154357+08'00'",
+      "text_pages": 67,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf",
+        "scope": "政府認可名單所列保單 F00015-01-000-03，2026-02-02 版；只核更衛您同指定欄位。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf",
+      "sha256": "94cf92b2072d5ba11e5aed091c0b26c08657c0bd56582e6024f866f6ef6e08ab",
+      "bytes": 1949876,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 59,
+      "pdf_metadata_date": "D:20250219154207+08'00'",
+      "text_pages": 59,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-01-000-05-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00040-01-000-05，2026-03-02 起嘅智選零自付費版本。其他級別及自付費版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf",
+      "sha256": "9da10bfb63902cd5b27afe727d4a7af40342e1ca3d9e48b92a2ed5155d92700d",
+      "bytes": 1982083,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 59,
+      "pdf_metadata_date": "D:20250219162013+08'00'",
+      "text_pages": 59,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-05-000-05-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00040-05-000-05，2026-03-02 起嘅尊尚零自付費版本。其他級別及自付費版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf",
+      "sha256": "30e5d3df719e26e1a5874f9e09a9f0bd8ce68392dd31d79c1d24b256e5931f8e",
+      "bytes": 1968713,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 59,
+      "pdf_metadata_date": "D:20250219164251+08'00'",
+      "text_pages": 59,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-17-000-02-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00040-17-000-02，2026-03-02 起嘅精選零自付費版本。其他級別及自付費版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf",
+      "sha256": "8d85949e094ff572954efea5d6d49f9a4e4f3c0285bbed66438f4d0fe38e82c3",
+      "bytes": 2005584,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 92,
+      "pdf_metadata_date": "D:20251216105155+08'00'",
+      "text_pages": 92,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf",
+        "scope": "政府認可名單所列保單 F00045-01-000-05，2026-02-02 版；只核尊衛您零自付費版本同指定欄位。",
+        "checked_at": "2026-12-03"
+      }
     },
     {
       "path": "/docs/brochures/vhis-f00049-01-000-03-zh.pdf",
@@ -1188,6 +1773,81 @@
         "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-17-000-01-PlanDoc-c.pdf",
         "scope": "香港滙豐自願醫保認可保單 F00049-17-000-01，所列零自付費級別，2026年11月30日生效版本。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf",
+      "sha256": "5b907a35abad76486faaf9a2e9a9d00784d423e8fce3a15de19dd5aa488f2d20",
+      "bytes": 1555565,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 57,
+      "pdf_metadata_date": "D:20220629161909+08'00'",
+      "text_pages": 57,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00057/F00057-01-000-02-PlanDoc-c.pdf",
+        "scope": "香港政府認可 F00057-01-000-02，文件所列級別；勿套用到標準計劃及其他自付費級別。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00060-01-000-07-zh.pdf",
+      "sha256": "df438f21ed4279e3a8b9448aba6dc87b6c80c84dce8a3621bdc6f4d9bd75c78f",
+      "bytes": 1834757,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 70,
+      "pdf_metadata_date": "D:20260316091648+08'00'",
+      "text_pages": 70,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00060/F00060-01-000-07-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00060-01-000-07，2026-03-23 起嘅半私家房零自付費版本。其他自付費版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00060-05-000-07-zh.pdf",
+      "sha256": "7889c74d252b5695c9c4f3452acc8261512500ae4bb20cbd294405abaa78ca39",
+      "bytes": 1690716,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 70,
+      "pdf_metadata_date": "D:20260316092348+08'00'",
+      "text_pages": 70,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00060/F00060-05-000-07-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00060-05-000-07，2026-03-23 起嘅私家房零自付費版本。其他自付費版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00060-09-000-04-zh.pdf",
+      "sha256": "9ad3fd4d0dd4f4843e420a134e6f9964699014e6e096890c457fc0cc5191dc71",
+      "bytes": 1719583,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 70,
+      "pdf_metadata_date": "D:20260316093215+08'00'",
+      "text_pages": 70,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00060/F00060-09-000-04-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00060-09-000-04，2026-03-23 起嘅普通房零自付費版本。其他自付費版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf",
+      "sha256": "fd31e871b06a5745120b73058cdca3f32e89bec94876a269b9e18c467a373f5f",
+      "bytes": 1535233,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 69,
+      "pdf_metadata_date": "D:20220113121818+08'00'",
+      "text_pages": 69,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-01-000-01-PlanDoc-c.pdf",
+        "scope": "政府認可名單 F00063-01-000-01，2026-04-01 起嘅零自付費版本。其他自付費級別另查。",
         "checked_at": "2026-12-03"
       }
     },
@@ -1557,6 +2217,66 @@
         "source_url": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/personal-accident/breezy-care-personal-accident-insurance-plan",
         "document_url": "https://info.zurich.com.hk/policy/PAM-DIR-002-07-2025.pdf",
         "scope": "蘇黎世香港 Breezy Care 個人保單 PAM-DIR-002-07-2025，所列幼青／成人／長者欄。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/zurich-hk-care-critical-illness-ncb-provisions.pdf",
+      "sha256": "ab6171c7de8b8b8143aafae0a39a16e4b4be9ef5f97f465b3d1867631dd277c6",
+      "bytes": 1231330,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 60,
+      "pdf_metadata_date": "D:20241022164501+08'00'",
+      "text_pages": 60,
+      "version_evidence": {
+        "source_url": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan",
+        "document_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-care-critical-illness-insurance-plan/product_provision_ncb.pdf",
+        "scope": "蘇黎世香港至全護無索償保費回贈選項保單，相應非回贈選項另核。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf",
+      "sha256": "af18caef1e7acf94ceb3e55d14a56fb5874e39734fb14c4828401fa2aba8492f",
+      "bytes": 1501028,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 31,
+      "pdf_metadata_date": "D:20260805171135+08'00'",
+      "text_pages": 31,
+      "version_evidence": {
+        "source_url": "https://www.zurich.com.hk/en/products/travel/getzgoplus",
+        "document_url": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf",
+        "scope": "蘇黎世香港 Get「Z」Go+ 直銷保單，優越／綜合／簡易；其他旅保或分銷版本另查。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf",
+      "sha256": "1ef454a3df9e9af6a325573b69e44e09cc0931feadb66a7fa247b033225a2d37",
+      "bytes": 1095880,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 16,
+      "pdf_metadata_date": "D:20210525160949+08'00'",
+      "text_pages": 16,
+      "version_evidence": {
+        "source_url": "https://www.zurich.com.hk/en/products/home/helpersafe-insurance-plan",
+        "document_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/domestic-helper-insurance/helpersafedhplan_tnc.pdf",
+        "scope": "蘇黎世香港官網傭易保保單，區分僱員補償保險同全面傭易保。",
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf",
+      "sha256": "3ebab07bf1164a1c1490f7c6fc3fb18f8f260837b5b9f0b6d5076daf6822058d",
+      "bytes": 543731,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 10,
+      "pdf_metadata_date": "D:20261023093456+08'00'",
+      "text_pages": 10,
+      "version_evidence": {
+        "source_url": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
+        "document_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-term-life-insurance-plan/policy-provision-tc.pdf",
+        "scope": "蘇黎世香港官網「蘇黎世定期壽險計劃」現行下載保單，指定條款以保單附表及適用版本為準。",
         "checked_at": "2026-12-03"
       }
     },
@@ -2038,23 +2758,21 @@
         "https://www.bochk.com/tc/insurance/travel/universal.html"
       ],
       "counts": {
-        "external-only": 17,
-        "literal-match": 6,
-        "missing-source": 5
+        "literal-match": 10,
+        "external-only": 16,
+        "missing-source": 3
       },
-      "reused_quote_claims": 3,
+      "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "人身意外（雙倍賠償，只適用於單次旅程）",
-          "source": "https://www.bochk.com/tc/insurance/travel/universal.html#page=14",
-          "page": 14,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "page": 82,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -2069,8 +2787,8 @@
           "kind": "coverage",
           "index": 2,
           "item": "租車自負額保障",
-          "source": "/docs/brochures/bochk-utravelins_tc.pdf#page=62",
-          "page": 62,
+          "source": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "page": 82,
           "status": "literal-match",
           "flags": []
         },
@@ -2145,9 +2863,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "海外醫療費用",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "page": 82,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -2181,9 +2899,9 @@
           "kind": "coverage",
           "index": 14,
           "item": "行李及個人物品",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "page": 82,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -2302,6 +3020,15 @@
           "page": 6,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "冬季運動保障不適用於70歲以上受保人",
+          "source": "/docs/brochures/bochk-utravelins_tc.pdf#page=72",
+          "page": 72,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -2320,7 +3047,7 @@
       "counts": {
         "external-only": 27,
         "not-found": 5,
-        "literal-match": 2
+        "literal-match": 4
       },
       "reused_quote_claims": 4,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -2637,6 +3364,24 @@
           "source": "https://www.bluecross.com.hk/en/Travel-Smart/BenefitSchedule",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 19,
+          "item": "藍十字智在遊不保海拔5,000米以上嘅高山遠足，或超過45米水深嘅潛水。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 20,
+          "item": "保單列明，若相關醫療或身體狀況喺生效前已存在並已出現徵兆，而受保人已知悉或按合理情況應已知悉，相關損失不保；適用人士及範圍見原文。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -3674,7 +4419,8 @@
         "https://www.hsbc.com.hk/zh-hk/insurance/products/travel/travelsurance/"
       ],
       "counts": {
-        "external-only": 23
+        "literal-match": 6,
+        "external-only": 19
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -3683,9 +4429,9 @@
           "kind": "coverage",
           "index": 0,
           "item": "醫療及其他費用保障總限額",
-          "source": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -3710,9 +4456,9 @@
           "kind": "coverage",
           "index": 3,
           "item": "個人意外身故及永久傷殘",
-          "source": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -3737,18 +4483,18 @@
           "kind": "coverage",
           "index": 6,
           "item": "行李延誤應急補償",
-          "source": "https://www.hsbc.com.hk/zh-hk/insurance/products/travel/travelsurance/",
-          "page": 4,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "行李及個人財物",
-          "source": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -3885,6 +4631,24 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "醫療及其他費用保障嘅每人每旅程限額，標準計劃 HK$5,000,000；基本計劃按地區分亞洲 HK$600,000、全球 HK$1,000,000；大灣區 HK$300,000。",
+          "source": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "個人意外每人每旅程上限：大灣區 HK$500,000；基本計劃亞洲 HK$500,000、全球 HK$800,000；標準計劃亞洲 HK$1,200,000、全球 HK$2,000,000。",
+          "source": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -3900,7 +4664,8 @@
         "https://www.hangseng.com/content/dam/hase/zh_hk/business/insurance/PDF/tc_travelsure_c.pdf"
       ],
       "counts": {
-        "external-only": 14
+        "external-only": 13,
+        "literal-match": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -3999,9 +4764,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "業餘極限及休閒運動",
-          "source": "https://www.hangseng.com/zh-hk/personal/insurance-planning/travel-insurance/",
-          "page": 5,
-          "status": "external-only",
+          "source": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf#page=40",
+          "page": 40,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4029,6 +4794,24 @@
           "source": "https://www.hangseng.com/zh-hk/personal/insurance-planning/travel-insurance/",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "從事任何職業體育或特技活動",
+          "source": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf#page=40",
+          "page": 40,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "恒生單次保單：購買保單至少一日後，目的地出乎預計發出黑色警示，且喺出發前七日內生效而必須取消，合資格預訂損失可按保單第 I 節限額賠償。",
+          "source": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf#page=36",
+          "page": 36,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -4416,7 +5199,8 @@
         "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruchoice-travel-product-brochure.pdf"
       ],
       "counts": {
-        "external-only": 11
+        "external-only": 11,
+        "literal-match": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4519,6 +5303,24 @@
           "page": 5,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "行李和個人財物保障不保手提電話遺失或損毀。",
+          "source": "/docs/brochures/prudential-hk-pruchoice-travel-brochure.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "產品小冊子列明主要不保懷孕、流產、分娩及其相關併發症，完整條款以保單為準。",
+          "source": "/docs/brochures/prudential-hk-pruchoice-travel-brochure.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -4533,7 +5335,8 @@
         "https://www.starrinsurance.com.hk/static/products/pdf/Download_Product_Brochure_and_Policy_Specimen_122023_2.pdf"
       ],
       "counts": {
-        "external-only": 11
+        "external-only": 11,
+        "literal-match": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4636,6 +5439,24 @@
           "page": 2,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "一般不保自殺、企圖自殺、故意自殘或暴露於不必要嘅危險。",
+          "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "一般不保受保前已存在嘅狀況、整容或非必要手術、體重控制療程及列明嘅先天性或遺傳性疾病或缺陷。",
+          "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -4652,7 +5473,8 @@
         "https://gi.zurich.com.hk/resources/generic/TravelResources/zh/hk/TravelCare-leaflet-Chinese.pdf"
       ],
       "counts": {
-        "external-only": 36
+        "external-only": 32,
+        "literal-match": 5
       },
       "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4670,18 +5492,18 @@
           "kind": "coverage",
           "index": 1,
           "item": "個人意外",
-          "source": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=19",
+          "source": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=19",
           "page": 19,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "取消旅程",
-          "source": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=19",
+          "source": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=19",
           "page": 19,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4699,18 +5521,18 @@
           "kind": "coverage",
           "index": 4,
           "item": "旅程延誤津貼",
-          "source": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=19",
+          "source": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=19",
           "page": 19,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "個人責任",
-          "source": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=20",
+          "source": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=20",
           "page": 20,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -4983,6 +5805,15 @@
           "source": "https://www.zurich.com.hk/en/products/travel/getzgoplus",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 21,
+          "item": "一般不保包括海拔5,000米以上高山遠足、深於40米的潛水，以及條文列明嘅探險、極端環境或需特別器材等活動。",
+          "source": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=28",
+          "page": 28,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -6201,32 +7032,29 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00022/S00022-01-000-02-StandardPremium-Bilingual.pdf"
       ],
       "counts": {
-        "external-only": 9
+        "literal-match": 4,
+        "external-only": 7
       },
-      "reused_quote_claims": 2,
+      "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00057/F00057-01-000-02-PlanDoc-c.pdf#page=40",
+          "source": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=40",
           "page": 40,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障限額",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00057/F00057-01-000-02-PlanDoc-c.pdf#page=40",
+          "source": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=40",
           "page": 40,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "citation",
@@ -6289,6 +7117,24 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00022/S00022-01-000-02-StandardPremium-Bilingual.pdf#page=1",
           "page": 1,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "非凡守護 F00057-01-000-02：美國醫療嘅基本項目只按標準計劃相應限額賠償；額外保障及在美國接受嘅身體檢查不獲賠償。",
+          "source": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=40",
+          "page": 40,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "非凡守護 F00057-01-000-02：美容或整容服務一般不保；因意外受傷後一年內接受嘅必要醫療除外。",
+          "source": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -6773,7 +7619,8 @@
         "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/"
       ],
       "counts": {
-        "external-only": 7
+        "external-only": 7,
+        "literal-match": 9
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -6839,6 +7686,87 @@
           "source": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "保柏非凡精選零自付費版本（F00040-17-000-02），列明保障類別合計每保單年度限額 HK$5,000,000。",
+          "source": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf#page=43",
+          "page": 43,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "保柏非凡精選零自付費版本（F00040-17-000-02）列明不設終身保障限額。",
+          "source": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "保柏非凡精選零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+          "source": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "保柏非凡智選零自付費版本（F00040-01-000-05），列明保障類別合計每保單年度限額 HK$25,000,000。",
+          "source": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf#page=44",
+          "page": 44,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "保柏非凡智選零自付費版本（F00040-01-000-05）列明不設終身保障限額。",
+          "source": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "保柏非凡智選零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+          "source": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "保柏非凡尊尚零自付費版本（F00040-05-000-05），列明保障類別合計每保單年度限額 HK$35,000,000。",
+          "source": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf#page=44",
+          "page": 44,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
+          "item": "保柏非凡尊尚零自付費版本（F00040-05-000-05）列明不設終身保障限額。",
+          "source": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "保柏非凡尊尚零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+          "source": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -8107,72 +9035,65 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf"
       ],
       "counts": {
-        "external-only": 58,
-        "missing-source": 4
+        "literal-match": 31,
+        "missing-source": 4,
+        "external-only": 28
       },
-      "reused_quote_claims": 4,
+      "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "每年保障限額（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "每年保障限額（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "終身保障限額（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "終身保障限額（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "病房及膳食（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "病房及膳食（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8188,141 +9109,141 @@
           "kind": "coverage",
           "index": 7,
           "item": "雜項開支（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 8,
           "item": "雜項開支（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 9,
           "item": "主診醫生巡房費（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 10,
           "item": "主診醫生巡房費（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 11,
           "item": "專科醫生費（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 12,
           "item": "專科醫生費（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 13,
           "item": "外科醫生費（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 14,
           "item": "外科醫生費（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 15,
           "item": "麻醉科醫生費（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 16,
           "item": "麻醉科醫生費（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
           "page": 69,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 17,
           "item": "手術室費（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 18,
           "item": "手術室費（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
-          "page": 70,
-          "status": "external-only",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "page": 69,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 19,
           "item": "深切治療（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 20,
           "item": "深切治療（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "page": 69,
-          "status": "external-only",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
+          "page": 70,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 21,
-          "item": "出院前及入院前門診護理（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "item": "入院前及出院後門診護理（更衛您）",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 22,
-          "item": "出院前及入院前門診護理（尊衛您）",
+          "item": "入院前及出院後門診護理（尊衛您）",
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
           "page": 70,
           "status": "external-only",
@@ -8341,54 +9262,54 @@
           "kind": "coverage",
           "index": 24,
           "item": "訂明診斷成像檢測（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 25,
           "item": "訂明診斷成像檢測（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
           "page": 70,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 26,
           "item": "訂明非手術癌症治療（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 27,
           "item": "訂明非手術癌症治療（尊衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
           "page": 70,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 28,
           "item": "門診透析（洗腎費用）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
           "page": 70,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 29,
           "item": "精神科治療（更衛您）",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
           "page": 45,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8404,27 +9325,27 @@
           "kind": "coverage",
           "index": 31,
           "item": "意外急診門診治療",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
           "page": 70,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 32,
           "item": "陪床費 / 親屬陪床",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=71",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=71",
           "page": 71,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 33,
           "item": "恩恤身故賠償",
-          "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=46",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=46",
           "page": 46,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -8677,6 +9598,15 @@
           "source": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
           "page": 70,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 25,
+          "item": "尊衛您 F00045-01-000-05：妊娠併發症須喺該項保障由生效日或首次提供嘅續保日起計最少12個月後確診。",
+          "source": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=44",
+          "page": 44,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -11753,7 +12683,8 @@
         "https://www.bowtie.com.hk/zh/insurance/vhis/bowtie-pink"
       ],
       "counts": {
-        "missing-source": 20
+        "missing-source": 20,
+        "literal-match": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -11936,6 +12867,60 @@
           "source": "",
           "page": null,
           "status": "missing-source",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "普通房零自付費版本（F00060-09-000-04）：指定保障每保單年度 HK$8,000,000，終身 HK$40,000,000。",
+          "source": "/docs/brochures/vhis-f00060-09-000-04-zh.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "普通房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+          "source": "/docs/brochures/vhis-f00060-09-000-04-zh.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "半私家房零自付費版本（F00060-01-000-07）：指定保障每保單年度 HK$10,000,000，終身 HK$50,000,000。",
+          "source": "/docs/brochures/vhis-f00060-01-000-07-zh.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "半私家房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+          "source": "/docs/brochures/vhis-f00060-01-000-07-zh.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "私家房零自付費版本（F00060-05-000-07）：指定保障每保單年度 HK$20,000,000，終身 HK$80,000,000。",
+          "source": "/docs/brochures/vhis-f00060-05-000-07-zh.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 5,
+          "item": "私家房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+          "source": "/docs/brochures/vhis-f00060-05-000-07-zh.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -13867,30 +14852,29 @@
         "https://www.heyavo.com/"
       ],
       "counts": {
-        "external-only": 17,
-        "missing-source": 7
+        "literal-match": 6,
+        "external-only": 13,
+        "missing-source": 6
       },
-      "reused_quote_claims": 7,
+      "reused_quote_claims": 4,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "家居財物",
-          "source": "https://www.heyavo.com/zh-hk/products/home",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "法律責任",
-          "source": "https://www.heyavo.com/zh-hk/products/home",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -13908,12 +14892,10 @@
           "kind": "coverage",
           "index": 3,
           "item": "自選：全球個人物品（旅行家）",
-          "source": "https://www.heyavo.com/zh-hk/products/home",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -13930,12 +14912,10 @@
           "kind": "coverage",
           "index": 5,
           "item": "自選：個人電腦/遊戲主機/配件（電子產品）",
-          "source": "https://www.heyavo.com/zh-hk/products/home",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -13990,9 +14970,9 @@
           "kind": "coverage",
           "index": 11,
           "item": "冷凍食品",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -14102,6 +15082,15 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "自住家居財物一般不保自然損耗、折舊、霉菌、腐爛、腐蝕、生鏽、逐漸變壞、污漬及蟲害等。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -14115,23 +15104,22 @@
         "https://www.bochk.com/tc/insurance/family/premier.html"
       ],
       "counts": {
-        "not-found": 11,
+        "literal-match": 1,
+        "not-found": 10,
         "missing-source": 4,
         "external-only": 10
       },
-      "reused_quote_claims": 10,
+      "reused_quote_claims": 9,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "家居財物（第1章，全險）",
-          "source": "/docs/brochures/bocgins-premierhomecomprehensiveinsuranceproposalformtc.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/bochk-premier-home-comprehensive-policy.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -14382,7 +15370,8 @@
         "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf"
       ],
       "counts": {
-        "external-only": 11
+        "external-only": 9,
+        "literal-match": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -14409,18 +15398,18 @@
           "kind": "coverage",
           "index": 2,
           "item": "家居物品（家居至專寶+）",
-          "source": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf#page=3",
+          "source": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "公眾責任（家居至專寶+）",
-          "source": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf#page=9",
-          "page": 9,
-          "status": "external-only",
+          "source": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -14484,6 +15473,15 @@
           "source": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf#page=2",
           "page": 2,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "家居至專寶+ 單張列有無暴力或強行進出痕跡的居所內盜竊等限制，以及居所連續空置超過60天後發生的指定損失；以保單定義、完整不保事項及例外為準。",
+          "source": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -15375,7 +16373,8 @@
         "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740"
       ],
       "counts": {
-        "external-only": 11
+        "literal-match": 10,
+        "external-only": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -15384,81 +16383,81 @@
           "kind": "coverage",
           "index": 0,
           "item": "家居物品",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "貴重物品",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "易碎物品",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "臨時住宿",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "搬遷",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "全球個人物品",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "家居金錢被盜",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "個人責任",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 8,
           "item": "個人意外身故或永久完全傷殘",
-          "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -15477,6 +16476,15 @@
           "source": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=4",
           "page": 4,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "利寶小冊子列明全球個人物品保障不包括手提電話、眼鏡及現金等日常用品；完整不保事項以保單為準。",
+          "source": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -16139,7 +17147,8 @@
         "not-found": 9,
         "no-text": 1,
         "missing-source": 5,
-        "external-only": 11
+        "external-only": 11,
+        "literal-match": 2
       },
       "reused_quote_claims": 9,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -16394,6 +17403,24 @@
           "source": "https://www.qbe.com/media/qbe/asia/hongkong/files/home-insurance-renewal/qbe_home_policy_wording_mil.pdf",
           "page": 6,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "指定財物損失不保日常損耗、蟲蛀、處理或維修所致損失、發霉及氣候等原因，適用範圍見保單。",
+          "source": "/docs/brochures/qbe-hk-home-insurance-policy-wording-mil.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "個人責任保障可適用於全球，賠償及不保事項按保單同承保表。",
+          "source": "/docs/brochures/qbe-hk-home-insurance-policy-wording-mil.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -17770,7 +18797,8 @@
       ],
       "counts": {
         "external-only": 17,
-        "missing-source": 12
+        "missing-source": 12,
+        "literal-match": 3
       },
       "reused_quote_claims": 3,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -18040,6 +19068,33 @@
           "source": "https://www.bowtie.com.hk/assets/product/term-life/Risks-and-Exclusions-Term-Life-06-EN.pdf",
           "page": 3,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "一年期保泰人壽保：保單生效日起兩年內因自殺身故不獲賠償，不論神志是否清醒；其他版本須查相應保單。",
+          "source": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "一年期保泰人壽保可在受保人100歲生日前每個計劃周年日續保，須符合第6.7條等續保條件。",
+          "source": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "一年期保泰人壽保在受保人身故並符合條款時，向保單受益人一筆過支付身故保障。",
+          "source": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -18329,7 +19384,8 @@
       ],
       "counts": {
         "no-text": 7,
-        "missing-source": 9,
+        "missing-source": 8,
+        "literal-match": 2,
         "external-only": 16
       },
       "reused_quote_claims": 6,
@@ -18441,9 +19497,9 @@
           "kind": "coverage",
           "index": 10,
           "item": "豁免保費保障",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/fwd-hk-myterm-plus-brochure-zh.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -18633,6 +19689,15 @@
           "source": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt5de7382c12bba9dd/647dc1d1f478a9a7f77f09f8/FWD_MyTerm_Plus_TC_Final.pdf",
           "page": 12,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "按富衛自主保升級版小冊子，生效日或附約簽發日（如適用）起13個曆月內自殺，責任限於已繳總保費（無利息），扣除已付權益及欠款。",
+          "source": "/docs/brochures/fwd-hk-myterm-plus-brochure-zh.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -18892,10 +19957,11 @@
         "https://manulife-campaign.com.hk/manulife/hk/product/manuterm-manuterm-benefit.php"
       ],
       "counts": {
-        "external-only": 15,
+        "external-only": 12,
+        "literal-match": 4,
         "missing-source": 10
       },
-      "reused_quote_claims": 3,
+      "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -18913,29 +19979,27 @@
           "kind": "coverage",
           "index": 1,
           "item": "保障年期",
-          "source": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html#page=3",
-          "page": 3,
-          "status": "external-only",
+          "source": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "保費結構",
-          "source": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html#page=2",
+          "source": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=2",
           "page": 2,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "轉換權益",
-          "source": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html#page=2",
+          "source": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -19127,6 +20191,15 @@
           "source": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html",
           "page": 4,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "按香港小冊子，基本計劃簽發起一年內因自殺身故，只退回已繳保費扣除本公司對保單之支出；附加保障須查其主約自殺條款，復效條件須查保單。",
+          "source": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -19434,23 +20507,22 @@
         "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/One_Five_Term_TC.pdf"
       ],
       "counts": {
-        "not-found": 6,
+        "literal-match": 6,
+        "not-found": 3,
         "missing-source": 11,
         "external-only": 8
       },
-      "reused_quote_claims": 5,
+      "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "身故賠償",
-          "source": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
+          "source": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=2",
           "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -19476,23 +20548,19 @@
           "kind": "coverage",
           "index": 3,
           "item": "最低保障額",
-          "source": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "保費結構",
-          "source": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -19674,6 +20742,33 @@
           "source": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "一年／五年定期壽險 II 獨立計劃保證續保至80歲；附加保障保證續保至80歲或基本計劃完結，按較早者。SunPlus 另計。",
+          "source": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "SunPlus 小冊子列明投保年齡15日至65歲，可續保至70歲，屬非保證續保。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "SunPlus 恩恤保障不保自殺、意圖自殺、蓄意自殘或意圖自殘，不論神志是否清醒；獨立定期壽險 II 須查各自保單。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -21061,7 +22156,8 @@
       ],
       "counts": {
         "external-only": 13,
-        "missing-source": 12
+        "missing-source": 12,
+        "literal-match": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -21289,6 +22385,33 @@
           "source": "https://www.bowtie.com.hk/assets/product/term-ci-max/Risks-and-Exclusions-Term-CI-Early-Stage-Multiple-Cover-02-EN.pdf#page=1",
           "page": 1,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "基本計劃：不保由保單生效後90天內出現嘅相關徵兆、症狀或手術起因／狀況；意外直接引起並在意外後90天內確診嘅疾病除外。",
+          "source": "/docs/brochures/bowtie-term-ci-04-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "基本計劃不保倚賴或過量服用指定物質、故意自殘、企圖或威脅自殺、非法活動及違法或拒捕引致嘅受保事故。",
+          "source": "/docs/brochures/bowtie-term-ci-04-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "基本計劃恩恤身故賠償為保額5%，須在冇應付而未支付嘅嚴重危疾保障時適用。",
+          "source": "/docs/brochures/bowtie-term-ci-04-zh.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -22114,23 +23237,21 @@
         "https://www.prudential.com.hk/en/products/health/"
       ],
       "counts": {
-        "literal-match": 7,
+        "literal-match": 9,
         "missing-source": 10,
         "external-only": 14
       },
-      "reused_quote_claims": 7,
+      "reused_quote_claims": 5,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "嚴重危疾（涵蓋56種嚴重疾病）",
-          "source": "/docs/brochures/prudential-pruhealth-critical-illness-extended-care-iii-product-brochure.pdf#page=3",
+          "source": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=3",
           "page": 3,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -22169,12 +23290,10 @@
           "kind": "coverage",
           "index": 4,
           "item": "深切治療保障（危疾以外原因連續入住ICU 3日或以上，包括傳染病及受傷）",
-          "source": "/docs/brochures/prudential-pruhealth-critical-illness-extended-care-iii-product-brochure.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=5",
+          "page": 5,
           "status": "literal-match",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -22412,6 +23531,24 @@
           "source": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruhealth-critical-illness-extended-care-iii-product-brochure.pdf",
           "page": 6,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "按保誠小冊子，保單生效或復效（以較遲者為準）起90日內出現相關病徵或合資格入住深切治療部，受所列不保事項限制及條款例外。",
+          "source": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "企圖自殺或自殘（無論精神是否健全）",
+          "source": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -22892,39 +24029,38 @@
         "https://www.axa.com.hk/en/accident-disability-protection"
       ],
       "counts": {
-        "external-only": 16,
-        "missing-source": 8
+        "literal-match": 8,
+        "external-only": 13,
+        "missing-source": 5
       },
-      "reused_quote_claims": 6,
+      "reused_quote_claims": 5,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
           "kind": "coverage",
           "index": 0,
           "item": "意外身故及傷殘（個人意外）",
-          "source": "https://www.axa.com.hk/en/smart-protect-plus",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "意外醫療費用（只限 Basic Plan）",
-          "source": "https://www.axa.com.hk/en/smart-protect-plus",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "個人責任（只限 Basic Plan）",
-          "source": "https://www.axa.com.hk/en/smart-protect-plus",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -22995,9 +24131,9 @@
           "kind": "coverage",
           "index": 9,
           "item": "雙倍 / 三倍賠償",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -23013,9 +24149,9 @@
           "kind": "coverage",
           "index": 11,
           "item": "物理治療及脊醫治療",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -23040,9 +24176,9 @@
           "kind": "coverage",
           "index": 14,
           "item": "骨折保障",
-          "source": "",
-          "page": null,
-          "status": "missing-source",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -23125,6 +24261,24 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "直銷保單不保故意自殘、自殺或企圖自殺，不論神志是否正常。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "非必要醫療或手術、以美容為目的的整容手術",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -23140,11 +24294,12 @@
         "https://www.bochk.com/dam/insurance/coverage_tc.pdf"
       ],
       "counts": {
-        "not-found": 10,
+        "not-found": 7,
+        "literal-match": 5,
         "missing-source": 7,
         "external-only": 12
       },
-      "reused_quote_claims": 8,
+      "reused_quote_claims": 5,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -23162,34 +24317,28 @@
           "kind": "coverage",
           "index": 1,
           "item": "意外身亡或永久完全傷殘雙倍賠償（乘搭公共交通工具、私家車意外或山泥傾瀉；不適用於70歲以上及子女）",
-          "source": "/docs/brochures/bocgins-pacompchi.pdf#page=4",
-          "page": 4,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "身亡撫恤金（不適用於子女）",
-          "source": "/docs/brochures/bocgins-pacompchi.pdf#page=4",
-          "page": 4,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "信用卡欠款結餘保障（不適用於子女）",
-          "source": "/docs/brochures/bocgins-pacompchi.pdf#page=4",
-          "page": 4,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -23422,6 +24571,24 @@
           "source": "https://www.bochk.com/tc/insurance/medical/accident.html",
           "page": 4,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "受保前已存在的疾病、身體殘缺",
+          "source": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "按保單指定不保事項，自我傷害或自殺等引致嘅損傷或身亡一般不保。",
+          "source": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -23703,7 +24870,7 @@
         "https://www.chubb.com/hk-zh/personal/accident-insurance.html"
       ],
       "counts": {
-        "literal-match": 3,
+        "literal-match": 4,
         "not-found": 4,
         "missing-source": 9,
         "external-only": 13
@@ -23715,8 +24882,8 @@
           "kind": "coverage",
           "index": 0,
           "item": "意外身故及斷肢（按保障表百分比，65歲前額外賠償）",
-          "source": "/docs/brochures/chubb-p22_paadd_personal_accident_tc_0723.pdf#page=7",
-          "page": 5,
+          "source": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf#page=7",
+          "page": 7,
           "status": "literal-match",
           "flags": []
         },
@@ -23744,7 +24911,7 @@
           "kind": "coverage",
           "index": 3,
           "item": "每週意外入息（自選）：完全暫時傷殘每週賠償、局部暫時傷殘50%",
-          "source": "/docs/brochures/chubb-p22_paadd_personal_accident_tc_0723.pdf#page=7",
+          "source": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf#page=3",
           "page": 3,
           "status": "literal-match",
           "flags": []
@@ -23978,6 +25145,15 @@
           "source": "https://www.chubb.com/hk-zh/personal/accident-insurance.html",
           "page": 10,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "自殺或蓄意自傷（無論神志是否正常）",
+          "source": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -24609,11 +25785,11 @@
         "https://www.msig.com.hk/isafe"
       ],
       "counts": {
-        "literal-match": 2,
-        "external-only": 23,
+        "literal-match": 9,
+        "external-only": 17,
         "missing-source": 3
       },
-      "reused_quote_claims": 9,
+      "reused_quote_claims": 5,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -24629,18 +25805,18 @@
           "kind": "coverage",
           "index": 1,
           "item": "永久傷殘",
-          "source": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "意外醫療費用（每宗意外）",
-          "source": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -24658,45 +25834,37 @@
           "kind": "coverage",
           "index": 4,
           "item": "三倍賠償（大灣區內付費乘客乘公共交通意外身故）",
-          "source": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 5,
           "item": "嚴重燒傷",
-          "source": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 6,
           "item": "公眾假期額外賠償",
-          "source": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 7,
           "item": "殯葬及火化費用",
-          "source": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -24884,6 +26052,15 @@
           "source": "https://www.msig.com.hk/sites/msig_hk/files/iSafe%20Accident%20Brochure_Jun%202026.pdf",
           "page": 6,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "MSIG 小冊子列明一般不保戰爭及恐怖主義、自殺、蓄意自傷與職業運動；完整清單及定義見正式保單。",
+          "source": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -29071,12 +30248,12 @@
         "https://www.qbe.com/media/qbe/asia/hongkong/files/domestic-helper-protector-plan.pdf"
       ],
       "counts": {
-        "not-found": 10,
-        "literal-match": 1,
+        "not-found": 8,
+        "literal-match": 4,
         "missing-source": 4,
         "external-only": 9
       },
-      "reused_quote_claims": 8,
+      "reused_quote_claims": 7,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -29103,20 +30280,18 @@
           "kind": "coverage",
           "index": 2,
           "item": "外科手術及住院費用",
-          "source": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=3",
-          "page": 3,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "牙科費用",
-          "source": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=2",
+          "source": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf#page=2",
           "page": 2,
-          "status": "not-found",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -29310,6 +30485,15 @@
           "page": 3,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "QBE 香港產品摘要列明不保已有病況及所列愛滋病相關情況；詳情以正式保單定義為準。",
+          "source": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -29325,8 +30509,8 @@
         "https://buy.zurich.com.hk"
       ],
       "counts": {
-        "not-found": 2,
-        "literal-match": 10,
+        "literal-match": 12,
+        "not-found": 1,
         "missing-source": 3,
         "external-only": 9
       },
@@ -29337,9 +30521,9 @@
           "kind": "coverage",
           "index": 0,
           "item": "僱主責任",
-          "source": "/docs/brochures/assets-global-65ae2d5da5418c07ad1ed950_p3_zu.pdf#page=3",
-          "page": 3,
-          "status": "not-found",
+          "source": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -29368,8 +30552,8 @@
           "kind": "coverage",
           "index": 3,
           "item": "忠誠保障",
-          "source": "/docs/brochures/assets-global-65ae2d5da5418c07ad1ed950_p3_zu.pdf#page=3",
-          "page": 3,
+          "source": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf#page=11",
+          "page": 11,
           "status": "literal-match",
           "flags": []
         },
@@ -29566,6 +30750,15 @@
           "page": 4,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "牙齒護理不保口腔檢查、洗牙、磨光或清潔牙齒、鑲牙、牙根治療、齒橋及矯齒鋼絲等；詳見第七節。",
+          "source": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -29580,11 +30773,12 @@
         "https://ap.bluecross.com.hk/shared/leaflets/LovePet_Leaflet.pdf"
       ],
       "counts": {
-        "not-found": 10,
+        "not-found": 8,
+        "literal-match": 4,
         "missing-source": 5,
         "external-only": 11
       },
-      "reused_quote_claims": 8,
+      "reused_quote_claims": 6,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -29613,12 +30807,10 @@
           "kind": "coverage",
           "index": 2,
           "item": "住房費用（連續12小時以上，不設每日上限）",
-          "source": "/docs/brochures/ap-lovepet_leaflet.pdf#page=3",
-          "page": 3,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -29686,12 +30878,10 @@
           "kind": "coverage",
           "index": 9,
           "item": "海外保障（醫療、第三者責任及殮葬）",
-          "source": "/docs/brochures/ap-lovepet_leaflet.pdf#page=3",
-          "page": 3,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -29836,6 +31026,24 @@
           "page": 3,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "醫療部分不保已存在之狀況及等候期內就受保寵物所招致費用提出嘅索償。",
+          "source": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "「已存在之狀況」按保單或替代寵物生效日期較遲者判斷，並涉及保單持有人已知或應合理知悉嘅徵狀。",
+          "source": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -29849,11 +31057,12 @@
         "https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance"
       ],
       "counts": {
-        "no-text": 8,
+        "no-text": 7,
+        "literal-match": 3,
         "missing-source": 7,
         "external-only": 11
       },
-      "reused_quote_claims": 6,
+      "reused_quote_claims": 5,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -29933,12 +31142,10 @@
           "kind": "coverage",
           "index": 7,
           "item": "指定遺傳及先天性疾病保障（髖關節發育不良、髕骨脫臼、青光眼、櫻桃眼、IVDD等）",
-          "source": "/docs/brochures/msig-happytails-brochure-eng.pdf#page=1",
-          "page": 1,
-          "status": "no-text",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -30100,6 +31307,24 @@
           "source": "https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "起保前已發生的傷病",
+          "source": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "絕育",
+          "source": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -30385,7 +31610,8 @@
         "https://bolttechinsurance.hk/brochure/PetInsurance.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 5,
+        "external-only": 8
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -30394,27 +31620,27 @@
           "kind": "coverage",
           "index": 0,
           "item": "獸醫診金及處方藥",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "住房費用",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "門診及手術費用",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -30430,9 +31656,9 @@
           "kind": "coverage",
           "index": 4,
           "item": "第三者責任",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -30496,6 +31722,15 @@
           "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=5",
           "page": 5,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "香港富衛分銷冊子列明，醫療保障一般不保列出嘅遺傳性或先天病症、行為治療及其他費用；以保單為準。",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -30861,7 +32096,8 @@
         "https://bolttechinsurance.hk/brochure/PetInsurance.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "literal-match": 5,
+        "external-only": 8
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -30870,27 +32106,27 @@
           "kind": "coverage",
           "index": 0,
           "item": "獸醫診金及處方藥",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "住房費用",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "門診及手術費用",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -30906,9 +32142,9 @@
           "kind": "coverage",
           "index": 4,
           "item": "第三者責任",
-          "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -30972,6 +32208,15 @@
           "source": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=5",
           "page": 5,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "香港富衛分銷冊子列明，醫療保障一般不保列出嘅遺傳性或先天病症、行為治療及其他費用；以保單為準。",
+          "source": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -31104,7 +32349,8 @@
         "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/helper/the-policy.pdf"
       ],
       "counts": {
-        "external-only": 13
+        "literal-match": 3,
+        "external-only": 11
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -31113,18 +32359,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "僱員補償（外籍家傭）",
-          "source": "https://www.hsbc.com.hk/insurance/products/home/helper/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-helpershield-policy.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "住院費用及手術（外籍家傭）",
-          "source": "https://www.hsbc.com.hk/insurance/products/home/helper/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-helpershield-policy.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -31224,6 +32470,15 @@
           "source": "https://www.hsbc.com.hk/insurance/products/home/helper/",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "不保因分娩、懷孕、流產、墮胎或相關併發症而引致嘅索償，保障範圍按保單。",
+          "source": "/docs/brochures/hsbc-hk-helpershield-policy.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -31444,7 +32699,8 @@
         "https://www.bowtie.com.hk/assets/product/touch-wood-protector/Terms-and-Conditions-Touchwood-Protector-03-ZH.pdf"
       ],
       "counts": {
-        "external-only": 8
+        "literal-match": 4,
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -31453,18 +32709,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "意外醫療費用年度限額",
-          "source": "https://www.bowtie.com.hk/zh/insurance/accidental",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "意外後醫療必需的治療",
-          "source": "https://www.bowtie.com.hk/zh/insurance/accidental",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -31519,6 +32775,24 @@
           "source": "https://www.bowtie.com.hk/assets/product/touch-wood-protector/Premium-Schedule-Touch-Wood-Protector-01.pdf",
           "page": 1,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "除恩恤身故保障外，指定危險活動包括冬季運動、搏擊、賽車（自行車賽除外）、高空彈繩跳及使用呼吸器的水下活動，及其他所列活動不保。",
+          "source": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "醫療保障一般不保投保前已有病症；完整定義及適用範圍以同份保單為準。",
+          "source": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -31635,7 +32909,8 @@
         "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/the-policy.pdf"
       ],
       "counts": {
-        "external-only": 8
+        "literal-match": 3,
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -31644,18 +32919,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "家居財物保障（自住計劃）",
-          "source": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/homesurance/factsheet.pdf#page=1",
-          "page": 1,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "個人法律責任",
-          "source": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/homesurance/factsheet.pdf#page=3",
-          "page": 3,
-          "status": "external-only",
+          "source": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -31711,6 +32986,15 @@
           "page": 8,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "家居連續空置超過30日，家居財物部分的盜竊或惡意毀損不受保；並非所有水損一律除外。",
+          "source": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -31725,7 +33009,8 @@
         "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-home-series/"
       ],
       "counts": {
-        "external-only": 17,
+        "literal-match": 3,
+        "external-only": 15,
         "missing-source": 7
       },
       "reused_quote_claims": 0,
@@ -31735,18 +33020,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "家居財物保障總額",
-          "source": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf#page=2",
-          "page": 2,
-          "status": "external-only",
+          "source": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "第三者法律責任",
-          "source": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf#page=3",
-          "page": 3,
-          "status": "external-only",
+          "source": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -31946,6 +33231,15 @@
           "page": 4,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "自然損耗、違法結構、原因不明的損失或機械故障；冷藏食品及家庭電器保養服務保障另有例外",
+          "source": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -32012,7 +33306,8 @@
         "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf"
       ],
       "counts": {
-        "external-only": 12
+        "external-only": 11,
+        "literal-match": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -32057,9 +33352,9 @@
           "kind": "coverage",
           "index": 4,
           "item": "住院費用",
-          "source": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf#page=2",
-          "page": 2,
-          "status": "external-only",
+          "source": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -32123,6 +33418,24 @@
           "source": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf#page=1",
           "page": 1,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "根據官網小冊子，不保喺保單生效前已確診或接受治療嘅既有病症。",
+          "source": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "疾病（癌症除外）等候期30日、癌症180日、身體受傷7日。符合續接條件可豁免，詳見保單。",
+          "source": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -32353,7 +33666,8 @@
         "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf"
       ],
       "counts": {
-        "external-only": 11
+        "literal-match": 3,
+        "external-only": 9
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -32362,18 +33676,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "第三者人身傷亡",
-          "source": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf#page=2",
+          "source": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "第三者財物損毀",
-          "source": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf#page=2",
+          "source": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf#page=2",
           "page": 2,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -32456,6 +33770,15 @@
           "page": 2,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "綜合保險和第三者保險的第三者財物損毀限額分別為 HK$3,000,000 及 HK$2,000,000",
+          "source": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -32470,7 +33793,8 @@
         "https://www.bluecross.com.hk/en/smartProDrive/BenefitSchedule"
       ],
       "counts": {
-        "external-only": 10
+        "external-only": 8,
+        "literal-match": 4
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -32515,9 +33839,9 @@
           "kind": "coverage",
           "index": 4,
           "item": "指定司機個人意外",
-          "source": "https://www.bluecross.com.hk/en/smartProDrive/BenefitSchedule",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -32533,9 +33857,9 @@
           "kind": "coverage",
           "index": 6,
           "item": "無索償折扣保障",
-          "source": "https://www.bluecross.com.hk/en/smartProDrive/BenefitSchedule",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -32564,6 +33888,24 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "綜合保單列明，駕駛者因酒精或藥物影響達到無法妥當控制車輛並被定罪所涉事故、損毀或責任不保；完整條款及例外見保單。",
+          "source": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "綜合保單汽車損失或損毀部分不保折舊、損耗、機械或電力故障等。",
+          "source": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -32578,7 +33920,8 @@
         "https://bolttechinsurance.hk/brochure/HelperCare.pdf"
       ],
       "counts": {
-        "external-only": 14
+        "literal-match": 4,
+        "external-only": 12
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -32587,18 +33930,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "僱主責任",
-          "source": "https://bolttechinsurance.hk/brochure/HelperCare.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "住院及外科手術",
-          "source": "https://bolttechinsurance.hk/brochure/HelperCare.pdf#page=3",
+          "source": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
           "page": 3,
-          "status": "external-only",
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -32707,6 +34050,24 @@
           "source": "https://bolttechinsurance.hk/brochure/HelperCare.pdf#page=2",
           "page": 2,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "一般不保事項包括已有病症、懷孕、生育、酒癮或藥物成癮等；詳見保單",
+          "source": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "例行身體檢查、非因受保傷患而進行的整容手術，以及部分牙科護理不保",
+          "source": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -33023,7 +34384,8 @@
         "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/"
       ],
       "counts": {
-        "external-only": 5
+        "literal-match": 3,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33032,18 +34394,18 @@
           "kind": "coverage",
           "index": 0,
           "item": "每年保障總額",
-          "source": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=45",
+          "page": 45,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "終身保障總額",
-          "source": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=45",
+          "page": 45,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -33071,6 +34433,15 @@
           "source": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "零自付費版本一般不保以美容或整容為目的服務；意外後90日內必要治療及合資格重建手術例外。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -33249,7 +34620,8 @@
         "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-term-life-insurance-plan/policy-provision-tc.pdf"
       ],
       "counts": {
-        "external-only": 7
+        "literal-match": 5,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33258,36 +34630,36 @@
           "kind": "coverage",
           "index": 0,
           "item": "身故賠償",
-          "source": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 1,
           "item": "末期疾病保障",
-          "source": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 2,
           "item": "身故賠償支付選項",
-          "source": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 3,
           "item": "保證續保",
-          "source": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -33316,6 +34688,15 @@
           "page": null,
           "status": "external-only",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "按官網所連保單第6.15條，由保單繕發日或復效日（以較遲者為準）起兩年內自殺，不論神志是否清醒，賠償只限退還已繳總保費，不計利息。",
+          "source": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -33332,7 +34713,8 @@
         "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-care-critical-illness-insurance-plan/product_provision_pureplan.pdf"
       ],
       "counts": {
-        "external-only": 6
+        "external-only": 5,
+        "literal-match": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33350,9 +34732,9 @@
           "kind": "coverage",
           "index": 1,
           "item": "癌症藥物賠償",
-          "source": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/zurich-hk-care-critical-illness-ncb-provisions.pdf#page=40",
+          "page": 40,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -33389,6 +34771,15 @@
           "source": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "無索償保費回贈選項嘅深切治療賠償須連續入住深切治療部至少三日，並符合其他保單條件。",
+          "source": "/docs/brochures/zurich-hk-care-critical-illness-ncb-provisions.pdf#page=39",
+          "page": 39,
+          "status": "literal-match",
           "flags": []
         }
       ]

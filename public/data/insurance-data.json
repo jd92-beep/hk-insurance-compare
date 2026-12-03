@@ -629,11 +629,11 @@
       "coverage": [
         {
           "item": "人身意外（雙倍賠償，只適用於單次旅程）",
-          "limit": "高達 HK$4,000,000",
-          "source_url": "https://www.bochk.com/tc/insurance/travel/universal.html#page=14",
-          "document_name": "中銀集團保險「環宇智選」旅遊保障計劃官方產品規格及現行保單條款（bochk.com）",
-          "page": 14,
-          "quote": "此保單保障恐怖主義活動，惟不包括任何因使用、釋放或威脅使用任何核子武器或設備、化學或生物劑的恐怖主義活動"
+          "limit": "單次旅程且年齡18至70歲嘅雙倍賠償最高額，按保單表列三個計劃依次為 HK$4,000,000／HK$2,400,000／HK$1,200,000；須符合觸發條件。",
+          "source_url": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "document_name": "中銀集團保險「環宇智選」香港保單條款",
+          "page": 82,
+          "quote": "雙倍賠償  （只適用於單次旅程保障及年齡為   18   歲至   70   歲之受 保人）  4,000,000   2,400,000   1,200,000"
         },
         {
           "item": "醫療費用（回港後3個月覆診+創傷輔導）",
@@ -645,11 +645,11 @@
         },
         {
           "item": "租車自負額保障",
-          "limit": "高達 HK$8,000（每一事故）",
-          "source_url": "/docs/brochures/bochk-utravelins_tc.pdf#page=62",
-          "document_name": "中銀集團保險「環宇智選」旅遊保障計劃保單條款（UTC/UTK-P-2025-V05）",
-          "page": 62,
-          "quote": "第 14 章 - 租車自負額"
+          "limit": "按保單表列三個計劃依次為 HK$8,000／HK$6,000／HK$4,000，每次旅程最多賠償一次。",
+          "source_url": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "document_name": "中銀集團保險「環宇智選」香港保單條款",
+          "page": 82,
+          "quote": "租車自負額 8,000 6,000 4,000（每次旅程最多賠償1次）"
         },
         {
           "item": "個人錢財延伸保障（現金意外遺失/流動支付被盜用）",
@@ -709,11 +709,11 @@
         },
         {
           "item": "海外醫療費用",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "醫療費用上限按保單表列三個計劃依次為 HK$1,500,000／HK$1,000,000／HK$500,000，受個別限額及條款約束。",
+          "source_url": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "document_name": "中銀集團保險「環宇智選」香港保單條款",
+          "page": 82,
+          "quote": "3.1 醫療費用 1,500,000 1,000,000 500,000"
         },
         {
           "item": "緊急醫療運送 / 遺體運返",
@@ -741,11 +741,11 @@
         },
         {
           "item": "行李及個人物品",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "行李及個人財物上限按表列計劃依次為 HK$18,000／HK$15,000／HK$6,000；個別物品及運動設備另設分項限額。",
+          "source_url": "/docs/brochures/bochk-utravelins_tc.pdf#page=82",
+          "document_name": "中銀集團保險「環宇智選」香港保單條款",
+          "page": 82,
+          "quote": "個人行李及財物   18,000   15,000   6,000  -   分項限額（每件／每對／每套）：  ∙   運動設備   5,000   3,500   2,500  ∙   其他行李   3,000   2,500   2,500  ∙   個人手提電腦   5,000   3,500   2,500"
         }
       ],
       "premium_range": "官網/中銀香港渠道報價；全年計劃每年自動續保",
@@ -874,6 +874,14 @@
           "page": 6,
           "quote": "7. 因已存在的病狀引致的索償。",
           "url": "https://www.bochk.com/tc/insurance/travel/universal.html"
+        },
+        {
+          "claim_summary": "冬季運動保障不適用於70歲以上受保人",
+          "claim_field": "exclusions[1]",
+          "document": "中銀集團保險「環宇智選」香港保單條款",
+          "url": "/docs/brochures/bochk-utravelins_tc.pdf#page=72",
+          "page": 72,
+          "quote": "參與冬季運動 （只適用於在身體受傷或患上疾病當日年齡為七十 （ 70 ） 歲以上的受保人）"
         }
       ],
       "trip_type": "both",
@@ -1046,7 +1054,9 @@
         "事發後30天內經 Blue Cross HK App 或「智」易Claims 網上平台索償"
       ],
       "exclusions": [
-        "詳見藍十字官網產品單張及保單文件（下載區）之主要不保事項"
+        "詳見藍十字官網產品單張及保單文件（下載區）之主要不保事項",
+        "藍十字智在遊不保海拔5,000米以上嘅高山遠足，或超過45米水深嘅潛水。",
+        "保單列明，若相關醫療或身體狀況喺生效前已存在並已出現徵兆，而受保人已知悉或按合理情況應已知悉，相關損失不保；適用人士及範圍見原文。"
       ],
       "source_urls": [
         "https://www.bluecross.com.hk/en/Travel-Smart/BenefitSchedule",
@@ -1210,6 +1220,22 @@
           "page": null,
           "quote": "Trip Curtailment",
           "url": "https://www.bluecross.com.hk/en/Travel-Smart/BenefitSchedule"
+        },
+        {
+          "claim_summary": "藍十字智在遊不保海拔5,000米以上嘅高山遠足，或超過45米水深嘅潛水。",
+          "claim_field": "exclusions[1]",
+          "document": "藍十字香港智在遊旅遊保險保單（11/2025）",
+          "url": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=37",
+          "page": 37,
+          "quote": "在海拔5千米以上進行高山遠足、或在超過45米水深範圍潛水"
+        },
+        {
+          "claim_summary": "保單列明，若相關醫療或身體狀況喺生效前已存在並已出現徵兆，而受保人已知悉或按合理情況應已知悉，相關損失不保；適用人士及範圍見原文。",
+          "claim_field": "exclusions[2]",
+          "document": "藍十字香港智在遊旅遊保險保單（11/2025）",
+          "url": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=37",
+          "page": 37,
+          "quote": "影響受保人、直屬家庭成員、同行夥伴、緊密  業務夥伴、外傭或寵物（如適用） （按情況而  定）的醫療或身體狀況或其他情況而造成的任  何損失，惟該醫療或身體狀況或其他情況   (a) 在  生效日期之前已存在，並且   (b) 已出現病徵或  徵兆，而受保人已知悉或按合理情況下應已知  悉該病徵或徵兆；"
         }
       ],
       "trip_type": "both",
@@ -2318,8 +2344,8 @@
       "premium_available": false,
       "premium_notes": "TravelSurance 由安盛承保；保費依投保資料及當時適用優惠，由官方報價釐定。",
       "key_terms": [
-        "優越計劃海外醫療保額高達 HK$1,000,000",
-        "個人意外賠償高達 HK$1,200,000（乘搭公共交通工具雙倍賠償達 HK$2,400,000）",
+        "醫療及其他費用保障嘅每人每旅程限額，標準計劃 HK$5,000,000；基本計劃按地區分亞洲 HK$600,000、全球 HK$1,000,000；大灣區 HK$300,000。",
+        "個人意外每人每旅程上限：大灣區 HK$500,000；基本計劃亞洲 HK$500,000、全球 HK$800,000；標準計劃亞洲 HK$1,200,000、全球 HK$2,000,000。",
         "旅程延誤每滿6小時現金津貼 HK$300（最高 HK$2,500）",
         "租車自負額高達 HK$5,000",
         "休閒活動包括滑雪、潛水、笨豬跳、熱氣球等均受保"
@@ -2343,10 +2369,10 @@
         {
           "item": "醫療及其他費用保障總限額",
           "limit": "大灣區 HK$300,000（醫療只保住院）；亞洲基本 HK$600,000／亞洲標準 HK$5,000,000；全球基本 HK$1,000,000／全球標準 HK$5,000,000，受分項及保單條款限制",
-          "source_url": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
-          "document_name": "HSBC TravelSurance 香港保障表（適用於2024年6月23日或之後申請；2026年12月2日查閱）",
-          "page": null,
-          "quote": "Section 2 – Medical and Other Expenses"
+          "source_url": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "document_name": "滙豐香港「旅遊萬全保」保單（2024-06-23 起投保）",
+          "page": 9,
+          "quote": "Section 2 – Medical and Other Expenses Section Limit 300,000 600,000 (Asia) 1,000,000 (Worldwide) 5,000,000 (1) Medical Treatment Expenses Fully covered In-patient only Fully covered"
         },
         {
           "item": "緊急醫療運送及遺體送返",
@@ -2367,10 +2393,10 @@
         {
           "item": "個人意外身故及永久傷殘",
           "limit": "大灣區 HK$500,000；亞洲基本／標準 HK$500,000／1,200,000；全球基本／標準 HK$800,000／2,000,000，按條款適用",
-          "source_url": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
-          "document_name": "HSBC TravelSurance 香港保障表（適用於2024年6月23日或之後申請；2026年12月2日查閱）",
-          "page": null,
-          "quote": "Personal Accident Accidental Death and Permanent Disablement."
+          "source_url": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "document_name": "滙豐香港「旅遊萬全保」保單（2024-06-23 起投保）",
+          "page": 9,
+          "quote": "Section 1 – Personal Accident Section Limit 500,000 500,000 (Asia) 800,000 (Worldwide) 1,200,000 (Asia) 2,000,000 (Worldwide)"
         },
         {
           "item": "取消旅程 / 縮短旅程",
@@ -2390,19 +2416,19 @@
         },
         {
           "item": "行李延誤應急補償",
-          "limit": "寄艙行李延誤達6小時，實報實銷緊急必需品購買高達 HK$2,000",
-          "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/travel/travelsurance/",
-          "document_name": "滙豐「旅遊萬全保」產品小冊子及保障表",
-          "page": 4,
-          "quote": "寄艙行李抵達目的地後延誤達6小時，實報實銷緊急必需品開支最高港幣2,000元。"
+          "limit": "行李延誤超過6小時，合資格必需品或衣物開支：大灣區計劃不保，基本計劃最高 HK$1,000，標準計劃最高 HK$2,000。",
+          "source_url": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=10",
+          "document_name": "滙豐香港「旅遊萬全保」保單（2024-06-23 起投保）",
+          "page": 10,
+          "quote": "Section 6 – Delayed Baggage Essential items or clothing (for delay over 6 hours)   Not covered   1,000   2,000"
         },
         {
           "item": "行李及個人財物",
           "limit": "大灣區 HK$1,000；亞洲及全球基本 HK$8,000、標準 HK$20,000；各類物品另設分項限額",
-          "source_url": "https://www.hsbc.com.hk/insurance/products/travel/coverage/",
-          "document_name": "HSBC TravelSurance 香港保障表（適用於2024年6月23日或之後申請；2026年12月2日查閱）",
-          "page": null,
-          "quote": "5A. Baggage and Personal Effects Section limit"
+          "source_url": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=10",
+          "document_name": "滙豐香港「旅遊萬全保」保單（2024-06-23 起投保）",
+          "page": 10,
+          "quote": "Section 5 – Baggage and Personal Effects  5A. Baggage and Personal Effects  Section Limit Subject to the following  Sub-Limit: - 1,000   8,000   20,000"
         },
         {
           "item": "手機及電子用品",
@@ -2525,6 +2551,22 @@
           "page": null,
           "quote": "Personal Money/Unauthorised Use of Credit Card",
           "url": "https://www.hsbc.com.hk/insurance/products/travel/coverage/"
+        },
+        {
+          "claim_summary": "醫療及其他費用保障嘅每人每旅程限額，標準計劃 HK$5,000,000；基本計劃按地區分亞洲 HK$600,000、全球 HK$1,000,000；大灣區 HK$300,000。",
+          "claim_field": "key_terms[0]",
+          "document": "滙豐香港「旅遊萬全保」保單（2024-06-23 起投保）",
+          "url": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "page": 9,
+          "quote": "Section 2 – Medical and Other Expenses Section Limit 300,000 600,000 (Asia) 1,000,000 (Worldwide) 5,000,000"
+        },
+        {
+          "claim_summary": "個人意外每人每旅程上限：大灣區 HK$500,000；基本計劃亞洲 HK$500,000、全球 HK$800,000；標準計劃亞洲 HK$1,200,000、全球 HK$2,000,000。",
+          "claim_field": "key_terms[1]",
+          "document": "滙豐香港「旅遊萬全保」保單（2024-06-23 起投保）",
+          "url": "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf#page=9",
+          "page": 9,
+          "quote": "Section 1 – Personal Accident Section Limit 500,000 500,000 (Asia) 800,000 (Worldwide) 1,200,000 (Asia) 2,000,000 (Worldwide)"
         }
       ],
       "trip_type": "both",
@@ -2559,12 +2601,13 @@
         "緊急醫療運送及遺體運返全數賠償（不設上限）",
         "租車自負額保障高達 HK$5,000",
         "業餘滑雪、水肺潛水（深度30米以內）等消閒活動受保",
-        "恒生信用卡報銷及自動扣賬便捷"
+        "恒生信用卡報銷及自動扣賬便捷",
+        "恒生單次保單：購買保單至少一日後，目的地出乎預計發出黑色警示，且喺出發前七日內生效而必須取消，合資格預訂損失可按保單第 I 節限額賠償。"
       ],
       "exclusions": [
         "出發前已患有之傷病或慢性病",
         "從事任何職業體育或特技活動",
-        "前往香港保安局發出黑色警示之國家",
+        "外遊警示相關不保事項視乎事故、警示發出時間同保障項目；單次旅程嘅取消保障有條件承保出發前黑色警示，請參閱「主要條款」。",
         "粗心疏忽看管行李或未有及時報案之失竊"
       ],
       "source_urls": [
@@ -2659,11 +2702,11 @@
         },
         {
           "item": "業餘極限及休閒運動",
-          "limit": "承保冬季滑雪、水肺潛水（深度不超過30米）、水上滑板、登山健行等",
-          "source_url": "https://www.hangseng.com/zh-hk/personal/insurance-planning/travel-insurance/",
-          "document_name": "恒生旅遊保障計劃小冊子及條款",
-          "page": 5,
-          "quote": "業餘體育及冬季運動如滑雪、潛水（30米內）均自動受保，無須附加費用。"
+          "limit": "單次旅程潛水須持認可資格或由合資格導師陪同，受資格深度限制，一律不得超過30米或單獨潛水；其他運動各有條件。",
+          "source_url": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf#page=40",
+          "document_name": "恒生香港安達旅遊綜合保障單次旅程保單",
+          "page": 40,
+          "quote": "潛水活動，除非 受保人 持 潛水教練專業協會 ( PADI ) 證 書（或同類認可的資格）、或在合資格的導師指  導下陪同之下進行潛水。深度限制不能超過 受保人 的 潛水教練專業協會 ( PADI ) 證 書（或同類認可的資  格）所 註 明的深度，惟在任何情況下都不得超過三十 ( 30 ) 米深及不得單獨進行潛水。"
         },
         {
           "item": "個人第三者責任保障",
@@ -2690,6 +2733,22 @@
           "page": null,
           "quote": "優越計劃醫療達 HK$1,200,000，租車自負額高達 HK$5,000",
           "url": "https://www.hangseng.com/zh-hk/personal/insurance-planning/travel-insurance/"
+        },
+        {
+          "claim_summary": "從事任何職業體育或特技活動",
+          "claim_field": "exclusions[1]",
+          "document": "恒生香港安達旅遊綜合保障單次旅程保單",
+          "url": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf#page=40",
+          "page": 40,
+          "quote": "受保人 可透過從事該運動而取得報酬、贊助或任何形式的財政報酬 之職業體育比賽或運動 、任何特技  活動、偏離滑雪道之 越野 滑雪活動 。"
+        },
+        {
+          "claim_summary": "恒生單次保單：購買保單至少一日後，目的地出乎預計發出黑色警示，且喺出發前七日內生效而必須取消，合資格預訂損失可按保單第 I 節限額賠償。",
+          "claim_field": "key_terms[5]",
+          "document": "恒生香港安達旅遊綜合保障單次旅程保單",
+          "url": "/docs/brochures/hang-seng-hk-chubb-travelsure-single-policy.pdf#page=36",
+          "page": 36,
+          "quote": "日子不少於一 ( 1 ) 天後，在未能預計的情況下 旅程 的計劃目的地被發出 黑  色警示 ，而此 黑色警示 在 旅程 計劃 開始日期前七 ( 7 ) 天內的任何時間內生效；  而導致 旅程 必須取消 ，本公司 將就 受保人 因被沒收的的 預訂 旅程 損失，向 受保人 作出補償，惟上限為 保障  計劃 章節   I   所列 保額 。"
         }
       ],
       "trip_type": "both",
@@ -3099,7 +3158,8 @@
       "exclusions": [
         "小冊子列有旅遊前已存在的任何病徵或病症，以及投保或適用的行程確認時間前已知情況；具體定義及除外以保單為準。",
         "行李和個人財物保障不保手提電話遺失或損毀。",
-        "一般不保專業或競爭形式運動，休閒形式的競爭有例外，須參閱保單。"
+        "一般不保專業或競爭形式運動，休閒形式的競爭有例外，須參閱保單。",
+        "產品小冊子列明主要不保懷孕、流產、分娩及其相關併發症，完整條款以保單為準。"
       ],
       "source_urls": [
         "https://www.prudential.com.hk/tc/products/travel-and-leisure/pruchoice-travel-insurance-series/",
@@ -3198,7 +3258,24 @@
           "quote": "不深於45米"
         }
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "行李和個人財物保障不保手提電話遺失或損毀。",
+          "claim_field": "exclusions[1]",
+          "document": "保誠香港精選「旅遊樂」小冊子",
+          "url": "/docs/brochures/prudential-hk-pruchoice-travel-brochure.pdf#page=4",
+          "page": 4,
+          "quote": "Loss of or damage to mobile phones"
+        },
+        {
+          "claim_summary": "產品小冊子列明主要不保懷孕、流產、分娩及其相關併發症，完整條款以保單為準。",
+          "claim_field": "exclusions[3]",
+          "document": "保誠香港精選「旅遊樂」小冊子",
+          "url": "/docs/brochures/prudential-hk-pruchoice-travel-brochure.pdf#page=4",
+          "page": 4,
+          "quote": "Pregnancy, miscarriage or childbirth and all complications thereof"
+        }
+      ],
       "trip_type": "both",
       "destination_scope": [
         "asia",
@@ -3233,7 +3310,9 @@
         "18歲以下或70歲以上人士的意外保障及70歲以上人士的醫療保障有較低限額。"
       ],
       "exclusions": [
-        "官方單張列出的主要不保事項包括受保前已存在之狀況、戰爭、自殺、懷孕、分娩及職業運動；須以完整保單條款、具體定義及例外為準。"
+        "官方單張列出的主要不保事項包括受保前已存在之狀況、戰爭、自殺、懷孕、分娩及職業運動；須以完整保單條款、具體定義及例外為準。",
+        "一般不保自殺、企圖自殺、故意自殘或暴露於不必要嘅危險。",
+        "一般不保受保前已存在嘅狀況、整容或非必要手術、體重控制療程及列明嘅先天性或遺傳性疾病或缺陷。"
       ],
       "source_urls": [
         "https://www.starrinsurance.com.hk/product/travel-insurance/123869",
@@ -3332,7 +3411,24 @@
           "quote": "保障業餘運動，如熱氣球、潛水、滑雪等，沒有高度或深度限制"
         }
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "一般不保自殺、企圖自殺、故意自殘或暴露於不必要嘅危險。",
+          "claim_field": "exclusions[1]",
+          "document": "Starr 香港「卓悅遊」海外旅遊保險條款樣本",
+          "url": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=30",
+          "page": 30,
+          "quote": "自殺、企圖自殺、故意自殘或暴露於不必要的危險"
+        },
+        {
+          "claim_summary": "一般不保受保前已存在嘅狀況、整容或非必要手術、體重控制療程及列明嘅先天性或遺傳性疾病或缺陷。",
+          "claim_field": "exclusions[2]",
+          "document": "Starr 香港「卓悅遊」海外旅遊保險條款樣本",
+          "url": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=30",
+          "page": 30,
+          "quote": "受保前已存在之狀況，整容、整形或任何非必要之手術；以手術或非手術治療肥胖（包括病態肥胖） ，或體重控制療程；先天性或遺傳性疾病或缺陷，先天性異常或由此引起之 併發症或狀況；"
+        }
+      ],
       "trip_type": "both",
       "destination_scope": [
         "asia",
@@ -3370,18 +3466,18 @@
         {
           "item": "個人意外",
           "limit": "公共交通工具或恐怖活動：優越 HK$1,500,000／綜合 HK$1,000,000／簡易 HK$500,000；其他意外：HK$1,000,000／800,000／400,000",
-          "source_url": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=19",
-          "document_name": "蘇黎世「易起行+」旅遊保險計劃保單（香港，TSP-002-08-2026-01）",
+          "source_url": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=19",
+          "document_name": "蘇黎世 Get「Z」Go+ 香港旅遊保單（TSP-002-08-2026-01）",
           "page": 19,
-          "quote": "(ii) 其他「意外」 1,000,000 800,000 400,000"
+          "quote": "乘坐「公共交通工具」時或於「恐怖活動」中發生之「意  外」   1,500,000   1,000,000   500,000  (ii)   其他「意外」   1,000,000   800,000   400,000"
         },
         {
           "item": "取消旅程",
           "limit": "優越 HK$50,000／綜合 HK$20,000／簡易 HK$3,000；受條款及不承保事項約束",
-          "source_url": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=19",
-          "document_name": "蘇黎世「易起行+」旅遊保險計劃保單（香港，TSP-002-08-2026-01）",
+          "source_url": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=19",
+          "document_name": "蘇黎世 Get「Z」Go+ 香港旅遊保單（TSP-002-08-2026-01）",
           "page": 19,
-          "quote": "(a) 取消旅程 50,000 20,000 3,000"
+          "quote": "取消旅程 50,000 20,000 3,000"
         },
         {
           "item": "個人財物（每件限額；手提電話及電腦）",
@@ -3394,18 +3490,18 @@
         {
           "item": "旅程延誤津貼",
           "limit": "優越最高 HK$1,600：每滿5小時HK$300（最長至10小時），之後滿12小時HK$1,000；綜合最高HK$1,200：每滿5小時HK$200（最長至10小時），之後滿12小時HK$800；簡易不適用，受條款及不保事項約束",
-          "source_url": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=19",
-          "document_name": "蘇黎世「易起行+」旅遊保險計劃保單（香港，TSP-002-08-2026-01）",
+          "source_url": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=19",
+          "document_name": "蘇黎世 Get「Z」Go+ 香港旅遊保單（TSP-002-08-2026-01）",
           "page": 19,
-          "quote": "每滿 5 小時延誤（最長至 10 小時） 300 200"
+          "quote": "旅程延誤津貼   1,600   1,200  不適用  保障不受特別事項限制 *   是   是  •   每滿   5   小時延誤 （ 最長至   10   小時 ）   300   200  •   之後滿   12   小時   1,000   800"
         },
         {
           "item": "個人責任",
           "limit": "優越 HK$3,000,000／綜合 HK$2,000,000／簡易不適用",
-          "source_url": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf#page=20",
-          "document_name": "蘇黎世「易起行+」旅遊保險計劃保單（香港，TSP-002-08-2026-01）",
+          "source_url": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=20",
+          "document_name": "蘇黎世 Get「Z」Go+ 香港旅遊保單（TSP-002-08-2026-01）",
           "page": 20,
-          "quote": "(a) 個人責任 3,000,000 2,000,000 不適用"
+          "quote": "個人責任 3,000,000 2,000,000 不適用"
         },
         {
           "item": "租車自負額",
@@ -3493,7 +3589,7 @@
       "exclusions": [
         "任何已知的事件及狀況",
         "以乘客或司機身份參與任何形式賽車/比賽、職業體育活動",
-        "海拔5,000米以上高山活動或40米水深以下潛水；極端環境/特別器材活動",
+        "一般不保包括海拔5,000米以上高山遠足、深於40米的潛水，以及條文列明嘅探險、極端環境或需特別器材等活動。",
         "自殺或蓄意自我傷害；心智不正常、酒精或藥物影響",
         "懷孕、分娩；戰爭、內戰、叛亂、暴動、革命"
       ],
@@ -3678,6 +3774,14 @@
           "page": null,
           "quote": "The premium for a 3-day trip is now HKD 140 for Essential plan.",
           "url": "https://www.zurich.com.hk/en/products/travel/getzgoplus"
+        },
+        {
+          "claim_summary": "一般不保包括海拔5,000米以上高山遠足、深於40米的潛水，以及條文列明嘅探險、極端環境或需特別器材等活動。",
+          "claim_field": "exclusions[2]",
+          "document": "蘇黎世 Get「Z」Go+ 香港旅遊保單（TSP-002-08-2026-01）",
+          "url": "/docs/brochures/zurich-hk-get-z-go-plus-tsp-002-08-2026-01.pdf#page=28",
+          "page": 28,
+          "quote": "在海拔 5,000 米以上進行高山遠足，或在 40 米水深以下潛水；  (iv)   探險、跋涉、附有裝備之登山運動或類似旅程；需要高度專業技術、或使用極度體力、或於極端環境下進行、或需使用特別器材或工具的活  動"
         }
       ],
       "trip_type": "both",
@@ -4967,19 +5071,19 @@
       "coverage": [
         {
           "item": "每年保障限額",
-          "limit": "非凡守護基本及額外保障每保單年度HK$33,000,000；器官移植及美國醫療費用另有特定限制；標準計劃此項待另行核對",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00057/F00057-01-000-02-PlanDoc-c.pdf#page=40",
-          "document_name": "中銀人壽非凡守護靈活自願醫保 F00057-01-000-02（零自付費，2022-08-01生效）",
+          "limit": "非凡守護 F00057-01-000-02 版本基本及額外保障合計每保單年度 HK$33,000,000。美國醫療及器官移植另有限制。",
+          "source_url": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=40",
+          "document_name": "中銀人壽非凡守護自願醫保靈活計劃保單（F00057-01-000-02）",
           "page": 40,
-          "quote": "1) 基本保障及 2) 額外保障下所有保障項目的 每保單年度 $33,000,000 每年保障限額 1) 基本保障及 2) 額外保障下所有保障項目的 無 終身保障限額"
+          "quote": "1)基本保障及2)額外保障下所有保障項目的每年保障限額每保單年度$33,000,000"
         },
         {
           "item": "終身保障限額",
           "limit": "非凡守護基本及額外保障不設終身保障限額；標準計劃此項待另行核對",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00057/F00057-01-000-02-PlanDoc-c.pdf#page=40",
-          "document_name": "中銀人壽非凡守護靈活自願醫保 F00057-01-000-02（零自付費，2022-08-01生效）",
+          "source_url": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=40",
+          "document_name": "中銀人壽非凡守護自願醫保靈活計劃保單（F00057-01-000-02）",
           "page": 40,
-          "quote": "1) 基本保障及 2) 額外保障下所有保障項目的 每保單年度 $33,000,000 每年保障限額 1) 基本保障及 2) 額外保障下所有保障項目的 無 終身保障限額"
+          "quote": "1)基本保障及2)額外保障下所有保障項目的終身保障限額無"
         }
       ],
       "premium_range": "中銀人壽標準自願醫保實際年齡30歲：非吸煙男性年繳標準保費HK$2,707、月繳HK$235.51；吸煙男性年繳HK$2,978、月繳HK$259.09；非凡守護保費待報價。",
@@ -4989,8 +5093,9 @@
         "已列出的保障須以所指定計劃和版本為準；其他保障及條款仍待核實。"
       ],
       "exclusions": [
-        "非凡守護保障地域不包括美國（在美國招致的費用詳見產品文件）",
-        "一般自願醫保不保事項（以保單條款為準）"
+        "非凡守護 F00057-01-000-02：美國醫療嘅基本項目只按標準計劃相應限額賠償；額外保障及在美國接受嘅身體檢查不獲賠償。",
+        "一般自願醫保不保事項（以保單條款為準）",
+        "非凡守護 F00057-01-000-02：美容或整容服務一般不保；因意外受傷後一年內接受嘅必要醫療除外。"
       ],
       "source_urls": [
         "https://www.boclife.com.hk/tc/product/smartviva-flexi-vhis.html",
@@ -5058,6 +5163,22 @@
           "page": 1,
           "quote": "30 2,707.00 2,978.00 3,260.00 3,586.00 1,380.57 1,518.78 1,662.60 1,828.86 703.82 774.28 847.60 932.36 235.51 259.09 283.62 311.98",
           "url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00022/S00022-01-000-02-StandardPremium-Bilingual.pdf#page=1"
+        },
+        {
+          "claim_summary": "非凡守護 F00057-01-000-02：美國醫療嘅基本項目只按標準計劃相應限額賠償；額外保障及在美國接受嘅身體檢查不獲賠償。",
+          "claim_field": "exclusions[0]",
+          "document": "中銀人壽非凡守護自願醫保靈活計劃保單（F00057-01-000-02）",
+          "url": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=40",
+          "page": 40,
+          "quote": "於美國所招致的醫療費用，其   1)   基本保障下之保障項目將根據 標準計劃條款及保障  的相應賠償限額賠償及   2)   額外保障下的保障將不獲賠償。此外，於美國所接受的身體 檢查服務將不會獲得賠償。"
+        },
+        {
+          "claim_summary": "非凡守護 F00057-01-000-02：美容或整容服務一般不保；因意外受傷後一年內接受嘅必要醫療除外。",
+          "claim_field": "exclusions[2]",
+          "document": "中銀人壽非凡守護自願醫保靈活計劃保單（F00057-01-000-02）",
+          "url": "/docs/brochures/vhis-f00057-01-000-02-zh.pdf#page=19",
+          "page": 19,
+          "quote": "以美容或整容為目的的服務，惟 受保人因 意外而 受傷，並於 意外後一 (1) 年内接受的必要 醫 療服務則不屬此項"
         }
       ],
       "official_buy_url": "https://www.boclife.com.hk/tc/product/smartviva-flexi-vhis.html",
@@ -5625,10 +5746,19 @@
       "premium_notes": "實際保費因年齡、計劃、健康狀況及所選保障等而異，須向保柏查詢。",
       "key_terms": [
         "列出的是不同保柏自願醫保產品及級別的摘要，保障和條件不可互換。",
-        "完整保單條款、不保事項、個人保費及版本仍須核對。"
+        "完整保單條款、不保事項、個人保費及版本仍須核對。",
+        "保柏非凡精選零自付費版本（F00040-17-000-02），列明保障類別合計每保單年度限額 HK$5,000,000。",
+        "保柏非凡精選零自付費版本（F00040-17-000-02）列明不設終身保障限額。",
+        "保柏非凡智選零自付費版本（F00040-01-000-05），列明保障類別合計每保單年度限額 HK$25,000,000。",
+        "保柏非凡智選零自付費版本（F00040-01-000-05）列明不設終身保障限額。",
+        "保柏非凡尊尚零自付費版本（F00040-05-000-05），列明保障類別合計每保單年度限額 HK$35,000,000。",
+        "保柏非凡尊尚零自付費版本（F00040-05-000-05）列明不設終身保障限額。"
       ],
       "exclusions": [
-        "各產品不保事項須以相應現行保單條款為準，尚未完成逐項覆核。"
+        "各產品不保事項須以相應現行保單條款為準，尚未完成逐項覆核。",
+        "保柏非凡精選零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+        "保柏非凡智選零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+        "保柏非凡尊尚零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。"
       ],
       "source_urls": [
         "https://www.bupa.com.hk/tc/medical-insurance/hero/",
@@ -5640,7 +5770,80 @@
         "保柏自願醫保計劃比較",
         "環球優越自願醫保官方產品頁"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "保柏非凡精選零自付費版本（F00040-17-000-02），列明保障類別合計每保單年度限額 HK$5,000,000。",
+          "claim_field": "key_terms[2]",
+          "document": "保柏非凡自願醫保精選零自付費保單（F00040-17-000-02）",
+          "url": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf#page=43",
+          "page": 43,
+          "quote": "1)   基本保障下所有保障項目的 每年保障限額   每保單年度   $5,000,000"
+        },
+        {
+          "claim_summary": "保柏非凡精選零自付費版本（F00040-17-000-02）列明不設終身保障限額。",
+          "claim_field": "key_terms[3]",
+          "document": "保柏非凡自願醫保精選零自付費保單（F00040-17-000-02）",
+          "url": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf#page=17",
+          "page": 17,
+          "quote": "本條款及保障内所有保障均不設終身保障限額。"
+        },
+        {
+          "claim_summary": "保柏非凡精選零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+          "claim_field": "exclusions[1]",
+          "document": "保柏非凡自願醫保精選零自付費保單（F00040-17-000-02）",
+          "url": "/docs/brochures/vhis-f00040-17-000-02-zh.pdf#page=22",
+          "page": 22,
+          "quote": "以美容或整容為目的的服務，惟 受保人因 意外而 受傷，並於 意外後 一 (1) 年 内接受的必要 醫療 服務則不屬此 項 ；"
+        },
+        {
+          "claim_summary": "保柏非凡智選零自付費版本（F00040-01-000-05），列明保障類別合計每保單年度限額 HK$25,000,000。",
+          "claim_field": "key_terms[4]",
+          "document": "保柏非凡自願醫保智選零自付費保單（F00040-01-000-05）",
+          "url": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf#page=44",
+          "page": 44,
+          "quote": "1)   基本保障及   2)   額外保障下所有保障項目的 每年保障限額   每 保單年度   $25,000,000"
+        },
+        {
+          "claim_summary": "保柏非凡智選零自付費版本（F00040-01-000-05）列明不設終身保障限額。",
+          "claim_field": "key_terms[5]",
+          "document": "保柏非凡自願醫保智選零自付費保單（F00040-01-000-05）",
+          "url": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf#page=17",
+          "page": 17,
+          "quote": "本條款及保障内所有保障均不設終身保障限額。"
+        },
+        {
+          "claim_summary": "保柏非凡智選零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+          "claim_field": "exclusions[2]",
+          "document": "保柏非凡自願醫保智選零自付費保單（F00040-01-000-05）",
+          "url": "/docs/brochures/vhis-f00040-01-000-05-zh.pdf#page=22",
+          "page": 22,
+          "quote": "以美容或整容為目的的服務，惟 受保人因 意外而 受傷，並於 意外後 一 (1) 年 内接受的必要 醫療 服務則不屬此 項 ；"
+        },
+        {
+          "claim_summary": "保柏非凡尊尚零自付費版本（F00040-05-000-05），列明保障類別合計每保單年度限額 HK$35,000,000。",
+          "claim_field": "key_terms[6]",
+          "document": "保柏非凡自願醫保尊尚零自付費保單（F00040-05-000-05）",
+          "url": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf#page=44",
+          "page": 44,
+          "quote": "1)   基本保障及   2)   額外保障下所有保障項目的 每年保障限額   每 保單年度   $35,000,000"
+        },
+        {
+          "claim_summary": "保柏非凡尊尚零自付費版本（F00040-05-000-05）列明不設終身保障限額。",
+          "claim_field": "key_terms[7]",
+          "document": "保柏非凡自願醫保尊尚零自付費保單（F00040-05-000-05）",
+          "url": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf#page=17",
+          "page": 17,
+          "quote": "本條款及保障内所有保障均不設終身保障限額。"
+        },
+        {
+          "claim_summary": "保柏非凡尊尚零自付費版本一般不保美容或整容服務，意外受傷後一年內接受嘅必要醫療服務除外。",
+          "claim_field": "exclusions[3]",
+          "document": "保柏非凡自願醫保尊尚零自付費保單（F00040-05-000-05）",
+          "url": "/docs/brochures/vhis-f00040-05-000-05-zh.pdf#page=22",
+          "page": 22,
+          "quote": "以美容或整容為目的的服務，惟 受保人因 意外而 受傷，並於 意外後 一 (1) 年 内接受的必要 醫療 服務則不屬此 項 ；"
+        }
+      ],
       "official_buy_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
       "promo": null,
       "review_notes": [
@@ -7016,50 +7219,50 @@
         {
           "item": "每年保障限額（更衛您）",
           "limit": "更衛您基本保障每保單年度HK$520,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "其他限額 保障項目(a) – (l) 的 每年保障 每 保單年度 $5 2 0 ,0 0 0 限額 保障項目(a) – (l) 的 終身保障 無 限額"
+          "quote": "保障項目(a)–(l)的每年保障限額每保單年度$520,000"
         },
         {
           "item": "每年保障限額（尊衛您）",
-          "limit": "尊衛您基本、升級及指定其他保障每保單年度HK$16,500,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "limit": "尊衛您零自付費版本嘅基本保障(a)至(l)、升級保障1至13及其他保障3至8，合計每保單年度 HK$16,500,000。",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "I. 基本保障中的保障項目(a) – 每 保單年度 16,500,000 港元 (l)、II. 升級保障中的保障項目 1 – 13 及 III. 其他保障中的保障 項目 3 – 8 的 每年保障限額 I. 基本保障中的保障項目(a) – 無 (l)、II. 升級保障中的保障項目 1 – 14 及 III. 其他保障中的保障 項目 3 – 8 的 終身保障限額 I. 基本保障中的保障項目(a) – 每 保單年度 0 港元 (l)、II. 升級保障中的保障項目 1 – 6、7(a)、7(b)及 8 – 13 及 III. 其他保障中的保障項目 3 的 自付費"
+          "quote": "I.   基本保障中的保障項目 (a) – (l) 、 II.   升級保障中的保障項目  1 – 13   及   III.   其他保障中的保障 項目   3 – 8   的 每年保障限額  每 保單年度   16,500,000  港元"
         },
         {
           "item": "終身保障限額（更衛您）",
           "limit": "更衛您基本保障不設終身限額",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "其他限額 保障項目(a) – (l) 的 每年保障 每 保單年度 $5 2 0 ,0 0 0 限額 保障項目(a) – (l) 的 終身保障 無 限額"
+          "quote": "保障項目(a)–(l)的終身保障限額無"
         },
         {
           "item": "終身保障限額（尊衛您）",
           "limit": "尊衛您基本、升級及指定其他保障不設終身限額",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "I. 基本保障中的保障項目(a) – 每 保單年度 16,500,000 港元 (l)、II. 升級保障中的保障項目 1 – 13 及 III. 其他保障中的保障 項目 3 – 8 的 每年保障限額 I. 基本保障中的保障項目(a) – 無 (l)、II. 升級保障中的保障項目 1 – 14 及 III. 其他保障中的保障 項目 3 – 8 的 終身保障限額 I. 基本保障中的保障項目(a) – 每 保單年度 0 港元 (l)、II. 升級保障中的保障項目 1 – 6、7(a)、7(b)及 8 – 13 及 III. 其他保障中的保障項目 3 的 自付費"
+          "quote": "I.   基本保障中的保障項目 (a) – (l) 、 II.   升級保障中的保障項目  1 – 14   及   III.   其他保障中的保障 項目   3 – 8   的 終身保障限額  無"
         },
         {
           "item": "病房及膳食（更衛您）",
           "limit": "更衛您每日HK$850、每年最多180日",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "更衛您醫療計劃 保障表 保障項目 ( 1 ) 賠償限額（ 港元 ） 每日$ 8 50 (a) 病房及膳食 每 保單年度 最多18 0 日 (b) 雜項開支 每 保單年度 $1 4 ,50 0 每日$ 8 50 (c) 主診醫生巡房費 每 保單年度 最多18 0 日 (d) 專科醫生 費 ( 2 ) 每 保單年度 $6 ,0 00 每日$ 4 ,50 0 (e) 深切治療 每 保單年度 最多25 日 每項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00"
+          "quote": "(a)病房及膳食每日$850每保單年度最多180日"
         },
         {
           "item": "病房及膳食（尊衛您）",
           "limit": "尊衛您合資格病房全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "洲 ( 2 ) （不包括 香港 、澳門及中國內地） 住院 或 因 急症治療 於 亞洲 ( 2 ) 以外地方 住院 ︰ 標準私家病房 保障項目 ( 3 ) 賠償限額（ 港元 ） I. 基本保障 (a) 病房及膳食 全數保障 ( 4 ) (b) 雜項開支 全數保障 ( 4 ) (c) 主診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "quote": "(a)病房及膳食全數保障(4)"
         },
         {
           "item": "主要醫療費用（住院及手術）",
@@ -7072,125 +7275,125 @@
         {
           "item": "雜項開支（更衛您）",
           "limit": "更衛您每年HK$14,500",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "更衛您醫療計劃 保障表 保障項目 ( 1 ) 賠償限額（ 港元 ） 每日$ 8 50 (a) 病房及膳食 每 保單年度 最多18 0 日 (b) 雜項開支 每 保單年度 $1 4 ,50 0 每日$ 8 50 (c) 主診醫生巡房費 每 保單年度 最多18 0 日 (d) 專科醫生 費 ( 2 ) 每 保單年度 $6 ,0 00 每日$ 4 ,50 0 (e) 深切治療 每 保單年度 最多25 日 每項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ("
+          "quote": "(b)雜項開支每保單年度$14,500"
         },
         {
           "item": "雜項開支（尊衛您）",
           "limit": "尊衛您全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "國內地） 住院 或 因 急症治療 於 亞洲 ( 2 ) 以外地方 住院 ︰ 標準私家病房 保障項目 ( 3 ) 賠償限額（ 港元 ） I. 基本保障 (a) 病房及膳食 全數保障 ( 4 ) (b) 雜項開支 全數保障 ( 4 ) (c) 主診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "quote": "(b)雜項開支全數保障(4)"
         },
         {
           "item": "主診醫生巡房費（更衛您）",
           "limit": "更衛您每日HK$850、每年最多180日",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "障表 保障項目 ( 1 ) 賠償限額（ 港元 ） 每日$ 8 50 (a) 病房及膳食 每 保單年度 最多18 0 日 (b) 雜項開支 每 保單年度 $1 4 ,50 0 每日$ 8 50 (c) 主診醫生巡房費 每 保單年度 最多18 0 日 (d) 專科醫生 費 ( 2 ) 每 保單年度 $6 ,0 00 每日$ 4 ,50 0 (e) 深切治療 每 保單年度 最多25 日 每項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單"
+          "quote": "(c)主診醫生巡房費每日$850每保單年度最多180日"
         },
         {
           "item": "主診醫生巡房費（尊衛您）",
           "limit": "尊衛您全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "洲 ( 2 ) 以外地方 住院 ︰ 標準私家病房 保障項目 ( 3 ) 賠償限額（ 港元 ） I. 基本保障 (a) 病房及膳食 全數保障 ( 4 ) (b) 雜項開支 全數保障 ( 4 ) (c) 主診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "quote": "(c)主診醫生巡房費全數保障(4)"
         },
         {
           "item": "專科醫生費（更衛您）",
           "limit": "更衛您每年HK$6,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "8 50 (a) 病房及膳食 每 保單年度 最多18 0 日 (b) 雜項開支 每 保單年度 $1 4 ,50 0 每日$ 8 50 (c) 主診醫生巡房費 每 保單年度 最多18 0 日 (d) 專科醫生 費 ( 2 ) 每 保單年度 $6 ,0 00 每日$ 4 ,50 0 (e) 深切治療 每 保單年度 最多25 日 每項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ("
+          "quote": "(d)專科醫生費(2)每保單年度$6,000"
         },
         {
           "item": "專科醫生費（尊衛您）",
           "limit": "尊衛您全數保障，可能須轉介",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "房 保障項目 ( 3 ) 賠償限額（ 港元 ） I. 基本保障 (a) 病房及膳食 全數保障 ( 4 ) (b) 雜項開支 全數保障 ( 4 ) (c) 主診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "quote": "(d)專科醫生費(5)全數保障(4)"
         },
         {
           "item": "外科醫生費（更衛您）",
           "limit": "更衛您按手術分類，每項HK$6,500至HK$70,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "費 ( 2 ) 每 保單年度 $6 ,0 00 每日$ 4 ,50 0 (e) 深切治療 每 保單年度 最多25 日 每項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單年度 $1 2 0 ,0 0 0 每次$ 5 80 ，每 保單年度 $ 6 ,00 0 (k) 入院前或出院後/ 日間手"
+          "quote": "(e)深切治療每日$4,500每保單年度最多25日"
         },
         {
           "item": "外科醫生費（尊衛您）",
           "limit": "尊衛您不論手術分類全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "4 ) (b) 雜項開支 全數保障 ( 4 ) (c) 主診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "quote": "(e)深切治療全數保障(4)"
         },
         {
           "item": "麻醉科醫生費（更衛您）",
           "limit": "更衛您為外科醫生費的35%，受條款限制",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單年度 $1 2 0 ,0 0 0 每次$ 5 80 ，每 保單年度 $ 6 ,00 0 (k) 入院前或出院後/ 日間手 • 住院 / 日間手術 前最多1 次門診或 急症 診症 術 前後的門診護理 ( 2 ) • 出院 / 日間手術 後90"
+          "quote": "(f)外科醫生費每項手術,按手術表劃分的手術分類–•複雜$70,000•大型$30,000•中型$15,000•小型$6,500"
         },
         {
           "item": "麻醉科醫生費（尊衛您）",
           "limit": "尊衛您全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 69,
-          "quote": "診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "quote": "(f)外科醫生費不論手術的分類均全數保障(4)"
         },
         {
           "item": "手術室費（更衛您）",
           "limit": "更衛您為外科醫生費的35%，受條款限制",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": ",00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單年度 $1 2 0 ,0 0 0 每次$ 5 80 ，每 保單年度 $ 6 ,00 0 (k) 入院前或出院後/ 日間手 • 住院 / 日間手術 前最多1 次門診或 急症 診症 術 前後的門診護理 ( 2 ) • 出院 / 日間手術 後90日內最多6 次跟進門診 (l) 精神科治療 每 保單年度 $"
+          "quote": "(g)麻醉科醫生費外科醫生費的35%(5)"
         },
         {
           "item": "手術室費（尊衛您）",
           "limit": "尊衛您全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
-          "page": 70,
-          "quote": "保障項目 ( 3 ) 賠償限額（ 港元 ） (h) 手術室費 全數保障 ( 4 ) (i) 訂明診斷成像檢測 ( 5 ) ( 6 ) 全數保障 ( 4 ) (j) 訂明非手術癌症治療 ( 7 ) 全數保障 ( 4 ) 全數保障 ( 4 ) • 住院 / 日間手術 前31日內所有門診或 急症 診症（每 日最多1次） (k) 入院前或出院後 / 日間 • 住院 / 日間手術 前超過31日最多1次門診或 急症 診 手術 前後的門診護理 ( 5 ) 症 • 出院 / 日間手術 後90日內所有跟進門診（每日最多 1次） (l) 精神科治療 全數保障 ( 4"
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=69",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
+          "page": 69,
+          "quote": "(g)麻醉科醫生費全數保障(4)"
         },
         {
           "item": "深切治療（更衛您）",
           "limit": "更衛您每日HK$4,500、每年最多25日",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "年度 $1 4 ,50 0 每日$ 8 50 (c) 主診醫生巡房費 每 保單年度 最多18 0 日 (d) 專科醫生 費 ( 2 ) 每 保單年度 $6 ,0 00 每日$ 4 ,50 0 (e) 深切治療 每 保單年度 最多25 日 每項手術，按 手術表 劃分的手術分類– • 複雜 $ 7 0 ,00 0 (f) 外科醫生 費 • 大型 $ 3 0 ,00 0 • 中型 $ 1 5 ,00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單"
+          "quote": "(h)手術室費外科醫生費的35%(5)"
         },
         {
           "item": "深切治療（尊衛您）",
           "limit": "尊衛您全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=69",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
-          "page": 69,
-          "quote": "本保障 (a) 病房及膳食 全數保障 ( 4 ) (b) 雜項開支 全數保障 ( 4 ) (c) 主診醫生巡房費 全數保障 ( 4 ) (d) 專科醫生 費 ( 5 ) 全數保障 ( 4 ) (e) 深切治療 全數保障 ( 4 ) (f) 外科醫生 費 不論手術的分類均全數保障 ( 4 ) (g) 麻醉科醫生 費 全數保障 ( 4 ) 本頁內容屬於自願醫保認可產品(編號: F00045)的條款及保障。 1 LBC VHIS-FPP V022026H"
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
+          "page": 70,
+          "quote": "(h)手術室費全數保障(4)"
         },
         {
-          "item": "出院前及入院前門診護理（更衛您）",
-          "limit": "更衛您每次HK$580、每年HK$6,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "item": "入院前及出院後門診護理（更衛您）",
+          "limit": "更衛您每次 HK$580、每保單年度 HK$6,000；住院或日間手術前最多1次門診或急症，出院或手術後90日內最多6次跟進門診。",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單年度 $1 2 0 ,0 0 0 每次$ 5 80 ，每 保單年度 $ 6 ,00 0 (k) 入院前或出院後/ 日間手 • 住院 / 日間手術 前最多1 次門診或 急症 診症 術 前後的門診護理 ( 2 ) • 出院 / 日間手術 後90日內最多6 次跟進門診 (l) 精神科治療 每 保單年度 $3 0 ,00 0 其他限額 保障項目(a) – (l) 的 每年保障 每 保單年度 $5 2 0 ,0 0 0 限額 保障項目(a) – (l) 的 終身保障 無 限額 本頁內容屬於自願醫保認可產品(編號: F00015)的條款及保障。 1 LBC VHIS-FP V022026H"
+          "quote": "(k)   入院前或出院後 /  日間手 術前後的門診護理   ( 2 )  每次 $ 5 80   ，每 保單年度 $ 6 ,00 0 •  住院   /  日間手術前最多 1   次門診或 急症診症  •   出院   /  日間手術後 90 日內最多 6 次跟進門診"
         },
         {
-          "item": "出院前及入院前門診護理（尊衛您）",
+          "item": "入院前及出院後門診護理（尊衛您）",
           "limit": "尊衛您全數保障，兩計劃各設診次與時間限制",
           "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
           "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
@@ -7208,50 +7411,50 @@
         {
           "item": "訂明診斷成像檢測（更衛您）",
           "limit": "更衛您每年HK$20,000、30%共同保險",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": ",00 0 • 小型 $ 6 ,5 00 (g) 麻醉科醫生 費 外科醫生 費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單年度 $1 2 0 ,0 0 0 每次$ 5 80 ，每 保單年度 $ 6 ,00 0 (k) 入院前或出院後/ 日間手 • 住院 / 日間手術 前最多1 次門診或 急症 診症 術 前後的門診護理 ( 2 ) • 出院 / 日間手術 後90日內最多6 次跟進門診 (l) 精神科治療 每 保單年度 $3 0 ,00 0 其他限額 保障項目(a) – (l) 的 每年保障 每 保單年度 $5"
+          "quote": "(i)訂明診斷成像檢測(2)(3)每保單年度$20,000設30%共同保險"
         },
         {
           "item": "訂明診斷成像檢測（尊衛您）",
           "limit": "尊衛您全數保障，限指定掃描",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 70,
-          "quote": "保障項目 ( 3 ) 賠償限額（ 港元 ） (h) 手術室費 全數保障 ( 4 ) (i) 訂明診斷成像檢測 ( 5 ) ( 6 ) 全數保障 ( 4 ) (j) 訂明非手術癌症治療 ( 7 ) 全數保障 ( 4 ) 全數保障 ( 4 ) • 住院 / 日間手術 前31日內所有門診或 急症 診症（每 日最多1次） (k) 入院前或出院後 / 日間 • 住院 / 日間手術 前超過31日最多1次門診或 急症 診 手術 前後的門診護理 ( 5 ) 症 • 出院 / 日間手術 後90日內所有跟進門診（每日最多 1次） (l) 精神科治療 全數保障 ( 4 ) II. 升級保障 1. 重建手術保"
+          "quote": "(i)訂明診斷成像檢測(5)(6)全數保障(4)"
         },
         {
           "item": "訂明非手術癌症治療（更衛您）",
           "limit": "更衛您每年HK$120,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "費的35 % ( 5 ) (h) 手術室費 外科醫生 費的35 % ( 5 ) 每 保單年度 $2 0 ,00 0 (i) 訂明診斷成像檢測 ( 2 ) ( 3 ) 設3 0 % 共同保險 (j) 訂明非手術癌症治療 (4) 每 保單年度 $1 2 0 ,0 0 0 每次$ 5 80 ，每 保單年度 $ 6 ,00 0 (k) 入院前或出院後/ 日間手 • 住院 / 日間手術 前最多1 次門診或 急症 診症 術 前後的門診護理 ( 2 ) • 出院 / 日間手術 後90日內最多6 次跟進門診 (l) 精神科治療 每 保單年度 $3 0 ,00 0 其他限額 保障項目(a) – (l) 的 每年保障 每 保單年度 $5 2 0 ,0 0 0 限額 保障項目(a) – (l) 的 終身保障 無"
+          "quote": "(j)訂明非手術癌症治療(4)每保單年度$120,000"
         },
         {
           "item": "訂明非手術癌症治療（尊衛您）",
           "limit": "尊衛您指定治療全數保障",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 70,
-          "quote": "保障項目 ( 3 ) 賠償限額（ 港元 ） (h) 手術室費 全數保障 ( 4 ) (i) 訂明診斷成像檢測 ( 5 ) ( 6 ) 全數保障 ( 4 ) (j) 訂明非手術癌症治療 ( 7 ) 全數保障 ( 4 ) 全數保障 ( 4 ) • 住院 / 日間手術 前31日內所有門診或 急症 診症（每 日最多1次） (k) 入院前或出院後 / 日間 • 住院 / 日間手術 前超過31日最多1次門診或 急症 診 手術 前後的門診護理 ( 5 ) 症 • 出院 / 日間手術 後90日內所有跟進門診（每日最多 1次） (l) 精神科治療 全數保障 ( 4 ) II. 升級保障 1. 重建手術保障 ( 5 ) 每次 意外 / 乳房切除術$160,000 2. 重建手"
+          "quote": "(j)訂明非手術癌症治療(7)全數保障(4)"
         },
         {
           "item": "門診透析（洗腎費用）",
           "limit": "尊衛您門診腎臟透析合資格費用全數保障，須符合條款",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 70,
-          "quote": "2. 重建手術的醫療裝置保 每 保單年度 每項$96,000 障 總移植費用的30% 3. 捐贈者保障 （適用於心臟、腎、肝、肺或骨髓移植） 4. 緊急 意外 門診治療 全數保障 ( 4 ) 5. 門診腎臟透析 ( 5 ) 全數保障 ( 4 ) 6. 復康治療 ( 5 ) 每 保單年度 $100,000 7. 中風 復康治療 (a) 家居設備提升保障 ( 5 ) 每次 事故 $80,000 (b) 中風 輔助保障 ( 5 ) 每次$1,000 每 保單年度 最多30次，惟只限每日1次，每次 事故 最多 $100,000 (c) 傷殘津貼保障 每月$10,000 每次 事故 最多24個月 8. 善終服務 每 保單年度 $100,000 全數保障 ( 4 ) 9. 私家看護費用 ( 5 ) 每"
+          "quote": "5.門診腎臟透析(5)全數保障(4)"
         },
         {
           "item": "精神科治療（更衛您）",
           "limit": "更衛您每年HK$30,000",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=45",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=45",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 45,
-          "quote": "6 ,00 0 (k) 入院前或出院後/ 日間手 • 住院 / 日間手術 前最多1 次門診或 急症 診症 術 前後的門診護理 ( 2 ) • 出院 / 日間手術 後90日內最多6 次跟進門診 (l) 精神科治療 每 保單年度 $3 0 ,00 0 其他限額 保障項目(a) – (l) 的 每年保障 每 保單年度 $5 2 0 ,0 0 0 限額 保障項目(a) – (l) 的 終身保障 無 限額 本頁內容屬於自願醫保認可產品(編號: F00015)的條款及保障。 1 LBC VHIS-FP V022026H"
+          "quote": "(l)精神科治療每保單年度$30,000"
         },
         {
           "item": "精神科治療（尊衛您）",
@@ -7264,26 +7467,26 @@
         {
           "item": "意外急診門診治療",
           "limit": "尊衛您緊急意外門診治療全數保障，須符合條款",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=70",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 70,
-          "quote": "5 ) 每次 意外 / 乳房切除術$160,000 2. 重建手術的醫療裝置保 每 保單年度 每項$96,000 障 總移植費用的30% 3. 捐贈者保障 （適用於心臟、腎、肝、肺或骨髓移植） 4. 緊急 意外 門診治療 全數保障 ( 4 ) 5. 門診腎臟透析 ( 5 ) 全數保障 ( 4 ) 6. 復康治療 ( 5 ) 每 保單年度 $100,000 7. 中風 復康治療 (a) 家居設備提升保障 ( 5 ) 每次 事故 $80,000 (b) 中風 輔助保障 ( 5 ) 每次$1,000 每 保單年度 最多30次，惟只限每日1次，每次 事故 最多 $100,000 (c) 傷殘津貼保障 每月$10,000 每次 事故 最多24個月 8. 善終服務 每 保單年度 $100,000 全數保"
+          "quote": "4.緊急意外門診治療全數保障(4)"
         },
         {
           "item": "陪床費 / 親屬陪床",
           "limit": "尊衛您陪床費全數保障，須符合條款",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=71",
-          "document_name": "富衛尊衛您醫療計劃 F00045-01-000-05，零自付費，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=71",
+          "document_name": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
           "page": 71,
-          "quote": "全數保障 ( 4 ) 每 保單年度 最多196日，惟只限於每日由1位 註冊護士 10. 出院後私家看護 ( 5 ) 提供服務 （於 醫院 進行手術或入住 深切治療部 後出院的196日 內） 11. 陪床費 全數保障 ( 4 ) 每次$600 12. 出院後 / 日間手術 後的 出院 / 日間手術 後90日內最多15次跟進門診， 中醫治療 惟只限每日1次跟進門診 13. 妊娠併發症保障 全數保障 ( 4 ) 本保障將賠償超出以下應付金額的 合資格費用 – (a) 就 訂明非手術癌症治療 ( 7 ) 於I. 基本保障中的保障項 目(j)的賠償； (b) 在 住 院 期 間 就 腎 臟 透 析 ( 5 ) 於 I. 基 本 保 障 中 的 保 障 14. 訂明非手術癌症治療 項目(b)的賠償；"
+          "quote": "11.陪床費全數保障(4)"
         },
         {
           "item": "恩恤身故賠償",
           "limit": "更衛您身故保障HK$15,000；另設意外身故保障HK$15,000，受條款限制",
-          "source_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf#page=46",
-          "document_name": "富衛更衛您醫療計劃 F00015-01-000-03，2026-02-02生效",
+          "source_url": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=46",
+          "document_name": "富衛香港更衛您保障條款（F00015-01-000-03）",
           "page": 46,
-          "quote": "保障項目 ( 1 ) 賠償限額（ 港元 ） 其他保障 (I) 身故保障 $ 1 5 ,00 0 (II) 意外身故保障 $ 1 5 ,00 0 (III) 緊急門診牙科治療 每 保單年度 $2 0 ,00 0 (i) 於 指定醫療服務提供者 ( 6 ) 進行 的指定 日間手術 ： 每宗手術$1,600 (ii) 於中國內地進行的指定 日間 手術 ： (iii) 於 指定醫療服務提供者 ( 6 ) 或於 中國內地進行的指定 日間手 術 以外的任何 日間手術 ；或 每宗手術$800 於中國內地以外的非 指定醫 (IV) 日間手術 現金保障 療服務提供者 進行的"
+          "quote": "(I)身故保障$15,000(II)意外身故保障$15,000"
         },
         {
           "item": "全球出院免找數直付",
@@ -7314,7 +7517,8 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "舊保障表未有逐條官方證據；保障內容及保費待核實。"
+        "舊保障表未有逐條官方證據；保障內容及保費待核實。",
+        "尊衛您 F00045-01-000-05：妊娠併發症須喺該項保障由生效日或首次提供嘅續保日起計最少12個月後確診。"
       ],
       "exclusions": [
         "妊娠併發症等部分保障設指定期限（詳見保單條款）",
@@ -7535,6 +7739,14 @@
           "page": 70,
           "quote": "精神科治療 全數保障 ( 4 ) II. 升級保障 1. 重建手術保障 ( 5 ) 每次 意外 / 乳房切除術$160,000 2. 重建手術的醫療裝置保 每 保單年度 每項$96,000 障",
           "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf#page=70"
+        },
+        {
+          "claim_summary": "尊衛您 F00045-01-000-05：妊娠併發症須喺該項保障由生效日或首次提供嘅續保日起計最少12個月後確診。",
+          "claim_field": "key_terms[1]",
+          "document": "富衛香港尊衛您零自付費版本保障條款（F00045-01-000-05）",
+          "url": "/docs/brochures/vhis-f00045-01-000-05-zh.pdf#page=44",
+          "page": 44,
+          "quote": "本保障只賠償於 (i)  保單生效日（若妊娠併發症保障在 保單生效日起已獲提供）或 (ii)  續保日（若 妊娠併發症保障在該次 續保起始獲提供）起計最少十二（ 12 ）個月後被確診的妊娠併發症。"
         }
       ],
       "official_buy_url": "https://www.fwd.com.hk/online-insurance/vhis-vprime-medical-plan/",
@@ -10603,7 +10815,7 @@
       "coverage": [
         {
           "item": "每年保障限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+          "limit": "三個零自付費版本嘅指定保障限額：普通房 HK$8,000,000、半私家房 HK$10,000,000、私家房 HK$20,000,000。各版本及受限項目見條款引用。",
           "source_url": "",
           "document_name": "",
           "page": null,
@@ -10611,7 +10823,7 @@
         },
         {
           "item": "終身保障限額",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+          "limit": "三個零自付費版本嘅指定保障限額：普通房 HK$40,000,000、半私家房 HK$50,000,000、私家房 HK$80,000,000。各版本及受限項目見條款引用。",
           "source_url": "",
           "document_name": "",
           "page": null,
@@ -10766,11 +10978,17 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "舊保障表未有逐條官方證據；保障內容及保費待核實。"
+        "舊保障表未有逐條官方證據；保障內容及保費待核實。",
+        "普通房零自付費版本（F00060-09-000-04）：指定保障每保單年度 HK$8,000,000，終身 HK$40,000,000。",
+        "半私家房零自付費版本（F00060-01-000-07）：指定保障每保單年度 HK$10,000,000，終身 HK$50,000,000。",
+        "私家房零自付費版本（F00060-05-000-07）：指定保障每保單年度 HK$20,000,000，終身 HK$80,000,000。"
       ],
       "exclusions": [
         "已知已有疾病",
-        "非醫療所需之美容整形"
+        "非醫療所需之美容整形",
+        "普通房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+        "半私家房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+        "私家房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。"
       ],
       "source_urls": [
         "https://www.bowtie.com.hk/zh/insurance/vhis/pink",
@@ -10780,7 +10998,56 @@
         "Bowtie Pink 產品單張及保障表"
       ],
       "note": "市場極具性價比的高端自願醫保旗艦。",
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "普通房零自付費版本（F00060-09-000-04）：指定保障每保單年度 HK$8,000,000，終身 HK$40,000,000。",
+          "claim_field": "key_terms[1]",
+          "document": "保泰粉紅自願醫保普通房零自付費保單（F00060-09-000-04）",
+          "url": "/docs/brochures/vhis-f00060-09-000-04-zh.pdf#page=37",
+          "page": 37,
+          "quote": "每年保障限額   (3)   每保單年度 $8,000,000  保障項目 1(a) – (l)   及 2(a) – (f) 的 終身保障限額   (3)   $40,000,000"
+        },
+        {
+          "claim_summary": "普通房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+          "claim_field": "exclusions[2]",
+          "document": "保泰粉紅自願醫保普通房零自付費保單（F00060-09-000-04）",
+          "url": "/docs/brochures/vhis-f00060-09-000-04-zh.pdf#page=26",
+          "page": 26,
+          "quote": "以美容或整容為目的的服務，惟 受保人因意外而受傷，並於 意外後九十   (90)   日内接受的必要 醫 療服務則不屬此項；"
+        },
+        {
+          "claim_summary": "半私家房零自付費版本（F00060-01-000-07）：指定保障每保單年度 HK$10,000,000，終身 HK$50,000,000。",
+          "claim_field": "key_terms[2]",
+          "document": "保泰粉紅自願醫保半私家房零自付費保單（F00060-01-000-07）",
+          "url": "/docs/brochures/vhis-f00060-01-000-07-zh.pdf#page=37",
+          "page": 37,
+          "quote": "每年保障限額   (3)   每保單年度 $10,000,000  保障項目 1(a) – (l)   及 2(a) – (f) 的 終身保障限額   (3)   $50,000,000"
+        },
+        {
+          "claim_summary": "半私家房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+          "claim_field": "exclusions[3]",
+          "document": "保泰粉紅自願醫保半私家房零自付費保單（F00060-01-000-07）",
+          "url": "/docs/brochures/vhis-f00060-01-000-07-zh.pdf#page=26",
+          "page": 26,
+          "quote": "以美容或整容為目的的服務，惟 受保人因意外而受傷，並於 意外後九十   (90)   日内接受的必要 醫 療服務則不屬此項；"
+        },
+        {
+          "claim_summary": "私家房零自付費版本（F00060-05-000-07）：指定保障每保單年度 HK$20,000,000，終身 HK$80,000,000。",
+          "claim_field": "key_terms[3]",
+          "document": "保泰粉紅自願醫保私家房零自付費保單（F00060-05-000-07）",
+          "url": "/docs/brochures/vhis-f00060-05-000-07-zh.pdf#page=37",
+          "page": 37,
+          "quote": "每年保障限額   (3)   每保單年度 $20,000,000  保障項目 1(a) – (l)   及 2(a) – (f) 的 終身保障限額   (3)   $80,000,000"
+        },
+        {
+          "claim_summary": "私家房零自付費版本一般不保美容或整容服務，意外受傷後90日內接受嘅必要醫療服務除外。",
+          "claim_field": "exclusions[4]",
+          "document": "保泰粉紅自願醫保私家房零自付費保單（F00060-05-000-07）",
+          "url": "/docs/brochures/vhis-f00060-05-000-07-zh.pdf#page=26",
+          "page": 26,
+          "quote": "以美容或整容為目的的服務，惟 受保人因意外而受傷，並於 意外後九十   (90)   日内接受的必要 醫 療服務則不屬此項；"
+        }
+      ],
       "official_buy_url": "https://www.bowtie.com.hk/zh/insurance/vhis/bowtie-pink",
       "promo": null,
       "review_notes": [
@@ -12761,19 +13028,19 @@
       "coverage": [
         {
           "item": "家居財物",
-          "limit": "自訂保額 HK$600,000–1,500,000",
-          "source_url": "https://www.heyavo.com/zh-hk/products/home",
-          "document_name": "Avo 安我保險「家居保障」產品頁",
-          "page": null,
-          "quote": "基本 710.00 港元/年 簡單入門之選，為你提供基本必要家居保險保障，包括家居財物、清理碎礫及臨時居所費用等 ｜ 升級 熱門 800.00 港元/年 最靈活選擇，可彈性調整保額及自由組合多款自選保障，真正為你而設的家居保險"
+          "limit": "自住計劃每保單年度自選 HK$600,000–1,500,000；家居財物每件限額 HK$50,000–100,000，視乎所選額度。",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 1,
+          "quote": "第   1   節   -   家居財物  1.1   基本保障   可自選投保額  每保單年度   600,000 - 1,500,000  a)   家居財物   基本保障   按相關的自選投保額而定  每一件   50,000 - 100,000"
         },
         {
           "item": "法律責任",
-          "limit": "自訂 HK$5,000,000–10,000,000",
-          "source_url": "https://www.heyavo.com/zh-hk/products/home",
-          "document_name": "Avo 安我保險「家居保障」產品頁",
-          "page": null,
-          "quote": "法律責任 500萬 - 1000 萬港元"
+          "limit": "自住計劃每保單年度自選 HK$5,000,000–10,000,000。",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=2",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 2,
+          "quote": "第   2   節   -   法律責任  2.1   基本保障  可自選投保額  每保單年度   5,000,000 - 10,000,000"
         },
         {
           "item": "受保樓齡",
@@ -12785,11 +13052,11 @@
         },
         {
           "item": "自選：全球個人物品（旅行家）",
-          "limit": "HK$10,000",
-          "source_url": "https://www.heyavo.com/zh-hk/products/home",
-          "document_name": "Avo 安我保險「家居保障」產品頁",
-          "page": null,
-          "quote": "基本 710.00 港元/年 簡單入門之選，為你提供基本必要家居保險保障，包括家居財物、清理碎礫及臨時居所費用等 ｜ 升級 熱門 800.00 港元/年 最靈活選擇，可彈性調整保額及自由組合多款自選保障，真正為你而設的家居保險"
+          "limit": "自住「旅行家」自選保障每保單年度 HK$10,000，每件、組或套最多 HK$1,000。",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 1,
+          "quote": "全球個人物品保障   自選保障   （旅行家）   每保單年度   10,000  每一件／一組／一套之上限   1,000"
         },
         {
           "item": "自選：更換窗戶/門鎖/鎖匙（放心躺平）",
@@ -12801,11 +13068,11 @@
         },
         {
           "item": "自選：個人電腦/遊戲主機/配件（電子產品）",
-          "limit": "HK$10,000",
-          "source_url": "https://www.heyavo.com/zh-hk/products/home",
-          "document_name": "Avo 安我保險「家居保障」產品頁",
-          "page": null,
-          "quote": "基本 710.00 港元/年 簡單入門之選，為你提供基本必要家居保險保障，包括家居財物、清理碎礫及臨時居所費用等 ｜ 升級 熱門 800.00 港元/年 最靈活選擇，可彈性調整保額及自由組合多款自選保障，真正為你而設的家居保險"
+          "limit": "自住「電子產品」自選每保單年度 HK$10,000；電腦設備或主機每件 HK$3,000、最多3件，配件每項及總額 HK$1,000。",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 1,
+          "quote": "個人電腦設備、遊戲主機及配件  自選保障   （電子產品）  每保單年度   10,000  a)   個人電腦設備、遊戲主機   每件   3,000 （   3   件為限 ）  b)   配件   每項物品及總額   1,000"
         },
         {
           "item": "自選：毛孩保障／美食家／WFH／家傭+／兒童保障／戶外擺設／樓宇",
@@ -12849,11 +13116,11 @@
         },
         {
           "item": "冷凍食品",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "自住「美食家」自選保障每保單年度 HK$3,500，每件、組或套最多 HK$500。",
+          "source_url": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf#page=1",
+          "document_name": "安我香港家居保障（自住 HOM-O）保障列表",
+          "page": 1,
+          "quote": "冷藏食物   自選保障   （美食家）   每保單年度   3,500  每一件／一組／一套之上限   500"
         },
         {
           "item": "更換門鎖及鎖匙保障",
@@ -12892,7 +13159,8 @@
       ],
       "exclusions": [
         "詳盡不受保項目以保單條款為準（官網產品頁提供保單條款下載）",
-        "矮房（5層或以下）及實用面積超過1,200平方呎的住所不受保"
+        "矮房（5層或以下）及實用面積超過1,200平方呎的住所不受保",
+        "自住家居財物一般不保自然損耗、折舊、霉菌、腐爛、腐蝕、生鏽、逐漸變壞、污漬及蟲害等。"
       ],
       "source_urls": [
         "https://www.heyavo.com/zh-hk/products/home",
@@ -12975,6 +13243,14 @@
           "page": null,
           "quote": "我們為實用面積1,200平方呎或以下、樓齡為55年或以下和非矮房（多於5層）的住所提供保障。… 上述資料僅為摘要，有關的詳盡條款及細則，及不受保項目細則，一概以保單條款為準。",
           "url": "https://www.heyavo.com/zh-hk/products/home"
+        },
+        {
+          "claim_summary": "自住家居財物一般不保自然損耗、折舊、霉菌、腐爛、腐蝕、生鏽、逐漸變壞、污漬及蟲害等。",
+          "claim_field": "exclusions[2]",
+          "document": "安我香港家居保障（自住 HOM-O）保單條款",
+          "url": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=6",
+          "page": 6,
+          "quote": "自然損耗、折舊、改善物品、霉菌、腐爛、腐蝕、生鏽、逐漸變壞、   閱漬 、   昆蟲或蟲害"
         }
       ],
       "official_buy_url": "https://www.heyavo.com/zh-hk/products/home",
@@ -13004,11 +13280,11 @@
       "coverage": [
         {
           "item": "家居財物（第1章，全險）",
-          "limit": "高達 HK$1,200,000/每宗事故（計劃3；貴重物品及易碎物品設每件上限，業主出租不包括貴重及易碎物品）",
-          "source_url": "/docs/brochures/bocgins-premierhomecomprehensiveinsuranceproposalformtc.pdf#page=2",
-          "document_name": "中銀集團保險「周全家居綜合險」投保書 (HCD-A-2025-V17)",
-          "page": 2,
-          "quote": "保費^Premium (HK$) □ 月繳 Monthly □ 年繳 Annual …(if the coverage is over HK$1,000,000, please submit this proposal form to BOCG Insurance Underwriting Dept. for premium quotation)"
+          "limit": "計劃1每宗事故 HK$400,000；計劃2 HK$800,000；計劃3 HK$1,200,000。分項上限、自負額及物業用途限制按保單。",
+          "source_url": "/docs/brochures/bochk-premier-home-comprehensive-policy.pdf#page=20",
+          "document_name": "中銀集團保險「家居安全綜合保險」香港承保條款",
+          "page": 20,
+          "quote": "家居財物400,000/每宗事故800,000/每宗事故1,200,000/每宗事故"
         },
         {
           "item": "暴風雨季節窗戶保障（每年7–10月颱風/暴雨）",
@@ -13279,18 +13555,18 @@
         {
           "item": "家居物品（家居至專寶+）",
           "limit": "計劃1至6分別 HK$3,000,000／1,300,000／800,000／600,000／500,000／200,000。",
-          "source_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf#page=3",
-          "document_name": "藍十字「家居至專寶+」2026年3月生效產品單張",
+          "source_url": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf#page=3",
+          "document_name": "藍十字香港「家居至專寶+」小冊子",
           "page": 3,
-          "quote": "A. 基本保障；及"
+          "quote": "第   1   部分   –   家居物品  包括：  A.   基本保障；及  B.   伸延保障  3,000,000   1,300,000   800,000   600,000   500,000   200,000"
         },
         {
           "item": "公眾責任（家居至專寶+）",
           "limit": "計劃1基本保障 HK$20,000,000；計劃2至6基本保障 HK$10,000,000。",
-          "source_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf#page=9",
-          "document_name": "藍十字「家居至專寶+」2026年3月生效產品單張",
-          "page": 9,
-          "quote": "A. 基本保障"
+          "source_url": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf#page=3",
+          "document_name": "藍十字香港「家居至專寶+」小冊子",
+          "page": 3,
+          "quote": "第   2   部分   –   公眾責任  A.   基本保障   20,000,000   10,000,000"
         },
         {
           "item": "家居至專寶+ 伸延保障",
@@ -13371,7 +13647,16 @@
         "家居至專寶官方產品單張",
         "家居至專寶+ 產品單張（2026年3月生效）"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "家居至專寶+ 單張列有無暴力或強行進出痕跡的居所內盜竊等限制，以及居所連續空置超過60天後發生的指定損失；以保單定義、完整不保事項及例外為準。",
+          "claim_field": "exclusions[0]",
+          "document": "藍十字香港「家居至專寶+」小冊子",
+          "url": "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf#page=14",
+          "page": 14,
+          "quote": "居所連續空置超過   60   天後發生盜竊、企圖盜竊、爆竊、搶劫或水浸損毀"
+        }
+      ],
       "official_buy_url": "https://www.bluecross.com.hk/ch/HomeSafe-Protection-Insurance/Information",
       "review_notes": [
         "2026-12-02：修正多項保障誤引至無關申請表保費的問題，並分清產品、計劃和自選保障；單張非保單，完整條款和當前折扣仍須核實。"
@@ -14215,74 +14500,74 @@
         {
           "item": "家居物品",
           "limit": "Plan 1／2／3 每年 HK$500,000／1,000,000／1,500,000；每件上限 HK$50,000／50,000／100,000；每宗索償自負 HK$250。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "50,000 / article     50,000 / article     100,000 / article"
+          "quote": "Covers accidental loss of or damage to your household contents subject to an excess of HK$250 for each claim  500,000 / year  50,000 / article  1,000,000 / year  50,000 / article  1,500,000 / year  100,000 / article"
         },
         {
           "item": "貴重物品",
           "limit": "Plan 1／2 每年 HK$150,000（每件 HK$10,000），Plan 3 每年 HK$250,000（每件 HK$15,000）。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "10,000 / article     10,000 / article     15,000 / article"
+          "quote": "Valuable items   150,000 / year  10,000 / article  150,000 / year  10,000 / article  250,000 / year  15,000 / article"
         },
         {
           "item": "易碎物品",
           "limit": "各計劃每年 HK$5,000。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "Brittle items                                  5,000 / year         5,000 / year         5,000 / year"
+          "quote": "Brittle items   5,000 / year   5,000 / year   5,000 / year"
         },
         {
           "item": "臨時住宿",
           "limit": "受保意外致住所不宜居住的臨時住宿租金：Plan 1／2／3 每年 HK$50,000／50,000／65,000，每日 HK$1,500。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "1,500 / day          1,500 / day          1,500 / day"
+          "quote": "Alternative Accommodation  The rental expenses incurred for temporary accommodation for   the period while your home is uninhabitable due to an   insured accident  50,000 / year  1,500 / day  50,000 / year  1,500 / day  65,000 / year  1,500 / day"
         },
         {
           "item": "搬遷",
           "limit": "專業搬運本地搬遷：Plan 1／2／3 每年 HK$50,000／50,000／100,000，每件 HK$30,000／30,000／50,000；自負額 HK$1,000。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "30,000 / article     30,000 / article     50,000 / article"
+          "quote": "Relocation  Limited   to   domestic   relocations   covering damage   to   household   contents   by professional   removers   in   the   course   of removal from the insured home to any new home subject to an excess of HK$1,000  50,000 / year  30,000 / article  50,000 / year  30,000 / article  100,000 / year  50,000 / article"
         },
         {
           "item": "全球個人物品",
           "limit": "Plan 1 不適用；Plan 2／3 每年 HK$5,000／15,000、每件 HK$2,500／5,000；自負 HK$500，不包括手機、眼鏡及現金等日用品。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "such as mobile phones, spectacles"
+          "quote": "Worldwide   cover   for   personal belongings subject to an excess of HK$500 (excluding daily necessities such as mobile phones, spectacles and cash, etc.)  Not Applicable   5,000 / year  2,500 / article  15,000 / year  5,000 / article"
         },
         {
           "item": "家居金錢被盜",
           "limit": "Plan 1／2／3 每年 HK$2,000／2,000／3,000。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "2,000 / year         2,000 / year         3,000 / year"
+          "quote": "Loss of money due to burglary or theft at home   2,000 / year   2,000 / year   3,000 / year"
         },
         {
           "item": "個人責任",
           "limit": "每個計劃每年 HK$5,000,000。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "Personal Liability for third party          5,000,000 / year     5,000,000 / year     5,000,000 / year"
+          "quote": "Personal Liability for third party   5,000,000 / year   5,000,000 / year   5,000,000 / year"
         },
         {
           "item": "個人意外身故或永久完全傷殘",
           "limit": "每個計劃每年 HK$150,000。",
-          "source_url": "https://www.libertyinternational.com/get-document/464a017b-4ec8-4d21-bfea-86b16ad87740#page=3",
-          "document_name": "Liberty Home Protector Plus 官方產品冊子（JAN 2025）",
+          "source_url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "document_name": "利寶香港 Home Protector Plus 家居保險小冊子",
           "page": 3,
-          "quote": "150,000 / year       150,000 / year       150,000 / year"
+          "quote": "Death or Permanent Total Disablement   150,000 / year   150,000 / year   150,000 / year"
         },
         {
           "item": "家居支援熱線",
@@ -14310,7 +14595,8 @@
         "全球個人物品保障不包括手提電話、眼鏡、現金等日常用品"
       ],
       "exclusions": [
-        "官網產品頁未列明完整不保事項，詳情以保單條款及產品冊子為準（官網提供 Brochure 下載）"
+        "官網產品頁未列明完整不保事項，詳情以保單條款及產品冊子為準（官網提供 Brochure 下載）",
+        "利寶小冊子列明全球個人物品保障不包括手提電話、眼鏡及現金等日常用品；完整不保事項以保單為準。"
       ],
       "source_urls": [
         "https://www.libertyinternational.com/hk-en/home-protector-plus",
@@ -14319,7 +14605,16 @@
       "documents_found": [
         "Liberty Home Protector Plus 官方產品冊子 JAN 2025（官網直接連結）"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "利寶小冊子列明全球個人物品保障不包括手提電話、眼鏡及現金等日常用品；完整不保事項以保單為準。",
+          "claim_field": "exclusions[1]",
+          "document": "利寶香港 Home Protector Plus 家居保險小冊子",
+          "url": "/docs/brochures/liberty-hk-home-protector-plus-brochure.pdf#page=3",
+          "page": 3,
+          "quote": "excluding daily necessities such as mobile phones, spectacles and cash, etc."
+        }
+      ],
       "official_buy_url": "https://www.libertyinternational.com/hk-en/home-protector-plus",
       "review_notes": [
         "2026-12-02：官網保費表和產品冊子內容相符；修正多項保障錯誤引述同一保費段落，改為對應產品冊子第3–4頁。完整條款及保費適用性仍須確認。"
@@ -15108,7 +15403,8 @@
         "受保樓齡達50年（投保居所須以三合土、石或磚及水泥建造）",
         "有結構問題之樓宇不受保；超過50年樓齡及無適當維修或更換水喉之單位不適用",
         "業主自住、租客或出租均可投保；一站式全天候網上索償",
-        "清盤/取消保單按未到期期間退還保費"
+        "清盤/取消保單按未到期期間退還保費",
+        "個人責任保障可適用於全球，賠償及不保事項按保單同承保表。"
       ],
       "exclusions": [
         "恐怖主義行為",
@@ -15119,7 +15415,8 @@
         "戰爭",
         "合法扣押",
         "空置超過連續90日",
-        "手提電話、手提電腦、電子手帳（除非保單內列明）"
+        "手提電話、手提電腦、電子手帳（除非保單內列明）",
+        "指定財物損失不保日常損耗、蟲蛀、處理或維修所致損失、發霉及氣候等原因，適用範圍見保單。"
       ],
       "source_urls": [
         "https://www.qbe.com/hk/zh-hk/personal-insurance/home-insurance",
@@ -15220,6 +15517,22 @@
           "page": 6,
           "quote": "• mobile/portable radio, mobile/portable telecommunications or mobile/portable computer equipment including laptop computer, mobile phone or hand-held computer or pager;",
           "url": "https://www.qbe.com/media/qbe/asia/hongkong/files/home-insurance-renewal/qbe_home_policy_wording_mil.pdf"
+        },
+        {
+          "claim_summary": "指定財物損失不保日常損耗、蟲蛀、處理或維修所致損失、發霉及氣候等原因，適用範圍見保單。",
+          "claim_field": "exclusions[9]",
+          "document": "QBE 香港家居綜合保險條款",
+          "url": "/docs/brochures/qbe-hk-home-insurance-policy-wording-mil.pdf#page=13",
+          "page": 13,
+          "quote": "deterioration arising from or occasioned by: (a)   Wear   and   Tear; (b)   moth   or   vermin; (c)   any   process   of   heating,   drying,   cleaning,   dyeing,   alteration   or   repair   to   which   the  property   is   subjected; (d)   mildew,   atmospheric   or   climatic   conditions."
+        },
+        {
+          "claim_summary": "個人責任保障可適用於全球，賠償及不保事項按保單同承保表。",
+          "claim_field": "key_terms[4]",
+          "document": "QBE 香港家居綜合保險條款",
+          "url": "/docs/brochures/qbe-hk-home-insurance-policy-wording-mil.pdf#page=12",
+          "page": 12,
+          "quote": "your personal liability arising anywhere in the world"
         }
       ],
       "official_buy_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/home-insurance",
@@ -16711,10 +17024,12 @@
         "21天冷靜期",
         "全程網上投保，免體檢（免體檢上限內）",
         "保泰人壽保現行產品文件：保單生效日起計兩個曆年內自殺身故不獲賠償；舊保單可能適用不同版本。",
-        "保單價值：純消費型定期保障，不設儲蓄成分及退保儲備，保費純粹用於高額槓桿身故保障"
+        "保單價值：純消費型定期保障，不設儲蓄成分及退保儲備，保費純粹用於高額槓桿身故保障",
+        "一年期保泰人壽保可在受保人100歲生日前每個計劃周年日續保，須符合第6.7條等續保條件。",
+        "一年期保泰人壽保在受保人身故並符合條款時，向保單受益人一筆過支付身故保障。"
       ],
       "exclusions": [
-        "現行產品文件：保單生效日起兩個曆年內自殺身故不獲賠償；舊保單可能適用不同版本。",
+        "一年期保泰人壽保：保單生效日起兩年內因自殺身故不獲賠償，不論神志是否清醒；其他版本須查相應保單。",
         "嚴重病歷（如HIV、嚴重心臟病或器官衰竭）可能被拒絕承保"
       ],
       "source_urls": [
@@ -16815,6 +17130,30 @@
           "page": 3,
           "quote": "within two (2) calendar years from the Policy Effective Date",
           "url": "https://www.bowtie.com.hk/assets/product/term-life/Risks-and-Exclusions-Term-Life-06-EN.pdf"
+        },
+        {
+          "claim_summary": "一年期保泰人壽保：保單生效日起兩年內因自殺身故不獲賠償，不論神志是否清醒；其他版本須查相應保單。",
+          "claim_field": "exclusions[0]",
+          "document": "保泰人壽保（一年期）香港保單條款及細則",
+          "url": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf#page=9",
+          "page": 9,
+          "quote": "受保人自保單生效日兩 (2) 年內因自殺而身故，不論自殺時神志清醒與否。"
+        },
+        {
+          "claim_summary": "一年期保泰人壽保可在受保人100歲生日前每個計劃周年日續保，須符合第6.7條等續保條件。",
+          "claim_field": "key_terms[7]",
+          "document": "保泰人壽保（一年期）香港保單條款及細則",
+          "url": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf#page=16",
+          "page": 16,
+          "quote": "你保證有權在受保人一百 (100) 歲生日 前的每個計劃週年日續保本計劃，而無需簽發新的保單合約"
+        },
+        {
+          "claim_summary": "一年期保泰人壽保在受保人身故並符合條款時，向保單受益人一筆過支付身故保障。",
+          "claim_field": "key_terms[8]",
+          "document": "保泰人壽保（一年期）香港保單條款及細則",
+          "url": "/docs/brochures/bowtie-term-life-05-zh-20240913.pdf#page=7",
+          "page": 7,
+          "quote": "假若受保人身故， 我們將會一筆過支付身故保障賠償予保單 受益人"
         }
       ],
       "official_buy_url": "https://www.bowtie.com.hk/zh/insurance/term-life",
@@ -17199,11 +17538,11 @@
         },
         {
           "item": "豁免保費保障",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "自主保升級版連續生效三個保單年度後，如非自願失業，可按條款申請由下個保費到期日起豁免一年保費。",
+          "source_url": "/docs/brochures/fwd-hk-myterm-plus-brochure-zh.pdf#page=5",
+          "document_name": "富衛香港自主保（升級版）產品小冊子",
+          "page": 5,
+          "quote": "當保單連續生效 3個保單年度，若您在非自願性的情況下失業，您可申請 失業保費豁免權益  6 ，從下次保費到期日起豁免1年的保費。"
         },
         {
           "item": "恩恤身故即時援助",
@@ -17250,7 +17589,8 @@
       ],
       "exclusions": [
         "不保事項詳見產品冊子及保單條款",
-        "預支身故權益於某些情況不適用（詳見不保事項及保單條款）"
+        "預支身故權益於某些情況不適用（詳見不保事項及保單條款）",
+        "按富衛自主保升級版小冊子，生效日或附約簽發日（如適用）起13個曆月內自殺，責任限於已繳總保費（無利息），扣除已付權益及欠款。"
       ],
       "source_urls": [
         "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt9c2f51f8dc918b05/63670e9d2b6d754895c56062/myterm-pb-tc.pdf",
@@ -17391,6 +17731,14 @@
           "page": 12,
           "quote": "若被保人直接或間接由下列任何原因引致或導致身故，將不獲發此額外意外身故權益及/或雙倍賠償權益：1. 不論被保人的精神狀態如何，若索償申請是因被保人企圖自殺、自殺或蓄意自殘而引起的",
           "url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt5de7382c12bba9dd/647dc1d1f478a9a7f77f09f8/FWD_MyTerm_Plus_TC_Final.pdf"
+        },
+        {
+          "claim_summary": "按富衛自主保升級版小冊子，生效日或附約簽發日（如適用）起13個曆月內自殺，責任限於已繳總保費（無利息），扣除已付權益及欠款。",
+          "claim_field": "exclusions[2]",
+          "document": "富衛香港自主保（升級版）產品小冊子",
+          "url": "/docs/brochures/fwd-hk-myterm-plus-brochure-zh.pdf#page=12",
+          "page": 12,
+          "quote": "倘被保人在保單生效日/保單附約簽發日 （如適用） 起13個曆月內自殺，我們的法律責任將限於已繳付予我們的總保費 金額 （不附帶利息） ，惟須扣除我們已付的任何保單權益及欠付我們的任何金額。 此項規定不論被保人自殺時神智清醒與否皆適用。"
         }
       ],
       "promo": {
@@ -17666,26 +18014,26 @@
         {
           "item": "保障年期",
           "limit": "保證保障直至受保人75歲",
-          "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html#page=3",
-          "document_name": "精選定期壽險產品單張 ManuTerm 精選定期壽險官方產品手冊",
-          "page": 3,
-          "quote": "投保年齡：精選定期壽險10：16-65（適用於首個水平保費期為10年的保單）；精選定期壽險20：16-55（適用於首個水平保費期為20年的保單）；保障年期：至75歲；最低名義金額：港元320,000／美元40,000；最低年度保費：港元800／美元100"
+          "source_url": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=2",
+          "document_name": "宏利香港精選定期壽險產品單張",
+          "page": 2,
+          "quote": "「精選定期壽險」提供保證保障直至75歲。"
         },
         {
           "item": "保費結構",
           "limit": "首10年或20年保費保證不變；首個水平保費期完結時及其後每10年調整，調整後10年內維持不變",
-          "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html#page=2",
-          "document_name": "精選定期壽險產品單張 ManuTerm 精選定期壽險官方產品手冊",
+          "source_url": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=2",
+          "document_name": "宏利香港精選定期壽險產品單張",
           "page": 2,
-          "quote": "您的保費於首10或20個保單年度（「首個水平保費期」）內保證不變，以全面配合您的個人需要及預算。保費將於首個水平保費期完結時及其後每10年調整，您的保費於每次調整後的10個保單年度內維持不變。"
+          "quote": "您的保費於首   10   或   20   個 保單年度 （ 「首個水平保費期」 ） 內保證不變，以全面 配合您的個人需要及預算。保費將於首個水平保費 期完結時及其後每   10   年調整   2 ，您的保費於每次調 整後的   10   個保單年度內維持不變"
         },
         {
           "item": "轉換權益",
           "limit": "受保人65歲前可免健康證明轉換至另一份終身壽險計劃",
-          "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html#page=2",
-          "document_name": "精選定期壽險產品單張 ManuTerm 精選定期壽險官方產品手冊",
+          "source_url": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=2",
+          "document_name": "宏利香港精選定期壽險產品單張",
           "page": 2,
-          "quote": "您可以選擇於受保人65歲前，把「精選定期壽險」轉換為另一份終身壽險計劃，而無須提供健康證明。"
+          "quote": "您可以 選擇於受保人   65   歲前，把 「精選定期壽險」 轉換為 另一份終身壽險計劃，而無須提供健康證明"
         },
         {
           "item": "計劃形式",
@@ -17774,7 +18122,7 @@
         "保單價值：純消費型定期保障，不設儲蓄成分及退保儲備，保費純粹用於高額槓桿身故保障"
       ],
       "exclusions": [
-        "不保事項詳見產品單張「重要事項」及保單條款（含標準自殺條款）"
+        "按香港小冊子，基本計劃簽發起一年內因自殺身故，只退回已繳保費扣除本公司對保單之支出；附加保障須查其主約自殺條款，復效條件須查保單。"
       ],
       "source_urls": [
         "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html",
@@ -17866,6 +18214,14 @@
           "page": 4,
           "quote": "以上所述為產品特點及風險的概要，請參閱保單條款內的確實條款及細則，並特別留意保單利益不獲支付之條款。",
           "url": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html"
+        },
+        {
+          "claim_summary": "按香港小冊子，基本計劃簽發起一年內因自殺身故，只退回已繳保費扣除本公司對保單之支出；附加保障須查其主約自殺條款，復效條件須查保單。",
+          "claim_field": "exclusions[0]",
+          "document": "宏利香港精選定期壽險產品單張",
+          "url": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf#page=4",
+          "page": 4,
+          "quote": "於保單簽發日起計一年內，若受保人 自殺身亡，不論事發時精神是否健全，本公司之責任 只限於將已繳交之保費，在扣除本公司對保單之支出 後退還。"
         }
       ],
       "official_buy_url": "https://www.manulife.com.hk/zh-hk/individual/products/life/life-protection/manuterm.html",
@@ -18180,15 +18536,15 @@
       "coverage": [
         {
           "item": "身故賠償",
-          "limit": "100% 賠付自選受保保障額（獨立計劃最低保障額 HK$600,000 / US$75,000，附加保障最低 HK$200,000，最高可達數千萬港元；不幸身故一筆過免稅現金發放予指定受益人，非退還已繳保費；發放後保單隨即終止）",
-          "source_url": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
-          "document_name": "永明官方「一／五年定期壽險計劃II」產品頁",
+          "limit": "一年及五年定期壽險 II 身故保障為保障額100%，一筆過支付；SunPlus 另查。",
+          "source_url": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=2",
+          "document_name": "永明香港一年及五年定期壽險 II 小冊子",
           "page": 2,
-          "quote": "如受保人（即保單內的受保障人士）不幸身故，受益人將可獲得一筆過的身故保障，助他們應付其財務需要。身故保障一經發放，保單隨即終止。"
+          "quote": "受益人將可獲得一筆過相等於保障額的100%的身故保障"
         },
         {
           "item": "投保年齡",
-          "limit": "18至65歲",
+          "limit": "一年／五年定期壽險 II：18至65歲。SunPlus：15日至65歲，須按小冊子列明條件。",
           "source_url": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
           "document_name": "永明官方「一／五年定期壽險計劃II」產品頁",
           "page": 2,
@@ -18196,7 +18552,7 @@
         },
         {
           "item": "保障年期",
-          "limit": "保證續保至80歲（SunPlus為至70歲）",
+          "limit": "一年／五年定期壽險 II 獨立計劃保證續保至80歲。SunPlus 可續保至70歲，屬非保證續保。",
           "source_url": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
           "document_name": "永明官方「定期人壽保險」分類頁",
           "page": 2,
@@ -18205,18 +18561,18 @@
         {
           "item": "最低保障額",
           "limit": "獨立計劃：HK$600,000 / US$75,000；附加保障：HK$200,000 / US$25,000",
-          "source_url": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
-          "document_name": "永明官方「一／五年定期壽險計劃II」產品頁",
-          "page": 2,
-          "quote": "如受保人（即保單內的受保障人士）不幸身故，受益人將可獲得一筆過的身故保障，助他們應付其財務需要。身故保障一經發放，保單隨即終止。"
+          "source_url": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=3",
+          "document_name": "永明香港一年及五年定期壽險 II 小冊子",
+          "page": 3,
+          "quote": "最低保障額   港元 600,000 ╱美元 75,000   港元 200,000 ╱美元 25,000"
         },
         {
           "item": "保費結構",
           "limit": "一年計劃保費每年調整；五年計劃保費每五年調整",
-          "source_url": "/docs/brochures/sunlife-one-five-term-tc.pdf#page=2",
-          "document_name": "永明官方「一／五年定期壽險計劃II」產品頁",
-          "page": 2,
-          "quote": "如受保人（即保單內的受保障人士）不幸身故，受益人將可獲得一筆過的身故保障，助他們應付其財務需要。身故保障一經發放，保單隨即終止。"
+          "source_url": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=3",
+          "document_name": "永明香港一年及五年定期壽險 II 小冊子",
+          "page": 3,
+          "quote": "保費結構   保費每年調整   保費每五年調整   保費每年調整   保費每五年調整"
         },
         {
           "item": "SunPlus 特色",
@@ -18307,15 +18663,17 @@
       "premium_available": false,
       "premium_notes": "保費繳付期至80歲；繳付模式年繳/半年繳/月繳；保單貨幣港元/美元。官方網站無公開保費率。",
       "key_terms": [
-        "保證續保至80歲，毋須於續保時驗身",
+        "一年／五年定期壽險 II 獨立計劃保證續保至80歲；附加保障保證續保至80歲或基本計劃完結，按較早者。SunPlus 另計。",
         "可附加一年/五年定期壽險保障於指定基本計劃",
         "全數保障額可轉換至新保單（轉換權益）",
         "計劃於受保人80歲、全數保障額轉換、賠償發放或終止時自動完結",
-        "由香港永明金融有限公司（於百慕達註冊成立）承保"
+        "由香港永明金融有限公司（於百慕達註冊成立）承保",
+        "SunPlus 小冊子列明投保年齡15日至65歲，可續保至70歲，屬非保證續保。"
       ],
       "exclusions": [
         "除外責任詳情載於保單文件樣本",
-        "標準自殺條款按保單文件執行"
+        "標準自殺條款按保單文件執行",
+        "SunPlus 恩恤保障不保自殺、意圖自殺、蓄意自殘或意圖自殘，不論神志是否清醒；獨立定期壽險 II 須查各自保單。"
       ],
       "source_urls": [
         "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/",
@@ -18392,6 +18750,30 @@
           "page": null,
           "quote": "有關釋義、保障範圍、完整的條款及細則和除外責任的詳情包括產品風險，請參閱各相關的產品小冊子和保單文件樣本。如果此產品概要與保單文件樣本內容不符，則以保單文件樣本為準。",
           "url": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/"
+        },
+        {
+          "claim_summary": "一年／五年定期壽險 II 獨立計劃保證續保至80歲；附加保障保證續保至80歲或基本計劃完結，按較早者。SunPlus 另計。",
+          "claim_field": "key_terms[0]",
+          "document": "永明香港一年及五年定期壽險 II 小冊子",
+          "url": "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf#page=3",
+          "page": 3,
+          "quote": "保障年期   保證續保至 80 歲 2   保證續保至 80 歲或至基本計劃完結，  以較早者為準 3"
+        },
+        {
+          "claim_summary": "SunPlus 小冊子列明投保年齡15日至65歲，可續保至70歲，屬非保證續保。",
+          "claim_field": "key_terms[5]",
+          "document": "永明香港 SunPlus 產品小冊子",
+          "url": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=6",
+          "page": 6,
+          "quote": "投保年齡15日至65歲9保障年期可續保至受保人70歲（非保證續保）"
+        },
+        {
+          "claim_summary": "SunPlus 恩恤保障不保自殺、意圖自殺、蓄意自殘或意圖自殘，不論神志是否清醒；獨立定期壽險 II 須查各自保單。",
+          "claim_field": "exclusions[2]",
+          "document": "永明香港 SunPlus 產品小冊子",
+          "url": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=7",
+          "page": 7,
+          "quote": "支付恩恤保障：  1.   受保人自殺或意圖自殺、自殘身體或意圖自殘身體，不論其神志是否清醒；"
         }
       ],
       "official_buy_url": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/",
@@ -19897,12 +20279,14 @@
         "多重賠償等候期（Multiple Cover Benefit Waiting Period）：2年",
         "無生存期限制（確診嚴重危疾後毋須存活14日亦可獲賠）",
         "癌症多次賠償條件：其後癌症須為復發、轉移、持續或新原發癌，且於多重賠償等候期結束時或之後存在，並於之前12個月內接受積極治療（新原發癌除外）",
-        "其後心臟病索償須有全新診斷證據證明屬新發事件"
+        "其後心臟病索償須有全新診斷證據證明屬新發事件",
+        "基本計劃恩恤身故賠償為保額5%，須在冇應付而未支付嘅嚴重危疾保障時適用。"
       ],
       "exclusions": [
         "投保前已存在病症（以保單定義及任何適用批註為準）",
-        "保單生效後90日等候期內顯現的相關疾病、症狀或手術原因；意外直接引起且在意外後90日內確診者可適用例外",
-        "其他不保事項包括指定藥物、酒精、自傷、非法行為及軍事活動等；適用範圍和例外以保單條款為準"
+        "基本計劃：不保由保單生效後90天內出現嘅相關徵兆、症狀或手術起因／狀況；意外直接引起並在意外後90天內確診嘅疾病除外。",
+        "其他不保事項包括指定藥物、酒精、自傷、非法行為及軍事活動等；適用範圍和例外以保單條款為準",
+        "基本計劃不保倚賴或過量服用指定物質、故意自殘、企圖或威脅自殺、非法活動及違法或拒捕引致嘅受保事故。"
       ],
       "source_urls": [
         "https://www.bowtie.com.hk/en/insurance/critical-illness",
@@ -19990,6 +20374,30 @@
           "page": 1,
           "quote": "",
           "url": "https://www.bowtie.com.hk/assets/product/term-ci-max/Risks-and-Exclusions-Term-CI-Early-Stage-Multiple-Cover-02-EN.pdf#page=1"
+        },
+        {
+          "claim_summary": "基本計劃：不保由保單生效後90天內出現嘅相關徵兆、症狀或手術起因／狀況；意外直接引起並在意外後90天內確診嘅疾病除外。",
+          "claim_field": "exclusions[1]",
+          "document": "保泰危疾保基本計劃香港保單（04）",
+          "url": "/docs/brochures/bowtie-term-ci-04-zh.pdf#page=11",
+          "page": 11,
+          "quote": "受保人的死亡或患有的任何疾病的徵兆及 / 或症狀或進行的任何手術的 起因及 / 或狀況於保單生效日後九十 (90) 天內出現（直接由意外導致並且於意外 發生九十 (90) 天內確診的疾病除外）"
+        },
+        {
+          "claim_summary": "基本計劃不保倚賴或過量服用指定物質、故意自殘、企圖或威脅自殺、非法活動及違法或拒捕引致嘅受保事故。",
+          "claim_field": "exclusions[3]",
+          "document": "保泰危疾保基本計劃香港保單（04）",
+          "url": "/docs/brochures/bowtie-term-ci-04-zh.pdf#page=11",
+          "page": 11,
+          "quote": "倚賴或過量服用毒品、酒精、麻醉品或類似藥物或物質或受其影響；  (ii)   故意自殘身體；  (iii)   企圖或威脅自殺，不論神智清醒與否；  (iv)   參與非法活動；或  (v)   違法或企圖違法或拒捕"
+        },
+        {
+          "claim_summary": "基本計劃恩恤身故賠償為保額5%，須在冇應付而未支付嘅嚴重危疾保障時適用。",
+          "claim_field": "key_terms[9]",
+          "document": "保泰危疾保基本計劃香港保單（04）",
+          "url": "/docs/brochures/bowtie-term-ci-04-zh.pdf#page=8",
+          "page": 8,
+          "quote": "恩恤身故保障   保額的百分之五 (5%) —   在受保人身故時賠償受益人。  我們只會於沒有應付及沒有未曾支付的嚴重危疾保障的情況下賠償此保障。"
         }
       ],
       "official_buy_url": "https://www.bowtie.com.hk/zh/insurance/critical-illness",
@@ -20800,11 +21208,11 @@
       "coverage": [
         {
           "item": "嚴重危疾（涵蓋56種嚴重疾病）",
-          "limit": "現行保額100%（嚴重疾病賠償）",
-          "source_url": "/docs/brochures/prudential-pruhealth-critical-illness-extended-care-iii-product-brochure.pdf#page=3",
-          "document_name": "PRUHealth Critical Illness Extended Care III 產品冊子 (pruhealth-critical-illness-extended-care-iii-product-brochure.pdf，保誠官網)",
+          "limit": "合資格重大疾病可一筆過獲最高現行保額100%，按保單及已支付賠償調整。",
+          "source_url": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=3",
+          "document_name": "保誠香港 PRUHealth 危疾加護保 III 小冊子",
           "page": 3,
-          "quote": "We offer protection against 117 disease conditions, including 56 Major Disease Conditions and 61 Early Stage Major Disease Conditions. The plan covers most common disease conditions, including cancer, heart attack and stroke."
+          "quote": "we will pay a lump sum of up to   100%   of the current sum assured as the  Major Disease Benefit"
         },
         {
           "item": "早期嚴重疾病（涵蓋61種，包括原位癌）",
@@ -20833,10 +21241,10 @@
         {
           "item": "深切治療保障（危疾以外原因連續入住ICU 3日或以上，包括傳染病及受傷）",
           "limit": "最高現行保額20%",
-          "source_url": "/docs/brochures/prudential-pruhealth-critical-illness-extended-care-iii-product-brochure.pdf#page=3",
-          "document_name": "PRUHealth Critical Illness Extended Care III 產品冊子 (pruhealth-critical-illness-extended-care-iii-product-brochure.pdf，保誠官網)",
-          "page": 3,
-          "quote": "We offer protection against 117 disease conditions, including 56 Major Disease Conditions and 61 Early Stage Major Disease Conditions. The plan covers most common disease conditions, including cancer, heart attack and stroke."
+          "source_url": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=5",
+          "document_name": "保誠香港 PRUHealth 危疾加護保 III 小冊子",
+          "page": 5,
+          "quote": "3 or more consecutive days, we will pay up to 20% of the current sum assured of your  PRU Health Critical Illness Extended Care Insurance Plan III as an   Intensive Care Benefit"
         },
         {
           "item": "危疾保障加強 III（首10年內嚴重疾病或身故索償額外保障）",
@@ -20959,7 +21367,7 @@
       ],
       "exclusions": [
         "保單生效日或復效日前已存在之疾病狀況或導致合資格ICU入住的傷患",
-        "生效日或復效日起90日內確診或出現病徵的疾病（意外引致除外）",
+        "按保誠小冊子，保單生效或復效（以較遲者為準）起90日內出現相關病徵或合資格入住深切治療部，受所列不保事項限制及條款例外。",
         "企圖自殺或自殘（無論精神是否健全）",
         "愛滋病、愛滋病相關綜合症或HIV感染（因輸血感染愛滋病或職業感染HIV除外）",
         "未經註冊醫生處方之麻醉藥物、濫用藥物及/或酒精",
@@ -21083,6 +21491,22 @@
           "page": 6,
           "quote": "After the Major Disease Benefit claim, you do not need to pay any more premiums for your plan",
           "url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruhealth-critical-illness-extended-care-iii-product-brochure.pdf"
+        },
+        {
+          "claim_summary": "按保誠小冊子，保單生效或復效（以較遲者為準）起90日內出現相關病徵或合資格入住深切治療部，受所列不保事項限制及條款例外。",
+          "claim_field": "exclusions[1]",
+          "document": "保誠香港 PRUHealth 危疾加護保 III 小冊子",
+          "url": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=17",
+          "page": 17,
+          "quote": "Qualified ICU Stay within 90 days from the effective date of this plan or from the effective date of reinstatement, whichever is later."
+        },
+        {
+          "claim_summary": "企圖自殺或自殘（無論精神是否健全）",
+          "claim_field": "exclusions[2]",
+          "document": "保誠香港 PRUHealth 危疾加護保 III 小冊子",
+          "url": "/docs/brochures/prudential-hk-pruhealth-critical-illness-extended-care-iii-brochure.pdf#page=17",
+          "page": 17,
+          "quote": "the life assured’s attempted suicide or self-inflicted injuries while sane or insane"
         }
       ],
       "official_buy_url": "https://www.prudential.com.hk/tc/products/health/critical-illness/pruhealth-critical-illness-extended-care-iii/",
@@ -21595,27 +22019,27 @@
       "coverage": [
         {
           "item": "意外身故及傷殘（個人意外）",
-          "limit": "最高 HK$600,000（共享保障含 HK$100,000 昏迷保障）",
-          "source_url": "https://www.axa.com.hk/en/smart-protect-plus",
-          "document_name": "AXA 官網產品頁：SmartProtect Plus（axa.com.hk/en/smart-protect-plus）",
-          "page": null,
-          "quote": "Annual Premium (for a family of 2 adults and 2 kids) ... HKD1,460 Most economical As low as HKD1 per person per day ... HKD4,006.80 ... HKD2,730 Save over 30% on premiums compared to Individual Coverage of the same plan"
+          "limit": "基本計劃每段受保期意外死亡及永久傷殘最高 HK$600,000、昏迷最高 HK$100,000。個人保障按每名受保人，按共享保障則每份保單計。",
+          "source_url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "document_name": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "page": 29,
+          "quote": "基本計劃  承保範圍  「個人保障」 的每名受保人或  「共享保障」 的每份保單的  最高賠償額 （分項賠償額）  （港元）  第   1   節   —   人身意外  1.1   意外死亡及永久傷殘  每段受保期  600,000  昏迷   100,000"
         },
         {
           "item": "意外醫療費用（只限 Basic Plan）",
           "limit": "每宗意外最高 HK$10,000",
-          "source_url": "https://www.axa.com.hk/en/smart-protect-plus",
-          "document_name": "AXA 官網產品頁：SmartProtect Plus（axa.com.hk/en/smart-protect-plus）",
-          "page": null,
-          "quote": "Generous Coverage of Medical Expenses (Basic Plan only) You’ll be able to claim medical expenses up to HKD10,000 per accident should one knock on your door."
+          "source_url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "document_name": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "page": 29,
+          "quote": "第   2   節   －   意外醫療費用  意外醫療費用   每宗意外  10,000  （中醫、跌打醫師或針灸醫師：每日   200 ；  食物中毒：每日   500 ）"
         },
         {
           "item": "個人責任（只限 Basic Plan）",
           "limit": "最高 HK$600,000",
-          "source_url": "https://www.axa.com.hk/en/smart-protect-plus",
-          "document_name": "AXA 官網產品頁：SmartProtect Plus（axa.com.hk/en/smart-protect-plus）",
-          "page": null,
-          "quote": "Personal Liability ... N/A ... Max. HKD600,000"
+          "source_url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "document_name": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "page": 29,
+          "quote": "第   4   節－   個人責任  賠償受保人對第三者意外受傷或財物損毀所負的法律責任，以及任何相關法律費用及  開支   每段受保期   600,000"
         },
         {
           "item": "自選：收入或付款保障",
@@ -21667,11 +22091,11 @@
         },
         {
           "item": "雙倍 / 三倍賠償",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "基本計劃只有因保單列明情況引致嘅意外死亡或永久傷殘先可獲額外最多100%賠償，額外上限 HK$600,000。",
+          "source_url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "document_name": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "page": 29,
+          "quote": "1.2   意外死亡及永久傷殘雙倍賠償  若意外死亡及永久傷殘是由下列任何一個或多個情況所引致，我們將根據第   1.1   節的  最高賠償額作出額外最多   100%   的賠償。  –   以乘客身份乘坐公共交通工具  –   山泥傾瀉、水災、爆炸或火災  –   爆竊或搶劫  –   在大灣區 （香港除外） 內發生  600,000"
         },
         {
           "item": "跌打 / 中醫治療",
@@ -21683,11 +22107,11 @@
         },
         {
           "item": "物理治療及脊醫治療",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "基本計劃脊醫或物理治療每段受保期 HK$2,000、每日 HK$400，受意外醫療條款約束。",
+          "source_url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "document_name": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "page": 29,
+          "quote": "脊醫或物理治療師   每段受保期   2,000  （每日   400 ）"
         },
         {
           "item": "住院現金 / 入息保障",
@@ -21707,11 +22131,11 @@
         },
         {
           "item": "骨折保障",
-          "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
-          "source_url": "",
-          "document_name": "",
-          "page": null,
-          "quote": ""
+          "limit": "基本計劃長者骨折每段受保期最高 HK$40,000；80歲以上受保人最高 HK$20,000。",
+          "source_url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=29",
+          "document_name": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "page": 29,
+          "quote": "3.1   骨折 （僅適用於長者）  每段受保期  40,000  （ 80   歲以上的受保人： 20,000 ）"
         },
         {
           "item": "業餘及消閒運動受保",
@@ -21732,7 +22156,7 @@
         "個案示例：Basic 個人保障加兩項自選，4人家庭年繳 HK$8,407.80（含推廣折扣）"
       ],
       "exclusions": [
-        "自殺或蓄意自傷",
+        "直銷保單不保故意自殘、自殺或企圖自殺，不論神志是否正常。",
         "疾病、投保前已存在的身心缺陷",
         "非必要醫療或手術、以美容為目的的整容手術",
         "性病、精神錯亂、愛滋病、懷孕或分娩",
@@ -21817,6 +22241,22 @@
           "page": null,
           "quote": "duties as part of police, fire services or military; strike, riot, civil commotion (except passive risks), war, nuclear weapons or radioactivity; any unlawful acts; flying other than as a fare-paying passenger; participating in sports in a professional capacity or would earn remuneration from such sports; participating in any kind of speed contest or racing (other than on foot). (Please refer to Policy Wording for full details of all exclusions)",
           "url": "https://www.axa.com.hk/zh/smartprotect-plus"
+        },
+        {
+          "claim_summary": "直銷保單不保故意自殘、自殺或企圖自殺，不論神志是否正常。",
+          "claim_field": "exclusions[0]",
+          "document": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=25",
+          "page": 25,
+          "quote": "故意自殘、自殺或企圖自殺（無論是在神智正常或精神錯亂下）"
+        },
+        {
+          "claim_summary": "非必要醫療或手術、以美容為目的的整容手術",
+          "claim_field": "exclusions[2]",
+          "document": "安盛香港「卓越」智優樂人身意外保障（直銷 N-H797b）",
+          "url": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=25",
+          "page": 25,
+          "quote": "醫療或手術治療，除非是因本保單範圍內的受傷而必需進行此類治療；  (e)   與為美容目的而進行的整容手術相關的治療，即使是因燒傷而進行治療"
         }
       ],
       "official_buy_url": "https://www.axa.com.hk/zh/smartprotect-plus",
@@ -21856,26 +22296,26 @@
         {
           "item": "意外身亡或永久完全傷殘雙倍賠償（乘搭公共交通工具、私家車意外或山泥傾瀉；不適用於70歲以上及子女）",
           "limit": "HK$1,000,000 / 2,000,000 / 4,000,000（類別2：500,000 / 1,000,000）",
-          "source_url": "/docs/brochures/bocgins-pacompchi.pdf#page=4",
-          "document_name": "中銀集團保險「人身意外綜合保障計劃」官方單張（PACompChi.pdf）",
-          "page": 4,
-          "quote": "保費（港幣） 年繳 月繳 ... 計劃1 計劃2 計劃3 計劃1 計劃2 計劃3 ... 投保人 750 1,500 2,700 65 130 235 ... 家庭 1,670 3,280 5,800 145 285 510"
+          "source_url": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=38",
+          "document_name": "中銀集團保險香港人身意外綜合保障保單（PAA-P-2025-V06）",
+          "page": 38,
+          "quote": "B.   意外身亡或永久完全傷殘雙倍賠償  (此保障不適用於 70 歲以上的受保人及任何受保子女)  1,000,000   2,000,000   4,000,000   500,000   1,000,000"
         },
         {
           "item": "身亡撫恤金（不適用於子女）",
           "limit": "HK$20,000 / 40,000 / 80,000（類別2：10,000 / 20,000）",
-          "source_url": "/docs/brochures/bocgins-pacompchi.pdf#page=4",
-          "document_name": "中銀集團保險「人身意外綜合保障計劃」官方單張（PACompChi.pdf）",
-          "page": 4,
-          "quote": "保費（港幣） 年繳 月繳 ... 計劃1 計劃2 計劃3 計劃1 計劃2 計劃3 ... 投保人 750 1,500 2,700 65 130 235 ... 家庭 1,670 3,280 5,800 145 285 510"
+          "source_url": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=38",
+          "document_name": "中銀集團保險香港人身意外綜合保障保單（PAA-P-2025-V06）",
+          "page": 38,
+          "quote": "C.   身亡撫恤金  (此保障不適用於子女)  20,000   40,000   80,000   10,000   20,000"
         },
         {
           "item": "信用卡欠款結餘保障（不適用於子女）",
           "limit": "HK$10,000 / 20,000 / 40,000（類別2：5,000 / 10,000）",
-          "source_url": "/docs/brochures/bocgins-pacompchi.pdf#page=4",
-          "document_name": "中銀集團保險「人身意外綜合保障計劃」官方單張（PACompChi.pdf）",
-          "page": 4,
-          "quote": "保費（港幣） 年繳 月繳 ... 計劃1 計劃2 計劃3 計劃1 計劃2 計劃3 ... 投保人 750 1,500 2,700 65 130 235 ... 家庭 1,670 3,280 5,800 145 285 510"
+          "source_url": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=38",
+          "document_name": "中銀集團保險香港人身意外綜合保障保單（PAA-P-2025-V06）",
+          "page": 38,
+          "quote": "D.   信用卡欠款結餘保障  (此保障不適用於子女)  10,000   20,000   40,000   5,000   10,000"
         },
         {
           "item": "醫療費用（每宗事故；含專科、脊醫、物理治療，須註冊醫生轉介）",
@@ -21999,7 +22439,8 @@
         "從事警務、消防或軍事工作",
         "參與非法活動",
         "飛行活動（作為旅客乘搭持牌客運飛機除外）",
-        "各項危險活動或運動項目、職業運動"
+        "各項危險活動或運動項目、職業運動",
+        "按保單指定不保事項，自我傷害或自殺等引致嘅損傷或身亡一般不保。"
       ],
       "source_urls": [
         "https://www.bochk.com/tc/insurance/medical/accident.html",
@@ -22106,6 +22547,22 @@
           "page": 4,
           "quote": "戰爭、暴亂、恐怖主義活動；職業性競技；酗酒、濫用藥物；從事警務、消防或軍事工作、參與非法活動、飛行活動(但作為旅客乘搭持牌的客運飛機不在此限)、各項危險活動或運動項目或職業運動亦不在本計劃的承保範圍之內。",
           "url": "https://www.bochk.com/tc/insurance/medical/accident.html"
+        },
+        {
+          "claim_summary": "受保前已存在的疾病、身體殘缺",
+          "claim_field": "exclusions[1]",
+          "document": "中銀集團保險香港人身意外綜合保障保單（PAA-P-2025-V06）",
+          "url": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=30",
+          "page": 30,
+          "quote": "(8)   已存在的病狀； (9)   先天性畸形或殘疾如唇裂、畸形足、胎印、畸形骨或大腦麻痺等;"
+        },
+        {
+          "claim_summary": "按保單指定不保事項，自我傷害或自殺等引致嘅損傷或身亡一般不保。",
+          "claim_field": "exclusions[10]",
+          "document": "中銀集團保險香港人身意外綜合保障保單（PAA-P-2025-V06）",
+          "url": "/docs/brochures/bochk-hk-personal-accident-policy-paa-p-2025-v06.pdf#page=30",
+          "page": 30,
+          "quote": "任何理智或不理智嘗試自我傷害或自殺 (不論是否屬重罪)或任何腦部功能失 常；"
         }
       ],
       "official_buy_url": "https://www.bocgins.com/index.html?target=accident",
@@ -22409,11 +22866,11 @@
       "coverage": [
         {
           "item": "意外身故及斷肢（按保障表百分比，65歲前額外賠償）",
-          "limit": "投保額最低 HK$195,000 / US$25,000（上限按所附基本計劃投保額比例釐定）；單次意外合計上限100%投保額",
-          "source_url": "/docs/brochures/chubb-p22_paadd_personal_accident_tc_0723.pdf#page=7",
-          "document_name": "安達人壽「個人意外保障」產品介紹冊（P22/TC/0723/HD/LU）",
-          "page": 5,
-          "quote": "個人意外保障 - 意外死亡及傷殘保障賠償表"
+          "limit": "安達人壽此附加保障最低投保金額為 HK$195,000／US$25,000 或所附基本計劃投保額，以較低者為準；傷殘賠償按表列比例。",
+          "source_url": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf#page=7",
+          "document_name": "安達人壽香港 Personal Accident Benefit 小冊子",
+          "page": 7,
+          "quote": "Minimum amount: The lower of HK$195,000 / US$25,000 and the sum assured of the basic plan to which Personal Accident Benefit is attached."
         },
         {
           "item": "雙倍賠償（付費乘客乘公共交通/定期航班、升降機內、公眾建築物火警）",
@@ -22434,10 +22891,10 @@
         {
           "item": "每週意外入息（自選）：完全暫時傷殘每週賠償、局部暫時傷殘50%",
           "limit": "每週最低 HK$390 / US$50，最長104週",
-          "source_url": "/docs/brochures/chubb-p22_paadd_personal_accident_tc_0723.pdf#page=7",
-          "document_name": "安達人壽「個人意外保障」產品介紹冊（P22/TC/0723/HD/LU）",
+          "source_url": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf#page=3",
+          "document_name": "安達人壽香港 Personal Accident Benefit 小冊子",
           "page": 3,
-          "quote": "每週意外定額賠償（自選保障）"
+          "quote": "Benefit payable under Temporary Total Disablement and Temporary Partial Disablement will be up to a maximum of 104 weeks"
         },
         {
           "item": "醫療保障（自選）：意外後12個月內實際醫療費用",
@@ -22668,6 +23125,14 @@
           "page": 10,
           "quote": "• Flying or attempting to fly in, or using or attempting to use, an aerial device of any description, other than being a fare-paying passenger (not as an operator or crew member) in or on, boarding or alighting from a certified passenger aircraft operated by a regularly scheduled commercial airline; • Engaging in or taking part in professional sports or any hazardous pursuits such as diving or riding in any kind of race; underwater activities involving the use of breathing apparatus",
           "url": "https://www.chubb.com/hk-zh/personal/accident-insurance.html"
+        },
+        {
+          "claim_summary": "自殺或蓄意自傷（無論神志是否正常）",
+          "claim_field": "exclusions[0]",
+          "document": "安達人壽香港 Personal Accident Benefit 小冊子",
+          "url": "/docs/brochures/chubb-hk-personal-accident-life-benefit-p22-brochure.pdf#page=10",
+          "page": 10,
+          "quote": "Suicide or intentionally self-inflicted injury whether sane or insane"
         }
       ],
       "promo": {
@@ -23300,18 +23765,18 @@
         {
           "item": "永久傷殘",
           "limit": "計劃A HK$500,000 / 計劃B HK$1,000,000 / 家庭父母 HK$500,000、子女 HK$100,000",
-          "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "document_name": "MSIG 官網產品頁：iSafe Accident Insurance（msig.com.hk/en/personal-insurance/isafe-accident-insurance）",
-          "page": null,
-          "quote": "Accidental death 500,000 1,000,000 500,000 100,000 Permanent disablement 500,000 1,000,000 500,000 100,000"
+          "source_url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "document_name": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "page": 4,
+          "quote": "永久傷殘500,0001,000,000500,000100,000"
         },
         {
           "item": "意外醫療費用（每宗意外）",
           "limit": "HK$10,000 / 20,000 / 父母10,000、子女2,500",
-          "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "document_name": "MSIG 官網產品頁：iSafe Accident Insurance（msig.com.hk/en/personal-insurance/isafe-accident-insurance）",
-          "page": null,
-          "quote": "Medical expenses Limit per accident 10,000 20,000 10,000 2,500"
+          "source_url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "document_name": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "page": 4,
+          "quote": "醫療費用•每次意外最高限額10,00020,00010,0002,500"
         },
         {
           "item": "雙倍賠償（大灣區以外付費乘客乘公共交通意外身故）",
@@ -23324,34 +23789,34 @@
         {
           "item": "三倍賠償（大灣區內付費乘客乘公共交通意外身故）",
           "limit": "HK$1,000,000 / 2,000,000 / 1,000,000（子女200,000）",
-          "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "document_name": "MSIG 官網產品頁：iSafe Accident Insurance（msig.com.hk/en/personal-insurance/isafe-accident-insurance）",
-          "page": null,
-          "quote": "Premium Table Plans Adult Plan A Adult Plan B Family Plan A Annual Premium (HK$) 1,185 2,310 3,440"
+          "source_url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "document_name": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "page": 4,
+          "quote": "三倍賠償31,000,0002,000,0001,000,000200,000"
         },
         {
           "item": "嚴重燒傷",
           "limit": "HK$250,000 / 500,000 / 250,000（子女50,000）",
-          "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "document_name": "MSIG 官網產品頁：iSafe Accident Insurance（msig.com.hk/en/personal-insurance/isafe-accident-insurance）",
-          "page": null,
-          "quote": "Premium Table Plans Adult Plan A Adult Plan B Family Plan A Annual Premium (HK$) 1,185 2,310 3,440"
+          "source_url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "document_name": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "page": 4,
+          "quote": "嚴重燒傷250,000500,000250,00050,000"
         },
         {
           "item": "公眾假期額外賠償",
           "limit": "HK$25,000 / 50,000 / 25,000（子女25,000）",
-          "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "document_name": "MSIG 官網產品頁：iSafe Accident Insurance（msig.com.hk/en/personal-insurance/isafe-accident-insurance）",
-          "page": null,
-          "quote": "Premium Table Plans Adult Plan A Adult Plan B Family Plan A Annual Premium (HK$) 1,185 2,310 3,440"
+          "source_url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "document_name": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "page": 4,
+          "quote": "公眾假期額外保障25,00050,00025,00025,000"
         },
         {
           "item": "殯葬及火化費用",
           "limit": "各 HK$25,000",
-          "source_url": "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
-          "document_name": "MSIG 官網產品頁：iSafe Accident Insurance（msig.com.hk/en/personal-insurance/isafe-accident-insurance）",
-          "page": null,
-          "quote": "Premium Table Plans Adult Plan A Adult Plan B Family Plan A Annual Premium (HK$) 1,185 2,310 3,440"
+          "source_url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=4",
+          "document_name": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "page": 4,
+          "quote": "舉殯及遺體火化費用25,00025,00025,00025,000"
         },
         {
           "item": "創傷輔導 / 喪親輔導費用",
@@ -23438,7 +23903,8 @@
       ],
       "exclusions": [
         "主要不保事項包括戰爭及恐怖主義、自殺、蓄意自傷、職業運動、警隊／軍隊／消防／保安護衛工作、非定期航班、疾病、分娩或懷孕、核武器、放射性污染及保單列明的不受保職業。完整條款以保單為準。",
-        "冬季運動及潛水等個別活動是否受保，須按此計劃的正式保單條款核實；不可因主要不保事項摘要未列出而推斷受保。"
+        "冬季運動及潛水等個別活動是否受保，須按此計劃的正式保單條款核實；不可因主要不保事項摘要未列出而推斷受保。",
+        "MSIG 小冊子列明一般不保戰爭及恐怖主義、自殺、蓄意自傷與職業運動；完整清單及定義見正式保單。"
       ],
       "source_urls": [
         "https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance",
@@ -23538,6 +24004,14 @@
           "page": 6,
           "quote": "War and terrorism; suicide; intentional self-inflicted injury; professional sports",
           "url": "https://www.msig.com.hk/sites/msig_hk/files/iSafe%20Accident%20Brochure_Jun%202026.pdf"
+        },
+        {
+          "claim_summary": "MSIG 小冊子列明一般不保戰爭及恐怖主義、自殺、蓄意自傷與職業運動；完整清單及定義見正式保單。",
+          "claim_field": "exclusions[2]",
+          "document": "MSIG 香港 iSafe 意外保險小冊子（2026-06）",
+          "url": "/docs/brochures/msig-hk-isafe-accident-brochure-202606.pdf#page=11",
+          "page": 11,
+          "quote": "War and terrorism; suicide; intentional self-inflicted injury; professional sports"
         }
       ],
       "promo": {
@@ -27741,18 +28215,18 @@
         {
           "item": "外科手術及住院費用",
           "limit": "住院每日 HK$300；每病症手術費 HK$10,000（麻醉25%、手術室12.5%）；每病症及每年上限 HK$30,000",
-          "source_url": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=3",
-          "document_name": "昆士蘭聯保「家傭全險」產品小冊子（UWD.BDMH.V5.2502）",
-          "page": 3,
-          "quote": "Premium Table (HK$) 保費表（港元） PLAN 1 YEAR 2 YEARS 保障計劃 一年 兩年 All Sections 所有保障項目 750 1,350 Optional Cover — Cancer and Heart Disease Extension 自選保障項目 — 癌症及心臟病附加保障 250 450 Section 1 & 5 only 第一及第五項保障 450 810 Minimum premium per policy: HK$450 每份保單最低保費：450港元"
+          "source_url": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf#page=2",
+          "document_name": "QBE 香港 Domestic Helper Protector Plan 產品摘要",
+          "page": 2,
+          "quote": "per disability shall not exceed HK$30,000. The maximum payable for each 12-month period is HK$30,000."
         },
         {
           "item": "牙科費用",
           "limit": "實際費用三分之二，每年上限 HK$1,500",
-          "source_url": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=2",
-          "document_name": "昆士蘭聯保「家傭全險」產品小冊子（UWD.BDMH.V5.2502）",
+          "source_url": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf#page=2",
+          "document_name": "QBE 香港 Domestic Helper Protector Plan 產品摘要",
           "page": 2,
-          "quote": "• Accidental death HK$200,000 • Permanent total disablement HK$200,000 ... the policy pays two-thirds of the actual necessary and reasonable expenses incurred up to a maximum of HK$1,500 for each 12-month period"
+          "quote": "the policy pays two-thirds of the actual necessary and reasonable expenses incurred up to a maximum of HK$1,500 for each 12-month period"
         },
         {
           "item": "個人意外賠償（休息日非因工意外）",
@@ -27855,7 +28329,7 @@
         "戰爭、恐怖主義（僱主責任除外）、石棉、核輻射",
         "自殺、懷孕或分娩",
         "酒精、未經處方麻醉品或藥物",
-        "投保前已存在之狀況",
+        "QBE 香港產品摘要列明不保已有病況及所列愛滋病相關情況；詳情以正式保單定義為準。",
         "愛滋病及相關綜合症",
         "違法或拒捕",
         "僱主責任：肺塵病、間皮瘤",
@@ -27941,6 +28415,14 @@
           "page": 3,
           "quote": "2. Clinical Expenses, Surgical and Hospitalisation Expenses, and Loss of Services Cash Allowances: Nervous or mental disease, venereal disease, congenital anomalies or deformities, infertility, sterilisation, contraception, heart disease and cancer (unless optional cover Cancer and Heart Disease Extension is insured), rest cure, physical check-ups and cosmetic or plastic surgery unless to correct an injury covered under the policy. 3. Dental Expenses: Routine examination, scaling polishing or cleaning, crowning, bridges, braces and dentures.",
           "url": "https://www.qbe.com/media/qbe/asia/hongkong/files/domestic-helper-protector-plan.pdf"
+        },
+        {
+          "claim_summary": "QBE 香港產品摘要列明不保已有病況及所列愛滋病相關情況；詳情以正式保單定義為準。",
+          "claim_field": "exclusions[3]",
+          "document": "QBE 香港 Domestic Helper Protector Plan 產品摘要",
+          "url": "/docs/brochures/qbe-hk-domestic-helper-protector-uwdbdmhv41705.pdf#page=3",
+          "page": 3,
+          "quote": "pre-existing conditions, acquired immune deficiency syndrome (AIDS) or AIDS related complex (ARC)"
         }
       ],
       "official_buy_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper",
@@ -27972,10 +28454,10 @@
         {
           "item": "僱主責任",
           "limit": "每宗事故 HK$100,000,000",
-          "source_url": "/docs/brochures/assets-global-65ae2d5da5418c07ad1ed950_p3_zu.pdf#page=3",
-          "document_name": "「傭易保」家傭保障計劃產品單張（蘇黎世保險，C2202-50-300-HDZ）",
-          "page": 3,
-          "quote": "保障表 節數 保障範圍 最高保障額 1 僱主責任 每宗事故100,000,000港元"
+          "source_url": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf#page=11",
+          "document_name": "蘇黎世「傭易保」香港家傭保險保單（ZDH-002-06-2021）",
+          "page": 11,
+          "quote": "僱主責任每宗事故100,000,000港元每宗事故100,000,000港元"
         },
         {
           "item": "補聘費用（家傭3個月內辭職、不誠實、失蹤、蓄意傷害家中老幼、健康不適合被遣返）",
@@ -27995,11 +28477,11 @@
         },
         {
           "item": "忠誠保障",
-          "limit": "每保單年度 HK$10,000",
-          "source_url": "/docs/brochures/assets-global-65ae2d5da5418c07ad1ed950_p3_zu.pdf#page=3",
-          "document_name": "「傭易保」家傭保障計劃產品單張（蘇黎世保險，C2202-50-300-HDZ）",
-          "page": 3,
-          "quote": "3 服務中斷保障 每日200港元（每保單年度最多30日） 4 忠誠保障 每保單年度10,000港元"
+          "limit": "傭易保家傭保障計劃每保單年度 HK$10,000；只投保僱員補償則不適用。",
+          "source_url": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf#page=11",
+          "document_name": "蘇黎世「傭易保」香港家傭保險保單（ZDH-002-06-2021）",
+          "page": 11,
+          "quote": "忠誠保障不適用每保單年度10,000港元"
         },
         {
           "item": "家庭成員醫療費用（家傭蓄意行為致家人受傷）",
@@ -28110,7 +28592,8 @@
         "高危活動（賽車、職業體育、5,000米以上遠足、40米以下潛水）",
         "核輻射污染",
         "網絡行為引致的意外傷病",
-        "癌症或心臟病治療（附加保障除外）"
+        "癌症或心臟病治療（附加保障除外）",
+        "牙齒護理不保口腔檢查、洗牙、磨光或清潔牙齒、鑲牙、牙根治療、齒橋及矯齒鋼絲等；詳見第七節。"
       ],
       "source_urls": [
         "https://www.zurich.com.hk/en/products/home/helpersafe-insurance-plan",
@@ -28193,6 +28676,14 @@
           "page": 4,
           "quote": "4. 受酒精或非由醫生處方之藥物之影響；酗酒、沈迷或濫用毒品； 5. 任何因分娩、流產、墮胎、妊娠引致的狀況，包括但不限於妊娠測試，產前、產後護理及其他與妊娠、避孕、避孕儀器、不育或其他引致懷孕或絕育手術的方法有關之併發症；性病； ... 7. 人類免疫力缺乏病毒及／或人類免疫力缺乏病毒有關，包括愛滋病及／或其任何突變、衍生或變異所引致或因此而命名； 8. 參與任何違法行為，包括但不限於搶劫、濫用藥物或傷人",
           "url": "https://assets-global.website-files.com/65ae2d5da5418c07ad1ed6fe/65ae2d5da5418c07ad1ed950_P3_zu.pdf"
+        },
+        {
+          "claim_summary": "牙齒護理不保口腔檢查、洗牙、磨光或清潔牙齒、鑲牙、牙根治療、齒橋及矯齒鋼絲等；詳見第七節。",
+          "claim_field": "exclusions[11]",
+          "document": "蘇黎世「傭易保」香港家傭保險保單（ZDH-002-06-2021）",
+          "url": "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf#page=13",
+          "page": 13,
+          "quote": "惟本節並不包括以下治療   :  1.   口腔檢查  2.   洗牙、磨光或清潔牙齒  3.   鑲牙及牙根治療  4.   任何齒橋  5.   矯正鋼絲"
         }
       ],
       "original_price": 946,
@@ -28244,11 +28735,11 @@
         },
         {
           "item": "住房費用（連續12小時以上，不設每日上限）",
-          "limit": "A HK$6,000 / B HK$4,000 / C HK$2,000",
-          "source_url": "/docs/brochures/ap-lovepet_leaflet.pdf#page=3",
-          "document_name": "「愛．寵物」保險計劃產品小冊子（藍十字 LovePet Leaflet）",
-          "page": 3,
-          "quote": "保費繳付方法 年繳 ... 藍十字保留隨時調整保費表的權利。"
+          "limit": "住房必須因受保期內疾病或受傷，且於獸醫診所住院不少於連續12小時。各計劃費用上限以指定保單資料頁為準。",
+          "source_url": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=11",
+          "document_name": "藍十字香港「愛・寵物」保險保單（PCP/05/2024）",
+          "page": 11,
+          "quote": "本公司將支付受保寵物於受保期內因疾病或受傷而需於獸 醫診所住院不少於連續 12 小時之費用。"
         },
         {
           "item": "獸醫診症（不限次數，含處方藥物、包紮及注射）",
@@ -28301,10 +28792,10 @@
         {
           "item": "海外保障（醫療、第三者責任及殮葬）",
           "limit": "每個旅程最多90日（含檢疫隔離）",
-          "source_url": "/docs/brochures/ap-lovepet_leaflet.pdf#page=3",
-          "document_name": "「愛．寵物」保險計劃產品小冊子（藍十字 LovePet Leaflet）",
-          "page": 3,
-          "quote": "保費繳付方法 年繳 ... 藍十字保留隨時調整保費表的權利。"
+          "source_url": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=12",
+          "document_name": "藍十字香港「愛・寵物」保險保單（PCP/05/2024）",
+          "page": 12,
+          "quote": "暫時身處香港以外的地方，  而該逗留不超過   90   天（以每個旅程計並由出發日起計算，並包 括檢疫隔離時間在內） 。"
         },
         {
           "item": "醫療保障（診症及住院）",
@@ -28354,10 +28845,11 @@
         "投保年齡6個月至8歲；保證續保至13歲（13歲以上續保須核保）",
         "貓隻投保毋須晶片（可以疫苗注射紀錄卡辨識）",
         "等候期：癌症及慢性腎病90天、身體受傷7天、其他狀況30天",
-        "索償須於事故發生後30天內提交"
+        "索償須於事故發生後30天內提交",
+        "「已存在之狀況」按保單或替代寵物生效日期較遲者判斷，並涉及保單持有人已知或應合理知悉嘅徵狀。"
       ],
       "exclusions": [
-        "已存在之狀況",
+        "醫療部分不保已存在之狀況及等候期內就受保寵物所招致費用提出嘅索償。",
         "商業守衛、競賽、搜救、檢疫、實驗或商業繁殖用途寵物",
         "未能以晶片或疫苗紀錄明確辨認身份的寵物",
         "《危險狗隻規例》定義的危險/格鬥/大型狗隻",
@@ -28463,6 +28955,22 @@
           "page": 3,
           "quote": "* 以下狗隻品種除外：南極雪橇犬、布爹利犬、阿根廷杜告犬、巴西非拉犬、日本佐太犬、比特鬥牛犬、以及藏獒。",
           "url": "https://ap.bluecross.com.hk/shared/leaflets/LovePet_Leaflet.pdf"
+        },
+        {
+          "claim_summary": "醫療部分不保已存在之狀況及等候期內就受保寵物所招致費用提出嘅索償。",
+          "claim_field": "exclusions[0]",
+          "document": "藍十字香港「愛・寵物」保險保單（PCP/05/2024）",
+          "url": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=11",
+          "page": 11,
+          "quote": "本公司將不會負責任何：(a)已存在之狀況；(b)在等候期內就受保寵物所招致的費用作出的索償"
+        },
+        {
+          "claim_summary": "「已存在之狀況」按保單或替代寵物生效日期較遲者判斷，並涉及保單持有人已知或應合理知悉嘅徵狀。",
+          "claim_field": "key_terms[4]",
+          "document": "藍十字香港「愛・寵物」保險保單（PCP/05/2024）",
+          "url": "/docs/brochures/blue-cross-hk-lovepet-policy-pcp-052024.pdf#page=10",
+          "page": 10,
+          "quote": "20.   「已存在之狀況」 指受保寵物在保單生效日期或替代寵物生 效日期（以較遲者為準）前已存在或出現徵狀的疾病、傷患 或身體狀況，而該等徵狀屬保單持有人已知悉或應合理地已 知悉。"
         }
       ],
       "original_price": 1500,
@@ -28554,10 +29062,10 @@
         {
           "item": "指定遺傳及先天性疾病保障（髖關節發育不良、髕骨脫臼、青光眼、櫻桃眼、IVDD等）",
           "limit": "涵蓋（投保時寵物須6歲以下且無已存在狀況；12個月等候期）",
-          "source_url": "/docs/brochures/msig-happytails-brochure-eng.pdf#page=1",
-          "document_name": "Happy Tails® Pet Insurance 產品單張（MSIG）",
-          "page": 1,
-          "quote": "Any dog or cat aged between 16 weeks and 9 years old, holding a valid vaccination record, licensed where applicable and implanted with a microchip is eligible to apply for Happy Tails® Pet Insurance."
+          "source_url": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf#page=5",
+          "document_name": "三井住友海上香港 Happy Tails 保單（PETBR0A）",
+          "page": 5,
+          "quote": "after   a   twelve   (12)   month   waiting   period   from   the Commencement Date of the Policy, provided they are not Pre-Existing Conditions"
         },
         {
           "item": "醫療保障（診症及住院）",
@@ -28733,6 +29241,22 @@
           "page": null,
           "quote": "Dental health care (unless due to accidental injuries); Anal gland expression; Special diets, pet foods, vitamins, supplements, grooming, nail trims, shampoo and bathing (including medicated baths); Purchase and rental of prosthesis, corrective devices and medical appliances; Injury or illness due to any intentional, neglectful or preventable act, by you or a member of your household; Any loss and/or damage arising from war and terrorism; The following dog breeds are not covered in the policy: Tibetan Mastiff, Bull Terrier, Pit Bull Terrier, Japanese Tosa, Dogo Argentino, Fila Braziliero or their cross breed.",
           "url": "https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance"
+        },
+        {
+          "claim_summary": "起保前已發生的傷病",
+          "claim_field": "exclusions[1]",
+          "document": "三井住友海上香港 Happy Tails 保單（PETBR0A）",
+          "url": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf#page=4",
+          "page": 4,
+          "quote": "We do not cover Pre-Existing Conditions."
+        },
+        {
+          "claim_summary": "絕育",
+          "claim_field": "exclusions[2]",
+          "document": "三井住友海上香港 Happy Tails 保單（PETBR0A）",
+          "url": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf#page=4",
+          "page": 4,
+          "quote": "Spaying and neutering."
         }
       ],
       "official_buy_url": "https://hk.aonhappytails.com/",
@@ -29038,26 +29562,26 @@
         {
           "item": "獸醫診金及處方藥",
           "limit": "計劃1及2每項每次HK$250、各每年20次；計劃3屬每年HK$60,000醫療保障限額內，醫療索償共同保險20%。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "A. 獸醫診金 $250每次限額 $250每次限額 $60,000 每年限額"
+          "quote": "A.   獸醫診金   $250 每次限額   $250 每次限額  $60,000   每年 限額  B.   處方藥物  處方藥物、 敷料及注射費用   $250 每次限額   $250 每次限額 每年次數上限   ( 項目 1A 及 1B)   各 20 次   各 20 次"
         },
         {
           "item": "住房費用",
           "limit": "計劃1不適用；計劃2每日HK$250、每年12日；計劃3屬每年HK$60,000醫療保障限額內；須連續住院不少於12小時。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "於獸醫診所內接受治療，不少於連續 12小時"
+          "quote": "C.   住房費用  於獸醫診所內接受治療 ， 不少於連續   12 小時的住 房費用   不適用  $250   每日限額 每年日數上限   12   日"
         },
         {
           "item": "門診及手術費用",
           "limit": "計劃1不適用；計劃2每年HK$30,000；計劃3屬每年HK$60,000醫療保障限額內；手術後治療最長90日。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "不適用 $30,000 每年限額"
+          "quote": "D.   門診及手術費用     手術費用     手術室費用     麻醉師費用     人道毀滅費用     雜項費用     X 光檢查及化驗費用     化學治療費用     手術後治療費用 ( 最長為手術後 90 日 )  不適用   $30,000   每年 限額"
         },
         {
           "item": "自選額外醫療費用",
@@ -29070,10 +29594,10 @@
         {
           "item": "第三者責任",
           "limit": "計劃1及2最高HK$600,000；計劃3最高HK$1,000,000；每宗索償首HK$3,000自付。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "因寵物引致的第三者法律責任索償 $600,000 $600,000 $1,000,000"
+          "quote": "因寵物引致的第三者法律責任索償   $600,000   $600,000   $1,000,000"
         },
         {
           "item": "身故服務",
@@ -29127,7 +29651,8 @@
       "exclusions": [
         "醫療保障不保投保前已存在狀況、等候期內費用、獸醫認定的遺傳或先天疾病及畸形。",
         "醫療保障不保例行檢查、預防性疫苗、絕育與美容；牙科一般不保，但意外引致的牙科治療除外。",
-        "第三者責任不保保單持有人、家人及同住或受僱人士的人身傷害及財物損失；其他不保事項以保單為準。"
+        "第三者責任不保保單持有人、家人及同住或受僱人士的人身傷害及財物損失；其他不保事項以保單為準。",
+        "香港富衛分銷冊子列明，醫療保障一般不保列出嘅遺傳性或先天病症、行為治療及其他費用；以保單為準。"
       ],
       "source_urls": [
         "https://www.fwd.com.hk/online-insurance/pets-insurance/",
@@ -29154,6 +29679,14 @@
           "page": 5,
           "quote": "Pre-existing Conditions; Fees for treatment relating to Hereditary, Congenital Abnormality or Congenital Illness",
           "url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=5"
+        },
+        {
+          "claim_summary": "香港富衛分銷冊子列明，醫療保障一般不保列出嘅遺傳性或先天病症、行為治療及其他費用；以保單為準。",
+          "claim_field": "exclusions[3]",
+          "document": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
+          "url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=5",
+          "page": 5,
+          "quote": "與治療遺傳性、先天畸形、先天性疾病行為、智力、情緒問題之治療或訓練治療隱睪症相關之費用   ;"
         }
       ],
       "official_buy_url": "https://www.fwd.com.hk/online-insurance/pets-insurance/",
@@ -29577,7 +30110,8 @@
       "exclusions": [
         "醫療保障不保投保前已存在狀況、等候期內費用、獸醫認定的遺傳或先天疾病及畸形。",
         "醫療保障不保例行檢查、預防性疫苗、絕育與美容；牙科一般不保，但意外引致的牙科治療除外。",
-        "第三者責任不保保單持有人、家人及同住或受僱人士的人身傷害及財物損失；其他不保事項以保單為準。"
+        "第三者責任不保保單持有人、家人及同住或受僱人士的人身傷害及財物損失；其他不保事項以保單為準。",
+        "香港富衛分銷冊子列明，醫療保障一般不保列出嘅遺傳性或先天病症、行為治療及其他費用；以保單為準。"
       ],
       "documents_found": [
         "毛孩寵物保官方產品頁（2026-10-02查閱；頁面未標示版本）"
@@ -29602,32 +30136,40 @@
           "page": 5,
           "quote": "Pre-existing Conditions; Fees for treatment relating to Hereditary, Congenital Abnormality or Congenital Illness",
           "url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=5"
+        },
+        {
+          "claim_summary": "香港富衛分銷冊子列明，醫療保障一般不保列出嘅遺傳性或先天病症、行為治療及其他費用；以保單為準。",
+          "claim_field": "exclusions[3]",
+          "document": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
+          "url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=5",
+          "page": 5,
+          "quote": "與治療遺傳性、先天畸形、先天性疾病行為、智力、情緒問題之治療或訓練治療隱睪症相關之費用   ;"
         }
       ],
       "coverage": [
         {
           "item": "獸醫診金及處方藥",
           "limit": "計劃1及2每項每次HK$250、各每年20次；計劃3屬每年HK$60,000醫療保障限額內，醫療索償共同保險20%。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "A. 獸醫診金 $250每次限額 $250每次限額 $60,000 每年限額"
+          "quote": "A.   獸醫診金   $250 每次限額   $250 每次限額  $60,000   每年 限額  B.   處方藥物  處方藥物、 敷料及注射費用   $250 每次限額   $250 每次限額 每年次數上限   ( 項目 1A 及 1B)   各 20 次   各 20 次"
         },
         {
           "item": "住房費用",
           "limit": "計劃1不適用；計劃2每日HK$250、每年12日；計劃3屬每年HK$60,000醫療保障限額內；須連續住院不少於12小時。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "於獸醫診所內接受治療，不少於連續 12小時"
+          "quote": "C.   住房費用  於獸醫診所內接受治療 ， 不少於連續   12 小時的住 房費用   不適用  $250   每日限額 每年日數上限   12   日"
         },
         {
           "item": "門診及手術費用",
           "limit": "計劃1不適用；計劃2每年HK$30,000；計劃3屬每年HK$60,000醫療保障限額內；手術後治療最長90日。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "不適用 $30,000 每年限額"
+          "quote": "D.   門診及手術費用     手術費用     手術室費用     麻醉師費用     人道毀滅費用     雜項費用     X 光檢查及化驗費用     化學治療費用     手術後治療費用 ( 最長為手術後 90 日 )  不適用   $30,000   每年 限額"
         },
         {
           "item": "自選額外醫療費用",
@@ -29640,10 +30182,10 @@
         {
           "item": "第三者責任",
           "limit": "計劃1及2最高HK$600,000；計劃3最高HK$1,000,000；每宗索償首HK$3,000自付。",
-          "source_url": "https://bolttechinsurance.hk/brochure/PetInsurance.pdf#page=3",
-          "document_name": "保特毛孩寵物保產品小冊子 PET.B.2024.05",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-pet-care-brochure.pdf#page=3",
+          "document_name": "保特香港毛孩寵物保（富衛金融分銷）小冊子",
           "page": 3,
-          "quote": "因寵物引致的第三者法律責任索償 $600,000 $600,000 $1,000,000"
+          "quote": "因寵物引致的第三者法律責任索償   $600,000   $600,000   $1,000,000"
         },
         {
           "item": "身故服務",
@@ -29860,7 +30402,8 @@
       "exclusions": [
         "主要不保事項包括自殺或自傷、例行健康檢查、懷孕或其併發症、藥物或酒精相關治療；詳情以保單為準",
         "住院、門診、牙科及服務中斷保障對指定已有病症設有限制及其後生效條件，並非一概終身不保；請查閱保單",
-        "完整不保事項及各保障條件以安盛保單條款為準"
+        "完整不保事項及各保障條件以安盛保單條款為準",
+        "不保因分娩、懷孕、流產、墮胎或相關併發症而引致嘅索償，保障範圍按保單。"
       ],
       "documents_found": [
         "滙豐 HelperShield 外籍家庭傭工保障表（官方網頁未列版本；2026-12-02查閱）"
@@ -29885,26 +30428,34 @@
           "page": null,
           "quote": "Major exclusions",
           "url": "https://www.hsbc.com.hk/insurance/products/home/helper/"
+        },
+        {
+          "claim_summary": "不保因分娩、懷孕、流產、墮胎或相關併發症而引致嘅索償，保障範圍按保單。",
+          "claim_field": "exclusions[3]",
+          "document": "滙豐香港家傭超卓綜合保險保單",
+          "url": "/docs/brochures/hsbc-hk-helpershield-policy.pdf#page=16",
+          "page": 16,
+          "quote": "any claim arising from childbirth, pregnancy, miscarriage, abortion and all complications in connection therewith"
         }
       ],
       "coverage": [
         {
           "item": "僱員補償（外籍家傭）",
           "limit": "基本及綜合計劃每宗事故最高 HK$100,000,000",
-          "source_url": "https://www.hsbc.com.hk/insurance/products/home/helper/",
-          "document_name": "滙豐 HelperShield 外籍家庭傭工保障表（官方網頁未列版本；2026-12-02查閱）",
-          "page": null,
-          "quote": "Section 1 - Employees' compensation | 100,000,000 per event",
+          "source_url": "/docs/brochures/hsbc-hk-helpershield-policy.pdf#page=20",
+          "document_name": "滙豐香港家傭超卓綜合保險保單",
+          "page": 20,
+          "quote": "Section 1 - Employees’ Compensation 100,000,000 per event 100,000,000 per event 100,000,000 per event",
           "reviewed_at": "2026-12-02",
           "review_scope": "外籍家庭傭工基本及綜合計劃官方保障表；完整保單和保費未核實"
         },
         {
           "item": "住院費用及手術（外籍家傭）",
           "limit": "基本計劃每年 HK$25,000；綜合計劃每年 HK$35,000；每次入院首 HK$300 自負，另設各項限額；疾病適用14天等候期",
-          "source_url": "https://www.hsbc.com.hk/insurance/products/home/helper/",
-          "document_name": "滙豐 HelperShield 外籍家庭傭工保障表（官方網頁未列版本；2026-12-02查閱）",
-          "page": null,
-          "quote": "25,000 per year Excess: the first 300 per hospital admission",
+          "source_url": "/docs/brochures/hsbc-hk-helpershield-policy.pdf#page=20",
+          "document_name": "滙豐香港家傭超卓綜合保險保單",
+          "page": 20,
+          "quote": "25,000 per year Excess: the first 300 per Hospital admission Waiting period: 14 days  300 per day 12,000 25% of surgical operation expenses as (b) above 25% of surgical operation expenses as (b) above 35,000 per year Excess: the first 300 per Hospital admission Waiting period: 14 days",
           "reviewed_at": "2026-12-02",
           "review_scope": "外籍家庭傭工基本及綜合計劃官方保障表；完整保單和保費未核實"
         },
@@ -30252,7 +30803,8 @@
       ],
       "exclusions": [
         "除恩恤身故保障外，指定危險活動包括冬季運動、搏擊、賽車（自行車賽除外）、高空彈繩跳及使用呼吸器的水下活動，及其他所列活動不保。",
-        "投保前已有病症、故意自殘及非法活動等，受正式保單所列定義及例外限制；詳見保單。"
+        "投保前已有病症、故意自殘及非法活動等，受正式保單所列定義及例外限制；詳見保單。",
+        "醫療保障一般不保投保前已有病症；完整定義及適用範圍以同份保單為準。"
       ],
       "documents_found": [
         "Bowtie「觸木保」官方產品專頁（2025-2026 版，bowtie.com.hk）",
@@ -30287,24 +30839,40 @@
           "page": 1,
           "quote": "35 62 49",
           "url": "https://www.bowtie.com.hk/assets/product/touch-wood-protector/Premium-Schedule-Touch-Wood-Protector-01.pdf"
+        },
+        {
+          "claim_summary": "除恩恤身故保障外，指定危險活動包括冬季運動、搏擊、賽車（自行車賽除外）、高空彈繩跳及使用呼吸器的水下活動，及其他所列活動不保。",
+          "claim_field": "exclusions[0]",
+          "document": "保泰觸木保意外醫保香港保單（03）",
+          "url": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=15",
+          "page": 15,
+          "quote": "(a)   危險活動： 參與  (i)   冬季運動；或  (ii)   搏擊活動；或  (iii)   賽車（自行車賽除外）或賽馬；或  (iv)   危險運動（包括欖球、 美式足球或冰上曲棍球 ）；或  (v)   空中飛行（包括高空彈繩跳、懸掛式滑翔、熱氣球飛行、跳傘及特技跳傘，以付 費乘客身份搭乘定期按規定航線飛行的持牌商用飛機除外）；或  (vi)   涉及使用呼吸器的水下活動；或  (vii)   攀岩、登山（需使用繩索或導軌）；或  (viii)   任何與上列性質相似的其他危險活動；"
+        },
+        {
+          "claim_summary": "醫療保障一般不保投保前已有病症；完整定義及適用範圍以同份保單為準。",
+          "claim_field": "exclusions[2]",
+          "document": "保泰觸木保意外醫保香港保單（03）",
+          "url": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=15",
+          "page": 15,
+          "quote": "(d)投保前已有病症；"
         }
       ],
       "coverage": [
         {
           "item": "意外醫療費用年度限額",
           "limit": "每保單年度最高 HK$420,000；各項保障另有分項賠償限額，受保單條款及除外事項限制。",
-          "source_url": "https://www.bowtie.com.hk/zh/insurance/accidental",
-          "document_name": "Bowtie 香港觸木保官方產品頁，2026-12-02查閱",
-          "page": null,
-          "quote": "上限二：每保單年度 $420,000"
+          "source_url": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=8",
+          "document_name": "保泰觸木保意外醫保香港保單（03）",
+          "page": 8,
+          "quote": "賠償限額上限一：各項保障項目均設有個別賠償限額，詳情請參閱下表上限二：每保單年度$420,000港元"
         },
         {
           "item": "意外後醫療必需的治療",
           "limit": "意外後12個月內的合資格治療費用，按保障項目及限額實報實銷；每項費用最多只按一項保障賠償，已從其他途徑獲賠的款項不再重複賠償。",
-          "source_url": "https://www.bowtie.com.hk/zh/insurance/accidental",
-          "document_name": "Bowtie 香港觸木保官方產品頁，2026-12-02查閱",
-          "page": null,
-          "quote": "賠償於意外後 12 個月內接受醫療必需的治療所支付的實際費用。"
+          "source_url": "/docs/brochures/bowtie-hk-touchwood-protector-03-zh.pdf#page=8",
+          "document_name": "保泰觸木保意外醫保香港保單（03）",
+          "page": 8,
+          "quote": "因意外受傷而接受的治療   —   賠償於意外後   12   個月內接受醫療必需的治療所產生的 實際費用。  受保治療包括：  1.   物理治療、脊骨療法及跌打；  2.   門診；及  3.   住院治療及日間手術，保障類別與一般實報實銷住院保險類同。  保障地區   全球   —   惟精神科治療必須在香港進行  賠償方式   實報實銷   —  1.   我們按照下表的保障項目及賠償限額，賠償醫療開支。  2.   每項合資格費用最多只按一項保障項目作賠償。  3.   若受保人從任何其他途徑索償部分或全部的開支，我們只會為餘下的開支作賠 償。"
         },
         {
           "item": "物理治療、脊骨療法及跌打",
@@ -30502,24 +31070,32 @@
           "page": 8,
           "quote": "Theft or malicious damage if the home is unoccupied for more than 30 consecutive days.",
           "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/the-policy.pdf#page=8"
+        },
+        {
+          "claim_summary": "家居連續空置超過30日，家居財物部分的盜竊或惡意毀損不受保；並非所有水損一律除外。",
+          "claim_field": "exclusions[0]",
+          "document": "滙豐香港家居超卓萬全保保單",
+          "url": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf#page=8",
+          "page": 8,
+          "quote": "1.   Theft/Burglary (a)   if the Home is unoccupied for more than 30 consecutive days; (b)   if the Home or any part of the Home is lent or let; (c)   by deception unless deception is used to enter the Home. 2.   Malicious damage or vandalism (a)   if the Home is unoccupied for more than 30 consecutive days"
         }
       ],
       "coverage": [
         {
           "item": "家居財物保障（自住計劃）",
-          "limit": "計劃1／2／3／4：每次事故總限額依次為HK$300,000／$600,000／$1,200,000／$2,000,000；附加保障屬同一總限額。",
-          "source_url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/homesurance/factsheet.pdf#page=1",
-          "document_name": "ResidenceSurance 保障表 SHN0326/S/E",
-          "page": 1,
-          "quote": "各計劃家居財物保額；相關附加保障合併計算每次事故總限額。"
+          "limit": "自住／住客計劃1至4家居財物每次事故上限依次為 HK$300,000／HK$600,000／HK$1,200,000／HK$2,000,000；分項保障受各自及總限額規限。",
+          "source_url": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf#page=23",
+          "document_name": "滙豐香港家居超卓萬全保保單",
+          "page": 23,
+          "quote": "Section Owner (non-renting out) / Occupier / Tenant   Landlord (renting out) Plan 1   Plan 2   Plan 3   Plan 4   Plan A   Plan B Sum Insured (i.e. Maximum Limit of Indemnity) Section 1 - Household Contents   300,000   600,000   1,200,000   2,000,000"
         },
         {
           "item": "個人法律責任",
           "limit": "自住計劃1為HK$10,000,000；計劃2–4及出租計劃A、B為HK$20,000,000，按保單條款。",
-          "source_url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/home/homesurance/factsheet.pdf#page=3",
-          "document_name": "ResidenceSurance 保障表 SHN0326/S/E",
-          "page": 3,
-          "quote": "Section 3 Personal Liability: 10,000,000 / 20,000,000."
+          "source_url": "/docs/brochures/hsbc-hk-residencesurance-policy.pdf#page=24",
+          "document_name": "滙豐香港家居超卓萬全保保單",
+          "page": 24,
+          "quote": "Section 3 - Personal Liability 10,000,000 20,000,000 20,000,000 20,000,000 20,000,000 20,000,000"
         },
         {
           "item": "全球財物保障（自住計劃）",
@@ -30673,24 +31249,32 @@
           "page": 4,
           "quote": "自然損耗、違法結構、任何原因不明的損失、機械故障",
           "url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf#page=4"
+        },
+        {
+          "claim_summary": "自然損耗、違法結構、原因不明的損失或機械故障；冷藏食品及家庭電器保養服務保障另有例外",
+          "claim_field": "exclusions[0]",
+          "document": "保誠香港 PRUChoice 家居保小冊子",
+          "url": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf#page=7",
+          "page": 7,
+          "quote": "Wear and tear, illegal structures, loss caused by or resulting from unexplained reasons, mechanical breakdown (except for Frozen Foods extension under Section 1 – Household Contents and Section 10 – Home Appliance Warranty Service)"
         }
       ],
       "coverage": [
         {
           "item": "家居財物保障總額",
           "limit": "小康之家每年 HK$750,000；卓爾之家每年 HK$1,500,000（項目1總額，受個別限額及條款約束）",
-          "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf#page=2",
-          "document_name": "保誠精選「家居寶」PRUChoice Home 產品小冊子（香港，2022年3月1日或之後適用）",
-          "page": 2,
-          "quote": "750,000   1,500,000"
+          "source_url": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf#page=5",
+          "document_name": "保誠香港 PRUChoice 家居保小冊子",
+          "page": 5,
+          "quote": "Harmony Plan Premier Plan Section 1 750,000/ year Section 1 1,500,000/ year"
         },
         {
           "item": "第三者法律責任",
           "limit": "小康之家每年 HK$10,000,000；卓爾之家每年 HK$15,000,000（個人、住戶及業主責任按條款適用）",
-          "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf#page=3",
-          "document_name": "保誠精選「家居寶」PRUChoice Home 產品小冊子（香港，2022年3月1日或之後適用）",
-          "page": 3,
-          "quote": "10,000,000 15,000,000"
+          "source_url": "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf#page=6",
+          "document_name": "保誠香港 PRUChoice 家居保小冊子",
+          "page": 6,
+          "quote": "Section 5 10,000,000/year Section 5 15,000,000/year"
         },
         {
           "item": "全球個人財物保障",
@@ -30863,7 +31447,8 @@
         "適用香港；投保年齡13週至8歲，受品種及核保條件限制",
         "計劃A及B的醫療費用設自負額；8歲或以下毛孩為30%",
         "醫療等候期：一般疾病30日、癌症180日、身體損傷7日；符合先前連續投保及證明條件可豁免",
-        "續保受核保條款約束；接受未植晶片的貓隻須提供符合要求的身份證明"
+        "續保受核保條款約束；接受未植晶片的貓隻須提供符合要求的身份證明",
+        "疾病（癌症除外）等候期30日、癌症180日、身體受傷7日。符合續接條件可豁免，詳見保單。"
       ],
       "exclusions": [
         "保單生效前已診斷或治療的已有狀況；詳情以保單為準",
@@ -30871,7 +31456,8 @@
         "懷孕、牙周病及接種疫苗可預防的疾病",
         "疫苗、例行檢查、美容修甲及其他列明的預防護理",
         "部分品種及用作商業或職業用途的寵物不受保；完整清單以保單為準",
-        "保障只適用於香港；不保事項為小冊子摘錄，須參閱完整保單"
+        "保障只適用於香港；不保事項為小冊子摘錄，須參閱完整保單",
+        "根據官網小冊子，不保喺保單生效前已確診或接受治療嘅既有病症。"
       ],
       "documents_found": [
         "保誠精選「寵愛寶」寵物保障產品小冊子 GI3/BR00352B/P01 (03/24)，2024年3月22日或之後適用",
@@ -30905,6 +31491,22 @@
           "page": 1,
           "quote": "專為13週至8歲的汪星人或喵星人而設",
           "url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf#page=1"
+        },
+        {
+          "claim_summary": "根據官網小冊子，不保喺保單生效前已確診或接受治療嘅既有病症。",
+          "claim_field": "exclusions[6]",
+          "document": "保誠香港 PRUChoice 毛孩保險小冊子",
+          "url": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf#page=5",
+          "page": 5,
+          "quote": "Pre-existing conditions diagnosed or treated before policy effective date"
+        },
+        {
+          "claim_summary": "疾病（癌症除外）等候期30日、癌症180日、身體受傷7日。符合續接條件可豁免，詳見保單。",
+          "claim_field": "key_terms[4]",
+          "document": "保誠香港 PRUChoice 毛孩保險小冊子",
+          "url": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf#page=5",
+          "page": 5,
+          "quote": "For illness (except for cancer), the waiting period is 30 days. For cancer, the waiting period is 180 days. For bodily injury, the waiting period is 7 days."
         }
       ],
       "coverage": [
@@ -30951,10 +31553,10 @@
         {
           "item": "住院費用",
           "limit": "計劃A 每日 HK$250、每年最高 HK$3,500；計劃B 每日 HK$500、每年最高 HK$7,000；持牌獸醫診所或醫院連續住院不少於12小時",
-          "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf#page=2",
-          "document_name": "保誠精選「寵愛寶」寵物保障產品小冊子 GI3/BR00352B/P01 (03/24)，2024年3月22日或之後適用",
-          "page": 2,
-          "quote": "於持牌獸醫診所/ 醫院內不少於連續12小時的住院費用",
+          "source_url": "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf#page=5",
+          "document_name": "保誠香港 PRUChoice 毛孩保險小冊子",
+          "page": 5,
+          "quote": "3,500 (250/day) 7,000 (500/day)",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港版小冊子保障表；完整保單及保費未核實"
         },
@@ -31276,26 +31878,34 @@
           "page": 2,
           "quote": "Coverage Comprehensive Third Party",
           "url": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf#page=2"
+        },
+        {
+          "claim_summary": "綜合保險和第三者保險的第三者財物損毀限額分別為 HK$3,000,000 及 HK$2,000,000",
+          "claim_field": "key_terms[1]",
+          "document": "富衛分銷香港智駕保 Plus 保特保險小冊子",
+          "url": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf#page=2",
+          "page": 2,
+          "quote": "Third Party Property Damage Limit : HK$3,000,000 Limit : HK$2,000,000"
         }
       ],
       "coverage": [
         {
           "item": "第三者人身傷亡",
           "limit": "綜合及第三者計劃最高 HK$100,000,000",
-          "source_url": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf#page=2",
-          "document_name": "保特保險 MotorSmart Plus 智駕保Plus產品小冊子（官方網頁連結版本；2026-12-02查閱）",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf#page=2",
+          "document_name": "富衛分銷香港智駕保 Plus 保特保險小冊子",
           "page": 2,
-          "quote": "a. Third Party Bodily Injury",
+          "quote": "Third Party Bodily Injury Limit : HK$100,000,000 Limit : HK$100,000,000",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港小冊子保障表；完整保單及保費未核實"
         },
         {
           "item": "第三者財物損毀",
           "limit": "綜合保險 HK$3,000,000；第三者保險 HK$2,000,000",
-          "source_url": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf#page=2",
-          "document_name": "保特保險 MotorSmart Plus 智駕保Plus產品小冊子（官方網頁連結版本；2026-12-02查閱）",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-motorsmart-plus-brochure.pdf#page=2",
+          "document_name": "富衛分銷香港智駕保 Plus 保特保險小冊子",
           "page": 2,
-          "quote": "HK$3,000,000          HK$2,000,000",
+          "quote": "Third Party Property Damage Limit : HK$3,000,000 Limit : HK$2,000,000",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港小冊子保障表；完整保單及保費未核實"
         },
@@ -31407,7 +32017,9 @@
         "保障及不保事項以保單為準"
       ],
       "exclusions": [
-        "完整不保事項尚待核對現行保單條款；請向藍十字索取條款。"
+        "完整不保事項尚待核對現行保單條款；請向藍十字索取條款。",
+        "綜合保單列明，駕駛者因酒精或藥物影響達到無法妥當控制車輛並被定罪所涉事故、損毀或責任不保；完整條款及例外見保單。",
+        "綜合保單汽車損失或損毀部分不保折舊、損耗、機械或電力故障等。"
       ],
       "documents_found": [
         "藍十字香港 SmartPro Drive 智駕樂汽車保險官方保障表（網頁未標示版本；2026-12-02查閱）"
@@ -31424,6 +32036,22 @@
           "page": null,
           "quote": "Third Party Property Damage | 2 options",
           "url": "https://www.bluecross.com.hk/en/smartProDrive/BenefitSchedule"
+        },
+        {
+          "claim_summary": "綜合保單列明，駕駛者因酒精或藥物影響達到無法妥當控制車輛並被定罪所涉事故、損毀或責任不保；完整條款及例外見保單。",
+          "claim_field": "exclusions[1]",
+          "document": "藍十字香港智駕樂綜合車保及批註（VAP2510A）",
+          "url": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=17",
+          "page": 17,
+          "quote": "受保人或受保司機因受酒精及／或藥物的影響 達到沒  有能力妥當地控制受保汽車而被定罪   ;"
+        },
+        {
+          "claim_summary": "綜合保單汽車損失或損毀部分不保折舊、損耗、機械或電力故障等。",
+          "claim_field": "exclusions[2]",
+          "document": "藍十字香港智駕樂綜合車保及批註（VAP2510A）",
+          "url": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=3",
+          "page": 3,
+          "quote": "depreciation wear and tear mechanical or electrical breakdown failure or breakage"
         }
       ],
       "coverage": [
@@ -31469,11 +32097,11 @@
         },
         {
           "item": "指定司機個人意外",
-          "limit": "綜合保險最高 HK$200,000；保障特定死亡或永久傷殘情況",
-          "source_url": "https://www.bluecross.com.hk/en/smartProDrive/BenefitSchedule",
-          "document_name": "藍十字香港 SmartPro Drive 智駕樂汽車保險官方保障表（網頁未標示版本；2026-12-02查閱）",
-          "page": null,
-          "quote": "Personal Accident to the Named Driver",
+          "limit": "綜合保險記名司機個人意外保障，指定身故或永久傷殘按種類賠 HK$100,000 或 HK$200,000，須符合批註所列事故及三個曆月等條件。",
+          "source_url": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=25",
+          "document_name": "藍十字香港智駕樂綜合車保及批註（VAP2510A）",
+          "page": 25,
+          "quote": "within three (3) calendar months of the occurrence of such accident, such accident directly results in any of the following on the Named Driver:  Amount of Compensation  1   Death   HK$200,000",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港官方網頁保障表；完整條款及保費未核實"
         },
@@ -31489,11 +32117,11 @@
         },
         {
           "item": "無索償折扣保障",
-          "limit": "綜合保險：所有索償合計（扣除自負額後）不超過 HK$75,000 或投保額20%，以較低者為準，續保可維持相同折扣",
-          "source_url": "https://www.bluecross.com.hk/en/smartProDrive/BenefitSchedule",
-          "document_name": "藍十字香港 SmartPro Drive 智駕樂汽車保險官方保障表（網頁未標示版本；2026-12-02查閱）",
-          "page": null,
-          "quote": "75,000 or 20% of the sum insured, whichever is lesser",
+          "limit": "綜合保險無索償折扣保障須扣除自負額後總索償額不超過 HK$75,000 或保障額20%（以較低者為準），亦不得涉及第三者身體受傷。",
+          "source_url": "/docs/brochures/blue-cross-hk-smartpro-drive-comprehensive-vap2510a.pdf#page=20",
+          "document_name": "藍十字香港智駕樂綜合車保及批註（VAP2510A）",
+          "page": 20,
+          "quote": "如 總 索 償 額 （ 扣 除 相 關   自 負 額   後 ） 不 超 過  HK$75,000   或保障額的   20%(   以較低者為準   );   及  (b)   有關索償不涉及第三者身體受傷。",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港官方網頁保障表；完整條款及保費未核實"
         },
@@ -31581,26 +32209,42 @@
           "page": 2,
           "quote": "The following is only a summary of the major exclusions. Please refer to the policy for details.",
           "url": "https://bolttechinsurance.hk/brochure/HelperCare.pdf#page=2"
+        },
+        {
+          "claim_summary": "一般不保事項包括已有病症、懷孕、生育、酒癮或藥物成癮等；詳見保單",
+          "claim_field": "exclusions[0]",
+          "document": "富衛分銷香港家傭全保保特保險小冊子",
+          "url": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
+          "page": 3,
+          "quote": "受保前已存在之傷病 、 性病 、 愛滋病 、 自殺 、 自我傷害行為 、 懷孕 、 流產 、 分娩 、 不育 、 精神病 、 酗酒或濫用藥物 。"
+        },
+        {
+          "claim_summary": "例行身體檢查、非因受保傷患而進行的整容手術，以及部分牙科護理不保",
+          "claim_field": "exclusions[2]",
+          "document": "富衛分銷香港家傭全保保特保險小冊子",
+          "url": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
+          "page": 3,
+          "quote": "美容或整形手術 （因本計劃保障範圍內損傷所引致者除外） 、 例行體格檢查或在香港以外 地方的治療費用 。"
         }
       ],
       "coverage": [
         {
           "item": "僱主責任",
           "limit": "每宗事故最高 HK$100,000,000；家傭因工作而生病、受傷或死亡導致僱主的法律賠償責任",
-          "source_url": "https://bolttechinsurance.hk/brochure/HelperCare.pdf#page=3",
-          "document_name": "保特保險「家傭全保」產品小冊子（網頁連結版，2026-12-02查閱；文件版本待核實）",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
+          "document_name": "富衛分銷香港家傭全保保特保險小冊子",
           "page": 3,
-          "quote": "每宗事故 100,000,000港元",
+          "quote": "引致生病 、 受傷或死 亡而導致僱主須承擔之法律賠償責任 。 每宗事故  100,000,000 港元",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港小冊子保障表；完整保單未核實"
         },
         {
           "item": "住院及外科手術",
           "limit": "每年最高 HK$30,000；每日住院費 HK$350、每次手術費 HK$15,000",
-          "source_url": "https://bolttechinsurance.hk/brochure/HelperCare.pdf#page=3",
-          "document_name": "保特保險「家傭全保」產品小冊子（網頁連結版，2026-12-02查閱；文件版本待核實）",
+          "source_url": "/docs/brochures/bolttech-hk-fwd-helpercare-brochure.pdf#page=3",
+          "document_name": "富衛分銷香港家傭全保保特保險小冊子",
           "page": 3,
-          "quote": "每年30,000港元",
+          "quote": "住院及外科手術費用  家傭因生病或意外受傷而需入院接 受外科手術或治療之實際費用 。 每年 30,000 港元 a.   每日住院費 b.   外科手術費 每天 350 港元  每次 15,000 港元",
           "reviewed_at": "2026-12-02",
           "review_scope": "香港小冊子保障表；完整保單未核實"
         },
@@ -32130,7 +32774,8 @@
         "自願醫保靈活計劃。以上為官方摘要，須以完整保障表及條款為準。"
       ],
       "exclusions": [
-        "不保事項及完整條件須以相應現行保單為準，尚未完成逐項覆核。"
+        "不保事項及完整條件須以相應現行保單為準，尚未完成逐項覆核。",
+        "零自付費版本一般不保以美容或整容為目的服務；意外後90日內必要治療及合資格重建手術例外。"
       ],
       "documents_found": [
         "永明港卓越醫療保官方產品頁"
@@ -32138,23 +32783,32 @@
       "source_urls": [
         "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "claim_summary": "零自付費版本一般不保以美容或整容為目的服務；意外後90日內必要治療及合資格重建手術例外。",
+          "claim_field": "exclusions[1]",
+          "document": "永明港卓越醫療保香港保單（F00063-01-000-01）",
+          "url": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=21",
+          "page": 21,
+          "quote": "以美容或整容為目的的服務，惟 受保人   因 意外   而 受傷   ，並於 意外   後九十   (90)   日内接 受的必要 醫療服務   則不屬此 項 ；或受保於額外保障之 補充文件   第一部分第   6   節之重建 手術 保 障則不屬此項；"
+        }
+      ],
       "coverage": [
         {
           "item": "每年保障總額",
           "limit": "每保單年度最高 HK$10,000,000；須符合指定保障和保單條款。",
-          "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
-          "document_name": "永明港卓越醫療保官方產品頁",
-          "page": null,
-          "quote": ""
+          "source_url": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=45",
+          "document_name": "永明港卓越醫療保香港保單（F00063-01-000-01）",
+          "page": 45,
+          "quote": "保障項目的 每年保障限額  I.   基本保障 (a)   –   (l)  II.   額外保障 (i)   –   (xiii)  III.   其他保障 (i)   –   (iii)  每 保單年度   $10,000,000"
         },
         {
           "item": "終身保障總額",
           "limit": "終身保障限額最高 HK$40,000,000。",
-          "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
-          "document_name": "永明港卓越醫療保官方產品頁",
-          "page": null,
-          "quote": ""
+          "source_url": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=45",
+          "document_name": "永明港卓越醫療保香港保單（F00063-01-000-01）",
+          "page": 45,
+          "quote": "保障項目的 終身保障限額  I.   基本保障 (a) – (l)  II.   額外保障 (i) – (xiii)  III.   其他保障 (i)   –   (iii)  終身 $40,000,000"
         },
         {
           "item": "合資格住院病房及膳食",
@@ -32407,35 +33061,35 @@
       "coverage": [
         {
           "item": "身故賠償",
-          "limit": "按保障額賠付；最低保障額 100,000 港元。最高保障額：19–50歲（下次生日年齡）3,000,000 港元；51–71歲 2,000,000 港元（官方產品資訊表，2026-09-19 讀取；非本站核保或現行條款保證）",
-          "source_url": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "document_name": "蘇黎世官方產品頁「產品資訊」",
-          "page": null,
-          "quote": "身故賠償 = 保障額 - 已支付的任何末期疾病保障 - 保單下的任何欠款"
+          "limit": "身故賠償為保額，扣除已支付嘅末期疾病保障及保單欠款。投保額及核保限制請參閱官方產品概要。",
+          "source_url": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=4",
+          "document_name": "蘇黎世香港定期壽險計劃條款及細則",
+          "page": 4,
+          "quote": "向受益人支付相等於保障額扣除已支付的任何末期疾  病保障及保單下的任何欠款的身故賠償。"
         },
         {
           "item": "末期疾病保障",
-          "limit": "保障額的 50% 或 1,000,000 港元，以較低者為準（官方產品頁；末期疾病保障於受保人81歲生日後的保單週年日或其後終止）",
-          "source_url": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "document_name": "蘇黎世官方產品頁「產品資訊／重要資訊」",
-          "page": null,
-          "quote": "末期疾病保障 (i)保障額的50%；或 (ii)1,000,000港元，以較低者為準"
+          "limit": "保障額50%或 HK$1,000,000，以較低者為準。須由適當專科醫生書面確診預計在12個月內致死，並停止積極性治療（舒緩措施除外）；到期及年齡限制以保單為準。",
+          "source_url": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=4",
+          "document_name": "蘇黎世香港定期壽險計劃條款及細則",
+          "page": 4,
+          "quote": "如果適當的專科註冊醫生對受保人確診出（連同書面確認）他／她患有預計會在十二（ 12 ）個月內導  致死亡的疾病，我們會向保單持有人支付相當於以下兩者中較低的末期疾病保障，隨後保費將會被豁  免：  (i)   保障額的 百分之 五十（ 50% ）； 或  (ii)   1,000,000   港元 。  當我們支付末期疾病保障時，受保人必須已不再接受任何積極性治療， 除了 惟緩解疼痛或其他舒緩性  的措施則除外。"
         },
         {
           "item": "身故賠償支付選項",
           "limit": "一筆過付款；或分期付款——於1至10年內每月領取（不包括利息）（官方產品頁）",
-          "source_url": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "document_name": "蘇黎世官方產品頁「產品資訊」",
-          "page": null,
-          "quote": "身故賠償支付選項：(i) 一筆過付款；或 (ii) 分期付款──可於1至10年內以每月領取，不包括利息"
+          "source_url": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=4",
+          "document_name": "蘇黎世香港定期壽險計劃條款及細則",
+          "page": 4,
+          "quote": "一（ 1 ）筆 過 付款；或  (ii)   分期付款 ── 於一（ 1 ）至十（ 10 ）年內 每月領取 ，不包括利息。"
         },
         {
           "item": "保證續保",
           "limit": "保單保證續保至受保人100歲（下次生日年齡）；保費於第一個保費續保年期內固定，續期保費可能變動（官方產品頁）",
-          "source_url": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan",
-          "document_name": "蘇黎世官方產品頁「產品資訊／重要資訊」",
-          "page": null,
-          "quote": "保單將保證續保至受保人100歲（下次生日年齡）"
+          "source_url": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=5",
+          "document_name": "蘇黎世香港定期壽險計劃條款及細則",
+          "page": 5,
+          "quote": "在第一（ 1 ）個保費續保年期內的保費是固定不變。續期保費於第一（ 1 ）個保費續保年期過後將會被調  整。"
         }
       ],
       "premium_range": "",
@@ -32451,7 +33105,7 @@
       ],
       "exclusions": [
         "完整不保事項以官方產品概要及保單條款為準（本記錄未逐項抄錄條款 PDF）",
-        "官方重要資訊載有自殺條款：保單繕發或復效日起一年內自殺，公司責任僅限退回已繳總保費（不包括利息）",
+        "按官網所連保單第6.15條，由保單繕發日或復效日（以較遲者為準）起兩年內自殺，不論神志是否清醒，賠償只限退還已繳總保費，不計利息。",
         "計劃並無現金價值，亦無保單貸款借貸權力（官方重要資訊）"
       ],
       "source_urls": [
@@ -32489,6 +33143,14 @@
           "page": null,
           "quote": "保費續保年齡 1年／5年／10年；保證續保年齡 保單將保證續保至受保人100歲（下次生日年齡）",
           "url": "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan"
+        },
+        {
+          "claim_summary": "按官網所連保單第6.15條，由保單繕發日或復效日（以較遲者為準）起兩年內自殺，不論神志是否清醒，賠償只限退還已繳總保費，不計利息。",
+          "claim_field": "exclusions[1]",
+          "document": "蘇黎世香港定期壽險計劃條款及細則",
+          "url": "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf#page=9",
+          "page": 9,
+          "quote": "如 受保人在保單繕發日或保單復效日（以較 遲 者為準） 起 兩 （ 2 ）年內自殺，不論 當時是否 神 志 清  醒，我們 在保單下 的責任 將僅 限 於 退回已繳 的總 保費（不包括利息）。"
         }
       ],
       "record_status": "unverified",
@@ -32522,11 +33184,11 @@
         },
         {
           "item": "癌症藥物賠償",
-          "limit": "實報實銷；上限為保障額的 10% 或 120,000 港元，以較低者為準（每名受保人於蘇黎世繕發的所有至全護保單下合計；官方產品頁）",
-          "source_url": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan",
-          "document_name": "蘇黎世官方產品頁「至全護」主要特點／備註",
-          "page": null,
-          "quote": "高達保障額的10%或120,000港元（以較低者為準）"
+          "limit": "無索償保費回贈選項保單：合資格癌症藥物實報實銷，每名受保人限保額10%或 HK$120,000，以較低者為準；同公司其他至全護保單合計。",
+          "source_url": "/docs/brochures/zurich-hk-care-critical-illness-ncb-provisions.pdf#page=40",
+          "document_name": "蘇黎世香港至全護危疾保障保單（無索償保費回贈）",
+          "page": 40,
+          "quote": "實際 癌症藥物費 用 ， 賠償 限 額 不超過 以下 兩者 中 的 較 低 者 ：  •   保障額的百分之十（ 10% ）； 或  •   120,000 港元 （ 以 每名受保人 於 我們繕發的所有至全護危疾保障計劃 的保單 下 計 ）"
         },
         {
           "item": "保費回贈利益",
@@ -32555,7 +33217,8 @@
         "等候期：90日（意外導致的危疾除外；官方產品資訊）",
         "繕發年齡：1歲至66歲（下次生日年齡）；保單貨幣港元",
         "最低/最高保障額按選項及年齡不同（官方產品資訊表：最低30,000或100,000港元；最高按年齡層 500,000–1,500,000港元）",
-        "不設生存期（官方特點說明；定義以保單為準）"
+        "不設生存期（官方特點說明；定義以保單為準）",
+        "無索償保費回贈選項嘅深切治療賠償須連續入住深切治療部至少三日，並符合其他保單條件。"
       ],
       "exclusions": [
         "完整不保事項以產品概要及保單條款為準",
@@ -32590,6 +33253,14 @@
           "page": null,
           "quote": "等候期 90日；繕發年齡 1歲至66歲（下次生日年齡）",
           "url": "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan"
+        },
+        {
+          "claim_summary": "無索償保費回贈選項嘅深切治療賠償須連續入住深切治療部至少三日，並符合其他保單條件。",
+          "claim_field": "key_terms[7]",
+          "document": "蘇黎世香港至全護危疾保障保單（無索償保費回贈）",
+          "url": "/docs/brochures/zurich-hk-care-critical-illness-ncb-provisions.pdf#page=39",
+          "page": 39,
+          "quote": "要符合深切治療賠償的要求,受保人須入住醫院的深切治療部連續三(3)日或以上。"
         }
       ],
       "record_status": "unverified",

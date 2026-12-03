@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-04",
-  "source_dataset_sha256": "6d54092cac6a3778759a24ad38c594bb625e18929c99fa99ca3dad5afb26ef48",
+  "source_dataset_sha256": "9c6eb9f93587dbdee0bfbddce4adbf8e3482ce36cbbbc6c511cfd39ff79db379",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 219,
-    "coverage_rows": 2088,
+    "pdfs": 222,
+    "coverage_rows": 2076,
     "entry_statuses": {
-      "literal-match": 869,
+      "literal-match": 878,
       "not-found": 167,
-      "external-only": 1464,
+      "external-only": 1454,
       "missing-source": 765,
-      "no-text": 34,
+      "no-text": 36,
       "no-quote": 9
     },
-    "reused_quote_claims": 264
+    "reused_quote_claims": 263
   },
   "category_counts": {
     "travel": 20,
@@ -655,6 +655,21 @@
       }
     },
     {
+      "path": "/docs/brochures/boclife-hk-bank-term-life-201803-leaflet.pdf",
+      "sha256": "f65d16dfcc28cdd340c1b3e690eeeb18ee2f63d35fcc13bbda07eaec8c293848",
+      "bytes": 3699695,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 4,
+      "pdf_metadata_date": "D:20201110152143+08'00'",
+      "text_pages": 3,
+      "version_evidence": {
+        "source_url": "https://www.boclife.com.hk/tc/product/term-life-insurance-plan.html",
+        "document_url": "https://www.boclife.com.hk/f/product/131/787/TermPlanTermLife_TA_Bilingual.pdf",
+        "scope": "中銀人壽香港銀行渠道現有產品頁直接連出雙語冊子，印本為2018年3月 TATL/L/V05/0318。本輪只引用第4頁可確認嘅銀行渠道限制及費率聲明。2026年9月理財顧問冊子及簽發主約分開。",
+        "checked_at": "2026-12-04"
+      }
+    },
+    {
       "path": "/docs/brochures/boclife-term_plan_term_life_pb_nonbank_tcen.pdf",
       "sha256": "bb254b41a10a1e14e42256afcb79abb79e51079d66e1c24c890ada7ec5998ad1",
       "bytes": 3042011,
@@ -815,6 +830,24 @@
       "pages": 5,
       "pdf_metadata_date": "D:20251219150227+08'00'",
       "text_pages": 5
+    },
+    {
+      "path": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf",
+      "sha256": "ed8ae78e0c5397eea759717b360a38a4297f6f1e9b687b0455f7f01a0e0c5418",
+      "bytes": 1224007,
+      "latest_version_status": "unverified",
+      "pages": 4,
+      "pdf_metadata_date": "D:20250904025836Z00'00'",
+      "text_pages": 4
+    },
+    {
+      "path": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf",
+      "sha256": "c2aeeef9c4b5a1c6f9679412674cda84e0ad662296587dd5163fe48305c3eff1",
+      "bytes": 2589540,
+      "latest_version_status": "unverified",
+      "pages": 2,
+      "pdf_metadata_date": "D:20210323121038+08'00'",
+      "text_pages": 1
     },
     {
       "path": "/docs/brochures/chinalife-superior-wealth-plus-c234-c237-tc.pdf",
@@ -4139,17 +4172,12 @@
     {
       "id": "travel-cntaiping",
       "category": "travel",
-      "name": "中國太平「樂悠遊」海外旅遊保險",
+      "name": "中國太平香港旅遊保險（原收錄名稱待核）",
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
-      "source_candidates": [
-        "https://www.hk.cntaiping.com/product/110847.html",
-        "https://www.hk.cntaiping.com/product/110849.html#page=1",
-        "https://www.cntaiping.com/upload/cms/hk/202409/13193012hytf.pdf"
-      ],
+      "source_candidates": [],
       "counts": {
-        "missing-source": 1,
-        "external-only": 13
+        "missing-source": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -4157,127 +4185,10 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "海外及內地醫療費用",
+          "item": "保障金額及條件",
           "source": "",
           "page": null,
           "status": "missing-source",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 1,
-          "item": "緊急醫療運送及遺體運返",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 2,
-          "item": "回港後覆診及中醫跌打津貼",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 3,
-          "item": "個人意外身故及傷殘",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 4,
-          "item": "取消旅程及縮短旅程",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 5,
-          "item": "旅程延誤津貼（每滿6小時）",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 6,
-          "item": "行李延誤應急津貼",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 7,
-          "item": "行李及個人物品損失",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 8,
-          "item": "手提電話及手提電腦保障",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 9,
-          "item": "租車自負額保障",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 10,
-          "item": "業餘消閒運動保障",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 11,
-          "item": "個人第三者法律責任",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "coverage",
-          "index": 12,
-          "item": "現金及旅遊證件遺失",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 0,
-          "item": "中國太平「樂悠遊」特設內地三甲醫院網絡及全球100萬醫療保障",
-          "source": "https://www.hk.cntaiping.com/product/110847.html",
-          "page": null,
-          "status": "external-only",
           "flags": []
         }
       ]
@@ -13439,7 +13350,8 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.axa.com.hk/zh/downloads/medical"
+        "https://www.axa.com.hk/zh/downloads/medical",
+        "https://axahk.cdn.axa-contento-118412.eu/axahk%2F9ffcf93b-0db0-4215-abdf-2efbb399a63e_acr-ge-medical-claim-form-out-patient.pdf"
       ],
       "counts": {
         "missing-source": 20
@@ -16764,11 +16676,13 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.hk.cntaiping.com/product/110849.html",
-        "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf"
+        "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
+        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf"
       ],
       "counts": {
         "external-only": 23,
-        "missing-source": 1
+        "missing-source": 1,
+        "no-text": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -16839,7 +16753,7 @@
         {
           "kind": "coverage",
           "index": 7,
-          "item": "室內裝修保障（自動，工程額 HK$500,000/60日內）",
+          "item": "室內裝修保障",
           "source": "https://www.icbcthai.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPDomestic.pdf",
           "page": null,
           "status": "external-only",
@@ -16987,6 +16901,24 @@
           "source": "https://www.hk.cntaiping.com/product/110849.html",
           "page": 1,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "2021年工銀亞洲冊子：起保後30日內書面通知並交回保單，且無索償記錄，方可按冊子所列安排取消及退回保費。",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "2021年工銀亞洲冊子：樓齡超過40年、獨立屋、半獨立屋或村屋，承保條件另議。",
+          "source": "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
           "flags": []
         }
       ]
@@ -19553,13 +19485,16 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.boclife.com.hk/tc/product/term-plan-term-life-insurance-plan.html",
-        "https://www.boclife.com.hk/f/upload/2122/Term_Plan_Term_Life_PB_nonbank_TC.pdf"
+        "https://www.boclife.com.hk/f/upload/2122/Term_Plan_Term_Life_PB_nonbank_TC.pdf",
+        "https://www.boclife.com.hk/tc/product/term-life-insurance-plan.html",
+        "https://www.boclife.com.hk/f/product/131/787/TermPlanTermLife_TA_Bilingual.pdf"
       ],
       "counts": {
         "no-text": 6,
         "not-found": 2,
         "missing-source": 11,
-        "external-only": 8
+        "external-only": 8,
+        "literal-match": 2
       },
       "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -19809,6 +19744,24 @@
           "source": "/docs/brochures/life-boc-life-agent-en-hk.pdf#page=3",
           "page": 3,
           "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "銀行渠道官網所連冊子：投保同續保保費按投保額、年齡、吸煙習慣、核保、居住地等因素釐定，費率非保證。",
+          "source": "/docs/brochures/boclife-hk-bank-term-life-201803-leaflet.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "銀行渠道官網所連冊子：若保費於適用寬限期結束前仍未繳交，保單會終止。寬限期日數按簽發版本。",
+          "source": "/docs/brochures/boclife-hk-bank-term-life-201803-leaflet.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -28896,14 +28849,15 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.hk.cntaiping.com/product/110851.html",
-        "https://www.hk.cntaiping.com/product/110858.html",
-        "https://b2c.cntaiping.com.hk/v20/motor/0851-prp"
+        "https://b2c.cntaiping.com.hk/v20/motor/0851-prp",
+        "https://insudoc.com/dl/7002.pdf"
       ],
       "counts": {
-        "external-only": 11,
+        "external-only": 7,
+        "literal-match": 7,
         "missing-source": 12
       },
-      "reused_quote_claims": 3,
+      "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -28932,12 +28886,10 @@
           "kind": "coverage",
           "index": 2,
           "item": "車輛本身損失",
-          "source": "https://www.hk.cntaiping.com/product/110851.html",
-          "page": null,
-          "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -29077,15 +29029,6 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "粵港跨境車主責任保險一年保費：私用車 HK$1,950、商用車（噸車/拖頭）HK$2,380",
-          "source": "https://www.hk.cntaiping.com/product/110858.html",
-          "page": null,
-          "status": "external-only",
-          "flags": []
-        },
-        {
-          "kind": "citation",
-          "index": 4,
           "item": "無賠償折扣優待：過去一年保險期內並無賠償發生，續保時可享無賠償折扣；投保時必須提供以前保險資料副本",
           "source": "https://www.hk.cntaiping.com/product/110851.html",
           "page": null,
@@ -29094,7 +29037,7 @@
         },
         {
           "kind": "citation",
-          "index": 5,
+          "index": 4,
           "item": "香港法例規定所有道路行駛車輛必須購買有效第三者責任保險",
           "source": "https://www.hk.cntaiping.com/product/110851.html",
           "page": null,
@@ -29103,20 +29046,56 @@
         },
         {
           "kind": "citation",
+          "index": 5,
+          "item": "香港樣本第二節：同一事件嘅第三者人身傷亡責任限額為 HK$100,000,000。",
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
           "index": 6,
-          "item": "除外責任：發生於地域範圍以外、違反『汽車使用限制』、由非授權司機駕駛、醉酒駕駛",
-          "source": "https://www.hk.cntaiping.com/product/110851.html",
-          "page": null,
-          "status": "external-only",
+          "item": "香港樣本第二節：同一事件嘅第三者財物損失責任限額為 HK$2,000,000。",
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 7,
-          "item": "粵港跨境車主責任保險賠償限額：HK$50,000,000（每宗意外/每段保期），其中第三者財物損失 HK$2,000,000",
-          "source": "https://www.hk.cntaiping.com/product/110858.html",
-          "page": null,
-          "status": "external-only",
+          "item": "香港樣本承保地區為香港及指定水路運送時嘅港口範圍，包括附帶起落。跨境承保另查。",
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 8,
+          "item": "香港樣本：承保地域以外嘅事故、損失或責任一般不保。",
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "香港樣本：車輛如超出使用限制，或由非授權司機駕駛，一般不保；按所持保單及香港法例適用範圍。",
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "香港樣本嘅自身車損部分不保後果損失、折舊、損耗和機件或電力故障。輪胎損傷一般須有同時車身損傷。",
+          "source": "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -33823,7 +33802,7 @@
         "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf"
       ],
       "counts": {
-        "external-only": 9
+        "external-only": 11
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33841,8 +33820,8 @@
           "kind": "coverage",
           "index": 1,
           "item": "休息日意外身故及永久傷殘",
-          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "page": null,
+          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=6",
+          "page": 6,
           "status": "external-only",
           "flags": []
         },
@@ -33850,8 +33829,8 @@
           "kind": "coverage",
           "index": 2,
           "item": "意外牙科",
-          "source": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
-          "page": null,
+          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
+          "page": 7,
           "status": "external-only",
           "flags": []
         },
@@ -33906,6 +33885,24 @@
           "item": "僱員補償為基本保障；指定個人意外及住院保障隨基本保障提供，門診須額外繳費並列入承保表。",
           "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=1",
           "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "第2節休息日個人意外保障於家傭60歲生日當日或緊接其後嘅續保日終止；同一事故只會支付身故或永久傷殘其中一項。",
+          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "第2節個人意外不保工作日嘅事故，亦不保已受第1節僱員補償保障嘅傷亡；另有限制指定運動、活動及相關病況。",
+          "source": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf#page=7",
+          "page": 7,
           "status": "external-only",
           "flags": []
         }
@@ -34271,10 +34268,12 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone"
+        "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+        "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+        "https://www.generali.com.hk/file-library/667e6bc8-4970-4144-a777-6eacdbd835cc/2026Q4Customerpromotionoffer_ENTC.pdf"
       ],
       "counts": {
-        "external-only": 3
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -34302,6 +34301,33 @@
           "index": 0,
           "item": "官網說明賠償額達投保額100%時豁免未來保費，按保單條款。",
           "source": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "新而與所有先前癌症無關嘅合資格再次癌症索償，須與所有先前癌症確診日期相距至少1年。若屬任何先前癌症復發、轉移或持續，須相隔至少3年。",
+          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "產品冊子列明已存在嘅病徵或症狀不保，亦包括由簽發或復效（以較遲者為準）起計60日內首次出現嘅情況。各病種按保單定義和個別不保事項。",
+          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "產品冊子另列故意自傷、藥物或酒精濫用及若干刑事行為等主要不保。身故保障如涉及自殺，須另按冊子及所持保單之指定條款處理。",
+          "source": "https://www.generali.com.hk/file-library/d4dfd22a-50d5-44f0-8c10-79a2849847d5/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
           "page": null,
           "status": "external-only",
           "flags": []
@@ -34431,7 +34457,7 @@
         "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf"
       ],
       "counts": {
-        "external-only": 9
+        "external-only": 11
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -34514,6 +34540,24 @@
           "item": "保費受職業與保額影響；無固定數字示例",
           "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=3",
           "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "第4.1條：須在可行下盡快提出索償及交證明，索償證明須於索償事故起計90日內提交。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "指定航空活動及專業或半專業運動員參與、練習或訓練嘅運動一般不保。航空例外限乘坐指定合資格商業航班嘅付費乘客；上述不保事項須按第3.1條及恩恤身故例外理解。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "page": 4,
           "status": "external-only",
           "flags": []
         }

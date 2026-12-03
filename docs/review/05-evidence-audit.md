@@ -2,22 +2,22 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-04；資料 SHA-256：`6d54092cac6a3778759a24ad38c594bb625e18929c99fa99ca3dad5afb26ef48`。
+審核日期：2026-12-04；資料 SHA-256：`9c6eb9f93587dbdee0bfbddce4adbf8e3482ce36cbbbc6c511cfd39ff79db379`。
 
-162 款產品、11 類、219 份 PDF；逐項檢查 3308 個保障／citation 引用。
+162 款產品、11 類、222 份 PDF；逐項檢查 3309 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1464 |
-| literal-match | 869 |
+| external-only | 1454 |
+| literal-match | 878 |
 | missing-source | 765 |
 | no-quote | 9 |
-| no-text | 34 |
+| no-text | 36 |
 | not-found | 167 |
 
-同一 quote 被不同保障重用的引用：264。每一項仍需人工核對。
+同一 quote 被不同保障重用的引用：263。每一項仍需人工核對。
 
 ## 每款產品覆核清單
 
@@ -98,7 +98,7 @@
 | home-zurich | home | 2 | 16 | 2 | 未核實 |
 | life-aia | life | 7 | 11 | 0 | 未核實 |
 | life-axa | life | 19 | 11 | 3 | 未核實 |
-| life-boc-life | life | 0 | 11 | 2 | 未核實 |
+| life-boc-life | life | 2 | 11 | 2 | 未核實 |
 | life-blue | life | 0 | 12 | 0 | 未核實 |
 | life-bowtie | life | 3 | 12 | 3 | 未核實 |
 | life-china-life-overseas | life | 18 | 12 | 0 | 未核實 |
@@ -131,7 +131,7 @@
 | motor-aig | motor | 3 | 4 | 6 | 未核實 |
 | motor-axa | motor | 6 | 6 | 3 | 未核實 |
 | motor-boc-group-insurance | motor | 0 | 8 | 4 | 未核實 |
-| motor-china-taiping | motor | 0 | 12 | 3 | 未核實 |
+| motor-china-taiping | motor | 7 | 12 | 2 | 未核實 |
 | motor-dah-sing | motor | 14 | 4 | 4 | 未核實 |
 | motor-liberty | motor | 2 | 2 | 8 | 未核實 |
 | motor-msig | motor | 6 | 6 | 4 | 未核實 |
@@ -239,6 +239,7 @@
 | `bochk-leaflet_tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.bochk.com/tc/insurance/family/helper.html) |
 | `bochk-premier-home-comprehensive-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bochk.com/tc/insurance/family/premier.html) |
 | `bochk-utravelins_tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.bochk.com/tc/insurance/travel/universal.html) |
+| `boclife-hk-bank-term-life-201803-leaflet.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://www.boclife.com.hk/tc/product/term-life-insurance-plan.html) |
 | `boclife-term_plan_term_life_pb_nonbank_tcen.pdf` | 未核實 | — | — |
 | `bolttech-hk-fwd-helpercare-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/) |
 | `bolttech-hk-fwd-motorsmart-plus-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/motor-smart-plus/en/) |
@@ -251,6 +252,8 @@
 | `bupa-vhis-f00040-plandoc-c.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
 | `bupaglobal-elite-hkx-20250616-membership-guide.pdf` | 未核實 | — | — |
 | `cdn-product_20brochure_20-_20za_20life-tc.pdf` | 未核實 | — | — |
+| `china-taiping-hk-private-motor-policy-specimen.pdf` | 未核實 | — | — |
+| `china-taiping-icbc-domestic-care-2021-leaflet.pdf` | 未核實 | — | — |
 | `chinalife-superior-wealth-plus-c234-c237-tc.pdf` | 未核實 | — | — |
 | `chubb-hk-personal-accident-life-benefit-p22-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.chubb.com/hk-en/personal/personal-accident-insurance.html) |
 | `chubb-hk-travelwell-annual-hktpa-policy.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home.html) |

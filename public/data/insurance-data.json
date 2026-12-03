@@ -11204,11 +11204,11 @@
         },
         {
           "item": "身體檢查",
-          "limit": "保障生效滿10個月後，Elite 每年最高 HK$15,550；須符合保單條件。",
-          "source_url": "https://www.bupaglobal.com/en/private-health-insurance/hk",
-          "document_name": "Bupa Global Health Plans 香港產品頁（Elite；存取 2026-12-02）",
-          "page": null,
-          "quote": ""
+          "limit": "2026年7月香港冊子：Elite 身體檢查有10個月等候期，每保單年度上限為 HK$15,550 或 US$2,000，以保單貨幣計。",
+          "source_url": "/docs/brochures/bupa-global-hk-elite-202607-leaflet.pdf#page=13",
+          "document_name": "保柏環球香港 Elite 產品冊子（2026年7月）",
+          "page": 13,
+          "quote": "USD 2,000 / HKD 15,550 per policy year (10 months waiting period)"
         },
         {
           "item": "產科保障",
@@ -11217,6 +11217,22 @@
           "document_name": "保柏香港 Elite 會員指南（2025-06-16，HKX-ELIT-MEMB-EN-XXXX-2503-0056494）",
           "page": 15,
           "quote": "Pregnancy and childbirth after the mother has been covered on this   health plan   for 18 months including pregnancy and childbirth complications."
+        },
+        {
+          "item": "日常門診費用",
+          "limit": "2026年7月香港冊子：Elite 每保單年度日常門診上限 HK$585,000 或 US$75,000，以保單貨幣計；分項請見會員指南。",
+          "quote": "USD 75,000 / HKD 585,000 per policy year",
+          "source_url": "/docs/brochures/bupa-global-hk-elite-202607-leaflet.pdf#page=13",
+          "document_name": "保柏環球香港 Elite 產品冊子（2026年7月）",
+          "page": 13
+        },
+        {
+          "item": "牙科治療及助聽器",
+          "limit": "2026年7月香港冊子：Elite 牙科治療及助聽器每保單年度上限為 HK$31,200 或 US$4,000；牙科及各分項等候期須查閱會員指南。",
+          "quote": "USD 4,000 / HKD 31,200 per policy year",
+          "source_url": "/docs/brochures/bupa-global-hk-elite-202607-leaflet.pdf#page=14",
+          "document_name": "保柏環球香港 Elite 產品冊子（2026年7月）",
+          "page": 14
         }
       ],
       "premium_range": "需向保險公司報價",
@@ -11225,21 +11241,25 @@
       "key_terms": [
         "以上為官方香港產品網頁的 Elite 摘要；實際保障、限制及適用版本以保單和報價為準。",
         "HKX 香港個人投保表列合資格每名付費家長最多兩名未滿10歲子女可免基本保費，須同住並由該家長合法管養；核保附加費另計。",
-        "2025年香港會員指南：產科屬自選。須查承保證書是否已加選，以及列明適用於產科項目的自付額。"
+        "2025年香港會員指南：產科屬自選。須查承保證書是否已加選，以及列明適用於產科項目的自付額。",
+        "2026年7月香港冊子：Elite 日常門診部分嘅專科診症及醫生收費每保單年度最多60次，並受相應門診上限。",
+        "2026年7月香港冊子：住院同日間治療需要預先批核。選用標準醫療網絡後到網絡外醫院，或者只選半私家房但入住私家房，冊子列適用50%共同保險；以指南及承保證書為準。"
       ],
       "exclusions": [
         "2025年香港會員指南：保柏可承保已披露的既有病症（或加費），也可排除指定既有病症或加限制。個別限制列於承保證書。",
-        "2025年香港會員指南：非醫療必需、旨在改變外觀的指定手術及治療不保。"
+        "2025年香港會員指南：非醫療必需、旨在改變外觀的指定手術及治療不保。",
+        "2026年7月香港冊子列明 Elite 另有不保事項，包括指定類別中藥、矯正視力嘅治療／設備／手術，以及承保地域以外嘅治療。"
       ],
       "source_urls": [
         "https://www.bupaglobal.com/en/private-health-insurance/hk",
         "https://www.bupaglobal.com/en/global-intermediary-newsroom/download-centre",
-        "https://docs.navigator-insurance.com/dl/7131.pdf"
+        "https://docs.navigator-insurance.com/dl/7131.pdf",
+        "https://docs.navigator-insurance.com/dl/7606.pdf"
       ],
       "documents_found": [
         "Bupa Global Health Plans 香港產品頁（Elite）"
       ],
-      "note": "以下資料只描述官方香港頁面的 Elite 選項；是否與舊紀錄及具體保單相同，仍須向保柏確認。",
+      "note": "本頁只列保柏環球香港 Elite。2026年7月冊子同2025年會員指南分開標示，各項以保單及承保證書所列適用版本為準。",
       "citations": [
         {
           "claim_summary": "HKX 香港個人投保表列合資格每名付費家長最多兩名未滿10歲子女可免基本保費，須同住並由該家長合法管養；核保附加費另計。",
@@ -11272,12 +11292,37 @@
           "url": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=19",
           "page": 19,
           "quote": "Non-medically essential surgery and   treatment   to alter   your   appearance including abdominoplasty or   treatment   related to or arising from the removal or addition of non-diseased or surplus or fat tissue is not covered."
+        },
+        {
+          "claim_summary": "2026年7月香港冊子：Elite 日常門診部分嘅專科診症及醫生收費每保單年度最多60次，並受相應門診上限。",
+          "claim_field": "key_terms[3]",
+          "document": "保柏環球香港 Elite 產品冊子（2026年7月）",
+          "url": "/docs/brochures/bupa-global-hk-elite-202607-leaflet.pdf#page=13",
+          "page": 13,
+          "quote": "60 visits per policy year"
+        },
+        {
+          "claim_summary": "2026年7月香港冊子列明 Elite 另有不保事項，包括指定類別中藥、矯正視力嘅治療／設備／手術，以及承保地域以外嘅治療。",
+          "claim_field": "exclusions[2]",
+          "document": "保柏環球香港 Elite 產品冊子（2026年7月）",
+          "url": "/docs/brochures/bupa-global-hk-elite-202607-leaflet.pdf#page=16",
+          "page": 16,
+          "quote": "Additional exclusions for Bupa Global Elite Health Plan:   Certain types of Chinese medicines; Treatment equipment or surgery to correct eyesight, Treatment outside area of cover."
+        },
+        {
+          "claim_summary": "2026年7月香港冊子：住院同日間治療需要預先批核。選用標準醫療網絡後到網絡外醫院，或者只選半私家房但入住私家房，冊子列適用50%共同保險；以指南及承保證書為準。",
+          "claim_field": "key_terms[4]",
+          "document": "保柏環球香港 Elite 產品冊子（2026年7月）",
+          "page": 12,
+          "url": "https://docs.navigator-insurance.com/dl/7606.pdf#page=12",
+          "quote": ""
         }
       ],
       "review_notes": [
         "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-02：原紀錄混合 Elite／Ultimate 並以另一項 Bupa VHIS 文件充當來源；現只列香港產品頁可核實的 Elite 摘要。保單手冊、不保事項及個人保費尚待逐項確認。",
-        "2026-12-04：已核保柏香港 2025-06-16 會員指南及 2026 年投保表的文件身份；指南逐條區分適用版本，未能確認更近期指南或每份承保證書。"
+        "2026-12-04：已核保柏香港 2025-06-16 會員指南及 2026 年投保表的文件身份；指南逐條區分適用版本，未能確認更近期指南或每份承保證書。",
+        "2026-12-04：增補2026年7月香港產品冊子。基本保費仍以個人報價，選購項目及限制須查當期會員指南和承保證書。"
       ],
       "record_status": "unverified",
       "official_buy_url": "https://www.bupaglobal.com/en/private-health-insurance/hk"
@@ -11812,12 +11857,9 @@
       "category": "high-end-medical",
       "insurer": "Manulife",
       "insurer_zh": "宏利保險",
-      "product_name": "Manulife Supreme Healthcare Plan",
-      "product_name_zh": "宏利「宏達醫療計劃」（Manulife Supreme Healthcare）",
-      "plan_tiers": [
-        "環球計劃（保障額待核實）",
-        "半球計劃（保障額待核實）"
-      ],
+      "product_name": "Manulife high-end medical (original product unverified)",
+      "product_name_zh": "宏利香港高端醫療（原產品名稱待核）",
+      "plan_tiers": [],
       "coverage": [
         {
           "item": "每年保障限額",
@@ -11984,24 +12026,18 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "未能確認舊記錄「宏達醫療計劃」嘅相符香港產品。原投保入口屬宏利「晉悅」自願醫保 F00041，相關證據見宏利自願醫保條目。"
+        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
       ],
-      "exclusions": [
-        "投保前已有疾病",
-        "非醫療必要性手術"
-      ],
-      "source_urls": [
-        "https://www.manulife.com.hk/zh-hk/individual/products/health.html"
-      ],
-      "documents_found": [
-        "宏利宏達醫療計劃簡介"
-      ],
-      "note": "宏利獨立高端醫療產品。",
+      "exclusions": [],
+      "source_urls": [],
+      "documents_found": [],
+      "note": "舊記錄稱「宏達醫療計劃」。宏利官方資料分別列有香港「晉悅」自願醫保 F00041 同澳門「晉悅」醫療保障計劃；原香港產品身份待確認。",
       "citations": [],
       "official_buy_url": "",
       "promo": null,
       "review_notes": [
-        "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。"
+        "2026-10-02：隔離 20 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
       ],
       "record_status": "unverified"
     },
@@ -12081,8 +12117,8 @@
       "category": "top-up-medical",
       "insurer": "AXA",
       "insurer_zh": "安盛保險",
-      "product_name": "AXA Smart Excess Medical Plan",
-      "product_name_zh": "AXA安盛「守慧附加差額」醫療保險（Smart Excess）",
+      "product_name": "AXA supplementary medical (original product unverified)",
+      "product_name_zh": "安盛香港補充醫療（原產品名稱待核）",
       "plan_tiers": [],
       "coverage": [
         {
@@ -12234,24 +12270,18 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "未能確認「守慧附加差額」為安盛香港同名補充醫療產品。安盛「守慧」同「智尊守慧」屬個人自願醫保，舊記錄所列85%未有相符證據。"
+        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
       ],
-      "exclusions": [
-        "美容及非醫療需要手術",
-        "投保前嚴重未申報疾病"
-      ],
-      "source_urls": [
-        "https://www.axa.com.hk/zh/smart-excess"
-      ],
-      "documents_found": [
-        "AXA守慧附加差額醫療保單簡介"
-      ],
-      "note": "安盛專為白領上班族配置之超額差額補助險。",
+      "exclusions": [],
+      "source_urls": [],
+      "documents_found": [],
+      "note": "舊記錄稱「守慧附加差額」；安盛香港官方「守慧」屬自願醫保，原補充醫療產品及發行渠道待確認。",
       "citations": [],
       "official_buy_url": "",
       "promo": null,
       "review_notes": [
-        "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。"
+        "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
       ],
       "record_status": "unverified"
     },
@@ -12721,11 +12751,9 @@
       "category": "top-up-medical",
       "insurer": "Cigna",
       "insurer_zh": "信諾環球",
-      "product_name": "Cigna Supplementary Medical / SMM Plus",
-      "product_name_zh": "信諾「附加醫療保障」SMM Plus",
-      "plan_tiers": [
-        "SMM Plus 升級版（保障額待核實）"
-      ],
+      "product_name": "Cigna supplementary medical (original product unverified)",
+      "product_name_zh": "信諾香港補充醫療（原產品名稱待核）",
+      "plan_tiers": [],
       "coverage": [
         {
           "item": "每年最高賠償限額",
@@ -12876,24 +12904,18 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "信諾香港「升級醫療保」及認可 F00012 靈活計劃（附加醫療保障）各有文件。尚未證實舊記錄所列 SMM Plus 嘅產品身份及渠道。"
+        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
       ],
-      "exclusions": [
-        "非醫療必須檢查",
-        "未經第一承保人審核之單據"
-      ],
-      "source_urls": [
-        "https://www.cigna.com.hk/"
-      ],
-      "documents_found": [
-        "信諾附加醫療保障產品資料"
-      ],
-      "note": "外企高管與上班族常用之 Top-up 方案。",
+      "exclusions": [],
+      "source_urls": [],
+      "documents_found": [],
+      "note": "舊記錄稱 SMM Plus。信諾「升級醫療保」及 F00012 靈活計劃（附加醫療保障）各有官方記錄；未能確認原產品身份。",
       "citations": [],
       "official_buy_url": "",
       "promo": null,
       "review_notes": [
-        "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。"
+        "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
       ],
       "record_status": "unverified"
     },
@@ -12902,11 +12924,9 @@
       "category": "top-up-medical",
       "insurer": "FWD",
       "insurer_zh": "富衛保險",
-      "product_name": "FWD Supplementary Medical Benefit / Smart Top-up",
-      "product_name_zh": "FWD富衛「補足您」超額補充醫療（FWD Top-up）",
-      "plan_tiers": [
-        "補足您計劃（保障額待核實）"
-      ],
+      "product_name": "FWD supplementary medical (original product unverified)",
+      "product_name_zh": "富衛香港補充醫療（原產品名稱待核）",
+      "plan_tiers": [],
       "coverage": [
         {
           "item": "每年最高賠償限額",
@@ -13057,23 +13077,19 @@
       "premium_available": false,
       "premium_notes": "舊參考金額來源不足，已隔離；未完成現行條款覆核。",
       "key_terms": [
-        "原投保入口屬富衛「更衛您」個人自願醫保，未能對應所列「補足您」僱員附加保障。"
+        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
       ],
-      "exclusions": [
-        "非醫療必須程序",
-        "未經第一保險人結算之費用"
-      ],
+      "exclusions": [],
       "source_urls": [],
-      "documents_found": [
-        "FWD補足您產品小冊子"
-      ],
-      "note": "富衛為打工仔度身訂做之高性價比 Top-up 方案。",
+      "documents_found": [],
+      "note": "舊記錄稱「補足您」。原入口對應富衛另一款自願醫保。未能確認原補充醫療產品、級別或渠道。",
       "citations": [],
       "official_buy_url": "",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 18 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
-        "2026-12-04：原補充醫療來源轉到富衛的 /zh/404/ 頁，已撤下。仍未取得同款香港保單。"
+        "2026-12-04：原補充醫療來源轉到富衛的 /zh/404/ 頁，已撤下。仍未取得同款香港保單。",
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
       ],
       "record_status": "unverified"
     },
@@ -20434,7 +20450,7 @@
       "insurer": "Blue",
       "insurer_zh": "Blue 保險",
       "product_name": "WeCare 109% Refundable Critical Illness Protector",
-      "product_name_zh": "「WeCare 109% 回贈危疾保」（數碼保險業界首個可回贈危疾產品）",
+      "product_name_zh": "WeCare 109% 回贈危疾保險",
       "plan_tiers": [
         "WeCare 109% 回贈危疾保"
       ],
@@ -20457,11 +20473,11 @@
         },
         {
           "item": "WeCare 109% 期滿保費回贈",
-          "limit": "保單到期時為已繳總保費109%；其他終止情況按年度退還百分比計算，保費徵費不予退還，詳見條款。",
-          "source_url": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf#page=2",
-          "document_name": "Blue WeCare 109% Product Summary BBNRCR00-PSEN-20261112（香港，2026年11月）",
-          "page": 2,
-          "quote": "At policy maturity date 109%"
+          "limit": "保單維持至期滿且保障期內未曾就受保危疾成功索償，可獲已繳總保費109%回贈。提早終止嘅退款按保單年度及適用條款計算，保費徵費不予退還。",
+          "source_url": "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-insurance-plan",
+          "document_name": "Blue 香港 WeCare 109% 回贈危疾保險官方產品頁",
+          "page": null,
+          "quote": "於保障期內就受保危疾保障成功索償"
         },
         {
           "item": "WeCare 109% 恩恤身故賠償",
@@ -20581,12 +20597,13 @@
         "詳細不保事項載於保單條款（Blue 官網提供保單條款下載）"
       ],
       "source_urls": [
-        "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan",
+        "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-insurance-plan",
         "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
         "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf"
       ],
       "documents_found": [
-        "Blue 官方產品專頁：WeCare 三合一全面保（WeCare 3-in-1 Protector，blue.com.hk）"
+        "Blue 香港 WeCare 109% 產品概要（2026-11-12，官網索引）",
+        "Blue 香港 WeCare 109% 保單樣本（2026-07-07，官網索引）"
       ],
       "citations": [
         {
@@ -20607,11 +20624,11 @@
         },
         {
           "claim_field": "coverage",
-          "claim_summary": "WeCare 109% 期滿回贈109%已繳保費",
-          "document": "Blue WeCare 109% Product Summary BBNRCR00-PSEN-20261112（香港，2026年11月）",
-          "page": 2,
-          "quote": "At policy maturity date 109%",
-          "url": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf"
+          "claim_summary": "保單維持至期滿且保障期內未曾就受保危疾成功索償，可獲已繳總保費109%回贈。提早終止嘅退款按保單年度及適用條款計算，保費徵費不予退還。",
+          "document": "Blue 香港 WeCare 109% 回贈危疾保險官方產品頁",
+          "page": null,
+          "quote": "於保障期內就受保危疾保障成功索償",
+          "url": "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-insurance-plan"
         },
         {
           "claim_summary": "WeCare 109%：危疾／特別疾病等候期為60個曆日，按保單所列起算日及病徵條款處理。",
@@ -20627,10 +20644,11 @@
       "review_notes": [
         "2026-12-02：核對WeCare 109%現行產品概要之危疾及特別疾病賠償；此紀錄另含其他計劃，其餘條款及保費仍需逐條核實。",
         "2026-12-02：缺少對應官方證據或與現行資料衝突的舊主張已移除；其他未逐項核實的資料仍需覆核。",
-        "2026-12-04：移除前版本混入的 3-in-1 90日不保；改以 WeCare 109% 官方摘要60日等候期及同款樣本恩恤身故條款。兩份原檔下載仍受阻。"
+        "2026-12-04：移除前版本混入的 3-in-1 90日不保；改以 WeCare 109% 官方摘要60日等候期及同款樣本恩恤身故條款。兩份原檔下載仍受阻。",
+        "2026-12-04：按 Blue 香港同款產品頁核對期滿回贈資格，移除錯列嘅三合一文件名及2021年版本標籤。現行概要同主約原檔仍待下載。"
       ],
       "record_status": "unverified",
-      "source_document_version": "BBNRCR00-PSTC-211202",
+      "source_document_version": "BBNRCR00-PSEN-20261112（產品概要索引；完整現行主約待核）",
       "last_verified_at": "2026-10-29"
     },
     {
@@ -23835,11 +23853,11 @@
         },
         {
           "item": "全球緊急援助（住院保證金、緊急醫療運送、近親探望、休養住宿）",
-          "limit": "適用",
-          "source_url": "/docs/brochures/dahsinginsurance-proposal_form.pdf#page=2",
-          "document_name": "大新保險「心意保」個人意外保障計劃投保申請書（proposal_form.pdf）",
-          "page": 2,
-          "quote": "Types of Plan 計劃類別 A B DIY自訂 Total Annual Premium (per Person) 每年保費(每人) ☐ 900 ☐ 1,700 ☐ ______"
+          "limit": "大新銀行頁所連 PAP032024：香港以外受保意外可使用指定緊急援助。經醫生及公司批准嘅住院按金保證最高 HK$40,000，按金本身由受保人負責，另獲基本保障承保嘅情況除外。緊急援助各項合計上限 HK$2,000,000。",
+          "source_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf#page=6",
+          "document_name": "大新銀行產品頁所連「心意保」保單條款 PAP032024（官方索引）",
+          "page": 6,
+          "quote": ""
         },
         {
           "item": "無索償額外保障",
@@ -23909,20 +23927,23 @@
         "大新銀行冊子：暫時傷殘不適用於家庭主婦、義工、非在職人士、退休人士、未滿18歲或逾70歲的人士。",
         "失蹤推定及自動續保細節，須查閱同渠道簽發保單。",
         "由大新銀行作持牌保險代理分銷（FA3022）",
-        "大新銀行2024年冊子的參考年保費為 A 計劃 HK$900、B 計劃 HK$1,700，自訂個別計算。71歲或以上只限續保；現行保費按報價。"
+        "大新銀行2024年冊子的參考年保費為 A 計劃 HK$900、B 計劃 HK$1,700，自訂個別計算。71歲或以上只限續保；現行保費按報價。",
+        "PAP032024 第8條：如意外可能引致索償，應於事故後30日內向大新提交意外及受傷詳情，並盡快取得和遵從適當醫療意見。"
       ],
       "exclusions": [
         "投保書聲明不得從事：競速（徒步或游泳除外）、離地30呎或以上高空工作、機組/船員、水底或地底工作、商業潛水、職業體育或藉運動賺取收入、進入/工作於建築工地、武裝部隊或紀律部隊、維修或操作機械（診所/美容/髮型屋/辦公室日常除外）、金屬加工或焊接、爆炸品處理、電單車或商業駕駛、演員/專業體育教練/戰地記者/娛樂場所（酒吧、夜總會、卡拉OK、麻雀館）",
         "其他不保事項及批註須查閱發單版本；銀行產品頁所連主約仍待核實。",
         "年齡限制：保險期首日須介乎6個月至70歲",
         "大新銀行冊子：列出受藥物或酒精影響的不保，以及處方藥物和索償人可合理證明傷亡非醉酒所致的例外。",
-        "大新銀行冊子：投保前已存在的症狀除外。"
+        "大新銀行冊子：投保前已存在的症狀除外。",
+        "PAP032024 全球緊急援助：未獲指定服務商和保險公司批准及安排嘅服務開支不保；已包括於原行程費用或無須由受保人繳付嘅其他服務費用亦不保。"
       ],
       "source_urls": [
         "https://www.dahsing.com/html/tc/insurance/general_insurance/personal_protector_insurance_plan.html",
         "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/PA.pdf",
         "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PPA/proposal_form.pdf",
-        "https://www.dahsing.com/pdf/wm/WMD_GI_Personal_Protector_tc.pdf"
+        "https://www.dahsing.com/pdf/wm/WMD_GI_Personal_Protector_tc.pdf",
+        "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf"
       ],
       "documents_found": [
         "大新銀行香港產品頁（分銷）",
@@ -24082,6 +24103,22 @@
           "url": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=5",
           "page": 5,
           "quote": "任何投保前已存在的症狀"
+        },
+        {
+          "claim_summary": "PAP032024 第8條：如意外可能引致索償，應於事故後30日內向大新提交意外及受傷詳情，並盡快取得和遵從適當醫療意見。",
+          "claim_field": "key_terms[8]",
+          "document": "大新銀行產品頁所連「心意保」保單條款 PAP032024（官方索引）",
+          "page": 5,
+          "url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf#page=5",
+          "quote": ""
+        },
+        {
+          "claim_summary": "PAP032024 全球緊急援助：未獲指定服務商和保險公司批准及安排嘅服務開支不保；已包括於原行程費用或無須由受保人繳付嘅其他服務費用亦不保。",
+          "claim_field": "exclusions[5]",
+          "document": "大新銀行產品頁所連「心意保」保單條款 PAP032024（官方索引）",
+          "page": 7,
+          "url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20%28%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE%29.pdf#page=7",
+          "quote": ""
         }
       ],
       "official_buy_url": "https://www.dahsing.com/html/tc/insurance/general_insurance/personal_protector_insurance_plan.html",
@@ -24089,7 +24126,8 @@
       "review_notes": [
         "2026-10-02：隔離 3 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
         "2026-12-02：部分舊主張欠缺此計劃專屬證據而隔離；具體活動及保障須依保單核實。",
-        "2026-12-04：銀行冊子資料按渠道獨立標示；直銷 042024 及銀行冊子不作即時報價。銀行正式保單的原有及標題網址均未能下載。"
+        "2026-12-04：銀行冊子資料按渠道獨立標示；直銷 042024 及銀行冊子不作即時報價。銀行正式保單的原有及標題網址均未能下載。",
+        "2026-12-04：以大新銀行所連 PAP032024 官方索引核對意外通知及全球緊急援助限制。此連結原檔仍回覆403，新增為外部原文連結。"
       ],
       "record_status": "unverified"
     },
@@ -26889,11 +26927,11 @@
         },
         {
           "item": "自身汽車損毀",
-          "limit": "只限綜合保險",
-          "source_url": "https://www.msig.com.hk/zh-hant/personal-insurance/private-motor-car",
-          "document_name": "MSIG 私家車保險官方產品頁（msig.com.hk/zh-hant/personal-insurance/private-motor-car）",
-          "page": null,
-          "quote": "第三者保險 因您的汽車意外引致第三者身體受傷或死亡或財物毀壞，保障高達港幣100,000,000元"
+          "limit": "直銷 H56 投保書：綜合保險車損賠償上限，為事故時合理市值與投保時申報估值兩者較低者；適用墊底費及其他條款按保單。",
+          "source_url": "/docs/brochures/msig-hk-direct-private-motor-proposal-202503.pdf#page=2",
+          "document_name": "MSIG 香港直銷私家車投保書 H56 (AC/03-25)",
+          "page": 2,
+          "quote": "the reasonable market value of the motor car at the time of its loss or damage; or (b) the estimated value of the motor car that you supply in this proposal form whichever is the lesser amount"
         },
         {
           "item": "無索償折扣（NCD）保障",
@@ -27001,7 +27039,9 @@
         "中英文版本如有歧義，以英文版本為準",
         "渣打 DMOCG13Z：自身車損賠償以事故時合理市值及承保表所列車輛估值較低者為上限。",
         "星展 DMOCG13：如受保車損令車輛不能行駛，保護、拖往最近修理廠及指定送回費用受已同意修理費20%上限限制。",
-        "星展 DMOCG13：第 III 節每宗事故醫療費上限以承保表列明的金額為準。"
+        "星展 DMOCG13：第 III 節每宗事故醫療費上限以承保表列明的金額為準。",
+        "直銷 H56 投保書：投保司機超過兩名須另繳保費。",
+        "直銷 H56 投保書：申報無索償折扣時須連同正本證明一併提交。"
       ],
       "exclusions": [
         "詳細不保事項以保單條款為準（官方產品頁僅為摘要）",
@@ -27015,7 +27055,8 @@
         "https://insure.msig.hk/SCB/en/motor-insurance",
         "https://insure.msig.hk/SCB/upload/pdf/DMOCG13Z.PDF",
         "https://www.dbs.com.hk/corporate/solutions/general-insurance/private-motor-car-insurance",
-        "https://insure.msig.hk/DBS/upload/pdf/DMOCG13.PDF"
+        "https://insure.msig.hk/DBS/upload/pdf/DMOCG13.PDF",
+        "https://www.msig.com.hk/sites/msig_hk/files/H56_Private_Motor_Car_Insurance_Proposal_Form_Mar_2025_0.pdf"
       ],
       "documents_found": [
         "MSIG 香港私家車直銷產品頁及2025年3月投保書",
@@ -27142,13 +27183,30 @@
           "url": "/docs/brochures/msig-hk-dbs-motor-dmocg13.pdf#page=1",
           "page": 1,
           "quote": "used for hire or reward racing pacemaking reliability trial speed testing or used for any purpose in connection with the Motor Trade."
+        },
+        {
+          "claim_summary": "直銷 H56 投保書：投保司機超過兩名須另繳保費。",
+          "claim_field": "key_terms[6]",
+          "document": "MSIG 香港直銷私家車投保書 H56 (AC/03-25)",
+          "url": "/docs/brochures/msig-hk-direct-private-motor-proposal-202503.pdf#page=2",
+          "page": 2,
+          "quote": "If more than 2 drivers are insured, additional premium will be required."
+        },
+        {
+          "claim_summary": "直銷 H56 投保書：申報無索償折扣時須連同正本證明一併提交。",
+          "claim_field": "key_terms[7]",
+          "document": "MSIG 香港直銷私家車投保書 H56 (AC/03-25)",
+          "url": "/docs/brochures/msig-hk-direct-private-motor-proposal-202503.pdf#page=3",
+          "page": 3,
+          "quote": "Documentary proof (original copy) of no claim discount is mandatory and must accompany this proposal."
         }
       ],
       "official_buy_url": "https://www.msig.com.hk/zh-hant/personal-insurance/private-motor-car",
       "promo": null,
       "review_notes": [
         "2026-10-02：隔離 6 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
-        "2026-12-04：分開核對直銷網頁、渣打 DMOCG13Z 和星展 DMOCG13；清走報價欄跨渠道舊優惠及保障額。直銷完整保單和其附表仍待查。"
+        "2026-12-04：分開核對直銷網頁、渣打 DMOCG13Z 和星展 DMOCG13；清走報價欄跨渠道舊優惠及保障額。直銷完整保單和其附表仍待查。",
+        "2026-12-04：直銷 H56 投保書嘅車損上限、司機加費及無索償折扣所需文件已獨立核對；未取得直銷簽發主約。"
       ],
       "record_status": "unverified",
       "note": "保障表按 MSIG 香港直銷產品摘要。以下銀行條款只供對照同渠道同版號；AEON 舊保單及直銷保單以當時簽發的條款及批註為準。"
@@ -31842,11 +31900,13 @@
         "投保年齡18–65歲；保單於受保人年滿75歲的保單週年日終止。",
         "續保受保單終止條件約束；保險公司可按條款發出30日通知終止，非無條件保證續保。",
         "除指定傳染病及恩恤身故保障的例外外，保單一般只支付一項主要保障。",
-        "第4.1條：須在可行下盡快提出索償及交證明，索償證明須於索償事故起計90日內提交。"
+        "第4.1條：須在可行下盡快提出索償及交證明，索償證明須於索償事故起計90日內提交。",
+        "TA3.PP.01 第8.6條：永久遷離香港，或在港外連續逗留180日或以上，須在變更後30個工作日內通知 Blue；按該條款終止保障及退還未滿期保費。"
       ],
       "exclusions": [
         "除恩恤身故保障外，保單列明的不保事項包括故意自傷或自殺、違法行為、戰爭或暴亂、受酒精或藥物影響，以及投保前已有病症。",
-        "指定航空活動及專業或半專業運動員參與、練習或訓練嘅運動一般不保。航空例外限乘坐指定合資格商業航班嘅付費乘客；上述不保事項須按第3.1條及恩恤身故例外理解。"
+        "指定航空活動及專業或半專業運動員參與、練習或訓練嘅運動一般不保。航空例外限乘坐指定合資格商業航班嘅付費乘客；上述不保事項須按第3.1條及恩恤身故例外理解。",
+        "TA3.PP.01 第8.6條：永久遷離香港或在港外連續逗留180日或以上，如無通知 Blue，保險公司按條款可拒絕索償同終止保單。"
       ],
       "documents_found": [
         "Blue 香港官方 WeCare 個人意外保專頁（2025-2026 版，blue.com.hk）",
@@ -31889,6 +31949,22 @@
           "document": "Blue 香港 WeCare 個人意外保障計劃 1（TA3.PP.01）",
           "page": 4,
           "url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "quote": ""
+        },
+        {
+          "claim_summary": "TA3.PP.01 第8.6條：永久遷離香港，或在港外連續逗留180日或以上，須在變更後30個工作日內通知 Blue；按該條款終止保障及退還未滿期保費。",
+          "claim_field": "key_terms[4]",
+          "document": "Blue 香港 WeCare 個人意外保障計劃1 TA3.PP.01（官方索引）",
+          "page": 8,
+          "url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
+          "quote": ""
+        },
+        {
+          "claim_summary": "TA3.PP.01 第8.6條：永久遷離香港或在港外連續逗留180日或以上，如無通知 Blue，保險公司按條款可拒絕索償同終止保單。",
+          "claim_field": "exclusions[2]",
+          "document": "Blue 香港 WeCare 個人意外保障計劃1 TA3.PP.01（官方索引）",
+          "page": 9,
+          "url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=9",
           "quote": ""
         }
       ],
@@ -31957,7 +32033,8 @@
       "review_notes": [
         "2026-12-02：以官網目前連結的PA1摘要TA3.PS.01及保單TA3.PP.01核對所列內容；舊紀錄未寫明計劃編號，與PA1的歷史對應關係仍待確認，故維持未核實。未找到固定保費表。",
         "2026-12-02：Blue產品頁及所連結PDF的可讀擷取為2026-11-07快取；即日直接下載受阻，最新文件版本仍需向保險公司確認。",
-        "2026-12-04：同款 TA3.PP.01 官方索引第4頁已覆核時限及第3.1條適用範圍；原檔連結回覆403，未加站內高亮。"
+        "2026-12-04：同款 TA3.PP.01 官方索引第4頁已覆核時限及第3.1條適用範圍；原檔連結回覆403，未加站內高亮。",
+        "2026-12-04：按 Blue 香港官方索引第8及9頁核對居住地限制；原始 PDF 仍回覆403。"
       ]
     },
     {
@@ -33337,19 +33414,22 @@
         "家傭投保年齡18至65歲",
         "起保首15天為免責等候期，保障項目2、3、4、6及8在限期內暫停生效",
         "保障外籍家傭；產品頁為摘要，完整保障及條款以保險單為準",
-        "工銀亞洲舊分銷冊子的牙科保障上限與中國太平香港官網摘要有差異；各渠道以所持版本及承保表為準。"
+        "工銀亞洲舊冊子牙科上限為每12個月 HK$2,000；網站直銷摘要依中國太平香港官網所列 HK$1,500，渠道及版本各以承保表為準。",
+        "工銀亞洲舊冊子：首15日等候期內，保障項目第（二）、（三）、（四）、（六）及（八）暫停生效。"
       ],
       "exclusions": [
         "所有保障的主要除外責任包括保險生效前已存在的傷病、懷孕或生育等；詳細情況以保單為準",
         "門診、外科及住院費用另有精神病、先天性異常、心臟病及癌病等指定不保事項；須核對完整條款",
         "個人意外保障不包括指定賽車、騎術比賽及使用供氧設備的水中活動；並限休假日意外",
-        "牙科除外包括口腔檢查、洗牙及牙冠等；其他除外責任以保單為準"
+        "牙科除外包括口腔檢查、洗牙及牙冠等；其他除外責任以保單為準",
+        "工銀亞洲舊冊子嘅牙科保障不包括口腔檢查、洗牙、磨牙、牙冠、牙橋、牙箍及假牙等。"
       ],
       "documents_found": [
         "中國太平保險（香港）「家傭綜合保險」產品頁（未列文件版本；2026-12-02查閱）"
       ],
       "source_urls": [
-        "https://www.hk.cntaiping.com/product/110856.html"
+        "https://www.hk.cntaiping.com/product/110856.html",
+        "https://www.icbcasia.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPHelper.pdf"
       ],
       "citations": [
         {
@@ -33383,6 +33463,30 @@
           "page": 1,
           "url": "https://www.icbcasia.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPHelper.pdf",
           "quote": ""
+        },
+        {
+          "claim_summary": "工銀亞洲舊冊子：首15日等候期內，保障項目第（二）、（三）、（四）、（六）及（八）暫停生效。",
+          "claim_field": "key_terms[4]",
+          "document": "中國太平香港／工銀亞洲家傭綜合保險（舊分銷冊子）",
+          "url": "/docs/brochures/china-taiping-icbc-hk-domestic-helper-archive.pdf#page=1",
+          "page": 1,
+          "quote": "受保障家傭在起保日起計的首十五天為保險公司的免責等候期， 在免責等候期內，保單保障範圍的第(二)、(三)、(四)、(六)及(八) 項暫停生效。"
+        },
+        {
+          "claim_summary": "工銀亞洲舊冊子牙科上限為每12個月 HK$2,000；網站直銷摘要依中國太平香港官網所列 HK$1,500，渠道及版本各以承保表為準。",
+          "claim_field": "key_terms[3]",
+          "document": "中國太平香港／工銀亞洲家傭綜合保險（舊分銷冊子）",
+          "url": "/docs/brochures/china-taiping-icbc-hk-domestic-helper-archive.pdf#page=1",
+          "page": 1,
+          "quote": "(四) 牙科費用：  受保障家傭因牙齒疾患所引致之醫療費用，可獲醫療費用的三份之二 賠償，在12個月保險期限內的最高總賠償額為HK$2,000。"
+        },
+        {
+          "claim_summary": "工銀亞洲舊冊子嘅牙科保障不包括口腔檢查、洗牙、磨牙、牙冠、牙橋、牙箍及假牙等。",
+          "claim_field": "exclusions[4]",
+          "document": "中國太平香港／工銀亞洲家傭綜合保險（舊分銷冊子）",
+          "url": "/docs/brochures/china-taiping-icbc-hk-domestic-helper-archive.pdf#page=1",
+          "page": 1,
+          "quote": "口腔檢查、洗牙、磨牙、鑲裝牙冠、牙橋、牙箍及假牙等。"
         }
       ],
       "coverage": [
@@ -33480,26 +33584,17 @@
       "id": "life-generali",
       "category": "life",
       "insurer": "Generali",
-      "product_name": "Generali Term Life Plan",
-      "product_name_zh": "忠意保險「精選定期壽險」",
-      "plan_tiers": [
-        "計劃級別未核實"
-      ],
+      "product_name": "Generali term life (original product unverified)",
+      "product_name_zh": "忠意香港定期壽險（原產品名稱待核）",
+      "plan_tiers": [],
       "premium_range": "保費未核實",
       "premium_notes": "未找到與此紀錄明確對應的現行官方保費表或報價。",
       "key_terms": [
-        "產品身份及保障條款未核實，請向保險公司查詢。"
+        "原產品身份待確認，保障、級別同保費待對應嘅香港保單及報價。"
       ],
-      "exclusions": [
-        "不保事項未核實，請向保險公司索取完整保單條款。"
-      ],
-      "documents_found": [
-        "忠意保險官方「精選定期壽險」官方產品專頁（2025-2026 現行版，generali.com.hk）",
-        "Generali Term Life Policy Provisions"
-      ],
-      "source_urls": [
-        "https://www.generali.com.hk/EN_US/life-protection/lion-master-term-life-plan"
-      ],
+      "exclusions": [],
+      "documents_found": [],
+      "source_urls": [],
       "citations": [],
       "coverage": [
         {
@@ -33510,10 +33605,12 @@
       "insurer_zh": "忠意保險",
       "review_notes": [
         "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
-        "2026-12-02：官方列有LionMaster，但未確認與「精選定期壽險」為同一產品。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。"
+        "2026-12-02：官方列有LionMaster，但未確認與「精選定期壽險」為同一產品。 原數字、優惠及投保入口已隔離；所列網址只供產品身份調查，並非此紀錄的保障證據。未找到文件不代表產品停售。",
+        "2026-12-04：原名稱、適用對象、級別及不保事項欠同款香港條款支持，已撤下。用作辨認近似產品嘅官方來源見今輪核對記錄。"
       ],
       "record_status": "unverified",
-      "premium_available": false
+      "premium_available": false,
+      "note": "舊記錄用嘅「精選定期壽險」係宏利香港 ManuTerm 正式名稱。忠意 LionMaster 官方中文名稱為「智勝保險計劃」，原記錄嘅忠意保單待確認。"
     },
     {
       "id": "life-chubb-life",

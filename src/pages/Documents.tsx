@@ -442,14 +442,14 @@ export default function Documents() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <span>{target.local ? "鏡像原檔" : "官方來源網站"}</span>
+                    <span>{target.local ? "鏡像原檔" : "來源網站"}</span>
                     <ExternalLink size={12} />
                   </a>
                 )}
                 {selected?.review && (
                   <a className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-bold"
                     href={selected.review.source} target="_blank" rel="noopener noreferrer">
-                    官方文件 <ExternalLink size={12} />
+                    核對來源 <ExternalLink size={12} />
                   </a>
                 )}
                 {selected && (

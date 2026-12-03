@@ -52,9 +52,9 @@ export default function ExclusionsSection({
       >
         <p className="flex items-start gap-2 text-small text-ink-soft">
           <TriangleAlert size={16} className="mt-[2px] shrink-0 text-amber" aria-hidden="true" />
-          {scopeName && exclusions.length === 0
-            ? "暫未有可確認屬於呢個計劃嘅不保摘要。請查閱官方保單。"
-            : "節錄；完整不保以保單條款為準。主題檢索唔代表已證實不保。"}
+          {exclusions.length === 0
+            ? "暫未有可核對嘅不保摘要。請查閱適用保單。"
+            : "節錄；完整不保以適用保單為準。"}
         </p>
         <ul
           className={cn(

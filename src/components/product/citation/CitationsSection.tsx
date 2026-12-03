@@ -21,7 +21,7 @@ const COLLAPSE_THRESHOLD = 8;
 const HIGHLIGHT_MS = 2000;
 
 /**
- * 頁尾「資料出處」：每條資料嘅官方文件原文出處（文件 + 頁碼 + 原文）。
+ * 頁尾「資料出處」：每條資料嘅原文出處（文件 + 頁碼 + 原文）。
  * 幼線卡列表，按 claim_field 分組；多於 8 條預設收摺；
  * 內文 CitationRef click 會捲到對應卡並短暫高亮（jade-wash 閃爍）。
  * 產品無 citations 時由 ProductDetail 判斷唔渲染呢個 section。
@@ -68,7 +68,7 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
       <SectionHeading index="06" title="資料出處" />
       <p className="-mt-3 mb-6 flex items-center gap-2 text-small text-ink-faint">
         <Stamp size={14} className="shrink-0 text-jade" aria-hidden="true" />
-        以下係呢頁資料嘅官方文件原文出處（共 {total} 條）
+        以下係呢頁資料嘅原文出處（共 {total} 條）
       </p>
 
       <motion.div
@@ -122,7 +122,7 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
       )}
 
       <p className="mt-4 text-small text-ink-faint">
-        引文為官方文件原文節錄，連結將於新分頁開啟；內容以保險公司正式文件為準。
+        引文按個別資料來源節錄。完整保障及賠償條件以適用保單為準。
       </p>
     </div>
   );

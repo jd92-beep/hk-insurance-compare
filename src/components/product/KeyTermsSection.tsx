@@ -130,7 +130,7 @@ export default function KeyTermsSection({
       </motion.ul>
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1">
         <p className="text-small text-ink-faint">
-          官方文件節錄；完整條款以保單原文為準。詞義僅供參考。
+          條款摘要及來源節錄。完整條款以適用保單為準。
         </p>
         <GlossaryMoreLink />
       </div>

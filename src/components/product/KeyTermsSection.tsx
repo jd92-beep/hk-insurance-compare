@@ -6,6 +6,8 @@ import SectionHeading, {
   EASE_OUT_EXPO,
 } from "@/components/product/SectionHeading";
 import CitationRef from "@/components/product/citation/CitationRef";
+import ClauseSourceLink from "@/components/product/citation/ClauseSourceLink";
+import type { ClauseSource } from "@/components/product/citation/clause-source";
 import type { CitationEntry } from "@/components/product/citation/citation-utils";
 import { GlossaryMoreLink, GlossaryText } from "@/components/guides/GlossaryTerm";
 import { cn } from "@/lib/utils";
@@ -20,10 +22,14 @@ const QUART_CSS = `cubic-bezier(${EASE_IN_OUT_QUART.join(",")})`;
  */
 export default function KeyTermsSection({
   terms,
+  sourceLinks,
   citationEntries,
+  scopeName,
 }: {
   terms: string[];
+  sourceLinks: ClauseSource[];
   citationEntries?: CitationEntry[];
+  scopeName?: string;
 }) {
   const [open, setOpen] = useState<ReadonlySet<number>>(() => new Set([0]));
 
@@ -40,9 +46,12 @@ export default function KeyTermsSection({
     <div>
       <SectionHeading
         index="04"
-        title="主要條款"
+        title={scopeName ? `${scopeName}主要條款` : "主要條款"}
         aside={citationEntries && <CitationRef entries={citationEntries} />}
       />
+      {scopeName && terms.length === 0 && (
+        <p className="mb-3 text-ink-soft">暫未有可確認屬於呢個計劃嘅條款摘要。請查閱官方保單。</p>
+      )}
       <motion.ul
         initial="hidden"
         whileInView="show"
@@ -82,6 +91,7 @@ export default function KeyTermsSection({
                       "grid transition-all",
                       isOpen ? "grid-rows-[0fr] opacity-0" : "grid-rows-[1fr] opacity-100",
                     )}
+                    aria-hidden={isOpen}
                     style={{ transitionDuration: "350ms", transitionTimingFunction: QUART_CSS }}
                   >
                     <span className="block overflow-hidden">
@@ -94,6 +104,7 @@ export default function KeyTermsSection({
                       "grid transition-all",
                       isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0",
                     )}
+                    aria-hidden={!isOpen}
                     style={{ transitionDuration: "350ms", transitionTimingFunction: QUART_CSS }}
                   >
                     <span className="block overflow-hidden">
@@ -110,6 +121,9 @@ export default function KeyTermsSection({
                   aria-hidden="true"
                 />
               </button>
+              <div className="ml-8">
+                <ClauseSourceLink source={sourceLinks[i]} claim={term} />
+              </div>
             </motion.li>
           );
         })}

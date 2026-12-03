@@ -2,9 +2,8 @@ import VerifiedPromotion from "@/components/VerifiedPromotion";
 import { purchaseUrl } from "@/lib/product-availability";
 import { quotePathway } from "@/lib/quote-pathway";
 import { ExternalLink, FileText } from "lucide-react";
-import type { Product } from "@/types/insurance";
+import type { CoverageItem, Product } from "@/types/insurance";
 import type { PlanTierItem } from "@/components/product/plan-parser";
-import { extractTierCoverageLimit } from "@/components/product/plan-parser";
 import CertCodeChip from "@/components/product/CertCodeChip";
 import CompareCTA from "@/components/product/CompareCTA";
 import {
@@ -43,6 +42,7 @@ export interface ProductSideRailProps {
   product: Product;
   color: string;
   selectedTier?: PlanTierItem | null;
+  scopedCoverage?: CoverageItem[];
   onSelectTier?: (tierId: string | null) => void;
   className?: string;
   isTopDeck?: boolean;
@@ -57,6 +57,7 @@ export default function ProductSideRail({
   product,
   color,
   selectedTier,
+  scopedCoverage,
   onSelectTier,
   className,
   isTopDeck = false,
@@ -66,28 +67,18 @@ export default function ProductSideRail({
   const docs = quickDocLinks(product);
   const pathway = quotePathway(product);
 
-  // 動態計算每年保障限額：有選中 selectedTier 且 coverage 中有「每年保障限額」時，調用 extractTierCoverageLimit 萃取專屬限額；否則回退到 facts.annualLimitAmount
-  const annualItem = (product.coverage ?? []).find((c) =>
-    c.item.includes("每年保障限額")
-  );
-  const dynamicAnnualLimit =
-    selectedTier && annualItem
-      ? extractTierCoverageLimit(annualItem.limit, selectedTier) || facts.annualLimitAmount
-      : facts.annualLimitAmount;
-
-  // 動態計算終身保障限額：有選中 selectedTier 時，萃取該計劃專屬終身限額（例如「不設終身保障限額（無上限賠償）」）
-  const lifetimeItem = (product.coverage ?? []).find((c) =>
-    c.item.includes("終身保障限額")
-  );
-  const dynamicLifetimeLimit =
-    selectedTier && lifetimeItem
-      ? extractTierCoverageLimit(lifetimeItem.limit, selectedTier)
-      : null;
+  const annualLimit = selectedTier
+    ? scopedCoverage?.find(claim => claim.item.includes("每年保障限額"))?.limit
+    : facts.annualLimitRaw;
+  const lifetimeLimit = selectedTier
+    ? scopedCoverage?.find(claim => claim.item.includes("終身保障限額"))?.limit
+    : undefined;
+  const standardPremium30 = selectedTier ? undefined : facts.premium30;
 
   const hasFacts =
-    Boolean(dynamicAnnualLimit) ||
-    Boolean(dynamicLifetimeLimit) ||
-    Boolean(facts.premium30) ||
+    Boolean(annualLimit) ||
+    Boolean(lifetimeLimit) ||
+    Boolean(standardPremium30) ||
     Boolean(selectedTier) ||
     certs.length > 0;
   const buyUrl = purchaseUrl(product);
@@ -174,33 +165,33 @@ export default function ProductSideRail({
                 )}
 
                 <dl className="mt-3 flex flex-col gap-2.5">
-                  {dynamicAnnualLimit && (
+                  {annualLimit && (
                     <div>
                       <dt className="text-small text-ink-faint">
                         {selectedTier
                           ? `${selectedTier.name} 每年保障限額`
-                          : "每年保障限額"}
+                          : "系列每年保障限額"}
                       </dt>
                       <dd className="font-grotesk text-[18px] font-bold leading-snug text-ink">
-                        {dynamicAnnualLimit}
+                        {annualLimit}
                       </dd>
                     </div>
                   )}
-                  {selectedTier && dynamicLifetimeLimit && (
+                  {lifetimeLimit && (
                     <div>
                       <dt className="text-small text-ink-faint">終身保障限額</dt>
                       <dd className="font-grotesk text-[15px] font-bold leading-snug text-ink">
-                        {dynamicLifetimeLimit}
+                        {lifetimeLimit}
                       </dd>
                     </div>
                   )}
-                  {facts.premium30 && (
+                  {standardPremium30 && (
                     <div>
-                      <dt className="text-small text-ink-faint">30 歲年繳保費（資料快照）</dt>
+                      <dt className="text-small text-ink-faint">標準計劃 30 歲年繳保費（資料快照）</dt>
                       <dd className="font-grotesk text-[15px] font-bold leading-[1.5] text-ink">
-                        男 HK${facts.premium30.male}
+                        男 HK${standardPremium30.male}
                         <span className="mx-1.5 text-ink-faint">／</span>女 HK$
-                        {facts.premium30.female}
+                        {standardPremium30.female}
                       </dd>
                     </div>
                   )}
@@ -227,7 +218,7 @@ export default function ProductSideRail({
               </>
             )}
 
-            <div className="mt-4"><VerifiedPromotion product={product} /></div>
+            {!selectedTier && <div className="mt-4"><VerifiedPromotion product={product} /></div>}
 
             {buyUrl && (
               <a
@@ -244,7 +235,7 @@ export default function ProductSideRail({
               本站唔提供即時保費試算。快照文字／年齡表只係參考；真正報價請用保險公司官網。
             </p>
 
-            <CompareCTA productId={product.id} className={cn("w-full px-4", (hasFacts || buyUrl) && "mt-3")} />
+            <CompareCTA productId={product.id} fromPlan={!!selectedTier} className={cn("w-full px-4", (hasFacts || buyUrl) && "mt-3")} />
 
             {docs.length > 0 && (
               <div className="hairline-t mt-5 pt-4">

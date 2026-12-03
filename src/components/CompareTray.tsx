@@ -3,6 +3,7 @@ import { Scale, X } from "lucide-react";
 import { useLocation, useNavigate } from "react-router";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
+import { readPriorities, writePriorities } from "@/lib/travel-priorities";
 import { categoryColor } from "@/lib/categories";
 
 /**
@@ -15,6 +16,8 @@ export default function CompareTray() {
   const navigate = useNavigate();
   const location = useLocation();
 
+  const focus = readPriorities(new URLSearchParams(location.pathname === "/category/travel" ? location.search : ""));
+  const compareQuery = writePriorities(new URLSearchParams(), focus).toString();
   const visible = items.length > 0 && location.pathname !== "/compare";
   const products = items
     .map((id) => data?.products.find((p) => p.id === id))
@@ -67,7 +70,7 @@ export default function CompareTray() {
             </div>
             <button
               type="button"
-              onClick={() => navigate("/compare")}
+              onClick={() => navigate(compareQuery ? `/compare?${compareQuery}` : "/compare")}
               aria-label={`開始比較（${items.length}/${COMPARE_LIMIT}）`}
               className="shrink-0 rounded-full bg-red px-5 py-2 text-small font-bold text-paper transition-colors hover:bg-red-deep"
             >

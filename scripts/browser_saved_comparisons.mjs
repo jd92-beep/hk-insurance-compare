@@ -34,17 +34,16 @@ try{
       await page.waitForURL(url=>url.searchParams.get('ids')==='travel-axa');
      }else{
       await page.reload();panel=await open(page);await panel.locator('[data-saved-set]').waitFor();
-      await page.getByRole('button',{name:'清空全部',exact:true}).click();await page.getByRole('heading',{name:'仲未揀產品',exact:true}).waitFor();
+      await page.getByRole('button',{name:'清空全部',exact:true}).click();await page.waitForURL(url => !url.searchParams.has('ids'));
+      await page.locator('h1#starter-title').waitFor();
+      assert.equal(await page.getByRole('button',{name:'清空全部',exact:true}).count(),0);
       panel=await open(page);await panel.getByRole('button',{name:'重新開啟比較',exact:true}).click();
       await page.waitForURL(url=>url.searchParams.get('ids')==='travel-axa,travel-msig');
       // URL changes before React replaces the empty-state panel. Wait for the new comparison view.
       await page.getByRole('button',{name:'清空全部',exact:true}).waitFor();
       panel=await open(page);await panel.getByRole('button',{name:'儲存目前 2 款',exact:true}).waitFor();
-      await panel.evaluate(el=>window.scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'instant'}));
-      // Wait for the real sticky-header scroll state and CSS transition before visual evidence.
-      await page.waitForFunction(()=>document.querySelector('header.sticky')?.className.includes('bg-paper/80'));
-      await page.locator('header.sticky').evaluate(async el=>{await Promise.allSettled(el.getAnimations().map(animation=>animation.finished));});
-      await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+      // Verify a restored control is reachable, including sticky-header hit testing.
+      await panel.getByRole('button',{name:'儲存目前 2 款',exact:true}).click({trial:true});
       await page.screenshot({path:`${out}/${viewport.width}-saved-comparison.png`});
       const second=await context.newPage();second.on('pageerror',e=>errors.push(String(e)));await second.goto(base+'/compare');const other=await open(second);await other.locator('[data-saved-set]').waitFor();
       await panel.getByRole('button',{name:'刪除收藏 旅遊候選',exact:true}).click();assert.equal(await panel.locator('[data-saved-set]').count(),1);

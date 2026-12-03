@@ -1,3 +1,5 @@
+import { PriorityCardRows } from "@/components/TravelPriorityResults";
+import type { Priorities } from "@/lib/travel-priorities";
 import { useMemo } from "react";
 import { Link, useNavigate } from "react-router";
 import { Check, ExternalLink, Heart, Plus } from "lucide-react";
@@ -8,6 +10,7 @@ import { useFavorites } from "@/providers/FavoritesProvider";
 import { toastCompareToggle, toastFavoriteToggle } from "@/lib/ui-feedback";
 import { getInsurerColor } from "@/lib/insurer-colors";
 import { handleCardClickNavigation } from "@/lib/card-navigation";
+import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
 import { deriveCardSellingPoints } from "@/lib/product-card-data";
 import Card3DGem from "@/components/fx/Card3DGem";
 import TiltCard from "@/components/fx/TiltCard";
@@ -18,8 +21,10 @@ import { cn } from "@/lib/utils";
  * 保費 Unknown / 需 Quote 價錢的極簡報價卡（老細特別指示）：
  * 僅顯示公司名、保險計劃名、需報價提示，十分簡短！
  */
-export function MinimalQuoteCard({ item }: { item: FlatProductItem }) {
+export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; priorities?: Priorities }) {
   const navigate = useNavigate();
+  const compare = useCompare();
+  const selected = compare.has(item.product.id);
   const { isFavorite, toggleFavorite } = useFavorites();
   const isFav = isFavorite(item.product.id);
   const buyUrl = purchaseUrl(item.product);
@@ -74,6 +79,7 @@ export function MinimalQuoteCard({ item }: { item: FlatProductItem }) {
             {item.title}
           </Link>
         </h4>
+        <PriorityCardRows product={item.product} priorities={priorities} tier={item.tier} />
 
         {item.tier?.roomType && (
           <p className="mt-1 text-xs text-ink-faint">
@@ -89,6 +95,16 @@ export function MinimalQuoteCard({ item }: { item: FlatProductItem }) {
         >
           睇計劃詳情 →
         </Link>
+        {Boolean(priorities?.selected.length) && (
+          <button type="button" aria-pressed={selected} disabled={!selected && compare.isFull}
+            className="min-h-11 rounded-lg border border-line-strong px-2 font-bold text-ink disabled:opacity-50"
+            onClick={() => {
+              compare.toggle(item.product.id);
+              toastCompareToggle(item.product.product_name_zh || item.product.product_name, !selected);
+            }}>
+            {item.tier ? (selected ? "已加入整款產品" : "比較整款產品") : (selected ? "已加入比較" : "加入比較")}
+          </button>
+        )}
         {buyUrl && (
           <a
             href={buyUrl}
@@ -108,7 +124,7 @@ export function MinimalQuoteCard({ item }: { item: FlatProductItem }) {
 /**
  * 具有明確保費參考的平鋪產品卡片
  */
-export function FlatPriceCard({ item }: { item: FlatProductItem }) {
+export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; priorities?: Priorities }) {
   const navigate = useNavigate();
   const compare = useCompare();
   const { isFavorite, toggleFavorite } = useFavorites();
@@ -118,8 +134,19 @@ export function FlatPriceCard({ item }: { item: FlatProductItem }) {
   const detailHref = `/product/${item.product.id}${item.tier ? `?tier=${item.tier.id}` : ""}`;
   const highlightColor = getInsurerColor(item.product.insurer || item.insurerZh);
 
-  // 提取核心賣點
-  const sellingPoints = useMemo(() => deriveCardSellingPoints(item.product).slice(0, 2), [item.product]);
+  const tiers = useMemo(() => item.tier ? comparableTiers(item.product) : [], [item.product, item.tier]);
+  const scopedTier = item.product.plan_tiers.length === 1 && tiers.length === 1 ? undefined : item.tier;
+  const sellingPoints = useMemo(() => {
+    const points = deriveCardSellingPoints(item.product);
+    if (!scopedTier) return points.slice(0, 2);
+    return points.flatMap(point => {
+      const scoped = scopePlanText(point.text, scopedTier, tiers, point.label === "條款亮點" ? "term" : "coverage");
+      return scoped ? [{ ...point, text: scoped.text }] : [];
+    }).slice(0, 2);
+  }, [item.product, scopedTier, tiers]);
+  const premiumDetail = scopedTier
+    ? scopePlanText(item.product.premium_range, scopedTier, tiers, "premium")?.text
+    : item.product.premium_range;
 
   return (
     <TiltCard max={10} glare sketch={highlightColor} className="h-full rounded-card">
@@ -172,6 +199,7 @@ export function FlatPriceCard({ item }: { item: FlatProductItem }) {
                 {item.title}
               </Link>
             </h3>
+            <PriorityCardRows product={item.product} priorities={priorities} tier={item.tier} />
 
             {/* 突出展示參考保費 */}
             <div className="mt-3 rounded-lg border border-jade/30 bg-jade-wash/30 p-3">
@@ -179,16 +207,22 @@ export function FlatPriceCard({ item }: { item: FlatProductItem }) {
               <p className="mt-0.5 font-grotesk text-base font-bold text-ink">
                 {item.priceDisplay}
               </p>
+              {premiumDetail && (
+                <details>
+                  <summary className="min-h-11 cursor-pointer py-2 text-sm text-ink">睇保費例子同適用條件</summary>
+                  <p className="text-sm text-ink-soft">{premiumDetail}</p>
+                </details>
+              )}
             </div>
 
             {/* 核心賣點 */}
-            {sellingPoints.length > 0 && (
+            {sellingPoints.length > 0 && !(item.tier && priorities?.selected.length) && (
               <div className="mt-2 border-t border-dashed pt-2 text-xs" style={{ borderColor: `${highlightColor}55` }}>
                 <ul className="space-y-1 text-ink font-medium">
                   {sellingPoints.map((sp, idx) => (
                     <li key={idx} className="flex items-start gap-1">
                       <span className="font-bold select-none text-[11px]" style={{ color: highlightColor }}>✓</span>
-                      <span className="line-clamp-1 text-[11px]">
+                      <span className={cn("text-[11px]", item.tier ? "break-words" : "line-clamp-1")}>
                         <strong className="text-ink mr-0.5">{sp.label}：</strong>
                         <span className="text-ink-soft">{sp.text}</span>
                       </span>
@@ -226,11 +260,11 @@ export function FlatPriceCard({ item }: { item: FlatProductItem }) {
               disabled={!selected && compare.isFull}
               onClick={() => {
                 if (!selected && compare.isFull) {
-                  toastCompareToggle(item.title, false, true);
+                  toastCompareToggle(item.product.product_name_zh || item.product.product_name, false, true);
                   return;
                 }
                 compare.toggle(item.product.id);
-                toastCompareToggle(item.title, !selected);
+                toastCompareToggle(item.product.product_name_zh || item.product.product_name, !selected);
               }}
               className={cn(
                 "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border px-2 py-2 text-sm font-bold transition-colors",
@@ -240,7 +274,7 @@ export function FlatPriceCard({ item }: { item: FlatProductItem }) {
               )}
             >
               {selected ? <Check size={16} /> : <Plus size={16} />}
-              <span>{selected ? "已加入" : "加入比較"}</span>
+              <span>{item.tier ? (selected ? "已加入整款產品" : "比較整款產品") : (selected ? "已加入" : "加入比較")}</span>
             </button>
           </div>
           {buyUrl && (
@@ -264,34 +298,33 @@ export function FlatPriceCard({ item }: { item: FlatProductItem }) {
 /**
  * 價格排序時的整體視圖：有明確金額在前，Unknown 在後且為極簡報價卡
  */
-export default function PriceSortedCards({ items }: { items: FlatProductItem[] }) {
+export default function PriceSortedCards({ items, priorities }: { items: FlatProductItem[]; priorities?: Priorities }) {
   const pricedItems = items.filter((i) => !i.isQuoteOnly && i.numericPrice !== null);
   const quoteItems = items.filter((i) => i.isQuoteOnly || i.numericPrice === null);
 
-  const hasSingleTravel = pricedItems.some((i) => i.priceDisplay.includes("單次"));
-  const hasAnnualTravel = pricedItems.some((i) => i.priceDisplay.includes("全年"));
-  const sortBasisLabel = hasSingleTravel
-    ? "按單次/每日保費基準排序"
-    : hasAnnualTravel
-      ? "按全年保費基準排序"
-      : "按換算年費基準排序";
+  // The parent sorted each amount. Partition in that order without treating
+  // a daily sample as cheaper than a five-day or annual premium.
+  const groups = new Map<string, FlatProductItem[]>();
+  for (const item of pricedItems) {
+    const basis = item.priceBasis ?? "換算年費";
+    const group = groups.get(basis);
+    if (group) group.push(item);
+    else groups.set(basis, [item]);
+  }
 
   return (
     <div className="flex flex-col gap-8">
-      {/* 有保費數據的獨立產品卡片 */}
-      {pricedItems.length > 0 && (
-        <div className="flex flex-col gap-3">
-          <div className="flex items-center justify-between text-xs font-bold text-ink-soft">
-            <span>有參考保費之獨立計劃 ({pricedItems.length})</span>
-            <span className="text-ink-faint">{sortBasisLabel}</span>
-          </div>
+      <p className="rounded-xl border border-amber/30 bg-amber-wash/50 p-4 text-sm leading-relaxed text-ink" role="note">
+        以下只按站內例子金額排列。同一計價單位亦可能使用不同年齡、保障額、地區及計劃條件，不能據此判斷邊份保險較平；請向保險公司索取相同條件的報價。
+      </p>
+      {[...groups].map(([basis, group]) => (
+        <section className="flex flex-col gap-3" key={basis} aria-label={basis + "參考保費"}>
+          <h3 className="text-base font-bold text-ink">{basis}參考保費（{group.length}）</h3>
           <div className="grid grid-cols-1 items-stretch gap-6 fold:grid-cols-2 lg:grid-cols-3">
-            {pricedItems.map((item) => (
-              <FlatPriceCard key={item.key} item={item} />
-            ))}
+            {group.map(item => <FlatPriceCard key={item.key} item={item} priorities={priorities} />)}
           </div>
-        </div>
-      )}
+        </section>
+      ))}
 
       {/* Unknown / 需即時 Quote 價錢的極簡卡片 */}
       {quoteItems.length > 0 && (
@@ -302,7 +335,7 @@ export default function PriceSortedCards({ items }: { items: FlatProductItem[] }
           </div>
           <div className="grid grid-cols-1 items-stretch gap-4 fold:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {quoteItems.map((item) => (
-              <MinimalQuoteCard key={item.key} item={item} />
+              <MinimalQuoteCard key={item.key} item={item} priorities={priorities} />
             ))}
           </div>
         </div>

@@ -103,7 +103,7 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
             </span>
             {preset && (
               <span className="chip border-2 border-dashed font-bold text-ink-soft" style={{ borderColor: `${color}66` }}>
-                {preset.basis === "editorial" ? "編輯精選組合" : "資料最齊三間"}
+                {preset.basis === "editorial" ? "編輯示例組合" : "按資料欄位選出"}
               </span>
             )}
           </div>
@@ -132,7 +132,7 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
         </div>
 
         {products.length === 0 ? (
-          <p className="py-16 text-center text-ink-soft">呢個類別暫時未有足夠可比較嘅產品。</p>
+          <p className="py-16 text-center text-ink-soft">呢個類別暫時未有足夠附來源摘要作示例；你仍可自行到類別頁揀選產品。</p>
         ) : (
           <div className="relative mt-6 grid grid-cols-1 items-stretch gap-7 md:grid-cols-3">
             <AnimatePresence mode="popLayout" initial={false}>
@@ -159,7 +159,7 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
                       <h3 className="mt-1 line-clamp-2 font-serif text-[18px] font-bold leading-snug text-ink">{p.product_name_zh || p.product_name}</h3>
                       <dl className="mt-4 flex flex-1 flex-col gap-3 text-[13px]">
                         <div>
-                          <dt className="text-[11px] font-bold text-ink-faint">保費</dt>
+                          <dt className="text-[11px] font-bold text-ink-faint">產品參考保費</dt>
                           <dd className="mt-0.5 line-clamp-2 font-bold text-ink">{p.premium_available ? p.premium_range : "官網報價／未公開"}</dd>
                         </div>
                         {coverage.map((row) => (
@@ -195,7 +195,7 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
           </div>
         )}
         <p className="relative mx-auto mt-6 max-w-[46em] text-center text-[12px] leading-relaxed text-ink-faint">
-          揀選方法：有編輯精選組合嘅類別用精選；其餘按本站資料完整度（有冇公開保費、保障摘要同官方文件數量）揀，每間公司一份。
+          揀選方法：有編輯示例組合嘅類別先顯示示例；其餘按本站記錄嘅保費、來源欄位、保障摘要同文件數量揀，每間公司一份。欄位存在唔代表內容已核實。
           本站冇銷量數據，呢啲唔係人氣排名或推薦；保障同保費以官方文件為準。
         </p>
       </div>

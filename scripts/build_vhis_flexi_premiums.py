@@ -11,11 +11,14 @@ two age columns per page), so the parser is deliberately strict:
     decided unambiguously the page is skipped;
   * the document must yield a contiguous run of ages with plausible values.
 
-Anything that fails is reported and left out, so the site falls back to the official PDF link.
+Anything that fails is reported and left out, unless an individually reviewed extraction matches
+both the current registry URL and the downloaded document hash. Monthly-only tables retain their
+monthly payment basis and are never presented as annual-payment quotes.
 Requires `pdftotext` (poppler). Usage: python3 scripts/build_vhis_flexi_premiums.py [--skip-download]
 """
 
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -28,6 +31,7 @@ REPO = SCRIPT_DIR.parent
 CACHE = SCRIPT_DIR / ".cache" / "flexi"
 REGISTRY = REPO / "public" / "data" / "vhis-plans.json"
 OUT = REPO / "public" / "data" / "vhis-premiums.json"
+OVERRIDES = REPO / "public" / "data" / "vhis-flexi-premium-overrides.json"
 
 AGE_TOKEN = re.compile(r"^(\d{1,3})\+?\*?$|^15日$")
 MONEY = re.compile(r"^\d{1,3}(,\d{3})*(\.\d+)?$|^\d+(\.\d+)?$")
@@ -153,12 +157,24 @@ def parse_doc(text):
     return {"basis": basis, "currency": currency, "start": ks[0], "annual": vals}, None
 
 
+def reviewed_fallback(level, pdf, overrides):
+    override = overrides.get(level["cert_no"])
+    if not override or override.get("source") != level["premium_doc_url"]:
+        return None
+    if hashlib.sha256(pdf.read_bytes()).hexdigest() != override.get("document_sha256"):
+        return None
+    if sum(isinstance(override.get(key), list) for key in ("annual", "monthly")) != 1:
+        raise ValueError(f'Invalid reviewed premium schedule for {level["cert_no"]}')
+    return dict(override)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--skip-download", action="store_true")
     args = ap.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     registry = json.loads(REGISTRY.read_text())
+    overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
     levels = [(p["cert_base"], l) for p in registry["flexi_products"] if p.get("status") != "withdrawn" for l in p["levels"]]
     flexi, failures = {}, Counter()
     for base, lv in levels:
@@ -167,14 +183,20 @@ def main():
             urllib.request.urlretrieve(lv["premium_doc_url"], pdf)
         txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout
         parsed, why = parse_doc(txt)
+        if not parsed:
+            parsed = reviewed_fallback(lv, pdf, overrides)
         if parsed:
             parsed["source"] = lv["premium_doc_url"]
+            effective = re.search(r"Effective Date\s*\(DD/MM/YYYY\)\s*:\s*(\d{1,2})/(\d{1,2})/(\d{4})", txt, re.I)
+            if effective:
+                day, month, year = effective.groups()
+                parsed["effective_date"] = f"{int(year):04}-{int(month):02}-{int(day):02}"
             flexi[lv["cert_no"]] = parsed
         else:
             failures[why or "unknown"] += 1
     data = json.loads(OUT.read_text())
     data["flexi"] = flexi
-    data["source"]["flexi_note"] = "靈活計劃：由各級別官方標準保費表 PDF 自動抽取年繳保費；範圍涵蓋性別／吸煙習慣／基本計劃或附加契約等欄位。"
+    data["source"]["flexi_note"] = "靈活計劃：由各級別官方標準保費表抽取保費；個別月繳表另行標示。範圍涵蓋性別／吸煙習慣／基本計劃或附加契約等欄位。"
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n")
     print(f"flexi levels parsed: {len(flexi)} / {len(levels)}; skipped: {dict(failures)}")
 

@@ -126,7 +126,7 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
 
   const isVhis =
     product.category === "medical" ||
-    rawTiers.some((t) => VHIS_CODE_REGEX.test(t) || t.includes("自願醫保"));
+    rawTiers.some((t) => /[SF]\d{5}/.test(t) || t.includes("自願醫保"));
 
   const titleCodeMap = deriveTitleCodeMap(product);
 
@@ -198,10 +198,10 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
       raw.includes("普通房/半私家/私家")
     ) {
       roomType = "普通房/半私家/私家";
-    } else if (raw.includes("標準私家房") || raw.includes("私家房")) {
-      roomType = "標準私家房";
     } else if (raw.includes("半私家房")) {
       roomType = "半私家房";
+    } else if (raw.includes("標準私家房") || raw.includes("私家房")) {
+      roomType = "標準私家房";
     } else if (raw.includes("普通房")) {
       roomType = "普通房";
     }
@@ -260,7 +260,7 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
       cleanName = "更衛您計劃";
     } else if (cleanName.includes("尊衛您")) {
       cleanName = "尊衛您計劃";
-    } else if (cleanName.includes("Hero") || cleanName.includes("非凡")) {
+    } else if ((product.insurer?.toLowerCase() === "bupa" || /^(?:medical-bupa|high-end-bupa-)/.test(product.id)) && /Hero|非凡/.test(cleanName)) {
       cleanName = "Bupa Hero 非凡";
     } else if (cleanName.includes("尚賓")) {
       cleanName = "尚賓靈活計劃";

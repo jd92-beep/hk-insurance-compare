@@ -3,7 +3,7 @@ from pathlib import Path
 from scripts.audit_evidence import local_path, literal_status, audit_product
 class EvidenceTests(unittest.TestCase):
     def test_no_traversal(self):
-        root=Path('/tmp/site')
+        root=Path('/tmp/site').resolve()
         self.assertIsNone(local_path('//evil.test/a.pdf',root))
         self.assertIsNone(local_path('/docs/brochures/%2e%2e/a.pdf',root))
         self.assertEqual(local_path('/docs/brochures/a.pdf#page=2',root),root/'docs/brochures/a.pdf')

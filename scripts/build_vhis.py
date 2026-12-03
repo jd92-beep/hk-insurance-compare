@@ -211,21 +211,28 @@ def build_registry(std_rows, flexi_rows):
             "company_zh": r["company-name-zh-hk"],
             "company_en": r["company-name-en"],
             "effective_date_zh": r["plan-date-zh-hk"],
-            "remarks_zh": r["remarks-zh-hk"].strip(),
             "levels": [],
         })
+        remarks = r["remarks-zh-hk"].strip()
         grp["levels"].append({
             "cert_no": r["plan-info-certified-certification-no"],
             "level_zh": r["plan-info-certified-plan-level-zh-hk"],
             "level_en": r["plan-info-certified-plan-level-en"],
             "plan_doc_url": absolutize(r["plan-info-certified-plan-doc-url-zh-hk"]),
             "premium_doc_url": absolutize(r["plan-info-certified-premium-doc-url-zh-hk"]),
+            "effective_date_zh": r["plan-date-zh-hk"],
+            "remarks_zh": remarks,
+            "status": status_from_remarks(remarks),
         })
 
     flexi_products = []
     for base in sorted(flexi_groups):
         grp = flexi_groups[base]
-        grp["status"] = status_from_remarks(grp["remarks_zh"])
+        # Only make a product-wide statement when every level agrees.
+        remarks = {level["remarks_zh"] for level in grp["levels"]}
+        grp["remarks_zh"] = next(iter(remarks)) if len(remarks) == 1 else ""
+        statuses = {level["status"] for level in grp["levels"]}
+        grp["status"] = next(iter(statuses)) if len(statuses) == 1 else "active"
         flexi_products.append(grp)
 
     return {

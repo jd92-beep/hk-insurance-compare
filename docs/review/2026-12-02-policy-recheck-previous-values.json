@@ -1,0 +1,957 @@
+{
+  "medical-zurich": {
+    "id": "medical-zurich",
+    "category": "medical",
+    "insurer": "Zurich",
+    "insurer_zh": "蘇黎世保險",
+    "product_name": "Zurich VHIS Series (SmartChoice / SmartChoice Plus+)",
+    "product_name_zh": "蘇黎世自願醫保系列（「智選守護」標準計劃／「智選無憂+」靈活計劃），由蘇黎世保險有限公司承保",
+    "plan_tiers": [
+      "自願醫保標準計劃（智選守護）",
+      "自願醫保靈活計劃（智選無憂+）",
+      "自願醫保認可產品全覽（vhis.gov.hk認可產品名單）：標準計劃認可編號 S00024；靈活計劃認可編號 F00036、F00044"
+    ],
+    "coverage": [
+      {
+        "item": "保障詳情",
+        "limit": "未核實：尚未完成各項保障與相符保單版本的對照。"
+      }
+    ],
+    "premium_range": "官方產品冊子未列劃一保費示例；標準保費表經自願醫保計劃網站公佈（30歲男性標準計劃市場引述約HK$185/月，以官方保費表為準）",
+    "premium_available": true,
+    "premium_notes": "續保時不會因健康狀況改變或索償紀錄而增加額外費用或不承保條款；保費只於(i)更改保障範圍或下調自付費、(ii)更改附加保費及/或不保事項、(iii)同一原則保單保費修訂時調整；蘇黎世保留續保時更改保費、保障及條款的權利",
+    "key_terms": [
+      "已列出的保障須以所指定計劃和版本為準；其他保障及條款仍待核實。"
+    ],
+    "exclusions": [
+      "精神科治療只限香港住院",
+      "智選無憂+環球保障不包括美國",
+      "一般自願醫保不保事項（以保單條款為準）"
+    ],
+    "source_urls": [
+      "https://www.zurichcare.com.hk/UAf/uaf_ch/lib/pdf/G19006%20VHIS%20Brochure_CN_online.pdf",
+      "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+      "https://www.zurich.com.hk/zh-hk/individuals/health-insurance/vhis"
+    ],
+    "documents_found": [
+      "蘇黎世自願醫保系列產品冊子 PDF（G19006，經蘇黎世香港官方中介平台 zurichcare.com.hk 發佈）"
+    ],
+    "note": "蘇黎世香港零售產品文件經其官方中介平台 zurichcare.com.hk 發佈；冊子載有智選守護及智選無憂+之保障及理賠案例",
+    "citations": [
+      {
+        "claim_field": "coverage",
+        "claim_summary": "智選無憂+每年保障限額高達HK$600萬、終身HK$2,500萬",
+        "document": "「智選無憂+」自願醫療保障計劃條款及保障（認可產品編號F00036，vhis.gov.hk發佈）—保障表",
+        "page": 44,
+        "quote": "基本保障(a)－(l)及附加保障1.－8.的每年保障限額 每保單年度$6,000,000　基本保障(a)－(l)、附加保障1.－8.及其他保障1.－2.的終身保障限額 $25,000,000",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "精神科治療實際費用、門診腎透析治療實際費用、醫療裝置實際費用受保",
+        "document": "「智選無憂+」自願醫療保障計劃條款及保障（認可產品編號F00036，vhis.gov.hk發佈）—保障表",
+        "page": 44,
+        "quote": "(l)精神科治療 實際費用…3.門診腎透析治療 實際費用…7.醫療裝置保障 (a)指定醫療裝置 實際費用 (b)其他醫療裝置 實際費用",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "住院費、醫療費、手術費100%實報實銷",
+        "document": "蘇黎世自願醫保系列產品冊子（G19006）",
+        "page": 7,
+        "quote": "住院費、醫療費、手術費，均可實報實銷",
+        "url": "https://www.zurichcare.com.hk/UAf/uaf_ch/lib/pdf/G19006%20VHIS%20Brochure_CN_online.pdf"
+      },
+      {
+        "claim_field": "premium_range",
+        "claim_summary": "智選無憂+（尊貴級別、亞洲、HK$0自付費）標準保費表：30歲男性年繳HK$9,072／月繳HK$756",
+        "document": "「智選無憂+」自願醫療保障計劃標準保費表（計劃級別：尊貴；保障地域範圍：亞洲；自付費：0港元）（F00036-01，vhis.gov.hk發佈）",
+        "page": 1,
+        "quote": "認可產品名稱：「智選無憂+」自願醫療保障計劃　計劃級別: 尊貴　保障地域範圍：亞洲　自付費：0 港元…年繳（港元）月繳（港元）…30 9,072 11,052 756 921（年齡30；男性／女性）",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-StandardPremium-c.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "保證續保至100歲，不論健康狀況轉變",
+        "document": "蘇黎世自願醫保系列產品冊子（G19006）",
+        "page": 8,
+        "quote": "保單生效後，不論健康狀況有任何轉變，保證續保至100歲",
+        "url": "https://www.zurichcare.com.hk/UAf/uaf_ch/lib/pdf/G19006%20VHIS%20Brochure_CN_online.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "未知的投保前已有病症：第1年0%、第2年25%、第3年50%、第4年起100%",
+        "document": "「智選無憂+」自願醫療保障計劃條款及保障（認可產品編號F00036，vhis.gov.hk發佈）",
+        "page": 24,
+        "quote": "至於保單持有人或受保人在遞交投保申請文件…時不察覺，及理應不察覺的投保前已有病症，本公司將按本條款及保障，並以下述的等候期與賠償比率賠償合資格費用– 首個保單年度 沒有保障　第二個保單年度 按保障限額賠償百分之二十五　第三個保單年度 按保障限額賠償百分之五十　第四個保單年度起 按保障限額全數賠償",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "智選無憂+保障地域為亞洲或環球但不包括美國（精神科治療除外）",
+        "document": "「智選無憂+」自願醫療保障計劃條款及保障（認可產品編號F00036，vhis.gov.hk發佈）—補充文件（保障地域範圍）",
+        "page": 36,
+        "quote": "除條款及保障第六部分第3(l)節的精神科治療外，本條款及保障内所有保障必須受以下所列明的地域範圍所規限：保障地域範圍為保障表所列明的(a)亞洲；或(b)環球但不包括美國。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "一般不保事項：非醫療所需治療、純粹為診斷程序或專職醫療服務的住院等不獲賠償",
+        "document": "「智選無憂+」自願醫療保障計劃條款及保障（認可產品編號F00036，vhis.gov.hk發佈）—第七部分一般不保事項",
+        "page": 25,
+        "quote": "按本條款及保障，本公司不會賠償與下列項目相關或由其引致的費用– 1.任何非醫療所需治療、治療程序、藥物、檢測或服務的費用。2.若純粹為接受診斷程序或專職醫療服務…而住院，該住院期間所招致的全部或部分費用。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "plan_tiers",
+        "claim_summary": "官方認可產品編號：標準計劃 S00024；靈活計劃 F00036、F00044",
+        "document": "自願醫保認可產品名單（vhis.gov.hk 官方 CSV 名單）",
+        "page": null,
+        "quote": "標準計劃認可編號 S00024；靈活計劃認可編號 F00036、F00044（截至 2026-09-02）",
+        "url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html"
+      }
+    ],
+    "promo": {
+      "tag": "最新優惠",
+      "note": "瑞士百年保險工藝，尊享專科醫療諮詢及國際緊急醫療支援"
+    },
+    "review_notes": [
+      "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
+      "2026-12-02：原部分保障以共通標準條款頁面作為不同產品的來源，未能支持產品及級別的具體數值；有關項目已隔離。已核對的其他項目及保費證據保留。"
+    ],
+    "record_status": "unverified"
+  },
+  "medical-prudential": {
+    "id": "medical-prudential",
+    "category": "medical",
+    "insurer": "Prudential",
+    "insurer_zh": "保誠",
+    "product_name": "PRUHealth VHIS VIP Plan / PRUHealth FlexiChoice Medical Plan / PRUHealth VHIS Standard Plan",
+    "product_name_zh": "保誠自願醫保尚賓計劃（靈活計劃）／保誠靈活自主醫保計劃（靈活計劃）／保誠自願醫保摯稱心計劃（靈活計劃）／保誠自主醫保計劃（標準計劃）",
+    "plan_tiers": [
+      "自願醫保靈活計劃（尚賓計劃，高端）",
+      "自願醫保靈活計劃（靈活自主醫保計劃）",
+      "自願醫保靈活計劃（摯稱心計劃）",
+      "自願醫保標準計劃（自主醫保計劃）",
+      "高端醫療自由行計劃",
+      "自願醫保認可產品全覽（vhis.gov.hk認可產品名單）：標準計劃認可編號 S00026；靈活計劃認可編號 F00013、F00050、F00068"
+    ],
+    "coverage": [
+      {
+        "item": "保障詳情",
+        "limit": "未核實：尚未完成各項保障與相符保單版本的對照。"
+      }
+    ],
+    "premium_range": "保誠自主醫保標準計劃實際年齡30歲（下次生日31歲）基本計劃標準年繳保費：男性HK$2,646.63、女性HK$3,506.72。",
+    "premium_available": true,
+    "premium_notes": "僅為S00026基本計劃示例；附加契約、靈活計劃、其他年齡及核保條件請參閱相關保費表。 未包括保費徵費、折扣及附加保費；實際保費以核保及保險公司報價為準。",
+    "key_terms": [
+      "已列出的保障須以所指定計劃和版本為準；其他保障及條款仍待核實。"
+    ],
+    "exclusions": [
+      "日常門診（如傷風感冒診症）不受自願醫保認可產品涵蓋",
+      "自付費適用於所有保障項目（意外身故、恩恤身故及健康保障除外）",
+      "一般自願醫保不保事項（以保單條款為準）"
+    ],
+    "source_urls": [
+      "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/",
+      "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/",
+      "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-flexichoice-medical-plan/",
+      "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+      "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-StandardPremium-Bilingual.pdf"
+    ],
+    "documents_found": [
+      "保誠自願醫保計劃系列官方頁（VHIS series FAQ）",
+      "保誠自願醫保尚賓計劃官方產品頁",
+      "保誠靈活自主醫保計劃官方產品頁（含標準保費表版本連結）"
+    ],
+    "citations": [
+      {
+        "claim_field": "coverage",
+        "claim_summary": "尚賓計劃每年保障限額HK$1,200萬、終身HK$5,600萬、主要醫療費用不設個別限額全數賠償",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "就不設個別保障限額的主要醫療費用提供全數賠償，每年保障達12,000,000港元及終身保障達56,000,000港元",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "尚賓計劃保障地域：自選亞洲（包括澳洲及新西蘭）或全球（美國除外）；中港澳半私家房",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "自選亞洲保障（包括澳洲及新西蘭）或全球（美國除外）保障…保障在中國內地、香港及澳門入住半私家病房",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "保證終身續保，不論醫療或索償記錄",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "保證終身續保…不論您的醫療或索償記錄",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "不設等候期，保障即時生效（未知的投保前已有病症及妊娠期併發症除外）",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "不設等候期，保障即時生效…由計劃生效日起即時為您提供保障（未知的投保前已有病症（包括未知的先天性疾病），以及妊娠期併發症除外）",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "每名受保人每課稅年度扣稅上限HK$8,000",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "上限為每名受保人每年8,000港元",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "尚賓計劃健康保障：指定保單年度內涵蓋1次健康檢查或接種疫苗",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "健康保障，助您監察健康　於指定保單年度內，涵蓋1次健康檢查或接種疫苗的合資格費用",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "保障未知的投保前已有病症及先天性疾病、妊娠期併發症（於指定期限後全數支付）；治療前預計賠償額服務",
+        "document": "保誠自願醫保尚賓計劃官方產品頁",
+        "page": null,
+        "quote": "保障未知的投保前已有病症及先天性疾病，以及妊娠期併發症　於指定期限後，全數支付由這些病症引致的合資格索償　治療前預計賠償額，支出預算更明確　於私家醫療機構接受任何治療之前，為您預算可獲賠償的金額",
+        "url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/"
+      },
+      {
+        "claim_field": "plan_tiers",
+        "claim_summary": "官方認可產品編號：標準計劃 S00026；靈活計劃 F00013、F00050、F00068",
+        "document": "自願醫保認可產品名單（vhis.gov.hk 官方 CSV 名單）",
+        "page": null,
+        "quote": "標準計劃認可編號 S00026；靈活計劃認可編號 F00013、F00050、F00068（截至 2026-09-02）",
+        "url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html"
+      },
+      {
+        "claim_field": "premium_range",
+        "claim_summary": "保誠自主醫保標準計劃實際年齡30歲（下次生日31歲）基本計劃標準年繳保費：男性HK$2,646.63、女性HK$3,506.72。",
+        "document": "官方標準保費表 S00026-01-000-02，2026-10-01生效",
+        "page": 1,
+        "quote": "下次生日年齡31歲：基本計劃男性2,646.63、女性3,506.72港元。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00026/S00026-01-000-02-StandardPremium-Bilingual.pdf#page=1"
+      }
+    ],
+    "official_buy_url": "https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/",
+    "review_notes": [
+      "2026-12-02：按S00026-01-000-02現行保費表核對所列示例；其他級別、保障及不保事項仍須逐項核對。",
+      "2026-12-02：原部分保障以共通標準條款頁面作為不同產品的來源，未能支持產品及級別的具體數值；有關項目已隔離。已核對的其他項目及保費證據保留。"
+    ],
+    "record_status": "unverified"
+  },
+  "medical-hsbc-life": {
+    "id": "medical-hsbc-life",
+    "category": "medical",
+    "insurer": "HSBC Life",
+    "insurer_zh": "滙豐人壽",
+    "product_name": "HSBC VHIS Flexi Plan",
+    "product_name_zh": "滙豐自願醫保靈活計劃（認可編號F00049），由滙豐人壽保險（國際）有限公司承保",
+    "plan_tiers": [
+      "自願醫保靈活計劃（多個計劃級別，最低級別保障涵蓋大中華，高級別提供全球保障）",
+      "自願醫保認可產品全覽（vhis.gov.hk認可產品名單）：標準計劃認可編號 S00042；靈活計劃認可編號 F00049、F00076、F00079"
+    ],
+    "coverage": [
+      {
+        "item": "保障詳情",
+        "limit": "未核實：尚未完成各項保障與相符保單版本的對照。"
+      }
+    ],
+    "premium_range": "滙豐自願醫保靈活計劃金級、零自付費，實際年齡30歲標準年繳保費HK$17,515。",
+    "premium_available": true,
+    "premium_notes": "僅為金級零自付費的官方標準保費示例；其他級別、自付費及核保條件須另行查詢。 未包括保費徵費、折扣及附加保費；實際保費以核保及保險公司報價為準。",
+    "key_terms": [
+      "已列出的保障須以所指定計劃和版本為準；其他保障及條款仍待核實。"
+    ],
+    "exclusions": [
+      "一般自願醫保不保事項（以保單條款為準）"
+    ],
+    "source_urls": [
+      "https://www.hsbc.com.hk/zh-hk/insurance/products/medical/vhis-flexi/",
+      "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-StandardPremium-Bilingual.pdf"
+    ],
+    "documents_found": [
+      "滙豐保險官方產品專頁：「滙豐自願醫保靈活計劃」（HSBC VHIS Flexi Plan，hsbc.com.hk）"
+    ],
+    "note": "滙豐人壽產品頁主要經 retailbank.hsbc.com.hk 發佈；計劃條款文件取自政府自願醫保計劃官方網站（vhis.gov.hk）之認可產品文件",
+    "citations": [
+      {
+        "claim_field": "coverage",
+        "claim_summary": "每年保障限額高達HK$500萬（官方示例計劃級別），主要醫療費用全額支付",
+        "document": "滙豐保險官方產品專頁：「滙豐自願醫保靈活計劃」（HSBC VHIS Flexi Plan，hsbc.com.hk）",
+        "page": null,
+        "quote": "滙豐自願醫保靈活計劃*　每年保障額：港幣5,000,000元　病房及膳食（3天）港幣3,180元—全額支付　指定醫療裝置及雜項開支 港幣52,100元　外科醫生費 港幣55,000元　手術室費 港幣25,000元（30歲男性「通波仔」手術住院3天示例）",
+        "url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical/vhis-flexi/"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "金級計劃每年保障限額每保單年度HK$30,000,000，病房及膳食全額支付",
+        "document": "滙豐自願醫保靈活計劃條款及保障（認可產品編號F00049，vhis.gov.hk發佈）—保障表（金級）",
+        "page": 62,
+        "quote": "每年保障限額 每保單年度 港元30,000,000…病房及膳食 全額支付",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "無索償折扣按其後賠償重新計算並須退回差額；按產生醫療費用的保單年度為基準",
+        "document": "滙豐自願醫保靈活計劃條款及保障（認可產品編號F00049，vhis.gov.hk發佈）—無索償折扣批註",
+        "page": 56,
+        "quote": "在扣除無索償折扣後，若本公司須就前五(5)個保單年度內產生的索償按本計劃支付賠償，則無索償折扣應根據有關賠付後而重新計算，及保單持有人須立即向本公司交回…差額。…決定無索償折扣時將按產生醫療費用的保單年度為基準，而並非按入院或出院時的保單年度。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "21日冷靜期內可取消條款及保障並獲發還全數已付保費",
+        "document": "滙豐自願醫保靈活計劃條款及保障（認可產品編號F00049，vhis.gov.hk發佈）",
+        "page": 6,
+        "quote": "保單持有人可在冷靜期內行使權利取消本條款及保障及獲發還全數已付保費…冷靜期為緊接下列文件交付予保單持有人或保單持有人的指定代表之日起計的二十一(21)日的期間",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "保證續保：條款及保障自動續保（不差於政府公布最新版本的標準計劃條款及保障）",
+        "document": "滙豐自願醫保靈活計劃條款及保障（認可產品編號F00049，vhis.gov.hk發佈）",
+        "page": 16,
+        "quote": "本條款及保障將按不差於續保時由政府公布最新版本的標準計劃條款及保障…自動續保。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "豁免等候期（滙豐自願醫保產品不設等候期）",
+        "document": "滙豐保險官方產品專頁：「滙豐自願醫保靈活計劃」（HSBC VHIS Flexi Plan，hsbc.com.hk）",
+        "page": null,
+        "quote": "而滙豐自願醫保產品則豁免等候期，讓受保人立即得到保障。",
+        "url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical/vhis-flexi/"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "保障已披露的投保前已有病症（除非受個別不保項目規限）",
+        "document": "滙豐自願醫保靈活計劃條款及保障（認可產品編號F00049，vhis.gov.hk發佈）",
+        "page": 25,
+        "quote": "向本公司披露的投保前已有病症，除非受個別不保項目（如有）所規限，本公司將按本條款及保障賠償該病症的合資格費用。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "一般不保事項：非醫療所需治療、純粹為診斷程序或專職醫療服務的住院等不獲賠償",
+        "document": "滙豐自願醫保靈活計劃條款及保障（認可產品編號F00049，vhis.gov.hk發佈）—第七部分一般不保事項",
+        "page": 27,
+        "quote": "按本條款及保障，本公司不會賠償與下列項目相關或由其引致的費用- 1.任何非醫療所需治療、治療程序、藥物、檢測或服務的費用。2.若純粹為接受診斷程序或專職醫療服務…而住院，該住院期間所招致的全部或部分費用。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-PlanDoc-c.pdf"
+      },
+      {
+        "claim_field": "plan_tiers",
+        "claim_summary": "官方認可產品編號：標準計劃 S00042；靈活計劃 F00049、F00076、F00079",
+        "document": "自願醫保認可產品名單（vhis.gov.hk 官方 CSV 名單）",
+        "page": null,
+        "quote": "標準計劃認可編號 S00042；靈活計劃認可編號 F00049、F00076、F00079（截至 2026-09-02）",
+        "url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html"
+      },
+      {
+        "claim_field": "premium_range",
+        "claim_summary": "滙豐自願醫保靈活計劃金級、零自付費，實際年齡30歲標準年繳保費HK$17,515。",
+        "document": "官方標準保費表 F00049-09-000-03，2026-11-30生效",
+        "page": 1,
+        "quote": "金級零自付費、實際年齡30歲：標準年繳保費17,515港元。",
+        "url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00049/F00049-09-000-03-StandardPremium-Bilingual.pdf#page=1"
+      }
+    ],
+    "review_notes": [
+      "舊快照的SAVE20及家庭折扣沒有可核實有效期，已從保費摘要移除。保單內容仍須按現行版本逐項核對。",
+      "2026-10-02：原官方投保入口回傳404或錯誤頁，暫停該投保連結。未確認替代產品頁，不據此判定產品停售；舊網址留作覆核。",
+      "2026-12-02：按F00049-09-000-03現行保費表核對所列示例；其他級別、保障及不保事項仍須逐項核對。",
+      "2026-12-02：原部分保障以共通標準條款頁面作為不同產品的來源，未能支持產品及級別的具體數值；有關項目已隔離。已核對的其他項目及保費證據保留。"
+    ],
+    "record_status": "unverified"
+  },
+  "accident-aia": {
+    "id": "accident-aia",
+    "category": "accident",
+    "insurer": "AIA",
+    "insurer_zh": "友邦保險",
+    "product_name": "Xtra Protect (XP)",
+    "product_name_zh": "超卓越個人保障計劃 / Xtra Protect (XP)",
+    "plan_tiers": [
+      "單一計劃（只設基本計劃，不可附加）"
+    ],
+    "coverage": [
+      {
+        "item": "意外身故及斷肢保障（一筆過，按保障表百分比）",
+        "limit": "個人意外保障最高 HK$500,000（小冊子重點；實際按投保額）",
+        "source_url": "/docs/brochures/aia-xtraprotect_ma_en.pdf.coredownload.inline.pdf#page=5",
+        "document_name": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 5,
+        "quote": "Benefits Schedule for Xtra Protect ... 1. Accidental Death & Dismemberment Benefit 500,000"
+      },
+      {
+        "item": "永久完全傷殘保障",
+        "limit": "由第7個月起每月支付投保額1%，最長100個月",
+        "source_url": "/docs/brochures/aia-xtraprotect_ma_en.pdf.coredownload.inline.pdf#page=5",
+        "document_name": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 5,
+        "quote": "Benefits Schedule for Xtra Protect ... 1. Accidental Death & Dismemberment Benefit 500,000"
+      },
+      {
+        "item": "意外醫療費用賠償（含住院、手術、跌打、針灸、物理治療、脊醫）",
+        "limit": "意外後52週內合理及慣常費用，每宗意外設上限",
+        "source_url": "/docs/brochures/aia-xtraprotect_ma_en.pdf.coredownload.inline.pdf#page=5",
+        "document_name": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 5,
+        "quote": "Benefits Schedule for Xtra Protect ... 1. Accidental Death & Dismemberment Benefit 500,000"
+      },
+      {
+        "item": "恩恤身故保障",
+        "limit": "一筆過支付予受益人",
+        "source_url": "/docs/brochures/aia-xtraprotect_ma_en.pdf.coredownload.inline.pdf#page=5",
+        "document_name": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 5,
+        "quote": "Benefits Schedule for Xtra Protect ... 1. Accidental Death & Dismemberment Benefit 500,000"
+      },
+      {
+        "item": "全球緊急支援服務（緊急醫療撤離及遺體運返）",
+        "limit": "每人終身上限 HK$5,000,000（與友邦所有保單合計）",
+        "source_url": "/docs/brochures/aia-xtraprotect_ma_en.pdf.coredownload.inline.pdf#page=5",
+        "document_name": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 5,
+        "quote": "Benefits Schedule for Xtra Protect ... 1. Accidental Death & Dismemberment Benefit 500,000"
+      },
+      {
+        "item": "意外身故及永久傷殘",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "雙倍 / 三倍賠償",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "跌打 / 中醫治療",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "物理治療及脊醫治療",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "住院現金 / 入息保障",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "收入 / 付款保障",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "骨折保障",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "燒傷 / 疤痕 / 毀容",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "個人責任",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "24小時緊急支援",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "業餘及消閒運動受保",
+        "limit": "未核實：跨產品重複的通用描述未能證實適用於此計劃；請核對官方保單。"
+      }
+    ],
+    "premium_range": "官網未公開具體保費數字（小冊子附保費表圖像；可經 AIA iShop 網上報價）",
+    "premium_available": false,
+    "premium_notes": "投保年齡18–65歲，保障期至76歲；保費按職業類別釐定，職業變更須通知並重新核保；保費每年檢討可調整；無儲蓄成份",
+    "key_terms": [
+      "只可以基本計劃形式購買",
+      "意外後180日內發生保障表所列損傷方獲賠償",
+      "賠償達投保額100%後保單終止；未達100%則投保額及保費相應調減",
+      "31日保費寬限期；21日冷靜期",
+      "醫療費用須屬「醫療需要」及「合理及慣常收費」"
+    ],
+    "exclusions": [
+      "戰爭、服役於武裝部隊",
+      "自殺、蓄意自殘、精神錯亂期間受傷",
+      "違法或拒捕",
+      "酒精或非處方藥物影響下發生意外",
+      "懷孕、流產、分娩及其併發症",
+      "疾病及病患、愛滋病/HIV",
+      "以非付費乘客身份乘坐飛機",
+      "職業性質參與運動或藉運動賺取收入",
+      "以職業司機身份於港澳以外駕駛",
+      "警察/懲教人员執勤時遇襲、謀殺、暴亂；消防員執勤時暴亂",
+      "美容/整形手術、非醫療需要治療、例行身體檢查",
+      "17歲前已顯現或確診的先天缺陷",
+      "牙科治療（意外損傷健全天然牙齒除外）"
+    ],
+    "source_urls": [
+      "https://www.aia.com.hk/en/products/health/xtra-protect",
+      "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+    ],
+    "documents_found": [
+      "AIA 官網產品頁：Xtra Protect（意外身故及斷肢、永久完全傷殘、意外醫療、恩恤身故、全球緊急支援）",
+      "產品小冊子 PDF（官方 aia.com.hk 託管，澳門版 TA00047M，產品特點與香港版一致）：含保障表、保費表、主要不保事項"
+    ],
+    "citations": [
+      {
+        "claim_field": "coverage",
+        "claim_summary": "意外身故及斷肢保障最高 HK$500,000（計劃1投保額）",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 5,
+        "quote": "Benefits Schedule for Xtra Protect ... 1. Accidental Death & Dismemberment Benefit 500,000",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "永久完全傷殘由第7個月起每月支付投保額1%，最長100個月",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 3,
+        "quote": "the insured will receive a monthly payment equal to 1% of the sum assured beginning from the 7th month and continuing up to 100 months (while disability continues).",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "意外醫療費用賠償涵蓋意外後52週內合理及慣常費用，每宗意外設上限",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 4,
+        "quote": "If the insured is injured in an accident, we will reimburse the reasonable and customary medical expenses incurred within 52 weeks from the date of an accident, up to the maximum limit per accident for the insured.",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "全球緊急支援：緊急醫療撤離及遺體運返每人終身上限 HK$5,000,000（與友邦所有保單合計）",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 4,
+        "quote": "emergency medical evacuation and repatriation of remains, with per life limit up to HK$/MOP5,000,000 (under all policies held with us and AIA Company Limited covering the same insured)",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "意外後180日內發生保障表所列損傷方獲賠償",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 3,
+        "quote": "If the insured ... sustains any of the injuries listed in the Benefit Schedule for the Accidental Death & Dismemberment Benefit occurs within 180 consecutive days from the date of the accident, we will pay a lump-sum benefit according to the Benefit Schedule",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "premium_notes",
+        "claim_summary": "保費按職業類別釐定，職業變更須通知並重新核保",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 9,
+        "quote": "We issue the policy and decide your premium based on the insured’s occupation class. You must immediately notify us of any change to the insured’s occupation, employment, duties and other pursuits once the policy becomes effective; following which, we will recalculate your premium and / or purchasable amount of benefits based on the new occupation class",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "31日保費寬限期，逾期未繳保單終止",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 9,
+        "quote": "If you do not pay the premium within 31 days of the premium due date, the policy will be terminated and the insured will lose the cover.",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "不保事項：自殺、蓄意自殘、精神錯亂期間受傷",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 9,
+        "quote": "suicide or attempted suicide or self-inflicted injury or deliberate exposure to exceptional danger (except in an attempt to save human life), or is sustained whilst the insured is in a state of insanity;",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "不保事項：疾病及病患、愛滋病/HIV",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 10,
+        "quote": "any kind of disease and illness; • Acquired Immunodeficiency Syndrome (AIDS) or any complications associated with infection by any Human Immunodeficiency Virus (HIV);",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "不保事項：酒精或非處方藥物影響下發生意外",
+        "document": "AIA Xtra Protect 產品小冊子（XtraProtect_ma_en.pdf）",
+        "page": 9,
+        "quote": "accident occurring while or because the insured is under the influence of alcohol or any non-prescribed drug;",
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_ma_en.pdf.coredownload.inline.pdf"
+      }
+    ],
+    "official_buy_url": "https://www.aia.com.hk/zh-hk/products/health/xtra-protect",
+    "promo": {
+      "tag": "最新優惠",
+      "note": "AIA Xtra Protect，特設雙倍意外傷殘賠償及物理治療補貼",
+      "buy_url": "https://www.aia.com.hk/zh-hk/products/health/xtra-protect"
+    },
+    "review_notes": [
+      "2026-10-02：隔離 10 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。",
+      "2026-12-02：隔離跨產品重複的通用保障及條款描述，適用性未按本產品和版本證實；原值保留於覆核存檔。其餘保障、保費及不保事項尚未全部逐項核實。"
+    ],
+    "record_status": "unverified"
+  },
+  "travel-axa": {
+    "id": "travel-axa",
+    "category": "travel",
+    "insurer": "AXA",
+    "insurer_zh": "安盛",
+    "product_name": "SmartTraveller Plus",
+    "product_name_zh": "「卓越」豐盛優遊樂旅遊保險",
+    "plan_tiers": [
+      "優尚計劃 Platinum",
+      "精選計劃 Gold",
+      "簡易計劃 Silver",
+      "（網上/HKBN渠道版：計劃1 / 計劃2）",
+      "單次旅程 / 全年保障"
+    ],
+    "coverage": [
+      {
+        "item": "海外醫療及相關費用（18-70歲）",
+        "limit": "優尚/計劃2：HK$1,000,000；精選/計劃1：HK$500,000（70歲以上半額；18歲以下 HK$125,000-250,000）",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "回港後3個月覆診費",
+        "limit": "最高賠償額之2%；跌打/針灸/物理治療/脊椎治療 HK$1,000（每日 HK$200）",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "(7) 回港後三個月內的覆診費 最高賠償額的2% - 跌打、針灸、物理治療或脊椎治療 1,000 (每日200)"
+      },
+      {
+        "item": "入院保證金",
+        "limit": "HK$40,000",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "(4) 入院保證金 40,000"
+      },
+      {
+        "item": "個人意外（所有保障項目合計上限）",
+        "limit": "優尚 HK$2,000,000 / 精選 HK$1,200,000 / 簡易 HK$750,000",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "海外緊急援助（緊急醫療運送/遣返、遺體運返）",
+        "limit": "全面保障（實際費用）",
+        "source_url": "/docs/brochures/hk-axa-web-2b54400f-0a48-4ae9-b32a-c7f99c7790b4_h902_stv_-_smarttraveller_plus_-_policy__28agent_broker_29_-_stv0324a_v1__28n-h902_29.pdf#page=53",
+        "document_name": "SmartTraveller Plus 保單條款 PDF（STV0324A_V1，AXA 官方 CDN）",
+        "page": 53,
+        "quote": "全面保障(2) 緊急醫療運送/遣送回國 (3) 遺體運返"
+      },
+      {
+        "item": "取消旅程（不能取回之交通、住宿或缺席活動訂金）",
+        "limit": "優尚 HK$100,000 / 精選 HK$50,000 / 簡易 HK$25,000；黑色外遊警示100%、紅色50%",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "提早結束旅程",
+        "limit": "優尚 HK$100,000 / 精選 HK$50,000 / 簡易 HK$25,000",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "旅程延誤（延誤6小時以上）",
+        "limit": "現金津貼（每滿6小時）+ 額外海外住宿/已繳住宿訂金/缺席活動費用高達 HK$3,000（HKBN版資料）",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "超額訂票保障",
+        "limit": "海外住宿及膳食費用高達 HK$10,000",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=2",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 2,
+        "quote": "提供超額訂票保障，覆蓋海外住宿及膳食費用高達10,000港元（如未能獲得賠償）"
+      },
+      {
+        "item": "行李及個人物品（手機/平板/手提電腦）",
+        "limit": "設自負額及物品數量限制，詳見承保範圍表；旅遊證件損失高達 HK$2,000、遺失現金/信用卡盜用高達 HK$2,000",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "行李延誤",
+        "limit": "抵達海外目的地後延誤至少6小時之應急購物費用",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "自駕遊保障",
+        "limit": "租用車輛碰撞/被盜之汽車保單自負額；住院時送返租車費用",
+        "source_url": "/docs/brochures/hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf#page=4",
+        "document_name": "香港寬頻「卓越」豐盛優遊樂產品說明書 PDF（AXA 官方 CDN，2024-11 版）",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000"
+      },
+      {
+        "item": "海外醫療費用",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "緊急醫療運送 / 遺體運返",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      },
+      {
+        "item": "海外住院現金津貼",
+        "limit": "未核實：舊整理內容未有對應官方條款，請查閱保險公司文件。",
+        "source_url": "",
+        "document_name": "",
+        "page": null,
+        "quote": ""
+      }
+    ],
+    "premium_range": "官網即時報價（按日數、目的地、年齡計算）",
+    "premium_available": false,
+    "premium_notes": "網上投保推廣折扣高達35%（官網首頁推廣）；全年保障家庭計劃一個保費保障父母及所有子女；保單/保險證書一經簽發不設退保費（全年保障除外）",
+    "key_terms": [
+      "單次旅程最長360日；全年保障每次旅程最長90日、次數不限",
+      "單次旅程受保年齡30日起、不設年齡上限；全年保障30日至75歲，可續保至80歲",
+      "因不可避免原因延遲回港自動免費延長保障最多10日",
+      "取消旅程保障涵蓋紅色/黑色外遊警示（黑色100%、紅色50%）",
+      "單次旅程父母同一保單內所有子女免費保障（30日至18歲以下）",
+      "業餘運動保障：浮潛、水肺潛水、熱氣球、吊索跳、跳傘、滑雪等"
+    ],
+    "exclusions": [
+      "投保前已存在的身體或精神缺陷或衰弱、疾病（個人意外保障不承保疾病）",
+      "競賽（徒步比賽除外）及三項鐵人等不獲保障的運動",
+      "行李/財物損失未於24小時內向當地警方報案",
+      "無人看管的財物損失；海關或官方充公/延誤",
+      "使用中損壞的運動及潛水器材；易碎物品、商業貨品或樣本"
+    ],
+    "source_urls": [
+      "https://www.axa.com.hk/zh/travel-insurance-protection"
+    ],
+    "documents_found": [
+      "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款（2025-2026 最新版）",
+      "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方保單條款（STV0324A）"
+    ],
+    "citations": [
+      {
+        "claim_field": "premium_notes",
+        "claim_summary": "網上投保推廣折扣高達35%",
+        "document": "AXA 官方產品頁：Travel Insurance SmartTraveller Plus（axa.com.hk）",
+        "page": null,
+        "quote": "AXATRAVEL35 — Buy online to enjoy 35% off",
+        "url": "https://www.axa.com.hk/en/travel-insurance-protection"
+      },
+      {
+        "claim_field": "premium_range",
+        "claim_summary": "全年保障一個保費、次數不限；官網即時報價",
+        "document": "AXA 官方產品頁：Travel Insurance SmartTraveller Plus（axa.com.hk）",
+        "page": null,
+        "quote": "Our Annual Plan covers unlimited trips in a year for a single payment as low as HKD1,386!",
+        "url": "https://www.axa.com.hk/en/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "海外醫療及相關費用：精選/計劃1 HK$500,000；優尚/計劃2 HK$1,000,000",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 4,
+        "quote": "第一節 ─ 醫療及相關費用 (a) 18歲至70歲的受保人 500,000 1,000,000 (b) 70歲以上的受保人 250,000 500,000 (c) 18歲以下的受保人 125,000 250,000",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "入院保證金 HK$40,000",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 4,
+        "quote": "(4) 入院保證金 40,000",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "回港後3個月覆診費最高賠償額之2%；跌打/針灸/物理治療/脊椎治療 HK$1,000（每日200）",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 4,
+        "quote": "(7) 回港後三個月內的覆診費 最高賠償額的2% - 跌打、針灸、物理治療或脊椎治療 1,000 (每日200)",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "個人意外合計上限：優尚 HK$2,000,000／精選 HK$1,200,000／簡易 HK$750,000",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 53,
+        "quote": "第三節 — 人身意外 每名受保人的最高賠償額 2,000,000 1,200,000 750,000",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "海外緊急援助（緊急醫療運送/遣返、遺體運返）全面保障",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 53,
+        "quote": "全面保障(2) 緊急醫療運送/遣送回國 (3) 遺體運返",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "取消旅程：優尚 HK$100,000／精選 HK$50,000／簡易 HK$25,000；黑色外遊警示100%、紅色50%",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 11,
+        "quote": "Irrecoverable deposits or charges of transportation, accommodation or missed events 100,000 50,000 25,000; Black/Red outbound travel alert 100%/50% of the irrecoverable deposits or charges",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "旅遊證件損失高達 HK$2,000、遺失現金/信用卡盜用高達 HK$2,000",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 2,
+        "quote": "覆蓋旅遊證件損失，高達2,000港元；及遺失現金或未經授權使用的信用卡簽賬，高達2,000港元",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "coverage",
+        "claim_summary": "超額訂票保障覆蓋海外住宿及膳食費用高達 HK$10,000",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 2,
+        "quote": "提供超額訂票保障，覆蓋海外住宿及膳食費用高達10,000港元（如未能獲得賠償）",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "單次旅程最長360日；全年保障每次旅程最長90日、次數不限",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 51,
+        "quote": "(3) 就單次旅程而言，最長保障期為360日。 (4) 就全年保障而言，保單規定每次旅程的最長保障期為90日，保險期內的旅程次數不限。",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "因不可避免原因延遲回港自動免費延長保障最多10日",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 52,
+        "quote": "自動延長 10 日保障期 （只適用於單次旅程） 倘若因任何意料之外的原因或情況…本保險將會自動延長最多 10日，受保人無須繳付額外保費。",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "單次旅程30日起不設年齡上限；全年保障30日至75歲、可續保至80歲；父母同一保單內所有子女免費",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 2,
+        "quote": "單次旅程 - 受保人年滿30 日經已受保，不設年齡上限；全年保障 - 保險期內的第一天起計年滿 30日至75歲之間人士均可申請，並接受續保至80歲 • 單次旅程為受保於父母同一保單內的所有子女提供免費保障",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "key_terms",
+        "claim_summary": "業餘運動保障涵蓋浮潛、水肺潛水、熱氣球、吊索跳、跳傘、滑雪等；競賽及三項鐵人不保",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 3,
+        "quote": "浮潛、水肺潛水、乘坐熱氣球或直升機、吊索跳、跳傘、滑雪、單板滑雪和業餘馬拉松是其中一些可獲保障的例子 • 競賽（徒步進行的比賽除外）及三項鐵人是其中不獲保障的例子",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "個人意外不承保疾病及受保前已存在的身體或精神缺陷或衰弱",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 64,
+        "quote": "本節保障並不承保因疾病、患病、任何受保前已存在的身體或精神缺陷或衰弱、細菌或病毒性感染（即使受保人因意外感染）。但若因意外切傷或傷口直接導致的細菌感染除外。",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "行李/財物損失未於24小時內向當地警方報案不保；易碎物品、商業用品或樣本不保",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 65,
+        "quote": "6 未有於24小時內向當地警方報失並取得報告… 易碎或脆弱物品（例如玻璃或水晶）的損毀。 3 商業用品或樣本的損失或損毀。",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      },
+      {
+        "claim_field": "exclusions",
+        "claim_summary": "無人看管的財物損失及使用中的運動及潛水器材損毀不保",
+        "document": "AXA 安盛「卓越」豐盛優遊樂（SmartTraveller Plus）官方產品手冊及現行保單條款",
+        "page": 66,
+        "quote": "9 因無人看管以致財產遺失。… 12 使用中的運動及潛水設備的任何損毀。",
+        "url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+      }
+    ],
+    "trip_type": "both",
+    "destination_scope": [
+      "asia",
+      "worldwide"
+    ],
+    "promo": {
+      "tag": "官網 8 折至 65 折",
+      "code": "AXATRAVEL20",
+      "discount": "20%–35% OFF",
+      "note": "官網 8 折（限時碼 AXATRAVEL35 可達 65 折）；父母投保隨行子女免費",
+      "original_price": 148,
+      "discounted_price": 118,
+      "buy_url": "https://www.axa.com.hk/zh/travel-insurance-protection"
+    },
+    "original_price": 148,
+    "discounted_price": 118,
+    "official_buy_url": "https://www.axa.com.hk/zh/travel-insurance-protection",
+    "review_notes": [
+      "2026-10-02：隔離 3 項舊模板／人工拼接引文的保障主張；原值保留於覆核記錄，未有逐條官方證據前不參與金額比較。"
+    ],
+    "record_status": "unverified"
+  }
+}

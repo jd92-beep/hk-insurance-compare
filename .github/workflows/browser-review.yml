@@ -35,6 +35,7 @@ jobs:
           trap 'kill "$server" || true' EXIT
           for attempt in $(seq 1 30); do curl -sf http://127.0.0.1:4173/ > /dev/null && break; sleep 1; done
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/browser-tools/node_modules/playwright/index.mjs"
+          node scripts/browser_travel_priorities.mjs
           node scripts/browser_review.mjs
           node scripts/browser_pdf_review.mjs
           node scripts/browser_pdf_integrity_review.mjs

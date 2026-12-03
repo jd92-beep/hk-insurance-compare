@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from "react";
-import { Link, useParams, useSearchParams } from "react-router";
+import { Link, useLocation, useParams, useSearchParams } from "react-router";
 import { motion } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -10,6 +10,8 @@ import {
   useProducts,
 } from "@/providers/InsuranceDataProvider";
 import { categoryColor } from "@/lib/categories";
+import { productLifecycle } from "@/lib/product-lifecycle";
+import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EmptyState from "@/components/EmptyState";
 import ProductHeader, { deriveSeriesInfo } from "@/components/product/ProductHeader";
@@ -20,11 +22,13 @@ import AnchorNav from "@/components/product/AnchorNav";
 import CoverageSection from "@/components/product/CoverageSection";
 import PremiumSection from "@/components/product/PremiumSection";
 import PlanTiersSection from "@/components/product/PlanTiersSection";
-import { parseProductPlanTiers, getPlanTierById } from "@/components/product/plan-parser";
+import { getPlanTierById, type PlanTierItem } from "@/components/product/plan-parser";
 import KeyTermsSection from "@/components/product/KeyTermsSection";
 import ExclusionsSection from "@/components/product/ExclusionsSection";
 import SourcesSection from "@/components/product/SourcesSection";
 import CitationsSection from "@/components/product/citation/CitationsSection";
+import { clauseSourceLinks } from "@/components/product/citation/clause-source";
+import type { ClauseSource } from "@/components/product/citation/clause-source";
 import {
   buildCitationEntries,
   entriesForGroup,
@@ -35,12 +39,26 @@ import { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 
 const SECTION_SCROLL_MARGIN = { scrollMarginTop: "110px" } as const;
 
+function scopeClauses(
+  claims: string[],
+  sourceLinks: ClauseSource[],
+  tier: PlanTierItem | null,
+  tiers: readonly PlanTierItem[],
+) {
+  if (!tier) return { claims, sourceLinks };
+  const entries = claims.flatMap((claim, index) => {
+    const value = scopePlanText(claim, tier, tiers, "term");
+    return value ? [{ text: value.text, source: sourceLinks[index] }] : [];
+  });
+  return { claims: entries.map(entry => entry.text), sourceLinks: entries.map(entry => entry.source) };
+}
+
 /**
- * 產品詳情頁 `/product/:productId`（product.md S1–S4，85 條路由共用模板）。
- * 所有欄位直接渲染 JSON 原文（premium_range / key_terms / exclusions 唔改寫）。
+ * The overview renders the series. A plan link filters summaries without changing PDF claims.
  */
 export default function ProductDetail() {
   const { productId } = useParams<{ productId: string }>();
+  const { hash } = useLocation();
   const [searchParams, setSearchParams] = useSearchParams();
   const product = useProduct(productId);
   const { loading, error } = useInsuranceData();
@@ -53,16 +71,33 @@ export default function ProductDetail() {
 
   // 解析當前產品的多個子計劃
   const planTiers = useMemo(
-    () => (product ? parseProductPlanTiers(product) : []),
+    () => (product ? comparableTiers(product) : []),
     [product]
   );
 
   // URL 參數中指定的子計劃（例如 ?tier=f00074 或 ?tier=standard）
   const tierParam = searchParams.get("tier");
-  const selectedTier = useMemo(
-    () => getPlanTierById(planTiers, tierParam) ?? null,
+  const requestedTier = useMemo(
+    () => getPlanTierById(planTiers, tierParam),
     [planTiers, tierParam]
   );
+  const selectedTier = planTiers.length > 1 ? requestedTier ?? null : null;
+
+  useEffect(() => {
+    if (hash !== "#pd-tiers" || !product) return;
+    let cancelled = false;
+    let frame = 0;
+    // Wait for the layout's route scroll reset, including direct links while data loads.
+    void import("@/lib/lenis").catch(() => undefined).then(() => {
+      if (!cancelled) frame = window.requestAnimationFrame(() =>
+        document.getElementById("pd-tiers")?.scrollIntoView({ block: "start", behavior: "instant" }),
+      );
+    });
+    return () => {
+      cancelled = true;
+      window.cancelAnimationFrame(frame);
+    };
+  }, [hash, product]);
 
   const handleSelectTier = (tierId: string | null) => {
     setSearchParams(
@@ -135,13 +170,36 @@ export default function ProductDetail() {
   const color = categoryColor(product.category);
 
   // 引文：全頁編號 + 按 claim_field 分組，分畀各 section 標題旁嘅內文標記
-  const citationEntries = buildCitationEntries(product.citations);
+  const citationEntries = selectedTier ? [] : buildCitationEntries(product.citations);
   const hasCitations = citationEntries.length > 0;
+  const clauseLinks = clauseSourceLinks(product);
+  const coverage = product.coverage ?? [];
+  const scopedLimits = selectedTier
+    ? coverage.map(claim => scopePlanText(claim.limit, selectedTier, planTiers))
+    : undefined;
+  const visibleCoverage = scopedLimits ? coverage.flatMap((claim, index) => {
+    const value = scopedLimits[index];
+    return value ? [{ ...claim, limit: value.text }] : [];
+  }) : coverage;
+  const terms = scopeClauses(product.key_terms ?? [], clauseLinks.key_terms, selectedTier, planTiers);
+  const exclusions = scopeClauses(product.exclusions ?? [], clauseLinks.exclusions, selectedTier, planTiers);
+  const premiumRange = selectedTier ? scopePlanText(product.premium_range, selectedTier, planTiers, "premium")?.text ?? "" : product.premium_range;
+  const premiumNotes = selectedTier ? scopePlanText(product.premium_notes, selectedTier, planTiers, "premium")?.text ?? "" : product.premium_notes;
+  const premiumProduct = selectedTier ? {
+    ...product, premium_range: premiumRange, premium_notes: premiumNotes,
+    premium_available: product.premium_available && Boolean(premiumRange || premiumNotes),
+  } : product;
+  const showKeyFacts = product.category === "medical" && !selectedTier;
 
   return (
     <div className="min-w-0 max-w-full overflow-x-clip">
       {/* S1 產品頁首 */}
-      <ProductHeader product={product} />
+      <ProductHeader product={product} scopeName={selectedTier?.name} />
+      {tierParam && !requestedTier && (
+        <p role="note" className="site-container text-sm text-ink-soft">
+          未能辨識連結指定嘅計劃，以下係系列總覽。
+        </p>
+      )}
 
       {/* 頂部雙卡並排 Deck（位於「來源參考」之下）：
           - 左卡：「自願醫保認可產品」卡片（縮小靠左，佔 7 欄）
@@ -151,7 +209,7 @@ export default function ProductDetail() {
       <div className="site-container my-6">
         <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
           {/* 左卡：自願醫保認可產品（medical 專用） */}
-          {product.category === "medical" && (
+          {showKeyFacts && (
             <div className="flex flex-col lg:col-span-7">
               <KeyFactsCard product={product} className="h-full" />
             </div>
@@ -161,13 +219,14 @@ export default function ProductDetail() {
           <div
             className={cn(
               "flex flex-col",
-              product.category === "medical" ? "lg:col-span-5" : "max-w-xl lg:col-span-12"
+              showKeyFacts ? "lg:col-span-5" : "max-w-xl lg:col-span-12"
             )}
           >
             <ProductSideRail
               product={product}
               color={color}
               selectedTier={selectedTier}
+              scopedCoverage={visibleCoverage}
               onSelectTier={handleSelectTier}
               isTopDeck
             />
@@ -183,45 +242,53 @@ export default function ProductDetail() {
           {/* 主欄：全寬展開，不再受 xl:max-w-[780px] 限制，多欄對比表格完全用盡右側寬度 */}
           <div className="flex w-full min-w-0 flex-1 flex-col gap-14">
             <section id="pd-coverage" style={SECTION_SCROLL_MARGIN}>
+              {productLifecycle(product).status === "unverified" && (
+                <p role="note" className="mb-4 text-sm text-ink-soft">保障摘要尚未全部核實；請核對所選計劃及官方條款。</p>
+              )}
               <CoverageSection
-                coverage={product.coverage ?? []}
+                key={`${product.id}:${selectedTier?.id ?? "series"}`}
+                coverage={coverage}
                 productId={product.id}
                 standardTable={
                   product.category === "medical" &&
-                  isStandardBenefitTable(product.coverage ?? [])
+                  isStandardBenefitTable(coverage)
                 }
                 citationEntries={entriesForGroup(citationEntries, "coverage")}
-                tiers={planTiers}
-                selectedTier={selectedTier}
-                onSelectTier={handleSelectTier}
+                scopedLimits={scopedLimits}
+                scopeName={selectedTier?.name}
               />
             </section>
             <section id="pd-premium" style={SECTION_SCROLL_MARGIN}>
               <PremiumSection
-                product={product}
+                product={premiumProduct}
                 color={color}
+                scopeName={selectedTier?.name}
                 citationEntries={entriesForGroup(citationEntries, "premium")}
               />
             </section>
             <section id="pd-tiers" style={SECTION_SCROLL_MARGIN}>
               <PlanTiersSection
                 product={product}
-                color={color}
-                selectedTierId={selectedTier?.id}
+                tiers={planTiers}
+                selectedTier={selectedTier}
                 onSelectTier={handleSelectTier}
               />
             </section>
             <section id="pd-terms" style={SECTION_SCROLL_MARGIN}>
               <KeyTermsSection
-                terms={product.key_terms ?? []}
+                terms={terms.claims}
+                sourceLinks={terms.sourceLinks}
+                scopeName={selectedTier?.name}
                 citationEntries={entriesForGroup(citationEntries, "terms")}
               />
             </section>
             <section id="pd-exclusions" style={SECTION_SCROLL_MARGIN}>
               <ExclusionsSection
-                exclusions={product.exclusions ?? []}
-                keyTerms={product.key_terms ?? []}
-                coverage={product.coverage ?? []}
+                exclusions={exclusions.claims}
+                keyTerms={terms.claims}
+                coverage={visibleCoverage}
+                sourceLinks={exclusions.sourceLinks}
+                scopeName={selectedTier?.name}
                 citationEntries={entriesForGroup(citationEntries, "exclusions")}
               />
             </section>
@@ -229,6 +296,13 @@ export default function ProductDetail() {
             {hasCitations && (
               <section id="pd-citations" style={SECTION_SCROLL_MARGIN}>
                 <CitationsSection citations={product.citations ?? []} />
+              </section>
+            )}
+            {selectedTier && (
+              <section id="pd-citations" style={SECTION_SCROLL_MARGIN}>
+                <Link className="font-bold text-jade underline" to={`/documents?${new URLSearchParams({ product: product.id })}`}>
+                  在 PDF 中心查閱系列資料出處
+                </Link>
               </section>
             )}
             <section id="pd-sources" style={SECTION_SCROLL_MARGIN}>

@@ -9,7 +9,7 @@ import StampBadge from "@/components/StampBadge";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CompareCTA from "@/components/product/CompareCTA";
 import PremiumChip from "@/components/product/PremiumChip";
-import PremiumSpectrumCard from "@/components/product/PremiumSpectrumCard";
+import { productLifecycle } from "@/lib/product-lifecycle";
 import { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 
 /** 類別英文名（eyebrow 用） */
@@ -98,7 +98,7 @@ function SplitWords({
 /**
  * S1 產品頁首：左 8 欄主資訊 + 右 4 欄「檔案卡」（sticky）。
  */
-export default function ProductHeader({ product }: { product: Product }) {
+export default function ProductHeader({ product, scopeName }: { product: Product; scopeName?: string }) {
   const categories = useCategories();
   const { generatedAt } = useInsuranceData();
   const category = categories.find((c) => c.id === product.category);
@@ -113,7 +113,6 @@ export default function ProductHeader({ product }: { product: Product }) {
   const tiers = product.plan_tiers ?? [];
   const docs = product.documents_found ?? [];
   const sources = product.source_urls ?? [];
-  const positioning = (product.premium_range ?? "").split(/[；;]/)[0]?.trim() ?? "";
   const productType = (product as Product & { product_type?: string }).product_type;
 
   return (
@@ -189,7 +188,7 @@ export default function ProductHeader({ product }: { product: Product }) {
             )}
 
             {/* 系列產品：各計劃全名 chips 列表（副標區） */}
-            {isSeries && (
+            {isSeries && !scopeName && (
               <motion.div
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -236,9 +235,13 @@ export default function ProductHeader({ product }: { product: Product }) {
               transition={{ staggerChildren: 0.06, delayChildren: 0.4 }}
               className="mt-6 flex flex-wrap items-center gap-2"
             >
-              <motion.span variants={{ hidden: { opacity: 0, y: 10 }, show: { opacity: 1, y: 0 } }}>
-                <PremiumChip available={product.premium_available} />
-              </motion.span>
+              {scopeName ? (
+                <span className="chip bg-jade-wash font-bold text-jade">計劃詳情 · {scopeName}</span>
+              ) : (
+                <motion.span variants={{ hidden: { opacity: 0, y: 10 }, show: { opacity: 1, y: 0 } }}>
+                  <PremiumChip available={product.premium_available} />
+                </motion.span>
+              )}
               {productType && (
                 <motion.span
                   variants={{ hidden: { opacity: 0, y: 10 }, show: { opacity: 1, y: 0 } }}
@@ -258,16 +261,10 @@ export default function ProductHeader({ product }: { product: Product }) {
               ))}
             </motion.div>
 
-            {/* 一句定位 */}
-            {positioning && (
-              <motion.p
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, ease: EASE_OUT_EXPO, delay: 0.5 }}
-                className="mt-6 max-w-[38em] font-sans text-[16px] font-medium leading-[1.7] text-ink-soft"
-              >
-                {positioning}
-              </motion.p>
+            {productLifecycle(product).status === "unverified" && (
+              <p role="note" className="mt-4 rounded-xl border border-amber/30 bg-amber-wash/50 p-3 text-sm leading-relaxed text-ink-soft">
+                這份資料尚未完成逐項核實；部分內容可能已核對，保障、保費及適用條件請按來源再確認。
+              </p>
             )}
 
             {/* CTA 行 */}
@@ -409,7 +406,6 @@ export default function ProductHeader({ product }: { product: Product }) {
                 </p>
               </div>
             </div>
-            <PremiumSpectrumCard product={product} color={color} catName={catName} />
           </motion.aside>
         </div>
       </div>

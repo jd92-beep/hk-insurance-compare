@@ -110,7 +110,7 @@ const TYPE_OPTIONS: { key: PlanTypeFilter; label: string }[] = [
   { key: "flexi", label: "靈活計劃" },
 ];
 
-/** 狀態排序：在售先，續保專用次之，已終止註冊排尾 */
+/** 名單狀態排序：無限制備註先，續保專用次之，已終止註冊排尾 */
 function statusRank(status: VhisStatus): number {
   if (status === "active") return 0;
   if (status === "renewal-only") return 1;
@@ -216,9 +216,10 @@ function StandardPremiumCell({ certBase, age, premiums, premiumDocUrl }: { certB
       ))}
       <Scribble className="absolute -bottom-1 left-0 h-2.5 w-full" color="var(--amber)" delay={0.1} />
       <p className="mt-1.5 text-[11.5px] text-ink-faint">
-        {r.renewalOnly ? `${age}歲只限續保${Array.isArray(r.male) || Array.isArray(r.female) ? "（視乎投保年齡）" : ""}` : `${age}歲新投保`}
-        <a href={premiumDocUrl} target="_blank" rel="noreferrer" className="ml-1.5 font-bold text-jade hover:underline">
-          官方表 ↗
+        {r.renewalOnly ? `${age}歲只限續保` : r.eligibilityUncertain ? `${age}歲新投保資格須按出生日期確認` : `${age}歲新投保`}
+        {r.birthDateDependent ? "（保費視乎出生日期）" : r.renewalOnly && (Array.isArray(r.male) || Array.isArray(r.female)) ? "（視乎投保年齡）" : ""}
+        <a href={premiums.standard[certBase]?.source_url ?? premiumDocUrl} target="_blank" rel="noreferrer" className="ml-1.5 font-bold text-jade hover:underline">
+          官方表{premiums.standard[certBase]?.effective_date ? `（${premiums.standard[certBase].effective_date} 起）` : ""} ↗
         </a>
       </p>
     </div>
@@ -598,8 +599,8 @@ export default function Vhis() {
         <div className="site-container flex flex-col gap-14">
           <p id="vhis-age-note" className="-mb-8 rounded-2xl border border-dashed border-amber/50 bg-amber-wash/40 px-4 py-3 text-[12.5px] leading-relaxed text-ink-soft">
             <span className="font-hand text-[18px] font-bold text-ink">note ✎ </span>
-            保費按 <b className="text-ink">{age} 歲</b>計（年繳，港元／美元按計劃）。標準計劃：醫務衞生局《自願醫保標準計劃標準保費一覽表》
-            {premiums?.source.as_of ? `（截至 ${premiums.source.as_of}）` : ""}；靈活計劃：由各級別官方標準保費表自動抽取，範圍涵蓋性別、吸煙習慣、基本計劃／附加契約等欄位，部分級別未能讀取則請睇官方表。
+            保費按 <b className="text-ink">{age} 歲</b>計（以年繳為主，部分只顯示月繳；港元／美元按計劃）。標準計劃：醫務衞生局《自願醫保標準計劃標準保費一覽表》
+            {premiums?.source.as_of ? `（截至 ${premiums.source.as_of}，個別計劃如採用較新保費表會另列日期）` : ""}；靈活計劃：由各級別官方標準保費表自動抽取，各級別可能採用不同日期的表，範圍涵蓋性別、吸煙習慣、基本計劃／附加契約及投保年齡等欄位，部分級別未能讀取則請睇官方表。採用最接近生日年齡的計劃，保費範圍包含兩個可能的歲數，實際保費及資格須按出生日期確認。
             只供參考，未包括保費徵費、折扣或附加保費，以保險公司文件為準。
           </p>
           {shown === 0 ? (
@@ -662,6 +663,7 @@ export default function Vhis() {
                               </span>
                               <Link
                                 to={findProductForVhis(p, products, false)}
+                                aria-label={`${p.name_zh} · 產品總覽`}
                                 className="group inline-flex items-center gap-1 font-sans font-bold leading-snug text-ink hover:text-jade transition-colors"
                               >
                                 <span className="group-hover:underline">{p.name_zh}</span>
@@ -737,13 +739,16 @@ export default function Vhis() {
                               <span className="font-grotesk font-bold">{p.levels.length}</span> 個級別
                             </span>
                             {flexiProductAt(premiums, p.levels.map((l) => l.cert_no), age).map((r) => (
-                              <span key={r.currency} className="chip bg-amber-wash font-bold text-ink">
+                              <span key={`${r.currency}-${r.period ?? "annual"}`} className="chip bg-amber-wash font-bold text-ink">
                                 {age}歲 {money(r.min, r.currency)}
                                 {r.max !== r.min && <span>–{money(r.max, r.currency).replace(/^(HK|US)\$/, "")}</span>}
-                                <span className="font-medium text-ink-soft">/ 年</span>
+                                <span className="font-medium text-ink-soft">/ {r.period === "monthly" ? "月" : "年"}</span>
                               </span>
                             ))}
                             <StatusBadge status={p.status} />
+                            {p.status === "active" && p.levels.some((level) => level.status === "renewal-only") && (
+                              <span className="chip bg-amber-wash font-bold text-amber">部分級別只供現有保單續保</span>
+                            )}
                           </span>
                         </AccordionTrigger>
                         <AccordionContent>
@@ -761,12 +766,12 @@ export default function Vhis() {
                                 </span>
                               </div>
                               <div className="flex items-center gap-3">
-                                <span className="text-xs text-ink-faint">{age}歲年繳保費（各級別官方保費表；範圍涵蓋性別／吸煙／基本或附加等）</span>
+                                <span className="text-xs text-ink-faint">{age}歲保費（每項標明年繳或月繳；範圍涵蓋性別／吸煙／基本或附加等）</span>
                                 <Link
                                   to={findProductForVhis(p, products, true)}
                                   className="inline-flex items-center gap-1 rounded-lg border border-jade/40 bg-jade-wash px-3 py-1.5 text-xs font-bold text-jade hover:bg-jade hover:text-paper transition-all"
                                 >
-                                  <span>查看站內計劃介紹</span>
+                                  <span>查看站內產品總覽</span>
                                   <span>→</span>
                                 </Link>
                               </div>
@@ -776,26 +781,21 @@ export default function Vhis() {
                                 key={lv.cert_no}
                                 className="flex flex-wrap items-center gap-x-4 gap-y-1.5 rounded-[10px] px-3 py-2.5 transition-colors hover:bg-paper-2"
                               >
-                                <Link
-                                  to={findProductForVhis(
-                                    { cert_base: p.cert_base, cert_no: lv.cert_no, company_zh: p.company_zh, company_en: p.company_en },
-                                    products,
-                                    true
-                                  )}
-                                  className="min-w-[180px] flex-1 font-medium text-ink hover:text-jade hover:underline transition-colors"
-                                >
+                                <span className="min-w-[180px] flex-1 font-medium text-ink">
                                   {lv.level_zh}
-                                </Link>
+                                </span>
                                 <span className="font-grotesk text-[12px] text-ink-faint">
                                   {lv.cert_no}
                                 </span>
+                                <StatusBadge status={lv.status} />
                                 {(() => {
                                   const r = flexiAt(premiums, lv.cert_no, age);
                                   return r ? (
                                     <span className="whitespace-nowrap font-grotesk text-[15px] font-extrabold text-ink">
                                       {money(r.min, r.currency)}
                                       {r.max !== r.min && <span>–{money(r.max, r.currency).replace(/^(HK|US)\$/, "")}</span>}
-                                      <span className="ml-1 text-[11px] font-bold text-ink-faint">/ 年</span>
+                                      <span className="ml-1 text-[11px] font-bold text-ink-faint">/ {r.period === "monthly" ? "月" : "年"}</span>
+                                      {premiums?.flexi[lv.cert_no]?.effective_date && <span className="ml-1 text-[11px] font-normal text-ink-faint">（{premiums.flexi[lv.cert_no].effective_date} 起）</span>}
                                     </span>
                                   ) : (
                                     <span className="text-[12px] text-ink-faint">{premiums ? "保費見官方表" : ""}</span>

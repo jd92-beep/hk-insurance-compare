@@ -9,6 +9,7 @@ import Placeholder from "@/pages/Placeholder";
 
 // Every route page is lazy so the critical path stays shell + vendors only.
 const Home = lazy(() => import("@/pages/Home"));
+const TravelStart = lazy(() => import("@/pages/TravelStart"));
 const Categories = lazy(() => import("@/pages/Categories"));
 const CategoryDetail = lazy(() => import("@/pages/CategoryDetail"));
 const ProductDetail = lazy(() => import("@/pages/ProductDetail"));
@@ -31,6 +32,7 @@ export default function App() {
             <Routes>
               <Route element={<Layout />}>
                 <Route index element={<Home />} />
+                <Route path="travel/start" element={<TravelStart />} />
                 <Route path="categories" element={<Categories />} />
                 <Route path="category/:categoryId" element={<CategoryDetail />} />
                 <Route path="product/:productId" element={<ProductDetail />} />

@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "test:filters": "node --experimental-strip-types scripts/verify_filter_combinations.ts && node --experimental-strip-types scripts/verify_filter_boundary_deep.ts",
-    "check:maintenance": "node scripts/validate_maintenance.mjs && node scripts/validate_citation_shapes.mjs",
+    "check:maintenance": "node scripts/validate_maintenance.mjs && node scripts/validate_citation_shapes.mjs && node --experimental-strip-types scripts/check_pdf_excerpts.mjs",
     "predev": "node scripts/copy_pdf_assets.mjs",
     "prebuild": "node scripts/copy_pdf_assets.mjs",
     "audit:sources": "python3 scripts/check_official_sources.py"
@@ -62,13 +62,18 @@
     "react-dom": "^19.2.0",
     "react-hook-form": "^7.70.0",
     "react-resizable-panels": "^4.2.2",
-    "react-router": "^7.6.1",
+    "react-router": "^7.18.7",
     "recharts": "^2.15.4",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.4.0",
     "three": "^0.186.1",
     "vaul": "^1.1.2",
     "zod": "^4.3.5"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.5"
+    }
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",

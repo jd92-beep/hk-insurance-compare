@@ -2,18 +2,16 @@ import { ArrowRight } from "lucide-react";
 import { Link, useNavigate } from "react-router";
 import type { Category, Product } from "@/types/insurance";
 import { CATEGORY_META } from "@/lib/categories";
-import CategorySpectrum from "@/components/category/CategorySpectrum";
 import { categoryCopy } from "@/components/category/copy";
 import { handleCardClickNavigation } from "@/lib/card-navigation";
 import { cn } from "@/lib/utils";
 
 /**
  * 類別大卡（categories.md S2）：
- * icon + 序號 + 類別名 + 痛點描述 + 價錢光譜尺規 + 統計行。
+ * icon + 序號 + 類別名 + 痛點描述 + 統計行。
  */
 export default function CategoryIndexCard({
   category,
-  products,
   index,
   insurerCount,
   className,
@@ -79,9 +77,6 @@ export default function CategoryIndexCard({
 
       {/* 一句痛點描述 */}
       <p className="text-small text-ink-soft">{meta?.tagline}</p>
-
-      {/* 價錢光譜尺規 */}
-      <CategorySpectrum products={products} color={color} className="mt-1" />
 
       {/* 狀態註記 */}
       <div className="flex flex-wrap items-center gap-2 text-small">

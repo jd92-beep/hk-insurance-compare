@@ -1,6 +1,14 @@
 import { PDF_DOCUMENT_HASHES } from "./generated/pdf-manifest.ts";
 import { mirroredPdfHash } from "./pdf-integrity.ts";
 import type { Product } from "@/types/insurance";
+import reviewedExcerpts from "../../public/data/pdf-reviewed-excerpts.json" with { type: "json" };
+
+export interface ReviewedExcerpt {
+  source: string;
+  scope: string;
+  checked_at: string;
+}
+const reviews: Readonly<Record<string, Readonly<Record<string, ReviewedExcerpt>>>> = reviewedExcerpts;
 
 export function sourceTarget(value?: unknown, explicitPage?: number | null): { url: string; page: number; local: boolean } | null {
   if (typeof value !== "string" || !value || value.includes("\\") || [...value].some(char => char.charCodeAt(0) < 32)) return null;
@@ -17,6 +25,18 @@ export function sourceTarget(value?: unknown, explicitPage?: number | null): { u
   const candidate = explicitPage ?? (fromHash && /^\d+$/.test(fromHash) ? Number(fromHash) : 1);
   const page = Number.isSafeInteger(candidate) && Number(candidate) > 0 && Number(candidate) <= 100000 ? Number(candidate) : 1;
   return { url: base, page, local };
+}
+
+/** Preserve a validated source's anchor; use an explicit page for PDF sources. */
+export function sourceHref(value?: unknown, explicitPage?: number | null): string | null {
+  const target = sourceTarget(value, explicitPage);
+  if (!target || typeof value !== "string") return null;
+  if (target.local) return `${target.url}#page=${target.page}`;
+  const external = new URL(value);
+  if (/\.pdf$/i.test(external.pathname) && (explicitPage || /^#page=\d+$/i.test(external.hash))) {
+    external.hash = `page=${target.page}`;
+  }
+  return external.href;
 }
 
 export type QuoteResult = { status: "matched" | "ambiguous" | "not-found" | "no-text" | "no-quote"; start?: { run: number; offset: number }; end?: { run: number; offset: number } };
@@ -53,22 +73,39 @@ export interface EvidenceEntry {
   limit: string;
   document: string;
   fingerprint: string;
+  reviewKey?: string;
+  review?: ReviewedExcerpt;
 }
-function fingerprint(entry: Omit<EvidenceEntry, "fingerprint">, documentHash?: string): string {
+type EvidenceFields = Omit<EvidenceEntry, "fingerprint" | "reviewKey" | "review">;
+
+function evidenceHash(value: unknown): string {
   let hash = 14695981039346656037n;
-  for (const char of JSON.stringify(["pdf-version-v1", entry, documentHash ?? null])) hash = BigInt.asUintN(64, (hash ^ BigInt(char.codePointAt(0)!)) * 1099511628211n);
+  for (const char of JSON.stringify(value)) hash = BigInt.asUintN(64, (hash ^ BigInt(char.codePointAt(0)!)) * 1099511628211n);
   return hash.toString(16);
 }
 export function evidenceEntries(product: Product, versions: Readonly<Record<string, string>> = PDF_DOCUMENT_HASHES): EvidenceEntry[] {
-  const rows: Omit<EvidenceEntry, "fingerprint">[] = [
+  const rows: EvidenceFields[] = [
     ...(product.coverage ?? []).map((row, index) => ({ kind: "coverage" as const, index, url: row.source_url ?? "", page: row.page ?? null, quote: row.quote ?? "", item: row.item, limit: row.limit, document: row.document_name ?? "來源文件" })),
     ...(product.citations ?? []).map((row, index) => ({ kind: "citation" as const, index, url: row.url, page: row.page, quote: row.quote, item: row.claim_summary, limit: "", document: row.document })),
     ...(product.source_urls ?? []).map((url, index) => ({ kind: "source" as const, index, url, page: null, quote: "", item: "產品來源", limit: "", document: "來源網站／文件" })),
   ];
-  return rows.filter(row => sourceTarget(row.url)).map(row => ({ ...row, fingerprint: fingerprint(row, mirroredPdfHash(row.url, versions)) }));
+  return rows.filter(row => sourceTarget(row.url)).map(row => {
+    const documentHash = mirroredPdfHash(row.url, versions);
+    const ref = evidenceHash(["pdf-version-v1", row, documentHash ?? null]);
+    const explicitPage = typeof row.page === "number" && Number.isInteger(row.page) && row.page > 0 && row.page <= 100000;
+    const field = row.kind === "citation" ? product.citations?.[row.index]?.claim_field : row.kind;
+    const reviewKey = documentHash && explicitPage && row.quote.trim()
+      ? evidenceHash(["pdf-reviewed-v1", ref, product.plan_tiers, product.source_document_version, field]) : undefined;
+    const review = reviewKey ? reviews[product.id]?.[reviewKey] : undefined;
+    return { ...row, fingerprint: ref, reviewKey, review };
+  });
 }
 export function evidenceHref(productId: string, entry: EvidenceEntry): string {
   return `/documents?${new URLSearchParams({ product: productId, kind: entry.kind, entry: String(entry.index), ref: entry.fingerprint })}`;
+}
+
+export function pendingEvidenceHref(productId: string, topic: "coverage" | "key_terms" | "exclusions", claim: string): string {
+  return `/documents?${new URLSearchParams({ product: productId, topic, claim })}`;
 }
 export function resolveEvidence(product: Product, params: URLSearchParams): { status: "matched" | "changed" | "missing"; entry?: EvidenceEntry } {
   const index = params.get("entry");

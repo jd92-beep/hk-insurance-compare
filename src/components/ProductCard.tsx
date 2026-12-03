@@ -1,3 +1,5 @@
+import { PriorityCardRows } from "@/components/TravelPriorityResults";
+import type { Priorities } from "@/lib/travel-priorities";
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import {
@@ -34,12 +36,14 @@ export default function ProductCard({
   className,
   match,
   categoryLabel,
+  priorities,
 }: {
   product: Product;
   className?: string;
   match?: FeatureMatchResult;
   /** small hand-cut tab naming the category (themed variant) */
   categoryLabel?: string;
+  priorities?: Priorities;
 }) {
   const [expanded, setExpanded] = useState(false);
   const navigate = useNavigate();
@@ -148,6 +152,7 @@ export default function ProductCard({
             )}
           </div>
 
+          <PriorityCardRows product={product} priorities={priorities} />
           {/* 核心保障賣點：手寫剔號 + 一行重點 */}
           {sellingPoints.length > 0 && (
             <ul className="space-y-1.5 border-t border-dashed pt-2.5 text-[13px]" style={{ borderColor: `${highlightColor}55` }}>

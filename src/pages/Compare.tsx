@@ -1,3 +1,5 @@
+import { PriorityComparison } from "@/components/TravelPriorityResults";
+import { emptyPriorities, lastPriorities, readPriorities, writePriorities } from "@/lib/travel-priorities";
 import { priceDisplay } from "@/lib/premium-display";
 import { MOTION } from "@/lib/motion-runtime";
 import {
@@ -157,6 +159,10 @@ export default function Compare() {
   const [searchParams, setSearchParams] = useSearchParams();
   const [pickerOpen, setPickerOpen] = useState(false);
   const initialized = useRef(false);
+  const pendingRestore = useRef<string | null>(null);
+  const [initialPriorities] = useState(lastPriorities);
+  const priorities = searchParams.has("ids") || searchParams.has("focus")
+    ? readPriorities(searchParams) : initialPriorities;
   // URL ids 替換次數：作為產品欄 AnimatePresence 嘅 key，
   // 令舊 tray 產品即時消失（skip exit 動畫），唔會新舊 6 卡同屏
   const [urlSwapCount, setUrlSwapCount] = useState(0);
@@ -178,6 +184,7 @@ export default function Compare() {
         .filter((id) => data.products.some((p) => p.id === id))
         .slice(0, COMPARE_LIMIT);
       if (ids.join(",") !== compare.items.join(",")) {
+        pendingRestore.current = ids.join(",");
         compare.replace(ids);
         setUrlSwapCount((n) => n + 1);
       }
@@ -191,11 +198,15 @@ export default function Compare() {
     if (!initialized.current) return;
     const current = searchParams.get("ids") ?? "";
     const next = compare.items.join(",");
+    if (pendingRestore.current !== null && pendingRestore.current !== next) return;
+    pendingRestore.current = null;
     if (current !== next) {
-      setSearchParams(next ? { ids: next } : {}, { replace: true });
+      const nextParams = writePriorities(new URLSearchParams(), products.some(p => p.category === "travel") ? priorities : emptyPriorities);
+      if (next) nextParams.set("ids", next);
+      setSearchParams(nextParams, { replace: true });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [compare.items]);
+  }, [compare.items, data]);
 
   const startPreset = (ids: string[]) => compare.replace(ids);
 
@@ -283,7 +294,7 @@ export default function Compare() {
             <RotateCcw size={14} />
             清空全部
           </button>
-          <CompareShareButton ids={products.map(product => product.id)} className="inline-flex h-11 items-center gap-2 rounded-[10px] border px-5 text-small font-bold text-ink transition-colors hover:bg-paper-3" />
+          <CompareShareButton priorities={products.some(p => p.category === "travel") ? priorities : emptyPriorities} ids={products.map(product => product.id)} className="inline-flex h-11 items-center gap-2 rounded-[10px] border px-5 text-small font-bold text-ink transition-colors hover:bg-paper-3" />
           <ComparisonExportButton
             key={products.map(product => product.id).join(",")}
             products={products}
@@ -324,6 +335,7 @@ export default function Compare() {
 
 
 
+      <PriorityComparison key={priorities.selected.join(",")} products={products} priorities={priorities} />
       {isMobile ? (
         <MobileCompare products={products} onRemove={compare.remove} />
       ) : (
@@ -388,7 +400,7 @@ export default function Compare() {
             <ArrowRight size={17} />
           </Link>
         )}
-        <CompareShareButton ids={products.map(product => product.id)} className="inline-flex h-[52px] items-center gap-2 rounded-[10px] px-4 text-small font-bold text-ink-soft transition-colors hover:text-red" />
+        <CompareShareButton priorities={products.some(p => p.category === "travel") ? priorities : emptyPriorities} ids={products.map(product => product.id)} className="inline-flex h-[52px] items-center gap-2 rounded-[10px] px-4 text-small font-bold text-ink-soft transition-colors hover:text-red" />
       </motion.div>
 
       {/* S5 比較須知 */}

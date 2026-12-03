@@ -2,13 +2,14 @@ import { useEffect, useId, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Link2, X } from "lucide-react";
 import { comparisonShareUrl, copyShareText, legacyCopyShareText } from "@/lib/share-link";
+import { writePriorities, type Priorities } from "@/lib/travel-priorities";
 import { getLenis } from "@/lib/lenis";
 
 /** Changing the visible selection resets old success/manual-copy state. */
-export default function CompareShareButton(props: { ids: string[]; className?: string }) {
-  return <ShareSession key={props.ids.join(",")} {...props} />;
+export default function CompareShareButton(props: { ids: string[]; className?: string; priorities?: Priorities }) {
+  return <ShareSession key={[...props.ids, ...(props.priorities?.selected ?? []), "|", ...(props.priorities?.required ?? [])].join(",")} {...props} />;
 }
-function ShareSession({ ids, className }: { ids: string[]; className?: string }) {
+function ShareSession({ ids, className, priorities }: { ids: string[]; className?: string; priorities?: Priorities }) {
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
   const [manualUrl, setManualUrl] = useState("");
@@ -27,7 +28,9 @@ function ShareSession({ ids, className }: { ids: string[]; className?: string })
   const copy = async () => {
     if (busy) return;
     setBusy(true); setCopied(false);
-    const url = comparisonShareUrl(window.location.origin, ids);
+    const share = new URL(comparisonShareUrl(window.location.origin, ids));
+    if (priorities) writePriorities(share.searchParams, priorities);
+    const url = share.href;
     const writer = navigator.clipboard?.writeText ? (text: string) => navigator.clipboard.writeText(text) : undefined;
     const success = await copyShareText(url, writer, legacyCopyShareText);
     if (!active.current) return;

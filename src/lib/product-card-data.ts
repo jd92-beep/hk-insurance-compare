@@ -35,6 +35,8 @@ function cleanText(str?: string | null): string {
 export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
   const points: CardSellingPoint[] = [];
   const cov = (product.coverage || []).filter(row => !/未核實|待核實|未提供|未收錄|不(?:保|涵蓋|包括|承保|適用)/.test(row.limit));
+  const usedCoverage = new Set<(typeof cov)[number]>();
+  const assistance = /緊急(?:醫療)?(?:運送|運返|遣返|救援|援助|支援)|全球(?:緊急)?(?:救援|援助|支援)/;
   const terms = (product.key_terms || []).filter(term => !/未核實|待核實|未提供|未收錄|不(?:保|涵蓋|包括|承保|適用)/.test(term));
   const cat = product.category;
 
@@ -52,11 +54,12 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
           ? "醫療保障"
           : "保障上限";
     points.push({ label, text });
+    usedCoverage.add(maxLimit);
   }
 
   // 2. 病房及手術 / 業餘運動 / 全球救援 / 嚴重危疾 / 第三者責任
   const feature = cov.find((c) =>
-    /病房|手術|緊急醫療|業餘及休閒運動|嚴重危疾|公眾責任|第三者/i.test(c.item)
+    !usedCoverage.has(c) && (/病房|手術|業餘及休閒運動|嚴重危疾|公眾責任|第三者/i.test(c.item) || assistance.test(c.item))
   );
   if (feature && feature.limit && !/未提供|未收錄/i.test(feature.limit)) {
     const text = cleanText(feature.limit);
@@ -64,12 +67,13 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
       ? "病房手術"
       : feature.item.includes("運動")
         ? "休閒運動"
-        : feature.item.includes("緊急")
+        : assistance.test(feature.item)
           ? "全球救援"
           : feature.item.includes("危疾")
             ? "嚴重危疾"
             : "核心保障";
     points.push({ label, text });
+    usedCoverage.add(feature);
   }
 
   // 3. 關鍵條款亮點（全數賠償、不設自付額、保證續保、免驗身、雙倍賠償）
@@ -91,18 +95,20 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
 
   // 5. 旅遊保特有亮點補全
   if (cat === "travel" && points.length < 3) {
-    const delay = cov.find((c) => /延誤|行李|阻礙/i.test(c.item));
+    const delay = cov.find((c) => !usedCoverage.has(c) && /延誤|行李|阻礙/i.test(c.item));
     if (delay && delay.limit && !/未提供|未收錄/i.test(delay.limit)) {
       points.push({
         label: "行程保障",
         text: cleanText(delay.limit),
       });
+      usedCoverage.add(delay);
     }
   }
 
   // 兜底補充，確保至少有 3 項精彩賣點
   for (const c of cov) {
     if (points.length >= 3) break;
+    if (usedCoverage.has(c)) continue;
     if (c.item && c.limit && !/未提供|未收錄|依細項上限/i.test(c.limit)) {
       const text = cleanText(c.limit);
       const label = c.item.slice(0, 5);

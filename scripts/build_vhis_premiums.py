@@ -24,6 +24,7 @@ REPO = SCRIPT_DIR.parent
 CACHE = SCRIPT_DIR / ".cache"
 REGISTRY = REPO / "public" / "data" / "vhis-plans.json"
 OUT = REPO / "public" / "data" / "vhis-premiums.json"
+OVERRIDES = REPO / "public" / "data" / "vhis-premium-overrides.json"
 
 spec = importlib.util.spec_from_file_location("build_vhis", SCRIPT_DIR / "build_vhis.py")
 bv = importlib.util.module_from_spec(spec)
@@ -116,6 +117,25 @@ def age_range(grid, span, row):
     return None if lo is None else [lo, hi]
 
 
+def apply_reviewed_overrides(plans, registry, overrides, summary_as_of):
+    """Keep a reviewed newer insurer schedule when the government summary predates it."""
+    match = re.fullmatch(r"(\d{4})年(\d{1,2})月(\d{1,2})日", summary_as_of or "")
+    summary_date = date(*(int(part) for part in match.groups())) if match else None
+    registry_by_base = {p["cert_base"]: p for p in registry["standard_plans"]}
+    for base, override in overrides.items():
+        plan = registry_by_base.get(base)
+        if not plan or base not in plans or plan["cert_no"] != override["cert_no"]:
+            continue
+        if plan.get("premium_doc_url") != override["source_url"]:
+            continue
+        if summary_date and summary_date > date.fromisoformat(override["effective_date"]):
+            continue
+        required_rows = 101 if override.get("basis") == "nearest_birthday" else 100
+        if any(len(override[sex]) != required_rows for sex in ("male", "female")):
+            raise ValueError(f"Invalid reviewed premium schedule for {base}")
+        plans[base].update(override)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--skip-download", action="store_true")
@@ -159,6 +179,9 @@ def main():
             "male": male,
             "female": female,
         }
+
+    if OVERRIDES.exists():
+        apply_reviewed_overrides(plans, registry, json.loads(OVERRIDES.read_text()), as_of.group(1) if as_of else None)
 
     data = {
         "source": {

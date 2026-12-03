@@ -18,7 +18,9 @@ try {
         const replacement = Buffer.concat([original, Buffer.from('\n% changed mirror fixture\n')]);
         await intercepted.fulfill({ response, body: replacement, headers: { ...response.headers(), 'content-length': String(replacement.length) } });
       });
-      await page.goto(`${base}/documents?product=travel-aig`);
+      await page.goto(`${base}/documents?product=travel-fwd`);
+      const tour = page.getByRole('dialog', {name: '① 揀文件', exact: true});
+      await tour.getByRole('button', {name: '略過', exact: true}).click();
       const alert = page.getByRole('alert').filter({ hasText: 'PDF 文件版本不符' });
       await alert.waitFor({ timeout: 45000 });
       assert.equal(await page.locator('[data-pdf-highlight]').count(), 0, 'Changed PDF must never highlight');

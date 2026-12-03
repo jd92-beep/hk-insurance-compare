@@ -17,7 +17,7 @@ export interface CanonicalBenefit {
   keywords: string[];
 }
 
-/** 一行對齊後嘅保障：limits[i] = 第 i 份產品嘅 limit 原文（冇 → undefined） */
+/** 一行對齊後嘅保障，limits[i] 保留第 i 份產品嘅不同摘要及適用項目。 */
 export interface CanonicalRow {
   key: string;
   label: string;
@@ -237,49 +237,51 @@ function matchBenefit(itemName: string, benefits: CanonicalBenefit[]): Canonical
   return benefits.find((b) => b.keywords.some((kw) => itemName.includes(kw)));
 }
 
-/**
- * 將多份產品嘅 coverage 條目對齊到標準保障行。
- * limit 保留官方原文；同一產品多條目命中同一行 → 以「；」串起原文。
- */
+type CoverageCells = (Map<string, Set<string>> | undefined)[];
+
+function addToCell(cells: CoverageCells, index: number, item: string, limit: string) {
+  const text = limit?.trim();
+  if (!text) return;
+  const cell = cells[index] ??= new Map();
+  const items = cell.get(text) ?? new Set<string>();
+  items.add(item);
+  cell.set(text, items);
+}
+
+function summarizeCells(cells: CoverageCells): CanonicalRow["limits"] {
+  return cells.map(cell => {
+    if (!cell?.size) return undefined;
+    const distinctItems = new Set([...cell.values()].flatMap(items => [...items]));
+    return [...cell.entries()].map(([text, items]) =>
+      distinctItems.size > 1 ? `${[...items].join("／")}：${text}` : text
+    ).join("；");
+  });
+}
+
+/** 同一比較格內相同摘要顯示一次，保留所涉及嘅原條目名稱。 */
 export function resolveCoverage(products: Product[]): ResolvedCoverage {
   const benefits = canonicalBenefitsFor(products[0]?.category ?? "");
-
-  // benefitId -> per-product limits
-  const matchedLimits = new Map<string, (string | undefined)[]>();
-  // others: itemName -> per-product limits（保留首次出現順序）
-  const otherOrder: string[] = [];
-  const otherLimits = new Map<string, (string | undefined)[]>();
+  const matchedLimits = new Map<string, CoverageCells>();
+  const otherLimits = new Map<string, CoverageCells>();
 
   products.forEach((p, pi) => {
     for (const c of p.coverage ?? []) {
       const benefit = matchBenefit(c.item, benefits);
-      if (benefit) {
-        const arr = matchedLimits.get(benefit.id) ?? products.map(() => undefined);
-        arr[pi] = arr[pi] ? `${arr[pi]}；${c.limit}` : c.limit;
-        matchedLimits.set(benefit.id, arr);
-      } else {
-        if (!otherLimits.has(c.item)) {
-          otherOrder.push(c.item);
-          otherLimits.set(c.item, products.map(() => undefined));
-        }
-        const arr = otherLimits.get(c.item)!;
-        arr[pi] = arr[pi] ? `${arr[pi]}；${c.limit}` : c.limit;
-      }
+      const groups = benefit ? matchedLimits : otherLimits;
+      const key = benefit?.id ?? c.item;
+      const cells = groups.get(key) ?? products.map(() => undefined);
+      addToCell(cells, pi, c.item, c.limit);
+      groups.set(key, cells);
     }
   });
 
-  const matched: CanonicalRow[] = benefits
-    .filter((b) => {
-      const arr = matchedLimits.get(b.id);
-      return arr?.some((v) => v !== undefined);
-    })
-    .map((b) => ({ key: b.id, label: b.label, limits: matchedLimits.get(b.id)! }));
-
-  const others: CanonicalRow[] = otherOrder.map((item) => ({
-    key: `other-${item}`,
-    label: item,
-    limits: otherLimits.get(item)!,
-  }));
+  const matched = benefits.flatMap(benefit => {
+    const cells = matchedLimits.get(benefit.id);
+    return cells?.some(Boolean) ? [{ key: benefit.id, label: benefit.label, limits: summarizeCells(cells) }] : [];
+  });
+  const others: CanonicalRow[] = [...otherLimits].map(([item, cells]) =>
+    ({ key: `other-${item}`, label: item, limits: summarizeCells(cells) })
+  );
 
   return { matched, others };
 }

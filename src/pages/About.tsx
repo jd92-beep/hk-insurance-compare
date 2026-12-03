@@ -12,9 +12,9 @@ const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
 
 /** h1 詞級進場（about.md S1） */
 function HeroTitle() {
-  const words = ["每個數字，", "都有出處。"];
+  const words = ["資料來源，", "同核實狀態。"];
   return (
-    <h1 className="display-2 mt-5 text-ink" aria-label="每個數字，都有出處。">
+    <h1 className="display-2 mt-5 text-ink" aria-label="資料來源，同核實狀態。">
       {words.map((word, i) => (
         <motion.span
           key={word}

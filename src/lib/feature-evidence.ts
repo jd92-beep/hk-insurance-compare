@@ -7,7 +7,7 @@ export type FeatureEvidence = {
 };
 const normalize = (text: string) => text.normalize("NFKC").toLowerCase();
 const negative = /不(?:保(?:障)?|受保|涵蓋|包括|承保|賠償|適用|提供|支援|包含)|未(?:涵蓋|包括)|\bnot\s+(?:covered|insured|included|available|applicable)|\b(?:does|do)\s+not\s+(?:cover|insure)|\bexclud(?:e[ds]?|ing)|\bno\s+cover(?:age)?\b|\bnon[\s-]*cfar\b/i;
-const unknown = /待(?:確認|核實|覆核)|未(?:提供|確認|列明)|資料不足|需(?:查詢|確認)|subject to confirmation|\btbc\b|\bn\/?a\b/i;
+const unknown = /待(?:確認|核實|覆核)|未(?:提供|確認|核實|覆核|列明)|資料不足|需(?:查詢|確認)|subject to confirmation|\btbc\b|\bn\/?a\b/i;
 const zero = /^(?:hk\$|hkd|\$)?\s*0(?:\.0+)?\s*$/i;
 const deductible = /自負額|墊底費|deductible|excess/i;
 

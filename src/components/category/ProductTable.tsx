@@ -1,3 +1,5 @@
+import { PriorityCardRows } from "@/components/TravelPriorityResults";
+import type { Priorities } from "@/lib/travel-priorities";
 import VerifiedPromotion from "@/components/VerifiedPromotion";
 import { purchaseUrl } from "@/lib/product-availability";
 import { Fragment, useState, type MouseEvent } from "react";
@@ -201,11 +203,13 @@ function ExpandedRow({
  * 點擊行展開全部保障詳情，保費／保額永遠完整顯示唔截斷。
  */
 export default function ProductTable({
+  priorities,
   products,
   color,
   coverageKeywords,
   productMatchMap,
 }: {
+  priorities?: Priorities;
   products: Product[];
   color: string;
   coverageKeywords: string[];
@@ -369,6 +373,7 @@ export default function ProductTable({
 
                   {/* 重點保障（保額完整顯示） */}
                   <td className="px-4 py-4 align-top">
+                    <PriorityCardRows product={p} priorities={priorities} />
                     <ul className="flex flex-col gap-1.5">
                       {keyCoverage.map((c) => (
                         <TableCoverageItem

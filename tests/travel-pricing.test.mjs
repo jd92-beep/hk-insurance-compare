@@ -6,6 +6,7 @@ import {
   sortFlatProductsByPrice,
   isTravelTierPureAnnual,
   isTravelTierPureSingle,
+  extractItemPrice,
   extractTravelSinglePrice,
   extractTravelAnnualPrice,
 } from "../src/lib/price-sorting.ts";
@@ -46,21 +47,15 @@ test("extractTravelSinglePrice 精準提取單次/日費基準保費，不將日
   const blueCross = data.products.find((p) => p.id === "travel-blue-cross");
   const zurich = data.products.find((p) => p.id === "travel-zurich");
 
-  // Allianz: "單次旅程每日約 HK$50–HK$95 起；全年計劃每年約 HK$1,600–HK$2,400"
-  const allianzSingle = extractTravelSinglePrice(allianz);
-  assert.equal(allianzSingle.numericPrice, 50, "Allianz 單次日費應提取為 HK$50，絕不可乘以 365！");
-  assert.equal(allianzSingle.priceDisplay, "單次：約 HK$50/日起");
-  assert.equal(allianzSingle.isQuoteOnly, false);
-
-  // AIG: "單次旅程保費低至 HK$40 起"
-  const aigSingle = extractTravelSinglePrice(aig);
-  assert.equal(aigSingle.numericPrice, 40);
-  assert.equal(aigSingle.priceDisplay, "單次 HK$40 起");
-
-  // Starr: "單次旅程每日約 HK$38–HK$68 起"
-  const starrSingle = extractTravelSinglePrice(starr);
-  assert.equal(starrSingle.numericPrice, 38);
-  assert.equal(starrSingle.priceDisplay, "單次：約 HK$38/日起");
+  // 未核實或歷史保費不能再用作現行價格。另以虛構資料測試日費解析。
+  for (const product of [allianz, aig, starr]) {
+    const result = extractTravelSinglePrice(product);
+    assert.equal(result.numericPrice, null);
+    assert.equal(result.isQuoteOnly, true);
+  }
+  const sample = { ...allianz, premium_available: true, premium_range: "單次旅程每日約 HK$50–HK$95 起；全年計劃每年約 HK$1,600–HK$2,400" };
+  assert.equal(extractTravelSinglePrice(sample).numericPrice, 50);
+  assert.equal(extractTravelSinglePrice(sample).priceDisplay, "單次：約 HK$50/日起");
 
   // Blue Cross 子計劃
   const bcZunYao = extractTravelSinglePrice(blueCross, { id: "1", name: "尊尚計劃", fullName: "", keywords: [], index: 0, isVhis: false });
@@ -71,10 +66,15 @@ test("extractTravelSinglePrice 精準提取單次/日費基準保費，不將日
   assert.equal(bcZhiXuan.numericPrice, 248);
   assert.equal(bcZhiXuan.priceDisplay, "單次（7日）：約 HK$248");
 
-  // Zurich 簡易計劃
+  // Zurich 官方列出簡易計劃 3 日示例；另以模擬資料測試具名子計劃解析。
   const zurichBreezy = extractTravelSinglePrice(zurich, { id: "breezy", name: "簡易計劃 Breezy（只限單次）", fullName: "", keywords: [], index: 0, isVhis: false });
-  assert.equal(zurichBreezy.numericPrice, 120);
-  assert.equal(zurichBreezy.priceDisplay, "單次：約 HK$120 起");
+  assert.equal(zurichBreezy.numericPrice, 140);
+  assert.equal(zurichBreezy.priceBasis, "3 日旅程");
+  assert.equal(zurichBreezy.isQuoteOnly, false);
+  const simulated = {...zurich, premium_available: true, premium_range: "單次：簡易1日 HK$120 起、7日 HK$280；優越1日 HK$248、7日 HK$588（其後按日遞增）；全年：綜合 HK$2,580 / 優越 HK$3,180"};
+  const simulatedBreezy = extractTravelSinglePrice(simulated, { id: "breezy", name: "簡易計劃 Breezy（只限單次）", fullName: "", keywords: [], index: 0, isVhis: false });
+  assert.equal(simulatedBreezy.numericPrice, 120);
+  assert.equal(simulatedBreezy.priceDisplay, "單次：約 HK$120 起");
 });
 
 test("extractTravelAnnualPrice 精準提取全年計劃年費，排除單次干擾", () => {
@@ -84,29 +84,28 @@ test("extractTravelAnnualPrice 精準提取全年計劃年費，排除單次干�
   const zurich = data.products.find((p) => p.id === "travel-zurich");
   const avo = data.products.find((p) => p.id === "travel-avo");
 
-  // Allianz 全年
-  const allianzAnnual = extractTravelAnnualPrice(allianz);
-  assert.equal(allianzAnnual.numericPrice, 1600, "Allianz 全年應提取 HK$1,600");
-  assert.equal(allianzAnnual.priceDisplay, "全年：約 HK$1,600 /年");
+  // Allianz、Starr 現行全年保費尚待核實；虛構資料保留解析測試。
+  assert.equal(extractTravelAnnualPrice(allianz).numericPrice, null);
+  assert.equal(extractTravelAnnualPrice(starr).numericPrice, null);
+  const sample = { ...allianz, premium_available: true, premium_range: "單次旅程每日約 HK$50–HK$95 起；全年計劃每年約 HK$1,600–HK$2,400" };
+  assert.equal(extractTravelAnnualPrice(sample).numericPrice, 1600);
+  assert.equal(extractTravelAnnualPrice(sample).priceDisplay, "全年：約 HK$1,600 /年");
 
-  // Starr 全年
-  const starrAnnual = extractTravelAnnualPrice(starr);
-  assert.equal(starrAnnual.numericPrice, 1380);
-  assert.equal(starrAnnual.priceDisplay, "全年：約 HK$1,380 /年");
+  // Avo 舊全年保費已隔離。
+  assert.equal(extractTravelAnnualPrice(avo).numericPrice, null);
 
-  // Avo 全年
-  const avoAnnual = extractTravelAnnualPrice(avo);
-  assert.equal(avoAnnual.numericPrice, 1380);
-  assert.equal(avoAnnual.priceDisplay, "全年：約 HK$1,380 /年");
-
-  // Zurich 子計劃全年
+  // Zurich 現行保費待核實；不能把舊保費作為報價或排序。
   const zurichElite = extractTravelAnnualPrice(zurich, { id: "elite", name: "綜合計劃 Elite", fullName: "", keywords: [], index: 1, isVhis: false });
-  assert.equal(zurichElite.numericPrice, 2580);
-  assert.equal(zurichElite.priceDisplay, "全年：約 HK$2,580 /年");
+  assert.equal(zurichElite.numericPrice, null);
+  assert.equal(zurichElite.isQuoteOnly, true);
 
   const zurichSupreme = extractTravelAnnualPrice(zurich, { id: "supreme", name: "優越計劃 Supreme", fullName: "", keywords: [], index: 2, isVhis: false });
-  assert.equal(zurichSupreme.numericPrice, 3180);
-  assert.equal(zurichSupreme.priceDisplay, "全年：約 HK$3,180 /年");
+  assert.equal(zurichSupreme.numericPrice, null);
+  assert.equal(zurichSupreme.isQuoteOnly, true);
+
+  const simulated = {...zurich, premium_available: true, premium_range: "單次：簡易1日 HK$120 起、7日 HK$280；優越1日 HK$248、7日 HK$588；全年：綜合 HK$2,580 / 優越 HK$3,180"};
+  assert.equal(extractTravelAnnualPrice(simulated, { id: "elite", name: "綜合計劃 Elite", fullName: "", keywords: [], index: 1, isVhis: false }).numericPrice, 2580);
+  assert.equal(extractTravelAnnualPrice(simulated, { id: "supreme", name: "優越計劃 Supreme", fullName: "", keywords: [], index: 2, isVhis: false }).numericPrice, 3180);
 
   // Zurich 簡易計劃（只限單次）在全年模式下不應有全年價格
   const zurichBreezy = extractTravelAnnualPrice(zurich, { id: "breezy", name: "簡易計劃 Breezy（只限單次）", fullName: "", keywords: [], index: 0, isVhis: false });
@@ -138,9 +137,8 @@ test("flattenProductsForPriceSort 在 trip==='single' 時排除純全年子計�
   assert.ok(priced.length > 0, "應有帶金額的單次旅遊計劃");
   assert.ok(quotes.length > 0, "應有需報價的單次旅遊計劃");
 
-  // 最平應為 中國太平 (HK$28/日) 或 Starr (HK$38/日) 或 AIG (HK$40)
-  assert.equal(priced[0].numericPrice, 28, "最平單次日費應為 HK$28（中國太平）");
-  assert.equal(priced[0].priceDisplay, "單次：約 HK$28/日起");
+  // 僅核對金額排序；不同旅程基準不代表價格可比較。
+  assert.equal(priced[0].numericPrice, Math.min(...priced.map(item => item.numericPrice)));
 
   // 金額必須遞增
   for (let i = 1; i < priced.length; i++) {
@@ -175,9 +173,8 @@ test("flattenProductsForPriceSort 在 trip==='annual' 時排除純單次子計�
   assert.ok(priced.length > 0, "應有帶金額的全年旅遊計劃");
   assert.ok(quotes.length > 0, "應有需報價的全年旅遊計劃");
 
-  // 最平全年計劃應為 亞洲保險 (HK$1,200)
-  assert.equal(priced[0].numericPrice, 1200, "最平全年計劃應為 HK$1,200 /年（亞洲保險）");
-  assert.equal(priced[0].priceDisplay, "全年：約 HK$1,200 /年");
+  // 核對排序結果，不把舊資料快照的最低保費當成現行報價。
+  assert.equal(priced[0].numericPrice, Math.min(...priced.map(item => item.numericPrice)));
 
   // 金額必須遞增
   for (let i = 1; i < priced.length; i++) {
@@ -186,4 +183,29 @@ test("flattenProductsForPriceSort 在 trip==='annual' 時排除純單次子計�
       `第 ${i} 項 (${priced[i].numericPrice}) 應大於或等於第 ${i - 1} 項 (${priced[i - 1].numericPrice})`
     );
   }
+});
+
+test("withdrawn travel samples, unpriced tiers and unspecified trip types never acquire a price", () => {
+  const travel = dataset().products.filter(product => product.category === "travel");
+  const quote = { ...travel[0], id: "travel-bolttech", premium_range: "按日數及級別到官網報價" };
+  assert.equal(extractTravelSinglePrice(quote).numericPrice, null);
+  const source = { ...travel[0], premium_available: true, premium_range: "單次7日旅程參考保費：尊尚 HK$502；智選 HK$260" };
+  assert.equal(extractTravelSinglePrice(source, { name: "尊尚計劃" }).numericPrice, 502);
+  assert.equal(extractTravelSinglePrice(source, { name: "其他級別" }).numericPrice, null);
+  const noBasis = flattenProductsForPriceSort(travel, { categoryId: "travel", trip: "all" });
+  assert.ok(noBasis.every(row => row.numericPrice === null));
+  const priced = flattenProductsForPriceSort(travel, { categoryId: "travel", trip: "single" }).filter(row => row.numericPrice !== null);
+  assert.ok(priced.every(row => row.priceBasis));
+  assert.equal(extractTravelSinglePrice({ ...source, premium_range: "單次旅程每日約 HK$50 起" }).priceBasis, "每日");
+  assert.ok(priced.some(row => row.priceBasis === "7 日旅程"));
+  assert.equal(priced.filter(row => row.product.id === "travel-allianz").length, 0);
+});
+
+test("annual price sorting requires an explicit period and respects a product-level example", () => {
+  const product = { ...dataset().products.find(p => p.id === "home-china-taiping"), plan_tiers: ["標準", "尊尚"] };
+  assert.equal(extractItemPrice({ ...product, premium_range: "HK$400–3,040（1–2年期）" }).numericPrice, null);
+  assert.equal(extractItemPrice({ ...product, premium_range: "HK$100萬保額，保費另議" }).numericPrice, null);
+  const annual = { ...product, premium_available: true, premium_range: "HK$500–2,980/年" };
+  assert.equal(extractItemPrice(annual).numericPrice, 500);
+  assert.equal(extractItemPrice(annual, { name: "尊尚" }).numericPrice, null);
 });

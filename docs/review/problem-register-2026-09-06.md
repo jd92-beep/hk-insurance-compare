@@ -109,3 +109,15 @@ JS
 ## 2026-10-03 全站覆核更新
 
 本地 Build 20261003.01 的修復、驗證與未解決資料缺口見 [本輪報告](2026-10-02-review.md) 及 [162份來源狀態](2026-10-02-source-review.md)。831項模板／拼接主張已隔離，3筆身份／分類記錄歸檔；34個失效投保入口仍缺已核實替代頁。36份記錄未取得可讀HTML，完整語義／現行性、實體Safari／Android及正式環境驗收仍未關閉。這次本地修正不代表任何舊PR已合併或產品已發布。
+
+## 2026-11-06 旅保搜尋候選版
+
+修正混合旅程計價基準、無來源嘅內置旅保價、來源核查清單過期、四個超出 PDF 範圍嘅頁碼，以及依賴安全通告。未核實摘要仍須展示限制。工程驗收、內容門檻及正式環境範圍見[本輪發佈記錄](2026-11-06-travel-release.md)。
+
+## 2026-12-03 policy and PDF version follow-up
+
+The [verification report](2026-12-03-policy-and-pdf-verification.md) and its registers give the current outstanding work by product and PDF. All 154 product records in this follow-up need remaining checks before a full currentness finding. The PDF register lists the scope of confirmed official matches, the historical TravelWise brochure, and all unresolved document versions.
+
+## 2026-12-03 PDF 瀏覽器相容性
+
+本機 Chromium 131.0.6778.33 可開 PDF 中心及攔截故意換檔的版本錯誤，但恢復 FWD 正常檔案後，內置閱讀器報 `n.toHex is not a function`，無法完成高亮。改用 Chromium 151.0.7922.34，兩個 viewport 嘅 PDF 翻頁、高亮及換檔測試通過。保留為舊瀏覽器相容性問題，未界定最早支援版本。詳見 [網站核查交接](2026-12-03-insurance-update-handover.md)。

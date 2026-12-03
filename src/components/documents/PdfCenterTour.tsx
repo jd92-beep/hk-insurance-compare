@@ -8,8 +8,8 @@ export const TOUR_KEY = "pdf-center-tour-v1";
 
 const STEPS = [
   { id: "picker", title: "① 揀文件", body: "先揀保險類別，再揀保險公司，最後揀產品。搵唔到？用上面嘅快速搜尋。" },
-  { id: "entries", title: "② 揀條款", body: "每一行係一項保障或條款引用，右邊標住 PDF 頁碼。撳一下就跳去嗰頁。" },
-  { id: "viewer", title: "③ 對原文", body: "右邊直接打開官方 PDF 原文，並會高亮相關摘錄。可以複製條款連結傳俾朋友。" },
+  { id: "entries", title: "② 揀條款", body: "揀一項保障、條款或來源。有 PDF 頁碼嘅站內文件會打開指定頁。" },
+  { id: "viewer", title: "③ 對原文", body: "已核對嘅摘錄會喺站內 PDF 高亮。其他來源可開原檔或到官方網站查閱。" },
 ] as const;
 
 const PAD = 10;

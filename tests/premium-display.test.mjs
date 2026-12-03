@@ -112,6 +112,22 @@ test('travel hospital cash and admission deposit are separate rows', () => {
   assert.equal(deposit.limits[1], 'HK$10,000');
 });
 
+test('a product overview groups identical limit text without losing its source scopes', () => {
+  const resolved = resolveCoverage([
+    product({ id: 'a', coverage: [
+      { item: '醫療費用（基本）', limit: '每宗 HK$10,000；受條款限制' },
+      { item: '醫療費用（尊尚）', limit: '每宗 HK$10,000；受條款限制' },
+      { item: '醫療費用（住院）', limit: '每日 HK$1,000' },
+    ] }),
+    product({ id: 'b', coverage: [{ item: '醫療費用', limit: 'HK$5,000' }] }),
+  ]);
+  const medical = resolved.matched.find(row => row.key === 'medical');
+  assert.deepEqual(medical.limits, [
+    '醫療費用（基本）／醫療費用（尊尚）：每宗 HK$10,000；受條款限制；醫療費用（住院）：每日 HK$1,000',
+    'HK$5,000',
+  ]);
+});
+
 test('strong feature labels do not promise unlimited / no-shrink guarantees as filter titles', () => {
   const banned = /無上限|不縮水|不拒保不減額|保證續保至/;
   for (const tags of Object.values(CATEGORY_FEATURE_TAGS)) {

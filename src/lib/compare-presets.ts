@@ -26,18 +26,24 @@ export interface ComparePreset {
   basis: PresetBasis;
 }
 
+function hasSourcedSummary(p: Product): boolean {
+  return (p.coverage ?? []).some(row => Boolean(row.limit?.trim() && row.source_url?.trim()) && !/未核實|待核實|待覆核|未確認|未提供|未收錄/.test(row.limit));
+}
+
 /** public-evidence completeness, not quality */
 export function evidenceScore(p: Product): number {
+  // Quarantined placeholders are not additional coverage evidence.
+  const knownRows = (p.coverage ?? []).filter(row => row.limit?.trim() && row.source_url?.trim() && !/未核實|待核實|待覆核|未確認|未提供|未收錄/.test(row.limit)).length;
   return (
     (p.premium_available ? 3 : 0) +
-    Math.min(p.coverage?.length ?? 0, 12) / 4 +
+    Math.min(knownRows, 12) / 4 +
     Math.min(p.documents_found?.length ?? 0, 6) / 3 +
     Math.min(p.citations?.length ?? 0, 10) / 10
   );
 }
 
 function eligible(p: Product): boolean {
-  return !isReferenceOnlyProduct(p) && p.record_status !== "archived";
+  return !isReferenceOnlyProduct(p) && p.record_status !== "archived" && hasSourcedSummary(p);
 }
 
 /** Up to `maxSets` sets of ≤3 products (≥2), each set from distinct insurers; products never repeat across sets. */

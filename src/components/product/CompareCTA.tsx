@@ -9,9 +9,11 @@ import { cn } from "@/lib/utils";
 export default function CompareCTA({
   productId,
   className,
+  fromPlan = false,
 }: {
   productId: string;
   className?: string;
+  fromPlan?: boolean;
 }) {
   const compare = useCompare();
   const inTray = compare.has(productId);
@@ -31,7 +33,8 @@ export default function CompareCTA({
       )}
     >
       {inTray ? <Check size={18} /> : <Plus size={18} />}
-      {inTray ? "已加入比較" : full ? "比較籃已滿（3/3）" : "加入比較"}
+      {inTray ? (fromPlan ? "已加入整款產品" : "已加入比較") :
+        full ? "比較籃已滿（3/3）" : fromPlan ? "比較整款產品" : "加入比較"}
     </button>
   );
 }

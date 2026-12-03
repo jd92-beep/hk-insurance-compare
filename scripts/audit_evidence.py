@@ -58,9 +58,14 @@ def audit_product(product, documents, texts):
         'next_action':'核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。',
         'entries':results}
 
+def pdf_version_evidence(root):
+    path = root / 'docs/review/pdf-version-evidence.json'
+    return json.loads(path.read_text()) if path.is_file() else {}
+
 def build(root,as_of):
     raw=(root/'public/data/insurance-data.json').read_bytes();data=json.loads(raw)
     documents={};texts={}
+    version_evidence = pdf_version_evidence(root)
     for path in sorted((root/'public/docs/brochures').glob('*.pdf')):
         key='/'+str(path.relative_to(root/'public'))
         item={'path':key,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'bytes':path.stat().st_size,'latest_version_status':'unverified'}
@@ -70,6 +75,10 @@ def build(root,as_of):
                 texts[key]=[page.get_text() for page in pdf]
                 item['text_pages']=sum(bool(normal(t)) for t in texts[key])
         except Exception as error:item['error']=type(error).__name__
+        reviewed = version_evidence.get(key)
+        if not item.get('error') and reviewed and reviewed.get('sha256') == item['sha256']:
+            item['latest_version_status'] = reviewed['status']
+            item['version_evidence'] = {k: reviewed[k] for k in ('source_url', 'document_url', 'scope', 'checked_at')}
         documents[key]=item
     products=[audit_product(p,documents,texts) for p in data['products']]
     counts=Counter();categories=Counter(p['category'] for p in products)
@@ -90,6 +99,18 @@ def build(root,as_of):
         '',f'同一 quote 被不同保障重用的引用：{report["summary"]["reused_quote_claims"]}。每一項仍需人工核對。',
         '', '## 每款產品覆核清單','', '| ID | 類別 | 摘錄吻合 | 缺來源 | 重用摘錄 | 內容最新性 |','|---|---|---:|---:|---:|---|']
     md += [f'| {p["id"]} | {p["category"]} | {p["counts"].get("literal-match",0)} | {p["counts"].get("missing-source",0)} | {p["reused_quote_claims"]} | 未核實 |' for p in products]
+    md += ['', '## PDF 版本核查', '',
+           '官方頁面所連文件與本站鏡像逐位元相符的紀錄列於下表，並標明檢查日期及版本適用範圍。其餘檔案仍待確認。',
+           '', '| PDF | 核查狀態 | 核查日期 | 來源 |', '|---|---|---|---|']
+    for doc in documents.values():
+        evidence = doc.get('version_evidence')
+        name = doc['path'].rsplit('/', 1)[1]
+        if evidence:
+            label = {'matches-current-official-link': '與官方當時連結版本相符',
+                     'historical-product-withdrawn': '停售產品歷史資料'}[doc['latest_version_status']]
+            md.append(f"| `{name}` | {label} | {evidence['checked_at']} | [官方入口]({evidence['source_url']}) |")
+        else:
+            md.append(f'| `{name}` | 未核實 | — | — |')
     md += ['', '## 修復順序', '', '先隔離重用／不相干引文，再核對保單版本、PDF 實際頁码與不同計劃限額。HTTP 200、檔名年份、PDF metadata 或下載時間都不能獨自證明仍有效。完整逐項清單與所有 mirror SHA-256 見 `public/data/evidence-audit.json`。',
         '', '## 已確認的外部變動', '', 'AIG 官方 Travel Insurance 頁指出，自 2026-01-01 起停止 Direct／旅行社／航空公司渠道，Travelwise 不再提供續保；其他指定代理／經紀渠道仍有旅保。保留歷史條款供現有保單參考，停用舊直接投保 CTA。',
         '來源：https://www.aig.com.hk/personal/travel-insurance （2026-09-06 檢視）。',

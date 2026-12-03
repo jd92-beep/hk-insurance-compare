@@ -41,7 +41,9 @@ test('wrong-identity records retain IDs but cannot be purchased or priced',()=>{
 test('reviewed changes retain age/tier qualifications and source versions',()=>{
  for(const id of ['travel-fwd','travel-bolttech']){
   const p=get(id);assert.equal(p.source_document_version,'TMT.B.2026.003');assert.match(p.coverage[0].limit,/71至80歲.*750,000/);
-  assert.match(p.coverage[10].limit,/30天/);assert.ok(p.coverage.every(r=>r.source_url.includes('reviewed-20261002.pdf')));
+  assert.match(p.coverage[10].limit,/頭等.*25,000.*50%自負額/);
+  assert.ok(p.key_terms.some(term=>/任何原因取消／更改.*30天/.test(term)));
+  assert.ok(p.coverage.every(r=>r.source_url.includes('fwd-mytravel-tmt-b-2026-003-current-brochure.pdf#page=')));
  }
  const p=get('pet-dah-sing');assert.equal(p.source_document_version,'PET042026');assert.match(p.coverage[0].limit,/40,000.*90,000/);assert.match(p.coverage[8].limit,/3,000,000.*自負額/);
 });
@@ -52,5 +54,17 @@ test('selling-point summaries retain all tier and age qualifications',()=>{
 });
 test('confirmed dead purchase links remain disabled unless a reviewed replacement exists',()=>{
  const changes=JSON.parse(readFileSync('docs/review/2026-10-02-purchase-links.json','utf8'));
- for(const row of changes){assert.equal(purchaseUrl(get(row.id)),row.new || undefined);}
+ const reviewedReplacements={
+  'travel-prudential':'https://www.prudential.com.hk/tc/products/travel-and-leisure/pruchoice-travel-insurance-series/',
+  'pet-prudential':'https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/',
+  'motor-fwd':'https://www.fwd.com.hk/online-insurance/motor-smart-plus/en/',
+  'motor-blue-cross':'https://www.bluecross.com.hk/en/smartProDrive/Information',
+  'domestic-helper-fwd':'https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/',
+  'domestic-helper-hsbc':'https://www.hsbc.com.hk/insurance/products/home/helper/',
+ };
+ for(const row of changes){
+  const product=get(row.id);const replacement=reviewedReplacements[row.id];
+  assert.equal(purchaseUrl(product),replacement || row.new || undefined);
+  if(replacement){assert.ok(product.source_urls.includes(replacement));assert.ok(product.review_notes.some(n=>n.includes('2026-12-02')));}
+ }
 });

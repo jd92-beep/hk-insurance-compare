@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ExternalLink, FileText } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router";
 import type { Product } from "@/types/insurance";
 import EvidenceChip from "@/components/EvidenceChip";
 import { GlossaryText, GlossaryMoreLink } from "@/components/guides/GlossaryTerm";
@@ -14,10 +15,7 @@ export function EvidenceStatusCell({ product, generatedAt }: { product: Product;
 
 /** 保費範圍原文（有公開保費 → 左側 jade 圓點；有折後價 → 標為參考價） */
 export function PremiumRangeCell({ product }: { product: Product }) {
-  return <div className="space-y-2">
-    <p className="text-sm font-semibold text-ink-soft">資料快照，唔係你嘅實際報價；本站唔提供即時試算。</p>
-    <p className="break-words text-base leading-relaxed text-ink">{product.premium_range || '未提供參考保費'}</p>
-  </div>;
+  return <p className="break-words text-base leading-relaxed text-ink">{product.premium_range || '未提供參考保費'}</p>;
 }
 
 /** 保費備註（small） */
@@ -91,12 +89,20 @@ export function PlanTiersCell({ product }: { product: Product }) {
   const tiers = product.plan_tiers ?? [];
   if (tiers.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
   return (
-    <div className="flex flex-wrap gap-1.5">
-      {tiers.map((t) => (
-        <span key={t} className="chip bg-paper-3 text-ink-soft">
-          {t}
-        </span>
-      ))}
+    <div>
+      <div className="flex flex-wrap gap-1.5">
+        {tiers.map((t) => (
+          <span key={t} className="chip bg-paper-3 text-ink-soft">
+            {t}
+          </span>
+        ))}
+      </div>
+      {tiers.length > 1 && (
+        <Link to={`/product/${product.id}#pd-tiers`}
+          className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-jade underline">
+          查看同一產品嘅各級計劃
+        </Link>
+      )}
     </div>
   );
 }
@@ -190,7 +196,7 @@ function domainOf(url: string): string {
 
 /** 官方來源連結列（jade「官方」chip + 域名，新分頁） */
 export function SourceLinksCell({ product }: { product: Product }) {
-  const urls = product.source_urls ?? [];
+  const urls = [...new Set(product.source_urls ?? [])];
   if (urls.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
   return (
     <ul className="flex flex-col gap-2">

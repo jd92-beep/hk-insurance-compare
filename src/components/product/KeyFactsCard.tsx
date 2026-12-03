@@ -29,12 +29,7 @@ export default function KeyFactsCard({
   const flexiCerts = active.filter((c) => c.kind !== "standard");
   const renewalOnly = certs.filter((c) => c.renewalOnly);
 
-  const hasTiles =
-    facts.annualLimitRaw ||
-    facts.premium30 ||
-    facts.premiumFallback ||
-    facts.formType ||
-    facts.entryAge;
+  const hasTiles = facts.formType || facts.entryAge;
   if (certs.length === 0 && !hasTiles && facts.guarantees.length === 0) return null;
 
   return (
@@ -59,14 +54,14 @@ export default function KeyFactsCard({
               <div>
                 <div className="flex items-center gap-2">
                   <h3 className="font-sans text-[16px] font-bold leading-tight text-ink">
-                    自願醫保認可產品
+                    自願醫保資料
                   </h3>
                   <span className="rounded bg-jade-wash px-1.5 py-0.5 font-grotesk text-[10px] font-bold text-jade">
                     VHIS
                   </span>
                 </div>
                 <p className="mt-0.5 text-xs text-ink-faint">
-                  已獲醫務衞生局審批並納入官方合資格名冊
+                  認可狀態及計劃版本請核對官方名冊
                 </p>
               </div>
             </div>
@@ -156,7 +151,7 @@ export default function KeyFactsCard({
           </div>
 
           {/* ── 底部微型指標 Chips ── */}
-          {(facts.formType || facts.entryAge || facts.annualLimitRaw) && (
+          {hasTiles && (
             <div className="flex flex-wrap items-center justify-between gap-2 border-t pt-3 text-xs" style={{ borderColor: "var(--line)" }}>
               <div className="flex flex-wrap items-center gap-2">
                 {facts.formType && (
@@ -170,11 +165,6 @@ export default function KeyFactsCard({
                   </span>
                 )}
               </div>
-              {facts.annualLimitAmount && (
-                <span className="font-grotesk text-xs font-bold text-jade">
-                  最高每年限額 {facts.annualLimitAmount}
-                </span>
-              )}
             </div>
           )}
         </div>

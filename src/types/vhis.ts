@@ -1,4 +1,4 @@
-/** 認可產品狀態：active 在售｜renewal-only 只供現有保單續保｜withdrawn 保險公司終止註冊 */
+/** 名單備註狀態：active 無限制備註（不代表確認在售）｜renewal-only 只供續保｜withdrawn 終止註冊 */
 export type VhisStatus = "active" | "renewal-only" | "withdrawn";
 
 /** 自願醫保標準計劃（政府劃一條款固定設計） */
@@ -28,6 +28,9 @@ export interface VhisFlexiLevel {
   level_en: string;
   plan_doc_url: string;
   premium_doc_url: string;
+  effective_date_zh: string;
+  remarks_zh: string;
+  status: VhisStatus;
 }
 
 /** 自願醫保靈活計劃（喺標準保障之上提供更高／更廣保障，可分多個級別） */

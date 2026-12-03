@@ -17,10 +17,9 @@ test('every editorial combo points at real, comparable products of its category'
   }
 });
 
-test('each category gets at least one starter set; sets use distinct insurers and never repeat products', () => {
+test('starter sets use sourced summaries, distinct insurers and never repeat products', () => {
   for (const cat of categories) {
     const sets = presetsFor(cat.id, products);
-    assert.ok(sets.length >= 1, cat.id);
     const seen = new Set();
     for (const s of sets) {
       assert.ok(s.ids.length >= 2 && s.ids.length <= 3, cat.id);
@@ -32,6 +31,7 @@ test('each category gets at least one starter set; sets use distinct insurers an
         const p = byId.get(id);
         assert.equal(p.category, cat.id);
         assert.ok(!isReferenceOnlyProduct(p) && p.record_status !== 'archived', `${id} not comparable`);
+        assert.ok(p.coverage.some(row => row.source_url?.trim() && row.limit?.trim() && !/未核實|待核實|待覆核|未確認|未提供|未收錄/.test(row.limit)), `${id} lacks a sourced summary`);
       }
     }
   }

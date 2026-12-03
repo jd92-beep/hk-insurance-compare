@@ -21,6 +21,27 @@ test('every active standard plan has a premium for a 30-year-old', () => {
   }
 });
 
+test('Liberty uses its newer sex-neutral 2026-11-01 official schedule', () => {
+  const liberty = standardAt(data, 'S00017', 30);
+  assert.equal(liberty.male, 2277);
+  assert.equal(liberty.female, 2277);
+  assert.equal(data.standard.S00017.effective_date, '2026-11-01');
+  assert.match(data.standard.S00017.source_url, /S00017-01-000-02-StandardPremium/);
+  assert.equal(standardAt(data, 'S00017', 81).renewalOnly, true);
+});
+
+test('reviewed standard schedules use the right age basis and entry-age band', () => {
+  assert.equal(standardAt(data, 'S00026', 30).male, 2646.63); // next birthday 31
+  assert.equal(standardAt(data, 'S00028', 30).female, 3200);
+  assert.equal(standardAt(data, 'S00042', 30).male, 2285);
+  const chubb = standardAt(data, 'S00044', 30);
+  assert.deepEqual(chubb.male, [3523, 3604]);
+  assert.deepEqual(chubb.female, [4451, 4555]);
+  assert.equal(chubb.birthDateDependent, true);
+  assert.equal(standardAt(data, 'S00044', 81).eligibilityUncertain, true);
+  assert.equal(standardAt(data, 'S00044', 82).renewalOnly, true);
+});
+
 test('ages beyond the new-application range are flagged renewal-only and may be a range', () => {
   const ctf = standardAt(data, 'S00028', 99);
   assert.ok(ctf);
@@ -40,6 +61,26 @@ test('flexi schedules map attained age to the schedule row (next-birthday schedu
   assert.deepEqual(flexiAt(data, 'F00023-01-000-02', 30), { min: 6966, max: 6966, currency: 'HKD' });
   // AIA USD schedule with annual + half-yearly columns: annual only
   assert.deepEqual(flexiAt(data, 'F00025-04-000-03', 30), { min: 2198, max: 2198, currency: 'USD' });
+});
+
+test('current flexi schedules preserve document dates and nearest-birthday uncertainty', () => {
+  assert.deepEqual(flexiAt(data, 'F00046-01-000-02', 30), { min: 11660, max: 11660, currency: 'HKD' });
+  assert.equal(data.flexi['F00046-01-000-02'].effective_date, '2026-11-01');
+  assert.deepEqual(flexiAt(data, 'F00075-01-000-02', 30), { min: 11144, max: 12456, currency: 'HKD' });
+  const missingNextAge = { flexi: { sample: { basis: 'nearest_birthday', currency: 'HKD', start: 30, annual: [1000] } } };
+  assert.equal(flexiAt(missingNextAge, 'sample', 30), null);
+});
+
+test('monthly-only schedules stay monthly and never mix with an annual range', () => {
+  const bowtie = flexiAt(data, 'F00031-01-000-08', 30);
+  assert.deepEqual(bowtie, { min: 254, max: 433, currency: 'HKD', period: 'monthly' });
+  assert.deepEqual(flexiAt(data, 'F00060-01-000-07', 30), { min: 909, max: 909, currency: 'HKD', period: 'monthly' });
+  assert.deepEqual(flexiAt(data, 'F00057-01-000-02', 30), { min: 13888, max: 13888, currency: 'HKD' });
+  assert.deepEqual(flexiAt(data, 'F00072-01-000-01', 30), { min: 4917, max: 6464, currency: 'HKD' });
+  const both = flexiProductAt(data, ['F00031-01-000-08', 'F00057-01-000-02'], 30);
+  assert.equal(both.length, 2);
+  assert.equal(both.find(value => value.period === 'monthly').min, 254);
+  assert.equal(both.find(value => !value.period).min, 13888);
 });
 
 test('product range groups levels by currency and ignores unknown levels', () => {

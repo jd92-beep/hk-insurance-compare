@@ -4,6 +4,11 @@ import { readFileSync } from 'node:fs';
 import { parseInsuranceData } from '../src/lib/data-integrity.ts';
 import { evidenceEntries, sourceTarget } from '../src/lib/pdf-evidence.ts';
 const snapshot = () => JSON.parse(readFileSync('public/data/insurance-data.json', 'utf8'));
+const citationSnapshot = () => {
+  const raw = snapshot();
+  raw.products[0].citations = [{ claim_field: 'coverage', claim_summary: 'Example', document: 'Example', quote: 'Example', url: 'https://example.com', page: 1 }];
+  return raw;
+};
 
 test('numeric coverage source is rejected at the snapshot boundary, not in the PDF UI', () => {
   const raw = snapshot(); raw.products[0].coverage[0].source_url = 42;
@@ -19,18 +24,18 @@ test('present evidence text must be text; objects, arrays and booleans cannot le
 });
 test('citation fields reject wrong types rather than silently blanking supplied evidence', () => {
   for (const field of ['claim_field', 'claim_summary', 'document', 'quote', 'url']) {
-    const raw = snapshot(); raw.products[0].citations[0][field] = { incorrect: true };
+    const raw = citationSnapshot(); raw.products[0].citations[0][field] = { incorrect: true };
     assert.throws(() => parseInsuranceData(raw), new RegExp(`citations\\[0\\]\\.${field}`));
   }
 });
 test('page numbers reject zero, fractional, unsafe, boolean and nonnumeric inputs', () => {
   for (const collection of ['coverage', 'citations']) for (const page of [0, -1, 1.5, true, '', 'one', '1.5', '9007199254740993', 100001]) {
-    const raw = snapshot(); raw.products[0][collection][0].page = page;
+    const raw = citationSnapshot(); raw.products[0][collection][0].page = page;
     assert.throws(() => parseInsuranceData(raw), /page/);
   }
 });
 test('legacy digit pages normalize without inventing missing evidence or mutating the source', () => {
-  const raw = snapshot(); const p = raw.products[0];
+  const raw = citationSnapshot(); const p = raw.products[0];
   p.coverage[0].page = '12'; p.coverage[0].quote = null; p.coverage[0].source_url = null;
   delete p.citations[0].claim_summary; p.citations[0].page = null;
   const before = structuredClone(raw); const parsed = parseInsuranceData(raw);

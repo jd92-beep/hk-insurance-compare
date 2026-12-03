@@ -48,6 +48,12 @@ and skill routing.
 
 ## Insurance evidence
 
+When Boss asks to “check update” or to review insurance products, terms, or
+PDF changes, start with [the insurance update playbook](docs/maintenance/check-insurance-updates.md).
+It defines what to check, where to get the matching official sources, how to
+record unresolved items, and how to verify website changes. Use the current
+catalogue and latest dated review as the starting evidence.
+
 - `public/data/insurance-data.json` is a site snapshot, not proof that a policy
   is current, available, comparable, or correctly interpreted. Derive insurer
   keys and counts from the snapshot; do not merge distinct identifiers without

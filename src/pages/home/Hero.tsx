@@ -250,8 +250,9 @@ export default function Hero() {
             style={reduced ? undefined : { y: ctaY }}
             className="mt-8 flex flex-wrap items-center gap-4"
           >
+            <Link className="btn-primary" to="/travel/start">我就快去旅行 <ArrowRight size={18} aria-hidden="true" /></Link>
             <Magnetic>
-              <Link to={`/category/${cur.category}`} className="btn-primary group">
+              <Link to={`/category/${cur.category}`} className="btn-ghost group">
                 {cur.cta}
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>

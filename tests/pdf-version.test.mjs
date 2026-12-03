@@ -9,7 +9,7 @@ test('same URL and quote with different PDF bytes invalidate an old evidence fin
 });
 
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { verifyPdfBytes, loadVerifiedPdf, MAX_PDF_BYTES } from '../src/lib/pdf-integrity.ts';
 import { PDF_DOCUMENT_HASHES } from '../src/lib/generated/pdf-manifest.ts';
@@ -23,7 +23,11 @@ test('unchanged bytes pass while replaced or non-PDF payloads fail closed',async
 });
 test('manifest exactly covers the current checked-in mirror corpus',()=>{
  execFileSync(process.execPath,['scripts/build_pdf_manifest.mjs','--check']);
- assert.equal(Object.keys(PDF_DOCUMENT_HASHES).length,80);
+ const mirrors = readdirSync('public/docs/brochures', {withFileTypes:true})
+   .filter(file => file.isFile() && /\.pdf$/i.test(file.name))
+   .map(file => '/docs/brochures/' + file.name)
+   .sort();
+ assert.deepEqual(Object.keys(PDF_DOCUMENT_HASHES).sort(),mirrors);
 });
 test('network loading returns the exact verified bytes and forwards cancellation',async t=>{
  const [url,hash]=Object.entries(PDF_DOCUMENT_HASHES)[0];

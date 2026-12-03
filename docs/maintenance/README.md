@@ -4,8 +4,9 @@
 
 # 維護入口
 
-本手冊最後整理：2026-10-02。先讀 [更新流程與架構覆核](2026-10-02-update-workflow.md)、[本輪狀態](../review/2026-10-02-review.md) 及 [AGENTS.md](../../AGENTS.md)。
-保險資料不因通過程式測試而變成現行、準確或適合個別人士。不要沿用舊手冊的示例金額、季節推測或「幾分鐘零失誤」承諾。
+講「check update」或更新香港保險資料，先讀 [保險更新操作手冊](check-insurance-updates.md)，再按需要跟 [PDF 及引文實作](workflows/update-pdf-terms-and-quotes.md)。上次改過咩、用過邊啲官方資料、網站邊度驗收，見 [網站及保單核查交接](../review/2026-12-03-insurance-update-handover.md)。
+
+舊嘅 [2026-10-02 更新與架構覆核](2026-10-02-update-workflow.md) 記錄當時架構、數字和限制。現行工作跟 [AGENTS.md](../../AGENTS.md)，保險條款由今次實際來源核對。
 
 ## 四種工作
 

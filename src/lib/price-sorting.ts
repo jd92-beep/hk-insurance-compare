@@ -1,6 +1,7 @@
 import type { Product } from "../types/insurance";
-import { parseProductPlanTiers, type PlanTierItem } from "../components/product/plan-parser.ts";
+import type { PlanTierItem } from "../components/product/plan-parser.ts";
 import { deriveKeyFacts } from "../components/product/vhis-utils.ts";
+import { comparableTiers, scopePlanText } from "./plan-scope.ts";
 
 export interface FlatProductItem {
   key: string;
@@ -12,6 +13,7 @@ export interface FlatProductItem {
   numericPrice: number | null; // null = unknown / quote only
   priceDisplay: string;
   isQuoteOnly: boolean;
+  priceBasis?: string;
 }
 
 /**
@@ -21,7 +23,7 @@ function parseAmountFromText(text: string): { amount: number; display: string } 
   if (!text) return null;
 
   // 1. 匹配月繳模式，如「HK$1,504/月」或「約HK$138/月」
-  const monthMatch = text.match(/(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)\s*月/i);
+  const monthMatch = text.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)\s*(?:[／/]|每)\s*月/i);
   if (monthMatch) {
     const val = parseFloat(monthMatch[1].replace(/,/g, ""));
     if (!isNaN(val) && val > 0) {
@@ -33,7 +35,7 @@ function parseAmountFromText(text: string): { amount: number; display: string } 
   }
 
   // 2. 匹配日繳模式，如「HKD 9/日起」或「每日約 HK$28 起」
-  const dayMatch = text.match(/(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)?\s*日/i);
+  const dayMatch = text.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)\s*(?:[／/]|每)\s*日/i);
   if (dayMatch) {
     const val = parseFloat(dayMatch[1].replace(/,/g, ""));
     if (!isNaN(val) && val > 0) {
@@ -45,7 +47,8 @@ function parseAmountFromText(text: string): { amount: number; display: string } 
   }
 
   // 3. 匹配年繳模式，如「年繳保費（30歲）：男性約 HK$2,153」
-  const yearMatch = text.match(/(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)/i);
+  const yearMatch = text.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)(?:\s*[-至–]\s*(?:HK\$|HKD|\$)?[\d,.]+)?\s*[／/]年/i)
+    ?? text.match(/(?:年繳|每年|1年期?)(?:保費)?(?:最低至|低至|約|為)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)(?![\d,.萬億])/i);
   if (yearMatch) {
     const val = parseFloat(yearMatch[1].replace(/,/g, ""));
     if (!isNaN(val) && val > 0) {
@@ -67,6 +70,7 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   priceDisplay: string;
   isQuoteOnly: boolean;
 } {
+  if (product.premium_available !== true) return quoteOnly;
   const range = product.premium_range ?? "";
 
   // 若標註未收錄或必須向公司查詢
@@ -82,17 +86,12 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
     };
   }
 
-  // 若有特定子計劃，嘗試尋找該子計劃名稱對應之專屬金額
-  if (tier && range.includes(tier.name)) {
-    const tierSlice = range.slice(range.indexOf(tier.name));
-    const tierParsed = parseAmountFromText(tierSlice.slice(0, 100));
-    if (tierParsed) {
-      return {
-        numericPrice: tierParsed.amount,
-        priceDisplay: tierParsed.display,
-        isQuoteOnly: false,
-      };
-    }
+  // A product-level minimum belongs to the product, not to each of its tiers.
+  if (tier && product.plan_tiers.length > 1) {
+    const scoped = scopePlanText(range, tier, comparableTiers(product), "premium");
+    const parsed = scoped ? parseAmountFromText(scoped.text) : null;
+    if (parsed) return { numericPrice: parsed.amount, priceDisplay: parsed.display, isQuoteOnly: false };
+    return quoteOnly;
   }
 
   // 檢查 deriveKeyFacts 中的 premium30
@@ -151,253 +150,83 @@ export function isTravelTierPureSingle(tier: PlanTierItem): boolean {
   return hasSingle && !hasAnnual;
 }
 
-/**
- * 針對旅遊保險單次旅程提取單次/每日基準保費（避免將日費乘以 365 或混淆全年計劃）
- */
-export function extractTravelSinglePrice(
-  product: Product,
-  tier?: PlanTierItem
-): {
-  numericPrice: number | null;
-  priceDisplay: string;
-  isQuoteOnly: boolean;
-} {
-  const range = product.premium_range ?? "";
+type TravelPrice = Pick<FlatProductItem, "numericPrice" | "priceDisplay" | "isQuoteOnly" | "priceBasis">;
+const quoteOnly: TravelPrice = { numericPrice: null, priceDisplay: "需往官網即時報價", isQuoteOnly: true };
 
-  const isExplicitUnknown =
-    /官網即時報價|保費表載於產品冊子|未提供可核實保費|請按單次／全年.*報價|未收錄/i.test(range) &&
-    !/(?:HK\$|HKD|\$)\s*\d+/i.test(range);
-
-  if (isExplicitUnknown) {
-    return {
-      numericPrice: null,
-      priceDisplay: "需往官網即時報價",
-      isQuoteOnly: true,
-    };
-  }
-
-  // 1. 若有特定子計劃，優先檢測該子計劃專屬的單次保費
-  if (tier) {
-    const tierName = tier.name;
-    // Blue Cross: 尊尚 HK$462, 智選 HK$248
-    if (product.id === "travel-blue-cross") {
-      if (/尊尚/.test(tierName)) {
-        return {
-          numericPrice: 462,
-          priceDisplay: "單次（7日）：約 HK$462",
-          isQuoteOnly: false,
-        };
-      }
-      if (/智選/.test(tierName)) {
-        return {
-          numericPrice: 248,
-          priceDisplay: "單次（7日）：約 HK$248",
-          isQuoteOnly: false,
-        };
-      }
-    }
-    // Zurich: 簡易1日 HK$120, 優越1日 HK$248
-    if (product.id === "travel-zurich") {
-      if (/簡易|Breezy/i.test(tierName)) {
-        return {
-          numericPrice: 120,
-          priceDisplay: "單次：約 HK$120 起",
-          isQuoteOnly: false,
-        };
-      }
-      if (/優越|Supreme/i.test(tierName)) {
-        return {
-          numericPrice: 248,
-          priceDisplay: "單次：約 HK$248 起",
-          isQuoteOnly: false,
-        };
-      }
-    }
-    // bolttech: 經濟 HK$86, 高級 HK$128, 優越 HK$144
-    if (product.id === "travel-bolttech") {
-      if (/經濟/.test(tierName)) {
-        return {
-          numericPrice: 86,
-          priceDisplay: "單次：約 HK$86 起",
-          isQuoteOnly: false,
-        };
-      }
-      if (/高級/.test(tierName)) {
-        return {
-          numericPrice: 128,
-          priceDisplay: "單次：約 HK$128 起",
-          isQuoteOnly: false,
-        };
-      }
-      if (/優越/.test(tierName)) {
-        return {
-          numericPrice: 144,
-          priceDisplay: "單次：約 HK$144 起",
-          isQuoteOnly: false,
-        };
-      }
-    }
-  }
-
-  // 2. 具體已知產品專屬基準（具有多層級複雜定價之產品）
-  if (product.id === "travel-zurich") {
-    return {
-      numericPrice: 120,
-      priceDisplay: "單次：約 HK$120 起",
-      isQuoteOnly: false,
-    };
-  }
-  if (product.id === "travel-blue-cross") {
-    return {
-      numericPrice: 248,
-      priceDisplay: "單次（7日）：約 HK$248 起",
-      isQuoteOnly: false,
-    };
-  }
-  if (product.id === "travel-bolttech") {
-    return {
-      numericPrice: 86,
-      priceDisplay: "單次：約 HK$86 起",
-      isQuoteOnly: false,
-    };
-  }
-
-  // 3. 每日費用模式：如「單次旅程每日約 HK$50–HK$95 起」或「每日約 HK$28 起」或「HKD 9/日起」
-  // 注意：單次每日直接使用每日金額作為基準數值（例如 HK$50/日），絕不乘以 365！
-  const dailyMatch =
-    range.match(/每日(?:約)?\s*(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)/i) ||
-    range.match(/(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)\s*日/i);
-  if (dailyMatch) {
-    const val = parseFloat(dailyMatch[1].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      return {
-        numericPrice: val,
-        priceDisplay: `單次：約 HK$${val}/日起`,
-        isQuoteOnly: false,
-      };
-    }
-  }
-
-  // 4. 固定單次/每程費用模式：如「單次旅程保費低至 HK$40 起」或「單次旅程每程約 HK$131–HK$187 起」
-  const singleTripMatch = range.match(
-    /單次(?:旅程)?(?:保費)?(?:低至|每程約|約)?\s*(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)/i
-  );
-  if (singleTripMatch) {
-    const val = parseFloat(singleTripMatch[1].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      const isPerTrip = /每程/.test(range);
-      return {
-        numericPrice: val,
-        priceDisplay: isPerTrip ? `單次：約 HK$${val}/程起` : `單次 HK$${val} 起`,
-        isQuoteOnly: false,
-      };
-    }
-  }
-
-  // 5. 固定天數單次模式：如「單次旅程 5 天 HK$104 起」
-  const daysMatch = range.match(
-    /單次旅程\s*(\d+)\s*天\s*(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)/i
-  );
-  if (daysMatch) {
-    const val = parseFloat(daysMatch[2].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      return {
-        numericPrice: val,
-        priceDisplay: `單次（${daysMatch[1]}天）：約 HK$${val} 起`,
-        isQuoteOnly: false,
-      };
-    }
-  }
-
-  return {
-    numericPrice: null,
-    priceDisplay: "需往官網即時報價",
-    isQuoteOnly: true,
-  };
+function fromSnapshot(raw: string, basis: string, display: (formatted: string) => string): TravelPrice {
+  const amount = Number(raw.replaceAll(",", ""));
+  if (!Number.isFinite(amount) || amount <= 0) return quoteOnly;
+  return { numericPrice: amount, priceDisplay: display(amount.toLocaleString("en-HK")), priceBasis: basis, isQuoteOnly: false };
 }
 
-/**
- * 針對旅遊保險全年計劃提取年繳保費（排除純單次旅程金額）
- */
-export function extractTravelAnnualPrice(
-  product: Product,
-  tier?: PlanTierItem
-): {
-  numericPrice: number | null;
-  priceDisplay: string;
-  isQuoteOnly: boolean;
-} {
+// Named-tier samples in the snapshot. Each match includes the name, currency and
+// amount in the same clause. Keep unlisted tiers (and removed prices) quote-only.
+function tierSample(range: string, tier: PlanTierItem | undefined, annual: boolean): TravelPrice | undefined {
+  const parts = range.split(/全年[：:]/);
+  const section = annual ? parts[1] : parts[0];
+  if (!section) return undefined;
+  const fixedDays = section.match(/單次\s*(\d+)\s*[日天](?:旅程|個人)?參考保費/);
+  const entries = [...section.matchAll(/(簡易|優越|綜合|尊尚|智選)(?:計劃)?\s*(?:(\d+)日)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/g)];
+  if (!entries.length) return undefined;
+  const name = tier?.name.replace(/[(（].*$/, "").trim().split(/\s+(?=[A-Za-z])/)[0].replace(/計劃$/, "");
+  const samples = entries.filter(entry => !tier || name === entry[1]).map(entry => {
+    if (annual) return fromSnapshot(entry[3], "全年", value => `全年：約 HK$${value} /年`);
+    const days = entry[2] ?? fixedDays?.[1];
+    if (!days) return quoteOnly;
+    return fromSnapshot(entry[3], `${days} 日旅程`, value => fixedDays
+      ? `單次（${days}日）：約 HK$${value}`
+      : `單次：約 HK$${value} 起`);
+  });
+  // A product-wide starting price is only meaningful on a common trip basis.
+  if (!samples.length || new Set(samples.map(sample => sample.priceBasis)).size !== 1) return quoteOnly;
+  return samples.reduce((lowest, sample) => (sample.numericPrice ?? Infinity) < (lowest.numericPrice ?? Infinity) ? sample : lowest);
+}
+
+function explicitTravelTierPrice(product: Product, annual: boolean, tier?: PlanTierItem): TravelPrice | undefined {
+  const tiers = comparableTiers(product);
+  const candidates = tier ? [tier] : tiers;
+  const samples: TravelPrice[] = [];
+  for (const candidate of candidates) {
+    const scoped = scopePlanText(product.premium_range, candidate, tiers, "premium");
+    for (const clause of scoped?.text.split("；") ?? []) {
+      if (!(annual ? /^(?:官方單張所列)?(?:個人)?全年/ : /^單次/).test(clause)) continue;
+      const money = clause.match(/\bHK\$\s*([\d,]+(?:\.\d+)?)/i);
+      if (!money) continue;
+      const days = clause.match(/(\d+)\s*[天日]/)?.[1];
+      if (annual) samples.push(fromSnapshot(money[1], "全年", value => `全年：約 HK$${value} /年`));
+      else if (days) samples.push(fromSnapshot(money[1], `${days} 日旅程`, value => `單次（${days}日）：約 HK$${value}`));
+    }
+  }
+  if (!samples.length || new Set(samples.map(sample => sample.priceBasis)).size !== 1) return undefined;
+  return samples.reduce((lowest, sample) => (sample.numericPrice ?? Infinity) < (lowest.numericPrice ?? Infinity) ? sample : lowest);
+}
+
+export function extractTravelSinglePrice(product: Product, tier?: PlanTierItem): TravelPrice {
+  if (product.premium_available !== true) return quoteOnly;
   const range = product.premium_range ?? "";
+  if (tier && isTravelTierPureAnnual(tier)) return quoteOnly;
+  const named = tierSample(range, tier, false) ?? explicitTravelTierPrice(product, false, tier);
+  if (named) return named;
+  if (tier && product.plan_tiers.length !== 1) return quoteOnly;
+  const daily = range.match(/每日(?:約)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/i)
+    ?? range.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)日/i);
+  if (daily) return fromSnapshot(daily[1], "每日", value => `單次：約 HK$${value}/日起`);
+  const days = range.match(/單次旅程\s*(\d+)\s*[天日]\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/i);
+  if (days) return fromSnapshot(days[2], `${days[1]} 日旅程`, value => `單次（${days[1]}天）：約 HK$${value} 起`);
+  const single = range.match(/單次(?:旅程)?(?:保費)?(低至|每程約|約)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/i);
+  if (single) return fromSnapshot(single[2], "每程（未列日數）", value => single[1] === "每程約" ? `單次：約 HK$${value}/程起` : `單次 HK$${value} 起`);
+  return quoteOnly;
+}
 
-  const isExplicitUnknown =
-    /官網即時報價|保費表載於產品冊子|未提供可核實保費|請按單次／全年.*報價|未收錄/i.test(range) &&
-    !/(?:HK\$|HKD|\$)\s*\d+/i.test(range);
-
-  if (isExplicitUnknown) {
-    return {
-      numericPrice: null,
-      priceDisplay: "需往官網即時報價",
-      isQuoteOnly: true,
-    };
-  }
-
-  // 1. 若該子計劃純屬單次（如 Zurich 簡易計劃只限單次），則不應有全年報價
-  if (tier && isTravelTierPureSingle(tier)) {
-    return {
-      numericPrice: null,
-      priceDisplay: "只限單次旅程",
-      isQuoteOnly: true,
-    };
-  }
-
-  // 2. Zurich 特殊子計劃全年價格
-  if (tier && product.id === "travel-zurich") {
-    if (/綜合|Elite/i.test(tier.name)) {
-      return {
-        numericPrice: 2580,
-        priceDisplay: "全年：約 HK$2,580 /年",
-        isQuoteOnly: false,
-      };
-    }
-    if (/優越|Supreme/i.test(tier.name)) {
-      return {
-        numericPrice: 3180,
-        priceDisplay: "全年：約 HK$3,180 /年",
-        isQuoteOnly: false,
-      };
-    }
-  }
-
-  // 3. 全年計劃年費匹配：如「全年計劃每年約 HK$1,600–HK$2,400」、「全年計劃每年約 HK$1,380 起」、「全年多次 HK$1,200 起」
-  const annualMatch = range.match(
-    /(?:全年(?:計劃|旅程|多次)?(?:每年)?(?:約)?|全年：(?:綜合)?)\s*(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)/i
-  );
-  if (annualMatch) {
-    const val = parseFloat(annualMatch[1].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      return {
-        numericPrice: Math.round(val),
-        priceDisplay: `全年：約 HK$${Math.round(val).toLocaleString()} /年`,
-        isQuoteOnly: false,
-      };
-    }
-  }
-
-  // 4. Zurich 全年兜底
-  if (product.id === "travel-zurich") {
-    return {
-      numericPrice: 2580,
-      priceDisplay: "全年：約 HK$2,580 /年",
-      isQuoteOnly: false,
-    };
-  }
-
-  // 其餘未註明年費或僅含單次價格之產品歸入即時報價
-  return {
-    numericPrice: null,
-    priceDisplay: "需往官網即時報價",
-    isQuoteOnly: true,
-  };
+export function extractTravelAnnualPrice(product: Product, tier?: PlanTierItem): TravelPrice {
+  if (tier && isTravelTierPureSingle(tier)) return { ...quoteOnly, priceDisplay: "只限單次旅程" };
+  if (product.premium_available !== true) return quoteOnly;
+  const range = product.premium_range ?? "";
+  const named = tierSample(range, tier, true) ?? explicitTravelTierPrice(product, true, tier);
+  if (named) return named;
+  if (tier && product.plan_tiers.length !== 1) return quoteOnly;
+  const annual = range.match(/全年(?:計劃|旅程|多次)?(?:每年)?(?:約)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/i);
+  return annual ? fromSnapshot(annual[1], "全年", value => `全年：約 HK$${value} /年`) : quoteOnly;
 }
 
 /**
@@ -415,7 +244,7 @@ export function flattenProductsForPriceSort(
   for (const product of products) {
     const productIsTravel =
       isTravel || product.category === "travel";
-    let tiers = parseProductPlanTiers(product);
+    let tiers = comparableTiers(product);
 
     // 如果是旅遊保險且有單次/全年篩選，過濾不適用的子計劃
     if (productIsTravel) {
@@ -426,20 +255,35 @@ export function flattenProductsForPriceSort(
       }
     }
 
-    const getPricing = (tier?: PlanTierItem) => {
-      if (productIsTravel && trip === "single") {
-        return extractTravelSinglePrice(product, tier);
+    if (productIsTravel) {
+      const priceFor = trip === "annual" ? extractTravelAnnualPrice : extractTravelSinglePrice;
+      const sample = trip === "all" ? quoteOnly : priceFor(product);
+      // A general product starting price cannot be assigned to every named tier.
+      // Show individual tier cards only when the snapshot names tier prices.
+      const namedTiers = product.premium_available === true && trip !== "all" &&
+        tiers.some(tier => tierSample(product.premium_range, tier, trip === "annual")?.numericPrice != null ||
+          explicitTravelTierPrice(product, trip === "annual", tier)?.numericPrice != null);
+      if (namedTiers && tiers.length) {
+        for (const tier of tiers) {
+          items.push({ key: product.id + "-" + tier.id, product, tier, title: tier.name,
+            insurer: product.insurer, insurerZh: product.insurer_zh, ...priceFor(product, tier) });
+        }
+      } else {
+        items.push({ key: product.id, product, title: product.product_name_zh || product.product_name,
+          insurer: product.insurer, insurerZh: product.insurer_zh, ...sample });
       }
-      if (productIsTravel && trip === "annual") {
-        return extractTravelAnnualPrice(product, tier);
-      }
-      return extractItemPrice(product, tier);
-    };
+      continue;
+    }
 
     // 如果該產品有多個具名子計劃（例如 AIA 尊耀、標準等，或 AXA 智尊守慧、守慧等）
     if (tiers.length > 1) {
+      if (tiers.every(tier => extractItemPrice(product, tier).isQuoteOnly)) {
+        items.push({ key: product.id, product, title: product.product_name_zh || product.product_name,
+          insurer: product.insurer, insurerZh: product.insurer_zh, ...extractItemPrice(product) });
+        continue;
+      }
       for (const tier of tiers) {
-        const pricing = getPricing(tier);
+        const pricing = extractItemPrice(product, tier);
         items.push({
           key: `${product.id}-${tier.id}`,
           product,
@@ -452,24 +296,9 @@ export function flattenProductsForPriceSort(
           isQuoteOnly: pricing.isQuoteOnly,
         });
       }
-    } else if (tiers.length === 1) {
-      // 剩餘 1 個子計劃
-      const tier = tiers[0];
-      const pricing = getPricing(tier);
-      items.push({
-        key: `${product.id}-${tier.id}`,
-        product,
-        tier,
-        title: `${tier.name}${tier.code ? ` (${tier.code})` : ""}`,
-        insurer: product.insurer,
-        insurerZh: product.insurer_zh,
-        numericPrice: pricing.numericPrice,
-        priceDisplay: pricing.priceDisplay,
-        isQuoteOnly: pricing.isQuoteOnly,
-      });
     } else {
-      // 單一產品（無子計劃或全部子計劃被過濾時兜底）
-      const pricing = getPricing();
+      // A single plan can use the product summary without a separate focused card.
+      const pricing = extractItemPrice(product);
       items.push({
         key: product.id,
         product,

@@ -7,6 +7,7 @@ import CitationRef from "@/components/product/citation/CitationRef";
 import type { CitationEntry } from "@/components/product/citation/citation-utils";
 import { parsePremiumCurve } from "@/components/product/vhis-utils";
 import QuotePathwayCard from "@/components/premium/QuotePathwayCard";
+import { productLifecycle } from "@/lib/product-lifecycle";
 
 /**
  * S2.2 保費資料：--paper-2 紙卡（左 4px 類別色邊）。
@@ -18,18 +19,23 @@ export default function PremiumSection({
   product,
   color,
   citationEntries,
+  scopeName,
 }: {
   product: Product;
   color: string;
   citationEntries?: CitationEntry[];
+  scopeName?: string;
 }) {
   const curve = parsePremiumCurve(product.premium_notes);
+  const premiumRange = product.premium_range?.trim();
+  const premiumNotes = product.premium_notes?.trim();
+  const hasScopedPremium = Boolean(premiumRange || premiumNotes);
 
   return (
     <div>
       <SectionHeading
         index="02"
-        title="保費資料（非即時報價）"
+        title={scopeName ? `${scopeName}保費資料` : "保費資料（非即時報價）"}
         aside={citationEntries && <CitationRef entries={citationEntries} />}
       />
       <motion.div
@@ -44,10 +50,15 @@ export default function PremiumSection({
           <h3 className="font-sans text-[18px] font-bold text-ink">保費範圍</h3>
           <PremiumChip available={product.premium_available} />
         </div>
+        {productLifecycle(product).status === "unverified" && (
+          <p role="note" className="mt-3 text-sm text-ink-soft">產品資料尚未完成逐項核實；以下為站內保費資料，請向保險公司核對現行金額及條件。</p>
+        )}
 
-        <p className="mt-4 font-sans text-[18px] font-medium leading-[1.7] text-ink">
-          {product.premium_range}
-        </p>
+        {(premiumRange || (scopeName && !hasScopedPremium)) && (
+          <p className="mt-4 font-sans text-[18px] font-medium leading-[1.7] text-ink">
+            {premiumRange || "暫未有可確認屬於呢個計劃嘅公開保費。"}
+          </p>
+        )}
 
         {curve ? (
           <div className="mt-5">
@@ -98,14 +109,14 @@ export default function PremiumSection({
             )}
           </div>
         ) : (
-          product.premium_notes && (
+          premiumNotes && premiumNotes !== premiumRange && (
             <p className="mt-3 max-w-[38em] text-[15px] leading-[1.8] text-ink-soft">
-              {product.premium_notes}
+              {premiumNotes}
             </p>
           )
         )}
 
-        {product.premium_available && (
+        {!scopeName && product.premium_available && (
           <div className="mt-6">
             <PriceRangeBar product={product} />
             <p className="mt-1 text-small text-ink-faint">
@@ -115,7 +126,7 @@ export default function PremiumSection({
         )}
 
         <div className="mt-6">
-          <QuotePathwayCard product={product} />
+          <QuotePathwayCard product={product} showSnapshot={false} />
         </div>
       </motion.div>
     </div>

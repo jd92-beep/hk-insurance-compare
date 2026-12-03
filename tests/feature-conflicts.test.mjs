@@ -18,6 +18,10 @@ test('an explicit unresolved relevant term blocks a confident match',()=>{
   const r=assessFeature(p({coverage:ski,key_terms:['滑雪是否受保待確認']}),['滑雪']);
   assert.equal(r.matched,false);assert.equal(r.status,'unknown');
 });
+test('an unverified coverage limit is not a positive feature match',()=>{
+  const r=assessFeature(p({coverage:[{item:'海外醫療',limit:'未核實：未找到與此香港產品相符的現行官方文件。'}]}),['海外醫療']);
+  assert.equal(r.matched,false);assert.equal(r.status,'unknown');
+});
 test('English negative and normalized fullwidth negative text cannot match',()=>{
   for(const text of ['Skiing is not insured','Policy does not cover skiing','No coverage for skiing','Ｓｋｉｉｎｇ ｉｓ ｎｏｔ ｃｏｖｅｒｅｄ']) {
     assert.equal(assessFeature(p({key_terms:[text]}),['skiing']).matched,false,text);

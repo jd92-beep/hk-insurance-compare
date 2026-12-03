@@ -17,10 +17,12 @@ export default function QuotePathwayCard({
   product,
   className,
   compact = false,
+  showSnapshot = true,
 }: {
   product: Product;
   className?: string;
   compact?: boolean;
+  showSnapshot?: boolean;
 }) {
   const pathway = quotePathway(product);
 
@@ -56,7 +58,7 @@ export default function QuotePathwayCard({
         <p className="mt-0 text-sm leading-relaxed text-ink-soft">{pathway.disclaimer}</p>
       </div>
 
-      {pathway.snapshotText && (
+      {showSnapshot && pathway.snapshotText && (
         <div className="mt-4">
           <p className="text-small font-bold text-ink-soft">
             快照保費文字（唔係你嘅報價）
@@ -68,7 +70,7 @@ export default function QuotePathwayCard({
         </div>
       )}
 
-      {pathway.notes && !compact && (
+      {showSnapshot && pathway.notes && !compact && (
         <p className="mt-3 text-sm leading-relaxed text-ink-soft">{pathway.notes}</p>
       )}
 

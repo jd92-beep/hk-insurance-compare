@@ -1,9 +1,9 @@
-import { lazy, Suspense, useMemo, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Check, Copy, ExternalLink, FileText, HelpCircle, Layers, Search } from "lucide-react";
 import { useCategories, useInsuranceData, useProducts } from "@/providers/InsuranceDataProvider";
 import { categoryName, CATEGORY_ORDER } from "@/lib/categories";
-import { evidenceEntries, evidenceHref, resolveEvidence, sourceTarget } from "@/lib/pdf-evidence";
+import { evidenceEntries, evidenceHref, resolveEvidence, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 
 import PdfCenterTour from "@/components/documents/PdfCenterTour";
 
@@ -17,6 +17,7 @@ export default function Documents() {
   const [search, setSearch] = useState("");
   const [notice, setNotice] = useState("");
   const [replayTour, setReplayTour] = useState(0);
+  const viewerRef = useRef<HTMLElement>(null);
 
   const requested = params.get("product");
 
@@ -82,13 +83,11 @@ export default function Documents() {
 
   // 5. 最終生效產品 (Effective Product)
   const product = useMemo(() => {
+    if (requested) return currentProduct;
     if (categoryProductsForInsurer.length === 1) {
       return categoryProductsForInsurer[0];
     }
-    if (categoryProductsForInsurer.length > 1) {
-      const found = categoryProductsForInsurer.find((p) => p.id === requested);
-      return found ?? categoryProductsForInsurer[0];
-    }
+    if (categoryProductsForInsurer.length > 1) return categoryProductsForInsurer[0];
     return currentProduct ?? products[0];
   }, [categoryProductsForInsurer, requested, currentProduct, products]);
 
@@ -143,9 +142,26 @@ export default function Documents() {
 
   const entries = useMemo(() => (product ? evidenceEntries(product) : []), [product]);
   const resolved = product ? resolveEvidence(product, params) : { status: "missing" as const };
-  const selected = params.has("entry")
-    ? resolved.entry
-    : entries.find((entry) => sourceTarget(entry.url)?.local) ?? entries[0];
+  const topic = params.get("topic");
+  const claim = params.get("claim");
+  const pending = params.has("claim");
+  const knownClaim = claim && product && (
+    topic === "coverage" ? product.coverage.some(row => row.item === claim) :
+    topic === "key_terms" ? product.key_terms.includes(claim) :
+    topic === "exclusions" && product.exclusions.includes(claim)
+  );
+  const selected = pending ? undefined : params.has("entry") ? resolved.entry :
+    entries.find((entry) => entry.review) ?? entries.find((entry) => sourceTarget(entry.url)?.local) ?? entries[0];
+  const directEntry = (params.has("entry") || pending) && !!product;
+  const directSelection = directEntry ? params.toString() : null;
+  useEffect(() => {
+    if (!directSelection || !window.matchMedia("(max-width: 767px)").matches) return;
+    const frame = requestAnimationFrame(() => {
+      viewerRef.current?.scrollIntoView({ block: "start" });
+      viewerRef.current?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [directSelection]);
   const target = selected ? sourceTarget(selected.url, selected.page) : null;
   const repeated = selected?.quote
     ? new Set(entries.filter((e) => e.quote === selected.quote && e.kind === "coverage").map((e) => e.item)).size
@@ -172,7 +188,7 @@ export default function Documents() {
           原文，逐條對照。
         </h1>
         <p className="mt-4 leading-relaxed text-ink-soft">
-          由保障摘要去到來源頁碼核對原文。鏡像係本站副本，唔代表保險公司最新版本。
+          揀一項保障或條款去對原文。有已核對摘錄嘅文件會跳到高亮位置。最新版本可由官方來源核對。
         </p>
         <button
           type="button"
@@ -183,7 +199,8 @@ export default function Documents() {
         </button>
       </div>
 
-      {!loading && products.length > 0 && <PdfCenterTour key={replayTour} force={replayTour > 0} />}
+      {!loading && products.length > 0 && (replayTour > 0 || !directEntry) &&
+        <PdfCenterTour key={replayTour} force={replayTour > 0} />}
 
       {loading && <p role="status">正在載入文件目錄…</p>}
       {error && <p role="alert">{error}</p>}
@@ -331,7 +348,7 @@ export default function Documents() {
           {/* 下方條款引用項目列表 */}
           <div className="flex items-center justify-between text-xs font-bold text-ink-soft mb-2">
             <span>條款及保障引用 ({entries.length})</span>
-            <span className="text-ink-faint">點擊切換 PDF 頁碼</span>
+            <span className="text-ink-faint">選擇查閱來源</span>
           </div>
 
           <div
@@ -366,6 +383,7 @@ export default function Documents() {
                 <span className="block font-medium text-ink line-clamp-2 leading-relaxed">
                   {entry.item}
                 </span>
+                {entry.review && <span className="mt-1 block text-jade">已核對摘錄</span>}
               </button>
             ))}
             {!loading && entries.length === 0 && (
@@ -377,7 +395,8 @@ export default function Documents() {
         </aside>
 
         {/* 右側 PDF 閱讀器與摘錄詳情 */}
-        <section data-tour="viewer" className="min-w-0 overflow-hidden rounded-2xl border border-line bg-paper">
+        <section ref={viewerRef} tabIndex={-1} aria-label="原文查閱" data-tour="viewer"
+          className="min-w-0 scroll-mt-24 overflow-hidden rounded-2xl border border-line bg-paper">
           {product && (
             <div className="border-b border-line p-5">
               <Link
@@ -393,16 +412,23 @@ export default function Documents() {
                   <p className="mt-1 text-sm text-ink-soft">{selected.limit}</p>
                 </>
               )}
+              {pending && (
+                <div className="mt-3 rounded-lg border border-line p-3" data-pending-evidence>
+                  {knownClaim && <h2 className="font-bold text-ink">{claim}</h2>}
+                  <p className="mt-1 text-sm text-ink-soft">呢項原文位置仍待核對。可以從產品來源清單開文件，再查相應條款。</p>
+                </div>
+              )}
               {repeated > 1 && (
                 <p role="note" className="mt-3 rounded-lg bg-amber/10 p-3 text-xs text-ink">
-                  同一摘錄用於 {repeated} 項保障，需逐項覆核；高亮成功唔代表呢項保障已獲證實。
+                  同一摘錄見於 {repeated} 項保障。請留意已核對嘅範圍。
                 </p>
               )}
-              {selected?.quote && (
+              {selected?.review && (
                 <details className="mt-3 text-xs">
                   <summary className="cursor-pointer py-1.5 font-semibold text-ink-soft hover:text-ink">
-                    查看待核對摘錄
+                    查看已核對摘錄
                   </summary>
+                  <p className="mb-2 text-ink-soft">{selected.review.scope} · {selected.review.checked_at}</p>
                   <blockquote className="max-h-40 overflow-auto border-l-2 border-jade pl-3 py-1 text-ink leading-relaxed bg-paper-2/50 rounded-r">
                     {selected.quote}
                   </blockquote>
@@ -412,12 +438,18 @@ export default function Documents() {
                 {target && (
                   <a
                     className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-bold text-ink hover:bg-paper-2"
-                    href={`${target.url}${target.local ? `#page=${target.page}` : ""}`}
+                    href={sourceHref(selected?.url, selected?.page) ?? undefined}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <span>{target.local ? "鏡像原檔" : "官方來源網站"}</span>
                     <ExternalLink size={12} />
+                  </a>
+                )}
+                {selected?.review && (
+                  <a className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-bold"
+                    href={selected.review.source} target="_blank" rel="noopener noreferrer">
+                    官方文件 <ExternalLink size={12} />
                   </a>
                 )}
                 {selected && (
@@ -439,7 +471,7 @@ export default function Documents() {
               搵唔到連結指定嘅產品。請重新選擇，本站不會自動打開另一款產品代替。
             </p>
           )}
-          {product && params.has("entry") && !selected && (
+          {product && params.has("entry") && !pending && !selected && (
             <p role="alert" className="p-6 text-sm text-ink-soft">
               {resolved.status === "changed"
                 ? "引用內容已經改變。為免連錯條款，請從左方重新選擇。"
@@ -451,7 +483,8 @@ export default function Documents() {
               <Suspense
                 fallback={<p role="status" className="p-6 text-sm text-ink-faint">正在載入 PDF 閱讀器…</p>}
               >
-                <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote} />
+                <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
+                  highlightVerified={!!selected?.review} selectionKey={selected?.fingerprint} />
               </Suspense>
             </div>
           ) : (

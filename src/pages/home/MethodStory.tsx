@@ -13,7 +13,7 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const STEPS = [
   { title: "官方網站逐頁睇", body: "記錄產品頁、保障表、保費表來源；缺漏照列。", note: "step 1 · read" },
-  { title: "官方文件逐份捉", body: "冊子、條款 PDF、自負額表：對齊版本同頁碼。", note: "step 2 · collect" },
+  { title: "官方文件逐份捉", body: "收集冊子、條款及保費表；版本和頁碼仍須逐項核對。", note: "step 2 · collect" },
   { title: "結構化逐項排", body: "保障、保費、條款、不保事項統一格式；有源可核，未核實會標示。", note: "step 3 · compare" },
 ];
 
@@ -77,14 +77,14 @@ function SheetTable() {
     <div className="flex h-full items-center justify-center p-6">
       <div className="w-full max-w-[470px] overflow-hidden rounded-2xl border bg-white shadow-lift" style={{ borderColor: "var(--line)" }}>
         <div className="grid grid-cols-3 border-b bg-amber-wash px-4 py-2.5 text-[13px] font-bold text-ink-soft" style={{ borderColor: "var(--line)" }}>
-          <span>公司</span>
+          <span>示例公司（虛構）</span>
           <span>保費</span>
           <span>醫療額</span>
         </div>
         {[
-          { co: "AIG 美亞", premium: "HK$40 起", med: "HK$1,000,000" },
-          { co: "Blue Cross 藍十字", premium: "HK$248 起", med: "HK$1,200,000" },
-          { co: "AXA 安盛", premium: "即時報價", med: "HK$1,000,000" },
+          { co: "示例公司甲", premium: "HK$40 起", med: "HK$1,000,000" },
+          { co: "示例公司乙", premium: "HK$248 起", med: "HK$1,200,000" },
+          { co: "示例公司丙", premium: "即時報價", med: "HK$1,000,000" },
         ].map((r, i) => (
           <div key={r.co} className="relative grid grid-cols-3 items-center border-b px-4 py-3 text-[14px] last:border-b-0" style={{ borderColor: "var(--line)" }}>
             <span className="font-medium">{r.co}</span>
@@ -92,7 +92,7 @@ function SheetTable() {
             <span className="font-grotesk">{r.med}</span>
             {i === 2 && (
               <span className="absolute -top-3 right-3 inline-flex items-center gap-1 rounded-full bg-jade px-2.5 py-0.5 text-[11px] font-bold text-white">
-                附官方來源 <ExternalLink size={10} />
+                示意資料 <ExternalLink size={10} />
               </span>
             )}
           </div>
@@ -166,9 +166,9 @@ export default function MethodStory() {
           <div className="lg:col-span-5">
             <p className="font-hand text-[26px] font-bold text-sky">our method ✎</p>
             <h2 className="display-2 relative text-ink">
-              每條資料，
+              資料來源，
               <br />
-              都搵到<span className="relative inline-block">官方出處<Scribble className="absolute -bottom-2 left-0 h-3.5 w-full" color="var(--sky)" /></span>。
+              逐項<span className="relative inline-block">核對<Scribble className="absolute -bottom-2 left-0 h-3.5 w-full" color="var(--sky)" /></span>。
             </h2>
             <ol className="mt-10 flex flex-col gap-5">
               {STEPS.map((s, i) => {

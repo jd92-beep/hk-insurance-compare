@@ -2,132 +2,132 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-10-03；資料 SHA-256：`8d1fd89c7051983e5de94a2eddd15a20224e9774a9667232bc6104955f9f983c`。
+審核日期：2026-12-03；資料 SHA-256：`84c47ce6f00f45f13358d847b29b107a55c510980b1f1eb13a065713f3c7bc25`。
 
-162 款產品、11 類、83 份 PDF；逐項檢查 3583 個保障／citation 引用。
+162 款產品、11 類、83 份 PDF；逐項檢查 3064 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1314 |
-| invalid-or-missing-page | 5 |
-| literal-match | 242 |
-| missing-source | 1217 |
-| no-text | 26 |
-| not-found | 779 |
+| external-only | 1763 |
+| literal-match | 272 |
+| missing-source | 785 |
+| no-quote | 24 |
+| no-text | 22 |
+| not-found | 198 |
 
-同一 quote 被不同保障重用的引用：544。每一項仍需人工核對。
+同一 quote 被不同保障重用的引用：348。每一項仍需人工核對。
 
 ## 每款產品覆核清單
 
 | ID | 類別 | 摘錄吻合 | 缺來源 | 重用摘錄 | 內容最新性 |
 |---|---|---:|---:|---:|---|
-| travel-aig | travel | 9 | 5 | 9 | 未核實 |
-| travel-axa | travel | 12 | 3 | 8 | 未核實 |
+| travel-aig | travel | 1 | 0 | 0 | 未核實 |
+| travel-axa | travel | 0 | 0 | 0 | 未核實 |
 | travel-allianz | travel | 0 | 0 | 0 | 未核實 |
 | travel-avo | travel | 0 | 0 | 0 | 未核實 |
-| travel-boc-group-insurance | travel | 0 | 5 | 7 | 未核實 |
-| travel-blue-cross | travel | 3 | 7 | 4 | 未核實 |
-| travel-cntaiping | travel | 0 | 0 | 0 | 未核實 |
+| travel-boc-group-insurance | travel | 6 | 5 | 3 | 未核實 |
+| travel-blue-cross | travel | 2 | 0 | 4 | 未核實 |
+| travel-cntaiping | travel | 0 | 1 | 0 | 未核實 |
 | travel-chubb | travel | 2 | 3 | 10 | 未核實 |
-| travel-dah-sing | travel | 6 | 7 | 3 | 未核實 |
-| travel-fwd | travel | 17 | 0 | 2 | 未核實 |
+| travel-dah-sing | travel | 8 | 6 | 0 | 未核實 |
+| travel-fwd | travel | 18 | 0 | 0 | 未核實 |
 | travel-generali | travel | 0 | 0 | 0 | 未核實 |
 | travel-hsbc | travel | 0 | 0 | 0 | 未核實 |
 | travel-hang-seng | travel | 0 | 0 | 0 | 未核實 |
-| travel-msig | travel | 2 | 6 | 7 | 未核實 |
+| travel-msig | travel | 0 | 0 | 4 | 未核實 |
 | travel-prudential | travel | 0 | 0 | 0 | 未核實 |
 | travel-starr | travel | 0 | 0 | 0 | 未核實 |
-| travel-zurich | travel | 5 | 5 | 7 | 未核實 |
-| travel-bolttech | travel | 17 | 0 | 2 | 未核實 |
-| medical-aia | medical | 0 | 23 | 0 | 未核實 |
-| medical-axa | medical | 0 | 23 | 0 | 未核實 |
+| travel-zurich | travel | 0 | 0 | 2 | 未核實 |
+| travel-bolttech | travel | 18 | 0 | 0 | 未核實 |
+| medical-aia | medical | 0 | 0 | 0 | 未核實 |
+| medical-axa | medical | 0 | 9 | 0 | 未核實 |
 | medical-asia-insurance | medical | 0 | 0 | 0 | 未核實 |
-| medical-avo | medical | 0 | 0 | 0 | 未核實 |
+| medical-avo | medical | 0 | 4 | 2 | 未核實 |
 | medical-boc-group-insurance | medical | 0 | 0 | 0 | 未核實 |
-| medical-boc-life | medical | 0 | 0 | 0 | 未核實 |
+| medical-boc-life | medical | 0 | 0 | 2 | 未核實 |
 | medical-blue-cross | medical | 0 | 0 | 0 | 未核實 |
-| medical-bowtie | medical | 0 | 23 | 0 | 未核實 |
-| medical-bupa | medical | 0 | 23 | 0 | 未核實 |
+| medical-bowtie | medical | 0 | 9 | 0 | 未核實 |
+| medical-bupa | medical | 0 | 0 | 0 | 未核實 |
 | medical-china-life-overseas | medical | 0 | 0 | 0 | 未核實 |
 | medical-china-taiping | medical | 0 | 0 | 0 | 未核實 |
 | medical-china-taiping-life | medical | 0 | 0 | 0 | 未核實 |
 | medical-chow-tai-fook-life | medical | 0 | 0 | 0 | 未核實 |
 | medical-chubb-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-cigna | medical | 0 | 23 | 0 | 未核實 |
+| medical-cigna | medical | 0 | 9 | 0 | 未核實 |
 | medical-dah-sing | medical | 0 | 0 | 0 | 未核實 |
-| medical-fwd | medical | 0 | 23 | 0 | 未核實 |
+| medical-fwd | medical | 0 | 4 | 4 | 未核實 |
 | medical-hsbc-life | medical | 0 | 0 | 0 | 未核實 |
 | medical-hong-kong-life | medical | 0 | 0 | 0 | 未核實 |
-| medical-liberty-international | medical | 0 | 0 | 0 | 未核實 |
-| medical-msig | medical | 0 | 0 | 0 | 未核實 |
+| medical-liberty-international | medical | 0 | 3 | 0 | 未核實 |
+| medical-msig | medical | 0 | 3 | 0 | 未核實 |
 | medical-manulife | medical | 0 | 21 | 0 | 未核實 |
 | medical-prudential | medical | 0 | 0 | 0 | 未核實 |
-| medical-sun-life | medical | 0 | 0 | 0 | 未核實 |
+| medical-sun-life | medical | 0 | 0 | 4 | 未核實 |
 | medical-well-link-life | medical | 0 | 0 | 0 | 未核實 |
 | medical-yf-life | medical | 0 | 0 | 0 | 未核實 |
 | medical-zurich | medical | 0 | 0 | 0 | 未核實 |
 | medical-bolttech | medical | 0 | 0 | 0 | 未核實 |
-| high-end-aia-ceo | high-end-medical | 0 | 20 | 0 | 未核實 |
+| high-end-aia-ceo | high-end-medical | 0 | 1 | 0 | 未核實 |
 | high-end-axa-global-elite | high-end-medical | 0 | 20 | 0 | 未核實 |
 | high-end-bowtie-pink | high-end-medical | 0 | 20 | 0 | 未核實 |
-| high-end-bupa-elite | high-end-medical | 0 | 20 | 0 | 未核實 |
+| high-end-bupa-elite | high-end-medical | 0 | 0 | 0 | 未核實 |
 | high-end-cigna-global | high-end-medical | 0 | 20 | 0 | 未核實 |
 | high-end-fwd-premier | high-end-medical | 0 | 20 | 0 | 未核實 |
 | high-end-manulife-supreme | high-end-medical | 0 | 20 | 0 | 未核實 |
-| high-end-prudential-apex | high-end-medical | 0 | 20 | 0 | 未核實 |
-| topup-aia-extra-medic | top-up-medical | 0 | 18 | 0 | 未核實 |
+| high-end-prudential-apex | high-end-medical | 0 | 1 | 0 | 未核實 |
+| topup-aia-extra-medic | top-up-medical | 0 | 1 | 0 | 未核實 |
 | topup-axa-smart-excess | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-bowtie-combat | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-bupa-carepro | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-cigna-plus | top-up-medical | 0 | 18 | 0 | 未核實 |
 | topup-fwd-supplementary | top-up-medical | 0 | 18 | 0 | 未核實 |
-| topup-prudential-mediextra | top-up-medical | 0 | 18 | 0 | 未核實 |
+| topup-prudential-mediextra | top-up-medical | 0 | 1 | 0 | 未核實 |
 | home-axa | home | 1 | 2 | 9 | 未核實 |
 | home-avo | home | 0 | 7 | 7 | 未核實 |
 | home-boc-group-insurance | home | 0 | 4 | 10 | 未核實 |
-| home-blue-cross | home | 0 | 3 | 12 | 未核實 |
+| home-blue-cross | home | 0 | 0 | 0 | 未核實 |
 | home-china-taiping | home | 0 | 1 | 12 | 未核實 |
-| home-chubb | home | 0 | 0 | 15 | 未核實 |
-| home-dah-sing | home | 0 | 0 | 14 | 未核實 |
-| home-liberty | home | 0 | 0 | 13 | 未核實 |
-| home-msig | home | 0 | 0 | 13 | 未核實 |
-| home-onedegree | home | 12 | 0 | 14 | 未核實 |
+| home-chubb | home | 3 | 0 | 12 | 未核實 |
+| home-dah-sing | home | 6 | 0 | 11 | 未核實 |
+| home-liberty | home | 0 | 0 | 0 | 未核實 |
+| home-msig | home | 1 | 0 | 9 | 未核實 |
+| home-onedegree | home | 4 | 9 | 0 | 未核實 |
 | home-qbe | home | 0 | 5 | 9 | 未核實 |
-| home-zurich | home | 18 | 0 | 20 | 未核實 |
-| life-aia | life | 6 | 8 | 5 | 未核實 |
-| life-axa | life | 3 | 8 | 4 | 未核實 |
-| life-boc-life | life | 2 | 8 | 6 | 未核實 |
-| life-blue | life | 0 | 10 | 3 | 未核實 |
-| life-bowtie | life | 0 | 10 | 3 | 未核實 |
-| life-china-life-overseas | life | 2 | 10 | 2 | 未核實 |
-| life-fwd | life | 0 | 6 | 6 | 未核實 |
-| life-hsbc-life | life | 0 | 10 | 0 | 未核實 |
-| life-manulife | life | 0 | 7 | 3 | 未核實 |
-| life-prudential | life | 4 | 7 | 0 | 未核實 |
-| life-sun-life | life | 0 | 8 | 5 | 未核實 |
-| life-za-insure | life | 0 | 10 | 5 | 未核實 |
-| critical-illness-aia | critical-illness | 0 | 7 | 8 | 未核實 |
-| critical-illness-axa | critical-illness | 0 | 8 | 6 | 未核實 |
-| critical-illness-boc-life | critical-illness | 10 | 5 | 10 | 未核實 |
-| critical-illness-blue | critical-illness | 6 | 9 | 5 | 未核實 |
-| critical-illness-bowtie | critical-illness | 0 | 11 | 4 | 未核實 |
-| critical-illness-fwd | critical-illness | 0 | 7 | 7 | 未核實 |
-| critical-illness-hsbc-life | critical-illness | 0 | 12 | 3 | 未核實 |
-| critical-illness-manulife | critical-illness | 0 | 7 | 8 | 未核實 |
-| critical-illness-prudential | critical-illness | 7 | 8 | 7 | 未核實 |
-| critical-illness-sun-life | critical-illness | 0 | 6 | 9 | 未核實 |
-| accident-aia | accident | 0 | 10 | 5 | 未核實 |
-| accident-axa | accident | 0 | 7 | 6 | 未核實 |
-| accident-boc-group-insurance | accident | 0 | 6 | 8 | 未核實 |
-| accident-blue-cross | accident | 4 | 10 | 0 | 未核實 |
-| accident-chubb | accident | 7 | 8 | 7 | 未核實 |
-| accident-dah-sing | accident | 1 | 3 | 11 | 未核實 |
-| accident-fwd | accident | 0 | 9 | 5 | 未核實 |
-| accident-msig | accident | 0 | 1 | 12 | 未核實 |
-| accident-prudential | accident | 11 | 3 | 10 | 未核實 |
-| accident-zurich | accident | 9 | 5 | 8 | 未核實 |
+| home-zurich | home | 2 | 16 | 2 | 未核實 |
+| life-aia | life | 6 | 11 | 5 | 未核實 |
+| life-axa | life | 19 | 11 | 3 | 未核實 |
+| life-boc-life | life | 2 | 11 | 6 | 未核實 |
+| life-blue | life | 0 | 12 | 0 | 未核實 |
+| life-bowtie | life | 0 | 12 | 3 | 未核實 |
+| life-china-life-overseas | life | 16 | 12 | 0 | 未核實 |
+| life-fwd | life | 0 | 9 | 6 | 未核實 |
+| life-hsbc-life | life | 0 | 13 | 0 | 未核實 |
+| life-manulife | life | 0 | 10 | 3 | 未核實 |
+| life-prudential | life | 8 | 10 | 0 | 未核實 |
+| life-sun-life | life | 0 | 11 | 5 | 未核實 |
+| life-za-insure | life | 0 | 13 | 5 | 未核實 |
+| critical-illness-aia | critical-illness | 0 | 10 | 8 | 未核實 |
+| critical-illness-axa | critical-illness | 0 | 11 | 6 | 未核實 |
+| critical-illness-boc-life | critical-illness | 7 | 7 | 7 | 未核實 |
+| critical-illness-blue | critical-illness | 0 | 11 | 0 | 未核實 |
+| critical-illness-bowtie | critical-illness | 0 | 12 | 0 | 未核實 |
+| critical-illness-fwd | critical-illness | 0 | 9 | 7 | 未核實 |
+| critical-illness-hsbc-life | critical-illness | 0 | 14 | 3 | 未核實 |
+| critical-illness-manulife | critical-illness | 0 | 9 | 8 | 未核實 |
+| critical-illness-prudential | critical-illness | 7 | 10 | 7 | 未核實 |
+| critical-illness-sun-life | critical-illness | 7 | 17 | 4 | 未核實 |
+| accident-aia | accident | 8 | 11 | 0 | 未核實 |
+| accident-axa | accident | 0 | 8 | 6 | 未核實 |
+| accident-boc-group-insurance | accident | 0 | 7 | 8 | 未核實 |
+| accident-blue-cross | accident | 4 | 11 | 0 | 未核實 |
+| accident-chubb | accident | 3 | 9 | 4 | 未核實 |
+| accident-dah-sing | accident | 1 | 4 | 11 | 未核實 |
+| accident-fwd | accident | 0 | 10 | 5 | 未核實 |
+| accident-msig | accident | 2 | 3 | 9 | 未核實 |
+| accident-prudential | accident | 3 | 12 | 0 | 未核實 |
+| accident-zurich | accident | 9 | 6 | 7 | 未核實 |
 | motor-aig | motor | 0 | 4 | 7 | 未核實 |
 | motor-axa | motor | 0 | 6 | 5 | 未核實 |
 | motor-boc-group-insurance | motor | 0 | 8 | 5 | 未核實 |
@@ -135,56 +135,146 @@
 | motor-dah-sing | motor | 11 | 4 | 7 | 未核實 |
 | motor-liberty | motor | 0 | 2 | 10 | 未核實 |
 | motor-msig | motor | 0 | 6 | 5 | 未核實 |
-| motor-qbe | motor | 14 | 1 | 9 | 未核實 |
-| motor-zurich | motor | 12 | 2 | 9 | 未核實 |
-| domestic-helper-axa | domestic-helper | 0 | 2 | 9 | 未核實 |
-| domestic-helper-boc-group-insurance | domestic-helper | 0 | 1 | 14 | 未核實 |
-| domestic-helper-blue-cross | domestic-helper | 0 | 4 | 10 | 未核實 |
+| motor-qbe | motor | 9 | 7 | 0 | 未核實 |
+| motor-zurich | motor | 16 | 2 | 9 | 未核實 |
+| domestic-helper-axa | domestic-helper | 17 | 2 | 0 | 未核實 |
+| domestic-helper-boc-group-insurance | domestic-helper | 16 | 1 | 0 | 未核實 |
+| domestic-helper-blue-cross | domestic-helper | 1 | 4 | 0 | 未核實 |
 | domestic-helper-dah-sing | domestic-helper | 0 | 9 | 4 | 未核實 |
-| domestic-helper-msig | domestic-helper | 2 | 0 | 13 | 未核實 |
-| domestic-helper-qbe | domestic-helper | 1 | 4 | 9 | 未核實 |
+| domestic-helper-msig | domestic-helper | 0 | 0 | 0 | 未核實 |
+| domestic-helper-qbe | domestic-helper | 1 | 4 | 8 | 未核實 |
 | domestic-helper-zurich | domestic-helper | 10 | 3 | 9 | 未核實 |
 | pet-blue-cross | pet | 0 | 5 | 8 | 未核實 |
 | pet-msig | pet | 0 | 7 | 6 | 未核實 |
-| pet-onedegree | pet | 0 | 6 | 8 | 未核實 |
-| pet-bolttech | pet | 0 | 8 | 6 | 未核實 |
+| pet-onedegree | pet | 1 | 6 | 8 | 未核實 |
+| pet-bolttech | pet | 0 | 0 | 0 | 未核實 |
 | travel-manulife | travel | 0 | 0 | 0 | 未核實 |
 | pet-bowtie | pet | 0 | 15 | 0 | 未核實 |
-| pet-zurich | pet | 0 | 15 | 0 | 未核實 |
-| pet-avo | pet | 0 | 15 | 0 | 未核實 |
+| pet-zurich | pet | 0 | 1 | 0 | 未核實 |
+| pet-avo | pet | 0 | 1 | 0 | 未核實 |
 | pet-fwd | pet | 0 | 0 | 0 | 未核實 |
-| domestic-helper-starr | domestic-helper | 0 | 15 | 0 | 未核實 |
-| domestic-helper-generali | domestic-helper | 0 | 15 | 0 | 未核實 |
-| domestic-helper-hsbc | domestic-helper | 0 | 15 | 0 | 未核實 |
-| motor-directasia | motor | 0 | 15 | 0 | 未核實 |
+| domestic-helper-starr | domestic-helper | 0 | 1 | 0 | 未核實 |
+| domestic-helper-generali | domestic-helper | 0 | 0 | 0 | 未核實 |
+| domestic-helper-hsbc | domestic-helper | 0 | 0 | 0 | 未核實 |
+| motor-directasia | motor | 0 | 1 | 0 | 未核實 |
 | motor-bowtie | motor | 0 | 15 | 0 | 未核實 |
-| critical-illness-generali | critical-illness | 0 | 15 | 0 | 未核實 |
-| accident-bowtie | accident | 0 | 15 | 0 | 未核實 |
-| accident-blue | accident | 0 | 15 | 0 | 未核實 |
-| home-hsbc | home | 0 | 14 | 0 | 未核實 |
-| home-prudential | home | 0 | 14 | 0 | 未核實 |
-| home-fwd | home | 0 | 13 | 0 | 未核實 |
-| home-starr | home | 0 | 11 | 0 | 未核實 |
-| pet-prudential | pet | 0 | 12 | 0 | 未核實 |
-| pet-allianz | pet | 0 | 12 | 0 | 未核實 |
+| critical-illness-generali | critical-illness | 0 | 1 | 0 | 未核實 |
+| accident-bowtie | accident | 0 | 0 | 0 | 未核實 |
+| accident-blue | accident | 0 | 0 | 0 | 未核實 |
+| home-hsbc | home | 0 | 0 | 0 | 未核實 |
+| home-prudential | home | 0 | 7 | 0 | 未核實 |
+| home-fwd | home | 0 | 1 | 0 | 未核實 |
+| home-starr | home | 0 | 1 | 0 | 未核實 |
+| pet-prudential | pet | 0 | 0 | 0 | 未核實 |
+| pet-allianz | pet | 0 | 1 | 0 | 未核實 |
 | pet-dah-sing | pet | 16 | 0 | 0 | 未核實 |
-| motor-fwd | motor | 0 | 11 | 0 | 未核實 |
-| motor-blue-cross | motor | 0 | 10 | 0 | 未核實 |
-| domestic-helper-fwd | domestic-helper | 0 | 10 | 0 | 未核實 |
-| domestic-helper-cntaiping | domestic-helper | 0 | 9 | 0 | 未核實 |
-| life-generali | life | 0 | 10 | 0 | 未核實 |
-| life-chubb-life | life | 0 | 7 | 0 | 未核實 |
-| critical-illness-chubb-life | critical-illness | 0 | 7 | 0 | 未核實 |
-| critical-illness-za-insure | critical-illness | 0 | 6 | 0 | 未核實 |
-| accident-generali | accident | 0 | 10 | 0 | 未核實 |
-| accident-sun-life | accident | 0 | 9 | 0 | 未核實 |
-| high-end-zurich-medelite | high-end-medical | 0 | 14 | 0 | 未核實 |
-| high-end-sun-life-prestige | high-end-medical | 0 | 14 | 0 | 未核實 |
-| travel-asia-insurance | travel | 0 | 13 | 0 | 未核實 |
+| motor-fwd | motor | 0 | 0 | 0 | 未核實 |
+| motor-blue-cross | motor | 0 | 0 | 0 | 未核實 |
+| domestic-helper-fwd | domestic-helper | 0 | 0 | 0 | 未核實 |
+| domestic-helper-cntaiping | domestic-helper | 0 | 0 | 2 | 未核實 |
+| life-generali | life | 0 | 1 | 0 | 未核實 |
+| life-chubb-life | life | 0 | 1 | 0 | 未核實 |
+| critical-illness-chubb-life | critical-illness | 0 | 1 | 0 | 未核實 |
+| critical-illness-za-insure | critical-illness | 0 | 1 | 0 | 未核實 |
+| accident-generali | accident | 0 | 1 | 0 | 未核實 |
+| accident-sun-life | accident | 0 | 1 | 0 | 未核實 |
+| high-end-zurich-medelite | high-end-medical | 0 | 1 | 0 | 未核實 |
+| high-end-sun-life-prestige | high-end-medical | 0 | 0 | 0 | 未核實 |
+| travel-asia-insurance | travel | 0 | 0 | 0 | 未核實 |
 | life-zurich-term | life | 0 | 0 | 0 | 未核實 |
 | critical-illness-zurich-care | critical-illness | 0 | 0 | 0 | 未核實 |
 | accident-manulife-thankful-care | accident | 0 | 0 | 0 | 未核實 |
 | accident-manulife-take-care | accident | 0 | 0 | 0 | 未核實 |
+
+## PDF 版本核查
+
+官方頁面所連文件與本站鏡像逐位元相符的紀錄列於下表，並標明檢查日期及版本適用範圍。其餘檔案仍待確認。
+
+| PDF | 核查狀態 | 核查日期 | 來源 |
+|---|---|---|---|
+| `aia-ceo-medical-plan-5-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/zh-hk/products/health/ceo-medical-plan-5-series) |
+| `aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/zh-hk/products/life/easyguard-term-life-plan) |
+| `aia-onyoursideinsuranceplan2_en.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/en/products/health/on-your-side-insurance-plan-2) |
+| `aia-xtraprotect-hk-en-202604.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.aia.com.hk/en/products/health/xtra-protect) |
+| `aia-xtraprotect-hk-en-provisions.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.aia.com.hk/en/products/health/xtra-protect) |
+| `aig-20240813_auto_direct_comprehensive_brochure_v3.pdf` | 未核實 | — | — |
+| `aig-20250604_travelwise_brochure_co-price_tc-v8.pdf` | 停售產品歷史資料 | 2026-12-02 | [官方入口](https://www.aig.com.hk/personal/travel-insurance) |
+| `ap-homesafe_protection_insurance_direct_leaflet.pdf` | 未核實 | — | — |
+| `ap-homesafeplusapplicationform.pdf` | 未核實 | — | — |
+| `ap-lovepet_leaflet.pdf` | 未核實 | — | — |
+| `ap-maidsafe_insurance_leaflet.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Information) |
+| `ap-personal_accident_leaflet_chi.pdf` | 未核實 | — | — |
+| `ap-travelsmart_leaflet_chi.pdf` | 未核實 | — | — |
+| `assets-global-65ae2d5da5418c07ad1ed950_p3_zu.pdf` | 未核實 | — | — |
+| `avo-travel-policy-wording-zh.pdf` | 未核實 | — | — |
+| `axa-global-elite-brochure.pdf` | 未核實 | — | — |
+| `axa-smart-medicare-smm.pdf` | 未核實 | — | — |
+| `axa-smarthelper-plus-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.axa.com.hk/en/domestic-helper) |
+| `axahk-lppm377-rdc-smart-elite-term-chi.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.axa.com.hk/zh/smart-elite-term-smart-term) |
+| `blue-21015372-wecare-109-ci-tc.pdf` | 未核實 | — | — |
+| `bocgins-pacompchi.pdf` | 未核實 | — | — |
+| `bocgins-premierhomecomprehensiveinsurancepolicytc.pdf` | 未核實 | — | — |
+| `bocgins-premierhomecomprehensiveinsuranceproposalformtc.pdf` | 未核實 | — | — |
+| `bochk-ci188tc.pdf` | 未核實 | — | — |
+| `bochk-leaflet_tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.bochk.com/tc/insurance/family/helper.html) |
+| `bochk-utravelins_tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.bochk.com/tc/insurance/travel/universal.html) |
+| `boclife-term_plan_term_life_pb_nonbank_tcen.pdf` | 未核實 | — | — |
+| `bolttechinsurance-petinsurance.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.fwd.com.hk/online-insurance/pets-insurance/en/) |
+| `bowtie-pink-vhis.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `bupa-vhis-f00040-plandoc-c.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `cdn-product_20brochure_20-_20za_20life-tc.pdf` | 未核實 | — | — |
+| `chinalife-superior-wealth-plus-c234-c237-tc.pdf` | 未核實 | — | — |
+| `chubb-mhg-brochure-2022-revamp.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.chubb.com/hk-zh/personal/home-insurance.html) |
+| `chubb-p22_paadd_personal_accident_tc_0723.pdf` | 未核實 | — | — |
+| `cigna-vhis-flexi-superior.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `dah-sing-petsure-pet042026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.dahsing.com/html/tc/insurance/general_insurance/pet_insurance.html) |
+| `dahsing-wmd_gi_homesure.pdf` | 未核實 | — | — |
+| `dahsing-wmd_gi_journeysure.pdf` | 未核實 | — | — |
+| `dahsing-wmd_gi_maidsure.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.dahsing.com/html/en/insurance/general_insurance/domestic_helper_insurance.html) |
+| `dahsinginsurance-policy_wordings.pdf` | 未核實 | — | — |
+| `dahsinginsurance-proposal_form.pdf` | 未核實 | — | — |
+| `edge-nev_fs_zh.pdf` | 未核實 | — | — |
+| `fwd-mysafe-accident-policy.pdf` | 未核實 | — | — |
+| `fwd-myterm-pb-tc.pdf` | 未核實 | — | — |
+| `fwd-mytravel-reviewed-20261002.pdf` | 未核實 | — | — |
+| `fwd-mytravel-tmt-b-2026-003-current-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) |
+| `fwd-mytravel_insurance_brochure_updated.pdf` | 未核實 | — | — |
+| `fwd-vprime-premier.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `hk-axa-web-2024-arbv0lprevya4d3b_h726ashz-smarthomeplus-brochure-direct--eng--shz-b-0920d-e-c-h726a-.pdf` | 未核實 | — | — |
+| `hk-axa-web-2b54400f-0a48-4ae9-b32a-c7f99c7790b4_h902_stv_-_smarttraveller_plus_-_policy__28agent_broker_29_-_stv0324a_v1__28n-h902_29.pdf` | 未核實 | — | — |
+| `hk-axa-web-d0f7ca1c-dc33-44b2-950c-72eaf02b0ef3_axa_hkbn_smarttraveller_plus_pb_chi_20241128r.pdf` | 未核實 | — | — |
+| `hktravelwell-brouchuresingle.pdf` | 未核實 | — | — |
+| `info-pam-dir-002-08-2025.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.zurich.com.hk/en/products/accident-and-health/personal-accident/breezy-care-personal-accident-insurance-plan) |
+| `info-tsp-002-08-2026-2.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.zurich.com.hk/en/products/travel/breezy-travel) |
+| `info-zhm-dir-002-04-2023.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.zurich.com.hk/zh-hk/products/home/breezy-home-insurance-plan-householder) |
+| `info-zpp-002-07-2022.pdf` | 未核實 | — | — |
+| `libertyinsurance-brochure_privilege_motor.pdf` | 未核實 | — | — |
+| `manulife-manumaster-smm.pdf` | 未核實 | — | — |
+| `msig-h1044_itravel_go_single_20260917.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/itravel-go-single-trip) |
+| `msig-happytails-brochure-eng.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance) |
+| `msig-ihelper_insurance_brochure_sept_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/ihelper-insurance) |
+| `msig-ihome_insurance_brochure_jul_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/ihome-insurance) |
+| `msig-isafe_accident_brochure_jun_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance) |
+| `odhk-homev8.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/home-insurance) |
+| `odhk-petpolicyv11.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/pet-insurance) |
+| `onedegree-home-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/home-insurance) |
+| `onedegree-pet-ceo-brochure-zh.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.onedegree.hk/zh-hk/pet-insurance) |
+| `prudential-prucare-accident-cover-series-product-brochure.pdf` | 未核實 | — | — |
+| `prudential-pruhealth-critical-illness-extended-care-iii-product-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.prudential.com.hk/en/products/health/critical-illness/pruhealth-critical-illness-extended-care-iii/) |
+| `prudential-pruhealth-medical-plus-tc.pdf` | 未核實 | — | — |
+| `prudential-pruhealth-vhis-vip-plan-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.prudential.com.hk/tc/products/health/medical/prudential-VHIS-series/pruhealth-vhis-vip-plan/) |
+| `prudential-pruterm-family-protector-hk-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.prudential.com.hk/tc/products/life/life-protection/pruterm-family-protector/) |
+| `qbe-domestic-helper-protector-plan-v2.pdf` | 未核實 | — | — |
+| `qbe-home-plus-protection-brochure.pdf` | 未核實 | — | — |
+| `qbe-motor-policy-wordinguwdpvpcv22112304.pdf` | 未核實 | — | — |
+| `qbe-qbe-motor-insurance-brochure---final.pdf` | 未核實 | — | — |
+| `qbe-qbe-motor-supersurance-brochure-1.pdf` | 未核實 | — | — |
+| `qbe-qbe_home_policy_wording_mil.pdf` | 未核實 | — | — |
+| `sunlife-one-five-term-tc.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/) |
+| `sunlife-sunhealth-lovepromise-pb-en-current.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunhealth-lovepromise/) |
+| `sunlife-sunhealth-lovepromise-pb-tc.pdf` | 未核實 | — | — |
+| `vhis-standard-plan-terms.pdf` | 未核實 | — | — |
+| `zurich-travelcare-policy-2025.pdf` | 未核實 | — | — |
 
 ## 修復順序
 

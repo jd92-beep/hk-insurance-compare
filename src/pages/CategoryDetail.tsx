@@ -1,7 +1,9 @@
-import { lazy, Suspense, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { Search } from 'lucide-react';
+import { TravelShortlist } from '@/components/TravelShortlist';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { emptyPriorities, meetsTravelRequirements, readPriorities, regionLabels, rememberPriorities, travelTopics, tripLabels, writePriorities } from '@/lib/travel-priorities';
 import EmptyState from '@/components/EmptyState';
 import ProductCard from '@/components/ProductCard';
 import PriceSortedCards from '@/components/category/PriceSortedCards';
@@ -22,7 +24,7 @@ import { useInsuranceData, useProducts } from '@/providers/InsuranceDataProvider
 import { useIsMobile } from '@/hooks/use-mobile';
 import { usePolicyCalendar } from '@/hooks/use-policy-calendar';
 
-/** Keying by entry parameters also resets stale filters on back/forward navigation. */
+/** Reset transient catalogue filters when moving to a different category or insurer. */
 export default function CategoryDetail() {
   const { categoryId = '' } = useParams();
   const [params] = useSearchParams();
@@ -35,13 +37,13 @@ export default function CategoryDetail() {
       ? 'price-asc'
       : sortParam === 'price-desc' || sortParam === 'price_desc'
         ? 'price-desc'
-        : sortParam === 'insurer-az'
-          ? 'insurer-az'
+        : sortParam === 'insurer-az' || sortParam === 'fit-score'
+          ? sortParam
           : 'default';
 
   return (
     <Catalogue
-      key={`${categoryId}:${insurer}:${tripParam}:${sortParam}`}
+      key={`${categoryId}:${insurer}`}
       categoryId={categoryId}
       initialInsurer={insurer}
       initialTrip={initialTrip}
@@ -66,16 +68,27 @@ function Catalogue({
   const products = useProducts(categoryId);
   const mobile = useIsMobile();
   const today = usePolicyCalendar();
-  const [, setParams] = useSearchParams();
+  const [params, setParams] = useSearchParams();
+  const priorities = useMemo(() => categoryId === 'travel' ? readPriorities(params) : emptyPriorities, [categoryId, params]);
+  useEffect(() => {
+    if (categoryId === 'travel') rememberPriorities(priorities);
+  }, [categoryId, priorities]);
   const [showAdvanced, setShowAdvanced] = useState(false);
   const [query, setQuery] = useState('');
   const [selectedInsurers, setSelectedInsurers] = useState<string[]>(initialInsurer ? [initialInsurer] : []);
   const [onlyPremium, setOnlyPremium] = useState(false);
   const [onlyPromo, setOnlyPromo] = useState(false);
   const [includeHistorical, setIncludeHistorical] = useState(false);
-  const [trip, setTrip] = useState<TravelTripType>(initialTrip);
-  const [region, setRegion] = useState<TravelRegion>('all');
-  const [sort, setSort] = useState<SortKey>(initialSort);
+  const trip = initialTrip;
+  const sort = initialSort;
+  const regionParam = params.get('region');
+  const region: TravelRegion = regionParam === 'asia' || regionParam === 'worldwide' || regionParam === 'gba' ? regionParam : 'all';
+  function setCatalogueParam(key: 'trip' | 'sort' | 'region', value: string) {
+    const next = new URLSearchParams(params);
+    if (value === 'all' || value === 'default') next.delete(key);
+    else next.set(key, value);
+    setParams(next, { replace: true, preventScrollReset: true });
+  }
   const [view, setView] = useState<ViewMode>('cards');
   const [selectedFeatures, setSelectedFeatures] = useState<string[]>([]);
   const [matchMode, setMatchMode] = useState<FeatureMatchMode>('smart');
@@ -93,8 +106,8 @@ function Catalogue({
   };
   const ranked = useMemo(() => {
     const candidates = filterCatalogue(products, { query, insurers: selectedInsurers, onlyPremium, onlyPromo: isTravel && onlyPromo, includeHistorical, trip: isTravel ? trip : 'all', region: isTravel ? region : 'all', now: new Date(`${today}T12:00:00+08:00`) });
-    return filterAndRankProductsByFeatures(candidates, selectedFeatures, categoryId, matchMode).results;
-  }, [products, query, selectedInsurers, onlyPremium, onlyPromo, includeHistorical, trip, region, today, isTravel, selectedFeatures, categoryId, matchMode]);
+    return filterAndRankProductsByFeatures(priorities.required.length ? candidates.filter(p => meetsTravelRequirements(p, priorities)) : candidates, selectedFeatures, categoryId, matchMode).results;
+  }, [products, query, selectedInsurers, onlyPremium, onlyPromo, includeHistorical, trip, region, today, isTravel, selectedFeatures, categoryId, matchMode, priorities]);
   const matches = useMemo(() => new Map(ranked.map(r => [r.product.id, r.match])), [ranked]);
   const shown = useMemo(() => {
     const rows = ranked.map(r => r.product);
@@ -102,28 +115,43 @@ function Catalogue({
     return rows;
   }, [ranked, sort]);
   const isPriceSort = sort === 'price-asc' || sort === 'price-desc';
+  const needsPriceBasis = isTravel && isPriceSort && trip === 'all';
   const priceSortedItems = useMemo(() => {
-    if (!isPriceSort) return [];
+    if (!isPriceSort || needsPriceBasis) return [];
     const flat = flattenProductsForPriceSort(shown, {
       categoryId,
       trip: isTravel ? trip : undefined,
     });
     return sortFlatProductsByPrice(flat, sort === 'price-asc' ? 'asc' : 'desc');
-  }, [shown, isPriceSort, sort, categoryId, isTravel, trip]);
-  const active = Boolean(query || selectedInsurers.length || onlyPremium || onlyPromo || includeHistorical || trip !== 'all' || region !== 'all' || selectedFeatures.length || sort !== 'default');
+  }, [shown, isPriceSort, needsPriceBasis, sort, categoryId, isTravel, trip]);
+  const active = Boolean(priorities.selected.length || query || selectedInsurers.length || onlyPremium || onlyPromo || includeHistorical || trip !== 'all' || region !== 'all' || selectedFeatures.length || sort !== 'default');
   const reset = () => {
     setQuery(''); setSelectedInsurers([]); setOnlyPremium(false); setOnlyPromo(false); setIncludeHistorical(false);
-    setTrip('all'); setRegion('all'); setSelectedFeatures([]); setFeatureQuery(''); setMatchMode('smart'); setSort('default');
-    if (initialInsurer) setParams(params => { const next = new URLSearchParams(params); next.delete('insurer'); return next; }, { replace: true });
+    setSelectedFeatures([]); setFeatureQuery(''); setMatchMode('smart');
+    setParams(new URLSearchParams(), { replace: true });
   };
+  const editParams = writePriorities(new URLSearchParams(), priorities);
+  if (trip !== 'all') editParams.set('trip', trip);
+  if (region !== 'all') editParams.set('region', region);
+  if (sort === 'price-asc') editParams.set('sort', sort);
+  const tripSummary = [trip !== 'all' && tripLabels[trip], region !== 'all' && regionLabels[region],
+    sort === 'price-asc' && !needsPriceBasis && '按例子金額由低至高（條件或有不同）'].filter(Boolean).join(' · ');
   if (!copy) return <div className="site-container py-16"><EmptyState title="搵唔到呢個保險類別" description="請返回首頁揀選類別。" /><Link className="btn-outline mt-5" to="/">返回首頁</Link></div>;
   return <div className="pb-16" data-catalogue-layout="plain-first" data-catalogue-total={shown.length}>
     <header className="site-container pb-6 pt-6 md:pt-10">
       <Breadcrumbs items={[{ label: '首頁', to: '/' }, { label: copy.h1 }]} />
-      <p className="eyebrow mt-6 text-jade">{copy.english}</p>
+      {priorities.selected.length === 0 && <p className="eyebrow mt-6 text-jade">{copy.english}</p>}
       <h1 className="mt-2 font-serif text-3xl font-bold leading-tight text-ink md:text-5xl">{copy.h1}</h1>
-      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft">{copy.sub}</p>
+      {priorities.selected.length > 0 && !loading && !error && <TravelShortlist products={shown} priorities={priorities} />}
+      {priorities.selected.length === 0 && <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft">{copy.sub}</p>}
       {/* HowWeRankCard, 點揀指南, MEDICAL_PATH_CHIPS (醫療路徑) removed from visible layout per user instructions */}
+      {isTravel && <section aria-label="旅保搜尋條件" className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-jade/30 bg-paper-2 p-4">
+        {priorities.selected.length > 0 && tripSummary && <p className="basis-full font-bold text-ink">{tripSummary}</p>}
+        {travelTopics.filter(t => priorities.selected.includes(t.id)).map(t => <span className="rounded-full bg-paper px-3 py-1 text-sm font-semibold" key={t.id}>{t.label}{priorities.required.includes(t.id) && " · 一定要有"}</span>)}
+        {priorities.selected.length > 0 && !loading && !error && shown.length > 0 && <a className="btn-primary" href="#catalogue-results">睇 {shown.length} 款旅保產品</a>}
+        <Link className="btn-ghost" to={{ pathname: '/travel/start', search: editParams.toString() }}>{priorities.selected.length ? '更改關心項目' : '按我關心嘅保障揀旅保'}</Link>
+        {priorities.required.length > 0 && <p className="basis-full text-sm text-ink-soft">只會剔走有原文證實整項不保嘅產品。摘要未列明或因級別而異嘅產品會保留，方便你核對。</p>}
+      </section>}
       <label htmlFor="catalogue-search" className="mt-6 block text-base font-bold text-ink">搵保險公司或產品名稱</label>
       <div className="relative mt-2 max-w-2xl"><Search size={20} aria-hidden="true" className="absolute left-4 top-4 text-ink-soft" /><input id="catalogue-search" type="search" value={query} onChange={e => setQuery(e.target.value)} maxLength={120} placeholder="例如：安盛、AXA、產品名稱" className="h-12 w-full rounded-xl border border-line-strong bg-paper pl-12 pr-4 text-base text-ink" /></div>
     </header>
@@ -165,7 +193,7 @@ function Catalogue({
         includeHistorical={includeHistorical}
         onToggleHistorical={() => setIncludeHistorical(v => !v)}
         sort={sort}
-        onSortChange={setSort}
+        onSortChange={value => setCatalogueParam('sort', value)}
         view={view}
         onViewChange={setView}
         showViewToggle={!mobile}
@@ -175,9 +203,9 @@ function Catalogue({
         hasActiveFilters={active}
         isTravel={isTravel}
         travelTripType={trip}
-        onTravelTripTypeChange={setTrip}
+        onTravelTripTypeChange={value => setCatalogueParam('trip', value)}
         travelRegion={region}
-        onTravelRegionChange={setRegion}
+        onTravelRegionChange={value => setCatalogueParam('region', value)}
         activeFeatureCount={selectedFeatures.length}
         quickFeatureTags={tags}
         selectedFeatures={selectedFeatures}
@@ -198,21 +226,32 @@ function Catalogue({
         {selectedFeatures.length > 0 && <button type="button" onClick={() => setSelectedFeatures([])} className="mt-3 min-h-11 rounded-lg border border-line-strong px-4 text-base font-semibold text-ink">清除保障項目</button>}
       </details>
     </section>}
-    <section className="site-container py-6" aria-label="產品搜尋結果" aria-busy={loading}>
+    <section id="catalogue-results" tabIndex={-1} className="site-container scroll-mt-24 py-6" aria-label="產品搜尋結果" aria-busy={loading}>
+      {needsPriceBasis && !loading && !error && shown.length > 0 && (
+        <fieldset className="mb-6 rounded-xl border border-line bg-paper p-4">
+          <legend className="px-2 font-bold text-ink">想比較邊種旅程嘅保費？</legend>
+          <p className="mb-3 text-sm text-ink-soft">揀旅程類型之後，可按計價單位排列例子金額；例子條件可能不同，不能直接比較保費。</p>
+          <div className="flex flex-wrap gap-3">
+            {(['single', 'annual'] as const).map(value => (
+              <button key={value} type="button" className="btn-ghost" onClick={() => setCatalogueParam('trip', value)}>{tripLabels[value]}</button>
+            ))}
+          </div>
+        </fieldset>
+      )}
       {loading ? (
         <p role="status" className="py-12 text-base text-ink">載入資料中…</p>
       ) : error ? (
         <EmptyState title="暫時載入唔到資料" description="請重試。" onReset={retry} resetLabel="重新載入" />
       ) : shown.length === 0 ? (
         <EmptyState title="搵唔到符合條件嘅產品" description="試吓減少條件。" onReset={reset} />
-      ) : isPriceSort ? (
-        <PriceSortedCards items={priceSortedItems} />
+      ) : isPriceSort && !needsPriceBasis ? (
+        <PriceSortedCards items={priceSortedItems} priorities={priorities} />
       ) : mobile || view === 'cards' ? (
         <div className="grid grid-cols-1 items-start gap-6 fold:grid-cols-2 lg:grid-cols-3">
-          {shown.map(product => <ProductCard key={product.id} product={product} match={matches.get(product.id)} />)}
+          {shown.map(product => <ProductCard key={product.id} product={product} priorities={priorities} match={matches.get(product.id)} />)}
         </div>
       ) : (
-        <ProductTable products={shown} color={color} coverageKeywords={copy.coverageKeywords} productMatchMap={matches} />
+        <ProductTable priorities={priorities} products={shown} color={color} coverageKeywords={copy.coverageKeywords} productMatchMap={matches} />
       )}
     </section>
     <section className="site-container py-4">

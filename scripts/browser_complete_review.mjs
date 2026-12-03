@@ -27,7 +27,7 @@ try{
  for(const viewport of [{width:1440,height:960},{width:390,height:844}]){
   const c=await browser.newContext({viewport});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(String(e)));
   try{
-   await p.goto(base+'/');await p.locator('[data-hero-stat]').last().waitFor();await p.waitForTimeout(1800);
+   await p.goto(base+'/');await p.getByRole('link',{name:'我就快去旅行',exact:true}).waitFor();await p.waitForTimeout(1800);
    await p.mouse.move(viewport.width*.75,viewport.height*.45);await p.waitForTimeout(500);
    await p.screenshot({path:`${out}/${viewport.width}-landing.png`});
    const timing=await p.evaluate(()=>new Promise(resolve=>{let last=0;const gaps=[];function step(t){if(last)gaps.push(t-last);last=t;if(gaps.length<90)requestAnimationFrame(step);else{gaps.sort((a,b)=>a-b);resolve({median:gaps[45],p95:gaps[85],samples:gaps.length});}}requestAnimationFrame(step);}));

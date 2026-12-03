@@ -6,6 +6,7 @@ import type { Product } from "@/types/insurance";
 import EvidenceChip from "@/components/EvidenceChip";
 import { GlossaryText, GlossaryMoreLink } from "@/components/guides/GlossaryTerm";
 import ExclusionThemes from "@/components/product/ExclusionThemes";
+import { isReferenceOnlyProduct, purchaseUrl } from "@/lib/product-availability";
 import { cn } from "@/lib/utils";
 
 /** 來源欄位狀態（非核實）：欄位齊唔等於保單內容已核實 */
@@ -26,10 +27,13 @@ export function PremiumNotesCell({ product }: { product: Product }) {
 
 /** 公開保費狀態：快照欄位，唔係即時報價保證 */
 export function PremiumStatusCell({ product }: { product: Product }) {
+  if (isReferenceOnlyProduct(product)) {
+    return <span className="chip bg-paper-3 font-bold text-ink-soft">歸檔參考</span>;
+  }
   if (product.premium_available) {
     return <span className="chip bg-jade-wash font-bold text-jade" title="快照標示有公開保費欄位；本站唔提供即時報價">快照有公開保費文字</span>;
   }
-  return <span className="chip bg-amber-wash font-bold text-amber" title="需到保險公司官網即時報價；本站唔代報價">需官網即時報價</span>;
+  return <span className="chip bg-amber-wash font-bold text-amber">{purchaseUrl(product) ? "往官網核對保費" : "保費未核實"}</span>;
 }
 
 /** 超過呢個長度嘅 limit 預設 clamp 3 行，撳「展開全文」睇晒 */

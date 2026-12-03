@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/dialog";
 import { useCategories, useProducts } from "@/providers/InsuranceDataProvider";
 import { CATEGORY_META, CATEGORY_ORDER, categoryColor } from "@/lib/categories";
-import { isReferenceOnlyProduct } from "@/lib/product-availability";
+import { isReferenceOnlyProduct, purchaseUrl } from "@/lib/product-availability";
 import { cn } from "@/lib/utils";
 
 /**
@@ -162,8 +162,8 @@ export default function ProductPicker({
                               已加入
                             </span>
                           ) : (
-                            !p.premium_available && (
-                              <span className="chip shrink-0 bg-amber-wash text-amber">官網即時報價</span>
+                            !p.premium_available && purchaseUrl(p) && (
+                              <span className="chip shrink-0 bg-amber-wash text-amber">往官網核對保費</span>
                             )
                           )}
                         </button>

@@ -2,22 +2,22 @@
 
 > 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。
 
-審核日期：2026-12-03；資料 SHA-256：`0328ce633607fa4432f06c29feb4c199eed0e2220c391881949a5d6553384d13`。
+審核日期：2026-12-04；資料 SHA-256：`3cf66bea7857f9930724ed278131c737c7e6332be3bc9b8062e8fbd221513a86`。
 
-162 款產品、11 類、215 份 PDF；逐項檢查 3287 個保障／citation 引用。
+162 款產品、11 類、219 份 PDF；逐項檢查 3308 個保障／citation 引用。
 
 **重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**
 
 | 檢查狀態 | 引用數 |
 |---|---:|
-| external-only | 1460 |
-| literal-match | 850 |
+| external-only | 1464 |
+| literal-match | 869 |
 | missing-source | 765 |
 | no-quote | 9 |
 | no-text | 34 |
-| not-found | 169 |
+| not-found | 167 |
 
-同一 quote 被不同保障重用的引用：267。每一項仍需人工核對。
+同一 quote 被不同保障重用的引用：264。每一項仍需人工核對。
 
 ## 每款產品覆核清單
 
@@ -72,7 +72,7 @@
 | high-end-aia-ceo | high-end-medical | 3 | 0 | 0 | 未核實 |
 | high-end-axa-global-elite | high-end-medical | 0 | 20 | 0 | 未核實 |
 | high-end-bowtie-pink | high-end-medical | 6 | 20 | 0 | 未核實 |
-| high-end-bupa-elite | high-end-medical | 2 | 0 | 0 | 未核實 |
+| high-end-bupa-elite | high-end-medical | 8 | 0 | 0 | 未核實 |
 | high-end-cigna-global | high-end-medical | 4 | 19 | 0 | 未核實 |
 | high-end-fwd-premier | high-end-medical | 11 | 20 | 0 | 未核實 |
 | high-end-manulife-supreme | high-end-medical | 0 | 20 | 0 | 未核實 |
@@ -123,7 +123,7 @@
 | accident-boc-group-insurance | accident | 5 | 7 | 5 | 未核實 |
 | accident-blue-cross | accident | 6 | 11 | 0 | 未核實 |
 | accident-chubb | accident | 4 | 9 | 4 | 未核實 |
-| accident-dah-sing | accident | 4 | 4 | 8 | 未核實 |
+| accident-dah-sing | accident | 11 | 4 | 6 | 未核實 |
 | accident-fwd | accident | 2 | 10 | 4 | 未核實 |
 | accident-msig | accident | 9 | 3 | 5 | 未核實 |
 | accident-prudential | accident | 3 | 12 | 0 | 未核實 |
@@ -134,7 +134,7 @@
 | motor-china-taiping | motor | 0 | 12 | 3 | 未核實 |
 | motor-dah-sing | motor | 14 | 4 | 4 | 未核實 |
 | motor-liberty | motor | 2 | 2 | 8 | 未核實 |
-| motor-msig | motor | 0 | 6 | 5 | 未核實 |
+| motor-msig | motor | 6 | 6 | 4 | 未核實 |
 | motor-qbe | motor | 9 | 7 | 0 | 未核實 |
 | motor-zurich | motor | 16 | 2 | 8 | 未核實 |
 | domestic-helper-axa | domestic-helper | 17 | 2 | 0 | 未核實 |
@@ -192,6 +192,7 @@
 
 | PDF | 核查狀態 | 核查日期 | 來源 |
 |---|---|---|---|
+| `accident-dah-sing-bank-zh-hk.pdf` | 未核實 | — | — |
 | `accident-fwd-contract-other-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/en) |
 | `accident-fwd-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/en) |
 | `accident-manulife-take-care-1-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.manulife.com.hk/zh-hk/individual/products/health/accident-protection/take-care-personal-accident-plan-benefit-2.html) |
@@ -248,6 +249,7 @@
 | `bowtie-term-ci-04-zh.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bowtie.com.hk/zh/insurance/critical-illness) |
 | `bowtie-term-life-05-zh-20240913.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bowtie.com.hk/zh/insurance/term-life) |
 | `bupa-vhis-f00040-plandoc-c.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.vhis.gov.hk/public/data/flexi-plans.csv) |
+| `bupaglobal-elite-hkx-20250616-membership-guide.pdf` | 未核實 | — | — |
 | `cdn-product_20brochure_20-_20za_20life-tc.pdf` | 未核實 | — | — |
 | `chinalife-superior-wealth-plus-c234-c237-tc.pdf` | 未核實 | — | — |
 | `chubb-hk-personal-accident-life-benefit-p22-brochure.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.chubb.com/hk-en/personal/personal-accident-insurance.html) |
@@ -321,8 +323,10 @@
 | `motor-boc-group-insurance-1-hk.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.bochk.com/tc/insurance/travel/motor.html) |
 | `msig-h1044_itravel_go_single_20260917.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/itravel-go-single-trip) |
 | `msig-happytails-brochure-eng.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance) |
+| `msig-hk-dbs-motor-dmocg13.pdf` | 未核實 | — | — |
 | `msig-hk-happy-tails-policy-petbr0a.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://hk.aonhappytails.com/) |
 | `msig-hk-isafe-accident-brochure-202606.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://www.msig.com.hk/en/personal-insurance/isafe-accident-insurance) |
+| `msig-hk-scb-motor-dmocg13z.pdf` | 與官方當時連結版本相符 | 2026-12-04 | [官方入口](https://insure.msig.hk/SCB/en/motor-insurance) |
 | `msig-ihelper-policy-idhcg01-202609.pdf` | 與官方當時連結版本相符 | 2026-12-03 | [官方入口](https://insure.msig.hk/Direct/en/domestichelper-insurance) |
 | `msig-ihelper_insurance_brochure_sept_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/ihelper-insurance) |
 | `msig-ihome_insurance_brochure_jul_2026.pdf` | 與官方當時連結版本相符 | 2026-12-02 | [官方入口](https://www.msig.com.hk/en/personal-insurance/ihome-insurance) |

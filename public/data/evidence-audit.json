@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "audited_at": "2026-12-03",
-  "source_dataset_sha256": "0328ce633607fa4432f06c29feb4c199eed0e2220c391881949a5d6553384d13",
+  "audited_at": "2026-12-04",
+  "source_dataset_sha256": "3cf66bea7857f9930724ed278131c737c7e6332be3bc9b8062e8fbd221513a86",
   "method": "offline-mirror-literal-audit; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 215,
+    "pdfs": 219,
     "coverage_rows": 2088,
     "entry_statuses": {
-      "literal-match": 850,
-      "not-found": 169,
-      "external-only": 1460,
+      "literal-match": 869,
+      "not-found": 167,
+      "external-only": 1464,
       "missing-source": 765,
       "no-text": 34,
       "no-quote": 9
     },
-    "reused_quote_claims": 267
+    "reused_quote_claims": 264
   },
   "category_counts": {
     "travel": 20,
@@ -45,6 +45,15 @@
     "pet": 11
   },
   "documents": [
+    {
+      "path": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf",
+      "sha256": "67fdb3246dd74bbda963d471c85f952ef576ddb01616ce5fef71a7c46250b956",
+      "bytes": 1767030,
+      "latest_version_status": "unverified",
+      "pages": 6,
+      "pdf_metadata_date": "D:20240219141300+08'00'",
+      "text_pages": 6
+    },
     {
       "path": "/docs/brochures/accident-fwd-contract-other-hk.pdf",
       "sha256": "b95cca523aa4cf752ef22710495d54183d99e09a39c2f3ae7177a11fd1ce301f",
@@ -788,6 +797,15 @@
         "scope": "F00040-17-000-02 Core (HKD0 Deductible). Government registry effective date 2 March 2026. Evidence applies to this certified level.",
         "checked_at": "2026-12-03"
       }
+    },
+    {
+      "path": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf",
+      "sha256": "6ee37b551ae89da18a678454436bb31a13d886b564763cc03a3572348ef30d5d",
+      "bytes": 2558754,
+      "latest_version_status": "unverified",
+      "pages": 31,
+      "pdf_metadata_date": "",
+      "text_pages": 31
     },
     {
       "path": "/docs/brochures/cdn-product_20brochure_20-_20za_20life-tc.pdf",
@@ -1777,6 +1795,15 @@
       }
     },
     {
+      "path": "/docs/brochures/msig-hk-dbs-motor-dmocg13.pdf",
+      "sha256": "8de90a9a00b2bb034fd09f8a7f140cc34f071dad89e37de3b2b3190cd92fe361",
+      "bytes": 283705,
+      "latest_version_status": "unverified",
+      "pages": 11,
+      "pdf_metadata_date": "D:20150828094254+08'00'",
+      "text_pages": 11
+    },
+    {
       "path": "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf",
       "sha256": "65974be66aa0c2a3993f31292b5ea3d289f52c2f2dfd0d7d26a213bfdcb755f3",
       "bytes": 892083,
@@ -1804,6 +1831,21 @@
         "document_url": "https://www.msig.com.hk/sites/msig_hk/files/iSafe%20Accident%20Brochure_Jun%202026_1.pdf",
         "scope": "MSIG 香港 iSafe 意外保險官網 2026-06 產品冊子，按成人 A／B 同家庭 A 父母及子女分欄。",
         "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "path": "/docs/brochures/msig-hk-scb-motor-dmocg13z.pdf",
+      "sha256": "0e8bfca2fc0ac665c20e8910522399ec81bb54f63a49c5edba7a882f8b04455a",
+      "bytes": 283682,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 11,
+      "pdf_metadata_date": "D:20150828094433+08'00'",
+      "text_pages": 11,
+      "version_evidence": {
+        "source_url": "https://insure.msig.hk/SCB/en/motor-insurance",
+        "document_url": "https://insure.msig.hk/SCB/upload/pdf/DMOCG13Z.PDF",
+        "scope": "渣打渠道 MSIG 香港產品頁所連保單（DMOCG13Z，檔案為公開版本）。只核指定條款；附表、批註和直銷或其他渠道另核。",
+        "checked_at": "2026-12-04"
       }
     },
     {
@@ -13847,11 +13889,13 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.bupaglobal.com/en/private-health-insurance/hk"
+        "https://www.bupaglobal.com/en/private-health-insurance/hk",
+        "https://www.bupaglobal.com/en/global-intermediary-newsroom/download-centre",
+        "https://docs.navigator-insurance.com/dl/7131.pdf"
       ],
       "counts": {
-        "literal-match": 2,
-        "external-only": 6
+        "literal-match": 8,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -13887,18 +13931,18 @@
           "kind": "coverage",
           "index": 3,
           "item": "住院後家居護理",
-          "source": "https://www.bupaglobal.com/en/private-health-insurance/hk",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
           "flags": []
         },
         {
           "kind": "coverage",
           "index": 4,
           "item": "康復治療",
-          "source": "https://www.bupaglobal.com/en/private-health-insurance/hk",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -13914,9 +13958,9 @@
           "kind": "coverage",
           "index": 6,
           "item": "產科保障",
-          "source": "https://www.bupaglobal.com/en/private-health-insurance/hk",
-          "page": null,
-          "status": "external-only",
+          "source": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
           "flags": []
         },
         {
@@ -13925,6 +13969,33 @@
           "item": "HKX 香港個人投保表列合資格每名付費家長最多兩名未滿10歲子女可免基本保費，須同住並由該家長合法管養；核保附加費另計。",
           "source": "/docs/brochures/high-end-bupa-elite-app-hk.pdf#page=9",
           "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "2025年香港會員指南：產科屬自選。須查承保證書是否已加選，以及列明適用於產科項目的自付額。",
+          "source": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2,
+          "item": "2025年香港會員指南：保柏可承保已披露的既有病症（或加費），也可排除指定既有病症或加限制。個別限制列於承保證書。",
+          "source": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "2025年香港會員指南：非醫療必需、旨在改變外觀的指定手術及治療不保。",
+          "source": "/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf#page=19",
+          "page": 19,
           "status": "literal-match",
           "flags": []
         }
@@ -19756,7 +19827,7 @@
         "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf"
       ],
       "counts": {
-        "external-only": 10,
+        "external-only": 11,
         "missing-source": 12
       },
       "reused_quote_claims": 0,
@@ -19910,8 +19981,8 @@
           "kind": "coverage",
           "index": 16,
           "item": "TL3 自殺不保事項",
-          "source": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=2",
-          "page": 2,
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf",
+          "page": null,
           "status": "external-only",
           "flags": []
         },
@@ -19957,6 +20028,15 @@
           "item": "TL3 同一繳付期保費不變，續保時按適用費率調整",
           "source": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf",
           "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 4,
+          "item": "TL3 260519 第3.1條：由簽發或復效（以較遲者為準）起計36個月內自殺身故，不付身故賠償；只退回自保單生效或復效（以較遲者為準）起所繳的總保費，扣除任何欠款。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf",
+          "page": null,
           "status": "external-only",
           "flags": []
         }
@@ -23201,10 +23281,11 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan",
-        "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf"
+        "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
+        "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf"
       ],
       "counts": {
-        "external-only": 9,
+        "external-only": 10,
         "missing-source": 9
       },
       "reused_quote_claims": 0,
@@ -23241,8 +23322,8 @@
           "kind": "coverage",
           "index": 3,
           "item": "WeCare 109% 恩恤身故賠償",
-          "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf#page=1",
-          "page": 1,
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf",
+          "page": null,
           "status": "external-only",
           "flags": []
         },
@@ -23369,6 +23450,15 @@
           "item": "WeCare 109% 期滿回贈109%已繳保費",
           "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
           "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "WeCare 109%：危疾／特別疾病等候期為60個曆日，按保單所列起算日及病徵條款處理。",
+          "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
+          "page": null,
           "status": "external-only",
           "flags": []
         }
@@ -26481,15 +26571,16 @@
       "source_candidates": [
         "https://www.dahsing.com/html/tc/insurance/general_insurance/personal_protector_insurance_plan.html",
         "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/PA.pdf",
-        "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PPA/proposal_form.pdf"
+        "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PPA/proposal_form.pdf",
+        "https://www.dahsing.com/pdf/wm/WMD_GI_Personal_Protector_tc.pdf"
       ],
       "counts": {
-        "literal-match": 4,
-        "not-found": 8,
+        "literal-match": 11,
+        "not-found": 6,
         "missing-source": 4,
         "external-only": 16
       },
-      "reused_quote_claims": 8,
+      "reused_quote_claims": 6,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -26531,13 +26622,11 @@
         {
           "kind": "coverage",
           "index": 4,
-          "item": "每週入息／暫時傷殘（只限計劃B投保人及配偶；最長104週）",
-          "source": "/docs/brochures/dahsinginsurance-proposal_form.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "item": "暫時傷殘（每週）",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -26608,13 +26697,11 @@
         {
           "kind": "coverage",
           "index": 11,
-          "item": "無索償額外保障（18–70歲；死亡及永久傷殘賠償額每年續保遞增10%，複合計算最多5年）",
-          "source": "/docs/brochures/dahsinginsurance-proposal_form.pdf#page=2",
-          "page": 2,
-          "status": "not-found",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "item": "無索償額外保障",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -26794,6 +26881,51 @@
           "source": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PA/%E3%80%8C%E5%BF%83%E6%84%8F%E4%BF%9D%E3%80%8D%E5%80%8B%E4%BA%BA%E6%84%8F%E5%A4%96%E4%BF%9D%E9%9A%9C%E8%A8%88%E5%8A%83%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE%20(%E7%94%B12023%E5%B9%B48%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E6%8A%95%E4%BF%9D%EF%BC%8F2023%E5%B9%B411%E6%9C%881%E6%97%A5%E6%88%96%E4%B9%8B%E5%BE%8C%E7%BA%8C%E4%BF%9D%E7%9A%84%E4%BF%9D%E5%96%AE).pdf",
           "page": 11,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "大新銀行冊子：同一受保人於大新各保單的意外身故及永久傷殘合計上限為 HK$5,000,000。",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "大新銀行冊子：暫時傷殘不適用於家庭主婦、義工、非在職人士、退休人士、未滿18歲或逾70歲的人士。",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "大新銀行2024年冊子的參考年保費為 A 計劃 HK$900、B 計劃 HK$1,700，自訂個別計算。71歲或以上只限續保；現行保費按報價。",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 17,
+          "item": "大新銀行冊子：列出受藥物或酒精影響的不保，以及處方藥物和索償人可合理證明傷亡非醉酒所致的例外。",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 18,
+          "item": "大新銀行冊子：投保前已存在的症狀除外。",
+          "source": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -29571,13 +29703,18 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.msig.com.hk/zh-hant/personal-insurance/private-motor-car",
-        "https://insure.msig.hk/Direct/motor-insurance/getquote"
+        "https://insure.msig.hk/Direct/motor-insurance/getquote",
+        "https://insure.msig.hk/SCB/en/motor-insurance",
+        "https://insure.msig.hk/SCB/upload/pdf/DMOCG13Z.PDF",
+        "https://www.dbs.com.hk/corporate/solutions/general-insurance/private-motor-car-insurance",
+        "https://insure.msig.hk/DBS/upload/pdf/DMOCG13.PDF"
       ],
       "counts": {
         "external-only": 18,
-        "missing-source": 6
+        "missing-source": 6,
+        "literal-match": 6
       },
-      "reused_quote_claims": 5,
+      "reused_quote_claims": 4,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -29587,9 +29724,7 @@
           "source": "https://www.msig.com.hk/zh-hant/personal-insurance/private-motor-car",
           "page": null,
           "status": "external-only",
-          "flags": [
-            "quote-reused-for-different-benefits"
-          ]
+          "flags": []
         },
         {
           "kind": "coverage",
@@ -29804,6 +29939,60 @@
           "source": "https://www.msig.com.hk/zh-hant/personal-insurance/private-motor-car",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 9,
+          "item": "渣打 DMOCG13Z：自身車損賠償以事故時合理市值及承保表所列車輛估值較低者為上限。",
+          "source": "/docs/brochures/msig-hk-scb-motor-dmocg13z.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "渣打 DMOCG13Z：自身車損不保後果損失、折舊、損耗、機件或電力故障，以及其他車身部分無同時受損的輪胎損毀。",
+          "source": "/docs/brochures/msig-hk-scb-motor-dmocg13z.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "渣打 DMOCG13Z：車輛用途超出保單限制，或者駕駛者並非保單所定義受保司機，一般不保。",
+          "source": "/docs/brochures/msig-hk-scb-motor-dmocg13z.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "星展 DMOCG13：如受保車損令車輛不能行駛，保護、拖往最近修理廠及指定送回費用受已同意修理費20%上限限制。",
+          "source": "/docs/brochures/msig-hk-dbs-motor-dmocg13.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "星展 DMOCG13：第 III 節每宗事故醫療費上限以承保表列明的金額為準。",
+          "source": "/docs/brochures/msig-hk-dbs-motor-dmocg13.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "星展 DMOCG13：收費載客等有償用途、賽車、試速及汽車交易相關用途等不保。",
+          "source": "/docs/brochures/msig-hk-dbs-motor-dmocg13.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -33254,11 +33443,12 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.bowtie.com.hk/zh-hk/pet-insurance",
+        "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
         "https://www.bowtie.com.hk/blog/zh/pet-insurance-comparison/"
       ],
       "counts": {
-        "missing-source": 15
+        "missing-source": 15,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33396,6 +33586,15 @@
           "source": "",
           "page": null,
           "status": "missing-source",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "保監局登記冊列保泰人壽的獲授權業務為長期業務 A 類人壽及年金，以及 D 類永久健康。未找到確認保泰人壽承保所指寵物產品的合約。",
+          "source": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
+          "page": 1,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -33867,10 +34066,12 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.directasia.com.hk/zh-hk/car-insurance/"
+        "https://www.hiscoxgroup.com/news/press-releases/2016/31-08-16",
+        "https://www.welllinkgroup.com/%E9%9B%86%E5%9C%98%E7%99%BC%E5%B1%95%E9%87%8C%E7%A8%8B%E7%A2%91"
       ],
       "counts": {
-        "missing-source": 1
+        "missing-source": 1,
+        "external-only": 2
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33878,10 +34079,28 @@
         {
           "kind": "coverage",
           "index": 0,
-          "item": "保障資料",
+          "item": "歷史保單保障",
           "source": "",
           "page": null,
           "status": "missing-source",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "香港業務於2016年8月31日出售予立橋集團，DirectAsia 品牌在香港的過渡期最多12個月。",
+          "source": "https://www.hiscoxgroup.com/news/press-releases/2016/31-08-16",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1,
+          "item": "立橋集團記錄顯示該香港業務於2017年改名為立橋保險；既有保單的保障以所持文件為準。",
+          "source": "https://www.welllinkgroup.com/%E9%9B%86%E5%9C%98%E7%99%BC%E5%B1%95%E9%87%8C%E7%A8%8B%E7%A2%91",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -33893,10 +34112,11 @@
       "latest_content_status": "unverified",
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
-        "https://www.bowtie.com.hk/zh-hk/car-insurance"
+        "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf"
       ],
       "counts": {
-        "missing-source": 15
+        "missing-source": 15,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -34034,6 +34254,15 @@
           "source": "",
           "page": null,
           "status": "missing-source",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 0,
+          "item": "保監局登記冊列保泰人壽的獲授權業務為長期業務 A 類人壽及年金，以及 D 類永久健康。未找到確認保泰人壽承保所指私家車產品的合約。",
+          "source": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
+          "page": 1,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -35514,7 +35743,7 @@
         "https://www.hk.cntaiping.com/product/110856.html"
       ],
       "counts": {
-        "external-only": 11
+        "external-only": 12
       },
       "reused_quote_claims": 2,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -35619,6 +35848,15 @@
           "item": "免責等候期及年齡限制",
           "source": "https://www.hk.cntaiping.com/product/110856.html",
           "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 3,
+          "item": "工銀亞洲舊分銷冊子的牙科保障上限與中國太平香港官網摘要有差異；各渠道以所持版本及承保表為準。",
+          "source": "https://www.icbcasia.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPHelper.pdf",
+          "page": 1,
           "status": "external-only",
           "flags": []
         }

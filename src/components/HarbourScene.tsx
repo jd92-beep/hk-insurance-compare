@@ -1,19 +1,26 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 import "./harbour.css";
 
 type Subject = "junk" | "ferry" | "flight" | "cabin" | "harbour";
 
 // All planes share one coordinate system. No React renders or continuous loop during motion.
-export default function HarbourScene({ subject = "harbour", finale = false }: { subject?: Subject; finale?: boolean }) {
+export default function HarbourScene({ subject = "harbour", finale = false, children, paused }: {
+  subject?: Subject;
+  finale?: boolean;
+  children?: ReactNode;
+  paused?: boolean;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const reduced = useReducedMotion();
-  const cover = subject === "harbour" && !finale;
+  const cover = !!children;
 
   useEffect(() => {
     const stage = ref.current;
     const host = stage?.parentElement;
-    if (!stage || !host || reduced) return;
+    if (!stage || !host) return;
+    if (reduced) stage.removeAttribute("style");
+    if (reduced || paused) return;
     const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
     let frame = 0;
     let visible = true;
@@ -57,9 +64,8 @@ export default function HarbourScene({ subject = "harbour", finale = false }: { 
       fine.removeEventListener("change", reset);
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
-      stage.removeAttribute("style");
     };
-  }, [cover, finale, reduced]);
+  }, [cover, finale, reduced, paused]);
 
   const loading = finale ? "lazy" : "eager";
   return (
@@ -71,20 +77,21 @@ export default function HarbourScene({ subject = "harbour", finale = false }: { 
         if (event.target instanceof HTMLImageElement) event.target.style.removeProperty("visibility");
       }}
     >
-      <img className="harbour-sky" src={finale || subject === "cabin" ? "/harbour/islands.webp" : "/harbour/victoria.webp"} alt="" loading={loading}
-        fetchPriority={cover ? "high" : "auto"} />
-      {(subject === "ferry" || subject === "harbour") && <img className="harbour-ferry" src="/harbour/ferry.webp" alt="" loading={loading} />}
-      {(cover || subject === "junk") && <img className="harbour-junk" src="/harbour/junk.webp" alt="" loading={loading} />}
-      {subject === "harbour" && <img className="harbour-flowers" src="/harbour/bauhinia.webp" alt="" loading={loading} />}
-      {subject === "flight" && <img className="harbour-flight" src="/harbour/flight.webp" alt="" />}
-      {subject === "cabin" && (
-        <div className="harbour-cable">
-          <img src="/harbour/cabin.webp" alt="" />
-        </div>
-      )}
-      <svg className="harbour-gulls" viewBox="0 0 180 84" fill="none">
-        <path d="M4 52Q21 48 32 60Q38 44 59 39Q40 47 34 67Q23 56 4 52ZM97 13Q114 8 127 20Q139 3 161 6Q141 9 128 27Q115 15 97 13ZM123 69Q133 66 139 73Q145 64 156 64Q145 68 140 78Q133 71 123 69Z" fill="currentColor" />
-      </svg>
+      {children ?? <>
+        <img className="harbour-sky" src={finale || subject === "cabin" ? "/harbour/islands.webp" : "/harbour/victoria.webp"} alt="" loading={loading} />
+        {(subject === "ferry" || subject === "harbour") && <img className="harbour-ferry" src="/harbour/ferry.webp" alt="" loading={loading} />}
+        {subject === "junk" && <img className="harbour-junk" src="/harbour/junk.webp" alt="" loading={loading} />}
+        {subject === "harbour" && <img className="harbour-flowers" src="/harbour/bauhinia.webp" alt="" loading={loading} />}
+        {subject === "flight" && <img className="harbour-flight" src="/harbour/flight.webp" alt="" />}
+        {subject === "cabin" && (
+          <div className="harbour-cable">
+            <img src="/harbour/cabin.webp" alt="" />
+          </div>
+        )}
+        <svg className="harbour-gulls" viewBox="0 0 180 84" fill="none">
+          <path d="M4 52Q21 48 32 60Q38 44 59 39Q40 47 34 67Q23 56 4 52ZM97 13Q114 8 127 20Q139 3 161 6Q141 9 128 27Q115 15 97 13ZM123 69Q133 66 139 73Q145 64 156 64Q145 68 140 78Q133 71 123 69Z" fill="currentColor" />
+        </svg>
+      </>}
     </div>
   );
 }

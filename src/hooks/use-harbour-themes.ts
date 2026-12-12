@@ -1,0 +1,76 @@
+import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
+
+const IDLE_MS = 20_000;
+const THEME_MS = 10_000;
+const ACTIVITY = ["pointermove", "pointerdown", "touchstart", "keydown", "click", "scroll"];
+const DIALOG = 'dialog[open], :is([role="dialog"], [role="alertdialog"]):not([hidden], [aria-hidden="true"], [data-state="closed"])';
+
+export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced: boolean, count: number) {
+  const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [visible, setVisible] = useState(false);
+  const playing = visible && !paused && !reduced;
+  const idleUntil = useRef(0);
+  const firstDelay = useRef(IDLE_MS);
+
+  useEffect(() => {
+    const host = hostRef.current;
+    if (!host) return;
+    let inView = false;
+    const sync = () => setVisible(inView && !document.hidden && !document.querySelector(DIALOG));
+    const viewport = new IntersectionObserver(entries => {
+      inView = entries[entries.length - 1].isIntersecting;
+      sync();
+    });
+    viewport.observe(host);
+    document.addEventListener("visibilitychange", sync);
+    // Search and the mobile drawer mount in portals outside the hero.
+    const dialogs = new MutationObserver(sync);
+    dialogs.observe(document.body, {
+      childList: true, subtree: true, attributeFilter: ["open", "hidden", "aria-hidden", "data-state"],
+    });
+    return () => {
+      viewport.disconnect();
+      dialogs.disconnect();
+      document.removeEventListener("visibilitychange", sync);
+    };
+  }, [hostRef]);
+
+  // High-frequency pointer/scroll events only move the deadline, never recreate a timer.
+  const activity = useCallback(() => {
+    idleUntil.current = performance.now() + IDLE_MS;
+  }, []);
+
+  useEffect(() => {
+    if (!playing) return;
+    idleUntil.current = 0;
+    function tick() {
+      const remaining = idleUntil.current - performance.now();
+      if (remaining > 0) {
+        timer = window.setTimeout(tick, Math.ceil(remaining));
+        return;
+      }
+      setIndex(current => (current + 1) % count);
+      timer = window.setTimeout(tick, THEME_MS);
+    }
+    let timer = window.setTimeout(tick, firstDelay.current);
+    firstDelay.current = IDLE_MS;
+    for (const event of ACTIVITY) window.addEventListener(event, activity, { capture: true, passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      for (const event of ACTIVITY) window.removeEventListener(event, activity, true);
+    };
+  }, [activity, count, playing]);
+
+  function select(n: number) {
+    activity();
+    setIndex(n);
+  }
+
+  function togglePause() {
+    if (paused) firstDelay.current = THEME_MS;
+    setPaused(!paused);
+  }
+
+  return { index, select, paused, togglePause, playing };
+}

@@ -54,7 +54,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className={"sticky top-0 z-50 h-16 transition-colors duration-200 " +
+    <header data-over-scene={!scrolled && pathname === "/"} className={"sticky top-0 z-50 h-16 " +
       (scrolled ? "border-b border-line bg-white shadow-sm" : pathname === "/" ? "bg-transparent" : "bg-paper")}>
       <div className="site-container-wide flex h-full items-center justify-between">
         <Link to="/" aria-label="保險明選首頁" className="flex shrink-0 items-center gap-1.5 text-xl font-black tracking-tight sm:text-2xl">

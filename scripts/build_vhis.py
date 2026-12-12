@@ -612,20 +612,24 @@ def update_categories(data):
             cat["insurers_with_premium"] = med_premium
     return med_count, med_premium
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser(description="Build VHIS registry and merge into insurance-data.json")
-    ap.add_argument("--skip-download", action="store_true", help="reuse scripts/.cache/ files")
-    args = ap.parse_args()
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--skip-download", action="store_true", help="reuse scripts/.cache/ files")
+    mode.add_argument("--registry-from-csv", type=Path, nargs=2, metavar=("STANDARD_CSV", "FLEXI_CSV"),
+                      help="emit a registry candidate to stdout using two local CSVs")
+    args = ap.parse_args(argv)
+
+    if args.registry_from_csv:
+        standard, flexi = args.registry_from_csv
+        print(json.dumps(build_registry(read_csv_rows(standard), read_csv_rows(flexi)), ensure_ascii=False, indent=2))
+        return
 
     paths = download_all(args.skip_download)
     std_rows = read_csv_rows(paths["standard-plans.csv"])
     flexi_rows = read_csv_rows(paths["flexi-plans.csv"])
 
     registry = build_registry(std_rows, flexi_rows)
-    REGISTRY_JSON.parent.mkdir(parents=True, exist_ok=True)
-    with open(REGISTRY_JSON, "w", encoding="utf-8") as f:
-        json.dump(registry, f, ensure_ascii=False, indent=2)
-
     grid_m = load_xlsx_grid(paths["premium-male.xlsx"])
     grid_f = load_xlsx_grid(paths["premium-female.xlsx"])
     headers_m = provider_header_columns(grid_m)
@@ -648,9 +652,6 @@ def main():
     data["generated_at"] = TODAY
     med_count, med_premium = update_categories(data)
 
-    with open(INSURANCE_JSON, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-
     s = registry["summary"]
     total_products = len(data["products"])
     print("=== VHIS build summary ===")
@@ -665,6 +666,11 @@ def main():
     assert med_count == 28, med_count
     assert med_premium == 28, med_premium
     assert total_products == 101, total_products
+    REGISTRY_JSON.parent.mkdir(parents=True, exist_ok=True)
+    with open(REGISTRY_JSON, "w", encoding="utf-8") as f:
+        json.dump(registry, f, ensure_ascii=False, indent=2)
+    with open(INSURANCE_JSON, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
     print("validation: OK")
 
 if __name__ == "__main__":

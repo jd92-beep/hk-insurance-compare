@@ -104,7 +104,11 @@ function evidenceHash(value: unknown): string {
 export function evidenceEntries(product: Product, versions: Readonly<Record<string, string>> = PDF_DOCUMENT_HASHES): EvidenceEntry[] {
   const rows: EvidenceFields[] = [
     ...(product.coverage ?? []).map((row, index) => ({ kind: "coverage" as const, index, url: row.source_url ?? "", page: row.page ?? null, quote: row.quote ?? "", item: row.item, limit: row.limit, document: row.document_name ?? "來源文件" })),
-    ...(product.citations ?? []).map((row, index) => ({ kind: "citation" as const, index, url: row.url, page: row.page, quote: row.quote, item: row.claim_summary, limit: "", document: row.document })),
+    ...(product.citations ?? []).map((row, index) => ({
+      kind: "citation" as const, index, url: row.url, page: row.page,
+      quote: typeof row.quote === "string" ? row.quote : "",
+      item: row.claim_summary, limit: "", document: row.document,
+    })),
     ...(product.source_urls ?? []).map((url, index) => ({ kind: "source" as const, index, url, page: null, quote: "", item: "產品來源", limit: "", document: "來源網站／文件" })),
   ];
   return rows.filter(row => sourceTarget(row.url)).map(row => {

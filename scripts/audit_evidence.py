@@ -5,6 +5,7 @@ Dependency: PyMuPDF 1.26.7 (audit-only, not shipped in the website).
 from __future__ import annotations
 import argparse, hashlib, json, re, unicodedata
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import fitz
@@ -58,14 +59,51 @@ def audit_product(product, documents, texts):
         'next_action':'核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。',
         'entries':results}
 
-def pdf_version_evidence(root):
+def https_url(value):
+    if not isinstance(value, str) or not value or '\\' in value or any(ord(char) < 33 for char in value):
+        return False
+    try:
+        parsed = urlsplit(value)
+        return bool(parsed.scheme == 'https' and parsed.hostname and parsed.username is None and parsed.password is None)
+    except ValueError:
+        return False
+
+def pdf_version_evidence(root, as_of):
     path = root / 'docs/review/pdf-version-evidence.json'
-    return json.loads(path.read_text()) if path.is_file() else {}
+    if not path.is_file():
+        return {}
+    evidence = json.loads(path.read_text())
+    if not isinstance(evidence, dict):
+        raise ValueError('PDF version evidence must be keyed by mirror path')
+    for mirror, record in evidence.items():
+        if local_path(mirror, root / 'public') is None or '#' in mirror or not isinstance(record, dict):
+            raise ValueError(f'{mirror}: expected a local mirror and review record')
+        status = record.get('status')
+        if status not in ('matches-current-official-link', 'historical-product-withdrawn'):
+            raise ValueError(f'{mirror}: invalid reviewed version status')
+        checked_at = record.get('checked_at')
+        try:
+            checked_date = date.fromisoformat(checked_at)
+        except (TypeError, ValueError):
+            raise ValueError(f'{mirror}: invalid review date') from None
+        if checked_date.isoformat() != checked_at or checked_at > as_of:
+            raise ValueError(f'{mirror}: review date must be ISO and within the audit date')
+        scope, digest = record.get('scope'), record.get('sha256')
+        if not isinstance(scope, str) or not scope.strip() or not isinstance(digest, str) or not re.fullmatch('[0-9a-f]{64}', digest):
+            raise ValueError(f'{mirror}: review scope and SHA-256 are required')
+        source, document = record.get('source_url'), record.get('document_url')
+        urls = (source, document)
+        required = document if status == 'matches-current-official-link' else source
+        if not https_url(required) or any(value != '' and not https_url(value) for value in urls):
+            raise ValueError(f'{mirror}: missing or malformed HTTPS version evidence')
+    return evidence
 
 def build(root,as_of):
+    if date.fromisoformat(as_of).isoformat() != as_of:
+        raise ValueError('Audit date must use YYYY-MM-DD')
     raw=(root/'public/data/insurance-data.json').read_bytes();data=json.loads(raw)
     documents={};texts={}
-    version_evidence = pdf_version_evidence(root)
+    version_evidence = pdf_version_evidence(root, as_of)
     for path in sorted((root/'public/docs/brochures').glob('*.pdf')):
         key='/'+str(path.relative_to(root/'public'))
         item={'path':key,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'bytes':path.stat().st_size,'latest_version_status':'unverified'}
@@ -75,11 +113,15 @@ def build(root,as_of):
                 texts[key]=[page.get_text() for page in pdf]
                 item['text_pages']=sum(bool(normal(t)) for t in texts[key])
         except Exception as error:item['error']=type(error).__name__
-        reviewed = version_evidence.get(key)
-        if not item.get('error') and reviewed and reviewed.get('sha256') == item['sha256']:
+        reviewed = version_evidence.pop(key, None)
+        if reviewed:
+            if item.get('error') or reviewed['sha256'] != item['sha256']:
+                raise ValueError(f'{key}: refresh or remove version evidence for the changed mirror')
             item['latest_version_status'] = reviewed['status']
             item['version_evidence'] = {k: reviewed[k] for k in ('source_url', 'document_url', 'scope', 'checked_at')}
         documents[key]=item
+    if version_evidence:
+        raise ValueError(f'Version evidence has no matching mirror: {", ".join(sorted(version_evidence))}')
     products=[audit_product(p,documents,texts) for p in data['products']]
     counts=Counter();categories=Counter(p['category'] for p in products)
     for p in products:counts.update(p['counts'])
@@ -92,38 +134,7 @@ def build(root,as_of):
         'category_counts':dict(categories),'category_metadata_counts':registry,
         'documents':list(documents.values()),'products':products}
     output=root/'public/data/evidence-audit.json';output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-    md=['# 全庫來源與 PDF 審核','','> 2026-09-18 文件覆核：此報告是機械來源核對，唔係現行條款認證。見 [本輪交付](2026-09-18-release.md)。','',f'審核日期：{as_of}；資料 SHA-256：`{report["source_dataset_sha256"]}`。',
-        '',f'{len(products)} 款產品、{len(categories)} 類、{len(documents)} 份 PDF；逐項檢查 {sum(counts.values())} 個保障／citation 引用。',
-        '', '**重要：literal-match 只代表摘錄存在於該頁，不代表足以支持保障主張，亦不代表版本最新。**',
-        '', '| 檢查狀態 | 引用數 |','|---|---:|',*[f'| {key} | {val} |' for key,val in sorted(counts.items())],
-        '',f'同一 quote 被不同保障重用的引用：{report["summary"]["reused_quote_claims"]}。每一項仍需人工核對。',
-        '', '## 每款產品覆核清單','', '| ID | 類別 | 摘錄吻合 | 缺來源 | 重用摘錄 | 內容最新性 |','|---|---|---:|---:|---:|---|']
-    md += [f'| {p["id"]} | {p["category"]} | {p["counts"].get("literal-match",0)} | {p["counts"].get("missing-source",0)} | {p["reused_quote_claims"]} | 未核實 |' for p in products]
-    md += ['', '## PDF 版本核查', '',
-           '官方頁面所連文件與本站鏡像逐位元相符的紀錄列於下表，並標明檢查日期及版本適用範圍。其餘檔案仍待確認。',
-           '', '| PDF | 核查狀態 | 核查日期 | 來源 |', '|---|---|---|---|']
-    for doc in documents.values():
-        evidence = doc.get('version_evidence')
-        name = doc['path'].rsplit('/', 1)[1]
-        if evidence:
-            label = {'matches-current-official-link': '與官方當時連結版本相符',
-                     'historical-product-withdrawn': '停售產品歷史資料'}[doc['latest_version_status']]
-            md.append(f"| `{name}` | {label} | {evidence['checked_at']} | [官方入口]({evidence['source_url']}) |")
-        else:
-            md.append(f'| `{name}` | 未核實 | — | — |')
-    md += ['', '## 修復順序', '', '先隔離重用／不相干引文，再核對保單版本、PDF 實際頁码與不同計劃限額。HTTP 200、檔名年份、PDF metadata 或下載時間都不能獨自證明仍有效。完整逐項清單與所有 mirror SHA-256 見 `public/data/evidence-audit.json`。',
-        '', '## 已確認的外部變動', '', 'AIG 官方 Travel Insurance 頁指出，自 2026-01-01 起停止 Direct／旅行社／航空公司渠道，Travelwise 不再提供續保；其他指定代理／經紀渠道仍有旅保。保留歷史條款供現有保單參考，停用舊直接投保 CTA。',
-        '來源：https://www.aig.com.hk/personal/travel-insurance （2026-09-06 檢視）。',
-        '', 'VHIS 官方認可計劃及保費表應按認可編號、版本、年齡／性別、病房及自負額核對，不能將通用首頁或計劃數當成全市場已覆蓋。',
-        '來源：https://www.vhis.gov.hk/en/consumer_corner/list-plans.html （2026-09-06 檢視；頁面保費摘要標示截至2026-07-17）。',
-        '', 'Bowtie 2026-01-23 官方 FAQ 提醒 Pink 全數賠償有美國／內地非指定醫院例外；不能將「全球」關鍵字直接當成各地同等全額賠償。',
-        '來源：https://help.bowtie.com.hk/hc/en-gb/articles/37480695035801-Are-there-any-network-doctor-hospital-restrictions-for-VHIS',
-        '', 'AXA 現行產品入口列有 SmartTraveller Plus brochure／policy wording，作為更換文件前的官方重新核對入口；本次沒有冒認已逐條驗證最新版本。',
-        '來源：https://www.axa.com.hk/en/travel-insurance-protection']
-    folder=root/'docs/review';folder.mkdir(parents=True,exist_ok=True);(folder/'05-evidence-audit.md').write_text('\n'.join(md)+'\n')
     print(json.dumps(report['summary'],ensure_ascii=False,indent=2));return report
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--as-of',required=True);args=parser.parse_args()
-    from datetime import date
-    date.fromisoformat(args.as_of)
     build(Path(__file__).resolve().parents[1],args.as_of)

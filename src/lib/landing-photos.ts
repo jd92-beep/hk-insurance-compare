@@ -1,4 +1,4 @@
-/** Original AI-generated watercolor illustrations; see docs/review/2026-10-02-illustrations.md. */
+/** Original AI-generated watercolor illustrations. */
 type Vec2 = [number, number];
 
 /** sticker set shown on the hero for each theme */

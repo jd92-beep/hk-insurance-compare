@@ -1,8 +1,12 @@
 import importlib.util
 import hashlib
+import json
 import tempfile
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
+from unittest.mock import patch
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +22,21 @@ FLEXI_SPEC.loader.exec_module(flexi_builder)
 
 
 class VhisRegistryTest(unittest.TestCase):
+    def test_local_registry_proposal_does_not_download_or_write_site_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            standard = Path(directory) / 'standard.csv'
+            flexi = Path(directory) / 'flexi.csv'
+            for file in (standard, flexi):
+                file.write_text('plan-info-certified-certification-no\n')
+            output = StringIO()
+            with patch.object(builder, 'download_all', side_effect=AssertionError('unexpected download')):
+                with patch.object(builder, 'REGISTRY_JSON', Path(directory) / 'forbidden-registry.json'):
+                    with patch.object(builder, 'INSURANCE_JSON', Path(directory) / 'forbidden-data.json'):
+                        with redirect_stdout(output):
+                            builder.main(['--registry-from-csv', str(standard), str(flexi)])
+            self.assertEqual(json.loads(output.getvalue())['summary']['total_cert_bases'], 0)
+            self.assertEqual(sorted(path.name for path in Path(directory).iterdir()), ['flexi.csv', 'standard.csv'])
+
     def test_flexi_remarks_and_dates_are_preserved_per_level(self):
         common = {
             "plan-name-zh-hk": "測試計劃",

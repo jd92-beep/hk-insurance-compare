@@ -13,12 +13,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Version advancement against the event base
+        if: ${{ (github.event.pull_request.base.sha || github.event.before) != '0000000000000000000000000000000000000000' }}
+        env:
+          BUILD_VERSION_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: npm run check:version -- "$BUILD_VERSION_BASE"
+      - name: Catalogue, citation and excerpt integrity
+        run: npm run check:maintenance
       - name: ESLint (zero errors and warnings)
         run: npm run lint -- --max-warnings=0
       - name: Targeted regression tests

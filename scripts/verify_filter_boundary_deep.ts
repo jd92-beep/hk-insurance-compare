@@ -227,9 +227,9 @@ for (const catId of categoryIds) {
 }
 
 // -------------------------------------------------------------
-// Test Suite 4: 遍歷全部 158 產品無死角評分與 NaN/Undefined 檢驗
+// Test Suite 4: 遍歷全部產品並驗證評分結果
 // -------------------------------------------------------------
-console.log("\n🧪 [Test 4] 遍歷所有 158 產品，針對所屬類別之所有標籤進行深入評分檢查...");
+console.log(`\n🧪 [Test 4] 遍歷所有 ${allProducts.length} 產品，針對所屬類別之所有標籤進行深入評分檢查...`);
 
 let productsScored = 0;
 for (const p of allProducts) {

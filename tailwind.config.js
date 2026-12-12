@@ -1,3 +1,4 @@
+const typeface = ["'Noto Sans TC'", "'PingFang HK'", "system-ui", "sans-serif"];
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: ["class"],
@@ -65,33 +66,33 @@ module.exports = {
           strong: "var(--line-strong)",
         },
         paper: {
-          DEFAULT: "#FCFCFA",
-          2: "#F4F3EF",
-          3: "#E9E6DF",
+          DEFAULT: "#F9FCFD",
+          2: "#EDF6F7",
+          3: "#DCECEF",
         },
         ink: {
-          DEFAULT: "#2E2A45",
-          soft: "#5F5A72",
-          faint: "#958FA3",
+          DEFAULT: "#123650",
+          soft: "#39596A",
+          faint: "#526B79",
         },
         /* "red" token = coral sunset (primary action) */
         red: {
-          DEFAULT: "#E4573D",
-          deep: "#C2412A",
-          wash: "#FDE7DE",
+          DEFAULT: "#B83E29",
+          deep: "#96301F",
+          wash: "#FFEBE4",
         },
         /* "jade" token = leaf green (health) */
         jade: {
-          DEFAULT: "#3F9A5B",
-          wash: "#E4F3E1",
+          DEFAULT: "#00695E",
+          wash: "#DFF5EE",
         },
         /* "amber" token = sunshine gold */
         amber: {
-          DEFAULT: "#F2A71B",
+          DEFAULT: "#995400",
           wash: "#FFF2D2",
         },
         sky: {
-          DEFAULT: "#4E9EDB",
+          DEFAULT: "#126A96",
           wash: "#E2F0FB",
         },
         cat: {
@@ -100,17 +101,14 @@ module.exports = {
           life: "#8A6BC4",
           "critical-illness": "#E25B5B",
           accident: "#E39A12",
-          medical: "#3F9A5B",
+          medical: "#00695E",
           motor: "#5A6680",
           "domestic-helper": "#C46BA8",
           pet: "#F0843F",
         },
       },
       fontFamily: {
-        serif: ["'LXGW WenKai TC'", "'Noto Sans TC'", "serif"],
-        sans: ["'Nunito'", "'Noto Sans TC'", "system-ui", "sans-serif"],
-        grotesk: ["'Nunito'", "'Noto Sans TC'", "sans-serif"],
-        hand: ["'Caveat'", "'LXGW WenKai TC'", "cursive"],
+        sans: typeface, serif: typeface, grotesk: typeface, hand: typeface, mono: typeface,
       },
       borderRadius: {
         xl: "calc(var(--radius) + 4px)",
@@ -118,12 +116,12 @@ module.exports = {
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
         xs: "calc(var(--radius) - 6px)",
-        card: "22px",
+        card: "16px",
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
-        card: "0 1px 0 rgba(120,80,30,.06), 0 10px 24px -14px rgba(120,80,30,.28)",
-        lift: "0 2px 0 rgba(120,80,30,.06), 0 22px 44px -18px rgba(120,80,30,.36)",
+        card: "0 1px 0 rgba(18,54,80,.06), 0 10px 24px -14px rgba(18,54,80,.28)",
+        lift: "0 2px 0 rgba(18,54,80,.06), 0 22px 44px -18px rgba(18,54,80,.36)",
         sun: "0 0 0 6px rgba(242,167,27,.18), 0 14px 34px -10px rgba(228,87,61,.45)",
       },
       maxWidth: {

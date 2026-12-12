@@ -2,7 +2,6 @@ import { useEffect, useMemo } from "react";
 import { Link, useLocation, useParams, useSearchParams } from "react-router";
 import { motion } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
-import { cn } from "@/lib/utils";
 import {
   useCategories,
   useInsuranceData,
@@ -201,37 +200,20 @@ export default function ProductDetail() {
         </p>
       )}
 
-      {/* 頂部雙卡並排 Deck（位於「來源參考」之下）：
-          - 左卡：「自願醫保認可產品」卡片（縮小靠左，佔 7 欄）
-          - 右卡：「重點一覽」卡片（靠右，佔 5 欄，動態響應計劃切換）
-          - 兩卡並排列出，完全不阻礙下方 S2 內容與多欄矩陣表格向右全寬伸展
-      */}
-      <div className="site-container my-6">
-        <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
-          {/* 左卡：自願醫保認可產品（medical 專用） */}
-          {showKeyFacts && (
-            <div className="flex flex-col lg:col-span-7">
-              <KeyFactsCard product={product} className="h-full" />
-            </div>
-          )}
-
-          {/* 右卡：重點一覽（隨選中計劃即時動態連動） */}
-          <div
-            className={cn(
-              "flex flex-col",
-              showKeyFacts ? "lg:col-span-5" : "max-w-xl lg:col-span-12"
-            )}
-          >
-            <ProductSideRail
-              product={product}
-              color={color}
-              selectedTier={selectedTier}
-              scopedCoverage={visibleCoverage}
-              onSelectTier={handleSelectTier}
-              isTopDeck
-            />
+      <div className="site-container mb-6 grid items-stretch gap-6 empty:mb-0 lg:grid-cols-12">
+        {showKeyFacts && (
+          <div className="min-w-0 lg:col-span-7">
+            <KeyFactsCard product={product} className="h-full" />
           </div>
-        </div>
+        )}
+        <ProductSideRail
+          product={product}
+          color={color}
+          selectedTier={selectedTier}
+          scopedCoverage={visibleCoverage}
+          onSelectTier={handleSelectTier}
+          className={showKeyFacts ? "lg:col-span-5" : "lg:col-span-12"}
+        />
       </div>
 
       {/* S2 內容：錨點導航（xl+）+ 全寬主欄（已徹底移除側欄限制，多欄對比矩陣表格用盡寬度） */}

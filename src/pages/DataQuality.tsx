@@ -1,3 +1,5 @@
+import HarbourBanner from "@/components/HarbourBanner";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 interface Entry { kind: string; index: number; item: string; source: string; page: number | null; status: string; flags: string[] }
@@ -27,9 +29,13 @@ export default function DataQuality() {
     }
     return { statusCounts, reused, entries };
   }, [audit]);
-  return <div className="site-container py-12">
-    <p className="eyebrow text-jade">EVIDENCE AUDIT</p><h1 className="mt-3 font-serif text-4xl font-bold md:text-5xl">可信，先要睇到缺口。</h1>
-    <p className="mt-5 max-w-3xl leading-relaxed text-ink-soft">逐款列出 PDF 鏡像、頁碼、摘錄吻合同重用。機械核查結果，唔係逐條保障解讀，亦唔保證版本最新。</p>
+  return <>
+    <HarbourBanner scene="quality" compact>
+      <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "資料核查" }]} />
+      <h1>邊啲資料仲要核對？</h1>
+      <p>逐款列出 PDF 鏡像、頁碼、摘錄吻合同重用情況。自動核查唔等於解讀保障，亦唔保證版本最新。</p>
+    </HarbourBanner>
+    <div className="site-container pb-12 pt-4">
     {audit && <div className="mt-4 space-y-3">
       <p className="rounded-xl border bg-paper-2 p-4 text-sm">{audit.summary.products} 款產品 · {audit.summary.categories} 類 · {audit.summary.pdfs} 份 PDF · 核查日 {audit.audited_at}（唔係條款生效日期）</p>
       <div className="rounded-xl border bg-paper-2 p-4 text-sm">
@@ -55,5 +61,6 @@ export default function DataQuality() {
       <div className="overflow-x-auto" data-lenis-prevent><table className="w-full min-w-[540px] text-left text-sm"><caption className="sr-only">{row.name} 逐項引用核查</caption><thead><tr className="bg-paper-2"><th className="p-3">項目</th><th className="p-3">實際 PDF 頁</th><th className="p-3">機械檢查結果</th></tr></thead><tbody>{row.entries.map(e => <tr key={`${e.kind}-${e.index}`} className="border-b"><td className="max-w-md p-3">{e.item || e.kind}</td><td className="p-3">{e.page ?? "未提供"}</td><td className="p-3">{labels[e.status] ?? e.status}{e.flags.length > 0 && <span className="mt-1 block text-red">同一摘錄用於不同保障，需覆核</span>}</td></tr>)}</tbody></table></div>
     </details>)}</div>
     {audit && <details className="mt-6 text-xs text-ink-soft"><summary className="cursor-pointer py-3">重現此核查</summary><p className="break-all">資料 SHA-256：{audit.source_dataset_sha256}</p><code>python scripts/audit_evidence.py --as-of {audit.audited_at}</code></details>}
-  </div>;
+    </div>
+  </>;
 }

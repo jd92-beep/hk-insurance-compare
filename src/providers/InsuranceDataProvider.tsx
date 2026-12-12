@@ -21,16 +21,6 @@ function loadInsuranceJson(): Promise<unknown> {
   }
   return sharedJsonPromise;
 }
-function refreshScrollTriggers(cancelled: () => boolean): void {
-  void import("gsap/ScrollTrigger").then(({ ScrollTrigger }) => {
-    if (cancelled()) return;
-    ScrollTrigger.refresh();
-    window.setTimeout(() => {
-      if (!cancelled()) ScrollTrigger.refresh();
-    }, 100);
-  }).catch(() => undefined);
-}
-
 export function InsuranceDataProvider({ children }: { children: ReactNode }) {
   const [data, setData] = useState<InsuranceData | null>(null);
   const [loading, setLoading] = useState(true);
@@ -44,7 +34,6 @@ export function InsuranceDataProvider({ children }: { children: ReactNode }) {
         if (cancelled) return;
         setData(parseInsuranceData(json));
         setLoading(false);
-        refreshScrollTriggers(() => cancelled);
       })
       .catch((err: unknown) => {
         if (cancelled) return;

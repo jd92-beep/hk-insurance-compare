@@ -1,6 +1,6 @@
+import HarbourBanner from "@/components/HarbourBanner";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
-import { motion } from "framer-motion";
 import { ExternalLink, Minus, Plus, RotateCcw, Search } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EmptyState from "@/components/EmptyState";
@@ -35,7 +35,6 @@ import {
   standardAt,
   type VhisPremiumData,
 } from "@/lib/vhis-premium";
-import { Scribble } from "@/components/fx/Sketch";
 
 function cleanCompanyName(name: string): string {
   return (name || "")
@@ -97,10 +96,6 @@ function getInsurerLink(
   );
   return found ? `/insurers/${encodeURIComponent(found.name)}` : `/insurers`;
 }
-
-const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
-/** 醫療類別色（= tailwind jade） */
-const ACCENT = "#3F9A5B";
 
 type PlanTypeFilter = "all" | "standard" | "flexi";
 
@@ -189,7 +184,7 @@ function OfficialTableLink({ url, label = "睇官方保費表" }: { url: string;
       href={url}
       target="_blank"
       rel="noreferrer"
-      className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-dashed border-jade/50 px-2.5 py-1 text-[12.5px] font-bold text-jade transition-colors hover:bg-jade-wash"
+      className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-dashed border-jade/50 px-2.5 py-1 text-[13px] font-bold text-jade transition-colors hover:bg-jade-wash"
     >
       {label} <ExternalLink size={11} />
     </a>
@@ -214,8 +209,8 @@ function StandardPremiumCell({ certBase, age, premiums, premiumDocUrl }: { certB
           <span className="text-[11px] font-bold text-ink-faint">/ 年</span>
         </p>
       ))}
-      <Scribble className="absolute -bottom-1 left-0 h-2.5 w-full" color="var(--amber)" delay={0.1} />
-      <p className="mt-1.5 text-[11.5px] text-ink-faint">
+
+      <p className="mt-1.5 text-[13px] text-ink-faint">
         {r.renewalOnly ? `${age}歲只限續保` : r.eligibilityUncertain ? `${age}歲新投保資格須按出生日期確認` : `${age}歲新投保`}
         {r.birthDateDependent ? "（保費視乎出生日期）" : r.renewalOnly && (Array.isArray(r.male) || Array.isArray(r.female)) ? "（視乎投保年齡）" : ""}
         <a href={premiums.standard[certBase]?.source_url ?? premiumDocUrl} target="_blank" rel="noreferrer" className="ml-1.5 font-bold text-jade hover:underline">
@@ -237,11 +232,11 @@ function AgeInput({ age, onChange }: { age: number; onChange: (n: number) => voi
   }
   const commit = (v: string) => onChange(clampAge(Number(v)));
   return (
-    <div className="flex h-[34px] items-center gap-1 rounded-full border-2 border-dashed border-amber/60 bg-amber-wash/60 pl-3 pr-1 text-ink">
+    <div className="flex min-h-11 items-center gap-1 rounded-xl border border-line-strong bg-white pl-3 pr-1 text-ink">
       <label htmlFor="vhis-age" className="whitespace-nowrap text-small font-bold">
         投保歲數
       </label>
-      <button type="button" onClick={() => onChange(clampAge(age - 1))} className="flex h-6 w-6 items-center justify-center rounded-full hover:bg-white" aria-label="減一歲">
+      <button type="button" onClick={() => onChange(clampAge(age - 1))} className="flex h-10 w-9 items-center justify-center rounded-lg hover:bg-paper-2" aria-label="減一歲">
         <Minus size={13} />
       </button>
       <input
@@ -259,32 +254,11 @@ function AgeInput({ age, onChange }: { age: number; onChange: (n: number) => voi
         className="w-11 rounded-md bg-white text-center font-grotesk text-[15px] font-extrabold text-ink outline-none [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
         aria-describedby="vhis-age-note"
       />
-      <button type="button" onClick={() => onChange(clampAge(age + 1))} className="flex h-6 w-6 items-center justify-center rounded-full hover:bg-white" aria-label="加一歲">
+      <button type="button" onClick={() => onChange(clampAge(age + 1))} className="flex h-10 w-9 items-center justify-center rounded-lg hover:bg-paper-2" aria-label="加一歲">
         <Plus size={13} />
       </button>
       <span className="pr-1.5 text-small text-ink-soft">歲</span>
     </div>
-  );
-}
-
-/** h1 字級進場（同 CategoryDetail 一致） */
-function AnimatedTitle({ text, className }: { text: string; className?: string }) {
-  const chars = [...text];
-  return (
-    <h1 className={className} aria-label={text}>
-      {chars.map((ch, i) => (
-        <motion.span
-          key={`${ch}-${i}`}
-          aria-hidden="true"
-          className="inline-block"
-          initial={{ opacity: 0, y: 28 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: EASE_OUT_EXPO, delay: 0.15 + i * 0.04 }}
-        >
-          {ch === " " ? " " : ch}
-        </motion.span>
-      ))}
-    </h1>
   );
 }
 
@@ -376,103 +350,25 @@ export default function Vhis() {
   return (
     <>
       {/* ── 頁首 ─────────────────────────────────────────────── */}
-      <section className="relative overflow-hidden">
-        {/* 頂部 6px 醫療類別色條 */}
-        <motion.div
-          className="h-[6px] w-full origin-left"
-          style={{ background: ACCENT }}
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 0.6, ease: EASE_OUT_EXPO }}
-        />
-
-        <div className="site-container pb-14 pt-14 max-md:pb-10 max-md:pt-10">
-          <Breadcrumbs
-            items={[
-              { label: "首頁", to: "/" },
-              { label: "醫療保險（自願醫保）", to: "/category/medical" },
-              { label: "認可產品名單" },
-            ]}
-          />
-
-          <div className="mt-9">
-            <p className="eyebrow" style={{ color: ACCENT }}>
-              VHIS CERTIFIED PRODUCTS · 官方名單
-            </p>
-          </div>
-
-          <AnimatedTitle
-            text="自願醫保認可產品名單"
-            className="display-2 mt-5 font-black text-ink"
-          />
-          <motion.p
-            className="mt-6 max-w-[38em] text-ink-soft"
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: EASE_OUT_EXPO, delay: 0.4 }}
-          >
-            認可產品分兩類：
-            <span className="font-bold text-ink">標準計劃</span>
-            ＝政府劃一條款；
-            <span className="font-bold text-ink">靈活計劃</span>
-            ＝喺標準保障之上再擴充。名單來自 vhis.gov.hk，附官方條款同保費表連結。
-          </motion.p>
-
-          <div className="mt-8">
-            <VhisSchemeFacts compact />
-          </div>
-
-          {/* 統計 chips */}
-          <motion.div
-            className="mt-7 flex flex-wrap gap-2.5"
-            initial="hidden"
-            animate="show"
-            variants={{ show: { transition: { staggerChildren: 0.07, delayChildren: 0.55 } } }}
-          >
-            {[
-              <span key="a">
-                <span className="font-grotesk font-bold text-ink">
-                  {data.summary.standard_plan_count}
-                </span>{" "}
-                標準計劃
-              </span>,
-              <span key="b">
-                <span className="font-grotesk font-bold text-ink">
-                  {data.summary.flexi_product_count}
-                </span>{" "}
-                靈活計劃
-              </span>,
-              <span key="c">
-                <span className="font-grotesk font-bold text-jade">
-                  {data.summary.total_cert_bases}
-                </span>{" "}
-                認可產品
-              </span>,
-              <span key="d" className="text-ink-faint">
-                快照 <span className="font-grotesk font-bold">{data.fetched_at}</span>
-              </span>,
-            ].map((content, i) => (
-              <motion.span
-                key={i}
-                className="chip border bg-paper text-small text-ink-soft"
-                style={{ borderColor: "var(--line)" }}
-                variants={{
-                  hidden: { opacity: 0, y: 16 },
-                  show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: EASE_OUT_EXPO } },
-                }}
-              >
-                {content}
-              </motion.span>
-            ))}
-          </motion.div>
-
-          {/* 數據來源 */}
-          <motion.p
-            className="mt-6 text-small text-ink-faint"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.75 }}
-          >
+      <HarbourBanner scene="vhis">
+        <Breadcrumbs items={[
+          { label: "首頁", to: "/" },
+          { label: "醫療保險（自願醫保）", to: "/category/medical" },
+          { label: "認可產品名單" },
+        ]} />
+        <h1>自願醫保認可產品名單</h1>
+        <p>揀保險公司同計劃類型，對照官方條款同保費表。標準計劃採用劃一條款，靈活計劃喺標準保障之上再擴充。</p>
+        <p className="text-sm">
+          {data.summary.standard_plan_count} 份標準計劃，{data.summary.flexi_product_count} 份靈活計劃，
+          共 {data.summary.total_cert_bases} 款認可產品。快照：{data.fetched_at}
+        </p>
+      </HarbourBanner>
+      <div className="site-container py-5">
+        <details>
+          <summary className="cursor-pointer py-2 font-bold text-jade">標準同靈活計劃點分？</summary>
+          <VhisSchemeFacts compact />
+        </details>
+        <p className="mt-3 text-small text-ink-soft">
             數據來源：
             <a
               href="https://www.vhis.gov.hk"
@@ -505,18 +401,11 @@ export default function Vhis() {
               </a>
             )}
             ）
-          </motion.p>
-        </div>
-      </section>
+        </p>
+      </div>
 
       {/* ── 篩選工具列 ───────────────────────────────────────── */}
-      <motion.div
-        className="sticky top-16 z-40 border-b bg-paper"
-        style={{ borderColor: "var(--line)" }}
-        initial={{ opacity: 0, y: -12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, ease: EASE_OUT_EXPO, delay: 0.2 }}
-      >
+      <div className="border-y bg-paper md:sticky md:top-16 md:z-40">
         <div className="site-container flex flex-wrap items-center gap-3 py-3.5">
           {/* 計劃類型 chips */}
           <div className="flex shrink-0 items-center gap-1.5" role="group" aria-label="計劃類型篩選">
@@ -527,7 +416,7 @@ export default function Vhis() {
                 onClick={() => setPlanType(key)}
                 aria-pressed={planType === key}
                 className={cn(
-                  "chip shrink-0 whitespace-nowrap font-bold transition-all duration-300 active:scale-[0.94]",
+                  "min-h-11 rounded-xl px-3 text-sm shrink-0 whitespace-nowrap font-bold transition-colors",
                   planType === key ? "bg-ink text-paper" : "bg-paper-3 text-ink-soft hover:text-ink",
                 )}
               >
@@ -541,7 +430,7 @@ export default function Vhis() {
           {/* 保險公司 */}
           <Select value={company} onValueChange={setCompany}>
             <SelectTrigger
-              className="h-[34px] w-[220px] shrink-0 rounded-full border-transparent bg-paper-3 px-3 text-small font-medium text-ink-soft shadow-none hover:text-ink focus:ring-red/40"
+              className="min-h-11 w-full md:w-[220px] shrink-0 rounded-xl border-line-strong bg-white px-3 text-small font-medium text-ink-soft shadow-none hover:text-ink focus:ring-red/40"
               aria-label="保險公司篩選"
             >
               <SelectValue />
@@ -559,14 +448,14 @@ export default function Vhis() {
           </Select>
 
           {/* 搜尋 */}
-          <label className="flex h-[34px] min-w-[200px] flex-1 items-center gap-2 rounded-full bg-paper-3 px-3 text-ink-soft focus-within:text-ink md:max-w-[280px]">
+          <label className="flex min-h-11 min-w-[200px] flex-1 items-center gap-2 rounded-xl border border-line-strong bg-white focus-within:ring-2 focus-within:ring-jade px-3 text-ink-soft focus-within:text-ink md:max-w-[280px]">
             <Search size={14} className="shrink-0" aria-hidden="true" />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="搜尋計劃名稱或認可編號"
-              className="w-full bg-transparent text-small font-medium text-ink outline-none placeholder:text-ink-faint"
+              className="min-w-0 w-full bg-transparent !border-0 text-base font-medium text-ink focus-visible:!outline-none placeholder:text-ink-faint"
               aria-label="搜尋計劃名稱或認可編號"
             />
           </label>
@@ -592,13 +481,12 @@ export default function Vhis() {
             )}
           </div>
         </div>
-      </motion.div>
+      </div>
 
       {/* ── 名單 ─────────────────────────────────────────────── */}
       <section className="py-10 max-md:py-8">
         <div className="site-container flex flex-col gap-14">
-          <p id="vhis-age-note" className="-mb-8 rounded-2xl border border-dashed border-amber/50 bg-amber-wash/40 px-4 py-3 text-[12.5px] leading-relaxed text-ink-soft">
-            <span className="font-hand text-[18px] font-bold text-ink">note ✎ </span>
+          <p id="vhis-age-note" className="-mb-8 border-l-4 border-amber/50 bg-amber-wash/40 px-4 py-3 text-sm leading-relaxed text-ink-soft">
             保費按 <b className="text-ink">{age} 歲</b>計（以年繳為主，部分只顯示月繳；港元／美元按計劃）。標準計劃：醫務衞生局《自願醫保標準計劃標準保費一覽表》
             {premiums?.source.as_of ? `（截至 ${premiums.source.as_of}，個別計劃如採用較新保費表會另列日期）` : ""}；靈活計劃：由各級別官方標準保費表自動抽取，各級別可能採用不同日期的表，範圍涵蓋性別、吸煙習慣、基本計劃／附加契約及投保年齡等欄位，部分級別未能讀取則請睇官方表。採用最接近生日年齡的計劃，保費範圍包含兩個可能的歲數，實際保費及資格須按出生日期確認。
             只供參考，未包括保費徵費、折扣或附加保費，以保險公司文件為準。
@@ -615,7 +503,7 @@ export default function Vhis() {
               {filteredStandard.length > 0 && (
                 <div>
                   <div className="mb-5 flex flex-wrap items-baseline gap-3">
-                    <h2 className="h3-style relative text-ink">標準計劃<Scribble className="absolute -bottom-2 left-0 h-3 w-full" color="var(--jade)" /></h2>
+                    <h2 className="h3-style relative text-ink">標準計劃</h2>
                     <span className="chip bg-jade-wash font-bold text-jade">
                       {filteredStandard.length} 份
                     </span>
@@ -623,44 +511,19 @@ export default function Vhis() {
                       政府劃一條款，基本保障各公司完全相同
                     </span>
                   </div>
-                  <div
-                    className="depth-card sketch-frame relative rounded-[26px] border p-2 max-lg:overflow-x-auto md:p-3"
-                    style={{ backgroundImage: "repeating-linear-gradient(180deg, transparent 0 47px, rgba(78,158,219,.10) 47px 48px), linear-gradient(#fff,#fff)" }}
-                  >
-                    <span className="pointer-events-none absolute inset-y-3 left-[54px] w-px bg-red/25 max-md:hidden" aria-hidden="true" />
-                    <table className="relative w-full border-collapse text-left text-[14.5px] leading-[1.55] max-lg:min-w-[860px] max-md:text-[13.5px]">
+                  <div className="overflow-x-auto rounded-2xl border bg-white">
+                    <table className="relative w-full border-collapse text-left text-sm leading-relaxed max-lg:min-w-[860px]">
                       <thead>
-                        <tr>
-                          {[
-                            ["plan", "計劃名稱 / 認可編號"],
-                            ["insurer", "保險公司"],
-                            ["premium", `${age}歲年繳保費`],
-                            ["documents", "官方文件"],
-                          ].map(([en, zh], k) => (
-                            <th key={en} className={cn("px-4 pb-3 pt-2 text-left align-bottom", k === 0 && "pl-16 max-md:pl-4")}>
-                              <span className="block font-hand text-[18px] font-bold leading-none text-ink-faint">{en}</span>
-                              <span className="relative mt-1 inline-block text-small font-extrabold text-ink">
-                                <span className="absolute inset-x-[-4px] bottom-0 h-[0.55em] -rotate-1 rounded-sm bg-amber/35" aria-hidden="true" />
-                                <span className="relative">{zh}</span>
-                              </span>
-                            </th>
+                        <tr className="bg-paper-2">
+                          {["計劃名稱 / 認可編號", "保險公司", `${age}歲年繳保費`, "官方文件"].map(label => (
+                            <th scope="col" key={label} className="p-4">{label}</th>
                           ))}
                         </tr>
                       </thead>
                       <tbody>
-                        {filteredStandard.map((p: VhisStandardPlan, i) => (
-                          <motion.tr
-                            key={p.cert_no}
-                            className="group border-t-2 border-dashed transition-[background-size] duration-500 [background-image:linear-gradient(100deg,rgba(255,211,107,.28),rgba(255,211,107,.12))] [background-repeat:no-repeat] [background-size:0%_100%] hover:[background-size:100%_100%]"
-                            style={{ borderColor: "rgba(46,42,69,.14)" }}
-                            initial={{ opacity: 0, y: 10 }}
-                            animate={{ opacity: p.status === "withdrawn" ? 0.6 : 1, y: 0 }}
-                            transition={{ duration: 0.3, delay: i < 9 ? i * 0.04 : 0 }}
-                          >
-                            <td className="relative py-4 pl-16 pr-4 align-top max-md:pl-4">
-                              <span className="absolute left-4 mt-0.5 hidden h-7 w-7 items-center justify-center rounded-full border-2 border-ink/30 font-hand text-[16px] font-bold text-ink-soft md:flex" aria-hidden="true">
-                                {i + 1}
-                              </span>
+                        {filteredStandard.map((p: VhisStandardPlan) => (
+                          <tr key={p.cert_no} className="group border-t hover:bg-paper-2">
+                            <td className="relative p-4 align-top">
                               <Link
                                 to={findProductForVhis(p, products, false)}
                                 aria-label={`${p.name_zh} · 產品總覽`}
@@ -700,7 +563,7 @@ export default function Vhis() {
                                 premiumDocUrl={p.premium_doc_url}
                               />
                             </td>
-                          </motion.tr>
+                          </tr>
                         ))}
                       </tbody>
                     </table>
@@ -712,7 +575,7 @@ export default function Vhis() {
               {filteredFlexi.length > 0 && (
                 <div>
                   <div className="mb-5 flex flex-wrap items-baseline gap-3">
-                    <h2 className="h3-style relative text-ink">靈活計劃<Scribble className="absolute -bottom-2 left-0 h-3 w-full" color="var(--sky)" /></h2>
+                    <h2 className="h3-style relative text-ink">靈活計劃</h2>
                     <span className="chip bg-jade-wash font-bold text-jade">
                       {filteredFlexi.length} 份
                     </span>
@@ -769,7 +632,7 @@ export default function Vhis() {
                                 <span className="text-xs text-ink-faint">{age}歲保費（每項標明年繳或月繳；範圍涵蓋性別／吸煙／基本或附加等）</span>
                                 <Link
                                   to={findProductForVhis(p, products, true)}
-                                  className="inline-flex items-center gap-1 rounded-lg border border-jade/40 bg-jade-wash px-3 py-1.5 text-xs font-bold text-jade hover:bg-jade hover:text-paper transition-all"
+                                  className="inline-flex items-center gap-1 rounded-lg border border-jade/40 bg-jade-wash px-3 py-1.5 text-xs font-bold text-jade hover:bg-jade hover:text-paper transition-colors"
                                 >
                                   <span>查看站內產品總覽</span>
                                   <span>→</span>

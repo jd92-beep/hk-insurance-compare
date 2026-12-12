@@ -3,19 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#FCFCFA" />
+    <meta name="theme-color" content="#f9fcfd" />
     <link rel="icon" type="image/png" href="/brand/favicon.png" />
     <title>保險明選 HK InsureCompare｜香港保險資料比較</title>
     <meta name="description" content="按關心嘅保障搵香港保險產品，並排睇參考保費、級別及不保事項，核對收錄嘅產品文件。" />
     <meta property="og:title" content="保險明選 HK InsureCompare" />
     <meta property="og:description" content="按保障項目比較香港保險產品，查看參考保費、級別限制及收錄文件。" />
     <meta property="og:image" content="/og-cover.svg" />
-    <!-- Instant paper background before CSS/JS paint; avoids white flash on first show-up. -->
+    <!-- Instant background before CSS/JS paint; avoids white flash on first show-up. -->
     <style>
       html,
       body {
-        background: #fcfcfa;
-        color: #2e2a45;
+        background: #f9fcfd;
+        color: #123650;
         margin: 0;
       }
     </style>
@@ -23,27 +23,8 @@
     <link rel="preload" href="/data/insurance-data.json" as="fetch" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!--
-      Google Fonts CSS is large (CJK families). Load non-blocking so first paint
-      uses system stack; display=swap still applies once CSS arrives.
-    -->
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@500;700;800&family=Caveat:wght@600;700&display=swap"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@500;700;800&family=Caveat:wght@600;700&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@500;700;800&family=Caveat:wght@600;700&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet" media="print" onload="this.media='all'" />
   </head>
   <body>
     <div id="root"></div>

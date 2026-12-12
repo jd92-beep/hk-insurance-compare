@@ -1,8 +1,9 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
-import { Search } from 'lucide-react';
+import { ArrowRight, Search } from 'lucide-react';
 import { TravelShortlist } from '@/components/TravelShortlist';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import HarbourBanner from '@/components/HarbourBanner';
 import { emptyPriorities, meetsTravelRequirements, readPriorities, regionLabels, rememberPriorities, travelTopics, tripLabels, writePriorities } from '@/lib/travel-priorities';
 import EmptyState from '@/components/EmptyState';
 import ProductCard from '@/components/ProductCard';
@@ -138,42 +139,53 @@ function Catalogue({
     sort === 'price-asc' && !needsPriceBasis && '按例子金額由低至高（條件或有不同）'].filter(Boolean).join(' · ');
   if (!copy) return <div className="site-container py-16"><EmptyState title="搵唔到呢個保險類別" description="請返回首頁揀選類別。" /><Link className="btn-outline mt-5" to="/">返回首頁</Link></div>;
   return <div className="pb-16" data-catalogue-layout="plain-first" data-catalogue-total={shown.length}>
-    <header className="site-container pb-6 pt-6 md:pt-10">
-      <Breadcrumbs items={[{ label: '首頁', to: '/' }, { label: copy.h1 }]} />
-      {priorities.selected.length === 0 && <p className="eyebrow mt-6 text-jade">{copy.english}</p>}
-      <h1 className="mt-2 font-serif text-3xl font-bold leading-tight text-ink md:text-5xl">{copy.h1}</h1>
+    <HarbourBanner scene="category" category={categoryId} compact>
+      <Breadcrumbs items={[{ label: '首頁', to: '/' }, { label: '保險類別', to: '/categories' }, { label: copy.h1 }]} />
+      <h1>{copy.h1}</h1>
+      {priorities.selected.length === 0 && <p>{copy.sub}</p>}
+    </HarbourBanner>
+    <div className="site-container pb-5">
       {priorities.selected.length > 0 && !loading && !error && <TravelShortlist products={shown} priorities={priorities} />}
-      {priorities.selected.length === 0 && <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft">{copy.sub}</p>}
       {/* HowWeRankCard, 點揀指南, MEDICAL_PATH_CHIPS (醫療路徑) removed from visible layout per user instructions */}
-      {isTravel && <section aria-label="旅保搜尋條件" className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-jade/30 bg-paper-2 p-4">
-        {priorities.selected.length > 0 && tripSummary && <p className="basis-full font-bold text-ink">{tripSummary}</p>}
-        {travelTopics.filter(t => priorities.selected.includes(t.id)).map(t => <span className="rounded-full bg-paper px-3 py-1 text-sm font-semibold" key={t.id}>{t.label}{priorities.required.includes(t.id) && " · 一定要有"}</span>)}
-        {priorities.selected.length > 0 && !loading && !error && shown.length > 0 && <a className="btn-primary" href="#catalogue-results">睇 {shown.length} 款旅保產品</a>}
-        <Link className="btn-ghost" to={{ pathname: '/travel/start', search: editParams.toString() }}>{priorities.selected.length ? '更改關心項目' : '按我關心嘅保障揀旅保'}</Link>
+      {isTravel && priorities.selected.length > 0 && <section aria-label="旅保搜尋條件" className="mt-5 flex flex-wrap items-center gap-3 border-b border-line pb-5">
+        {tripSummary && <p className="basis-full font-bold text-ink">{tripSummary}</p>}
+        {travelTopics.filter(t => priorities.selected.includes(t.id)).map(t => <span className="border-l-2 border-jade pl-2 text-sm font-semibold" key={t.id}>{t.label}{priorities.required.includes(t.id) && " · 一定要有"}</span>)}
+        {!loading && !error && shown.length > 0 && <a className="btn-primary" href="#catalogue-results">睇 {shown.length} 款旅保產品</a>}
+        <Link className="btn-ghost" to={{ pathname: '/travel/start', search: editParams.toString() }}>更改關心項目</Link>
         {priorities.required.length > 0 && <p className="basis-full text-sm text-ink-soft">只會剔走有原文證實整項不保嘅產品。摘要未列明或因級別而異嘅產品會保留，方便你核對。</p>}
       </section>}
-      <label htmlFor="catalogue-search" className="mt-6 block text-base font-bold text-ink">搵保險公司或產品名稱</label>
-      <div className="relative mt-2 max-w-2xl"><Search size={20} aria-hidden="true" className="absolute left-4 top-4 text-ink-soft" /><input id="catalogue-search" type="search" value={query} onChange={e => setQuery(e.target.value)} maxLength={120} placeholder="例如：安盛、AXA、產品名稱" className="h-12 w-full rounded-xl border border-line-strong bg-paper pl-12 pr-4 text-base text-ink" /></div>
-    </header>
+      <div className="mt-5 flex flex-wrap items-end gap-x-6 gap-y-2">
+        <div className="min-w-0 max-w-2xl flex-[1_1_24rem]">
+          <label htmlFor="catalogue-search" className="block font-bold text-ink">搵保險公司或產品名稱</label>
+          <div className="relative mt-2">
+            <Search size={20} aria-hidden="true" className="absolute left-4 top-3.5 text-ink-soft" />
+            <input id="catalogue-search" type="search" value={query} onChange={e => setQuery(e.target.value)} maxLength={120}
+              placeholder="例如：安盛、AXA、產品名稱"
+              className="h-12 w-full rounded-xl border border-line-strong bg-paper pl-12 pr-4 text-base text-ink placeholder:text-ink-faint focus:border-jade" />
+          </div>
+        </div>
+        {isTravel && priorities.selected.length === 0 && (
+          <Link className="inline-flex min-h-12 items-center gap-2 font-bold text-jade underline-offset-4 hover:underline"
+            to={{ pathname: '/travel/start', search: editParams.toString() }}>
+            按我關心嘅保障揀旅保 <ArrowRight size={17} aria-hidden="true" />
+          </Link>
+        )}
+      </div>
+    </div>
     {personaPresets.length > 0 && (
-      <section className="site-container pt-5" aria-label="摘要檢索情境快捷鍵">
-        <div className="rounded-xl border border-line bg-paper-2 px-4 py-3">
-          <p className="text-sm font-bold text-ink">情境快捷</p>
-          <p className="mt-1 text-sm leading-relaxed text-ink-soft">
-            一鍵填入條件；命中仍要核對原文。
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
+      <section className="site-container pb-5" aria-label="摘要檢索情境快捷鍵">
+        <div className="border-t border-line pt-4">
+          <p className="text-sm text-ink-soft"><strong className="mr-3 text-ink">情境快捷</strong>一鍵填入條件；命中仍要核對原文。</p>
+          <div className="mt-2 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
             {personaPresets.map(preset => (
               <button
                 key={preset.id}
                 type="button"
                 onClick={() => applyPersonaPreset(preset)}
                 title={preset.description}
-                className="chip min-h-11 border bg-paper text-ink transition-colors hover:border-jade hover:text-jade"
-                style={{ borderColor: 'var(--line-strong)' }}
+                className="min-h-11 rounded-lg bg-jade-wash px-2 py-1 text-sm font-bold leading-snug text-jade transition-colors hover:bg-jade hover:text-paper sm:px-4"
               >
-                <span className="font-grotesk text-[11px] font-bold text-jade">快捷</span>
-                <span className="ml-2">{preset.label}</span>
+                {preset.label}
               </button>
             ))}
           </div>
@@ -263,7 +275,14 @@ function Catalogue({
     </section>
     <section className="site-container pt-6" aria-labelledby="questions-title">
       <h2 id="questions-title" className="font-serif text-2xl font-bold text-ink">報價前，問清楚三件事</h2>
-      <div className="mt-5 grid grid-cols-1 gap-5 fold:grid-cols-2 fold-wide:grid-cols-3">{copy.highlights.map((hint, index) => <article key={hint.title} className="depth-surface min-w-0 rounded-card border border-line bg-paper p-5"><span aria-hidden="true" className="font-grotesk text-3xl text-amber">0{index + 1}</span><h3 className="mt-3 text-lg font-bold text-ink">{hint.title}</h3><p className="mt-2 text-base leading-relaxed text-ink-soft">{hint.body}</p></article>)}</div>
+      <div className="mt-5 grid gap-5 fold-wide:grid-cols-3">
+        {copy.highlights.map(hint => (
+          <article key={hint.title} className="border-l-2 border-amber pl-4">
+            <h3 className="text-lg font-bold text-ink">{hint.title}</h3>
+            <p className="mt-2 leading-relaxed text-ink-soft">{hint.body}</p>
+          </article>
+        ))}
+      </div>
       <div className="mt-8 space-y-3">{copy.faq.map(faq => <details key={faq.q} className="rounded-xl border border-line bg-paper px-5 py-3"><summary className="min-h-11 cursor-pointer py-2 text-lg font-semibold text-ink">{faq.q}</summary><p className="pb-3 pt-2 text-base leading-relaxed text-ink-soft">{faq.a}</p></details>)}</div>
     </section>
     {/* 頁面底部快照日期與資料備註（依用戶指示移至頁底） */}

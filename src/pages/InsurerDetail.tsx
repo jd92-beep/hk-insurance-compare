@@ -1,7 +1,8 @@
-import { Link, useParams } from "react-router";
-import { ArrowLeft, Scale } from "lucide-react";
+import { Link, useLocation, useNavigate, useParams } from "react-router";
+import { ArrowLeft, ArrowRight, Scale } from "lucide-react";
 import { useMemo } from "react";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import HarbourBanner from "@/components/HarbourBanner";
 import EmptyState from "@/components/EmptyState";
 import ProductCard from "@/components/ProductCard";
 import {
@@ -10,13 +11,15 @@ import {
   useInsurers,
   useProducts,
 } from "@/providers/InsuranceDataProvider";
-import { categoryName, categoryColor } from "@/lib/categories";
+import { categoryName } from "@/lib/categories";
 import {
   INSURER_SORT_NOTE,
   categoryPath,
   groupInsurerProductsByCategory,
 } from "@/lib/insurer-catalogue";
 import type { Insurer } from "@/types/insurance";
+import { safeFragment } from "@/lib/data-integrity";
+import { cn } from "@/lib/utils";
 
 /**
  * Density-aware card grid.
@@ -49,6 +52,8 @@ function resolveInsurer(raw: string, insurers: Insurer[]): Insurer | undefined {
 /** 單一保險公司產品頁：按類別分組展示快照入面呢間公司嘅全部產品 */
 export default function InsurerDetail() {
   const { insurerKey = "" } = useParams();
+  const { hash, pathname } = useLocation();
+  const navigate = useNavigate();
   const { loading, error, generatedAt } = useInsuranceData();
   const insurers = useInsurers();
   const products = useProducts();
@@ -63,14 +68,12 @@ export default function InsurerDetail() {
     () => sections.flatMap((s) => s.products),
     [sections],
   );
-  const totalProducts = allProducts.length;
-  const premiumCount = useMemo(
-    () =>
-      insurer
-        ? products.filter((p) => p.insurer === insurer.name && p.premium_available).length
-        : 0,
-    [products, insurer],
-  );
+  // Keep existing #cat-* deep links while rendering each product only once.
+  const fragment = safeFragment(hash);
+  const active = sections.find((section) => fragment === `cat-${section.categoryId}`)
+    ?? (sections.length === 1 ? sections[0] : undefined);
+  const visibleProducts = active?.products ?? allProducts;
+  const sectionName = active ? categoryName(categories, active.categoryId) : "全部產品";
 
   if (loading) {
     return (
@@ -104,86 +107,74 @@ export default function InsurerDetail() {
 
   return (
     <div className="min-w-0 pb-16">
-      <header className="site-container pb-6 pt-[68px]">
+      <HarbourBanner scene="company">
         <Breadcrumbs
           items={[
             { label: "首頁", to: "/" },
             { label: "保險公司", to: "/insurers" },
             { label: insurer.name_zh },
           ]}
-          className="mb-5"
         />
-        <p className="eyebrow text-red">
-          INSURER
-          <span className="eyebrow-zh ml-3 font-sans text-ink-soft">保險公司產品</span>
+        <h1>{insurer.name_zh}</h1>
+        <p>
+          <span lang="en" className="font-bold">{insurer.name}</span> 有 {sections.length} 個類別，
+          共 {allProducts.length} 份產品，當中 {insurer.premiumCount} 份有公開保費資料。
         </p>
-        <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
-          <div className="min-w-0">
-            <h1 className="display-2 break-words text-ink">{insurer.name_zh}</h1>
-            <p className="mt-2 font-grotesk text-xl font-medium text-ink-soft">{insurer.name}</p>
-          </div>
-          <Link to="/insurers" className="btn-ghost inline-flex items-center gap-2">
-            <ArrowLeft size={16} aria-hidden="true" />
-            返回公司名錄
-          </Link>
-        </div>
+        <p className="text-sm" data-testid="insurer-detail-disclaimer">
+          快照 {generatedAt}，非全市場，唔提供適合度評分或報價。{INSURER_SORT_NOTE}
+          <Link to="/data-quality" className="font-bold text-jade underline underline-offset-4">覆核狀態</Link>
+        </p>
+      </HarbourBanner>
 
-        <div className="mt-6 flex flex-wrap gap-2.5">
-          <span className="chip border bg-paper text-ink" style={{ borderColor: "var(--line-strong)" }}>
-            <span className="font-grotesk font-bold">{totalProducts}</span> 份產品
-          </span>
-          <span className="chip border bg-paper text-ink" style={{ borderColor: "var(--line-strong)" }}>
-            <span className="font-grotesk font-bold">{sections.length}</span> 個類別
-          </span>
-          <span className="chip bg-jade-wash font-bold text-jade">
-            <span className="font-grotesk">{premiumCount}</span> 份有公開保費欄
-          </span>
-        </div>
+      <div className="site-container flex flex-wrap items-center justify-between gap-2 py-3">
+        <Link to="/insurers" className="inline-flex min-h-11 items-center gap-2 font-semibold text-jade hover:underline">
+          <ArrowLeft size={17} aria-hidden="true" /> 返回公司名錄
+        </Link>
+        <Link to="/compare" className="inline-flex min-h-11 items-center gap-2 font-semibold text-jade hover:underline">
+          <Scale size={17} aria-hidden="true" /> 比較清單
+        </Link>
+      </div>
 
-        <div className="mt-5 flex flex-wrap items-center gap-3 text-sm text-ink-soft" data-testid="insurer-detail-disclaimer">
-          <span>
-            快照 {generatedAt} · 非全市場 · 唔提供適合度評分或報價。
-          </span>
-          <Link to="/data-quality" className="font-semibold text-jade underline">覆核狀態</Link>
-          <Link to="/compare" className="inline-flex min-h-11 items-center gap-1 font-semibold text-jade underline">
-            <Scale size={14} aria-hidden="true" />
-            比較清單
-          </Link>
-          <span className="text-xs text-ink-faint">{INSURER_SORT_NOTE}</span>
-        </div>
-
-        {sections.length > 1 && (
-          <nav
-            aria-label="按類別跳至產品"
-            className="mt-5 flex flex-wrap items-center gap-2"
-            data-testid="insurer-category-jump"
+      {sections.length > 1 && (
+        <nav
+          aria-label="按類別跳至產品"
+          className="site-container flex flex-wrap items-center gap-2 pb-4"
+          data-testid="insurer-category-jump"
+        >
+          <select
+            aria-label="篩選公司產品類別"
+            className="h-11 w-full rounded-xl border border-line-strong bg-white px-3 font-semibold text-ink fold-wide:hidden"
+            value={active?.categoryId ?? ""}
+            onChange={(event) => navigate(event.target.value ? `#cat-${event.target.value}` : pathname)}
           >
-            <span className="text-sm font-semibold text-ink-soft">類別：</span>
-            {sections.map((section) => {
-              const label = categoryName(categories, section.categoryId);
-              return (
-                <a
-                  key={section.categoryId}
-                  href={`#cat-${section.categoryId}`}
-                  className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-line bg-paper px-3 text-sm font-semibold text-ink hover:border-jade hover:text-jade"
-                >
-                  <span
-                    className="h-2 w-2 rounded-full"
-                    style={{ background: categoryColor(section.categoryId) }}
-                    aria-hidden="true"
-                  />
-                  {label}
-                  <span className="font-grotesk text-[11px] text-ink-faint">
-                    {section.products.length}
-                  </span>
-                </a>
-              );
-            })}
-          </nav>
-        )}
-      </header>
+            <option value="">全部產品（{allProducts.length}）</option>
+            {sections.map((section) => (
+              <option key={section.categoryId} value={section.categoryId}>
+                {categoryName(categories, section.categoryId)}（{section.products.length}）
+              </option>
+            ))}
+          </select>
+          {[undefined, ...sections].map((section) => {
+            const selected = section === active;
+            return (
+              <Link
+                key={section?.categoryId ?? "all"}
+                to={section ? `#cat-${section.categoryId}` : pathname}
+                aria-current={selected ? "location" : undefined}
+                className={cn(
+                  "hidden min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-bold transition-colors fold-wide:inline-flex",
+                  selected ? "bg-ink text-paper" : "bg-paper-2 text-ink hover:bg-jade-wash",
+                )}
+              >
+                {section ? categoryName(categories, section.categoryId) : "全部產品"}
+                <span className="tabular-nums">{section?.products.length ?? allProducts.length}</span>
+              </Link>
+            );
+          })}
+        </nav>
+      )}
 
-      {sections.length === 0 ? (
+      {visibleProducts.length === 0 ? (
         <section className="site-container py-8">
           <EmptyState
             title="暫時冇呢間公司嘅產品"
@@ -191,98 +182,44 @@ export default function InsurerDetail() {
           />
         </section>
       ) : (
-        <>
-          {/* Overview: all products in one dense grid so multi-category insurers (e.g. Bowtie)
-              do not look like isolated single cards with empty right gutters. */}
-          {allProducts.length >= 2 && (
-            <section
-              className="site-container scroll-mt-[88px] pb-4 pt-2"
-              aria-labelledby="insurer-all-products"
-              data-testid="insurer-products-overview"
-            >
-              <div className="mb-5 flex flex-wrap items-end justify-between gap-3 border-b pb-4" style={{ borderColor: "var(--line)" }}>
-                <div>
-                  <h2 id="insurer-all-products" className="h3-style text-ink">
-                    全部產品
-                  </h2>
-                </div>
-              </div>
-              <div className={productGridClass(allProducts.length)}>
-                {allProducts.map((product) => (
-                  <div key={`ov-${product.id}`} className="min-w-0">
-                    <ProductCard
-                      product={product}
-                      categoryLabel={categoryName(categories, product.category)}
-                    />
-                  </div>
-                ))}
-              </div>
-            </section>
-          )}
-
-          {sections.map((section) => {
-            const label = categoryName(categories, section.categoryId);
-            return (
-              <section
-                key={section.categoryId}
-                id={`cat-${section.categoryId}`}
-                className="site-container scroll-mt-[88px] py-6"
-                aria-labelledby={`insurer-cat-${section.categoryId}`}
-                data-insurer-category={section.categoryId}
+        <section
+          id={active ? `cat-${active.categoryId}` : undefined}
+          className="site-container scroll-mt-[88px] py-4"
+          aria-labelledby="insurer-products-title"
+          data-testid="insurer-products-overview"
+          data-insurer-category={active?.categoryId}
+        >
+          <div className="mb-6 flex min-h-11 flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
+            <h2 id="insurer-products-title" aria-live="polite" className="h3-style text-ink">
+              {sectionName}
+            </h2>
+            {active && (
+              <Link
+                to={categoryPath(active.categoryId)}
+                className="inline-flex min-h-11 items-center gap-2 font-bold text-jade hover:underline"
               >
-                <div
-                  className="mb-5 flex flex-wrap items-end justify-between gap-3 border-b pb-4"
-                  style={{ borderColor: "var(--line)" }}
-                >
-                  <div>
-                    <div className="flex items-center gap-2.5">
-                      <span
-                        className="h-3 w-3 rounded-[4px]"
-                        style={{ background: categoryColor(section.categoryId) }}
-                        aria-hidden="true"
-                      />
-                      <h2
-                        id={`insurer-cat-${section.categoryId}`}
-                        className="h3-style text-ink"
-                      >
-                        {label}
-                      </h2>
-                      <span className="chip bg-paper-3 text-ink-soft">
-                        <span className="font-grotesk font-bold">{section.products.length}</span> 份
-                      </span>
-                    </div>
-                  </div>
-                  <Link
-                    to={categoryPath(section.categoryId)}
-                    className="inline-flex min-h-11 items-center text-small font-bold text-jade underline-offset-2 hover:underline"
-                  >
-                    睇全部公司
-                  </Link>
-                </div>
-                <div className={productGridClass(section.products.length)}>
-                  {section.products.map((product) => (
-                    <ProductCard key={product.id} product={product} />
-                  ))}
-                </div>
-              </section>
-            );
-          })}
-        </>
+                睇全部公司 <ArrowRight size={17} aria-hidden="true" />
+              </Link>
+            )}
+          </div>
+          <div className={productGridClass(visibleProducts.length)}>
+            {visibleProducts.map((product) => (
+              <div key={product.id} className="min-w-0">
+                <ProductCard
+                  product={product}
+                  categoryLabel={active ? undefined : categoryName(categories, product.category)}
+                />
+              </div>
+            ))}
+          </div>
+        </section>
       )}
 
-      <section className="site-container flex flex-col items-center gap-4 py-16 text-center">
+      <section className="site-container flex flex-wrap items-center justify-center gap-5 pt-12">
         <h2 className="h3-style text-ink">想跨公司比較？</h2>
-        <p className="max-w-[36em] text-ink-soft">
-          用並排比較工具核對你關心嘅產品。
-        </p>
-        <div className="flex flex-wrap items-center justify-center gap-3">
-          <Link to="/insurers" className="btn-primary">
-            保險公司名錄
-          </Link>
-          <Link to="/compare" className="btn-ghost">
-            去比較工具
-          </Link>
-        </div>
+        <Link to="/compare" className="btn-primary">
+          去比較工具 <ArrowRight size={17} aria-hidden="true" />
+        </Link>
       </section>
     </div>
   );

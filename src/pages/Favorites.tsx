@@ -9,6 +9,17 @@ import {
   ArrowRight,
 } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import HarbourBanner from "@/components/HarbourBanner";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog";
 import { useFavorites } from "@/providers/FavoritesProvider";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
@@ -30,11 +41,10 @@ import type { Product } from "@/types/insurance";
 export default function Favorites() {
   const navigate = useNavigate();
   const { favorites, removeFavorite, clearFavorites, count } = useFavorites();
-  const { data } = useInsuranceData();
+  const { data, loading, error } = useInsuranceData();
   const compare = useCompare();
 
   const [activeCategory, setActiveCategory] = useState<string>("all");
-  const [showClearConfirm, setShowClearConfirm] = useState(false);
 
   const products = data?.products;
 
@@ -97,171 +107,86 @@ export default function Favorites() {
   };
 
   return (
-    <div className="site-container py-8 md:py-12">
-      {/* 麵包屑 */}
-      <Breadcrumbs
-        items={[
-          { label: "首頁", to: "/" },
-          { label: "我的最愛" },
-        ]}
-        className="mb-6"
-      />
+    <>
+      <HarbourBanner scene="favorites" compact>
+        <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "我的最愛" }]} />
+        <h1>我的最愛計劃</h1>
+        <p>收藏只會儲存喺呢個瀏覽器。清除瀏覽器資料，收藏亦會一併刪除。</p>
+      </HarbourBanner>
 
-      {/* 頁面頂部 Header */}
-      <div className="flex flex-col gap-4 border-b border-line pb-6 md:flex-row md:items-end md:justify-between">
-        <div>
-          <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-red/30 bg-red-wash text-red shadow-xs">
-              <Heart size={22} className="fill-red" />
-            </span>
-            <h1 className="font-serif text-2xl font-bold text-ink md:text-3xl">
-              我的最愛計劃
-            </h1>
-            <span className="rounded-full bg-paper-2 px-3 py-1 font-grotesk text-xs font-bold text-ink-soft border border-line">
-              共 {favoriteProducts.length} 份
-            </span>
-          </div>
-          <p className="mt-2 text-sm text-ink-soft">
-            記錄已保存在此瀏覽器，即使關閉分頁亦可隨時查閱。無須註冊，保障個人私隱。
-          </p>
-        </div>
-
-        {/* 頂部操作按鈕 */}
+      <div className="site-container pb-16">
         {favoriteProducts.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={handleAddAllToCompare}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-line-strong bg-paper px-3.5 py-2 text-xs font-bold text-ink shadow-xs transition-all hover:border-jade hover:bg-jade-wash/30 hover:text-jade"
-            >
-              <Scale size={14} />
-              <span>一鍵加入比較 (前 {Math.min(filteredProducts.length, COMPARE_LIMIT)} 份)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setShowClearConfirm(true)}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-paper px-3 py-2 text-xs font-bold text-ink-faint transition-colors hover:border-red/40 hover:bg-red-wash/40 hover:text-red"
-            >
-              <Trash2 size={14} />
-              <span>清空所有</span>
-            </button>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3 border-b border-line py-5">
+            <span className="font-bold text-ink">共 {favoriteProducts.length} 份</span>
+            {availableCategories.length > 1 && (
+              <label className="flex flex-wrap items-center gap-2 text-sm font-bold text-ink">
+                保險類別
+                <select
+                  className="min-h-11 max-w-full rounded-lg border border-line-strong bg-paper px-3 text-base font-semibold"
+                  value={activeCategory}
+                  onChange={event => setActiveCategory(event.target.value)}
+                >
+                  <option value="all">全部 ({favoriteProducts.length})</option>
+                  {availableCategories.map(cat => (
+                    <option key={cat.id} value={cat.id}>{cat.name} ({cat.count})</option>
+                  ))}
+                </select>
+              </label>
+            )}
+            <div className="flex flex-wrap items-center gap-2 md:ml-auto">
+              <button
+                type="button"
+                onClick={handleAddAllToCompare}
+                disabled={filteredProducts.length === 0}
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-xl bg-jade px-4 text-sm font-bold text-paper transition-colors hover:bg-ink disabled:opacity-50"
+              >
+                <Scale size={16} aria-hidden="true" />
+                一鍵加入比較（前 {Math.min(filteredProducts.length, COMPARE_LIMIT)} 份）
+              </button>
+              <AlertDialog>
+                <AlertDialogTrigger className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-3 text-sm font-bold text-ink-soft transition-colors hover:bg-red-wash hover:text-red">
+                  <Trash2 size={16} aria-hidden="true" />清空所有
+                </AlertDialogTrigger>
+                <AlertDialogContent className="rounded-2xl bg-paper">
+                  <AlertDialogTitle>確定清空所有最愛計劃？</AlertDialogTitle>
+                  <AlertDialogDescription className="text-ink-soft">
+                    清空後將無法復原瀏覽器中保存嘅 {count} 份收藏。
+                  </AlertDialogDescription>
+                  <AlertDialogFooter>
+                    <AlertDialogCancel className="min-h-11 rounded-lg">取消</AlertDialogCancel>
+                    <AlertDialogAction onClick={clearFavorites} className="min-h-11 rounded-lg bg-red text-paper hover:bg-red-deep">
+                      確認清空
+                    </AlertDialogAction>
+                  </AlertDialogFooter>
+                </AlertDialogContent>
+              </AlertDialog>
+            </div>
           </div>
         )}
-      </div>
 
-      {/* 清空確認對話框 Modal */}
-      {showClearConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/40 p-4 backdrop-blur-xs">
-          <div className="w-full max-w-sm rounded-2xl border border-line bg-paper p-6 shadow-lift">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-red-wash text-red mb-4">
-              <Trash2 size={24} />
-            </div>
-            <h3 className="font-serif text-lg font-bold text-ink">確定清空所有最愛計劃？</h3>
-            <p className="mt-2 text-sm text-ink-soft">
-              清空後將無法復原瀏覽器中保存的 {favoriteProducts.length} 份保險計劃。
+        {loading || error ? (
+          <p role="status" className="py-12 text-ink-soft">{error ? "暫時未能顯示收藏。" : "載入收藏中…"}</p>
+        ) : favoriteProducts.length === 0 ? (
+          <div className="flex flex-col items-center py-12 text-center">
+            <Heart size={36} className="fill-red-wash text-red" aria-hidden="true" />
+            <h2 className="mt-4 text-xl font-bold text-ink">你仲未收藏任何保險計劃</h2>
+            <p className="mt-2 max-w-md text-ink-soft">
+              撳產品卡上嘅心形按鈕，就可以喺呢度搵返心儀嘅計劃，再並排比較保障。
             </p>
-            <div className="mt-6 flex items-center justify-end gap-3">
-              <button
-                type="button"
-                onClick={() => setShowClearConfirm(false)}
-                className="rounded-xl border border-line bg-paper px-4 py-2 text-xs font-bold text-ink hover:bg-paper-2 transition-colors"
-              >
-                取消
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  clearFavorites();
-                  setShowClearConfirm(false);
-                }}
-                className="rounded-xl border border-red bg-red px-4 py-2 text-xs font-bold text-paper hover:bg-red-hover transition-colors"
-              >
-                確認清空
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* 分類篩選 Tabs（當有多個不同分類的最愛計劃時顯示） */}
-      {availableCategories.length > 1 && (
-        <div className="mt-6 flex flex-wrap items-center gap-2 border-b border-line/60 pb-3">
-          <button
-            type="button"
-            onClick={() => setActiveCategory("all")}
-            className={cn(
-              "rounded-xl px-3.5 py-1.5 text-xs font-bold transition-all",
-              activeCategory === "all"
-                ? "bg-ink text-paper shadow-xs"
-                : "border border-line bg-paper text-ink-soft hover:border-line-strong hover:text-ink"
-            )}
-          >
-            全部 ({favoriteProducts.length})
-          </button>
-          {availableCategories.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setActiveCategory(cat.id)}
-              className={cn(
-                "rounded-xl px-3.5 py-1.5 text-xs font-bold transition-all",
-                activeCategory === cat.id
-                  ? "bg-ink text-paper shadow-xs"
-                  : "border border-line bg-paper text-ink-soft hover:border-line-strong hover:text-ink"
-              )}
-            >
-              {cat.name} ({cat.count})
-            </button>
-          ))}
-        </div>
-      )}
-
-      {/* 內容區：清單或空狀態 */}
-      <div className="mt-8">
-        {favoriteProducts.length === 0 ? (
-          /* 空狀態 Empty State */
-          <div className="flex flex-col items-center justify-center rounded-2xl border border-line bg-paper-2/40 py-16 px-4 text-center">
-            <div className="flex h-16 w-16 items-center justify-center rounded-full border border-line bg-paper shadow-xs">
-              <Heart size={30} className="text-ink-faint" />
-            </div>
-            <h2 className="mt-4 font-serif text-xl font-bold text-ink">
-              你仲未收藏任何保險計劃
-            </h2>
-            <p className="mt-2 max-w-md text-sm text-ink-soft">
-              在瀏覽不同保險計劃時，只需點擊卡片右上角的心形按鈕，就可以隨時保存、集中比較最合心意的計劃！
-            </p>
-
-            {/* 快速探索熱門類別按鈕 */}
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <Link
-                to="/category/medical"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-jade/40 bg-jade-wash/30 px-4 py-2.5 text-xs font-bold text-jade hover:bg-jade-wash/60 transition-colors"
-              >
-                <span>探索自願醫保</span>
-                <ChevronRight size={14} />
-              </Link>
-              <Link
-                to="/category/travel"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-sky-300/40 bg-sky-50 px-4 py-2.5 text-xs font-bold text-sky-700 hover:bg-sky-100 transition-colors"
-              >
-                <span>探索旅遊保險</span>
-                <ChevronRight size={14} />
-              </Link>
-              <Link
-                to="/category/critical-illness"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-purple-300/40 bg-purple-50 px-4 py-2.5 text-xs font-bold text-purple-700 hover:bg-purple-100 transition-colors"
-              >
-                <span>探索危疾保險</span>
-                <ChevronRight size={14} />
-              </Link>
-              <Link
-                to="/categories"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-paper px-4 py-2.5 text-xs font-bold text-ink hover:bg-paper-2 transition-colors"
-              >
-                <span>瀏覽所有分類</span>
-                <ArrowRight size={14} />
-              </Link>
-            </div>
+            <Link to="/categories" className="btn-primary mt-6">
+              瀏覽所有分類 <ArrowRight size={16} aria-hidden="true" />
+            </Link>
+            <nav aria-label="直接瀏覽保險類別" className="mt-4 flex flex-wrap justify-center gap-x-5">
+              {[
+                ["medical", "探索自願醫保"],
+                ["travel", "探索旅遊保險"],
+                ["critical-illness", "探索危疾保險"],
+              ].map(([id, label]) => (
+                <Link key={id} to={`/category/${id}`} className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-jade hover:underline">
+                  {label} <ChevronRight size={14} aria-hidden="true" />
+                </Link>
+              ))}
+            </nav>
           </div>
         ) : filteredProducts.length === 0 ? (
           /* 該分類無最愛項目 */
@@ -270,14 +195,14 @@ export default function Favorites() {
             <button
               type="button"
               onClick={() => setActiveCategory("all")}
-              className="mt-3 text-xs font-bold text-jade hover:underline"
+              className="mt-3 text-sm font-bold text-jade hover:underline"
             >
               檢視全部最愛 ({count})
             </button>
           </div>
         ) : (
           /* 最愛產品網格 */
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {filteredProducts.map((product) => {
               const highlightColor = getInsurerColor(product.insurer || product.insurer_zh);
               const pathway = quotePathway(product);
@@ -301,7 +226,7 @@ export default function Favorites() {
                       <div>
                         {/* 公司與頂部操作 */}
                         <div className="flex items-start justify-between gap-3">
-                          <p className="text-xs font-semibold text-ink-soft flex items-center gap-1.5">
+                          <p className="flex min-w-0 items-center gap-1.5 text-sm font-semibold text-ink-soft">
                             <span
                               className="inline-block h-2 w-2 rounded-full shrink-0"
                               style={{ backgroundColor: highlightColor }}
@@ -324,7 +249,7 @@ export default function Favorites() {
                                 false
                               );
                             }}
-                            className="group/btn flex h-8 w-8 items-center justify-center rounded-lg border border-red/30 bg-red-wash/40 text-red transition-all hover:bg-red hover:text-paper"
+                            className="group/btn flex size-11 shrink-0 items-center justify-center rounded-lg border border-red/30 bg-red-wash/40 text-red transition-colors hover:bg-red hover:text-paper"
                             aria-label={`從我的最愛移除 ${product.product_name_zh || product.product_name}`}
                             title="從我的最愛移除"
                           >
@@ -333,7 +258,7 @@ export default function Favorites() {
                         </div>
 
                         {/* 產品標題 */}
-                        <h2 className="mt-2 text-lg font-bold leading-snug text-ink">
+                        <h2 className="mt-2 break-words text-lg font-bold leading-snug text-ink">
                           <Link
                             to={detailHref}
                             className="hover:text-jade hover:underline"
@@ -356,13 +281,13 @@ export default function Favorites() {
                                   {tiersData.tiers.slice(0, 3).map((tier, idx) => (
                                     <span
                                       key={idx}
-                                      className="rounded-md bg-paper-2 border border-line px-2 py-0.5 text-[11px] font-medium text-ink-soft"
+                                      className="border-l-2 border-jade pl-2 text-sm font-medium text-ink-soft"
                                     >
                                       {tier}
                                     </span>
                                   ))}
                                   {tiersData.deductibles && (
-                                    <span className="rounded-md bg-paper-2/80 border border-line-faint px-1.5 py-0.5 text-[10px] text-ink-faint">
+                                    <span className="text-sm text-ink-soft">
                                       自付費: {tiersData.deductibles}
                                     </span>
                                   )}
@@ -371,10 +296,10 @@ export default function Favorites() {
 
                               {/* 精選官方核心保障賣點 */}
                               {sellingPoints.length > 0 && (
-                                <ul className="space-y-1 rounded-lg border border-line/60 bg-paper-2/40 p-2.5 text-xs">
+                                <ul className="space-y-2 text-sm">
                                   {sellingPoints.slice(0, 2).map((sp, idx) => (
                                     <li key={idx} className="flex items-baseline gap-1.5 leading-snug">
-                                      <span className="text-jade font-bold shrink-0 text-xs">✓</span>
+                                      <span className="text-jade font-bold shrink-0 text-sm">✓</span>
                                       <span className="text-ink">
                                         <strong className="font-semibold text-ink-strong">{sp.label}：</strong>
                                         <span className="text-ink-soft">{sp.text}</span>
@@ -385,11 +310,11 @@ export default function Favorites() {
                               )}
 
                               {/* 參考保費單行條 */}
-                              <div className="flex items-center justify-between rounded-lg border border-line bg-paper-2/60 px-3 py-1.5">
-                                <span className="text-[11px] font-medium text-ink-faint">
+                              <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-paper-2 px-3 py-2">
+                                <span className="text-sm font-medium text-ink-faint">
                                   {compactPrem.subtext || "官方快照"}
                                 </span>
-                                <span className="font-grotesk text-xs font-bold text-ink">
+                                <span className="font-grotesk text-sm font-bold text-ink">
                                   {compactPrem.text}
                                 </span>
                               </div>
@@ -403,7 +328,7 @@ export default function Favorites() {
                         <div className="grid grid-cols-2 gap-2">
                           <Link
                             to={detailHref}
-                            className="inline-flex min-h-10 items-center justify-center rounded-xl border border-line-strong px-2 py-2 text-center text-xs font-bold text-ink hover:bg-paper-2 transition-colors"
+                            className="inline-flex min-h-11 items-center justify-center rounded-xl border border-line-strong px-2 py-2 text-center text-sm font-bold text-ink hover:bg-paper-2 transition-colors"
                           >
                             睇計劃詳情
                           </Link>
@@ -418,7 +343,7 @@ export default function Favorites() {
                               );
                             }}
                             className={cn(
-                              "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl border px-2 py-2 text-xs font-bold transition-colors",
+                              "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border px-2 py-2 text-sm font-bold transition-colors",
                               isCompared
                                 ? "border-jade bg-jade-wash text-jade"
                                 : "border-ink bg-ink text-paper hover:bg-ink-soft"
@@ -436,7 +361,7 @@ export default function Favorites() {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={(e) => e.stopPropagation()}
-                            className="inline-flex items-center justify-center gap-1 text-xs font-bold text-red hover:underline pt-1"
+                            className="inline-flex items-center justify-center gap-1 text-sm font-bold text-red hover:underline pt-1"
                           >
                             <span>前往保險公司官方投保 / 報價</span>
                             <ExternalLink size={12} />
@@ -451,6 +376,6 @@ export default function Favorites() {
           </div>
         )}
       </div>
-    </div>
+    </>
   );
 }

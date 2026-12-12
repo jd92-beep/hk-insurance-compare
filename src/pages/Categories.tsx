@@ -1,12 +1,10 @@
 import { useMemo } from "react";
-import { motion } from "framer-motion";
 import { ArrowRight, Scale, Search } from "lucide-react";
 import { Link } from "react-router";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import StampBadge from "@/components/StampBadge";
+import HarbourBanner from "@/components/HarbourBanner";
 import CategoryIndexCard from "@/components/category/CategoryIndexCard";
 import CoverageMatrix from "@/components/category/CoverageMatrix";
-import CountUp from "@/components/category/CountUp";
 import {
   useCategories,
   useInsuranceData,
@@ -18,361 +16,143 @@ import { useSearch } from "@/providers/SearchProvider";
 import { CATEGORY_ORDER } from "@/lib/categories";
 import { POPULAR_COMBOS } from "@/lib/compare-presets";
 
-const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
+function ComparisonLinks() {
+  const { items } = useCompare();
+  const products = useProducts();
+  const basketProducts = items
+    .map((id) => products.find((p) => p.id === id))
+    .filter((p) => p !== undefined);
 
-/** 熱門比較組合（一撳直入比較工具） */
-
-/** h1 詞級／字級進場 */
-function AnimatedTitle({ text }: { text: string }) {
-  const chars = [...text];
   return (
-    <h1 className="display-2 text-ink" aria-label={text}>
-      {chars.map((ch, i) => (
-        <motion.span
-          key={`${ch}-${i}`}
-          aria-hidden="true"
-          className="inline-block"
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: EASE_OUT_EXPO, delay: 0.1 + i * 0.045 }}
-        >
-          {ch === " " ? " " : ch}
-        </motion.span>
-      ))}
-    </h1>
+    <aside className="flex min-w-0 flex-col gap-4 rounded-2xl bg-ink p-5 text-paper">
+      <h2 className="font-sans text-xl font-bold tracking-tight text-paper">並排睇保障</h2>
+      {basketProducts.length ? (
+        <ul className="space-y-1 text-sm">
+          {basketProducts.map((p) => (
+            <li key={p.id} className="break-words">{p.insurer_zh} {p.product_name_zh || p.product_name}</li>
+          ))}
+        </ul>
+      ) : (
+        <p>揀最多 {COMPARE_LIMIT} 份同類產品，逐項對照保障、上限同不保事項。</p>
+      )}
+      <Link
+        to="/compare"
+        className="inline-flex min-h-11 w-fit items-center gap-2 rounded-xl bg-amber-wash px-4 font-bold text-ink transition-colors hover:bg-paper"
+      >
+        <Scale size={18} aria-hidden="true" />
+        {basketProducts.length ? `繼續比較（${basketProducts.length} 份）` : "去比較工具"}
+      </Link>
+      <div className="mt-auto border-t border-paper/25 pt-3">
+        <p className="text-sm font-bold">比較示例（非推薦）</p>
+        <ul>
+          {POPULAR_COMBOS.map((combo) => (
+            <li key={combo.categoryId}>
+              <Link
+                to={`/compare?ids=${combo.ids.join(",")}`}
+                className="flex min-h-8 items-center justify-between gap-2 py-1 text-sm underline-offset-4 hover:underline"
+              >
+                {combo.label}
+                <ArrowRight size={15} className="shrink-0" aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </aside>
   );
 }
 
-/** 大卡網格排位（categories.md S2）：home 跨 7、medical 跨 5、高端跨 6、Top-up 跨 6、其餘 4，宣傳卡跨 8 */
-const GRID_ORDER: { id: string; span: string }[] = [
-  { id: "home", span: "lg:col-span-7" },
-  { id: "medical", span: "lg:col-span-5" },
-  { id: "high-end-medical", span: "lg:col-span-6" },
-  { id: "top-up-medical", span: "lg:col-span-6" },
-  { id: "travel", span: "lg:col-span-4" },
-  { id: "life", span: "lg:col-span-4" },
-  { id: "critical-illness", span: "lg:col-span-4" },
-  { id: "accident", span: "lg:col-span-4" },
-  { id: "motor", span: "lg:col-span-4" },
-  { id: "domestic-helper", span: "lg:col-span-4" },
-  { id: "pet", span: "lg:col-span-4" },
-];
-
-/** 類別總覽 `/categories`（design/categories.md S1–S5） */
 export default function Categories() {
-  const { loading, generatedAt } = useInsuranceData();
+  const { loading, generatedAt, error } = useInsuranceData();
   const categories = useCategories();
   const insurers = useInsurers();
-  const allProducts = useProducts();
+  const products = useProducts();
   const search = useSearch();
-  const compare = useCompare();
 
-  /** 比較籃入面嘅產品（動態顯示喺比較工具卡） */
-  const basketProducts = useMemo(
-    () =>
-      compare.items
-        .map((id) => allProducts.find((p) => p.id === id))
-        .filter((p): p is NonNullable<typeof p> => Boolean(p)),
-    [compare.items, allProducts],
-  );
-
-  const premiumTotal = useMemo(
-    () => allProducts.filter((p) => p.premium_available).length,
-    [allProducts],
-  );
-  const medicalProducts = allProducts.filter((p) => p.category === "medical");
-  const motorProducts = allProducts.filter((p) => p.category === "motor");
-  const medicalWithPremium = medicalProducts.filter((p) => p.premium_available).length;
-
-  const productsByCat = useMemo(() => {
-    const map = new Map<string, typeof allProducts>();
-    for (const p of allProducts) {
-      const arr = map.get(p.category) ?? [];
-      arr.push(p);
-      map.set(p.category, arr);
+  const insurersByCategory = useMemo(() => {
+    const map = new Map<string, Set<string>>();
+    for (const product of products) {
+      const names = map.get(product.category) ?? new Set<string>();
+      names.add(product.insurer);
+      map.set(product.category, names);
     }
     return map;
-  }, [allProducts]);
+  }, [products]);
 
-  const insurerCountByCat = useMemo(() => {
-    const map = new Map<string, number>();
-    for (const [cat, list] of productsByCat) {
-      map.set(cat, new Set(list.map((p) => p.insurer)).size);
-    }
-    return map;
-  }, [productsByCat]);
-
-  const categoryIndex = useMemo(() => {
-    const map = new Map<string, number>();
-    CATEGORY_ORDER.forEach((id, i) => map.set(id, i));
-    return map;
-  }, []);
+  const premiumTotal = products.filter((p) => p.premium_available).length;
+  const medical = products.filter((p) => p.category === "medical");
+  const motor = products.filter((p) => p.category === "motor");
 
   return (
     <>
-      {/* ── S1 頁首 ─────────────────────────────────────────── */}
-      <section className="pb-16 pt-24 max-md:pb-12 max-md:pt-14">
-        <div className="site-container">
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.4 }}
-          >
-            <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "保險類別" }]} />
-          </motion.div>
+      <HarbourBanner scene="categories">
+        <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "保險類別" }]} />
+        <h1>按類別揀保險</h1>
+        <p>揀一類保障，比較參考保費同條款。投保前記得核對保險公司嘅最新文件。</p>
+        {!loading && !error && (
+          <p className="text-sm tabular-nums">
+            {categories.length} 個類別，{products.length} 份產品，{insurers.length} 間公司（按站內名稱計）。
+          </p>
+        )}
+      </HarbourBanner>
 
-          <div className="mt-8 flex items-start justify-between gap-8">
-            <div className="min-w-0">
-              <motion.p
-                className="eyebrow mb-5 text-ink-faint"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, ease: EASE_OUT_EXPO }}
-              >
-                ALL CATEGORIES · 保險類別
-              </motion.p>
-              <AnimatedTitle text={`${categories.length || "—"} 大類別，逐類格價。`} />
-              <motion.p
-                className="mt-6 max-w-[36em] text-ink-soft"
-                initial={{ opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.65, ease: EASE_OUT_EXPO, delay: 0.35 }}
-              >
-                同類產品並排：保費、保障、上限、條款及不保，整理自官方快照；現行條款請核對原文。
-              </motion.p>
-              <motion.p
-                className="mt-6 border-t pt-4 text-small text-ink-soft"
-                style={{ borderColor: "var(--line)" }}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.5, delay: 0.5 }}
-              >
-                共 <span className="font-grotesk font-bold text-ink">{allProducts.length || "—"}</span> 份產品
-                <span className="mx-2 text-ink-faint">｜</span>
-                <span className="font-grotesk font-bold text-ink">{insurers.length || "—"}</span> 間保險公司（站內鍵值）
-                <span className="mx-2 text-ink-faint">｜</span>
-                資料快照：<span className="font-grotesk font-bold text-ink">{generatedAt}</span>
-              </motion.p>
-            </div>
-            <motion.div
-              className="hidden shrink-0 opacity-80 md:block"
-              initial={{ scale: 1.6, rotate: -8, opacity: 0 }}
-              animate={{ scale: 1, rotate: 0, opacity: 0.8 }}
-              transition={{ duration: 0.35, ease: [0.34, 1.56, 0.64, 1], delay: 0.6 }}
-            >
-              <StampBadge variant="ink" size={96} />
-            </motion.div>
-          </div>
+      {loading || error ? (
+        <div role="status" className="site-container min-h-[50vh] py-10 text-ink-soft">
+          {error ? "暫時未能顯示保險類別。" : "載入保險類別中…"}
         </div>
-      </section>
-
-      {/* ── S2 類別大卡列表 ─────────────────────────────────── */}
-      <section className="pb-24 max-md:pb-16">
-        <div className="site-container">
-          {loading ? (
-            <div className="grid grid-cols-1 gap-6 fold:grid-cols-2 lg:grid-cols-12">
-              {Array.from({ length: 6 }).map((_, i) => (
-                <div
-                  key={i}
-                  className="h-[320px] animate-pulse rounded-card bg-paper-2 lg:col-span-4"
+      ) : (
+        <>
+          <section className="site-container grid gap-x-6 gap-y-7 py-8 fold:grid-cols-2 lg:grid-cols-3 md:py-12" aria-label="保險類別">
+            {CATEGORY_ORDER.map((id) => {
+              const category = categories.find((c) => c.id === id);
+              if (!category) return null;
+              return (
+                <CategoryIndexCard
+                  key={id}
+                  category={category}
+                  insurerCount={insurersByCategory.get(id)?.size ?? 0}
                 />
-              ))}
+              );
+            })}
+            <ComparisonLinks />
+          </section>
+
+          <section className="bg-sky-wash py-10 md:py-16">
+            <div className="site-container grid items-start gap-7 lg:grid-cols-12">
+              <div className="lg:col-span-4">
+                <h2 className="h3-style text-ink">邊間公司有呢類保險？</h2>
+                <p className="mt-3 text-ink-soft">彩色格代表本站收錄咗呢間公司嘅相關產品。撳格仔就可以睇同類產品。</p>
+                <dl className="mt-5 divide-y divide-line text-sm text-ink-soft">
+                  {[
+                    ["有公開保費嘅產品", `${premiumTotal} / ${products.length}`],
+                    ["有公開保費嘅自願醫保", `${medical.filter((p) => p.premium_available).length} / ${medical.length}`],
+                    ["汽車保險（多數需即時報價）", `${motor.length} 份`],
+                    ["資料快照", generatedAt],
+                  ].map(([label, value]) => (
+                    <div key={label} className="flex flex-wrap justify-between gap-x-3 py-3">
+                      <dt>{label}</dt>
+                      <dd className="font-bold tabular-nums text-ink">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <Link to="/insurers" className="mt-4 inline-flex min-h-11 items-center gap-2 font-bold text-jade hover:underline">
+                  睇保險公司名錄 <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+              </div>
+              <div className="min-w-0 rounded-2xl bg-paper p-4 md:p-6 lg:col-span-8">
+                <CoverageMatrix insurers={insurers} categories={categories} products={products} />
+              </div>
             </div>
-          ) : (
-            <div className="grid grid-cols-1 gap-6 fold:grid-cols-2 lg:grid-cols-12">
-              {GRID_ORDER.map(({ id, span }, i) => {
-                const category = categories.find((c) => c.id === id);
-                if (!category) return null;
-                return (
-                  <motion.div
-                    key={id}
-                    className={span}
-                    initial={{ opacity: 0, y: 40 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, margin: "-15% 0px" }}
-                    transition={{ duration: 0.7, ease: EASE_OUT_EXPO, delay: (i % 3) * 0.09 }}
-                  >
-                    <CategoryIndexCard
-                      category={category}
-                      products={productsByCat.get(id) ?? []}
-                      index={categoryIndex.get(id) ?? i}
-                      insurerCount={insurerCountByCat.get(id) ?? 0}
-                      className="h-full"
-                    />
-                  </motion.div>
-                );
-              })}
+          </section>
 
-              {/* 宣傳卡：比較工具（比較籃狀態＋熱門組合） */}
-              <motion.div
-                className="lg:col-span-8"
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-15% 0px" }}
-                transition={{ duration: 0.7, ease: EASE_OUT_EXPO }}
-              >
-                <div className="flex h-full flex-col justify-between gap-6 rounded-card border border-line bg-paper p-8 text-ink shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift">
-                  <div>
-                    <p className="eyebrow mb-4 text-ink-faint">COMPARE TOOL</p>
-                    <h3 className="font-serif text-[26px] font-bold leading-[1.25] text-ink max-md:text-[22px]">
-                      心水產品，並排對照
-                    </h3>
-
-                    {basketProducts.length > 0 ? (
-                      <div className="mt-4">
-                        <p className="text-small text-ink-soft">
-                          你嘅比較籃有{" "}
-                          <span className="font-grotesk font-bold text-ink">
-                            {basketProducts.length}/{COMPARE_LIMIT}
-                          </span>{" "}
-                          份產品：
-                        </p>
-                        <div className="mt-2.5 flex flex-wrap gap-1.5">
-                          {basketProducts.map((p) => (
-                            <span
-                              key={p.id}
-                              className="chip border border-line bg-paper-2 text-ink"
-                            >
-                              {p.insurer_zh} {p.product_name_zh || p.product_name}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    ) : (
-                      <p className="mt-3 max-w-[32em] text-small text-ink-soft">
-                        喺任何類別揀最多 {COMPARE_LIMIT} 份產品，保障逐項對齊，一個表睇晒分別。
-                      </p>
-                    )}
-
-                    {/* 熱門比較組合 */}
-                    <p className="mt-5 text-[12px] font-bold uppercase tracking-[0.14em] text-ink-soft">
-                      熱門比較組合
-                    </p>
-                    <ul className="mt-2.5 flex flex-col gap-2">
-                      {POPULAR_COMBOS.map((combo) => (
-                        <li key={combo.label}>
-                          <Link
-                            to={`/compare?ids=${combo.ids.join(",")}`}
-                            className="group/link inline-flex items-center gap-2 text-small font-medium text-ink transition-colors hover:text-red"
-                          >
-                            <span className="h-1.5 w-1.5 rounded-full bg-red" aria-hidden="true" />
-                            <span className="underline-offset-4 group-hover/link:underline">
-                              {combo.label}
-                            </span>
-                            <ArrowRight
-                              size={13}
-                              className="text-ink-faint transition-transform duration-300 group-hover/link:translate-x-1 group-hover/link:text-red"
-                            />
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <Link
-                    to="/compare"
-                    className="group inline-flex w-fit items-center gap-2 rounded-[10px] bg-red px-6 py-3 font-bold text-paper transition-colors duration-300 hover:bg-red-deep"
-                  >
-                    <Scale size={16} />
-                    {basketProducts.length > 0 ? `繼續比較（${basketProducts.length} 份）` : "去比較工具"}
-                    <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-                </div>
-              </motion.div>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* ── S3 快速統計橫帶 ─────────────────────────────────── */}
-      <motion.section
-        className="border-y bg-paper-2"
-        style={{ borderColor: "var(--line)" }}
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        viewport={{ once: true, margin: "-15% 0px" }}
-        transition={{ duration: 0.5 }}
-      >
-        <div className="site-container grid grid-cols-2 gap-y-10 py-14 lg:grid-cols-4">
-          <div className="flex flex-col items-center gap-2 text-center">
-            <p className="text-stat text-jade">
-              <CountUp to={premiumTotal || 0} />
-              <span className="text-ink-faint"> / {allProducts.length || "—"}</span>
-            </p>
-            <p className="text-small text-ink-soft">份產品有官方公開保費（站內快照）</p>
-          </div>
-          <div className="flex flex-col items-center gap-2 text-center">
-            <p className="text-stat text-jade">
-              <CountUp to={medicalWithPremium || 0} duration={1.4} />
-              <span className="text-ink-faint"> / {medicalProducts.length || "—"}</span>
-            </p>
-            <p className="text-small text-ink-soft">自願醫保產品有公開保費欄位（並非全部）</p>
-          </div>
-          <div className="flex flex-col items-center gap-2 text-center">
-            <p className="text-stat text-amber">
-              <CountUp to={motorProducts.length || 0} duration={1.6} />
-            </p>
-            <p className="text-small text-ink-soft">類汽車保險產品（多數需即時報價）</p>
-          </div>
-          <div className="flex flex-col items-center gap-2 text-center">
-            <p className="font-grotesk text-[clamp(28px,3.4vw,40px)] font-bold leading-none text-ink">
-              {generatedAt}
-            </p>
-            <p className="text-small text-ink-soft">資料快照日期</p>
-          </div>
-        </div>
-      </motion.section>
-
-      {/* ── S4 類別 × 公司覆蓋矩陣 ──────────────────────────── */}
-      <section className="py-24 max-md:py-16">
-        <div className="site-container grid grid-cols-1 gap-12 lg:grid-cols-12">
-          <motion.div
-            className="lg:col-span-4"
-            initial={{ opacity: 0, y: 28 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-20% 0px" }}
-            transition={{ duration: 0.7, ease: EASE_OUT_EXPO }}
-          >
-            <p className="eyebrow mb-4 text-ink-faint">COVERAGE MAP</p>
-            <h2 className="display-2 text-ink">邊間公司，保邊啲？</h2>
-            <p className="mt-5 max-w-[38em] text-ink-soft">
-              {insurers.length || "—"} 間公司 × {categories.length || "—"} 個類別嘅覆蓋一覽。點格仔可以直接去該類別嘅產品列表。
-            </p>
-          </motion.div>
-          <motion.div
-            className="rounded-card border bg-paper p-6 shadow-card lg:col-span-8"
-            style={{ borderColor: "var(--line)" }}
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-15% 0px" }}
-            transition={{ duration: 0.7, ease: EASE_OUT_EXPO }}
-          >
-            <CoverageMatrix insurers={insurers} categories={categories} products={allProducts} />
-          </motion.div>
-        </div>
-      </section>
-
-      {/* ── S5 底部 CTA ─────────────────────────────────────── */}
-      <motion.section
-        className="pb-24 pt-4 text-center max-md:pb-16"
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-15% 0px" }}
-        transition={{ duration: 0.6, ease: EASE_OUT_EXPO }}
-      >
-        <div className="site-container flex flex-col items-center gap-7">
-          <h3 className="h3-style text-ink">搵到想看嘅類別未？</h3>
-          <div className="flex flex-wrap items-center justify-center gap-4">
+          <section className="site-container flex flex-wrap items-center justify-center gap-5 py-12">
+            <h2 className="h3-style text-ink">已經有心水產品？</h2>
             <button type="button" onClick={search.openSearch} className="btn-primary">
-              <Search size={17} />
-              ⌘K 搜尋產品
+              <Search size={17} aria-hidden="true" /> 搜尋產品
             </button>
-            <Link to="/insurers" className="btn-ghost">
-              睇保險公司名錄
-            </Link>
-          </div>
-        </div>
-      </motion.section>
+          </section>
+        </>
+      )}
     </>
   );
 }

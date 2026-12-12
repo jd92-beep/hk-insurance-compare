@@ -27,7 +27,6 @@ import { quotePathway } from "@/lib/quote-pathway";
 import VerifiedPromotion from "@/components/VerifiedPromotion";
 import TiltCard from "@/components/fx/TiltCard";
 import Card3DGem from "@/components/fx/Card3DGem";
-import { SketchFrame } from "@/components/fx/Sketch";
 import { cn } from "@/lib/utils";
 
 /** Separate links/buttons: selecting text, opening details and using a keyboard never navigates the card accidentally. */
@@ -66,25 +65,18 @@ export default function ProductCard({
   const pathway = useMemo(() => quotePathway(product), [product]);
 
   return (
-    <TiltCard max={10} glare sketch={highlightColor} className={cn("h-full rounded-card", className)}>
+    <TiltCard glare={false} className={cn("h-full rounded-card", className)}>
       <article
-        className="depth-surface card-accent sketch-card group relative flex h-full cursor-pointer flex-col overflow-hidden border bg-paper"
+        className="depth-surface card-accent rounded-2xl group relative flex h-full cursor-pointer flex-col overflow-hidden border bg-paper"
         style={{ "--accent": highlightColor } as React.CSSProperties}
         aria-label={`${product.insurer_zh} ${title}`}
         onClick={(e) => handleCardClickNavigation(e, detailHref, navigate)}
       >
-        <SketchFrame color={highlightColor} />
-        {/* hand-drawn brush stroke in the card colour */}
-        <div className="relative depth-z-bar" aria-hidden="true">
-          <svg viewBox="0 0 300 14" preserveAspectRatio="none" className="block h-3.5 w-full">
-            <path d="M0 6 C 40 2 80 10 130 6 S 220 2 300 7 L300 0 L0 0Z" fill={highlightColor} />
-            <path d="M4 9 C 60 5 120 12 180 8 S 260 6 296 10" fill="none" stroke={highlightColor} strokeOpacity=".45" strokeWidth="2" strokeLinecap="round" />
-          </svg>
-        </div>
+        <div className="depth-z-bar h-1 shrink-0" aria-hidden="true" style={{ backgroundColor: highlightColor }} />
         {categoryLabel && (
           <span
-            className="absolute left-4 top-[18px] z-[2] -rotate-2 rounded-md px-2 py-0.5 font-serif text-[12px] font-bold text-white shadow-[0_2px_0_rgba(0,0,0,.15)] md:left-5"
-            style={{ background: highlightColor }}
+            className="absolute left-4 top-[18px] z-[2] rounded-md px-2 py-0.5 text-[13px] font-bold text-ink md:left-5"
+            style={{ background: "var(--paper-2)" }}
           >
             {categoryLabel}
           </span>

@@ -14,7 +14,6 @@ import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
 import { deriveCardSellingPoints } from "@/lib/product-card-data";
 import Card3DGem from "@/components/fx/Card3DGem";
 import TiltCard from "@/components/fx/TiltCard";
-import { SketchFrame } from "@/components/fx/Sketch";
 import { cn } from "@/lib/utils";
 
 /**
@@ -149,19 +148,14 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
     : item.product.premium_range;
 
   return (
-    <TiltCard max={10} glare sketch={highlightColor} className="h-full rounded-card">
+    <TiltCard glare={false} className="h-full rounded-card">
       <article
-        className="depth-surface card-accent sketch-card group relative flex h-full cursor-pointer flex-col justify-between overflow-hidden border bg-paper"
+        className="depth-surface card-accent rounded-2xl group relative flex h-full cursor-pointer flex-col justify-between overflow-hidden border bg-paper"
         style={{ "--accent": highlightColor } as React.CSSProperties}
         aria-label={`${item.insurerZh} ${item.title}`}
         onClick={(e) => handleCardClickNavigation(e, detailHref, navigate)}
       >
-        <SketchFrame color={highlightColor} />
-        <div className="relative depth-z-bar" aria-hidden="true">
-          <svg viewBox="0 0 300 14" preserveAspectRatio="none" className="block h-3.5 w-full">
-            <path d="M0 6 C 40 2 80 10 130 6 S 220 2 300 7 L300 0 L0 0Z" fill={highlightColor} />
-          </svg>
-        </div>
+        <div className="depth-z-bar h-1 shrink-0" aria-hidden="true" style={{ backgroundColor: highlightColor }} />
         <div className="p-5 md:p-6 flex flex-col justify-between h-full">
           <div>
             <div className="flex items-start justify-between gap-2">

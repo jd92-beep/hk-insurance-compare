@@ -1,3 +1,5 @@
+import HarbourBanner from "@/components/HarbourBanner";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Check, Copy, ExternalLink, FileText, HelpCircle, Layers, Search } from "lucide-react";
@@ -181,15 +183,11 @@ export default function Documents() {
   };
 
   return (
-    <div className="site-container py-10 md:py-16">
-      <div className="mb-8 max-w-3xl">
-        <p className="eyebrow text-jade">PDF 中心 · SOURCE LIBRARY</p>
-        <h1 className="mt-3 font-serif text-4xl font-bold leading-tight md:text-5xl">
-          原文，逐條對照。
-        </h1>
-        <p className="mt-4 leading-relaxed text-ink-soft">
-          揀一項保障或條款去對原文。有已核對摘錄嘅文件會跳到高亮位置。最新版本可由官方來源核對。
-        </p>
+    <>
+      <HarbourBanner scene="documents" compact>
+        <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "PDF 中心" }]} />
+        <h1>核對保單原文</h1>
+        <p>揀一項保障或條款，對照文件同頁碼。有已核對摘錄嘅文件會跳到高亮位置。最新版本請向官方核對。</p>
         <button
           type="button"
           onClick={() => setReplayTour((n) => n + 1)}
@@ -197,8 +195,8 @@ export default function Documents() {
         >
           <HelpCircle size={15} /> 點樣用？睇 3 步教學
         </button>
-      </div>
-
+      </HarbourBanner>
+      <div className="site-container py-8">
       {!loading && products.length > 0 && (replayTour > 0 || !directEntry) &&
         <PdfCenterTour key={replayTour} force={replayTour > 0} />}
 
@@ -498,6 +496,7 @@ export default function Documents() {
           )}
         </section>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

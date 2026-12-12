@@ -2,31 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
-/*
- * 陽光紙本 Sunlit Paper — design system
- * Theme: insurance comparison · healthy life · family love · sunshine.
- * Realistic light & soft shadows  ×  hand-drawn pencil lines  ×  paper fibre texture.
- * Token *names* (paper/ink/red/jade/amber) are kept so every page re-skins from here:
- *   red = coral sunset (action) · jade = leaf (health) · amber = sunshine · sky = open sky.
- */
+/* 維港晨光: deep blue ink, jade actions, warm pigments for cautions and highlights. */
 @layer base {
   :root {
-    --paper: #FCFCFA;
-    --paper-2: #F4F3EF;
-    --paper-3: #E9E6DF;
-    --ink: #2E2A45;
-    --ink-soft: #5F5A72;
-    --ink-faint: #958FA3;
-    --line: rgba(46, 42, 69, 0.12);
-    --line-strong: rgba(46, 42, 69, 0.26);
-    --red: #E4573D;
-    --red-deep: #C2412A;
-    --red-wash: #FDE7DE;
-    --jade: #3F9A5B;
-    --jade-wash: #E4F3E1;
-    --amber: #F2A71B;
+    --paper: #F9FCFD;
+    --paper-2: #EDF6F7;
+    --paper-3: #DCECEF;
+    --ink: #123650;
+    --ink-soft: #39596A;
+    --ink-faint: #526B79;
+    --line: rgba(18, 54, 80, 0.12);
+    --line-strong: rgba(18, 54, 80, 0.26);
+    --red: #B83E29;
+    --red-deep: #96301F;
+    --red-wash: #FFEBE4;
+    --jade: #00695E;
+    --jade-wash: #DFF5EE;
+    --amber: #995400;
     --amber-wash: #FFF2D2;
-    --sky: #4E9EDB;
+    --sky: #126A96;
     --sky-wash: #E2F0FB;
     --sun-glow: #FFD36B;
 
@@ -35,44 +29,44 @@
     --cat-life: #8A6BC4;
     --cat-critical-illness: #E25B5B;
     --cat-accident: #E39A12;
-    --cat-medical: #3F9A5B;
+    --cat-medical: #00695E;
     --cat-motor: #5A6680;
     --cat-domestic-helper: #C46BA8;
     --cat-pet: #F0843F;
 
     --ease-paper: cubic-bezier(0.22, 1, 0.36, 1);
     --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-    --shadow-warm: 120, 80, 30;
+    --shadow-warm: 18, 54, 80;
 
     /* ── shadcn/ui variables (remapped) ─────────────────── */
-    --background: 60 14% 99%;
-    --foreground: 248 24% 22%;
+    --background: 195 40% 98%;
+    --foreground: 205 63% 19%;
     --card: 0 0% 100%;
-    --card-foreground: 248 24% 22%;
+    --card-foreground: 205 63% 19%;
     --popover: 0 0% 100%;
-    --popover-foreground: 248 24% 22%;
-    --primary: 9 75% 57%;
+    --popover-foreground: 205 63% 19%;
+    --primary: 174 100% 21%;
     --primary-foreground: 39 100% 97%;
     --secondary: 45 14% 95%;
-    --secondary-foreground: 248 24% 22%;
+    --secondary-foreground: 205 63% 19%;
     --muted: 45 14% 95%;
     --muted-foreground: 252 10% 40%;
     --accent: 41 100% 91%;
-    --accent-foreground: 248 24% 22%;
+    --accent-foreground: 205 63% 19%;
     --destructive: 9 75% 50%;
     --destructive-foreground: 39 100% 97%;
-    --border: 248 24% 22% / 0.12;
-    --input: 248 24% 22% / 0.22;
-    --ring: 38 89% 53%;
+    --border: 205 63% 19% / 0.12;
+    --input: 205 63% 19% / 0.22;
+    --ring: 174 100% 21%;
     --radius: 0.9rem;
-    --sidebar-background: 60 14% 99%;
-    --sidebar-foreground: 248 24% 22%;
-    --sidebar-primary: 9 75% 57%;
+    --sidebar-background: 195 40% 98%;
+    --sidebar-foreground: 205 63% 19%;
+    --sidebar-primary: 174 100% 21%;
     --sidebar-primary-foreground: 39 100% 97%;
     --sidebar-accent: 45 14% 95%;
-    --sidebar-accent-foreground: 248 24% 22%;
-    --sidebar-border: 248 24% 22% / 0.12;
-    --sidebar-ring: 38 89% 53%;
+    --sidebar-accent-foreground: 205 63% 19%;
+    --sidebar-border: 205 63% 19% / 0.12;
+    --sidebar-ring: 174 100% 21%;
   }
 }
 
@@ -90,29 +84,12 @@
     font-size: 16px;
     line-height: 1.8;
     letter-spacing: 0.01em;
-    /* warm morning light that falls from the top-right corner */
-    background-image:
-      radial-gradient(1200px 700px at 100% -10%, rgba(255, 214, 120, 0.12), transparent 60%),
-      radial-gradient(900px 600px at -10% 110%, rgba(78, 158, 219, 0.05), transparent 60%);
-  }
-
-  /* 全站紙纖維紋理：multiply 疊加，暖色調 */
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: 60;
-    pointer-events: none;
-    background-image: url("/textures/paper-fiber.svg");
-    background-size: 420px 420px;
-    opacity: 0.1;
-    /* own compositor layer, no blending: scrolling never repaints the grain */
-    will-change: transform;
+    font-variant-numeric: tabular-nums;
   }
 
   h1, h2, h3, h4 {
-    @apply font-serif;
-    letter-spacing: 0.02em;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
   }
 
   ::selection {
@@ -121,7 +98,8 @@
   }
 
   :focus-visible {
-    outline: 2.5px solid var(--amber);
+    outline: 3px solid #00746a;
+    box-shadow: 0 0 0 3px white;
     outline-offset: 3px;
     border-radius: 8px;
   }
@@ -175,8 +153,8 @@ html, body, #root {
     letter-spacing: 0.02em;
   }
   .display-2 {
-    font-weight: 700;
-    font-size: clamp(30px, 4.4vw, 52px);
+    font-weight: 800;
+    font-size: clamp(28px, 3.3vw, 44px);
     line-height: 1.2;
     letter-spacing: 0.02em;
   }
@@ -213,42 +191,14 @@ html, body, #root {
     border-color: var(--line);
   }
 
-  /* 主按鈕：陽光漸變紙片，按落去有實體「壓紙」感 */
-  .btn-primary {
-    @apply relative inline-flex h-[52px] items-center justify-center gap-2 rounded-full px-8 font-sans font-extrabold text-white;
-    background: linear-gradient(135deg, #F7B733 0%, #F08A3E 48%, #E4573D 100%);
-    box-shadow:
-      inset 0 1.5px 0 rgba(255, 255, 255, 0.45),
-      inset 0 -3px 0 rgba(150, 50, 20, 0.25),
-      0 4px 0 #B8432B,
-      0 14px 26px -10px rgba(228, 87, 61, 0.6);
-    text-shadow: 0 1px 0 rgba(150, 50, 20, 0.35);
-    transition: transform 0.25s var(--ease-spring), box-shadow 0.25s ease, filter 0.25s ease;
+  .btn-primary, .btn-ghost, .btn-outline {
+    @apply relative inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-6 py-2 font-bold;
+    transition: background-color .18s, color .18s, border-color .18s;
   }
-  .btn-primary:hover {
-    transform: translateY(-2px) rotate(-0.6deg);
-    filter: saturate(1.08) brightness(1.03);
-    box-shadow:
-      inset 0 1.5px 0 rgba(255, 255, 255, 0.5),
-      inset 0 -3px 0 rgba(150, 50, 20, 0.25),
-      0 6px 0 #B8432B,
-      0 22px 34px -12px rgba(228, 87, 61, 0.65);
-  }
-  .btn-primary:active {
-    transform: translateY(3px);
-    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.4), 0 1px 0 #B8432B, 0 6px 12px -6px rgba(228, 87, 61, 0.5);
-  }
-  .btn-ghost,
-  .btn-outline {
-    @apply relative inline-flex h-[52px] items-center justify-center gap-2 rounded-full border-2 bg-paper/70 px-8 font-sans font-extrabold text-ink backdrop-blur-sm;
-    border-color: var(--ink);
-    box-shadow: 0 4px 0 var(--ink);
-    transition: transform 0.25s var(--ease-spring), box-shadow 0.25s ease, background-color 0.25s ease;
-  }
-  .btn-ghost:hover,
-  .btn-outline:hover { background: var(--amber-wash); transform: translateY(-2px) rotate(0.6deg); box-shadow: 0 6px 0 var(--ink); }
-  .btn-ghost:active,
-  .btn-outline:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+  .btn-primary { color: white; background-color: var(--jade); }
+  .btn-primary:hover { background-color: #00564d; }
+  .btn-ghost, .btn-outline { border: 1px solid var(--line-strong); background-color: white; color: var(--ink); }
+  .btn-ghost:hover, .btn-outline:hover { background-color: var(--jade-wash); border-color: var(--jade); }
 
   .chip {
     @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-small font-medium;
@@ -352,7 +302,7 @@ html, body, #root {
     content: "";
     position: absolute;
     inset: 5px;
-    border: 1.3px solid rgba(46, 42, 69, 0.16);
+    border: 1.3px solid rgba(18, 54, 80, 0.16);
     border-radius: 20px 14px 22px 12px / 12px 22px 14px 20px;
     transform: rotate(-0.35deg);
     pointer-events: none;
@@ -393,20 +343,7 @@ html, body, #root {
   .perspective-1000 { perspective: 1000px; }
   .perspective-card { perspective: 1200px; }
 
-  /* depth cards get a pencil frame inside the paper sheet */
-  .depth-card,
-  .depth-surface {
-    position: relative;
-  }
-  .depth-card::before,
-  .depth-surface::before {
-    content: "";
-    position: absolute;
-    inset: 4px;
-    border: 1.2px solid rgba(46, 42, 69, 0.1);
-    border-radius: 18px 13px 20px 12px / 12px 20px 13px 18px;
-    pointer-events: none;
-  }
+  .depth-card, .depth-surface { position: relative; }
 }
 
 :root {
@@ -417,54 +354,24 @@ html, body, #root {
   --depth-z-icon: 22px;
 }
 
-/* Paper sheet card shell — realistic warm shadow stack, fibre texture, text stays crisp at rest */
-.depth-surface,
-.depth-card,
-.shadow-card {
-  background-image:
-    linear-gradient(160deg, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 38%),
-    url("/textures/paper-fiber.svg"),
-    linear-gradient(180deg, #FFFFFF 0%, var(--paper, #FCFCFA) 100%);
-  background-size: auto, 420px 420px, auto;
-  background-blend-mode: normal, multiply, normal;
+.depth-card, .depth-surface, .shadow-card {
+  background-color: white;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  border-color: rgba(46, 42, 69, 0.16);
+  border-top-color: rgba(255, 255, 255, 0.95);
+  border-bottom-color: rgba(46, 42, 69, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 4px 18px rgba(18,54,80,.055);
+  transition: border-color .2s, box-shadow .2s;
+}
+.depth-card { transform-style: flat; }
+.depth-card:hover, .depth-surface:hover {
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.95),
-    0 1px 0 #EDEAE4,
-    0 2px 0 #E7E3DC,
-    0 3px 0 #E1DCD4,
-    0 4px 0 #DBD6CD,
-    0 5px 0 #D5CFC5,
-    0 1px 1px rgba(var(--shadow-warm), 0.08),
-    0 6px 10px -6px rgba(var(--shadow-warm), 0.18),
     0 18px 30px -16px rgba(var(--shadow-warm), 0.3),
     0 34px 60px -30px rgba(var(--shadow-warm), 0.28);
-  transition: transform 0.35s var(--ease-paper), box-shadow 0.35s ease;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
 }
-/* Always flat: hover is a 2D lift so text keeps pixel snapping (no 3D resampling blur) */
-.depth-card { transform-style: flat; }
-.group:hover > .depth-surface,
-.group:hover > .depth-card,
-.depth-surface:hover,
-.depth-card:hover,
-.tilt-stage:hover .tilt-face-card > :is(.depth-card, .depth-surface, .shadow-card) {
-  transform: translateY(-6px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.98),
-    0 1px 0 #EDEAE4,
-    0 2px 0 #E7E3DC,
-    0 3px 0 #E1DCD4,
-    0 4px 0 #DBD6CD,
-    0 5px 0 #D5CFC5,
-    0 6px 0 #CFC9BE,
-    0 7px 0 #C9C2B6,
-    0 2px 2px rgba(var(--shadow-warm), 0.08),
-    0 12px 18px -10px rgba(var(--shadow-warm), 0.22),
-    0 30px 46px -20px rgba(var(--shadow-warm), 0.36),
-    0 50px 80px -40px rgba(242, 167, 27, 0.35);
-}
+
 /* depth-z-* accents stay in the card plane (no translateZ) so hover never creates a blurry 3D layer */
 .depth-z-bar, .depth-z-icon, .depth-z-chip { position: relative; }
 .tilt-glare {
@@ -474,40 +381,6 @@ html, body, #root {
   transition: opacity 0.3s ease;
 }
 .tilt-stage:hover .tilt-glare { opacity: 1; }
-/* hand-drawn cards: pencil-hatched cast shadow stays on the table while the card lifts */
-.tilt-sketch::before {
-  content: "";
-  position: absolute;
-  inset: 12px -8px -10px 10px;
-  z-index: -1;
-  border-radius: 26px 16px 28px 14px / 14px 28px 16px 26px;
-  background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--sketch) 55%, transparent) 0 1.4px, transparent 1.4px 6px);
-  opacity: 0.6;
-  transition: opacity 0.35s ease, transform 0.35s var(--ease-paper);
-  pointer-events: none;
-}
-.tilt-sketch:hover::before { opacity: 0.85; transform: translate(3px, 4px); }
-/* the SVG pencil outline replaces the crisp CSS border and the inner frame */
-.sketch-card { border-color: transparent !important; }
-.sketch-card::before { display: none; }
-.sketch-card { border-radius: 22px 16px 24px 14px / 14px 24px 16px 22px; }
-
-/* subgrid cards (insurer index): five rows aligned across a grid row; every wrapper passes the tracks through */
-.subgrid-card,
-.subgrid-card > .tilt-face,
-.subgrid-card > .tilt-face > .tilt-face-card,
-.subgrid-card > .tilt-face > .tilt-face-card > article {
-  display: grid;
-  grid-template-rows: subgrid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-row: span 5;
-  min-width: 0;
-}
-.subgrid-card > .tilt-face,
-.subgrid-card > .tilt-face > .tilt-face-card,
-.subgrid-card > .tilt-face > .tilt-face-card > article { grid-row: 1 / -1; }
-.subgrid-card > .tilt-face > .tilt-face-card > article { row-gap: 12px; }
-
 /* PDF centre tour: marching dashed outline around the highlighted step */
 .tour-ants { animation: tour-ants 1.2s linear infinite; }
 @keyframes tour-ants { to { stroke-dashoffset: -36; } }
@@ -524,14 +397,6 @@ html, body, #root {
 .tilt-face-card > :is(.depth-card, .depth-surface, .shadow-card, article, a) {
   height: 100%;
   box-sizing: border-box;
-}
-/* Card perimeter: soft ink edge with a sunlit top rim */
-.depth-surface,
-.depth-card,
-.shadow-card:not([data-saved-comparisons]) {
-  border-color: rgba(46, 42, 69, 0.16) !important;
-  border-top-color: rgba(255, 255, 255, 0.95) !important;
-  border-bottom-color: rgba(46, 42, 69, 0.22) !important;
 }
 .tilt-stage:focus-within { z-index: 2; }
 .depth-surface > [aria-hidden="true"].h-1,
@@ -590,54 +455,21 @@ html, body, #root {
     0 18px 30px -12px rgba(40, 30, 20, 0.35);
 }
 
-/* ── themed product card (insurer pages): everything follows the category colour ── */
+/* The insurer accent remains the same across category, company and favourite lists. */
 .card-accent {
-  background-image:
-    linear-gradient(180deg, color-mix(in srgb, var(--accent) 9%, #ffffff) 0%, #ffffff 46%),
-    url("/textures/paper-fiber.svg");
-  background-size: auto, 420px 420px;
-  background-blend-mode: normal, multiply;
-  border-color: color-mix(in srgb, var(--accent) 38%, transparent) !important;
-  border-top-color: color-mix(in srgb, var(--accent) 38%, transparent) !important;
-  border-bottom-color: color-mix(in srgb, var(--accent) 55%, transparent) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.95),
-    0 1px 0 color-mix(in srgb, var(--accent) 22%, #ffffff),
-    0 2px 0 color-mix(in srgb, var(--accent) 30%, #ffffff),
-    0 3px 0 color-mix(in srgb, var(--accent) 38%, #ffffff),
-    0 4px 0 color-mix(in srgb, var(--accent) 46%, #ffffff),
-    0 5px 0 color-mix(in srgb, var(--accent) 54%, #ffffff),
-    0 18px 30px -16px rgba(40, 30, 20, 0.35),
-    0 34px 60px -30px color-mix(in srgb, var(--accent) 40%, transparent);
+  background-image: linear-gradient(180deg, color-mix(in srgb, var(--accent) 6%, white), white 40%);
+  border-color: color-mix(in srgb, var(--accent) 25%, white);
 }
-.card-accent::before {
-  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
-  border-style: dashed;
+.card-accent:hover { border-color: var(--accent); }
+
+input[type="search"], .sketch-search {
+  border: 1px solid var(--line-strong);
+  border-radius: .75rem;
+  background-color: white;
 }
-.group:hover > .card-accent,
-.card-accent:hover {
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.98),
-    0 1px 0 color-mix(in srgb, var(--accent) 22%, #ffffff),
-    0 2px 0 color-mix(in srgb, var(--accent) 30%, #ffffff),
-    0 3px 0 color-mix(in srgb, var(--accent) 38%, #ffffff),
-    0 4px 0 color-mix(in srgb, var(--accent) 46%, #ffffff),
-    0 5px 0 color-mix(in srgb, var(--accent) 54%, #ffffff),
-    0 6px 0 color-mix(in srgb, var(--accent) 60%, #ffffff),
-    0 8px 0 color-mix(in srgb, var(--accent) 66%, #ffffff),
-    0 28px 44px -18px rgba(40, 30, 20, 0.4),
-    0 50px 80px -40px color-mix(in srgb, var(--accent) 55%, transparent);
+input[type="search"]:focus-visible, .sketch-search:focus-within {
+  outline: 3px solid var(--jade);
+  outline-offset: 2px;
 }
 
-/* Shared pencil frame: native search controls keep their keyboard/clear behavior. */
-input[type="search"], .sketch-search, [data-sketch-search] {
-  border: 2px solid var(--ink-soft);
-  border-radius: 14px 18px 12px 16px / 17px 12px 18px 13px;
-  background-color: var(--paper);
-  background-image: url('/textures/paper-fiber.svg');
-  box-shadow: 2px 3px 0 color-mix(in srgb, var(--jade) 18%, transparent);
-}
-input[type="search"]:focus-visible, .sketch-search:focus-within, [data-sketch-search]:focus-visible {
-  outline: 3px solid var(--jade);
-  outline-offset: 3px;
-}
+[aria-label="摘要檢索情境快捷鍵"] button { text-wrap: balance; }

@@ -45,18 +45,27 @@ try {
       await checkbox("先睇較低參考保費").check();
       await button("比較呢 5 項保障").click();
       await button("單次旅程").click();
-      await page.getByRole("region", { name: "每日參考保費", exact: true }).waitFor();
-      await page.getByRole("region", { name: "7 日旅程參考保費", exact: true }).waitFor();
+      // The current catalogue has three-day and seven-day examples, not daily quotes.
+      const shortTrip = page.getByRole("region", { name: "3 日旅程參考保費", exact: true });
+      const week = page.getByRole("region", { name: "7 日旅程參考保費", exact: true });
+      await shortTrip.locator('article a[href^="/product/travel-zurich?"]').first().waitFor();
+      await week.waitFor();
       assert.equal(new URL(page.url()).searchParams.get("trip"), "single");
       await page.reload();
-      const daily = page.getByRole("region", { name: "每日參考保費", exact: true });
-      await daily.getByRole("button", { name: "加入比較", exact: true }).first().click();
-      await daily.getByRole("button", { name: "加入比較", exact: true }).first().click();
+      // Each card is a tier, but the comparison tray must receive two distinct products.
+      const expected = ["travel-asia-insurance", "travel-blue-cross"];
+      for (const id of expected) {
+        const cards = week.locator("article").filter({ has: page.locator(`a[href^="/product/${id}?"]`) });
+        await cards.first().getByRole("button", { name: "比較整款產品", exact: true }).click();
+        assert.equal(await cards.getByRole("button", { name: "已加入整款產品", exact: true }).count(), await cards.count());
+        assert.equal(await shortTrip.locator(`a[href^="/product/${id}?"]`).count(), 0);
+      }
       await page.getByRole("button", { name: /開始比較（2\// }).click();
       const compare = page.getByRole("region", { name: "優先比較嘅旅保項目" });
       await compare.waitFor();
       assert.equal(await compare.getByRole("heading", { level: 3 }).count(), 5);
       await page.waitForURL(url => url.searchParams.get("ids")?.split(",").length === 2);
+      assert.deepEqual(new URL(page.url()).searchParams.get("ids").split(",").sort(), expected);
       assert.equal(new URL(page.url()).searchParams.get("must"), "medical");
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false);
       assert.deepEqual(errors, []);

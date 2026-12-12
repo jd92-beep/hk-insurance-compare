@@ -1,6 +1,8 @@
 import { useState } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router";
-import { ArrowRight, Plane } from "lucide-react";
+import { useNavigate, useSearchParams } from "react-router";
+import { ArrowRight } from "lucide-react";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import HarbourBanner from "@/components/HarbourBanner";
 import { emptyPriorities, readPriorities, regionLabels, travelTopics, tripLabels, writePriorities, type Priorities, type TopicId } from "@/lib/travel-priorities";
 
 const selectStyle = "min-h-11 rounded-xl border border-line-strong bg-paper px-3";
@@ -64,30 +66,30 @@ export default function TravelStart() {
 
   const count = priorities.selected.length;
   return (
-    <div className="site-container max-w-4xl py-10 pb-28">
-      <Link to="/" className="text-sm text-ink-soft underline">首頁</Link>
-      <div className="my-6 flex items-center gap-3">
-        <Plane aria-hidden="true" className="shrink-0 text-jade" />
-        <h1 className="font-serif text-3xl font-bold text-ink">幫我揀旅遊保險</h1>
-      </div>
-      <form className="space-y-7 rounded-card border border-line bg-paper p-5 sm:p-8" onSubmit={event => {
+    <>
+      <HarbourBanner scene="travel" compact>
+        <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "揀旅遊保險" }]} />
+        <h1>幫我揀旅遊保險</h1>
+        <p>揀出你關心嘅項目，再對照各款旅保嘅保障上限同索償條件。</p>
+      </HarbourBanner>
+      <form className="site-container space-y-6 pb-24 pt-7 md:pt-9" onSubmit={event => {
         event.preventDefault();
         showResults(priorities);
       }}>
         <fieldset aria-describedby="travel-priority-hint">
-          <legend className="font-serif text-xl font-bold">今次旅行，你最擔心咩事？</legend>
-          <p id="travel-priority-hint" className="mb-3 mt-1 text-sm text-ink-soft">可多選。必需嘅項目可以標記「一定要有」。</p>
-          <div className="grid gap-2 sm:grid-cols-2">
+          <legend className="text-xl font-bold text-ink">今次旅行，你最擔心咩事？</legend>
+          <p id="travel-priority-hint" className="mb-5 mt-1 text-sm text-ink-soft">可多選。必需嘅項目可以標記「一定要有」。</p>
+          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {travelTopics.map(topic => {
               const selected = priorities.selected.includes(topic.id);
               return (
-                <div key={topic.id} className={`flex flex-wrap items-center gap-x-2 rounded-xl border px-3 ${selected ? "border-jade bg-jade-wash" : "border-line"}`}>
-                  <label className="flex min-h-12 flex-1 cursor-pointer items-center gap-2 font-bold">
+                <div key={topic.id} className={`flex flex-wrap items-center gap-x-2 rounded-xl border px-4 py-1 transition-colors ${selected ? "border-jade bg-jade-wash" : "border-line-strong bg-paper hover:border-jade"}`}>
+                  <label className="flex min-h-12 flex-auto cursor-pointer items-center gap-3 font-bold">
                     <input type="checkbox" checked={selected} onChange={() => toggleTopic(topic.id)} className={checkboxStyle} />
                     {topic.concern}
                   </label>
                   {selected && (
-                    <label className="flex min-h-11 cursor-pointer items-center gap-2 text-sm">
+                    <label className="flex min-h-11 cursor-pointer items-center gap-2 text-sm font-bold text-jade">
                       <input type="checkbox" aria-label={`${topic.label}一定要有`} checked={priorities.required.includes(topic.id)}
                         onChange={() => toggleRequirement(topic.id)} className="size-4 accent-[var(--jade)]" />
                       一定要有
@@ -98,9 +100,9 @@ export default function TravelStart() {
             })}
           </div>
         </fieldset>
-        <details className="rounded-xl border border-line px-3">
-          <summary className="min-h-11 cursor-pointer py-3 font-bold">旅程類型、地區及保費排序（選填）</summary>
-          <div className="grid gap-4 sm:grid-cols-2">
+        <details className="border-y border-line py-1">
+          <summary className="min-h-11 cursor-pointer py-3 font-bold text-jade">旅程類型、地區及保費排序（選填）</summary>
+          <div className="grid max-w-3xl gap-4 pb-2 sm:grid-cols-2">
             <label className="grid gap-2 font-bold">
               旅程類型
               <select className={selectStyle} value={trip} onChange={event => setChoice("trip", event.target.value)}>
@@ -125,12 +127,12 @@ export default function TravelStart() {
             <ArrowRight size={16} aria-hidden="true" />
           </button>
           {count > 0 && (
-            <button type="button" className="min-h-11 underline" onClick={() => showResults(emptyPriorities)}>
+            <button type="button" className="min-h-11 font-semibold text-jade underline-offset-4 hover:underline" onClick={() => showResults(emptyPriorities)}>
               未清楚，先睇基本保障
             </button>
           )}
         </div>
       </form>
-    </div>
+    </>
   );
 }

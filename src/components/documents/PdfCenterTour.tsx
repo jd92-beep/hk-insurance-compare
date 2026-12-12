@@ -98,7 +98,7 @@ export default function PdfCenterTour({ force = false }: { force?: boolean }) {
             <motion.rect initial={false} animate={hole} transition={spring} rx={18} fill="#000" />
           </mask>
         </defs>
-        <rect width="100%" height="100%" fill="rgba(24,20,38,.8)" mask="url(#pdf-tour-hole)" />
+        <rect width="100%" height="100%" fill="rgba(12,36,52,.8)" mask="url(#pdf-tour-hole)" />
         <motion.rect
           initial={false}
           animate={{ x: hole.x - 5, y: hole.y - 5, width: hole.width + 10, height: hole.height + 10 }}
@@ -119,10 +119,10 @@ export default function PdfCenterTour({ force = false }: { force?: boolean }) {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0 }}
           transition={{ duration: reduced ? 0 : 0.25 }}
-          className="absolute rounded-[20px_14px_22px_12px/12px_22px_14px_20px] border-2 border-dashed border-white/35 bg-[rgba(24,20,38,.92)] p-5 text-white shadow-2xl"
+          className="absolute rounded-2xl border border-white/35 bg-ink p-5 text-white shadow-2xl"
           style={{ top: place.top, left: place.left, width: CW }}
         >
-          <p className="font-hand text-[22px] font-bold text-amber">
+          <p className="text-sm font-bold text-[#ffd36b]">
             {place.arrow} 第 {step + 1} / {STEPS.length} 步
           </p>
           <Dialog.Title className="mt-1 font-serif text-[24px] font-bold leading-tight">
@@ -134,17 +134,17 @@ export default function PdfCenterTour({ force = false }: { force?: boolean }) {
           <div className="mt-4 flex items-center gap-3">
             <span className="flex gap-1.5" aria-hidden="true">
               {STEPS.map((_, i) => (
-                <span key={i} className={`h-1.5 rounded-full transition-all ${i === step ? "w-6 bg-amber" : "w-1.5 bg-white/40"}`} />
+                <span key={i} className={`h-1.5 rounded-full transition-[width] ${i === step ? "w-6 bg-[#ffd36b]" : "w-1.5 bg-white/40"}`} />
               ))}
             </span>
-            <button type="button" autoFocus className="ml-auto rounded-full bg-white px-4 py-1.5 text-[14px] font-bold text-ink" onClick={(e) => (e.stopPropagation(), next())}>
+            <button type="button" autoFocus className="ml-auto min-h-11 rounded-xl bg-white px-4 py-1.5 text-[14px] font-bold text-ink" onClick={(e) => (e.stopPropagation(), next())}>
               {step + 1 < STEPS.length ? "下一步" : "開始使用"}
             </button>
             <button type="button" className="text-[13px] font-bold text-white/70 underline-offset-4 hover:underline" onClick={(e) => (e.stopPropagation(), finish())}>
               略過
             </button>
           </div>
-          <p className="mt-2 text-[12px] text-white/55">撳畫面任何位置繼續 · Esc 略過</p>
+          <p className="mt-2 text-[13px] text-white/80">撳畫面任何位置繼續 · Esc 略過</p>
         </motion.div>
       </AnimatePresence>
     </Dialog.Content>

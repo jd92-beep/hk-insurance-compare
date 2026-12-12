@@ -1,11 +1,8 @@
 import { useMemo } from "react";
-import { motion } from "framer-motion";
 import { Link } from "react-router";
 import { useCategories, useInsuranceData } from "@/providers/InsuranceDataProvider";
 import { CATEGORY_META, CATEGORY_ORDER } from "@/lib/categories";
 import { cn } from "@/lib/utils";
-
-const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
 
 interface LedgerRow {
   id: string;
@@ -30,12 +27,9 @@ function statusOf(row: LedgerRow): { kind: StatusKind; label: string } {
 const STATUS_CLASS: Record<StatusKind, string> = {
   full: "bg-jade-wash text-jade",
   partial: "bg-paper-3 text-ink",
-  quote: "bg-amber-wash text-amber",
+  quote: "bg-amber-wash text-[#754400]",
 };
 
-/**
- * 數據規模一覽（about.md S3）：「總賬表」——9 類別產品數 / 保費公開情況 / 狀態。
- */
 export default function DataLedger() {
   const { data, generatedAt } = useInsuranceData();
   const categories = useCategories();
@@ -67,32 +61,14 @@ export default function DataLedger() {
   );
 
   return (
-    <section className="bg-paper-2 py-20 md:py-24" style={{ borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)" }}>
+    <section className="border-y border-line bg-paper-2 py-12 md:py-16">
       <div className="site-container">
-        <div className="mx-auto max-w-[900px]">
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-20% 0px" }}
-            transition={{ duration: 0.6, ease: EASE_OUT_EXPO }}
-            className="eyebrow text-ink-faint"
-          >
-            LEDGER · 數據規模
-          </motion.p>
-          <motion.h2
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-20% 0px" }}
-            transition={{ duration: 0.6, delay: 0.08, ease: EASE_OUT_EXPO }}
-            className="h3-style mt-4 text-ink"
-          >
-            總賬一覽，逐類點算。
-          </motion.h2>
-
-          <div className="mt-10 overflow-x-auto">
-            <table className="w-full min-w-[640px] border-collapse text-[14.5px] leading-[1.55] max-md:text-[13.5px]">
+        <div className="mx-auto max-w-[1000px]">
+          <h2 className="h3-style text-ink">各類保險收錄咗幾多資料？</h2>
+          <div className="mt-7 overflow-x-auto" tabIndex={0} role="region" aria-label="各類保險數據">
+            <table className="w-full min-w-[640px] border-collapse text-sm tabular-nums leading-relaxed">
               <thead>
-                <tr className="text-left text-small text-ink-faint">
+                <tr className="text-left text-small text-ink-soft">
                   <th scope="col" className="border-b pb-3 pr-4 font-medium" style={{ borderColor: "var(--line-strong)" }}>類別</th>
                   <th scope="col" className="border-b pb-3 pr-4 font-medium" style={{ borderColor: "var(--line-strong)" }}>產品數</th>
                   <th scope="col" className="border-b pb-3 pr-4 font-medium" style={{ borderColor: "var(--line-strong)" }}>有公開保費</th>
@@ -101,17 +77,10 @@ export default function DataLedger() {
                 </tr>
               </thead>
               <tbody>
-                {rows.map((row, i) => {
+                {rows.map((row) => {
                   const status = statusOf(row);
                   return (
-                    <motion.tr
-                      key={row.id}
-                      initial={{ clipPath: "inset(0 0 100% 0)", opacity: 0 }}
-                      whileInView={{ clipPath: "inset(0 0 0% 0)", opacity: 1 }}
-                      viewport={{ once: true, margin: "-18% 0px" }}
-                      transition={{ duration: 0.5, delay: i * 0.05, ease: EASE_OUT_EXPO }}
-                      className="transition-colors hover:bg-paper-3"
-                    >
+                    <tr key={row.id} className="transition-colors hover:bg-paper">
                       <td className="border-b py-3.5 pr-4" style={{ borderColor: "var(--line)" }}>
                         <Link
                           to={`/category/${row.id}`}
@@ -129,7 +98,7 @@ export default function DataLedger() {
                         {row.products}
                       </td>
                       <td className="border-b py-3.5 pr-4" style={{ borderColor: "var(--line)" }}>
-                        <span className={cn("font-grotesk font-bold", row.withPremium > 0 ? "text-jade" : "text-amber")}>
+                        <span className={cn("font-grotesk font-bold", row.withPremium > 0 ? "text-jade" : "text-[#754400]")}>
                           {row.withPremium}
                         </span>
                       </td>
@@ -139,18 +108,12 @@ export default function DataLedger() {
                       <td className="border-b py-3.5" style={{ borderColor: "var(--line)" }}>
                         <span className={cn("chip", STATUS_CLASS[status.kind])}>{status.label}</span>
                       </td>
-                    </motion.tr>
+                    </tr>
                   );
                 })}
               </tbody>
               <tfoot>
-                <motion.tr
-                  initial={{ opacity: 0 }}
-                  whileInView={{ opacity: 1 }}
-                  viewport={{ once: true, margin: "-18% 0px" }}
-                  transition={{ duration: 0.6, delay: 0.5 }}
-                  className="font-bold text-ink"
-                >
+                <tr className="font-bold text-ink">
                   <td className="py-4 pr-4" style={{ borderTop: "3px double var(--line-strong)" }}>合計</td>
                   <td className="py-4 pr-4 font-grotesk" style={{ borderTop: "3px double var(--line-strong)" }}>{totals.products}</td>
                   <td className="py-4 pr-4 font-grotesk text-jade" style={{ borderTop: "3px double var(--line-strong)" }}>{totals.withPremium}</td>
@@ -158,7 +121,7 @@ export default function DataLedger() {
                   <td className="py-4 text-small font-medium text-ink-soft" style={{ borderTop: "3px double var(--line-strong)" }}>
                     快照 {generatedAt}
                   </td>
-                </motion.tr>
+                </tr>
               </tfoot>
             </table>
           </div>

@@ -4,7 +4,6 @@ import { ChevronDown } from "lucide-react";
 import type { Product } from "@/types/insurance";
 import { useProducts } from "@/providers/InsuranceDataProvider";
 import { categorySpectrum, spectrumPos, type AnnualRange } from "@/lib/premium-spectrum";
-import { SketchFrame } from "@/components/fx/Sketch";
 import { cn } from "@/lib/utils";
 
 const fmt = (n: number) => `HK$${n.toLocaleString("en-US")}`;
@@ -42,13 +41,9 @@ export default function PremiumSpectrumCard({ product, color, catName }: { produ
   return (
     <section
       aria-labelledby="spectrum-title"
-      className="depth-surface card-accent sketch-card relative mt-6 overflow-hidden border bg-paper p-6"
+      className="depth-surface card-accent rounded-2xl relative mt-6 overflow-hidden border bg-paper p-6"
       style={{ "--accent": color } as React.CSSProperties}
     >
-      <SketchFrame color={color} />
-      <p className="font-hand text-[20px] font-bold leading-none" style={{ color }}>
-        premium spectrum ✎
-      </p>
       <h2 id="spectrum-title" className="mt-1 font-serif text-[17px] font-bold text-ink">
         同類{catName}{basis}光譜
       </h2>

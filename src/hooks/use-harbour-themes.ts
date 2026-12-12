@@ -41,6 +41,35 @@ export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced
     idleUntil.current = performance.now() + IDLE_MS;
   }, []);
 
+  // A horizontal swipe on the artwork is optional. Leave vertical scrolling,
+  // zooming and all gestures on search, links and controls to the browser.
+  useEffect(() => {
+    const host = hostRef.current;
+    if (!host) return;
+    let start: PointerEvent | undefined;
+    const down = (event: PointerEvent) => {
+      start = event.pointerType === "touch" && event.isPrimary && event.target === host ? event : undefined;
+    };
+    const up = (event: PointerEvent) => {
+      if (!start || event.pointerId !== start.pointerId) return;
+      const dx = event.clientX - start.clientX;
+      const dy = event.clientY - start.clientY;
+      start = undefined;
+      if (Math.abs(dx) < Math.max(48, Math.abs(dy) * 1.5)) return;
+      activity();
+      setIndex(current => (current + (dx < 0 ? 1 : -1) + count) % count);
+    };
+    const cancel = () => { start = undefined; };
+    host.addEventListener("pointerdown", down);
+    host.addEventListener("pointerup", up);
+    host.addEventListener("pointercancel", cancel);
+    return () => {
+      host.removeEventListener("pointerdown", down);
+      host.removeEventListener("pointerup", up);
+      host.removeEventListener("pointercancel", cancel);
+    };
+  }, [activity, count, hostRef]);
+
   useEffect(() => {
     if (!playing) return;
     idleUntil.current = 0;

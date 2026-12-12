@@ -44,7 +44,7 @@ export default function Footer() {
           </p>
           <div className="mt-5 flex flex-wrap justify-between gap-3">
             <details className="max-w-prose"><summary className="cursor-pointer">插畫創作及造型參考</summary>
-              <p className="mt-2">維港同離島場景為 AI 創作。{PHOTO_CREDITS.join(" ")}</p>
+              <p className="mt-2">香港健康生活主題同離島場景由 AI 創作，寫實風格圖片並非實地拍攝。{PHOTO_CREDITS.join(" ")}</p>
             </details>
             <span>{FULL_VERSION_STRING}</span>
           </div>

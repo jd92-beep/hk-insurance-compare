@@ -101,11 +101,11 @@
   isolation: isolate;
   margin-inline: auto;
   text-align: center;
-  width: fit-content;
+  width: min(100%, 42rem);
 }
 .harbour-intro h1 {
   font-weight: 900;
-  font-size: clamp(3rem, min(6vw, 10.5svh), 7rem);
+  font-size: clamp(2.875rem, min(5vw, 8.5svh), 4rem);
   letter-spacing: -.055em;
   line-height: 1.22;
 }
@@ -123,7 +123,7 @@
   bottom: -.045em;
 }
 .harbour-intro p {
-  font-size: clamp(1rem, 1.45vw, 1.25rem);
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
   font-weight: 500;
   line-height: 1.6;
   margin: 1.3rem auto 1.9rem;
@@ -216,14 +216,14 @@
   .harbour-junk { width: 36%; right: 7%; bottom: 1%; }
   .harbour-ferry, .harbour-finale .harbour-ferry { width: 32%; left: 16%; bottom: 4%; }
   .harbour-finale .harbour-ferry { bottom: 7%; }
-  .harbour-intro h1 { font-size: clamp(2rem, 8.6vw, 3.4rem); }
+  .harbour-intro h1 { font-size: clamp(2.25rem, 7.2vw, 2.875rem); }
   .harbour-intro p { font-size: 1rem; max-width: 19em; margin-block: 1.25rem 1.5rem; }
   .harbour-search { font-size: 1rem; width: 100%; gap: .6rem; }
   .harbour-finale { padding-block: 4rem 14rem; }
 }
 @media (max-width: 550px) {
   .category-rail { grid-auto-columns: 79%; }
-  .harbour-intro h1 { font-size: clamp(2.8rem, 13vw, 4rem); }
+  .harbour-intro h1 { font-size: clamp(2.25rem, 10.25vw, 2.625rem); }
   .harbour-intro h1 span { display: block; width: fit-content; margin: .05em auto 0; }
   .harbour-intro { width: 100%; }
   .harbour-cover { padding-block: 6.5rem 14.5rem; }
@@ -231,7 +231,7 @@
   .harbour-cover .harbour-sky { height: 49%; }
   .harbour-cover .harbour-ferry { bottom: 2%; }
   .harbour-cover .harbour-junk { bottom: 0; }
-  .harbour-search { border-radius: 1rem; padding: .45rem .45rem .45rem .9rem; font-size: .875rem; gap: .4rem; }
+  .harbour-search { border-radius: 1rem; padding: .45rem .45rem .45rem .9rem; font-size: clamp(.875rem, 4vw, 1rem); gap: .4rem; }
   .harbour-search > svg { width: 18px; flex-shrink: 0; }
   .harbour-go { border-radius: .7rem; padding-inline: .95rem; min-height: 44px; }
   .harbour-go svg { display: none; }

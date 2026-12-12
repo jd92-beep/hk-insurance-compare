@@ -3,7 +3,8 @@
 .postcard {
   inset: 0;
   overflow: hidden;
-  background: #aee2fc;
+  container-type: size;
+  background: #89d3ff;
   opacity: 0;
   transition: opacity 0s .68s;
 }
@@ -16,201 +17,247 @@
   .postcard[data-current="true"]:not(:only-child) { opacity: 0; }
 }
 .postcard > * { position: absolute; max-width: none; }
-.postcard[data-place="street"] { background: #ffe4b5; }
-.postcard[data-place="neon"] { background: #06144c; }
-.postcard[data-place="lantau"] { background: #ffc496; }
+.postcard[data-place="street"] { background: #a7f4e6; }
+.postcard[data-place="neon"] { background: #10032d; }
+.postcard[data-place="lantau"] { background: #f9f9fb; }
+.postcard[data-place="sai-kung"] { background: #00146c; }
 .harbour-cover .harbour-intro, .postcard-tools { z-index: 2; }
-.harbour-cover[data-theme="neon"] .harbour-intro { color: white; }
+.harbour-cover[data-theme="harbour"] h1 span { color: #004643; }
+.harbour-cover[data-theme="street"] .harbour-intro { color: #08194a; }
+.harbour-cover[data-theme="street"] h1 span { color: #a4261e; }
+.harbour-cover[data-theme="street"] h1 path { fill: #ff9381; }
+.harbour-cover[data-theme="street"] .harbour-search { box-shadow: 0 5px #102353; border: 2px solid #102353; padding-block: calc(.56rem - 2px); }
+.harbour-cover[data-theme="lantau"] .harbour-intro { color: #263b37; }
+.harbour-cover[data-theme="lantau"] h1 span { color: #862b1c; }
+.harbour-cover[data-theme="lantau"] h1 path { fill: #f39b8b; }
+:is([data-theme="neon"], [data-theme="sai-kung"]) .harbour-intro { color: white; }
+:is([data-theme="neon"], [data-theme="sai-kung"]) .harbour-shortcuts a + a::before { background: #ffffff80; }
 .harbour-cover[data-theme="neon"] h1 span { color: #77ffdd; }
 .harbour-cover[data-theme="neon"] h1 path { fill: #f33378; }
-.harbour-cover[data-theme="neon"] .harbour-shortcuts a + a::before { background: #ffffff80; }
-.harbour-cover[data-theme="neon"] .harbour-search { box-shadow: 0 0 30px #55dfff50; }
-.harbour-cover[data-theme="street"] h1 span { color: #94381e; }
-.harbour-cover[data-theme="lantau"] h1 span { color: #79331e; }
-.harbour-cover[data-theme="street"] h1 path, .harbour-cover[data-theme="lantau"] h1 path { fill: #ff8a32; }
-header[data-over-scene="true"]:has(~ main [data-theme="neon"]) { background: #061344f2; color: white; }
-header[data-over-scene="true"]:has(~ main [data-theme="neon"]) :is(a,button):hover { background: #133365; color: white; }
-header[data-over-scene="true"]:has(~ main [data-theme="street"]) { background: #fff5e5e8; }
+.harbour-cover[data-theme="neon"] .harbour-search { box-shadow: 0 0 30px #62baff60; }
+.harbour-cover[data-theme="sai-kung"] h1 span { color: #ffdb6d; }
+.harbour-cover[data-theme="sai-kung"] h1 path { fill: #00718e; }
+header[data-over-scene="true"]:has(~ main :is([data-theme="neon"],[data-theme="sai-kung"])) { background: #07113ef5; color: white; }
+header[data-over-scene="true"]:has(~ main :is([data-theme="neon"],[data-theme="sai-kung"])) :is(a,button):hover { background: #133365; color: white; }
+header[data-over-scene="true"]:has(~ main [data-theme="street"]) { background: #d1fbf2f7; }
 
-/* Fixed controls live above the art, not inside a transformed layer. */
+/* Keep the controls on a stable surface, away from the moving horizon. */
+.harbour-cover[data-theme] { touch-action: pan-y pinch-zoom; }
 .postcard-tools {
-  position: absolute;
-  bottom: 1.1rem;
-  left: 50%;
-  transform: translateX(-50%);
+  position: relative;
   display: flex;
   align-items: center;
-  padding: 0 .65rem;
-  background: rgb(5 37 54 / .88);
-  color: white;
+  justify-content: center;
+  width: fit-content;
+  margin: 1.3rem auto 0;
+  padding: 3px 6px;
+  color: #102f40;
+  background: white;
+  border: 1px solid #133c5429;
   border-radius: 2rem;
-  box-shadow: 0 2px 7px #041c2f24;
-  border: 1px solid #ffffff75;
+  box-shadow: 0 3px 12px #05273f20;
 }
-.postcard-name { font-size: .875rem; font-weight: 600; white-space: nowrap; margin-inline: .35rem .65rem; }
-.postcard-tools button { min-height: 44px; width: 30px; display: grid; place-items: center; border-radius: 1rem; }
-.postcard-tools button:focus-visible { outline: 2px solid #ffdb63; outline-offset: -2px; }
-.postcard-tools button:hover { color: #ffdb63; }
-.postcard-tools button span { height: 8px; width: 8px; border-radius: 1rem; background: currentColor; opacity: .7; transition: width .25s; }
-.postcard-tools button:hover span { opacity: 1; }
-.postcard-tools button[aria-pressed="true"] span { background: #ffcc4d; width: 23px; opacity: 1; }
+.postcard-name {
+  width: 5.7em;
+  margin-inline: .1rem .55rem;
+  font-size: .875rem;
+  font-weight: 650;
+  white-space: nowrap;
+  text-align: center;
+}
+.postcard-tools button {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+.postcard-tools button::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  transition: background-color .16s, scale .16s;
+}
+.postcard-tools button:focus-visible { outline: 3px solid #0b5f72; outline-offset: -2px; }
+.postcard-tools button:hover::before, .postcard-tools button:focus-visible::before { background: #dcefed; }
+.postcard-tools button[aria-pressed="true"]::before { background: #b4f2e2; box-shadow: inset 0 0 0 2px #006656; }
+.postcard-tools button:active::before { scale: .9; background: #99dccd; }
+.postcard-tools svg { position: relative; }
+.postcard-tools button span {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  mix-blend-mode: multiply;
+  transition: scale .16s;
+}
+.postcard-tools button span::before { content: attr(data-index); }
+.postcard-tools button span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/harbour/activities.webp") no-repeat;
+  background-size: 500% 100%;
+  background-position-x: inherit;
+}
+.postcard-tools button[aria-pressed="true"] span { scale: 1.12; }
+.postcard-tools button:active span { scale: .94; }
+@media (max-width: 440px) {
+  .postcard-tools { flex-wrap: wrap; width: 298px; margin-inline: calc(50% - 149px); padding: 6px 3px 2px; border-radius: 1.65rem; }
+  .postcard-name { order: -1; flex-basis: 100%; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .postcard-tools button::before, .postcard-tools button span { transition: none; }
+}
 
-/* Scroll depth, pointer depth and autonomous drift use different transform
-   channels. The fixed typography and hit targets never move with the artwork. */
-.harbour-cover .postcard-sky {
-  width: 105%;
-  left: -2.5%;
-  transform: translate3d(calc(var(--look-x) * -12), calc(var(--pass) * 7% - var(--look-y) * 6), 0);
+/* Perspective is applied to the complete photographic / illustrated planes,
+   never to body parts. Ambient movement is independent from pointer + scroll. */
+.postcard-sky {
+  width: 106%; height: 110%; top: -8%; left: -3%;
+  transform: translate3d(calc(var(--look-x) * -11), calc(var(--pass) * 6% - var(--look-y) * 5), 0);
+  animation: camera-pan 18s ease-in-out infinite alternate;
 }
-.postcard-cloud {
-  top: 19%; right: -5%; width: 23%;
-  transform: translate3d(calc(var(--look-x) * -21 - var(--pass) * 10%), calc(var(--look-y) * -15 + var(--pass) * 52%), 0) scaleX(-1);
-  animation: cloud-drift 14s ease-in-out infinite alternate;
+.postcard-main {
+  right: 1.5%; bottom: -4%; width: min(32%, 57cqh);
+  transform: translate3d(calc(var(--look-x) * 24 + var(--pass) * 19%), calc(var(--look-y) * 11 + var(--pass) * 12%), 0);
+  transform-origin: bottom right;
+  animation: camera-push 13s ease-in-out infinite alternate;
 }
-.postcard .harbour-gulls {
-  transform: translate3d(calc(var(--pass) * 130% + var(--look-x) * 29), calc(var(--pass) * -130% + var(--look-y) * 18), 0);
-  animation: flock 9s ease-in-out infinite alternate;
+.postcard-near {
+  left: -5%; bottom: -7%; width: min(19%, 36cqh);
+  transform: translate3d(calc(var(--look-x) * 46 - var(--pass) * 45%), calc(var(--look-y) * 16 + var(--pass) * 34%), 0);
+  transform-origin: bottom left;
+  animation: breeze 7s ease-in-out infinite alternate;
 }
+/* Victoria Harbour: a clear morning, unlike the saturated poster scenes. */
+.postcard-birds {
+  width: min(14%, 14rem); top: 28%; left: 5%;
+  transform: translate3d(calc(var(--pass) * 50% + var(--look-x) * 17), calc(var(--pass) * -100% + var(--look-y) * 10), 0);
+  animation: flock 13s ease-in-out infinite alternate;
+}
+/* Wan Chai: hard edges and solid fills. Keep the tram visible behind the fruit. */
+[data-place="street"] .postcard-main {
+  width: min(30%, 50cqh); bottom: -3%; right: 2%;
+  transform: translate3d(calc(var(--look-x) * 13 + var(--pass) * 9%), calc(var(--look-y) * 5 + var(--pass) * 9%), 0);
+  animation: none;
+}
+[data-place="street"] .postcard-near { width: min(16%, 28cqh); left: -1%; bottom: -4%; animation: none; }
+.postcard-pop {
+  width: 6%; left: 20%; top: 41%;
+  transform: translate3d(calc(var(--look-x) * -18), calc(var(--pass) * -54% + var(--look-y) * 12), 0);
+  animation: twinkle 3s ease-in-out infinite alternate;
+}
+/* Leave space for the full ball outside the 37rem search field; on
+   narrower screens, let the jump peak below it instead. */
+[data-place="neon"] .postcard-main {
+  width: clamp(205px, 40% - 287px, min(25%, 40cqh)); right: 3%; bottom: 3%;
+  transform: translate3d(calc(var(--look-x) * 26 - var(--pass) * 32%), calc(var(--look-y) * 10 + var(--pass) * 24%), 0);
+}
+[data-place="neon"] .postcard-near { left: 4%; width: min(19%, 37cqh); bottom: -4%; animation: none; }
+.court-shadow {
+  width: min(17%, 27cqh); height: 4%; right: 5%; bottom: 1%;
+  background: radial-gradient(ellipse, rgb(4 1 29 / 70%), transparent 70%);
+  transform: translate3d(calc(var(--look-x) * 20 - var(--pass) * 40%), calc(var(--pass) * 280%), 0);
+}
+.court-glow {
+  inset: 45% 1% 0;
+  background: radial-gradient(ellipse at 24% 54%, #00cfff66, transparent 30%), radial-gradient(ellipse at 85% 64%, #ff4dcd6b, transparent 27%);
+  mix-blend-mode: screen;
+  transform: translate3d(calc(var(--look-x) * -20), calc(var(--pass) * 8%), 0);
+  animation: twinkle 4s ease-in-out infinite alternate;
+}
+/* Ngong Ping: keep the feet on the terrace while mist crosses the distant hills. */
+[data-place="lantau"] .postcard-main {
+  width: min(30%, 47cqh); right: 3%; bottom: 2%;
+  transform: translate3d(calc(var(--look-x) * 21 + var(--pass) * 13%), calc(var(--pass) * 7% - var(--look-y) * 3), 0);
+  transform-origin: bottom center;
+  animation: none;
+}
+[data-place="lantau"] .postcard-near { width: min(14%, 23cqh); left: -5%; }
+.mountain-mist {
+  width: 82%; height: 13%; bottom: 5%; left: -4%;
+  background: radial-gradient(ellipse, #f9fbfff5 4%, transparent 69%);
+  transform: translate3d(calc(var(--look-x) * -28), calc(var(--pass) * -62%), 0);
+  animation: mist 12s ease-in-out infinite alternate;
+}
+/* Sai Kung: let the craft ride over the glints and behind the bank. */
+[data-place="sai-kung"] .postcard-sky { top: 3%; height: 100%; }
+[data-place="sai-kung"] .postcard-main {
+  width: min(40%, 66cqh); right: 2%; bottom: 5%;
+  transform: translate3d(calc(var(--look-x) * 25 - var(--pass) * 41%), calc(var(--look-y) * 8 + var(--pass) * 12%), 0);
+  animation: paddle 11s ease-in-out infinite alternate;
+}
+[data-place="sai-kung"] .postcard-near { width: min(15%, 24cqh); bottom: -10%; }
 .harbour-glints {
-  left: 5%; bottom: 0; height: 15%; width: 85%;
+  left: 8%; bottom: 0; height: 18%; width: 85%;
   background: url("/harbour/ripples.svg") repeat;
   background-size: 310px 82px;
   mask-image: linear-gradient(transparent, black 40%, transparent);
   transform: translate3d(calc(var(--look-x) * 19), calc(var(--pass) * 40%), 0);
   animation: sparkle 3.4s ease-in-out infinite alternate;
 }
-.postcard .harbour-ferry {
-  width: min(21%, 44vh);
-  left: 15%; bottom: 6%;
-  transform: translate3d(calc(var(--pass) * 127% + var(--look-x) * 23), calc(var(--pass) * 5vh + var(--look-y) * 7), 0);
-  animation: sail-east 15s ease-in-out infinite alternate;
-}
-.postcard .harbour-junk {
-  right: 15%; bottom: 3%; max-height: 42%; object-fit: contain; object-position: right bottom;
-  transform: translate3d(calc(var(--pass) * -72% + var(--look-x) * 38), calc(var(--pass) * 7vh + var(--look-y) * 13), 0);
-  animation: sail-west 13s ease-in-out infinite alternate, bob 4s ease-in-out infinite alternate;
-}
-.harbour-perch {
-  width: min(18%, 29vh); right: -2.5%; bottom: -4.5%;
-  rotate: -13deg;
-  transform: translate3d(calc(var(--look-x) * 44 - var(--pass) * 23%), calc(var(--look-y) * 16 + var(--pass) * 62%), 0);
-}
-.harbour-perch::before {
-  content: ""; position: absolute; right: 99%; width: 160%; top: 60%; height: 9.5%;
-  background: linear-gradient(#548f8c,#17696a 40%,#124541);
-}
-.postcard-near {
-  bottom: -6%; left: -4%; width: min(25%, 39vh);
-  transform: translate3d(calc(var(--look-x) * 54 - var(--pass) * 40%), calc(var(--look-y) * 21 + var(--pass) * 27%), 0);
-}
-[data-place="harbour"] .postcard-near { transform-origin: left bottom; animation: breeze 5s ease-in-out infinite alternate; }
+@keyframes camera-pan { from { translate: -.8% 0; } to { translate: .8% 0; } }
+@keyframes camera-push { to { scale: 1.045; } }
+@keyframes flock { to { translate: 28% -36%; } }
+@keyframes sparkle { from { opacity: .4; } to { translate: 25px; opacity: .98; } }
+@keyframes breeze { from { rotate: -1deg; } to { rotate: 4deg; } }
+@keyframes mist { from { opacity: .5; } to { translate: 25% -10%; } }
+@keyframes paddle { from { translate: 3% 2%; rotate: -1deg; } to { translate: -7% -4%; rotate: 1deg; } }
+@keyframes twinkle { from { opacity: .4; scale: .8; } to { opacity: 1; scale: 1; } }
 
-/* The wheels sit level with the tracks or reflected street as the camera rises. */
-:is([data-place="street"],[data-place="neon"]) .postcard-main {
-  right: 13%; width: min(33%, 54vh); bottom: 8%;
-  transform: translate3d(calc(var(--look-x) * 31 - var(--pass) * 84%), calc(var(--pass) * 5.5vh - var(--look-y) * 4), 0);
-  animation: tram-ride 13s ease-in-out infinite alternate;
+@media (min-width: 768px) and (max-width: 1050px) {
+  .postcard-sky, [data-place="sai-kung"] .postcard-sky {
+    height: min(105%, 68vw); top: auto; bottom: -2%;
+    mask-image: linear-gradient(transparent, black 22%);
+  }
 }
-[data-place="street"] .postcard-near {
-  left: 2%; width: min(22%,35vh);
-  transform: translate3d(calc(var(--look-x) * 49 - var(--pass) * 65%), calc(var(--look-y) * 20 + var(--pass) * 24%), 0);
-}
-[data-place="street"] .postcard-main {
-  max-height: min(31%, 225px);
-  object-fit: contain;
-  object-position: bottom center;
-}
-[data-place="street"] .postcard-cloud { width: 14%; top: 33%; right: 18%; }
-[data-place="street"] .harbour-gulls { left: 24%; top: 12%; width: 5%; }
-[data-place="neon"] .postcard-main {
-  left: 10%; right: auto; bottom: 4%;
-  transform: translate3d(calc(var(--look-x) * 34 + var(--pass) * 80%), calc(var(--pass) * 4.5vh - var(--look-y) * 4), 0);
-  animation: taxi-ride 12s ease-in-out infinite alternate;
-}
-[data-place="neon"] .postcard-near {
-  left: auto; right: 3%; width: min(25%, 44vh);
-  transform: translate3d(calc(var(--look-x) * 49 + var(--pass) * 55%), calc(var(--look-y) * 20 + var(--pass) * 26%), 0);
-}
-.postcard-rain {
-  inset: -115px -45px 0;
-  background-image: url("/harbour/rain.svg");
-  mask-image: linear-gradient(to right, black, transparent 36%, transparent 64%, black);
-  transform: translate3d(calc(var(--look-x) * 23), 0, 0);
-  animation: drizzle 1.2s linear infinite;
-}
-
-[data-place="lantau"] .postcard-main {
-  right: -1%; width: min(31%, 52vh); bottom: -6%;
-  transform: translate3d(calc(var(--look-x) * 20 + var(--pass) * 18%), calc(var(--look-y) * 9 + var(--pass) * 7%), 0);
-}
-[data-place="lantau"] .postcard-cloud { width: 25%; right: -2%; top: 22%; }
-[data-place="lantau"] .harbour-gulls { left: 10%; width: 7%; top: 31%; }
-[data-place="lantau"] .harbour-cable {
-  top: auto; bottom: 16%; height: min(22%, 16vw); left: 14%; right: auto;
-  transform: translate3d(calc(var(--look-x) * 33 + var(--pass) * 84%), calc(var(--look-y) * 6 + var(--pass) * 7%), 0);
-  animation: gondola 13s ease-in-out infinite alternate;
-}
-[data-place="lantau"] .harbour-cable::before { width: 200vw; left: calc(52% - 100vw); transform: rotate(6deg); }
-[data-place="lantau"] .postcard-near { width: 19%; left: -6%; bottom: -11%; }
-
-@keyframes cloud-drift { to { translate: -28% 4%; } }
-@keyframes flock { to { translate: 47% -22%; } }
-@keyframes sparkle { from { opacity: .42; } to { translate: 25px; opacity: .93; } }
-@keyframes sail-east { from { translate: -9% 0; } to { translate: 39% 1%; } }
-@keyframes sail-west { from { translate: 8% 0; } to { translate: -11% 0; } }
-@keyframes bob { from { rotate: -1.2deg; } to { rotate: 1.4deg; } }
-@keyframes breeze { from { rotate: -1deg; } to { rotate: 3deg; } }
-@keyframes tram-ride { from { translate: 11% 0; } to { translate: -23% 0; } }
-@keyframes taxi-ride { from { translate: -12% 0; } to { translate: 18% 0; } }
-@keyframes drizzle { to { translate: -24px 112px; } }
-@keyframes gondola { from { translate: -30% -2.5%; } to { translate: 55% 4.6%; } }
-
 @media (max-width: 1050px) {
-  .postcard .harbour-junk { width: 27%; }
-  .postcard .harbour-ferry { bottom: 9%; }
-  [data-place="neon"] .postcard-main { bottom: 8%; }
-  .postcard .harbour-gulls { width: 8%; }
-  .postcard-tools { bottom: .7rem; }
+  .postcard-birds { left: 3%; top: 27%; width: 10%; }
+  .postcard-pop { top: 22%; left: 16%; }
+  [data-place="neon"] .postcard-main { width: min(19%, 180px); bottom: 2.5%; }
+  [data-place="neon"] .postcard-near { left: 3%; }
+  [data-place="sai-kung"] .postcard-main { bottom: 10%; }
 }
 @media (max-width: 767px) {
-  .harbour-cover .postcard-sky { bottom: -1%; }
-  .harbour-cover :is([data-place="neon"],[data-place="street"]) .postcard-sky {
-    mask-image: linear-gradient(transparent 24%, black 48%);
+  .harbour-cover[data-theme] { padding-bottom: max(13rem, 42vw); }
+  .postcard-tools { margin-top: .6rem; }
+  .postcard-sky, [data-place="sai-kung"] .postcard-sky {
+    top: auto; bottom: -1%; height: 56%; width: 108%; left: -4%;
+    mask-image: linear-gradient(transparent, black 34%);
   }
-  .harbour-cover[data-theme] { padding-bottom: max(13rem, 39vw); }
-  .postcard-tools { position: relative; width: fit-content; bottom: auto; margin-top: .6rem; }
-  .postcard .harbour-junk { right: 13%; width: 30%; bottom: 2%; }
-  .postcard .harbour-ferry { left: 15%; width: 25%; bottom: 5%; }
-  .postcard-cloud { width: 28%; top: 45%; }
-  .harbour-perch { bottom: -2%; width: 22%; }
-  .postcard-near { bottom: -2%; width: 30%; left: -7%; }
-  [data-place="street"] .postcard-cloud { top: 43%; right: 3%; width: 19%; }
-  [data-place="street"] .harbour-gulls { top: 12%; left: 7%; }
-  [data-place="street"] .postcard-main { width: 46%; bottom: 4.7%; right: 9%; }
-  [data-place="street"] .postcard-near { left: 2%; width: 29%; }
-  [data-place="neon"] .postcard-main { left: 4%; width: 49%; bottom: 3%; }
-  [data-place="neon"] .postcard-near { right: 3%; width: 36%; bottom: -1%; }
-  [data-place="lantau"] .postcard-main { width: 41%; bottom: -2%; right: -2%; }
-  [data-place="lantau"] .harbour-cable { height: 16vw; bottom: 14%; left: 12%; }
-  [data-place="lantau"] .postcard-cloud { top: 40%; right: -6%; width: 29%; }
-  [data-place="lantau"] .postcard-near { left: -5%; width: 24%; bottom: -3%; }
+  .postcard-main { width: 46%; right: 1%; bottom: -4%; }
+  .postcard-near { width: 29%; bottom: -3%; left: -6%; }
+  .postcard-birds {
+    width: 15%; top: auto; bottom: 26vw; left: 6%;
+    transform: translate3d(calc(var(--pass) * 80% + var(--look-x) * 17), calc(var(--pass) * 30% + var(--look-y) * 8), 0);
+  }
+  [data-place="street"] .postcard-main { width: 43%; right: 1%; }
+  [data-place="street"] .postcard-near { width: 25%; }
+  .postcard-pop { width: 9%; left: 8%; top: 15%; }
+  [data-place="neon"] .postcard-main { width: 26%; right: 9%; }
+  [data-place="neon"] .postcard-near { width: 23%; bottom: -3%; left: 6%; }
+  .court-shadow { right: 10%; width: 22%; }
+  [data-place="lantau"] .postcard-main { width: 42%; right: 5%; bottom: 1%; }
+  [data-place="lantau"] .postcard-near { width: 17%; left: -8%; }
+  [data-place="sai-kung"] .postcard-main { width: 63%; bottom: 1.5%; }
+  [data-place="sai-kung"] .postcard-near { width: 21%; bottom: -4%; }
 }
 @media (max-width: 550px) {
-  .harbour-cover .postcard-sky { height: 46%; }
-  .harbour-cover :is([data-place="neon"],[data-place="street"]) .postcard-sky {
-    mask-image: linear-gradient(transparent 22%, black 40%);
-  }
-  .postcard .harbour-ferry { bottom: 2.5%; width: 31%; }
-  .postcard .harbour-junk { bottom: 1%; width: 34%; }
-  .harbour-cover[data-theme] { padding-bottom: max(12rem, 46vw); }
-  .postcard-tools button { width: 28px; }
-  .postcard-cloud, [data-place="street"] .postcard-cloud, [data-place="lantau"] .postcard-cloud { top: 13%; right: -8%; width: 30%; }
-  [data-place="street"] .postcard-main { bottom: 3.2%; width: 51%; }
-  [data-place="neon"] .postcard-main { bottom: 2%; }
-  [data-place="street"] .harbour-gulls, [data-place="lantau"] .harbour-gulls { top: 25%; left: 5%; }
-  .postcard .harbour-gulls { animation: none; }
-  [data-place="neon"] .postcard-near { right: -4%; }
-  [data-place="lantau"] .postcard-main { width: 43%; right: -3%; }
+  .harbour-cover[data-theme] { padding-bottom: max(12rem, 48vw); }
+  .postcard-sky, [data-place="sai-kung"] .postcard-sky { height: 43%; }
+  .harbour-cover[data-theme="street"] .harbour-search { padding-block: calc(.45rem - 2px); }
+  .postcard-birds { width: 20%; bottom: 29vw; }
+  .postcard-pop { top: 23%; left: 4%; width: 10%; animation: none; }
+  .postcard-main { width: 55%; }
+  [data-place="street"] .postcard-main { width: 50%; }
+  [data-place="neon"] .postcard-main { width: 29%; right: 6%; }
+  [data-place="neon"] .postcard-near { width: 28%; }
+  [data-place="lantau"] .postcard-main { width: 49%; right: 2%; }
+  [data-place="sai-kung"] .postcard-main { width: 69%; }
 }
 .harbour-cover[data-playing="false"] .postcard > *, .postcard[data-current="false"] > * { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {

@@ -40,7 +40,8 @@ export default function HarbourScene({ subject = "harbour", finale = false, chil
     };
     const reset = () => { x = y = 0; schedule(); };
     const look = (event: PointerEvent) => {
-      if (!fine.matches || event.pointerType !== "mouse") return;
+      const drag = cover && event.isPrimary && event.pointerType === "touch" && event.target === host;
+      if (!drag && (!fine.matches || event.pointerType !== "mouse")) return;
       x = 2 * event.clientX / innerWidth - 1;
       y = 2 * event.clientY / innerHeight - 1;
       schedule();

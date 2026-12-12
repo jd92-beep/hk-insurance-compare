@@ -15,8 +15,8 @@ const categoryPaths = ACTIVITIES.map(a => "/category/" + a.category).sort();
 async function positions(scene) {
   return scene.evaluate(async el => {
     await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-    return ["sky", "ferry", "junk"].map(name => {
-      const layer = el.querySelector(".harbour-" + name);
+    return ["sky", "main", "near"].map(name => {
+      const layer = el.querySelector(".postcard-" + name);
       const transform = getComputedStyle(layer).transform;
       const { m41, m42 } = new DOMMatrixReadOnly(transform === "none" ? undefined : transform);
       return [m41, m42];
@@ -27,14 +27,16 @@ async function positions(scene) {
 function assertDepth(before, after) {
   const deltas = after.map(([x, y], i) => [x - before[i][0], y - before[i][1]]);
   assert(deltas.every(([x, y]) => Math.hypot(x, y) > 1), "All three layers should move");
-  assert.equal(new Set(deltas.map(([x]) => Math.round(x))).size, 3, "Layers must move independently");
+  assert(deltas.every(([x, y], i) => deltas.slice(0, i).every(([u, v]) => Math.hypot(x - u, y - v) > 1)),
+    "Layers must move independently");
   return deltas;
 }
 
 async function checkMotion(page, width, mobile) {
-  const scene = page.locator(".harbour-cover .harbour-scene");
+  const stage = page.locator(".harbour-cover .harbour-scene");
+  const scene = stage.locator('.postcard[data-current="true"]');
   await scene.waitFor();
-  assert.equal(await scene.getAttribute("aria-hidden"), "true");
+  assert.equal(await stage.getAttribute("aria-hidden"), "true");
   await scene.locator("img").evaluateAll(images => Promise.all(images.map(image => image.decode())));
   await page.waitForFunction(() => document.querySelector(".harbour-cover .harbour-scene").style.getPropertyValue("--pass"));
   await page.screenshot({ path: out + "/" + width + "-hero.png" });
@@ -117,7 +119,7 @@ async function checkProducts(page, width) {
 
 async function checkImageFailure(page, width) {
   const failed = new Set();
-  await page.route("**/harbour/*.webp", route => {
+  await page.route(/\/harbour\/.*\.webp(?:\?.*)?$/, route => {
     failed.add(new URL(route.request().url()).pathname);
     return route.abort();
   });
@@ -125,7 +127,7 @@ async function checkImageFailure(page, width) {
   const hero = page.locator(".harbour-cover");
   await hero.getByRole("heading", { level: 1 }).waitFor();
   await page.waitForFunction(() => [...document.querySelectorAll(".harbour-cover img")].every(i => i.complete && !i.naturalWidth));
-  assert(failed.size >= 3, "Expected the landscape and both boats to fail");
+  assert(failed.size >= 3, "Expected the backdrop, activity and foreground images to fail");
   await page.screenshot({ path: out + "/" + width + "-fallback.png" });
   await hero.getByRole("button", { name: /搜尋/ }).click();
   const dialog = page.getByRole("dialog");

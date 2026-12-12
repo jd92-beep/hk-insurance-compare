@@ -22,6 +22,12 @@
 .postcard[data-place="lantau"] { background: #f9f9fb; }
 .postcard[data-place="sai-kung"] { background: #00146c; }
 .harbour-cover .harbour-intro, .postcard-tools { z-index: 2; }
+/* Flip the ink near the midpoint of the 660ms dissolve. Interpolating
+   both colours would make the lettering vanish against the outgoing sky. */
+@media (prefers-reduced-motion: no-preference) {
+  .harbour-cover .harbour-intro, .harbour-cover .harbour-intro h1 span { transition: color 0s .32s; }
+  .harbour-cover h1 path { transition: fill 0s .32s; }
+}
 .harbour-cover[data-theme="harbour"] h1 span { color: #004643; }
 .harbour-cover[data-theme="street"] .harbour-intro { color: #08194a; }
 .harbour-cover[data-theme="street"] h1 span { color: #a4261e; }

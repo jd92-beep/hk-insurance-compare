@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, BadgeCheck, FileCheck2, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 import { Link } from "react-router";
 import type { Product } from "@/types/insurance";
 import CertCodeChip from "@/components/product/CertCodeChip";
@@ -10,7 +10,6 @@ import { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
  * 頁首「自願醫保認可產品」資質卡（medical 專用）：
  * - 官方合資格徽章與認可名單快連
  * - 結構化清晰分組：標準計劃 vs 靈活計劃 vs 續保專用認可編號
- * - 三大自願醫保法定保障柱石（保證續保、稅務扣減、冷靜期）
  * - 投保年齡與形式規格微型指標
  */
 export default function KeyFactsCard({
@@ -40,13 +39,13 @@ export default function KeyFactsCard({
       className={className || "site-container mb-6"}
     >
       <div
-        className="flex h-full flex-col justify-between overflow-hidden rounded-card border bg-paper shadow-card"
+        className="flex flex-col overflow-hidden rounded-card border bg-paper shadow-card"
         style={{ borderColor: "var(--line)" }}
       >
         <div className="h-[3px] w-full" style={{ background: "var(--jade)" }} />
-        <div className="flex flex-1 flex-col justify-between gap-5 p-5 md:p-6">
+        <div className="flex flex-col gap-3 p-4">
           {/* ── 頂部官方認證 Header ── */}
-          <div className="flex items-start justify-between gap-3">
+          <div className="flex flex-wrap items-start justify-between gap-3">
             <div className="flex items-center gap-3">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-jade-wash text-jade shadow-xs">
                 <ShieldCheck size={22} aria-hidden="true" />
@@ -130,25 +129,6 @@ export default function KeyFactsCard({
               )}
             </div>
           )}
-
-          {/* ── 自願醫保法定保障柱石與核心規格 ── */}
-          <div className="grid grid-cols-3 gap-2 text-center">
-            <div className="flex flex-col items-center justify-center rounded-lg border bg-paper-2/40 p-2.5" style={{ borderColor: "var(--line)" }}>
-              <Sparkles size={16} className="text-jade mb-1" />
-              <p className="text-[12px] font-bold text-ink">保證續保</p>
-              <p className="text-[10px] text-ink-faint mt-0.5">終身或至 100 歲</p>
-            </div>
-            <div className="flex flex-col items-center justify-center rounded-lg border bg-paper-2/40 p-2.5" style={{ borderColor: "var(--line)" }}>
-              <FileCheck2 size={16} className="text-jade mb-1" />
-              <p className="text-[12px] font-bold text-ink">稅務扣減</p>
-              <p className="text-[10px] text-ink-faint mt-0.5">每名最高 $8,000</p>
-            </div>
-            <div className="flex flex-col items-center justify-center rounded-lg border bg-paper-2/40 p-2.5" style={{ borderColor: "var(--line)" }}>
-              <BadgeCheck size={16} className="text-jade mb-1" />
-              <p className="text-[12px] font-bold text-ink">冷靜期保障</p>
-              <p className="text-[10px] text-ink-faint mt-0.5">21 天全額退款</p>
-            </div>
-          </div>
 
           {/* ── 底部微型指標 Chips ── */}
           {hasTiles && (

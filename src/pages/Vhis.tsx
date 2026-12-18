@@ -1,15 +1,9 @@
 import HarbourBanner from "@/components/HarbourBanner";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router";
-import { ExternalLink, Minus, Plus, RotateCcw, Search } from "lucide-react";
+import { ChevronDown, ChevronUp, ExternalLink, FileText, Minus, Plus, RotateCcw, Search } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EmptyState from "@/components/EmptyState";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import {
   Select,
   SelectContent,
@@ -20,7 +14,13 @@ import {
 import { useVhisRegistry } from "@/hooks/use-vhis-registry";
 import { useInsurers, useProducts } from "@/providers/InsuranceDataProvider";
 import type { Insurer, Product } from "@/types/insurance";
-import type { VhisFlexiProduct, VhisStandardPlan, VhisStatus } from "@/types/vhis";
+import type { VhisFlexiLevel, VhisFlexiProduct, VhisStatus } from "@/types/vhis";
+import VhisPremiumDrawer, { type VhisPremiumSource } from "@/components/vhis/VhisPremiumDrawer";
+import {
+  compareCertificates, lowerFlexiPremium, lowerStandardPremium, lowestFlexiPremium,
+  nextSort, sortVhisRows, type SortKey, type VhisSort,
+} from "@/components/vhis/vhis-listing-sort";
+import { standardPremiumBasis } from "@/components/product/vhis-utils";
 import VhisSchemeFacts from "@/components/vhis/VhisSchemeFacts";
 import { cn } from "@/lib/utils";
 import {
@@ -28,7 +28,6 @@ import {
   clampAge,
   DEFAULT_AGE,
   flexiAt,
-  flexiProductAt,
   MAX_AGE,
   MIN_AGE,
   money,
@@ -123,102 +122,184 @@ function StatusBadge({ status }: { status: VhisStatus }) {
   return <span className="chip bg-paper-3 font-bold text-ink-faint">已終止註冊</span>;
 }
 
-/** 官方文件外連（條款及保障／標準保費表） */
-function DocLinks({
-  planDocUrl,
-  premiumDocUrl,
-  className,
-}: {
-  planDocUrl: string;
-  premiumDocUrl: string;
-  className?: string;
-}) {
-  return (
-    <span className={cn("inline-flex flex-wrap items-center gap-x-4 gap-y-1.5", className)}>
-      {planDocUrl && (
-        <a
-          href={planDocUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center gap-1 whitespace-nowrap text-small font-medium text-jade transition-colors hover:underline"
-        >
-          條款及保障
-          <ExternalLink size={12} />
-        </a>
-      )}
-      {premiumDocUrl && (
-        <a
-          href={premiumDocUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center gap-1 whitespace-nowrap text-small font-medium text-jade transition-colors hover:underline"
-        >
-          標準保費表
-          <ExternalLink size={12} />
-        </a>
-      )}
-    </span>
-  );
-}
+const DOC_LINK = "inline-flex min-h-8 items-center gap-1 whitespace-nowrap text-sm font-semibold text-jade hover:underline";
+const CELL = "px-3 py-2.5 align-top sm:px-4";
 
-/** 官方保費（按歲數）：標準計劃 = 醫務衞生局標準保費一覽表；靈活計劃 = 各級別官方保費表 PDF 抽取 */
-function useVhisPremiums(): VhisPremiumData | null {
-  const [data, setData] = useState<VhisPremiumData | null>(null);
+function useVhisPremiums(): VhisPremiumData | null | undefined {
+  const [data, setData] = useState<VhisPremiumData | null>();
   useEffect(() => {
     let alive = true;
     fetch(`${import.meta.env.BASE_URL}data/vhis-premiums.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => alive && setData(j))
-      .catch(() => undefined);
-    return () => {
-      alive = false;
-    };
+      .catch(() => { if (alive) setData(null); });
+    return () => { alive = false; };
   }, []);
   return data;
 }
 
-function OfficialTableLink({ url, label = "睇官方保費表" }: { url: string; label?: string }) {
-  if (!url) return <span className="text-small text-ink-faint">未有公開保費</span>;
+type OpenPremium = (source: VhisPremiumSource, trigger: HTMLButtonElement) => void;
+
+function PremiumLink({ source, onOpen }: { source: VhisPremiumSource; onOpen: OpenPremium }) {
+  if (!source.url) return null;
   return (
-    <a
-      href={url}
-      target="_blank"
-      rel="noreferrer"
-      className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-dashed border-jade/50 px-2.5 py-1 text-[13px] font-bold text-jade transition-colors hover:bg-jade-wash"
-    >
-      {label} <ExternalLink size={11} />
-    </a>
+    <button type="button" className={DOC_LINK} aria-haspopup="dialog"
+      onClick={event => onOpen(source, event.currentTarget)}>
+      官方表 <FileText size={13} aria-hidden="true" />
+    </button>
   );
 }
 
-/** 標準計劃：男／女年繳保費（喺所揀歲數） */
-function StandardPremiumCell({ certBase, age, premiums, premiumDocUrl }: { certBase: string; age: number; premiums: VhisPremiumData | null; premiumDocUrl: string }) {
-  const r = standardAt(premiums, certBase, age);
-  if (!premiums) return <span className="text-small text-ink-faint">載入中…</span>;
-  if (!r) return <OfficialTableLink url={premiumDocUrl} label={`${age}歲唔適用 · 睇保費表`} />;
-  const rows: [string, string | null][] = [
-    ["男", cellText(r.male)],
-    ["女", cellText(r.female)],
-  ];
+function DocumentsCell({ planUrl, source, onOpen }: {
+  planUrl: string;
+  source: VhisPremiumSource;
+  onOpen: OpenPremium;
+}) {
   return (
-    <div className="relative inline-block">
-      {rows.map(([sex, v]) => (
-        <p key={sex} className="flex items-baseline gap-2 whitespace-nowrap">
-          <span className={cn("inline-flex h-5 w-5 items-center justify-center rounded-full text-[11px] font-bold text-white", sex === "男" ? "bg-sky" : "bg-red")}>{sex}</span>
-          <span className="font-grotesk text-[16px] font-extrabold text-ink">{v ?? "—"}</span>
-          <span className="text-[11px] font-bold text-ink-faint">/ 年</span>
-        </p>
-      ))}
-
-      <p className="mt-1.5 text-[13px] text-ink-faint">
-        {r.renewalOnly ? `${age}歲只限續保` : r.eligibilityUncertain ? `${age}歲新投保資格須按出生日期確認` : `${age}歲新投保`}
-        {r.birthDateDependent ? "（保費視乎出生日期）" : r.renewalOnly && (Array.isArray(r.male) || Array.isArray(r.female)) ? "（視乎投保年齡）" : ""}
-        <a href={premiums.standard[certBase]?.source_url ?? premiumDocUrl} target="_blank" rel="noreferrer" className="ml-1.5 font-bold text-jade hover:underline">
-          官方表{premiums.standard[certBase]?.effective_date ? `（${premiums.standard[certBase].effective_date} 起）` : ""} ↗
-        </a>
-      </p>
-    </div>
+    <td className={CELL}>
+      <div className="flex flex-wrap gap-x-3">
+        {planUrl && (
+          <a href={planUrl} target="_blank" rel="noopener noreferrer" className={DOC_LINK}>
+            條款及保障 <ExternalLink size={12} aria-hidden="true" />
+          </a>
+        )}
+        <PremiumLink source={source} onOpen={onOpen} />
+      </div>
+    </td>
   );
+}
+
+function StandardPremiumCell({ rate, premiums, age, effectiveDate, certBase }: {
+  certBase: string;
+  rate: ReturnType<typeof standardAt>;
+  premiums: VhisPremiumData | null | undefined;
+  age: number;
+  effectiveDate?: string;
+}) {
+  const basis = standardPremiumBasis(certBase);
+  if (!rate) return <span className="text-sm text-ink-soft">
+    {premiums === undefined ? "載入中…" : "未有保費數字"}
+  </span>;
+  return (
+    <>
+      <div className="grid w-max grid-cols-[auto_auto] gap-x-2 text-sm tabular-nums">
+        <span className="text-ink-soft">男</span><strong>{cellText(rate.male) ?? "—"}</strong>
+        <span className="text-ink-soft">女</span><strong>{cellText(rate.female) ?? "—"}</strong>
+      </div>
+      {(basis || rate.renewalOnly || rate.birthDateDependent || effectiveDate) && (
+        <p className="mt-1 text-xs text-ink-soft">
+          {basis && <span className="block">{basis}</span>}
+          {rate.renewalOnly ? "只限續保" : rate.eligibilityUncertain ? `${age}歲投保資格須按出生日期核對` : ""}
+          {rate.birthDateDependent && <span className="block">保費視乎出生日期</span>}
+          {effectiveDate && <span className="block">{effectiveDate} 起</span>}
+        </p>
+      )}
+    </>
+  );
+}
+
+function ListingTable({ label, premiumLabel, age, sort, onSort, children }: {
+  label: string;
+  premiumLabel: string;
+  age: number;
+  sort: VhisSort;
+  onSort: (key: SortKey) => void;
+  children: React.ReactNode;
+}) {
+  const header = (key: SortKey, title: string, note?: string) => {
+    const direction = sort?.key === key ? sort.direction : undefined;
+    return (
+      <th scope="col" className="px-3 text-sm sm:px-4" aria-sort={direction}>
+        <button type="button" className="inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap text-left hover:text-jade"
+          onClick={() => onSort(key)}>
+          <span>
+            {title}
+            {note && <small className="block font-normal text-ink-soft">{note}</small>}
+          </span>
+          <span className="inline-flex flex-col -space-y-1" aria-hidden="true">
+            <ChevronUp size={12} className={direction === "ascending" ? "text-jade" : "text-ink-faint"} />
+            <ChevronDown size={12} className={direction === "descending" ? "text-jade" : "text-ink-faint"} />
+          </span>
+        </button>
+      </th>
+    );
+  };
+  return (
+    <>
+      <p className="border-t px-4 py-2 text-xs text-ink-soft lg:hidden">左右滑動睇完整表格。</p>
+      <div className="overflow-x-auto border-t bg-white" role="region" aria-label={label} tabIndex={0}>
+        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <caption className="sr-only">{label}</caption>
+          <colgroup><col className="w-[27%]" /><col className="w-[17%]" /><col className="w-[19%]" /><col className="w-[19%]" /><col className="w-[18%]" /></colgroup>
+          <thead className="bg-paper-2 text-ink">
+            <tr>
+              <th scope="col" className="px-3 py-2.5 sm:px-4">計劃名稱</th>
+              {header("cert", "認可編號")}
+              {header("insurer", "保險公司", "按英文名稱")}
+              {header("premium", `${age} 歲年繳保費`, premiumLabel)}
+              <th scope="col" className="px-3 py-2.5 sm:px-4">官方文件</th>
+            </tr>
+          </thead>
+          {children}
+        </table>
+      </div>
+    </>
+  );
+}
+
+function PlanSection({ title, count, children }: { title: string; count: number; children: React.ReactNode }) {
+  return (
+    <details className="group/section overflow-hidden rounded-2xl border bg-white">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-4 py-3 hover:bg-paper-2 [&::-webkit-details-marker]:hidden sm:px-5">
+        <span className="font-serif text-xl font-bold text-ink">{title}</span>
+        <span className="text-sm text-ink-soft">{count} 份</span>
+        <ChevronDown size={18} aria-hidden="true" className="ml-auto shrink-0 text-ink-soft group-open/section:rotate-180" />
+      </summary>
+      {children}
+    </details>
+  );
+}
+
+function FlexiPlanRows({ plan, levels, premiums, onOpen, productLink }: {
+  plan: VhisFlexiProduct;
+  levels: { level: VhisFlexiLevel; rate: ReturnType<typeof flexiAt> }[];
+  premiums: VhisPremiumData | null | undefined;
+  onOpen: OpenPremium;
+  productLink: string;
+}) {
+  return levels.map(({ level, rate }, index) => {
+    const schedule = premiums?.flexi[level.cert_no];
+    const tier = level.level_zh || level.level_en;
+    return (
+      <tr key={level.cert_no} className={cn("border-t hover:bg-paper-2", index === 0 && "bg-paper-2/30")}>
+        <th scope="row" className={cn(CELL, "pl-7 text-left sm:pl-9")}>
+          {index === 0 ? (
+            <Link to={productLink} className="font-bold leading-snug text-ink hover:text-jade hover:underline">{plan.name_zh}</Link>
+          ) : <span className="sr-only">{plan.name_zh} · </span>}
+          <span className="block text-sm font-medium text-ink-soft">{tier}</span>
+          {level.status !== "active" && <div className="mt-1"><StatusBadge status={level.status} /></div>}
+        </th>
+        <td className={cn(CELL, "whitespace-nowrap font-grotesk text-ink-soft")}>{level.cert_no}</td>
+        <td><span className="sr-only">{plan.company_zh}</span></td>
+        <td className={CELL}>
+          {rate ? (
+            <>
+              <strong className="whitespace-nowrap tabular-nums">
+                {money(rate.min, rate.currency)}{rate.max !== rate.min && `–${money(rate.max, rate.currency).replace(/^(HK|US)\$/, "")}`}
+              </strong>
+              {rate.period === "monthly" && <span className="ml-1 whitespace-nowrap text-xs font-semibold text-ink-soft">／月</span>}
+              {schedule?.effective_date && <p className="mt-0.5 text-xs text-ink-soft">{schedule.effective_date} 起</p>}
+            </>
+          ) : <span className="text-sm text-ink-soft">{premiums === undefined ? "載入中…" : "未有保費數字"}</span>}
+        </td>
+        <DocumentsCell planUrl={level.plan_doc_url} onOpen={onOpen}
+          source={{
+            cert: level.cert_no, name: tier ? `${plan.name_zh} · ${tier}` : plan.name_zh,
+            registryUrl: level.premium_doc_url, url: schedule?.source ?? level.premium_doc_url,
+          }} />
+      </tr>
+    );
+  });
 }
 
 /** 歲數輸入：− / ＋ 按鈕 + 數字欄 */
@@ -273,6 +354,16 @@ export default function Vhis() {
   const [query, setQuery] = useState("");
   const [age, setAge] = useState(DEFAULT_AGE);
   const premiums = useVhisPremiums();
+  const [standardSort, setStandardSort] = useState<VhisSort>(null);
+  const [flexiSort, setFlexiSort] = useState<VhisSort>(null);
+  const [sex, setSex] = useState<"male" | "female">("male");
+  const [expandedInsurers, setExpandedInsurers] = useState<string[]>([]);
+  const [premiumSource, setPremiumSource] = useState<VhisPremiumSource | null>(null);
+  const premiumTrigger = useRef<HTMLButtonElement | null>(null);
+  const openPremium: OpenPremium = (source, trigger) => {
+    premiumTrigger.current = trigger;
+    setPremiumSource(source);
+  };
 
   const companies = useMemo(() => {
     if (!data) return [];
@@ -291,7 +382,7 @@ export default function Vhis() {
     return data.standard_plans
       .filter((p) => company === "all" || p.company_zh === company)
       .filter((p) =>
-        matchQuery([p.name_zh, p.name_en, p.company_zh, p.cert_no, p.cert_base]),
+        matchQuery([p.name_zh, p.name_en, p.company_zh, p.company_en, p.cert_no, p.cert_base]),
       )
       .sort((a, b) => statusRank(a.status) - statusRank(b.status));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -302,18 +393,51 @@ export default function Vhis() {
     return data.flexi_products
       .filter((p) => company === "all" || p.company_zh === company)
       .filter((p) =>
-        matchQuery([p.name_zh, p.name_en, p.company_zh, p.cert_base]),
+        matchQuery([p.name_zh, p.name_en, p.company_zh, p.company_en, p.cert_base, ...p.levels.flatMap(lv => [lv.cert_no, lv.level_zh, lv.level_en])]),
       )
       .sort((a, b) => statusRank(a.status) - statusRank(b.status));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, planType, company, q]);
 
-  const hasActiveFilters = planType !== "all" || company !== "all" || q !== "" || age !== DEFAULT_AGE;
+  const standardRows = sortVhisRows(filteredStandard.map(plan => {
+    const rate = standardAt(premiums ?? null, plan.cert_base, age);
+    return {
+      plan, rate, cert: plan.cert_no, company: plan.company_en,
+      premium: lowerStandardPremium(rate, sex),
+    };
+  }), standardSort);
+
+  const groups = new Map<string, typeof filteredFlexi>();
+  for (const plan of filteredFlexi) {
+    const group = groups.get(plan.company_zh);
+    if (group) group.push(plan);
+    else groups.set(plan.company_zh, [plan]);
+  }
+  const flexiGroups = sortVhisRows([...groups].map(([companyZh, plans]) => {
+    const company = plans[0].company_en;
+    const rows = sortVhisRows(plans.map(plan => {
+      const levels = sortVhisRows(plan.levels.map(level => {
+        const rate = flexiAt(premiums ?? null, level.cert_no, age);
+        return { level, rate, cert: level.cert_no, company, premium: lowerFlexiPremium(rate) };
+      }), flexiSort);
+      return { plan, levels, cert: plan.cert_base, company, premium: lowestFlexiPremium(levels.map(level => level.premium)) };
+    }), flexiSort);
+    return {
+      companyZh, rows, company, cert: plans.map(plan => plan.cert_base).sort(compareCertificates)[0],
+      premium: lowestFlexiPremium(rows.map(row => row.premium)),
+    };
+  }), flexiSort);
+
+  const hasActiveFilters = planType !== "all" || company !== "all" || q !== "" || age !== DEFAULT_AGE || !!standardSort || !!flexiSort || sex !== "male";
   const resetFilters = () => {
     setPlanType("all");
     setCompany("all");
     setQuery("");
     setAge(DEFAULT_AGE);
+    setStandardSort(null);
+    setFlexiSort(null);
+    setSex("male");
+    setExpandedInsurers([]);
   };
 
   /* ── 未載入 ── */
@@ -357,51 +481,12 @@ export default function Vhis() {
           { label: "認可產品名單" },
         ]} />
         <h1>自願醫保認可產品名單</h1>
-        <p>揀保險公司同計劃類型，對照官方條款同保費表。標準計劃採用劃一條款，靈活計劃喺標準保障之上再擴充。</p>
-        <p className="text-sm">
-          {data.summary.standard_plan_count} 份標準計劃，{data.summary.flexi_product_count} 份靈活計劃，
-          共 {data.summary.total_cert_bases} 款認可產品。快照：{data.fetched_at}
-        </p>
       </HarbourBanner>
-      <div className="site-container py-5">
+      <div className="site-container py-4">
         <details>
           <summary className="cursor-pointer py-2 font-bold text-jade">標準同靈活計劃點分？</summary>
           <VhisSchemeFacts compact />
         </details>
-        <p className="mt-3 text-small text-ink-soft">
-            數據來源：
-            <a
-              href="https://www.vhis.gov.hk"
-              target="_blank"
-              rel="noreferrer"
-              className="font-medium text-jade hover:underline"
-            >
-              vhis.gov.hk
-            </a>
-            官方公開數據（
-            {data.source_urls["standard-plans.csv"] && (
-              <a
-                href={data.source_urls["standard-plans.csv"]}
-                target="_blank"
-                rel="noreferrer"
-                className="text-jade hover:underline"
-              >
-                標準計劃 CSV
-              </a>
-            )}
-            {data.source_urls["standard-plans.csv"] && data.source_urls["flexi-plans.csv"] && "・"}
-            {data.source_urls["flexi-plans.csv"] && (
-              <a
-                href={data.source_urls["flexi-plans.csv"]}
-                target="_blank"
-                rel="noreferrer"
-                className="text-jade hover:underline"
-              >
-                靈活計劃 CSV
-              </a>
-            )}
-            ）
-        </p>
       </div>
 
       {/* ── 篩選工具列 ───────────────────────────────────────── */}
@@ -483,218 +568,117 @@ export default function Vhis() {
         </div>
       </div>
 
-      {/* ── 名單 ─────────────────────────────────────────────── */}
-      <section className="py-10 max-md:py-8">
-        <div className="site-container flex flex-col gap-14">
-          <p id="vhis-age-note" className="-mb-8 border-l-4 border-amber/50 bg-amber-wash/40 px-4 py-3 text-sm leading-relaxed text-ink-soft">
-            保費按 <b className="text-ink">{age} 歲</b>計（以年繳為主，部分只顯示月繳；港元／美元按計劃）。標準計劃：醫務衞生局《自願醫保標準計劃標準保費一覽表》
-            {premiums?.source.as_of ? `（截至 ${premiums.source.as_of}，個別計劃如採用較新保費表會另列日期）` : ""}；靈活計劃：由各級別官方標準保費表自動抽取，各級別可能採用不同日期的表，範圍涵蓋性別、吸煙習慣、基本計劃／附加契約及投保年齡等欄位，部分級別未能讀取則請睇官方表。採用最接近生日年齡的計劃，保費範圍包含兩個可能的歲數，實際保費及資格須按出生日期確認。
-            只供參考，未包括保費徵費、折扣或附加保費，以保險公司文件為準。
+      <section className="py-7 sm:py-9">
+        <div className="site-container space-y-4">
+          <p id="vhis-age-note" className="border-l-4 border-amber/50 bg-amber-wash/40 px-4 py-3 text-sm leading-relaxed text-ink-soft">
+            保費按 <b className="text-ink">{age} 歲</b>計。以年繳為主，港元／美元按計劃；月繳會另行標明。數字未包括保費徵費、折扣或附加保費，實際保費及投保資格以官方文件為準。
           </p>
-          {shown === 0 ? (
-            <EmptyState
-              title="呢個組合搵唔到認可產品"
-              description="試下移除部分篩選條件。"
-              onReset={resetFilters}
-            />
-          ) : (
-            <>
-              {/* 標準計劃 */}
-              {filteredStandard.length > 0 && (
-                <div>
-                  <div className="mb-5 flex flex-wrap items-baseline gap-3">
-                    <h2 className="h3-style relative text-ink">標準計劃</h2>
-                    <span className="chip bg-jade-wash font-bold text-jade">
-                      {filteredStandard.length} 份
-                    </span>
-                    <span className="text-small text-ink-faint">
-                      政府劃一條款，基本保障各公司完全相同
-                    </span>
-                  </div>
-                  <div className="overflow-x-auto rounded-2xl border bg-white">
-                    <table className="relative w-full border-collapse text-left text-sm leading-relaxed max-lg:min-w-[860px]">
-                      <thead>
-                        <tr className="bg-paper-2">
-                          {["計劃名稱 / 認可編號", "保險公司", `${age}歲年繳保費`, "官方文件"].map(label => (
-                            <th scope="col" key={label} className="p-4">{label}</th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {filteredStandard.map((p: VhisStandardPlan) => (
-                          <tr key={p.cert_no} className="group border-t hover:bg-paper-2">
-                            <td className="relative p-4 align-top">
-                              <Link
-                                to={findProductForVhis(p, products, false)}
-                                aria-label={`${p.name_zh} · 產品總覽`}
-                                className="group inline-flex items-center gap-1 font-sans font-bold leading-snug text-ink hover:text-jade transition-colors"
-                              >
-                                <span className="group-hover:underline">{p.name_zh}</span>
-                                <span className="text-xs text-jade select-none">→</span>
-                              </Link>
-                              <span className="mt-1 block font-grotesk text-[12px] text-ink-faint">
-                                {p.cert_no}
-                              </span>
-                              {p.status !== "active" && (
-                                <span className="mt-1.5 block">
-                                  <StatusBadge status={p.status} />
-                                </span>
-                              )}
-                            </td>
-                            <td className="px-4 py-4 align-top text-ink-soft">
-                              <div className="flex flex-col">
-                                <Link
-                                  to={getInsurerLink(p.company_zh, p.company_en, insurers)}
-                                  className="font-medium text-ink hover:text-jade hover:underline transition-colors"
-                                >
-                                  {p.company_zh}
-                                </Link>
-                                <span className="font-grotesk text-[11px] text-ink-faint mt-0.5 leading-tight">
-                                  {p.company_en}
-                                </span>
-                              </div>
-                            </td>
-                            <td className="px-4 py-4 align-top">
-                              <StandardPremiumCell certBase={p.cert_base} age={age} premiums={premiums} premiumDocUrl={p.premium_doc_url} />
-                            </td>
-                            <td className="px-4 py-4 align-top">
-                              <DocLinks
-                                planDocUrl={p.plan_doc_url}
-                                premiumDocUrl={p.premium_doc_url}
-                              />
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              )}
+          {shown === 0 && (
+            <EmptyState title="呢個組合搵唔到認可產品" description="試下移除部分篩選條件。" onReset={resetFilters} />
+          )}
 
-              {/* 靈活計劃 */}
-              {filteredFlexi.length > 0 && (
-                <div>
-                  <div className="mb-5 flex flex-wrap items-baseline gap-3">
-                    <h2 className="h3-style relative text-ink">靈活計劃</h2>
-                    <span className="chip bg-jade-wash font-bold text-jade">
-                      {filteredFlexi.length} 份
-                    </span>
-                    <span className="text-small text-ink-faint">
-                      喺標準保障之上提供更高／更廣保障，每份計劃可分多個級別，點開睇詳情
-                    </span>
-                  </div>
-                  <Accordion type="single" collapsible className="w-full">
-                    {filteredFlexi.map((p: VhisFlexiProduct) => (
-                      <AccordionItem
-                        key={p.cert_base}
-                        value={p.cert_base}
-                        className={cn("depth-card mb-4 rounded-[22px] border px-5 last:mb-0", p.status === "withdrawn" && "opacity-60")}
-                      >
-                        <AccordionTrigger className="py-5 text-left hover:no-underline [&>svg]:shrink-0 [&>svg]:text-ink-faint">
-                          <span className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2 pr-2">
-                            <span className="font-sans text-[16px] font-bold text-ink">
-                              {p.name_zh}
-                            </span>
-                            <span className="font-grotesk text-[12px] text-ink-faint">
-                              {p.cert_base}
-                            </span>
-                            <span className="chip bg-paper-3 text-ink-soft">
-                              <span className="font-grotesk font-bold">{p.levels.length}</span> 個級別
-                            </span>
-                            {flexiProductAt(premiums, p.levels.map((l) => l.cert_no), age).map((r) => (
-                              <span key={`${r.currency}-${r.period ?? "annual"}`} className="chip bg-amber-wash font-bold text-ink">
-                                {age}歲 {money(r.min, r.currency)}
-                                {r.max !== r.min && <span>–{money(r.max, r.currency).replace(/^(HK|US)\$/, "")}</span>}
-                                <span className="font-medium text-ink-soft">/ {r.period === "monthly" ? "月" : "年"}</span>
-                              </span>
-                            ))}
-                            <StatusBadge status={p.status} />
-                            {p.status === "active" && p.levels.some((level) => level.status === "renewal-only") && (
-                              <span className="chip bg-amber-wash font-bold text-amber">部分級別只供現有保單續保</span>
-                            )}
-                          </span>
-                        </AccordionTrigger>
-                        <AccordionContent>
-                          <div className="flex flex-col gap-2 pb-2">
-                            <div className="mb-2 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-line bg-paper-2/50 p-3">
-                              <div className="flex flex-col">
-                                <Link
-                                  to={getInsurerLink(p.company_zh, p.company_en, insurers)}
-                                  className="text-small font-bold text-ink hover:text-jade hover:underline transition-colors"
-                                >
-                                  {p.company_zh}
-                                </Link>
-                                <span className="font-grotesk text-xs text-ink-faint mt-0.5">
-                                  {p.company_en}
-                                </span>
-                              </div>
-                              <div className="flex items-center gap-3">
-                                <span className="text-xs text-ink-faint">{age}歲保費（每項標明年繳或月繳；範圍涵蓋性別／吸煙／基本或附加等）</span>
-                                <Link
-                                  to={findProductForVhis(p, products, true)}
-                                  className="inline-flex items-center gap-1 rounded-lg border border-jade/40 bg-jade-wash px-3 py-1.5 text-xs font-bold text-jade hover:bg-jade hover:text-paper transition-colors"
-                                >
-                                  <span>查看站內產品總覽</span>
-                                  <span>→</span>
-                                </Link>
-                              </div>
-                            </div>
-                            {p.levels.map((lv) => (
-                              <div
-                                key={lv.cert_no}
-                                className="flex flex-wrap items-center gap-x-4 gap-y-1.5 rounded-[10px] px-3 py-2.5 transition-colors hover:bg-paper-2"
-                              >
-                                <span className="min-w-[180px] flex-1 font-medium text-ink">
-                                  {lv.level_zh}
-                                </span>
-                                <span className="font-grotesk text-[12px] text-ink-faint">
-                                  {lv.cert_no}
-                                </span>
-                                <StatusBadge status={lv.status} />
-                                {(() => {
-                                  const r = flexiAt(premiums, lv.cert_no, age);
-                                  return r ? (
-                                    <span className="whitespace-nowrap font-grotesk text-[15px] font-extrabold text-ink">
-                                      {money(r.min, r.currency)}
-                                      {r.max !== r.min && <span>–{money(r.max, r.currency).replace(/^(HK|US)\$/, "")}</span>}
-                                      <span className="ml-1 text-[11px] font-bold text-ink-faint">/ {r.period === "monthly" ? "月" : "年"}</span>
-                                      {premiums?.flexi[lv.cert_no]?.effective_date && <span className="ml-1 text-[11px] font-normal text-ink-faint">（{premiums.flexi[lv.cert_no].effective_date} 起）</span>}
-                                    </span>
-                                  ) : (
-                                    <span className="text-[12px] text-ink-faint">{premiums ? "保費見官方表" : ""}</span>
-                                  );
-                                })()}
-                                <DocLinks
-                                  planDocUrl={lv.plan_doc_url}
-                                  premiumDocUrl={lv.premium_doc_url}
-                                />
-                              </div>
-                            ))}
-                          </div>
-                        </AccordionContent>
-                      </AccordionItem>
-                    ))}
-                  </Accordion>
-                </div>
-              )}
-            </>
+          {standardRows.length > 0 && (
+            <PlanSection title="標準計劃" count={standardRows.length}>
+              <div className="flex flex-wrap items-center gap-x-3 border-t px-4 py-2.5 text-sm text-ink-soft">
+                <label className="flex items-center gap-2 whitespace-nowrap text-ink">
+                  保費排序依據
+                  <select value={sex} onChange={event => setSex(event.target.value === "female" ? "female" : "male")}
+                    className="min-h-9 rounded-md border bg-white px-2">
+                    <option value="male">男性</option>
+                    <option value="female">女性</option>
+                  </select>
+                </label>
+                <span>按所選性別嘅年繳金額排序（範圍取下限；未有數字排尾）。</span>
+              </div>
+              <ListingTable label="標準計劃名單" age={age} premiumLabel="港元"
+                sort={standardSort} onSort={key => setStandardSort(current => nextSort(current, key))}>
+                <tbody>
+                  {standardRows.map(({ plan, rate }) => (
+                    <tr key={plan.cert_no} className="border-t hover:bg-paper-2">
+                      <th scope="row" className={CELL}>
+                        <Link to={findProductForVhis(plan, products)} className="font-bold leading-snug text-ink hover:text-jade hover:underline">{plan.name_zh}</Link>
+                        {plan.status !== "active" && <div className="mt-1"><StatusBadge status={plan.status} /></div>}
+                      </th>
+                      <td className={cn(CELL, "whitespace-nowrap font-grotesk text-ink-soft")}>{plan.cert_no}</td>
+                      <td className={CELL}>
+                        <Link to={getInsurerLink(plan.company_zh, plan.company_en, insurers)} className="font-medium text-ink hover:text-jade hover:underline">{plan.company_zh}</Link>
+                        <span lang="en" className="mt-0.5 block text-xs text-ink-soft">{plan.company_en}</span>
+                      </td>
+                      <td className={CELL}>
+                        <StandardPremiumCell certBase={plan.cert_base} rate={rate} premiums={premiums} age={age} effectiveDate={premiums?.standard[plan.cert_base]?.effective_date} />
+                      </td>
+                      <DocumentsCell planUrl={plan.plan_doc_url} onOpen={openPremium}
+                        source={{
+                          cert: plan.cert_no, name: plan.name_zh, registryUrl: plan.premium_doc_url,
+                          url: premiums?.standard[plan.cert_base]?.source_url ?? plan.premium_doc_url,
+                        }} />
+                    </tr>
+                  ))}
+                </tbody>
+              </ListingTable>
+            </PlanSection>
+          )}
+
+          {flexiGroups.length > 0 && (
+            <PlanSection title="靈活計劃" count={filteredFlexi.length}>
+              <p className="border-t px-4 py-3 text-sm text-ink-soft">
+                展開保險公司查看計劃同級別。年繳保費按範圍下限排序，港元先、美元後；月繳或未有數字排尾。公司同計劃按所屬最低認可編號或同幣種最低年繳保費排序。
+              </p>
+              <ListingTable label="靈活計劃名單" age={age} premiumLabel="港元／美元"
+                sort={flexiSort} onSort={key => setFlexiSort(current => nextSort(current, key))}>
+                {flexiGroups.map(({ companyZh, company, rows }) => {
+                  const expanded = expandedInsurers.includes(companyZh);
+                  return (
+                    <tbody key={companyZh} className="border-t">
+                      <tr className="bg-paper-2/50">
+                        <th scope="rowgroup" colSpan={2} className="p-0">
+                          <button type="button" aria-expanded={expanded}
+                            onClick={() => setExpandedInsurers(current => expanded ? current.filter(name => name !== companyZh) : [...current, companyZh])}
+                            className="flex min-h-11 w-full items-center gap-2 px-3 py-2 text-left hover:text-jade sm:px-4">
+                            <ChevronDown size={15} aria-hidden="true" className={cn("shrink-0 text-jade", !expanded && "-rotate-90")} />
+                            <span>{companyZh}</span>
+                            <span className="shrink-0 text-xs font-medium text-ink-soft">{rows.length} 份</span>
+                          </button>
+                        </th>
+                        <td colSpan={3} className={CELL}>
+                          <Link lang="en" to={getInsurerLink(companyZh, company, insurers)} className="text-sm text-ink-soft hover:text-jade hover:underline">{company}</Link>
+                        </td>
+                      </tr>
+                      {expanded && rows.map(({ plan, levels }) => (
+                        <FlexiPlanRows key={plan.cert_base} plan={plan} levels={levels} premiums={premiums}
+                          onOpen={openPremium} productLink={findProductForVhis(plan, products, true)} />
+                      ))}
+                    </tbody>
+                  );
+                })}
+              </ListingTable>
+            </PlanSection>
           )}
         </div>
       </section>
 
-      {/* ── 頁尾備註 ─────────────────────────────────────────── */}
-      <section className="pb-24 max-md:pb-16">
+      <footer className="pb-16 sm:pb-24">
         <div className="site-container">
-          <p
-            className="mx-auto max-w-[640px] border-t pt-6 text-center text-small text-ink-faint"
-            style={{ borderColor: "var(--line)" }}
-          >
-            名單來自 vhis.gov.hk（build_vhis.py），最後更新{" "}
-            <span className="font-grotesk font-bold">{data.fetched_at}</span>
-            ；保障及保費以官方文件為準。
-          </p>
+          <div className="space-y-2 border-t pt-5 text-sm leading-relaxed text-ink-soft">
+            <p>
+              資料來源：<a href="https://www.vhis.gov.hk" target="_blank" rel="noopener noreferrer" className="font-medium text-jade hover:underline">醫務衞生局自願醫保網站</a>；名單快照：{data.fetched_at}。
+              標準保費一覽表{premiums?.source.as_of ? `截至 ${premiums.source.as_of}` : ""}，個別計劃較新表格另列日期。靈活保費由各級別官方表抽取；範圍可涵蓋性別、吸煙習慣、基本計劃／附加契約同年齡。採用最接近生日年齡嘅計劃，實際保費及資格須按出生日期核對。
+            </p>
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              {[
+                ["standard-plans.csv", "標準計劃名單（CSV）"],
+                ["flexi-plans.csv", "靈活計劃名單（CSV）"],
+                ["premium-male.xlsx", "男性標準保費（XLSX）"],
+                ["premium-female.xlsx", "女性標準保費（XLSX）"],
+              ].map(([key, label]) => data.source_urls[key] && (
+                <a key={key} href={data.source_urls[key]} target="_blank" rel="noopener noreferrer" className="font-medium text-jade hover:underline">{label}</a>
+              ))}
+            </div>
+          </div>
         </div>
-      </section>
+      </footer>
+      <VhisPremiumDrawer source={premiumSource} onClose={() => setPremiumSource(null)}
+        restoreFocus={() => premiumTrigger.current?.focus()} />
     </>
   );
 }

@@ -1,12 +1,37 @@
 import path from "path"
 import react from "@vitejs/plugin-react"
-import { defineConfig } from "vite"
+import { defineConfig, type Connect } from "vite"
 import { inspectAttr } from 'plugin-inspect-react-code'
+
+import { onRequest as vhisPremium, VHIS_PREMIUM_ROUTE } from "./functions/api/vhis-premium/[cert].ts"
+
+const vhisPremiumMiddleware: Connect.NextHandleFunction = async (req, res, next) => {
+  if (!req.url?.startsWith(VHIS_PREMIUM_ROUTE)) return next();
+  try {
+    const response = await vhisPremium({
+      request: new Request(new URL(req.url, "http://localhost"), { method: req.method }),
+    });
+    res.statusCode = response.status;
+    response.headers.forEach((value, name) => res.setHeader(name, value));
+    res.end(Buffer.from(await response.arrayBuffer()));
+  } catch {
+    res.statusCode = 502;
+    res.end();
+  }
+};
 
 // https://vite.dev/config/
 export default defineConfig({
   base: '/',
-  plugins: [{ ...inspectAttr(), apply: "serve" }, react()],
+  plugins: [
+    { ...inspectAttr(), apply: "serve" },
+    react(),
+    {
+      name: "vhis-official-premium-preview",
+      configureServer: server => { server.middlewares.use(vhisPremiumMiddleware); },
+      configurePreviewServer: server => { server.middlewares.use(vhisPremiumMiddleware); },
+    },
+  ],
   server: {
     port: 3000,
   },

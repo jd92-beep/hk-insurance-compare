@@ -16,10 +16,26 @@ import Card3DGem from "@/components/fx/Card3DGem";
 import TiltCard from "@/components/fx/TiltCard";
 import { cn } from "@/lib/utils";
 
-/**
- * 保費 Unknown / 需 Quote 價錢的極簡報價卡（老細特別指示）：
- * 僅顯示公司名、保險計劃名、需報價提示，十分簡短！
- */
+/** Never present another tier’s amount as the benefit of the priced tier. */
+function PriceCardPoint({ item }: { item: FlatProductItem }) {
+  const points = useMemo(() => deriveCardSellingPoints(item.product), [item.product]);
+  const tiers = item.tier ? comparableTiers(item.product) : [];
+  const tier = item.product.plan_tiers.length === 1 && tiers.length === 1 ? undefined : item.tier;
+  const scoped = tier ? points.flatMap(point => {
+    const value = scopePlanText(point.text, tier, tiers, point.label === "條款重點" ? "term" : "coverage");
+    return value ? [{ ...point, text: value.text }] : [];
+  }) : points;
+  const point = scoped[0] ?? points[0];
+  if (!point) return <p className="mt-2 text-sm text-ink-soft">未有可核對嘅保障摘要。</p>;
+  return (
+    <p className="mt-2 border-t border-dashed border-line pt-2 text-sm leading-relaxed text-ink-soft">
+      {scoped.length === 0 && <span className="block font-semibold">系列例子 · 未確認適用於此級別</span>}
+      <strong className="text-ink">{point.label}：</strong>{point.text}
+      {point.source && <a href={point.source} className="ml-1 inline-block text-jade underline" target="_blank" rel="noreferrer">原文 ↗</a>}
+    </p>
+  );
+}
+
 export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; priorities?: Priorities }) {
   const navigate = useNavigate();
   const compare = useCompare();
@@ -32,7 +48,8 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
 
   return (
     <article
-      className="relative flex flex-col justify-between overflow-hidden rounded-xl border border-line bg-paper-2/70 p-4 shadow-xs transition-all hover:border-line-strong hover:bg-paper cursor-pointer"
+      style={{ "--accent": highlightColor } as React.CSSProperties}
+      className="card-accent relative flex flex-col justify-between overflow-hidden rounded-xl border border-line bg-paper-2/70 p-4 shadow-xs transition-all hover:border-line-strong hover:bg-paper cursor-pointer"
       aria-label={`${item.insurerZh} ${item.title}`}
       onClick={(e) => handleCardClickNavigation(e, detailHref, navigate)}
     >
@@ -80,6 +97,7 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
         </h4>
         <PriorityCardRows product={item.product} priorities={priorities} tier={item.tier} />
 
+        <PriceCardPoint item={item} />
         {item.tier?.roomType && (
           <p className="mt-1 text-xs text-ink-faint">
             房型規格：{item.tier.roomType}
@@ -135,14 +153,6 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
 
   const tiers = useMemo(() => item.tier ? comparableTiers(item.product) : [], [item.product, item.tier]);
   const scopedTier = item.product.plan_tiers.length === 1 && tiers.length === 1 ? undefined : item.tier;
-  const sellingPoints = useMemo(() => {
-    const points = deriveCardSellingPoints(item.product);
-    if (!scopedTier) return points.slice(0, 2);
-    return points.flatMap(point => {
-      const scoped = scopePlanText(point.text, scopedTier, tiers, point.label === "條款亮點" ? "term" : "coverage");
-      return scoped ? [{ ...point, text: scoped.text }] : [];
-    }).slice(0, 2);
-  }, [item.product, scopedTier, tiers]);
   const premiumDetail = scopedTier
     ? scopePlanText(item.product.premium_range, scopedTier, tiers, "premium")?.text
     : item.product.premium_range;
@@ -209,22 +219,7 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
               )}
             </div>
 
-            {/* 核心賣點 */}
-            {sellingPoints.length > 0 && !(item.tier && priorities?.selected.length) && (
-              <div className="mt-2 border-t border-dashed pt-2 text-xs" style={{ borderColor: `${highlightColor}55` }}>
-                <ul className="space-y-1 text-ink font-medium">
-                  {sellingPoints.map((sp, idx) => (
-                    <li key={idx} className="flex items-start gap-1">
-                      <span className="font-bold select-none text-[11px]" style={{ color: highlightColor }}>✓</span>
-                      <span className={cn("text-[11px]", item.tier ? "break-words" : "line-clamp-1")}>
-                        <strong className="text-ink mr-0.5">{sp.label}：</strong>
-                        <span className="text-ink-soft">{sp.text}</span>
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
+            <PriceCardPoint item={item} />
 
             {item.tier?.roomType && (
               <div className="mt-2 flex flex-wrap gap-1 text-[11px]">

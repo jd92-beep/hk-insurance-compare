@@ -1,9 +1,13 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router';
+import { getInsurerColor } from "@/lib/insurer-colors";
 import { X } from 'lucide-react';
 import type { Product } from '@/types/insurance';
-import { resolveCoverage } from '@/components/compare/canonical-benefits';
-import { CoverageLimitCell, ExclusionThemesCell, ExclusionsCell, KeyTermsCell, PlanTiersCell, PremiumRangeCell } from '@/components/compare/cells';
+import { repeatsTravelSample } from "@/lib/travel-plan-rows";
+import { compareBenefits } from "./benefit-sources";
+import { BenefitCell } from './BenefitCells';
+import { TravelPlanPrices } from './TravelPlanPrices';
+import { ExclusionThemesCell, ExclusionsCell, KeyTermsCell, PremiumNotesCell, PremiumRangeCell } from '@/components/compare/cells';
 import EvidenceChip from '@/components/EvidenceChip';
 import { useInsuranceData } from '@/providers/InsuranceDataProvider';
 
@@ -18,11 +22,46 @@ function ProductHeading({ product }: { product: Product }) {
 
 /** On a phone, put every selected product under the same question; no memory-heavy A/B/C tab switching. */
 export default function MobileCompare({ products, onRemove }: { products: Product[]; onRemove?: (id: string) => void }) {
-  const resolved = useMemo(() => resolveCoverage(products), [products]);
+  const benefits = useMemo(() => compareBenefits(products), [products]);
   const { generatedAt } = useInsuranceData();
   return <div className="space-y-5">
-    <section aria-label="已選產品" className="space-y-3">{products.map((p,i) => <article key={p.id} className="depth-surface rounded-xl border border-line bg-paper p-4"><div className="flex items-start justify-between gap-3"><div className="min-w-0 flex-1"><p className="text-base font-bold text-ink">{String.fromCharCode(65+i)} · {p.insurer_zh}</p><Link to={`/product/${p.id}`} className="mt-2 block text-base leading-relaxed text-jade underline">{p.product_name_zh || p.product_name}</Link><EvidenceChip product={p} generatedAt={generatedAt} className="mt-2" /></div>{onRemove && <button type="button" onClick={() => onRemove(p.id)} aria-label={`移除 ${p.product_name_zh || p.product_name}`} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line text-ink hover:bg-paper-2"><X size={20} aria-hidden="true" /></button>}</div></article>)}</section>
-    <p className="rounded-xl border border-amber/30 bg-amber/5 p-4 text-base leading-relaxed text-ink">以下逐份顯示產品總覽。比較上限、保費及自付費時，請核對計算期間、年齡、級別同地區。未提供唔等於不保。</p>
+    <section aria-label="級別及參考保費" className="overflow-hidden rounded-xl border border-line bg-paper">
+      <h2 className="bg-paper-2 p-4 text-lg font-bold text-ink">{products.some(p => p.category === 'travel') ? '計劃級別及參考保費' : '產品所列級別'}</h2>
+      {products.map(product => <div key={product.id} className="border-t-[3px] p-4" style={{ borderColor: getInsurerColor(product.insurer) }}>
+        <div className="flex items-start justify-between gap-2">
+          <Link to={`/product/${product.id}`} className="min-w-0 underline decoration-jade/50 underline-offset-4">
+            <ProductHeading product={product} />
+          </Link>
+          {onRemove && <button type="button" onClick={() => onRemove(product.id)}
+            aria-label={`移除 ${product.product_name_zh || product.product_name}`}
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line text-ink">
+            <X size={18} aria-hidden="true" />
+          </button>}
+        </div>
+        <TravelPlanPrices product={product} />
+      </div>)}
+    </section>
+    <h2 className="text-lg font-bold text-ink">重點保障</h2>
+    {benefits.map((benefit, i) => (
+      <details key={benefit.key} open={i === 0} className="rounded-xl border border-line bg-paper px-4 py-2">
+        <summary className="min-h-11 cursor-pointer py-2 text-base font-bold text-ink">{benefit.label}</summary>
+        {products.map((product, index) => (
+          <div key={product.id} className="border-t border-line py-4">
+            <ProductHeading product={product} />
+            <BenefitCell benefit={benefit} product={product} index={index} />
+          </div>
+        ))}
+      </details>
+    ))}
+    <details className="rounded-xl border border-line bg-paper p-4">
+      <summary className="min-h-11 cursor-pointer py-2 text-lg font-bold text-ink">主要條款及自付條件</summary>
+      {products.map(product => (
+        <div key={product.id} className="space-y-3 border-t border-line py-4">
+          <ProductHeading product={product} />
+          <KeyTermsCell product={product} />
+        </div>
+      ))}
+    </details>
     <section className="rounded-xl border border-line bg-paper" aria-label="不保主題比較">
       <h2 className="border-b border-line bg-paper-2 px-4 py-4 text-lg font-bold text-ink">不保主題（字面檢索）</h2>
       {products.map(product => (
@@ -41,33 +80,14 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
         </div>
       ))}
     </section>
-    <details className="rounded-xl border border-line bg-paper p-4">
-      <summary className="min-h-11 cursor-pointer py-2 text-lg font-bold text-ink">產品所列級別及主要條款</summary>
-      {products.map(product => (
-        <div key={product.id} className="space-y-3 border-t border-line py-4">
-          <ProductHeading product={product} />
-          <PlanTiersCell product={product} />
-          <KeyTermsCell product={product} />
-        </div>
-      ))}
-    </details>
-    {[...resolved.matched, ...resolved.others].map(benefit => (
-      <details key={benefit.key} className="rounded-xl border border-line bg-paper p-4">
-        <summary className="min-h-11 cursor-pointer py-2 text-lg font-bold text-ink">{benefit.label}</summary>
-        {products.map((product, index) => (
-          <div key={product.id} className="border-t border-line py-4">
-            <ProductHeading product={product} />
-            <CoverageLimitCell limit={benefit.limits[index]} highlight={false} />
-          </div>
-        ))}
-      </details>
-    ))}
     <section className="rounded-xl border border-line bg-paper" aria-label="參考保費比較">
       <h2 className="border-b border-line bg-paper-2 p-4 text-lg font-bold text-ink">參考保費（唔係即時報價）</h2>
       {products.map(product => (
         <div key={product.id} className="border-b border-line p-4 last:border-0">
           <ProductHeading product={product} />
-          <PremiumRangeCell product={product} />
+          {!repeatsTravelSample(product) && <PremiumRangeCell product={product} />}
+          <PremiumNotesCell product={product} />
+          <EvidenceChip product={product} generatedAt={generatedAt} className="mt-2" />
           <Link to={`/product/${product.id}`} className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-jade underline">
             核對完整條款及來源
           </Link>

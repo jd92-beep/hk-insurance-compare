@@ -1,3 +1,4 @@
+import { getInsurerColor } from "@/lib/insurer-colors";
 import { Link, useLocation, useNavigate, useParams } from "react-router";
 import { ArrowLeft, ArrowRight, Scale } from "lucide-react";
 import { useMemo } from "react";
@@ -115,7 +116,7 @@ export default function InsurerDetail() {
             { label: insurer.name_zh },
           ]}
         />
-        <h1>{insurer.name_zh}</h1>
+        <h1><span className="mr-3 inline-block h-[0.85em] w-2 rounded-full" aria-hidden="true" style={{ background: getInsurerColor(insurer.name) }} />{insurer.name_zh}</h1>
         <p>
           <span lang="en" className="font-bold">{insurer.name}</span> 有 {sections.length} 個類別，
           共 {allProducts.length} 份產品，當中 {insurer.premiumCount} 份有公開保費資料。

@@ -1,3 +1,4 @@
+import { getInsurerColor } from "@/lib/insurer-colors";
 import { ArrowRight } from "lucide-react";
 import { Link, useNavigate } from "react-router";
 import type { Category, Insurer, Product } from "@/types/insurance";
@@ -26,8 +27,9 @@ export default function InsurerCard({
     <article
       id={insurer.name}
       data-insurer-card={insurer.name}
+      style={{ "--accent": getInsurerColor(insurer.name), borderTop: "4px solid var(--accent)" } as React.CSSProperties}
       className={cn(
-        "row-span-5 grid min-w-0 cursor-pointer grid-cols-1 grid-rows-subgrid gap-y-3 rounded-2xl border border-line bg-white p-5 transition-colors hover:border-jade focus-within:border-jade",
+        "card-accent row-span-5 grid min-w-0 cursor-pointer grid-cols-1 grid-rows-subgrid gap-y-3 rounded-2xl border border-line bg-white p-5 transition-colors hover:border-jade focus-within:border-jade",
         flash && "ring-2 ring-jade ring-offset-2",
       )}
       onClick={(event) => handleCardClickNavigation(event, detailHref, navigate)}

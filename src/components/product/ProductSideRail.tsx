@@ -1,7 +1,8 @@
 import type { CoverageItem, Product } from "@/types/insurance";
 import type { PlanTierItem } from "@/components/product/plan-parser";
 import CertCodeChip from "@/components/product/CertCodeChip";
-import { deriveKeyFacts, extractCertEntries } from "@/components/product/vhis-utils";
+import { deriveKeyFacts, extractCertEntries, standardPremiumBasis } from "@/components/product/vhis-utils";
+import { deriveCardSellingPoints } from "@/lib/product-card-data";
 import { cn } from "@/lib/utils";
 
 export interface ProductSideRailProps {
@@ -26,22 +27,26 @@ export default function ProductSideRail({
   className,
 }: ProductSideRailProps) {
   const facts = deriveKeyFacts(product);
-  const certs = extractCertEntries(product);
 
-  const annualLimit = selectedTier
+  const annualText = selectedTier
     ? scopedCoverage?.find(claim => claim.item.includes("每年保障限額"))?.limit
     : facts.annualLimitRaw;
+  const annualLimit = annualText?.startsWith("未核實") ? undefined : annualText;
+  const points = selectedTier ? [] : deriveCardSellingPoints(product)
+    .filter(point => point.text !== annualLimit).slice(0, 2);
   const lifetimeLimit = selectedTier
     ? scopedCoverage?.find(claim => claim.item.includes("終身保障限額"))?.limit
     : undefined;
   const standardPremium30 = selectedTier ? undefined : facts.premium30;
+
+  const premiumBasis = standardPremium30 && standardPremiumBasis(extractCertEntries(product).find(c => c.kind === "standard")?.code);
 
   const hasFacts =
     Boolean(annualLimit) ||
     Boolean(lifetimeLimit) ||
     Boolean(standardPremium30) ||
     Boolean(selectedTier) ||
-    certs.length > 0;
+    points.length > 0;
   if (!hasFacts) return null;
 
   return (
@@ -69,7 +74,7 @@ export default function ProductSideRail({
           )}
         </div>
       ) : (
-        <p className="text-sm font-bold text-ink-faint">
+        <p className="font-serif text-2xl font-bold text-ink">
           重點一覽
         </p>
       )}
@@ -123,7 +128,7 @@ export default function ProductSideRail({
             <dt className="text-small text-ink-faint">
               {selectedTier
                 ? `${selectedTier.name} 每年保障限額`
-                : "系列每年保障限額"}
+                : "每年保障限額"}
             </dt>
             <dd className="font-grotesk text-lg font-bold leading-snug text-ink">
               {annualLimit}
@@ -140,7 +145,7 @@ export default function ProductSideRail({
         )}
         {standardPremium30 && (
           <div>
-            <dt className="text-small text-ink-faint">標準計劃 30 歲年繳保費（資料快照）</dt>
+            <dt className="text-small text-ink-faint">標準計劃 30 歲年繳保費（{premiumBasis ? premiumBasis + "・" : ""}資料快照）</dt>
             <dd className="font-grotesk text-base font-bold leading-[1.5] text-ink">
               男 HK${standardPremium30.male}
               <span className="mx-1.5 text-ink-faint">／</span>女 HK$
@@ -148,25 +153,14 @@ export default function ProductSideRail({
             </dd>
           </div>
         )}
-        {!selectedTier && certs.length > 0 && (
-          <div>
-            <dt className="text-small text-ink-faint">認可編號</dt>
-            <dd className="mt-1 flex flex-wrap gap-1">
-              {certs.slice(0, 4).map((c) => (
-                <CertCodeChip
-                  key={c.code}
-                  code={c.code}
-                  renewalOnly={c.renewalOnly}
-                />
-              ))}
-              {certs.length > 4 && (
-                <span className="text-small text-ink-faint">
-                  +{certs.length - 4}
-                </span>
-              )}
+        {points.map(point => (
+          <div key={point.label + point.text} className="border-t border-line pt-2">
+            <dt className="font-bold text-ink">{point.label}</dt>
+            <dd className="mt-1 leading-relaxed text-ink-soft">{point.text}
+              {point.source && <a className="ml-2 whitespace-nowrap text-sm font-semibold text-jade underline" href={point.source} target="_blank" rel="noreferrer">核對原文 ↗</a>}
             </dd>
           </div>
-        )}
+        ))}
       </dl>
     </aside>
   );

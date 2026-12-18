@@ -7,6 +7,8 @@ import EvidenceChip from "@/components/EvidenceChip";
 import { GlossaryText, GlossaryMoreLink } from "@/components/guides/GlossaryTerm";
 import ExclusionThemes from "@/components/product/ExclusionThemes";
 import { isReferenceOnlyProduct, purchaseUrl } from "@/lib/product-availability";
+import { explicitBenefitTiers } from "@/lib/explicit-benefit-tiers";
+import { repeatsTravelSample } from "@/lib/travel-plan-rows";
 import { cn } from "@/lib/utils";
 
 /** 來源欄位狀態（非核實）：欄位齊唔等於保單內容已核實 */
@@ -14,14 +16,33 @@ export function EvidenceStatusCell({ product, generatedAt }: { product: Product;
   return <EvidenceChip product={product} generatedAt={generatedAt} />;
 }
 
-/** 保費範圍原文（有公開保費 → 左側 jade 圓點；有折後價 → 標為參考價） */
+/** Keep a term's heading when the named tier schedule is in parentheses. */
+function TermText({ product, text }: { product: Product; text: string }) {
+  const group = text.match(/^([^（）]+)（(計劃[A-Z](?:[/／][A-Z]){1,5}：HK\$[0-9,/／]+)）$/);
+  const limit = group ? group[2].replace(/[/／](?=[A-Z])/g, "／計劃") : text;
+  const tiers = explicitBenefitTiers(product, limit);
+  if (!tiers) return <GlossaryText text={text} interactive />;
+  return <div className="min-w-0 flex-1">
+    {group && <GlossaryText text={group[1]} interactive />}
+    <dl className="divide-y divide-line">
+      {tiers.rows.map(row => <div key={row.label} className="flex flex-wrap items-baseline justify-between gap-x-1 py-1">
+        <dt>{row.label}</dt><dd className="ml-auto text-right font-semibold tabular-nums text-ink">{row.value}</dd>
+        {row.detail && <dd className="basis-full text-right text-sm">{row.detail}</dd>}
+      </div>)}
+    </dl>
+    {tiers.notes.map((note,i) => <p key={i} className="mt-1 text-sm">{note}</p>)}
+  </div>;
+}
+
+/** Only show pricing here if it adds information to the selected sample. */
 export function PremiumRangeCell({ product }: { product: Product }) {
+  if (repeatsTravelSample(product)) return <span className="text-sm text-ink-soft">見上方各級參考保費</span>;
   return <p className="break-words text-base leading-relaxed text-ink">{product.premium_range || '未提供參考保費'}</p>;
 }
 
 /** 保費備註（small） */
 export function PremiumNotesCell({ product }: { product: Product }) {
-  if (!product.premium_notes) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (!product.premium_notes) return <span className="text-base text-ink-soft">另向保險公司查詢保費條件</span>;
   return <p className="text-base leading-relaxed text-ink-soft">{product.premium_notes}</p>;
 }
 
@@ -53,7 +74,7 @@ export function CoverageLimitCell({
   highlight: boolean;
 }) {
   const [expanded, setExpanded] = useState(false);
-  if (!limit) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (!limit) return <span className="text-base text-ink-soft">未核到對應條款</span>;
   const isLong = limit.length > LONG_LIMIT_CHARS;
   const text = (
     <span className={cn("break-words", isLong && !expanded && "line-clamp-3")}>
@@ -91,7 +112,7 @@ export function CoverageLimitCell({
 /** 計劃層級 TierChips（可換行，全部列出） */
 export function PlanTiersCell({ product }: { product: Product }) {
   const tiers = product.plan_tiers ?? [];
-  if (tiers.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (tiers.length === 0) return <span className="text-base text-ink-soft">未核到分級資料</span>;
   return (
     <div>
       <div className="flex flex-wrap gap-1.5">
@@ -115,7 +136,7 @@ export function PlanTiersCell({ product }: { product: Product }) {
 export function KeyTermsCell({ product }: { product: Product }) {
   const [expanded, setExpanded] = useState(false);
   const terms = product.key_terms ?? [];
-  if (terms.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (terms.length === 0) return <span className="text-base text-ink-soft">主要條款待核</span>;
   const shown = expanded ? terms : terms.slice(0, 2);
   return (
     <div className="flex flex-col gap-2">
@@ -123,7 +144,7 @@ export function KeyTermsCell({ product }: { product: Product }) {
         {shown.map((t, i) => (
           <li key={i} className="flex gap-2">
             <span className="mt-[8px] h-1 w-1 shrink-0 rounded-full bg-ink-faint" />
-            <GlossaryText text={t} interactive />
+            <TermText product={product} text={t} />
           </li>
         ))}
       </ul>
@@ -144,7 +165,7 @@ export function KeyTermsCell({ product }: { product: Product }) {
 /** 不保事項列表（small） */
 export function ExclusionsCell({ product }: { product: Product }) {
   const list = product.exclusions ?? [];
-  if (list.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (list.length === 0) return <span className="text-base text-ink-soft">未核到不保清單，請查保單</span>;
   return (
     <div className="flex flex-col gap-2">
       <ul className="flex flex-col gap-1.5 text-base leading-relaxed text-ink-soft">
@@ -177,7 +198,7 @@ export function ExclusionThemesCell({ product }: { product: Product }) {
 /** 官方文件 chips */
 export function DocumentsCell({ product }: { product: Product }) {
   const docs = product.documents_found ?? [];
-  if (docs.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (docs.length === 0) return <span className="text-base text-ink-soft">未收錄文件名稱</span>;
   return (
     <div className="flex flex-wrap gap-1.5">
       {docs.map((d) => (
@@ -201,7 +222,7 @@ function domainOf(url: string): string {
 /** 官方來源連結列（jade「官方」chip + 域名，新分頁） */
 export function SourceLinksCell({ product }: { product: Product }) {
   const urls = [...new Set(product.source_urls ?? [])];
-  if (urls.length === 0) return <span className="text-base text-ink-soft">未提供（唔等於不保）</span>;
+  if (urls.length === 0) return <span className="text-base text-ink-soft">未收錄來源連結</span>;
   return (
     <ul className="flex flex-col gap-2">
       {urls.map((url) => (

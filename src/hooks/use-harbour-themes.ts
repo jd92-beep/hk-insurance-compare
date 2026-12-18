@@ -1,8 +1,6 @@
-import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
+import { useEffect, useState, type RefObject } from "react";
 
-const IDLE_MS = 20_000;
-const THEME_MS = 10_000;
-const ACTIVITY = ["pointermove", "pointerdown", "touchstart", "keydown", "click", "scroll"];
+const THEME_MS = 60_000;
 const DIALOG = 'dialog[open], :is([role="dialog"], [role="alertdialog"]):not([hidden], [aria-hidden="true"], [data-state="closed"])';
 
 export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced: boolean, count: number) {
@@ -10,9 +8,6 @@ export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced
   const [paused, setPaused] = useState(false);
   const [visible, setVisible] = useState(false);
   const playing = visible && !paused && !reduced;
-  const idleUntil = useRef(0);
-  const firstDelay = useRef(IDLE_MS);
-
   useEffect(() => {
     const host = hostRef.current;
     if (!host) return;
@@ -36,11 +31,6 @@ export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced
     };
   }, [hostRef]);
 
-  // High-frequency pointer/scroll events only move the deadline, never recreate a timer.
-  const activity = useCallback(() => {
-    idleUntil.current = performance.now() + IDLE_MS;
-  }, []);
-
   // A horizontal swipe on the artwork is optional. Leave vertical scrolling,
   // zooming and all gestures on search, links and controls to the browser.
   useEffect(() => {
@@ -56,7 +46,6 @@ export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced
       const dy = event.clientY - start.clientY;
       start = undefined;
       if (Math.abs(dx) < Math.max(48, Math.abs(dy) * 1.5)) return;
-      activity();
       setIndex(current => (current + (dx < 0 ? 1 : -1) + count) % count);
     };
     const cancel = () => { start = undefined; };
@@ -68,38 +57,15 @@ export function useHarbourThemes(hostRef: RefObject<HTMLElement | null>, reduced
       host.removeEventListener("pointerup", up);
       host.removeEventListener("pointercancel", cancel);
     };
-  }, [activity, count, hostRef]);
+  }, [count, hostRef]);
 
+  // Give each visible theme a full minute, including after manual selection.
+  // Ordinary pointer movement and typing should never postpone the next slide.
   useEffect(() => {
-    if (!playing) return;
-    idleUntil.current = 0;
-    function tick() {
-      const remaining = idleUntil.current - performance.now();
-      if (remaining > 0) {
-        timer = window.setTimeout(tick, Math.ceil(remaining));
-        return;
-      }
-      setIndex(current => (current + 1) % count);
-      timer = window.setTimeout(tick, THEME_MS);
-    }
-    let timer = window.setTimeout(tick, firstDelay.current);
-    firstDelay.current = IDLE_MS;
-    for (const event of ACTIVITY) window.addEventListener(event, activity, { capture: true, passive: true });
-    return () => {
-      window.clearTimeout(timer);
-      for (const event of ACTIVITY) window.removeEventListener(event, activity, true);
-    };
-  }, [activity, count, playing]);
+    if (!playing || count < 2) return;
+    const timer = window.setTimeout(() => setIndex((index + 1) % count), THEME_MS);
+    return () => window.clearTimeout(timer);
+  }, [count, index, playing]);
 
-  function select(n: number) {
-    activity();
-    setIndex(n);
-  }
-
-  function togglePause() {
-    if (paused) firstDelay.current = THEME_MS;
-    setPaused(!paused);
-  }
-
-  return { index, select, paused, togglePause, playing };
+  return { index, select: setIndex, paused, togglePause: () => setPaused(value => !value), playing };
 }

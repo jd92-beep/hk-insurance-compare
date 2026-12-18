@@ -36,24 +36,31 @@ export interface ResolvedCoverage {
 const TRAVEL: CanonicalBenefit[] = [
   { id: "medical", label: "海外醫療及門診費用", keywords: ["海外醫療及門診", "醫療及相關費用", "海外醫療費用", "醫療費用", "海外醫療", "海外及內地醫療", "住院費用", "門診"] },
   { id: "follow-up-medical", label: "回港後覆診（含中醫跌打）", keywords: ["覆診", "中醫跌打", "後續醫療", "物理治療"] },
-  { id: "hospital-cash", label: "海外住院現金津貼", keywords: ["住院現金", "海外住院現金", "住院津貼", "強制隔離"] },
-  { id: "admission-deposit", label: "入院保證金", keywords: ["入院保證金", "住院保證金"] },
-  { id: "evacuation", label: "緊急醫療運送 / 遺體運返", keywords: ["醫療運送", "遺體運返", "遺體送返", "遺體遣返", "緊急援助", "緊急支援", "24小時全球", "24/7", "環球支援"] },
+  { id: "hospital-cash", label: "海外住院現金津貼", keywords: ["住院現金", "住院津貼", "住院或隔離現金"] },
+  { id: "admission-deposit", label: "入院按金 / 保證金", keywords: ["入院保證金", "住院保證金", "入院按金保證", "住院按金保證"] },
+  { id: "evacuation", label: "緊急醫療運送 / 遺體運返", keywords: ["醫療運送", "醫療救援及運送", "遺體運返", "遺體送返", "遺體遣返", "緊急援助", "緊急支援", "24小時全球", "24/7", "環球支援", "全球旅遊支援"] },
+  { id: "compassionate-visit", label: "親友探望 / 恩恤探訪", keywords: ["親友探望", "親屬探望", "近親探望", "親屬探訪", "恩恤探訪"] },
+  { id: "trauma-counseling", label: "創傷輔導", keywords: ["創傷輔導"] },
+  { id: "cruise", label: "郵輪假期專屬保障", keywords: ["郵輪"] },
+  { id: "outbound-alert", label: "外遊警示伸延保障", keywords: ["外遊警示"] },
   { id: "cancellation-cfar", label: "任何原因取消 (CFAR)", keywords: ["任何原因取消", "CFAR", "因任何原因取消"] },
   { id: "cancellation", label: "取消旅程（一般／特定原因）", keywords: ["取消旅程", "未能成行", "旅程取消", "取消行程"] },
-  { id: "curtailment", label: "縮短 / 提早結束旅程", keywords: ["縮短旅程", "提早結束", "旅程中斷", "行程中斷", "取消/縮短"] },
-  { id: "trip-delay", label: "旅程延誤 / 航班延誤", keywords: ["旅程延誤", "航班延誤", "旅程阻礙", "超額訂票", "行程改道", "延誤現金"] },
+  { id: "curtailment", label: "縮短 / 提早結束旅程", keywords: ["縮短旅程", "縮短行程", "縮短或更改旅程", "提早結束", "旅程中斷", "行程中斷", "取消/縮短"] },
+  { id: "trip-delay", label: "旅程延誤 / 航班延誤", keywords: ["旅程延誤", "行程延誤", "航班延誤", "延誤現金"] },
+  { id: "trip-rearrangement", label: "行程改道 / 更改及其他阻礙", keywords: ["旅程阻礙", "旅程受阻", "超額訂票", "行程改道", "行程更改", "航班改道"] },
   { id: "baggage-delay", label: "行李延誤（應急津貼）", keywords: ["行李延誤", "行李延遲", "誤送行李"] },
-  { id: "mobile-laptop", label: "手提電話 / 數碼設備保障", keywords: ["手提電話", "流動設備", "平板電腦", "手提電腦", "電子設備", "電話及平板"] },
+  { id: "mobile-laptop", label: "手提電話 / 數碼設備保障", keywords: ["手提電話", "流動設備", "平板電腦", "手提電腦", "電子設備", "電子用品", "電話及平板"] },
   { id: "baggage", label: "行李及個人隨身物品", keywords: ["行李及個人物品", "行李及個人財物", "個人行李", "隨身行李", "行李", "個人物品", "個人財物"] },
-  { id: "money-passport", label: "個人錢財 / 遺失旅遊證件", keywords: ["個人錢財", "旅遊證件", "遺失護照", "個人金錢", "現金被盜", "重新補領"] },
+  { id: "money-passport", label: "個人錢財 / 遺失旅遊證件", keywords: ["個人錢財", "旅遊證件", "旅行證件", "遺失護照", "個人金錢", "現金被盜", "重新補領"] },
   { id: "personal-accident", label: "個人意外（身故及傷殘）", keywords: ["個人意外", "人身意外", "意外死亡", "公共交通工具意外", "雙倍賠償"] },
   { id: "rental-car", label: "租車自負額 / 自駕遊保障", keywords: ["租車自負額", "租車自駕遊", "自駕遊", "租賃車輛", "租車", "車輛碰撞"] },
   { id: "liability", label: "個人第三者法律責任", keywords: ["第三者法律責任", "個人法律責任", "個人第三者", "法律責任", "個人責任"] },
-  { id: "activities", label: "業餘高危運動 / 冬季滑雪 / 潛水", keywords: ["危險活動", "冬季運動", "滑雪", "業餘", "水肺潛水", "消閒活動", "運動用品", "運動器材", "高爾夫", "Golfer"] },
-  { id: "credit-card-fraud", label: "信用卡被盜用保障", keywords: ["信用卡", "未經授權", "盜刷", "流動支付"] },
+  { id: "activities", label: "業餘高危運動 / 冬季滑雪 / 潛水", keywords: ["危險活動", "冬季運動", "滑雪", "業餘", "水肺潛水", "深潛", "消閒活動", "受保運動及活動"] },
+  { id: "sports-equipment", label: "運動器材及用品", keywords: ["運動用品", "運動器材", "運動設備"] },
+  { id: "golf", label: "高爾夫球專屬保障", keywords: ["高爾夫", "Golfer"] },
+  { id: "credit-card-fraud", label: "信用卡被盜用保障", keywords: ["信用卡盜用", "信用卡被盜", "未經授權", "盜刷", "流動支付"] },
+  { id: "credit-card-debt", label: "意外身故相關信用卡欠款", keywords: ["信用卡欠款"] },
   { id: "home-contents", label: "外遊期間家居防盜保障", keywords: ["家居物品", "家居財物", "家居防盜"] },
-  { id: "cruise", label: "郵輪假期專屬保障", keywords: ["郵輪"] },
 ];
 
 const HOME: CanonicalBenefit[] = [
@@ -61,14 +68,14 @@ const HOME: CanonicalBenefit[] = [
   { id: "renovation", label: "裝修 / 翻新工程", keywords: ["裝修", "翻新"] },
   { id: "contents", label: "家居財物", keywords: ["家居財物", "家居物品"] },
   { id: "water-leakage", label: "室內爆水喉 / 滲水賠償", keywords: ["爆水喉", "水管爆裂", "滲水", "水損", "內部水管", "水浸及滲水"] },
-  { id: "locksmith", label: "緊急開鎖換鎖及水喉急修", keywords: ["換鎖", "開鎖", "鎖匠", "水喉急修", "爆水喉急修"] },
+  { id: "locksmith", label: "開鎖 / 換鎖及水喉急修", keywords: ["換鎖", "開鎖", "更換門鎖", "鎖匠", "水喉急修", "爆水喉急修"] },
   { id: "liability", label: "第三者 / 公眾責任", keywords: ["第三者", "公眾", "法律責任", "個人責任"] },
-  { id: "accommodation", label: "臨時住宿 / 租金損失", keywords: ["臨時住宿", "臨時居所", "臨時住所", "租金損失", "庇護住宿"] },
+  { id: "accommodation", label: "臨時住宿 / 租金損失", keywords: ["臨時住宿", "臨時居所", "臨時住所", "額外住宿開支", "租金損失", "庇護住宿"] },
   { id: "building", label: "樓宇結構", keywords: ["樓宇"] },
-  { id: "valuables", label: "貴重物品", keywords: ["貴重物品"] },
-  { id: "helper-belongings", label: "外傭個人財物保障", keywords: ["外傭財物", "家傭財物", "家庭傭工財物"] },
+  { id: "valuables", label: "貴重物品", keywords: ["貴重物品", "貴重財物"] },
+  { id: "helper-belongings", label: "外傭個人財物保障", keywords: ["外傭財物", "家傭財物", "家庭傭工財物", "家傭個人財物"] },
   { id: "landlord", label: "放租業主租金追討 / 凶宅津貼", keywords: ["放租", "未付租金", "凶宅", "租客拖欠", "租金保障"] },
-  { id: "worldwide", label: "全球個人物品", keywords: ["全球個人物品", "個人物品（全球）", "全球個人責任", "個人物品"] },
+  { id: "worldwide", label: "全球個人物品", keywords: ["全球個人物品", "全球性個人財物", "個人物品（全球）", "全球個人責任", "個人物品"] },
   { id: "hotline", label: "24小時家居支援", keywords: ["24小時"] },
   { id: "debris", label: "清理碎礫", keywords: ["清理碎礫", "碎礫"] },
   { id: "frozen-food", label: "冷凍食品", keywords: ["冷凍食品"] },
@@ -129,6 +136,10 @@ const MEDICAL: CanonicalBenefit[] = [
   { id: "ward-round", label: "主診醫生巡房費", keywords: ["巡房"] },
   { id: "specialist", label: "專科醫生費", keywords: ["專科醫生"] },
   { id: "icu", label: "深切治療", keywords: ["深切治療"] },
+  { id: "surgeon-fee", label: "外科醫生費", keywords: ["外科醫生費"] },
+  { id: "anaesthetist-and-theatre-fees", label: "麻醉科醫生費及手術室費", keywords: ["麻醉科醫生費及手術室費"] },
+  { id: "anaesthetist-fee", label: "麻醉科醫生費", keywords: ["麻醉科醫生費"] },
+  { id: "operating-theatre-fee", label: "手術室費", keywords: ["手術室費"] },
   { id: "imaging", label: "訂明診斷成像檢測", keywords: ["診斷成像", "成像檢測"] },
   { id: "cash", label: "現金保障", keywords: ["現金"] },
   { id: "main-medical", label: "主要醫療費用（住院及手術）", keywords: ["主要項目", "主要醫療費用", "住院醫療", "涵蓋項目", "住院"] },
@@ -166,16 +177,16 @@ const TOP_UP_MEDICAL: CanonicalBenefit[] = [
 
 const MOTOR: CanonicalBenefit[] = [
   { id: "tp-injury", label: "第三者人身傷亡責任", keywords: ["第三者死", "第三者人身", "第三者身體", "第三者責任 - 身體"] },
-  { id: "tp-property", label: "第三者財物損毀責任", keywords: ["第三者財"] },
+  { id: "tp-property", label: "第三者財物損毀責任", keywords: ["第三者財", "第三者責任 - 財物"] },
   { id: "new-for-old", label: "新車替換 / 以新換舊", keywords: ["新換舊", "以新換舊", "新車替換", "新車賠償", "全新車", "新車"] },
   { id: "depreciation", label: "維修零件折舊", keywords: ["折舊"] },
-  { id: "own-damage", label: "自身汽車損毀", keywords: ["自身汽車", "車輛本身", "受保車輛", "汽車自身"] },
+  { id: "own-damage", label: "自身汽車損毀", keywords: ["自身汽車", "自身車輛損毀", "自身車身碰撞損毀", "車輛本身", "受保車輛", "受保汽車損失或損毀", "汽車自身"] },
   { id: "medical", label: "醫療費用", keywords: ["醫療費用"] },
   { id: "personal-accident", label: "個人意外保障", keywords: ["個人意外", "人身意外", "交通意外人壽"] },
   { id: "windscreen", label: "擋風玻璃保障", keywords: ["擋風玻璃"] },
   { id: "ncd", label: "無索償折扣（NCD）保障", keywords: ["無索償", "NCD"] },
   { id: "assistance", label: "24小時緊急援助 / 拖車", keywords: ["24小時", "拖車", "緊急", "路邊", "路面", "禮賓", "車輛移除", "事故通知", "汽車支援"] },
-  { id: "rental-car", label: "租車 / 代用車輛", keywords: ["租車", "代用"] },
+  { id: "rental-car", label: "租車 / 代用車輛", keywords: ["租車", "代用", "代步車", "後備車輛", "替代車輛"] },
   { id: "recovery", label: "第三者責任追討服務", keywords: ["追討"] },
   { id: "keys", label: "遺失車匙保障", keywords: ["車匙"] },
   { id: "cross-border", label: "跨境 / 港粵通保障", keywords: ["港粵通", "跨境"] },
@@ -184,15 +195,15 @@ const MOTOR: CanonicalBenefit[] = [
 
 const DOMESTIC_HELPER: CanonicalBenefit[] = [
   { id: "employer-liability", label: "僱主責任（僱員補償）", keywords: ["僱員補償", "僱主責任"] },
-  { id: "outpatient", label: "門診費用", keywords: ["門診"] },
+  { id: "outpatient", label: "門診費用", keywords: ["門診", "診療費用"] },
   { id: "hospital", label: "住院及手術費用", keywords: ["住院", "手術"] },
-  { id: "dental", label: "牙科費用", keywords: ["牙科", "牙醫"] },
+  { id: "dental", label: "牙科費用", keywords: ["牙科", "牙醫", "牙齒護理"] },
   { id: "interruption", label: "服務中斷津貼", keywords: ["服務中斷", "中斷服務", "臨時替工"] },
-  { id: "repatriation", label: "遣返 / 送返費用", keywords: ["遣返", "送返"] },
-  { id: "replacement", label: "補聘家傭費用", keywords: ["補聘"] },
+  { id: "repatriation", label: "遣返 / 送返費用", keywords: ["遣返", "送返", "遣送費用"] },
+  { id: "replacement", label: "補聘家傭費用", keywords: ["補聘", "重新聘用家傭", "改聘費用"] },
   { id: "fidelity", label: "家傭誠信保障", keywords: ["誠信", "不誠實", "忠誠"] },
   { id: "personal-accident", label: "個人意外（休假期間）", keywords: ["個人意外", "人身意外"] },
-  { id: "liability", label: "第三者責任", keywords: ["第三者", "個人責任"] },
+  { id: "liability", label: "第三者責任", keywords: ["第三者", "個人責任", "個人法律責任"] },
   { id: "critical", label: "危疾保障（自選）", keywords: ["危疾", "嚴重疾病"] },
   { id: "loan", label: "僱主借貸保障", keywords: ["借貸"] },
   { id: "family", label: "家庭成員保障", keywords: ["家庭成員"] },
@@ -234,7 +245,20 @@ export function canonicalBenefitsFor(category: string): CanonicalBenefit[] {
 
 /** 條目名命中嘅首個標準保障（按定義順序） */
 function matchBenefit(itemName: string, benefits: CanonicalBenefit[]): CanonicalBenefit | undefined {
+  // "回港後覆診醫療費用" is not an overseas treatment limit. Combined
+  // benefits beginning with "海外醫療" keep their full, qualified summary.
+  if (benefits === TRAVEL && /^(?:[^｜]+｜)?[回返]港.*覆診/.test(itemName)) {
+    return benefits.find(b => b.id === "follow-up-medical");
+  }
+  if (benefits === TRAVEL && itemName.startsWith("行李保障（包括")) {
+    return benefits.find(b => b.id === "baggage");
+  }
   return benefits.find((b) => b.keywords.some((kw) => itemName.includes(kw)));
+}
+
+/** Row identity shared by comparison values and their source links. */
+export function coverageKey(category: string, item: string): string {
+  return matchBenefit(item, canonicalBenefitsFor(category))?.id ?? `other-${item}`;
 }
 
 type CoverageCells = (Map<string, Set<string>> | undefined)[];
@@ -260,15 +284,21 @@ function summarizeCells(cells: CoverageCells): CanonicalRow["limits"] {
 
 /** 同一比較格內相同摘要顯示一次，保留所涉及嘅原條目名稱。 */
 export function resolveCoverage(products: Product[]): ResolvedCoverage {
-  const benefits = canonicalBenefitsFor(products[0]?.category ?? "");
+  const category = products[0]?.category ?? "";
+  const benefits = canonicalBenefitsFor(category);
   const matchedLimits = new Map<string, CoverageCells>();
   const otherLimits = new Map<string, CoverageCells>();
 
   products.forEach((p, pi) => {
-    for (const c of p.coverage ?? []) {
-      const benefit = matchBenefit(c.item, benefits);
-      const groups = benefit ? matchedLimits : otherLimits;
-      const key = benefit?.id ?? c.item;
+    const coverage = p.coverage ?? [];
+    // Keep the original Blue Cross evidence link, but prefer the complete
+    // three-tier baggage summary when both extracts from the same page exist.
+    const hasCompleteBlueCrossBaggage = p.id === "travel-blue-cross"
+      && coverage.some(row => row.item === "行李及個人物品" && row.limit.trim());
+    for (const c of coverage) {
+      if (hasCompleteBlueCrossBaggage && c.item === "行李保障（包括手提電話、平板電腦、手提電腦）") continue;
+      const key = coverageKey(category, c.item);
+      const groups = key.startsWith("other-") ? otherLimits : matchedLimits;
       const cells = groups.get(key) ?? products.map(() => undefined);
       addToCell(cells, pi, c.item, c.limit);
       groups.set(key, cells);
@@ -279,8 +309,8 @@ export function resolveCoverage(products: Product[]): ResolvedCoverage {
     const cells = matchedLimits.get(benefit.id);
     return cells?.some(Boolean) ? [{ key: benefit.id, label: benefit.label, limits: summarizeCells(cells) }] : [];
   });
-  const others: CanonicalRow[] = [...otherLimits].map(([item, cells]) =>
-    ({ key: `other-${item}`, label: item, limits: summarizeCells(cells) })
+  const others: CanonicalRow[] = [...otherLimits].map(([key, cells]) =>
+    ({ key, label: key.slice("other-".length), limits: summarizeCells(cells) })
   );
 
   return { matched, others };

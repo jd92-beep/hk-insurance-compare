@@ -33,7 +33,7 @@ test('premium examples stay with the named plan, and preserve basis and age qual
   const blue = get('travel-blue-cross');
   const offers = flattenProductsForPriceSort([blue], { categoryId:'travel',trip:'single' }).filter(row=>row.numericPrice !== null);
   assert.deepEqual(offers.map(row => [row.tier?.name,row.numericPrice,row.priceBasis]), [
-    ['尊尚計劃',462,'7 日旅程'], ['智選計劃',248,'7 日旅程'],
+    ['尊尚計劃',462,'7 日旅程'], ['智選計劃',248,'7 日旅程'], ['郵輪計劃（單次及全年）',580,'7 日旅程'],
   ]);
   const fees = values(blue, blue.premium_range, 'premium');
   assert.match(fees[0], /單次7日個人參考保費.*HK\$462/);

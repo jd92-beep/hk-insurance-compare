@@ -9,7 +9,7 @@ import {
   useProducts,
 } from "@/providers/InsuranceDataProvider";
 import { categoryColor } from "@/lib/categories";
-import { productLifecycle } from "@/lib/product-lifecycle";
+import { getInsurerColor } from "@/lib/insurer-colors";
 import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EmptyState from "@/components/EmptyState";
@@ -201,19 +201,19 @@ export default function ProductDetail() {
       )}
 
       <div className="site-container mb-6 grid items-stretch gap-6 empty:mb-0 lg:grid-cols-12">
-        {showKeyFacts && (
-          <div className="min-w-0 lg:col-span-7">
-            <KeyFactsCard product={product} className="h-full" />
-          </div>
-        )}
         <ProductSideRail
           product={product}
-          color={color}
+          color={getInsurerColor(product.insurer)}
           selectedTier={selectedTier}
           scopedCoverage={visibleCoverage}
           onSelectTier={handleSelectTier}
-          className={showKeyFacts ? "lg:col-span-5" : "lg:col-span-12"}
+          className={showKeyFacts ? "lg:col-span-7" : "lg:col-span-12"}
         />
+        {showKeyFacts && (
+          <div className="min-w-0 lg:col-span-5">
+            <KeyFactsCard product={product} className="min-w-0" />
+          </div>
+        )}
       </div>
 
       {/* S2 內容：錨點導航（xl+）+ 全寬主欄（已徹底移除側欄限制，多欄對比矩陣表格用盡寬度） */}
@@ -224,9 +224,6 @@ export default function ProductDetail() {
           {/* 主欄：全寬展開，不再受 xl:max-w-[780px] 限制，多欄對比表格完全用盡右側寬度 */}
           <div className="flex w-full min-w-0 flex-1 flex-col gap-14">
             <section id="pd-coverage" style={SECTION_SCROLL_MARGIN}>
-              {productLifecycle(product).status === "unverified" && (
-                <p role="note" className="mb-4 text-sm text-ink-soft">保障摘要尚未全部核實；請核對所選計劃及官方條款。</p>
-              )}
               <CoverageSection
                 key={`${product.id}:${selectedTier?.id ?? "series"}`}
                 coverage={coverage}

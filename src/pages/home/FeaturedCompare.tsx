@@ -1,66 +1,62 @@
+import { documentCount } from "@/lib/catalogue-sort";
+import { featuredMatrix } from "@/lib/featured-lines";
+import { QuoteLink } from "@/components/compare/TravelPlanPrices";
+import { travelPlanRows } from "@/lib/travel-plan-rows";
+import { getInsurerColor } from "@/lib/insurer-colors";
 import { StampSealIcon } from "@/components/StampSealIcon";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import { useProducts } from "@/providers/InsuranceDataProvider";
 import { isReferenceOnlyProduct } from "@/lib/product-availability";
-import { canonicalBenefitsFor } from "@/components/compare/canonical-benefits";
+import { resolveCoverage } from "@/components/compare/canonical-benefits";
 import type { Product } from "@/types/insurance";
 
-/** Prefer a non-reference, non-archived product from the same category. */
+// Fixed, distinct single-trip examples. FWD and bolttech share one schedule;
+// never select both merely because their catalogue rows are the longest.
 function pickFeatured(travel: Product[]): Product[] {
-  const active = travel.filter((p) => !isReferenceOnlyProduct(p) && p.record_status !== "archived");
-  const pool = active.length >= 2 ? active : travel.filter((p) => !isReferenceOnlyProduct(p));
-  // Stable order: more coverage rows first, then id for determinism (not a quality rank).
-  return [...pool]
-    .sort((a, b) => (b.coverage?.length ?? 0) - (a.coverage?.length ?? 0) || a.id.localeCompare(b.id))
-    .slice(0, 3);
-}
-
-function coverageByKeywords(p: Product, keywords: string[]): string {
-  for (const kw of keywords) {
-    const hit = (p.coverage ?? []).find((c) => c.item.includes(kw));
-    if (hit) return hit.limit;
-  }
-  return "未提供";
+  return ["travel-fwd", "travel-blue-cross", "travel-hang-seng"].flatMap(id => {
+    const product = travel.find(row => row.id === id);
+    return product && !isReferenceOnlyProduct(product) ? [product] : [];
+  });
 }
 
 /** S5 精選比較預覽 —示範用，唔係推薦。 */
 export default function FeaturedCompare() {
   const travel = useProducts("travel");
   const featured = pickFeatured(travel);
-  const benefits = canonicalBenefitsFor("travel");
-  const cancelKw = benefits.find((b) => b.id === "cancellation")?.keywords ?? ["取消旅程"];
-  const medicalKw = benefits.find((b) => b.id === "medical")?.keywords ?? ["醫療"];
-
-  const rows: { label: string; render: (p: Product) => string }[] = [
-    { label: "保費（快照）", render: (p) => (p.premium_available ? p.premium_range : "官網報價／未公開") },
-    { label: "醫療摘要", render: (p) => coverageByKeywords(p, medicalKw) },
-    { label: "取消旅程", render: (p) => coverageByKeywords(p, cancelKw) },
-    { label: "文件數", render: (p) => `${p.documents_found?.length ?? 0} 份` },
-  ];
-
+  const { matched } = resolveCoverage(featured);
+  const groups = [
+    { key: "medical", label: "醫療摘要" },
+    { key: "cancellation", label: "取消旅程" },
+  ].map(({ key, label }) => {
+    const limits = matched.find(row => row.key === key)?.limits;
+    return { key, label, rows: featuredMatrix(featured.map((_, i) => limits?.[i] ?? "待核對原文")) };
+  });
+  const samePolicy = new Set(featured.map(p => p.coverage[0]?.source_url)).size < featured.length;
   if (featured.length < 2) return null;
 
   return (
     <section id="example" className="bg-paper-2">
-      <div className="site-container grid items-center gap-8 py-12 md:py-16 lg:grid-cols-[1fr_2fr] lg:gap-12">
-        <div>
-          <h2 className="home-title">同一程旅行，保障有咩分別？</h2>
+      <div className="site-container grid gap-6 py-12 md:py-16">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div><h2 className="home-title">同一程旅行，保障有咩分別？</h2>
           <p className="mt-4 max-w-prose text-ink-soft">
             並排睇旅遊保險嘅參考保費同保障摘要。呢幾份只係示例，唔係推薦。實際保障範圍同限制請核對原文。
           </p>
+          {samePolicy && <p className="mt-1 text-sm text-ink-soft">部分欄位引用同一份保障表，唔代表唔同保障。</p>}
+          </div>
           <Link to={"/compare?ids=" + featured.map(p => p.id).join(",")} className="btn-primary mt-6">
             睇詳細比較 <ArrowRight size={18} aria-hidden="true" />
           </Link>
         </div>
         <div className="min-w-0 overflow-x-auto rounded-2xl border bg-white" tabIndex={0} role="region" aria-label="旅遊保險比較示例">
-          <table className="w-full min-w-[640px] table-fixed text-left text-sm leading-relaxed">
+          <table className="w-full min-w-[870px] table-fixed text-left text-sm leading-relaxed">
             <caption className="sr-only">旅遊保險示範比較（非推薦）</caption>
             <thead>
               <tr className="bg-jade-wash">
                 <th scope="col" className="sticky left-0 w-28 bg-jade-wash p-4">比較項目</th>
                 {featured.map(p => (
-                  <th key={p.id} scope="col" className="p-4 align-top">
+                  <th key={p.id} scope="col" className="border-t-4 p-4 align-top" style={{ borderTopColor: getInsurerColor(p.insurer) }}>
                     <Link className="text-base text-jade hover:underline" to={"/product/" + p.id}>{p.insurer_zh}
                       <span className="mt-1 block text-sm font-medium text-ink">{p.product_name_zh || p.product_name}</span>
                     </Link>
@@ -69,14 +65,46 @@ export default function FeaturedCompare() {
               </tr>
             </thead>
             <tbody>
-              {rows.map(row => (
-                <tr key={row.label} className="border-t">
-                  <th scope="row" className="sticky left-0 bg-white p-4">{row.label}</th>
-                  {featured.map(p => <td className="break-words p-4" key={p.id}>{row.render(p)}</td>)}
+              <tr className="border-t">
+                <th scope="row" className="sticky left-0 bg-white p-4 align-top">保費參考</th>
+                {featured.map(p => {
+                  const sample = travelPlanRows(p);
+                  return <td className="border-l border-line p-4 align-top" key={p.id}>
+                    <QuoteLink product={p} label={sample?.source ? "官網報價" : "官網報價／未公開"} />
+                    {sample?.source && <>
+                      <p className="mt-1 text-sm font-semibold text-ink-soft">{sample.basis}</p>
+                      {sample.rows.map(row => <div key={row.name} className="flex justify-between gap-2 border-b border-line/60 py-1">
+                        <span>{row.name}</span><strong className="tabular-nums">{row.price}</strong>
+                      </div>)}
+                      <p className="mt-2 text-sm text-ink-soft">{sample.note}</p>
+                    </>}
+                  </td>;
+                })}
+              </tr>
+            </tbody>
+            {groups.map(({ key, label, rows }) => <tbody key={key} className="border-t" data-benefit={key}>
+              {rows.map((row, i) => (
+                <tr key={i}>
+                  {i === 0 && <th scope="rowgroup" rowSpan={rows.length} className="sticky left-0 bg-white p-4 align-top">{label}</th>}
+                  {row.map((lines, col) => <td className="border-l border-line px-4 align-top" key={featured[col].id}>
+                    <div className={i === 0 ? "pt-3" : i === rows.length - 1 ? "pb-3" : ""}>
+                      {lines.map((line, j) => "label" in line ? (
+                        <div key={j} className="flex items-baseline justify-between gap-2 border-b border-line/60 py-1" data-plan-limit="">
+                          <span>{line.label}</span><strong className="shrink-0 tabular-nums">{line.value}</strong>
+                        </div>
+                      ) : <p key={j} className={line.heading ? "py-1 font-semibold text-jade" : "py-1 text-ink-soft"}>{line.note}</p>)}
+                    </div>
+                  </td>)}
                 </tr>
               ))}
+            </tbody>)}
+            <tbody>
               <tr className="border-t">
-                <th scope="row" className="sticky left-0 bg-white p-4">參考來源</th>
+                <th scope="row" className="sticky left-0 bg-white p-4 align-top">收錄 PDF</th>
+                {featured.map(p => <td key={p.id} className="border-l border-line p-4">{documentCount(p)} 份</td>)}
+              </tr>
+              <tr className="border-t">
+                <th scope="row" className="sticky left-0 bg-white p-4 align-top">參考來源</th>
                 {featured.map(p => (
                   <td key={p.id} className="p-3">
                     <Link to={"/documents?product=" + p.id} className="inline-flex items-center gap-2 font-bold text-jade hover:underline"

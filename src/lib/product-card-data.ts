@@ -1,8 +1,10 @@
+import { evidenceEntries } from "./pdf-evidence.ts";
 import type { Product } from "@/types/insurance";
 
 export interface CardSellingPoint {
   label: string;
   text: string;
+  source?: string;
 }
 
 export interface CardPlanTiers {
@@ -28,97 +30,90 @@ function cleanText(str?: string | null): string {
     .trim();
 }
 
-/**
- * 提取精簡且具視覺衝擊力的官方核心賣點（Selling Points），
- * 避免大段冗長文字，每項控制在清晰易讀的標籤與重點摘要。
- */
+/** Product-specific exceptions: never borrow another product or a later edition's benefits. */
+const spotlights: Record<string, CardSellingPoint> = {
+  "critical-illness-bowtie": {
+    label: "多重危疾保障",
+    text: "多重保障及早期兼多重保障版本，受保期內嚴重危疾最多索償 5 次，須符合等候期及個別疾病條件。",
+    source: "https://www.bowtie.com.hk/en/insurance/critical-illness",
+  },
+  "high-end-axa-global-elite": {
+    label: "預先授權",
+    text: "非緊急入院或手術前可申請確認保障，獲批後可按條件安排免找數。",
+    source: "https://www.axa.com.hk/zh/pre-authorisation",
+  },
+  "medical-bolttech": {
+    label: "智適簡標準計劃",
+    text: "每年重新計算保障限額，保證續保至 100 歲。可由多名保單持有人共同投保。",
+    source: "https://bolttechinsurance.hk/brochure/VHIS.pdf",
+  },
+  "travel-cntaiping": {
+    label: "2019 年舊版",
+    text: "尊貴、優越及標準計劃單次最長 182 日，中國計劃最長 60 日。",
+    source: "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=10",
+  },
+  "home-china-taiping": {
+    label: "工銀分銷・2021 年 3 月舊版",
+    text: "計劃一／二／三家居財物上限分別為 HK$120 萬／80 萬／30 萬；水損墊底費 HK$1,000。",
+    source: "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+  },
+  "motor-china-taiping": {
+    label: "綜合保險",
+    text: "包括意外碰撞、火焚、偷竊或惡意行為引致嘅車身損失。",
+    source: "https://www.hk.cntaiping.com/product/110763.html",
+  },
+};
+
+export function pendingIdentity(product: Product): boolean {
+  return product.product_name_zh?.includes("原產品名稱待核") ?? false;
+}
+
+/** A local filename alone is not a review. An external extract needs a URL and quotation. */
+export function sourcedCoverage(product: Product, entries = evidenceEntries(product)) {
+  const reviewed = new Set(entries
+    .filter(e => e.kind === "coverage" && e.review)
+    .map(e => product.coverage[e.index]));
+  return product.coverage.filter(row => !product.id || reviewed.has(row) ||
+    (row.source_url?.startsWith("https://") && row.quote?.trim()));
+}
+
+/** Keep a point and its own source together: different benefits can have identical amounts. */
 export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
-  const points: CardSellingPoint[] = [];
-  const cov = (product.coverage || []).filter(row => !/未核實|待核實|未提供|未收錄|不(?:保|涵蓋|包括|承保|適用)/.test(row.limit));
-  const usedCoverage = new Set<(typeof cov)[number]>();
-  const assistance = /緊急(?:醫療)?(?:運送|運返|遣返|救援|援助|支援)|全球(?:緊急)?(?:救援|援助|支援)/;
-  const terms = (product.key_terms || []).filter(term => !/未核實|待核實|未提供|未收錄|不(?:保|涵蓋|包括|承保|適用)/.test(term));
-  const cat = product.category;
-
-  // 1. 保額 / 每年限額 / 身故賠償 / 醫療費用
-  const maxLimit = cov.find((c) =>
-    /每年保障限額|終身保障限額|保額|醫療費用|身故賠償|家居財物/i.test(c.item)
-  );
-  if (maxLimit && maxLimit.limit && !/未提供|未收錄/i.test(maxLimit.limit)) {
-    const text = cleanText(maxLimit.limit);
-    const label = maxLimit.item.includes("每年")
-      ? "每年保額"
-      : maxLimit.item.includes("身故")
-        ? "身故賠償"
-        : maxLimit.item.includes("海外") || maxLimit.item.includes("醫療")
-          ? "醫療保障"
-          : "保障上限";
-    points.push({ label, text });
-    usedCoverage.add(maxLimit);
+  const special = spotlights[product.id];
+  const points = special ? [special] : [];
+  const negative = /未核實|待核|未提供|未收錄|未列|未見|未核到|不保(?!事項)|不(?:涵蓋|包括|承保|適用)|非無條件保證/;
+  const entries = evidenceEntries(product);
+  const coverage = sourcedCoverage(product, entries).filter(row => row.limit && !negative.test(row.limit));
+  const priority = product.category === "home"
+    ? /家居物品|家居財物|室內財物|家庭財物|法律責任/
+    : /每年(?:最高)?保障(?:限額|總額)|終身保障限額|海外醫療|醫療費用|身故|危疾保障/;
+  const secondary = /病房|手術|業餘及休閒運動|嚴重危疾|公眾責任|第三者|救援|緊急醫療運送/;
+  const weight = (item: string) => priority.test(item) ? 0 : secondary.test(item) ? 1 : 2;
+  const rank = (row: Product["coverage"][number]) =>
+    weight(row.item) + (row.source_url?.startsWith("https:") ? 4 : 0);
+  for (const row of coverage.sort((a, b) => rank(a) - rank(b))) {
+    if (points.length === 3) break;
+    if (!row.item || /依細項上限|^詳見保單/.test(row.limit)) continue;
+    const text = cleanText(row.limit);
+    const label = /^(海外|緊急)?醫療費用$/.test(row.item) ? "醫療保障"
+      : row.item === "緊急醫療運送" ? "全球救援" : row.item;
+    if (points.some(p => p.label === label)) continue;
+    points.push({ label, text, ...(row.source_url && { source: row.source_url }) });
   }
-
-  // 2. 病房及手術 / 業餘運動 / 全球救援 / 嚴重危疾 / 第三者責任
-  const feature = cov.find((c) =>
-    !usedCoverage.has(c) && (/病房|手術|業餘及休閒運動|嚴重危疾|公眾責任|第三者/i.test(c.item) || assistance.test(c.item))
-  );
-  if (feature && feature.limit && !/未提供|未收錄/i.test(feature.limit)) {
-    const text = cleanText(feature.limit);
-    const label = feature.item.includes("病房")
-      ? "病房手術"
-      : feature.item.includes("運動")
-        ? "休閒運動"
-        : assistance.test(feature.item)
-          ? "全球救援"
-          : feature.item.includes("危疾")
-            ? "嚴重危疾"
-            : "核心保障";
-    points.push({ label, text });
-    usedCoverage.add(feature);
-  }
-
-  // 3. 關鍵條款亮點（全數賠償、不設自付額、保證續保、免驗身、雙倍賠償）
-  const highlightTerm = terms.find((t) =>
-    /全數賠償|不設自付|不設終身|免驗身|免體檢|保證.*續保|多重賠償|深切治療|實報實銷|未知的投保前/i.test(t)
-  );
-  if (highlightTerm) {
-    const text = cleanText(highlightTerm);
-    points.push({ label: "條款亮點", text });
-  }
-
-  // 4. 自願醫保特有賣點（扣稅）
-  if (cat === "medical" && points.length < 3) {
-    points.push({
-      label: "稅務扣除",
-      text: "合資格自願醫保保費每年可扣稅最高 HK$8,000",
-    });
-  }
-
-  // 5. 旅遊保特有亮點補全
-  if (cat === "travel" && points.length < 3) {
-    const delay = cov.find((c) => !usedCoverage.has(c) && /延誤|行李|阻礙/i.test(c.item));
-    if (delay && delay.limit && !/未提供|未收錄/i.test(delay.limit)) {
-      points.push({
-        label: "行程保障",
-        text: cleanText(delay.limit),
-      });
-      usedCoverage.add(delay);
+  if (points.length) return points;
+  // Some series have no single benefits table: quote a scoped, cited plan instead.
+  for (const entry of entries) {
+    if (!entry.review || entry.kind !== "citation") continue;
+    const citation = product.citations![entry.index];
+    if (points.length === 3) break;
+    if (!citation.url || !citation.claim_field.startsWith("key_terms[") || !product.key_terms.includes(citation.claim_summary) ||
+        !/每保單年度|保證續保|不設終身|免驗身|多重賠償|種危疾|個人責任保障/.test(citation.claim_summary) ||
+        negative.test(citation.claim_summary)) continue;
+    if (!points.some(p => p.text === citation.claim_summary)) {
+      points.push({ label: "條款重點", text: citation.claim_summary, source: citation.url });
     }
   }
-
-  // 兜底補充，確保至少有 3 項精彩賣點
-  for (const c of cov) {
-    if (points.length >= 3) break;
-    if (usedCoverage.has(c)) continue;
-    if (c.item && c.limit && !/未提供|未收錄|依細項上限/i.test(c.limit)) {
-      const text = cleanText(c.limit);
-      const label = c.item.slice(0, 5);
-      if (!points.some((p) => p.label === label)) {
-        points.push({ label, text });
-      }
-    }
-  }
-
-  return points.slice(0, 3);
+  return points;
 }
 
 /**

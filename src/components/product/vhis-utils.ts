@@ -68,6 +68,13 @@ export function extractCertEntries(product: {
     });
 }
 
+/** Scope of the quoted column, not an attribute of every plan sold by that insurer. */
+export function standardPremiumBasis(certBase?: string): string | undefined {
+  if (certBase === "S00016") return "非吸煙者";
+  if (certBase === "S00039") return "基本計劃・約數";
+  return undefined;
+}
+
 /** 官方標準保費年齡曲線一行（年繳港元） */
 export interface PremiumCurveRow {
   /** 例如 "0" / "30" / "50" / "60" */

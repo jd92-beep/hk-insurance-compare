@@ -1,3 +1,4 @@
+import { useInsuranceData } from "@/providers/InsuranceDataProvider";
 import { productLifecycle } from "@/lib/product-lifecycle";
 import { Link } from "react-router";
 import { motion } from "framer-motion";
@@ -31,6 +32,7 @@ function fileNameOf(url: string): string {
  * 用人性化標籤顯示；認唔出嘅 URL 維持原文連結。逐條引文出處喺 06「資料出處」。
  */
 export default function SourcesSection({ product }: { product: Product }) {
+  const { generatedAt } = useInsuranceData();
   const sources = product.source_urls ?? [];
   const docs = product.documents_found ?? [];
 
@@ -38,6 +40,10 @@ export default function SourcesSection({ product }: { product: Product }) {
     <div>
       <SectionHeading index="07" title="官方來源" />
       <div className="mb-5 rounded-xl border border-line bg-paper-2/50 p-4 text-sm text-ink-soft">
+        <p>資料快照：{generatedAt} · 本站唔提供即時報價，實際保費及保障以保險公司文件為準。</p>
+        {productLifecycle(product).status === "unverified" && (
+          <p role="note" className="my-2 border-l-2 border-amber pl-3 text-ink">尚未完成逐項核實，請按所選計劃及版本核對保障、保費同適用條件。</p>
+        )}
         <p>{productLifecycle(product).statusLabel} · 文件版本：{product.source_document_version || "未提供"}</p>
         {product.review_notes?.length ? <details className="mt-2">
           <summary className="cursor-pointer font-semibold text-ink">查看資料覆核說明</summary>

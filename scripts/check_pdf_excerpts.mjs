@@ -26,6 +26,10 @@ if (process.argv[2] === '--ref') {
       assert.ok(entry, `${id} ${key} 嘅文件、摘要或範圍有改動，請重核`);
       assert.ok(review.scope?.trim() && /^\d{4}-\d{2}-\d{2}$/.test(review.checked_at), `${id} 要有核查範圍及日期`);
       assert.equal(sourceTarget(review.source)?.local, false, `${id} 要有 HTTPS 官方來源`);
+      if (review.coverage_heading !== undefined) {
+        assert.ok(entry.kind === "coverage" && !review.scan_regions && typeof review.coverage_heading === "string" && review.coverage_heading.trim(),
+          `${id} ${entry.kind}[${entry.index}] 嘅標題只可用於有逐字摘錄嘅保障項目`);
+      }
       const result = productsById.get(id)?.find(row => row.kind === entry.kind && row.index === entry.index);
       if (review.scan_regions !== undefined) {
         assert.ok(['no-text', 'not-found'].includes(result?.status), `${id} 只可使用已視讀頁面位置處理無法搜尋嘅摘錄`);

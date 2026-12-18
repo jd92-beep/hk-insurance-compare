@@ -1,6 +1,6 @@
 import type { Product } from "../types/insurance";
 import type { PlanTierItem } from "../components/product/plan-parser.ts";
-import { deriveKeyFacts } from "../components/product/vhis-utils.ts";
+import { deriveKeyFacts, extractCertEntries, standardPremiumBasis } from "../components/product/vhis-utils.ts";
 import { comparableTiers, scopePlanText } from "./plan-scope.ts";
 
 export interface FlatProductItem {
@@ -99,9 +99,10 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   if (facts.premium30 && facts.premium30.male) {
     const m = parseInt(facts.premium30.male.replace(/,/g, ""), 10);
     if (!isNaN(m) && m > 0) {
+      const basis = standardPremiumBasis(extractCertEntries(product).find(c => c.kind === "standard")?.code);
       return {
         numericPrice: m,
-        priceDisplay: `HK$${m.toLocaleString()} /年（30歲男）`,
+        priceDisplay: `HK$${m.toLocaleString()} /年（30歲男${basis ? "・" + basis : ""}）`,
         isQuoteOnly: false,
       };
     }
@@ -166,7 +167,7 @@ function tierSample(range: string, tier: PlanTierItem | undefined, annual: boole
   const section = annual ? parts[1] : parts[0];
   if (!section) return undefined;
   const fixedDays = section.match(/單次\s*(\d+)\s*[日天](?:旅程|個人)?參考保費/);
-  const entries = [...section.matchAll(/(簡易|優越|綜合|尊尚|智選)(?:計劃)?\s*(?:(\d+)日)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/g)];
+  const entries = [...section.matchAll(/(簡易|優越|綜合|尊尚|智選|郵輪)(?:計劃)?\s*(?:(\d+)日)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)/g)];
   if (!entries.length) return undefined;
   const name = tier?.name.replace(/[(（].*$/, "").trim().split(/\s+(?=[A-Za-z])/)[0].replace(/計劃$/, "");
   const samples = entries.filter(entry => !tier || name === entry[1]).map(entry => {

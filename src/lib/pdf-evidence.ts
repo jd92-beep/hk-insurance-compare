@@ -16,6 +16,7 @@ export interface ReviewedExcerpt {
   checked_at: string;
   highlight_segments?: readonly string[];
   scan_regions?: readonly PdfPageRegion[];
+  coverage_heading?: string;
 }
 const reviews: Readonly<Record<string, Readonly<Record<string, ReviewedExcerpt>>>> = reviewedExcerpts;
 
@@ -57,10 +58,20 @@ export function sourceHref(value?: unknown, explicitPage?: number | null): strin
   return external.href;
 }
 
-export type QuoteResult = { status: "matched" | "ambiguous" | "not-found" | "no-text" | "no-quote"; start?: { run: number; offset: number }; end?: { run: number; offset: number } };
+type QuotePosition = { run: number; offset: number };
+export type QuoteSpan = { start: QuotePosition; end: QuotePosition };
+type QuoteFailure = { status: "ambiguous" | "not-found" | "no-text" | "no-quote" };
+export type QuoteResult = { status: "matched" } & QuoteSpan | QuoteFailure;
 const normalize = (s: string) => s.normalize("NFKC").toLowerCase().replace(/[\s\u00ad]/gu, "");
-/** Literal matching only. Preserve an offset map through NFKC, ligatures and line breaks. */
+
 export function findQuote(runs: string[], quote: string): QuoteResult {
+  const result = findQuoteHighlights(runs, quote);
+  return result.status === "matched" ? { status: "matched", ...result.spans[0] } : result;
+}
+
+/** Literal matching only. Preserve an offset map through NFKC, ligatures and line breaks. */
+export function findQuoteHighlights(runs: string[], quote: string, segments?: readonly string[]):
+  { status: "matched"; spans: QuoteSpan[] } | QuoteFailure {
   const target = normalize(quote);
   if (target.length < 8) return { status: "no-quote" };
   let text = "";
@@ -77,8 +88,17 @@ export function findQuote(runs: string[], quote: string): QuoteResult {
   const start = text.indexOf(target);
   if (start < 0) return { status: "not-found" };
   if (text.indexOf(target, start + 1) >= 0) return { status: "ambiguous" };
-  const first = offsets[start], last = offsets[start + target.length - 1];
-  return { status: "matched", start: { run: first.run, offset: first.offset }, end: { run: last.run, offset: last.end } };
+  const spans: QuoteSpan[] = [];
+  for (const segment of segments?.length ? segments.map(normalize) : [target]) {
+    if (segment.length < 8) return { status: "no-quote" };
+    // A reviewed amount can legitimately recur elsewhere on the page; only locate it inside the matched clause.
+    const index = target.indexOf(segment);
+    if (index < 0) return { status: "not-found" };
+    if (target.indexOf(segment, index + 1) >= 0) return { status: "ambiguous" };
+    const first = offsets[start + index], last = offsets[start + index + segment.length - 1];
+    spans.push({ start: { run: first.run, offset: first.offset }, end: { run: last.run, offset: last.end } });
+  }
+  return { status: "matched", spans };
 }
 
 export interface EvidenceEntry {

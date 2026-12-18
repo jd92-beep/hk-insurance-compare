@@ -473,3 +473,23 @@ input[type="search"]:focus-visible, .sketch-search:focus-within {
 }
 
 [aria-label="摘要檢索情境快捷鍵"] button { text-wrap: balance; }
+
+/* Grow from the filter control without a fixed panel height or delayed input. */
+.catalogue-reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.catalogue-reveal[data-open="true"] { grid-template-rows: 1fr; opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .catalogue-reveal {
+    transition: grid-template-rows 320ms cubic-bezier(.22,.8,.28,1), opacity 180ms ease;
+  }
+  .catalogue-reveal[data-open="true"] > div {
+    animation: filter-bloom 400ms cubic-bezier(.18,.78,.2,1) both;
+  }
+  @keyframes filter-bloom {
+    from { clip-path: ellipse(2% 10% at 85% 0); transform: translateY(-6px); }
+    to { clip-path: ellipse(145% 160% at 85% 0); transform: translateY(0); }
+  }
+}

@@ -53,14 +53,14 @@ try {
 
   await check(themes[0]);
   for (const [i, from] of themes.entries()) {
-    await advance(from, themes[(i + 1) % themes.length], i === 0 ? 20_000 : 10_000);
+    await advance(from, themes[(i + 1) % themes.length], 60_000);
   }
   await page.clock.fastForward(8500);
   await page.keyboard.press("Shift");
-  await advance(themes[0], themes[1], 20_000);
+  await advance(themes[0], themes[1], 51_500);
   await toggle.click();
   await page.locator('.harbour-cover[data-playing="false"]').waitFor();
-  await page.clock.fastForward(35_000);
+  await page.clock.fastForward(65_000);
   await check(themes[1]);
   const last = themes.at(-1);
   await choice(last).click();
@@ -69,7 +69,7 @@ try {
   await check(last);
   await toggle.click();
   await playing.waitFor();
-  await advance(last, themes[0], 10_000);
+  await advance(last, themes[0], 60_000);
 
   // Let real frames and CSS transitions finish before measuring the visible artwork.
   await page.clock.resume();
@@ -110,7 +110,7 @@ try {
   await choice("street").click();
   await check("street");
   assert.deepEqual(await positions(150), await positions(1290), "Reduced motion should freeze the layers");
-  await page.clock.fastForward(35_000);
+  await page.clock.fastForward(65_000);
   await check("street");
   assert.deepEqual(errors, []);
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
@@ -141,7 +141,7 @@ try {
   await touch("touchEnd");
   await mobile.locator('.harbour-cover[data-theme="harbour"]').waitFor();
   await mobile.close();
-  console.log("PASS: touch parallax, swipe, 48px targets, keyboard arrows, five themes, 20s idle, 10s cycle, input reset, pause/resume, stable layout, independent depth and reduced motion");
+  console.log("PASS: touch parallax, swipe, 48px targets, keyboard arrows, five themes, 60s cycle, uninterrupted by input, pause/resume, stable layout, independent depth and reduced motion");
 } finally {
   await browser.close();
 }

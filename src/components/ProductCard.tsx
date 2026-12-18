@@ -1,8 +1,13 @@
+import MatchRank from "@/components/category/MatchRank";
+import type { CategoryRank } from "@/lib/category-ranking";
+import type { HomeRankedProduct } from "@/lib/homeRanking";
+import { HomeRankingCard } from "@/components/HomeRanking";
 import { PriorityCardRows } from "@/components/TravelPriorityResults";
 import type { Priorities } from "@/lib/travel-priorities";
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import {
+  Award,
   Check,
   Plus,
   ArrowRight,
@@ -36,6 +41,8 @@ export default function ProductCard({
   match,
   categoryLabel,
   priorities,
+  homeRank,
+  matchRank,
 }: {
   product: Product;
   className?: string;
@@ -43,6 +50,8 @@ export default function ProductCard({
   /** small hand-cut tab naming the category (themed variant) */
   categoryLabel?: string;
   priorities?: Priorities;
+  matchRank?: CategoryRank;
+  homeRank?: HomeRankedProduct;
 }) {
   const [expanded, setExpanded] = useState(false);
   const navigate = useNavigate();
@@ -98,7 +107,11 @@ export default function ProductCard({
                 )}
               </p>
 
-              {/* 互動式最愛收藏按鈕 */}
+              {homeRank?.badge && (
+                <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-ink px-2.5 py-1 text-xs font-bold text-paper">
+                  <Award size={15} aria-hidden="true" />{homeRank.badge}
+                </span>
+              )}
               <button
                 type="button"
                 onClick={(e) => {
@@ -135,25 +148,33 @@ export default function ProductCard({
             </h3>
 
             {/* 計劃層級：一行文字，唔再一排 chip */}
-            {(planTiersInfo.tiers.length > 0 || planTiersInfo.vhisCode) && (
+            {!homeRank?.plan && (planTiersInfo.tiers.length > 0 || planTiersInfo.vhisCode) && (
               <p className="mt-1 line-clamp-1 text-[12px] text-ink-soft" title={planTiersInfo.tiers.join(" · ")}>
                 {planTiersInfo.vhisCode && <span className="mr-1.5 font-grotesk font-bold text-jade">{planTiersInfo.vhisCode}</span>}
                 {planTiersInfo.tiers.slice(0, 2).join(" · ")}
-                {planTiersInfo.tiers.length > 2 && <span className="text-ink-faint"> 等 {planTiersInfo.tiers.length} 個計劃</span>}
+                {planTiersInfo.totalTierCount > 2 && <span className="text-ink-faint"> 等 {planTiersInfo.totalTierCount} 個計劃</span>}
               </p>
             )}
           </div>
 
+          {matchRank && <MatchRank result={matchRank} />}
+          {homeRank && <HomeRankingCard result={homeRank} />}
           <PriorityCardRows product={product} priorities={priorities} />
           {/* 核心保障賣點：手寫剔號 + 一行重點 */}
-          {sellingPoints.length > 0 && (
+          {!sellingPoints.length && (
+            <p className="border-t border-dashed pt-3 text-sm text-ink-soft">
+              {historical ? product.key_terms[0] : "未能確認對應香港保單，暫不列出保障賣點。"}
+            </p>
+          )}
+          {!homeRank?.plan && sellingPoints.length > 0 && (
             <ul className="space-y-1.5 border-t border-dashed pt-2.5 text-[13px]" style={{ borderColor: `${highlightColor}55` }}>
               {sellingPoints.map((sp, idx) => (
                 <li key={idx} className="flex items-baseline gap-2 leading-snug">
                   <span className="shrink-0 font-hand text-[17px] font-bold leading-none" style={{ color: highlightColor }} aria-hidden="true">✓</span>
-                  <span className="min-w-0 line-clamp-1 text-ink" title={`${sp.label}：${sp.text}`}>
+                  <span className={cn("min-w-0 text-ink", idx > 0 && !expanded && "line-clamp-1")} title={`${sp.label}：${sp.text}`}>
                     <span className="font-bold">{sp.label}</span>
                     <span className="text-ink-soft"> {sp.text}</span>
+                    {sp.source && (idx === 0 || expanded) && <a href={sp.source} target="_blank" rel="noreferrer" className="ml-1 inline-flex align-middle text-jade" aria-label={sp.label + "原文（新分頁）"}><ExternalLink size={14} /></a>}
                   </span>
                 </li>
               ))}
@@ -161,7 +182,7 @@ export default function ProductCard({
           )}
 
           {/* 檢索摘要吻合指示 */}
-          {match && match.totalSelected > 0 && (
+          {!matchRank && match && match.totalSelected > 0 && (
             <p className="rounded-md bg-paper-2 px-2.5 py-1 text-xs leading-relaxed text-ink-soft">
               摘要對照 <strong className="text-ink">{match.matchedCount}/{match.totalSelected}</strong> · 非核保結果
             </p>

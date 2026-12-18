@@ -1,0 +1,53 @@
+/** Only transpose aligned, explicitly named tiers. Leave unfamiliar formats intact. */
+export function featuredLines(value: string): string[] {
+  const matrix = value.match(/^([^：；]+／[^：；]+)：([^；]+)；([^；]+)；(.+)$/);
+  if (matrix) {
+    const tiers = matrix[1].split("／");
+    const bands = matrix.slice(2, 4).map(line => line.match(/^(\d+(?:日)?至\d+歲) HK\$([\d,／]+)$/));
+    if (bands.every(b => b && b[2].split("／").length === tiers.length)) {
+      return [
+        ...bands.flatMap(b => [
+          b![1],
+          ...b![2].split("／").map((amount, i) => tiers[i] + " HK$" + amount),
+        ]),
+        matrix[4],
+      ];
+    }
+  }
+  // Hang Seng's single-trip schedule distinguishes its base and standard plans.
+  // Retain the conditions verbatim below the two amounts.
+  const single = value.match(/^單次旅程：(.*?)(標準計劃 HK\$[\d,]+)；(基本計劃 HK\$[\d,]+)。(.*)$/);
+  if (single) return [single[1] ? "單次旅程：" + single[1] : "單次旅程", single[2], single[3], single[4]].filter(Boolean);
+  return value.split(/；|[／、](?=(?:尊尚|智選|郵輪)\s*HK\$)|：(?=尊尚\s*HK\$)/)
+    .map(s => s.replace(/^(經濟|特選|頭等)(?=HK\$|不適用)/, "$1 "));
+}
+
+export type FeaturedCell = { label: string; value: string } | { note: string; heading?: boolean };
+
+/** A physical table row for each tier: wrapping in one column moves the entire next row.
+ * A second age band stays with its own plan, not alongside another insurer's first band. */
+export function featuredMatrix(values: string[]): FeaturedCell[][][] {
+  const columns = values.map(value => {
+    const lines = featuredLines(value);
+    const tiers: FeaturedCell[] = [];
+    const tail: FeaturedCell[] = [];
+    let heading: FeaturedCell | null = null;
+    for (const line of lines) {
+      const pair = line.match(/^(經濟|特選|頭等|尊尚|智選|郵輪|標準計劃|基本計劃) (.+)$/);
+      if (pair) {
+        (tail.length ? tail : tiers).push({ label: pair[1], value: pair[2] });
+      } else if (!tiers.length && !heading && (/至\d+歲$/.test(line) || line.startsWith("單次旅程"))) {
+        heading = { note: line, heading: true };
+      } else {
+        tail.push({ note: line, heading: /至\d+歲$/.test(line) });
+      }
+    }
+    return { heading, tiers, tail };
+  });
+  const rows: FeaturedCell[][][] = [];
+  if (columns.some(c => c.heading)) rows.push(columns.map(c => c.heading ? [c.heading] : []));
+  const depth = Math.max(0, ...columns.map(c => c.tiers.length));
+  for (let i = 0; i < depth; i++) rows.push(columns.map(c => c.tiers.slice(i, i + 1)));
+  if (columns.some(c => c.tail.length)) rows.push(columns.map(c => c.tail));
+  return rows;
+}

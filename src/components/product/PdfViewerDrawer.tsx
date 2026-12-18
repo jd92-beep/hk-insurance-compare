@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { Link } from "react-router";
 import { ExternalLink, FileText } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
+import PdfToolbar from "@/components/documents/PdfToolbar";
 import { evidenceEntries, evidenceHref, pendingEvidenceHref, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 import { useProduct } from "@/providers/InsuranceDataProvider";
 import { getLenis } from "@/lib/lenis";
@@ -27,32 +28,41 @@ export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName,
   ) : [];
   const center = entry && product ? evidenceHref(product.id, entry) :
     productId && itemTitle ? pendingEvidenceHref(productId, "coverage", itemTitle) : "/documents";
-  const summary = displayLimit ?? limitText;
+  const summary = [scopeName, itemTitle, displayLimit ?? limitText].filter(Boolean).join(" · ");
   useEffect(() => {
     if (!isOpen) return;
     const lenis = getLenis(); const wasStopped = lenis?.isStopped;
     lenis?.stop(); return () => { if (!wasStopped) lenis?.start(); };
   }, [isOpen]);
   if (!isOpen) return null;
+  const actionClass = "inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-lg px-2 font-medium text-jade hover:bg-paper-2";
+  const actions = <>
+    <Link className={actionClass} to={center} onClick={onClose}>PDF 中心</Link>
+    {target && href && <a className={actionClass} href={href} target="_blank" rel="noopener noreferrer">
+      {target.local ? "開啟鏡像原檔" : "開啟來源網站"}<ExternalLink size={13} aria-hidden="true" />
+    </a>}
+  </>;
   return <Sheet open={isOpen} onOpenChange={open => !open && onClose()}>
     <SheetContent side="right" className="z-[90] flex h-full w-full flex-col gap-0 overflow-hidden bg-paper p-0 sm:max-w-3xl lg:max-w-5xl" data-lenis-prevent>
-      <SheetHeader className="shrink-0 border-b p-5 pr-12 text-left">
-        <SheetTitle className="flex items-start gap-2 font-serif"><FileText size={20} className="shrink-0" />{documentName || "來源文件"}</SheetTitle>
-        <SheetDescription className="text-ink-soft">{scopeName && `${scopeName} · `}{itemTitle}{summary && ` · ${summary}`}。{scopeName ? "原文可能列有多個計劃，請按對應欄目核對。" : "請同時核對計劃級別、限制同不保事項。"}</SheetDescription>
-        {entry?.review && <p className="mt-2 text-sm text-ink-soft">已核對摘錄 · {entry.review.scope}</p>}
-        <div className="mt-2 flex flex-wrap items-center gap-3 text-sm">
-          <Link className="btn-ghost min-h-11" to={center} onClick={onClose}>在 PDF 中心開啟／分享</Link>
-          {target && href && <a className="btn-ghost min-h-11" href={href} target="_blank" rel="noopener noreferrer">{target.local ? "開啟鏡像原檔" : "開啟來源網站"}<ExternalLink size={14} /></a>}
-        </div>
+      <SheetHeader className="shrink-0 gap-1 border-b px-3 py-2 pr-10 text-left sm:px-4 sm:pr-12">
+        <SheetTitle className="flex items-start gap-2 font-serif"><FileText size={18} className="mt-0.5 shrink-0" aria-hidden="true" />{documentName || "來源文件"}</SheetTitle>
+        <SheetDescription className="text-sm leading-snug text-ink-soft">{summary || "查閱原文及適用保障。"}</SheetDescription>
+        {entry?.review && <details className="text-xs text-ink-soft">
+          <summary className="w-fit cursor-pointer text-jade">核對範圍</summary>
+          <p className="pt-1">{entry.review.scope}</p>
+        </details>}
         {product && related.length > 0 && (
-          <ul aria-label="同一保障其他原文" className="mt-2 max-h-20 space-y-1 overflow-auto text-sm">
+          <ul aria-label="同一保障其他原文" className="max-h-20 space-y-1 overflow-auto text-xs">
             {related.map(row => <li key={row.fingerprint}><Link className="text-jade underline"
               to={evidenceHref(product.id, row)} onClick={onClose}>{row.item}</Link></li>)}
           </ul>
         )}
       </SheetHeader>
+      {!target?.local && <PdfToolbar actions={actions} />}
       {!target ? <p role="alert" className="p-6">來源連結無效或不安全，未有載入。</p> : target.local ?
-        <Suspense fallback={<p role="status" className="p-6">正在載入 PDF 閱讀器…</p>}><PdfEvidenceViewer url={target.url} page={target.page} quote={quote} highlightVerified={!!entry?.review}
+        <Suspense fallback={<><PdfToolbar actions={actions} /><p role="status" className="p-6">正在載入 PDF 閱讀器…</p></>}><PdfEvidenceViewer url={target.url} page={target.page} quote={quote} highlightVerified={!!entry?.review}
+          toolbarActions={actions}
+          coverageHeading={entry ? { label: entry.item, reviewedText: entry.review?.coverage_heading } : undefined}
           highlightSegments={entry?.review?.highlight_segments} scanRegions={entry?.review?.scan_regions} selectionKey={entry?.fingerprint} /></Suspense> :
         <div className="p-6 text-ink-soft">呢個來源係外部網站，未有可定位嘅本地 PDF。請用上方連結核對原文；本站未驗證該網站有否限制內嵌。</div>}
     </SheetContent>

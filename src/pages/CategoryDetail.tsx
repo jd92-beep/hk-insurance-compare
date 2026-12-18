@@ -1,3 +1,7 @@
+import { rankCategoryMatches } from "@/lib/category-ranking";
+import { HOME_SCENARIOS, parseHomeScenario, rankHomeProducts } from '@/lib/homeRanking';
+import { HomeRankingSummary } from '@/components/HomeRanking';
+import { pendingIdentity } from '@/lib/product-card-data';
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { ArrowRight, Search } from 'lucide-react';
@@ -22,7 +26,6 @@ import {
   type PersonaPreset,
 } from '@/lib/feature-filters';
 import { useInsuranceData, useProducts } from '@/providers/InsuranceDataProvider';
-import { useIsMobile } from '@/hooks/use-mobile';
 import { usePolicyCalendar } from '@/hooks/use-policy-calendar';
 
 /** Reset transient catalogue filters when moving to a different category or insurer. */
@@ -67,7 +70,6 @@ function Catalogue({
 }) {
   const { loading, error, retry, generatedAt } = useInsuranceData();
   const products = useProducts(categoryId);
-  const mobile = useIsMobile();
   const today = usePolicyCalendar();
   const [params, setParams] = useSearchParams();
   const priorities = useMemo(() => categoryId === 'travel' ? readPriorities(params) : emptyPriorities, [categoryId, params]);
@@ -81,10 +83,11 @@ function Catalogue({
   const [onlyPromo, setOnlyPromo] = useState(false);
   const [includeHistorical, setIncludeHistorical] = useState(false);
   const trip = initialTrip;
-  const sort = initialSort;
+  const homeScenario = categoryId === 'home' ? parseHomeScenario(params.get('scenario')) : null;
+  const sort = homeScenario ? 'default' : initialSort;
   const regionParam = params.get('region');
   const region: TravelRegion = regionParam === 'asia' || regionParam === 'worldwide' || regionParam === 'gba' ? regionParam : 'all';
-  function setCatalogueParam(key: 'trip' | 'sort' | 'region', value: string) {
+  function setCatalogueParam(key: 'trip' | 'sort' | 'region' | 'scenario', value: string) {
     const next = new URLSearchParams(params);
     if (value === 'all' || value === 'default') next.delete(key);
     else next.set(key, value);
@@ -98,23 +101,36 @@ function Catalogue({
   const isTravel = categoryId === 'travel';
   const color = CATEGORY_META[categoryId]?.color ?? 'var(--jade)';
   const tags = getCategoryFeatureTags(categoryId);
-  const validTagIds = useMemo(() => new Set(tags.map(tag => tag.id)), [tags]);
+  const visibleTags = tags.filter(tag => `${tag.label} ${tag.keywords.join(' ')}`.toLowerCase().includes(featureQuery.trim().toLowerCase()));
+  const validTagIds = new Set(tags.map(tag => tag.id));
   const personaPresets = useMemo(() => getCategoryPersonaPresets(categoryId), [categoryId]);
   const insurerOptions = useMemo(() => [...new Map(products.map(p => [p.insurer, p.insurer_zh])).entries()].map(([name, name_zh]) => ({ name, name_zh })).sort((a,b) => a.name.localeCompare(b.name)), [products]);
   const applyPersonaPreset = (preset: PersonaPreset) => {
     const ids = [...new Set([...preset.tagIds, ...preset.featureIds])].filter(id => validTagIds.has(id));
     setSelectedFeatures(ids);
+    setCatalogueParam("sort", "fit-score");
   };
-  const ranked = useMemo(() => {
-    const candidates = filterCatalogue(products, { query, insurers: selectedInsurers, onlyPremium, onlyPromo: isTravel && onlyPromo, includeHistorical, trip: isTravel ? trip : 'all', region: isTravel ? region : 'all', now: new Date(`${today}T12:00:00+08:00`) });
-    return filterAndRankProductsByFeatures(priorities.required.length ? candidates.filter(p => meetsTravelRequirements(p, priorities)) : candidates, selectedFeatures, categoryId, matchMode).results;
+  const filtered = useMemo(() => {
+    const candidates = filterCatalogue(includeHistorical ? products : products.filter(p => !pendingIdentity(p)), { query, insurers: selectedInsurers, onlyPremium, onlyPromo: isTravel && onlyPromo, includeHistorical, trip: isTravel ? trip : 'all', region: isTravel ? region : 'all', now: new Date(`${today}T12:00:00+08:00`) });
+    return filterAndRankProductsByFeatures(priorities.required.length ? candidates.filter(p => meetsTravelRequirements(p, priorities)) : candidates, selectedFeatures, categoryId, matchMode);
   }, [products, query, selectedInsurers, onlyPremium, onlyPromo, includeHistorical, trip, region, today, isTravel, selectedFeatures, categoryId, matchMode, priorities]);
+  const ranked = filtered.results;
+  const homeResults = useMemo(() => homeScenario ? rankHomeProducts(ranked.map(r => r.product), homeScenario) : [], [ranked, homeScenario]);
+  const homeRanks = useMemo(() => new Map(homeResults.map(row => [row.product.id, row])), [homeResults]);
   const matches = useMemo(() => new Map(ranked.map(r => [r.product.id, r.match])), [ranked]);
+  const matchRanking = !homeScenario && sort === 'fit-score';
+  const matchRanks = useMemo(() => {
+    const rankedRows = matchRanking
+      ? rankCategoryMatches(ranked.map(r => r.product), categoryId, selectedFeatures) : [];
+    return new Map(rankedRows.map(row => [row.product.id, row]));
+  }, [matchRanking, ranked, categoryId, selectedFeatures]);
   const shown = useMemo(() => {
+    if (matchRanking) return [...matchRanks.values()].map(row => row.product);
+    if (homeScenario) return homeResults.map(row => row.product);
     const rows = ranked.map(r => r.product);
     if (sort === 'insurer-az') rows.sort((a,b) => a.insurer.localeCompare(b.insurer) || a.id.localeCompare(b.id));
     return rows;
-  }, [ranked, sort]);
+  }, [ranked, sort, homeScenario, homeResults, matchRanking, matchRanks]);
   const isPriceSort = sort === 'price-asc' || sort === 'price-desc';
   const needsPriceBasis = isTravel && isPriceSort && trip === 'all';
   const priceSortedItems = useMemo(() => {
@@ -125,7 +141,7 @@ function Catalogue({
     });
     return sortFlatProductsByPrice(flat, sort === 'price-asc' ? 'asc' : 'desc');
   }, [shown, isPriceSort, needsPriceBasis, sort, categoryId, isTravel, trip]);
-  const active = Boolean(priorities.selected.length || query || selectedInsurers.length || onlyPremium || onlyPromo || includeHistorical || trip !== 'all' || region !== 'all' || selectedFeatures.length || sort !== 'default');
+  const active = Boolean(homeScenario || priorities.selected.length || query || selectedInsurers.length || onlyPremium || onlyPromo || includeHistorical || trip !== 'all' || region !== 'all' || selectedFeatures.length || sort !== 'default');
   const reset = () => {
     setQuery(''); setSelectedInsurers([]); setOnlyPremium(false); setOnlyPromo(false); setIncludeHistorical(false);
     setSelectedFeatures([]); setFeatureQuery(''); setMatchMode('smart');
@@ -142,7 +158,7 @@ function Catalogue({
     <HarbourBanner scene="category" category={categoryId} compact>
       <Breadcrumbs items={[{ label: '首頁', to: '/' }, { label: '保險類別', to: '/categories' }, { label: copy.h1 }]} />
       <h1>{copy.h1}</h1>
-      {priorities.selected.length === 0 && <p>{copy.sub}</p>}
+      {categoryId !== 'home' && priorities.selected.length === 0 && <p>{copy.sub}</p>}
     </HarbourBanner>
     <div className="site-container pb-5">
       {priorities.selected.length > 0 && !loading && !error && <TravelShortlist products={shown} priorities={priorities} />}
@@ -172,12 +188,18 @@ function Catalogue({
         )}
       </div>
     </div>
-    {personaPresets.length > 0 && (
+    {(categoryId === 'home' || personaPresets.length > 0) && (
       <section className="site-container pb-5" aria-label="摘要檢索情境快捷鍵">
         <div className="border-t border-line pt-4">
-          <p className="text-sm text-ink-soft"><strong className="mr-3 text-ink">情境快捷</strong>一鍵填入條件；命中仍要核對原文。</p>
-          <div className="mt-2 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
-            {personaPresets.map(preset => (
+          <p className="text-sm text-ink-soft"><strong className="mr-3 text-ink">情景快捷</strong></p>
+          <div className={categoryId === 'home' ? "mt-2 grid grid-cols-3 gap-2 sm:flex sm:flex-wrap" : "mt-2 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap"}>
+            {categoryId === 'home' ? HOME_SCENARIOS.map(({ id, label, description }) => (
+              <button key={id} type="button" title={description} aria-pressed={homeScenario === id}
+                onClick={() => setCatalogueParam('scenario', homeScenario === id ? 'default' : id)}
+                className="min-h-11 rounded-lg bg-jade-wash px-1 text-sm font-bold text-jade transition-colors hover:bg-jade hover:text-paper aria-pressed:bg-ink aria-pressed:text-paper sm:px-3">
+                <span className="hidden sm:inline" aria-hidden="true">{{ tenant: "🏢", owner: "🏡", landlord: "🔑", pet: "🐾", helper: "👥", leaks: "💧" }[id]} </span>{label}
+              </button>
+            )) : personaPresets.map(preset => (
               <button
                 key={preset.id}
                 type="button"
@@ -208,7 +230,7 @@ function Catalogue({
         onSortChange={value => setCatalogueParam('sort', value)}
         view={view}
         onViewChange={setView}
-        showViewToggle={!mobile}
+        showViewToggle={!isPriceSort || needsPriceBasis}
         shown={shown.length}
         total={products.length}
         onReset={reset}
@@ -219,25 +241,52 @@ function Catalogue({
         travelRegion={region}
         onTravelRegionChange={value => setCatalogueParam('region', value)}
         activeFeatureCount={selectedFeatures.length}
-        quickFeatureTags={tags}
-        selectedFeatures={selectedFeatures}
-        onToggleFeature={id => setSelectedFeatures(current => current.includes(id) ? current.filter(fid => fid !== id) : [...current, id])}
+        homeScenario={!!homeScenario}
+        featurePanel={tags.length > 0 && (
+          <div>
+            <p className="text-sm text-ink-soft">再按保障項目篩選（共 {tags.length} 項） · 只檢索摘要，限制以原文為準。</p>
+            <label className="mt-4 block text-sm font-semibold text-ink">搵保障項目
+              <input value={featureQuery} onChange={e => setFeatureQuery(e.target.value)} type="search" maxLength={80}
+                className="mt-2 block min-h-11 w-full rounded-lg border border-line-strong bg-paper px-3 text-base" placeholder="輸入保障關鍵字" />
+            </label>
+            <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              {visibleTags.map(tag => (
+                <label key={tag.id} className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg border border-line px-3 py-2 text-sm leading-relaxed text-ink">
+                  <input type="checkbox" checked={selectedFeatures.includes(tag.id)}
+                    onChange={() => setSelectedFeatures(current => current.includes(tag.id) ? current.filter(id => id !== tag.id) : [...current, tag.id])}
+                    className="mt-1 h-5 w-5 shrink-0 accent-[var(--jade)]" />
+                  {tag.label}
+                </label>
+              ))}
+            </div>
+            {visibleTags.length === 0 && <p role="status" className="text-sm text-ink-soft">搵唔到相關保障項目，試吓其他關鍵字。</p>}
+            <fieldset className="mt-4 flex flex-wrap gap-4 text-base text-ink">
+              <legend className="mb-2 font-bold">點樣篩選？</legend>
+              {([{ id: 'smart', label: '部分符合' }, { id: 'strict', label: '全部所選都有對應摘要' }] as const).map(mode => (
+                <label key={mode.id} className="flex min-h-11 items-center gap-2">
+                  <input type="radio" name="feature-mode" value={mode.id} checked={matchMode === mode.id}
+                    onChange={() => setMatchMode(mode.id)} className="h-5 w-5" />
+                  {mode.label}
+                </label>
+              ))}
+            </fieldset>
+            {selectedFeatures.length > 0 && <button type="button" onClick={() => setSelectedFeatures([])}
+              className="mt-3 min-h-11 rounded-lg border border-line-strong px-4 text-base font-semibold text-ink">清除保障項目</button>}
+          </div>
+        )}
       />
     </div>
-    {tags.length > 0 && <section className="site-container pt-5">
-      <details className="rounded-xl border border-line bg-paper p-4">
-        <summary className="min-h-11 cursor-pointer py-2 text-base font-bold text-ink">
-          再按保障項目篩選{selectedFeatures.length ? `（已揀 ${selectedFeatures.length} 項 / 共 ${tags.length} 項）` : `（共 ${tags.length} 項可選）`}
-        </summary>
-        <p className="mt-2 text-base leading-relaxed text-ink-soft">只檢索摘要字眼；限制以原文為準。</p>
-        <label className="mt-4 block text-sm font-semibold text-ink">搵保障項目<input value={featureQuery} onChange={e => setFeatureQuery(e.target.value)} type="search" maxLength={80} className="mt-2 block min-h-11 w-full rounded-lg border border-line-strong bg-paper px-3 text-base" placeholder="例如：租車、醫療" /></label>
-        <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
-          {tags.filter(tag => `${tag.label} ${tag.keywords.join(' ')}`.toLowerCase().includes(featureQuery.trim().toLowerCase())).map(tag => <label key={tag.id} className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg border border-line px-3 py-3 text-base leading-relaxed text-ink"><input type="checkbox" checked={selectedFeatures.includes(tag.id)} onChange={() => setSelectedFeatures(current => current.includes(tag.id) ? current.filter(id => id !== tag.id) : [...current, tag.id])} className="mt-1 h-5 w-5 shrink-0 accent-[var(--jade)]" />{tag.label}</label>)}
-        </div>
-        <fieldset className="mt-4 flex flex-wrap gap-4 text-base text-ink"><legend className="mb-2 font-bold">點樣篩選？</legend>{([{ id: 'smart', label: '部分符合' }, { id: 'strict', label: '全部所選都有對應摘要' }] as const).map(mode => <label key={mode.id} className="flex min-h-11 items-center gap-2"><input type="radio" name="feature-mode" value={mode.id} checked={matchMode === mode.id} onChange={() => setMatchMode(mode.id)} className="h-5 w-5" />{mode.label}</label>)}</fieldset>
-        {selectedFeatures.length > 0 && <button type="button" onClick={() => setSelectedFeatures([])} className="mt-3 min-h-11 rounded-lg border border-line-strong px-4 text-base font-semibold text-ink">清除保障項目</button>}
-      </details>
-    </section>}
+    {homeScenario && !loading && !error && <div className="site-container mt-4">
+      <HomeRankingSummary scenario={homeScenario} results={homeResults} />
+    </div>}
+    {matchRanking && !loading && !error && shown.length > 0 && (
+      <p className="site-container mt-4 text-sm leading-relaxed text-ink-soft" role="status">
+        <strong className="text-ink">摘要配對排名</strong> · 按{selectedFeatures.length ? "已選" : "全類別"} {selectedFeatures.length || tags.length} 個項目計算，每項只計一次，同分並列。撳名次睇明細。未命中唔等於不保，名次唔代表賠償高低。
+      </p>
+    )}
+    {filtered.fallbackTriggered && !loading && !error && <p role="status" className="site-container mt-3 text-sm text-ink">
+      {ranked.some(row => row.match.matchedCount) ? "冇產品符合全部條件，以下只符合部分保障摘要。" : "冇摘要符合所選保障，以下保留其他搜尋結果供核對。"}
+    </p>}
     <section id="catalogue-results" tabIndex={-1} className="site-container scroll-mt-24 py-6" aria-label="產品搜尋結果" aria-busy={loading}>
       {needsPriceBasis && !loading && !error && shown.length > 0 && (
         <fieldset className="mb-6 rounded-xl border border-line bg-paper p-4">
@@ -258,12 +307,12 @@ function Catalogue({
         <EmptyState title="搵唔到符合條件嘅產品" description="試吓減少條件。" onReset={reset} />
       ) : isPriceSort && !needsPriceBasis ? (
         <PriceSortedCards items={priceSortedItems} priorities={priorities} />
-      ) : mobile || view === 'cards' ? (
-        <div className="grid grid-cols-1 items-start gap-6 fold:grid-cols-2 lg:grid-cols-3">
-          {shown.map(product => <ProductCard key={product.id} product={product} priorities={priorities} match={matches.get(product.id)} />)}
+      ) : view === 'cards' ? (
+        <div className="grid grid-cols-1 items-stretch gap-6 fold:grid-cols-2 lg:grid-cols-3">
+          {shown.map(product => <ProductCard key={product.id} product={product} homeRank={homeRanks.get(product.id)} matchRank={matchRanks.get(product.id)} priorities={priorities} match={matches.get(product.id)} />)}
         </div>
       ) : (
-        <ProductTable priorities={priorities} products={shown} color={color} coverageKeywords={copy.coverageKeywords} productMatchMap={matches} />
+        <ProductTable key={homeScenario ?? sort} homeRanks={homeRanks} matchRanks={matchRanks} priorities={priorities} products={shown} color={color} coverageKeywords={copy.coverageKeywords} productMatchMap={matches} />
       )}
     </section>
     <section className="site-container py-4">

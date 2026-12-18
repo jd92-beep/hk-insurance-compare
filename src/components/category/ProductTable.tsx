@@ -1,3 +1,10 @@
+import MatchRank from "@/components/category/MatchRank";
+import type { CategoryRank } from "@/lib/category-ranking";
+import { coverageRows, documentCount, nextOrder, orderProducts, premiumExamples, premiumLabel, tableColumns, type ColumnOrder } from "@/lib/catalogue-sort";
+import { deriveCardSellingPoints } from "@/lib/product-card-data";
+import { getInsurerColor } from "@/lib/insurer-colors";
+import type { HomeRankedProduct } from "@/lib/homeRanking";
+import { HomeRankingCard } from "@/components/HomeRanking";
 import { PriorityCardRows } from "@/components/TravelPriorityResults";
 import type { Priorities } from "@/lib/travel-priorities";
 import VerifiedPromotion from "@/components/VerifiedPromotion";
@@ -5,7 +12,7 @@ import { purchaseUrl } from "@/lib/product-availability";
 import { Fragment, useState, type MouseEvent } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
-  Check,
+  ArrowUpDown, ArrowUp, ArrowDown, Check,
   ChevronDown,
   ExternalLink,
   FileText,
@@ -92,7 +99,7 @@ function TableCoverageItem({
               rel="noreferrer"
               onClick={(e) => e.stopPropagation()}
               className="text-ink-faint transition-colors duration-200 hover:text-jade"
-              title="在新分頁獨立開啟官方文件"
+              aria-label={item.item + "：在新分頁開啟官方文件"}
             >
               <ExternalLink size={11} className="shrink-0" />
             </a>
@@ -100,14 +107,13 @@ function TableCoverageItem({
         ) : (
           <span className="font-medium text-ink">{item.item}</span>
         )}
-        <span className="text-ink-faint">·</span>
-        <span className="whitespace-normal break-words text-ink-soft">{item.limit}</span>
+        <span className="block w-full whitespace-normal break-words text-ink-soft">{item.limit}</span>
       </div>
     </li>
   );
 }
 
-/** 展開行：全部保障項目 + 主要條款 + 前往產品頁 */
+/** 展開行：已收錄保障摘要 + 主要條款 + 前往產品頁 */
 function ExpandedRow({
   product,
   color,
@@ -119,7 +125,7 @@ function ExpandedRow({
   colSpan: number;
   onOpenDoc: (c: CoverageItem, productId: string) => void;
 }) {
-  const coverage = product.coverage ?? [];
+  const coverage = coverageRows(product);
   const terms = product.key_terms ?? [];
   return (
     <tr className="border-b" style={{ borderColor: "var(--line)" }}>
@@ -135,7 +141,7 @@ function ExpandedRow({
             <div className="col-span-full"><VerifiedPromotion product={product} /></div>
             <div>
               <p className="mb-2.5 text-base font-bold text-ink">
-                全部保障項目
+                已收錄保障摘要
                 <span className="ml-2 font-grotesk font-medium text-ink-faint">
                   {coverage.length} 項
                 </span>
@@ -209,11 +215,15 @@ export default function ProductTable({
   color,
   coverageKeywords,
   productMatchMap,
+  homeRanks,
+  matchRanks,
 }: {
   priorities?: Priorities;
   products: Product[];
   color: string;
   coverageKeywords: string[];
+  matchRanks?: Map<string, CategoryRank>;
+  homeRanks?: Map<string, HomeRankedProduct>;
   productMatchMap?: Map<string, FeatureMatchResult>;
 }) {
   const navigate = useNavigate();
@@ -268,34 +278,48 @@ export default function ProductTable({
     setExpandedId((prev) => (prev === id ? null : id));
   };
 
-  const COL_SPAN = 7;
+  const COL_SPAN = tableColumns.length;
+  const [order, setOrder] = useState<ColumnOrder>(null);
+  const ordered = orderProducts(products, order, id => compare.has(id));
+  const basis = tableColumns.find(([key]) => key === order?.key)?.[2];
 
   const thBase =
-    "sticky top-16 z-20 bg-paper/95 backdrop-blur-md px-4 py-3.5 text-left text-base font-bold text-ink-soft border-b border-line-strong [box-shadow:inset_0_-1px_0_var(--line-strong)]";
+    "bg-paper/95 backdrop-blur-md px-2 py-1.5 text-left text-sm font-bold text-ink-soft border-b border-line-strong [box-shadow:inset_0_-1px_0_var(--line-strong)]";
 
   return (
     <div
-      className="rounded-card border bg-paper shadow-card max-lg:overflow-x-auto"
+      role="region" tabIndex={0} aria-label="可排序產品比較表，窄螢幕可橫向捲動"
+      className="rounded-card border bg-paper shadow-card max-xl:overflow-x-auto"
       style={{ borderColor: "var(--line)" }}
     >
-      <table className="w-full border-collapse text-left text-base leading-[1.55] max-lg:min-w-[900px] max-md:min-w-[760px] lg:min-w-0 ">
-        <caption className="p-4 text-left text-base leading-relaxed text-ink-soft">網站摘要，唔係全市場或即時報價。先對齊級別、自付及不保。</caption>
-        <thead className="sticky top-16 z-20">
+      <table className="w-full border-collapse text-left text-base leading-[1.55] min-w-[1060px]">
+        <caption className="p-4 text-left text-base leading-relaxed text-ink-soft"><span aria-live="polite">{order ? `按${basis}排列 · ${order.direction === "ascending" ? "升序" : "降序"}。再按表頭可反向或還原。` : "按表頭排序，再按可反向或還原。"}</span> 項數只計已收錄資料，唔代表保障多寡。</caption>
+        <thead className="sticky top-0 z-20 xl:top-16">
           <tr className="border-b" style={{ borderColor: "var(--line-strong)" }}>
-            <th scope="col" className={cn(thBase, "w-[21%] px-5")}>保險公司 / 產品</th>
-            <th scope="col" className={cn(thBase, "w-[19%]")}>保費資料（非即時報價）</th>
-            <th scope="col" className={cn(thBase, "w-[15%]")}>計劃層級</th>
-            <th scope="col" className={cn(thBase, "w-[21%]")}>重點保障</th>
-            <th scope="col" className={cn(thBase, "w-[13%]")}>先睇不保事項</th>
-            <th scope="col" className={cn(thBase, "w-[7%]")}>文件</th>
-            <th scope="col" className={cn(thBase, "w-[4%] text-center")}>比較</th>
+            {tableColumns.map(([key, label, by, width]) => {
+              const direction = order?.key === key ? order.direction : undefined;
+              const Icon = direction === "ascending" ? ArrowUp : direction === "descending" ? ArrowDown : ArrowUpDown;
+              const next = nextOrder(order, key);
+              const hint = next ? "按" + by + (next.direction === "ascending" ? "升序" : "降序") : "還原預設次序";
+              return <th key={key} scope="col" aria-sort={direction} className={thBase} style={{ width }}>
+                <button type="button" title={hint} aria-label={label + "：" + hint}
+                  onClick={() => setOrder(next)}
+                  className={cn("inline-flex min-h-10 items-center gap-1 whitespace-nowrap rounded-lg px-1 hover:bg-paper-2", direction && "bg-jade-wash text-jade")}>
+                  {label}<Icon size={15} aria-hidden="true" />
+                </button>
+              </th>;
+            })}
           </tr>
         </thead>
         <tbody>
-          {products.map((p, i) => {
+          {ordered.map((p, i) => {
             const inTray = compare.has(p.id);
             const expanded = expandedId === p.id;
-            const keyCoverage = pickKeyCoverage(p.coverage ?? [], coverageKeywords);
+            const coverage = coverageRows(p);
+            const keyCoverage = pickKeyCoverage(coverage, coverageKeywords);
+            const point = keyCoverage.length ? null : deriveCardSellingPoints(p)[0];
+            const homeRank = homeRanks?.get(p.id);
+            const matchRank = matchRanks?.get(p.id);
             const tiers = p.plan_tiers ?? [];
             const sourceUrl = p.source_urls?.[0];
             const match = productMatchMap?.get(p.id);
@@ -303,9 +327,8 @@ export default function ProductTable({
             return (
               <Fragment key={p.id}>
                 <motion.tr
-                  
                   className={cn(
-                    "group cursor-pointer border-b transition-colors duration-200 hover:bg-paper-2",
+                    "group border-b transition-colors duration-200 hover:bg-paper-2",
                     expanded && "bg-paper-2/70",
                   )}
                   style={{ borderColor: "var(--line)" }}
@@ -316,8 +339,8 @@ export default function ProductTable({
                   {/* 保險公司 / 產品 */}
                   <td className="relative px-5 py-4 align-top">
                     <span
-                      className="pointer-events-none absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 transition-transform duration-200 group-hover:scale-y-100"
-                      style={{ background: color }}
+                      className="pointer-events-none absolute left-0 top-0 h-full w-[3px] "
+                      style={{ background: getInsurerColor(p.insurer) }}
                       aria-hidden="true"
                     />
                     <span className="block text-base">
@@ -336,7 +359,9 @@ export default function ProductTable({
                         {p.product_name_zh || p.product_name}
                       </button>
                     </span>
-                    {match && match.totalSelected > 0 && <p className="mt-2 text-sm text-ink-soft">摘要對照 {match.matchedCount}/{match.totalSelected} · 仍要核對原文</p>}
+                    {matchRank && <MatchRank result={matchRank} />}
+                    {!matchRank && match && match.totalSelected > 0 && <p className="mt-2 text-sm text-ink-soft">摘要對照 {match.matchedCount}/{match.totalSelected} · 仍要核對原文</p>}
+                    {homeRank && <HomeRankingCard result={homeRank} showBadge />}
                     <VerifiedPromotion product={p} />
                     <button type="button" aria-expanded={expanded} onClick={() => toggleRow(p.id)} className="min-h-11 mt-1.5 inline-flex items-center gap-1 text-base font-medium text-ink-faint transition-colors group-hover:text-ink-soft">
                       <ChevronDown
@@ -348,17 +373,23 @@ export default function ProductTable({
                   </td>
 
                   <td className="px-4 py-4 align-top">
-                    <p className="font-semibold text-ink">{p.premium_available ? "有參考保費資料" : "需個別報價"}</p>
+                    <p className="font-semibold text-ink">{premiumLabel(p)}</p>
                     <p className="mt-1 text-sm leading-relaxed text-ink-soft">唔同年齡／計劃／保障期，唔可直接比價。</p>
                     <details className="mt-2" onClick={(event) => event.stopPropagation()}>
                       <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-jade">查看保費資料快照</summary>
                       <p className="mt-2 whitespace-normal break-words text-sm leading-relaxed text-ink-soft">{p.premium_range}</p>
+                      {premiumExamples(p).map(example => (
+                        <p key={example.index} className="mt-2 text-sm text-ink-soft">
+                          {example.item} <a href={example.url} target="_blank" rel="noreferrer" className="text-jade underline">原文 ↗</a>
+                        </p>
+                      ))}
                     </details>
                   </td>
 
                   {/* 計劃層級 */}
                   <td className="px-4 py-4 align-top">
                     <div className="flex flex-wrap gap-1.5">
+                      {!tiers.length && "待核對"}
                       {tiers.slice(0, 2).map((t) => (
                         <span key={t} className="chip bg-paper-3 text-ink-soft">
                           {t}
@@ -377,6 +408,8 @@ export default function ProductTable({
 
                   {/* 重點保障（保額完整顯示） */}
                   <td className="px-4 py-4 align-top">
+                    {point && <p><strong>{point.label}</strong> · {point.text} {point.source && <a className="text-jade underline" href={point.source} target="_blank" rel="noreferrer">原文 ↗</a>}</p>}
+                    {!point && !keyCoverage.length && "未有可核對嘅保障摘要"}
                     <PriorityCardRows product={p} priorities={priorities} />
                     <ul className="flex flex-col gap-1.5">
                       {keyCoverage.map((c) => (
@@ -389,9 +422,9 @@ export default function ProductTable({
                         />
                       ))}
                     </ul>
-                    {(p.coverage?.length ?? 0) > keyCoverage.length && (
+                    {coverage.length > keyCoverage.length && (
                       <span className="mt-1.5 block text-[12px] text-ink-faint">
-                        另有 {(p.coverage?.length ?? 0) - keyCoverage.length} 項，可展開詳情
+                        另有 {coverage.length - keyCoverage.length} 項，可展開詳情
                       </span>
                     )}
                   </td>
@@ -406,10 +439,10 @@ export default function ProductTable({
                     <div className="flex flex-col items-start gap-2">
                       <span
                         className="inline-flex items-center gap-1.5 whitespace-nowrap text-base text-ink-faint"
-                        title="收錄文件數量，唔代表已核實"
+                        title="已收錄嘅獨立 PDF 原檔數量，唔代表已核實"
                       >
                         <FileText size={13} />
-                        {p.documents_found?.length ?? 0} 份
+                        {documentCount(p)} 份 PDF
                       </span>
                       {sourceUrl && (
                         <a

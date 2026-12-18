@@ -3,6 +3,7 @@ import { emptyPriorities, lastPriorities, readPriorities, writePriorities } from
 import { priceDisplay } from "@/lib/premium-display";
 import { MOTION } from "@/lib/motion-runtime";
 import {
+  COMPARE_GLOSSARY_NOTE,
   CROSS_CATEGORY_COMPARE_NOTICE,
   MULTI_TIER_COMPARE_NOTICE,
   hasMultiplePlanTiers,
@@ -27,7 +28,8 @@ import { PremiumStatusCell } from "@/components/compare/cells";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { CATEGORY_META, categoryColor } from "@/lib/categories";
+import { getInsurerColor } from "@/lib/insurer-colors";
+import { CATEGORY_META } from "@/lib/categories";
 import { cn } from "@/lib/utils";
 
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
@@ -38,13 +40,13 @@ function ComparisonHeader({ count }: { count: number }) {
       <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "比較工具" }]} />
       <h1 id={count ? undefined : "starter-title"}>並排比較保障</h1>
       <p>{count
-        ? `已揀 ${count} 款產品。以下係網站摘要，唔係報價或投保建議。`
+        ? `已揀 ${count} 款產品。`
         : `自己揀最多 ${COMPARE_LIMIT} 款產品，或者由同類保險嘅示例組合開始。`}</p>
     </HarbourBanner>
   );
 }
 
-/** 已填產品欄（S2）：類別色頂條 + 公司 + 產品名 + 來源欄位 chip + 保費狀態 + 官方核對 + × 移除 */
+/** 已填產品欄（S2）：保險公司色條、產品連結及移除按鈕 */
 function FilledSlot({
   product,
   generatedAt,
@@ -54,7 +56,7 @@ function FilledSlot({
   generatedAt?: string;
   onRemove: () => void;
 }) {
-  const color = categoryColor(product.category);
+  const color = getInsurerColor(product.insurer);
   const icon = CATEGORY_META[product.category]?.icon;
   const pricing = priceDisplay(product);
   const buyUrl = pricing.buyUrl;
@@ -103,43 +105,27 @@ function FilledSlot({
           {product.product_name_zh || product.product_name}
         </Link>
 
-        <EvidenceChip product={product} generatedAt={generatedAt} className="pt-0.5" />
+        {product.category !== "travel" && <>
+          <EvidenceChip product={product} generatedAt={generatedAt} className="pt-0.5" />
 
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <PremiumStatusCell product={product} />
-          {buyUrl && (
-            <a
-              href={buyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-[8px] bg-jade-wash px-3 py-1 text-sm font-bold min-h-11 text-jade transition-colors hover:bg-jade hover:text-paper"
-              title="前往保險公司核對條款及報價"
-            >
-              <span>{pricing.buyLabel ?? "官網報價"}</span>
-              <ExternalLink size={11} />
-            </a>
-          )}
-        </div>
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <PremiumStatusCell product={product} />
+            {buyUrl && (
+              <a
+                href={buyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-[8px] bg-jade-wash px-3 py-1 text-sm font-bold min-h-11 text-jade transition-colors hover:bg-jade hover:text-paper"
+                title="前往保險公司核對條款及報價"
+              >
+                <span>{pricing.buyLabel ?? "官網報價"}</span>
+                <ExternalLink size={11} />
+              </a>
+            )}
+          </div>
+        </>}
       </div>
     </motion.div>
-  );
-}
-
-/** 空槽位（S2）：虛線框 +「+ 加入產品」 */
-function EmptySlot({ onPick }: { onPick: () => void }) {
-  return (
-    <div className="border-x border-b p-3" style={{ borderColor: "var(--line)" }}>
-      <button
-        type="button"
-        onClick={onPick}
-        className="flex h-full min-h-[120px] w-full flex-col items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-dashed px-4 py-5 text-ink-faint transition-colors hover:border-red hover:text-red"
-        style={{ borderColor: "var(--line-strong)" }}
-      >
-        <Plus size={20} />
-        <span className="text-small font-bold">加入產品</span>
-        <span className="text-sm">最多 {COMPARE_LIMIT} 份並排對照</span>
-      </button>
-    </div>
   );
 }
 
@@ -254,7 +240,7 @@ export default function Compare() {
 
   const spare = products.length < COMPARE_LIMIT ? 1 : 0;
   /* Fluid left label column: clamp via .compare-label-col; product slots take remaining width */
-  const slotColumns = `var(--compare-label-col, clamp(7.5rem, 18vw, 12.5rem)) repeat(${products.length + spare}, minmax(0, 1fr))`;
+  const slotColumns = `var(--compare-label-col, clamp(7.5rem, 18vw, 12.5rem)) repeat(${products.length}, minmax(0, 1fr))`;
   const firstCategory = products[0]?.category;
   const multiCategory = spansMultipleCategories(products);
   const multiTier = hasMultiplePlanTiers(products);
@@ -286,29 +272,6 @@ export default function Compare() {
           onRestore={restoreSaved}
         />
 
-        {(multiCategory || multiTier) && (
-          <motion.div
-            initial={{ opacity: 0, y: MOTION.enterY, scale: MOTION.enterScale }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            transition={MOTION.springy}
-            className="mb-6 flex flex-col gap-3"
-            role="status"
-            aria-live="polite"
-          >
-            {multiCategory && (
-              <aside className="rounded-card border-l-4 border-amber bg-amber-wash p-5">
-                <h2 className="h3-style text-ink">比較基準唔一致</h2>
-                <p className="mt-2 text-small leading-relaxed text-ink-soft">{CROSS_CATEGORY_COMPARE_NOTICE}</p>
-              </aside>
-            )}
-            {multiTier && (
-              <aside className="rounded-card border-l-4 border-amber bg-amber-wash p-5">
-                <p className="text-small leading-relaxed text-ink-soft">{MULTI_TIER_COMPARE_NOTICE}</p>
-              </aside>
-            )}
-          </motion.div>
-        )}
-
         <PriorityComparison key={priorities.selected.join(",")} products={products} priorities={priorities} />
         {isMobile ? (
           <MobileCompare products={products} onRemove={compare.remove} />
@@ -326,10 +289,14 @@ export default function Compare() {
                 }
               >
                 <div
-                  className="compare-label-col flex items-end border-b px-3 pb-3 text-sm text-ink-soft fold:px-4"
+                  className="compare-label-col flex flex-col items-start justify-center border-b px-3 pb-3 text-sm text-ink-soft fold:px-4"
                   style={{ borderColor: "var(--line)" }}
                 >
-                  網站摘要與來源對照
+                  <span>比較項目</span>
+                  {spare > 0 && <button type="button" onClick={() => setPickerOpen(true)}
+                    className="mt-2 inline-flex min-h-11 items-center gap-1 rounded-lg bg-jade-wash px-3 font-bold text-jade">
+                    <Plus size={16} aria-hidden="true" />加入產品
+                  </button>}
                 </div>
                 <AnimatePresence mode="popLayout" key={urlSwapCount}>
                   {products.map((p) => (
@@ -341,12 +308,11 @@ export default function Compare() {
                     />
                   ))}
                 </AnimatePresence>
-                {spare > 0 && <EmptySlot onPick={() => setPickerOpen(true)} />}
               </div>
             </div>
 
             {/* S3 對照表 */}
-            <ComparisonGrid products={products} spare={spare > 0} generatedAt={generatedAt} />
+            <ComparisonGrid products={products} generatedAt={generatedAt} />
           </>
         )}
 
@@ -387,7 +353,10 @@ export default function Compare() {
         >
           <h2 className="h3-style text-ink">比較須知</h2>
           <ol className="mt-3 flex list-decimal flex-col gap-2 pl-5 text-small text-ink-soft">
-            <li>計劃層級未必一致；投保前細閱保單條款。</li>
+            {multiCategory && <li>{CROSS_CATEGORY_COMPARE_NOTICE}</li>}
+            {multiTier && <li>{MULTI_TIER_COMPARE_NOTICE}</li>}
+            <li>每欄係一份產品嘅總覽。比較上限、保費及自付費時，請核對計算期間、年齡、級別同地區。未核到對應條款唔等於不保。</li>
+            <li>{COMPARE_GLOSSARY_NOTE} <Link className="font-semibold text-jade underline" to="/guides">投保指南・詞彙</Link></li>
             <li>保費以官網為準；快照 {generatedAt}；儲存／匯出唔係報價或投保建議。</li>
           </ol>
         </motion.aside>

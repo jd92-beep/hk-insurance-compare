@@ -483,6 +483,7 @@ export default function Documents() {
               >
                 <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
                   highlightVerified={!!selected?.review} highlightSegments={selected?.review?.highlight_segments}
+                  coverageHeading={selected?.kind === "coverage" ? { label: selected.item, reviewedText: selected.review?.coverage_heading } : undefined}
                   scanRegions={selected?.review?.scan_regions} selectionKey={selected?.fingerprint} />
               </Suspense>
             </div>

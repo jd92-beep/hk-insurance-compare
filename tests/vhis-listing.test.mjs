@@ -2,9 +2,19 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../public/data/vhis-plans.json" with { type: "json" };
 import premiumData from "../public/data/vhis-premiums.json" with { type: "json" };
-import { privatePreview } from "../scripts/vhis_private_preview.ts";
-import { onRequest } from "../functions/api/vhis-premium/[cert].ts";
+import { createServer } from "vite";
 import { lowerFlexiPremium, lowerStandardPremium, nextSort, sortVhisRows } from "../src/components/vhis/vhis-listing-sort.ts";
+
+// Exercise the actual bundled entry points. Native Node's JSON import
+// attributes are not understood by the deployed Pages Functions compiler.
+const vite = await createServer({
+  configFile: false, publicDir: false, appType: "custom", logLevel: "error",
+  server: { middlewareMode: true, hmr: false, ws: false },
+});
+const [{ privatePreview }, { onRequest }] = await Promise.all([
+  vite.ssrLoadModule("/scripts/vhis_private_preview.ts"),
+  vite.ssrLoadModule("/functions/api/vhis-premium/[cert].ts"),
+]).finally(() => vite.close());
 
 const request = (cert, init) =>
   new Request(`https://insurance.example/api/vhis-premium/${cert}`, init);

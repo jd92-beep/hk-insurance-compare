@@ -16,6 +16,7 @@ export const INPUT_SCOPE = Object.freeze({
   files: [
     'package.json','package-lock.json','docs/review/pdf-version-evidence.json','docs/maintenance/vhis-baseline.json',
     'scripts/audit_evidence.py','scripts/build_pdf_manifest.mjs','scripts/build_pdf_sources.mjs',
+    'scripts/build_policy_register.py','scripts/policy_register_markdown.py','docs/maintenance/policy-audits.json',
     'scripts/build_pdf_display_spacing.mjs','src/lib/reviewed-quote-display.ts',
     'scripts/check_build_version.mjs','scripts/check_pdf_excerpts.mjs','scripts/check_vhis_baseline.mjs',
     'scripts/validate_maintenance.mjs','scripts/validate_citation_shapes.mjs','scripts/product_identity.mjs',

@@ -1,4 +1,6 @@
-import registry from "../../../public/data/vhis-plans.json" with { type: "json" };
+// Both Vite and the Pages Functions compiler bundle JSON. The Pages
+// compiler also needs to parse this file on projects still using Wrangler 3.
+import registry from "../../../public/data/vhis-plans.json";
 
 export const VHIS_PREMIUM_ROUTE = "/api/vhis-premium/";
 const OFFICIAL_ORIGIN = "https://www.vhis.gov.hk";

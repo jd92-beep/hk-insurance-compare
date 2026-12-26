@@ -2,6 +2,8 @@
 
 先開[公司索引](policies/README.md)，揀公司，再按產品 ID、認可編號（連級別和版本尾碼）或文件名搜尋。同名 JSON 是可供程式比對的版本。兩者按同一份網站資料離線產生，不是保險公司自動認證。
 
+**原件與公開版分開驗證。** 在不含 PDF 的公開 checkout，用 `python3 -B scripts/build_policy_register.py --check --metadata-only` 對比已記錄的 SHA-256 及維護表；`PDF_TEST_SCOPE=public python3 -B -m unittest discover -s tests -p 'test_*.py'` 只以相同公開範圍驗證登記邏輯。此模式不能寫出新表、不重讀 PDF；不能據以確認原件或重設日期。私人核查不要設定 `PDF_TEST_SCOPE`。分銷商文件即使與官網資料相似，亦不會因此變成官方原檔。
+
 本機用 `npm run audit:policies` 檢查已儲存的檔案、對照表及比對工具，毋須連網。此檢查不會判斷官網有沒有更新。同一份文件可影響多個分類，例如 F00060 同時影響 `medical-bowtie` 和 `high-end-bowtie-pink`，須對照每一項受影響的 `product_id`。
 
 自願醫保嘅「一眼查版本」按認可計劃逐行列出，分開該組的認可版本、保費和另發補充文件生效日期。費表只列月份時保留 `YYYY-MM`，不假設為月初。例如 F00055／F00056 政府條款與公司批註不同步：用 `supplement_for` 連到**完整級別編號**，查閱原文、開始適用日期及對應網站欄位；不要為批註另增名冊級別、把它當作費率日期或重寫舊保單日期。JSON 的 `certifications` 可按編號查 `plan_name`、`registry_status`、`level_statuses`、`issuer_page` 和覆核日。名冊在列不等於每個級別都接受新申請；請開「逐組認可計劃」和「文件及來源」核對公司通知、批註、不同語言版本及個別限制。

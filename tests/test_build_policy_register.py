@@ -1,5 +1,6 @@
 """Exercise real, offline policy data rather than only schema examples."""
 import json
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -14,8 +15,18 @@ import policy_register_markdown as policy_md
 class PolicyRegisterTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.companies = reg.Register().build()
+        cls.companies = reg.Register(metadata_only=os.environ.get("PDF_TEST_SCOPE") == "public").build()
         cls.products = {p["id"]: p for c in cls.companies.values() for p in c["products"]}
+
+    def test_recorded_manifest_does_not_obscure_missing_or_changed_fingerprints(self):
+        path = "/docs/brochures/sunlife-term-en-0825.pdf"
+        register = reg.Register(metadata_only=True)
+        del register.recorded[path]
+        with self.assertRaisesRegex(ValueError, "Missing recorded PDF fingerprint"):
+            register.document(path)
+        register.recorded[path] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "Changed mirror"):
+            register.document(path)
 
     def test_registry_repricing_keeps_the_independent_wording_date_and_supplements(self):
         s = self.products["vhis-S00042"]
@@ -197,7 +208,7 @@ class PolicyRegisterTests(unittest.TestCase):
         self.assertTrue({2, 3, 4, 5, 8}.issubset(entry["pages"]))
         self.assertIn("cross-check", entry["fields"])
         self.assertTrue(any(v.startswith("citations[") for v in entry["fields"]))
-        register = reg.Register()
+        register = reg.Register(metadata_only=os.environ.get("PDF_TEST_SCOPE") == "public")
         register.manual[entry["official_url"]]["sha256"] = "0" * 64
         original = next(x for x in reg.read(reg.DATA / "insurance-data.json")["products"]
                         if x["id"] == p["id"])
@@ -260,19 +271,25 @@ class PolicyRegisterTests(unittest.TestCase):
         self.assertEqual(tariff["effective_date"], "2026-03-02")
         self.assertEqual(tariff["plan_effective_date"], "2026-12-01")
 
-    def test_current_file_comparison_and_changed_record(self):
+    def test_policy_metadata_and_changed_record(self):
         pet = self.products["pet-bolttech"]
         policy = next(d for d in pet["documents"] if d["role"] == "policy")
         self.assertEqual(policy["version"], "PET.2023.06")
         self.assertIsNone(policy["effective_date"])
-        result = diff.compare_pdf(reg.REGISTER / "bolttech.json", ROOT / "public" / policy["local_path"][1:],
-                                  "official_url", policy["official_url"])
-        self.assertEqual(result["matches"][0]["status"], "same")
-        self.assertIn("key_terms[0]", result["matches"][0]["source"]["fields"])
+        self.assertIn("key_terms[0]", policy["fields"])
+        self.assertEqual(policy["sha256"], reg.Register(metadata_only=True).recorded[policy["local_path"]])
         stamp = dict(checked_at="2026-12-23", catalogue_sha256="0" * 64)
         outcome = reg.audit({"premium_range": "changed"}, stamp, "catalogue_sha256")
         self.assertEqual(outcome["review_state"], "changed-since-review")
         self.assertIsNone(outcome["checked_at"])
+
+    @unittest.skipIf(os.environ.get("PDF_TEST_SCOPE") == "public", "requires the private Bolttech policy PDF")
+    def test_private_current_file_comparison(self):
+        policy = next(d for d in self.products["pet-bolttech"]["documents"] if d["role"] == "policy")
+        result = diff.compare_pdf(reg.REGISTER / "bolttech.json", ROOT / "public" / policy["local_path"][1:],
+                                  "official_url", policy["official_url"])
+        self.assertEqual(result["matches"][0]["status"], "same")
+        self.assertIn("key_terms[0]", result["matches"][0]["source"]["fields"])
 
     def test_outputs_up_to_date_and_self_contained(self):
         for file, content in reg.render(self.companies).items():

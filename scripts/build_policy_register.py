@@ -97,8 +97,24 @@ def metadata():
     return mapping
 
 
+def recorded_manifest():
+    """Read the pinned public index as data; never execute TypeScript."""
+    source = (GEN / "pdf-manifest.ts").read_text(encoding="utf-8")
+    prefix, separator, payload = source.partition(" = ")
+    if not separator or not prefix.endswith("PDF_DOCUMENT_HASHES: Readonly<Record<string, string>>"):
+        raise ValueError("Unknown PDF manifest format")
+    entries = json.loads(payload.strip().removesuffix(";"))
+    if not isinstance(entries, dict) or not entries or not all(
+        key.startswith("/docs/brochures/") and re.fullmatch(r"[a-f0-9]{64}", value or "")
+        for key, value in entries.items()
+    ):
+        raise ValueError("Invalid PDF manifest")
+    return entries
+
+
 class Register:
-    def __init__(self):
+    def __init__(self, *, metadata_only=False):
+        self.recorded = recorded_manifest() if metadata_only else None
         self.manual = metadata()
         self.versions = read(ROOT / "docs/review/pdf-version-evidence.json")
         self.stamps = read(DOCS / "policy-audits.json")
@@ -128,7 +144,12 @@ class Register:
                 path = (ROOT / "public" / local[1:]).resolve()
                 if not path.is_relative_to((ROOT / "public/docs").resolve()):
                     raise ValueError(f"Invalid local document {name}")
-                self.hashes[local] = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
+                if self.recorded is not None:
+                    if local not in self.recorded:
+                        raise ValueError(f"Missing recorded PDF fingerprint: {local}")
+                    self.hashes[local] = self.recorded[local]
+                else:
+                    self.hashes[local] = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
             actual = self.hashes[local]
             if expected and (actual != expected or evidence.get("sha256", expected) != expected):
                 raise ValueError(f"Changed mirror {local}: check the issuer and update version evidence first")
@@ -400,8 +421,13 @@ def render(companies):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="fail if saved registers differ")
+    parser.add_argument("--metadata-only", action="store_true", help="check against recorded hashes, not private PDF bytes")
     args = parser.parse_args()
-    companies = Register().build()
+    if args.metadata_only:
+        if not args.check:
+            parser.error("--metadata-only requires --check; public data cannot generate new registers")
+        print("Public metadata comparison only. PDF bytes are NOT checked.")
+    companies = Register(metadata_only=args.metadata_only).build()
     files = render(companies)
     if not args.check:
         REGISTER.mkdir(parents=True, exist_ok=True)

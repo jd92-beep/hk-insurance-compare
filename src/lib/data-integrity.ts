@@ -1,4 +1,5 @@
 import { snapshotDate } from "./calendar-date.ts";
+import { validPremiumSample } from "./premium-sample.ts";
 import type { InsuranceData, Product, CoverageItem, Citation } from "../types/insurance";
 const record=(v: unknown): v is Record<string,unknown> => !!v && typeof v === "object" && !Array.isArray(v);
 /** Missing evidence stays missing; present malformed evidence is an input error. */
@@ -60,7 +61,15 @@ export function parseInsuranceData(value: unknown): InsuranceData {
         page: evidencePage(c.page, `${path}.page`),
       };
     });
+    if (p.premium_sample !== undefined && !validPremiumSample(p.premium_sample, p.source_urls as string[])) {
+      throw Error("保費例子嘅條件、來源或金額格式不正確。");
+    }
+    if (p.premium_trials !== undefined && (!p.premium_sample || !Array.isArray(p.premium_trials) ||
+      !p.premium_trials.every(t => t?.method === "official-calculator" && validPremiumSample(t, p.source_urls as string[])))) {
+      throw Error("其他渠道試算須有獨立日期、來源、條件同保費。");
+    }
     if (p.review_notes !== undefined && (!Array.isArray(p.review_notes) || !p.review_notes.every(n => typeof n === "string"))) throw Error("覆核說明格式不正確。");
+    if (p.premium_example_basis !== undefined && (typeof p.premium_example_basis !== "string" || !p.premium_example_basis.trim())) throw Error("保費例子的適用條件格式不正確。");
     if (p.promo !== undefined && p.promo !== null) {
       if (!record(p.promo)) throw Error("優惠 promo 格式不正確。");
       for (const key of ["tag", "code", "discount", "note", "buy_url", "valid_from", "valid_until", "reviewed_at", "source_url", "conditions"]) {
@@ -69,6 +78,9 @@ export function parseInsuranceData(value: unknown): InsuranceData {
       for (const key of ["original_price", "discounted_price"]) {
         if (p.promo[key] !== undefined && (typeof p.promo[key] !== "number" || !Number.isFinite(p.promo[key]) || p.promo[key] < 0)) throw Error(`優惠 promo.${key} 格式不正確。`);
       }
+    }
+    for (const field of ["service_only", "identity_unconfirmed"] as const) {
+      if (p[field] !== undefined && typeof p[field] !== "boolean") throw Error(`${p.id}.${field} 必須為布林值。`);
     }
     const record_status = optionalLifecycle(p.record_status, `${p.id}.record_status`);
     const last_verified_at = optionalLifecycle(p.last_verified_at, `${p.id}.last_verified_at`);
@@ -81,6 +93,14 @@ export function parseInsuranceData(value: unknown): InsuranceData {
       source_document_version: source_document_version ?? null,
     } as unknown as Product;
   });
+  for (const p of products) {
+    if (p.canonical_product_id === undefined) continue;
+    const dest = products.find(x => x.id === p.canonical_product_id);
+    if (p.record_status !== "archived" || p.premium_available || !dest ||
+        dest.insurer !== p.insurer || dest.canonical_product_id || dest.record_status === "archived") {
+      throw Error("舊分類必須連至同一保險公司的正確產品。");
+    }
+  }
   return {
     generated_at: snapshotDate(value.generated_at) ?? "未提供",
     products,

@@ -1,0 +1,35 @@
+{
+  "/docs/brochures/dah-sing-journeysure-tp-tr4c012025.pdf": {
+    "role": "policy",
+    "version": "JourneySure TR4C012025 · 30頁",
+    "effective_date": null,
+    "note": "銀行在售頁連結的大新保險TP正式合約，頁27–30取代舊新冠批註，英文優先。取消嚴重病況14日方向、第1節總額與額外意外、護照適用範圍須向公司核實。公司BTP小冊與銀行冊文字相同，非個人承保表。MoneyHero 留存 TR4C032024 非此版。",
+    "sha256": "6c94bea936f88f528bba3b25a228396c14f1af3429dbd1acca6b798c0ade70cf"
+  },
+  "/docs/brochures/dahsing-wmd_gi_journeysure.pdf": {
+    "role": "brochure",
+    "version": "202604VJS1A",
+    "effective_date": null,
+    "note": "大新銀行香港產品頁當日連結及瀏覽器原檔雜湊一致。以第2、3頁表和第5頁指定項目細則為準，不把第4頁錯植的另一產品名當合約。",
+    "sha256": "0d24417c01a5932f8fb83ec2e6376693e3ef2b04d95d4cfc84f05b1d6de739b6"
+  },
+  "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/BTP/product_brochure.pdf": {
+    "role": "brochure",
+    "cross_check_for": "travel-dah-sing",
+    "version": "BTP 202604VJS1A",
+    "sha256": "cde5719bc481c0a91fcd984dd5ae71974acb3cd19119100effff7e2b5fcd08c3",
+    "checked_at": "2026-12-24",
+    "source_url": "https://dahsing.com/html/tc/insurance/general_insurance/travel_insurance.html",
+    "pages": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "note": "公司 BTP 產品冊10頁正規化文字與銀行冊相同，僅核對小冊。合約用銀行頁所連 TP 正式文本。"
+  }
+}

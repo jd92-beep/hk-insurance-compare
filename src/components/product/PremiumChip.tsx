@@ -17,9 +17,9 @@ export default function PremiumChip({
         available ? "bg-jade-wash text-jade" : "bg-amber-wash text-amber",
         className,
       )}
-      title="本站唔提供即時保費試算；請到保險公司官網報價"
+      title="本站唔提供即時保費試算，請向保險公司核對"
     >
-      {available ? "快照有公開保費文字" : "需官網即時報價（本站唔代報價）"}
+      {available ? "快照有公開保費文字" : "需個別報價（本站唔代報價）"}
     </span>
   );
 }

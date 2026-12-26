@@ -1,6 +1,6 @@
 import type { Product } from "../types/insurance";
-import { purchaseUrl } from "./product-availability.ts";
-import { isReferenceOnlyProduct } from "./product-availability.ts";
+import { isReferenceOnlyProduct, pendingIdentity, purchaseUrl } from "./product-availability.ts";
+import { quoteAccessLabel } from "./quote-access.ts";
 import { parsePremiumCurve } from "../components/product/vhis-utils.ts";
 
 /**
@@ -23,6 +23,27 @@ export const QUOTE_PREP_ITEMS = [
   { id: "smoker", label: "吸煙狀況（如適用）", hint: "" },
   { id: "existing-cover", label: "現有公司醫保／自負額", hint: "" },
 ] as const;
+
+// These are comparison inputs to have at hand, not mandatory application fields.
+const quoteInputs: Record<string, string[]> = {
+  life: ["受保人年齡及性別", "吸煙狀況", "保額及貨幣", "保障年期及續保方式", "基本計劃或附加契約", "附加保障（如適用）"],
+  "critical-illness": ["受保人年齡及性別", "吸煙狀況", "保額及貨幣", "保障及繳費年期", "計劃級別", "附加保障（如適用）"],
+  accident: ["受保人年齡", "職業與工作性質", "意外保額", "附加保障（如適用）"],
+  travel: ["目的地", "單次或全年", "出發及回程日期", "同行人數及年齡", "計劃級別", "特別活動或郵輪（如適用）"],
+  home: ["自住、出租或租住", "物業類型及地區", "樓齡及面積", "家居財物或樓宇保障額", "保險生效日", "自選保障及自負額"],
+  "domestic-helper": ["家傭年齡", "本地或外傭", "全職或兼職", "合約及保障年期", "計劃級別", "生效日期"],
+  motor: ["車款及出廠年份", "車輛用途及估值", "司機年齡及駕駛年資", "索償紀錄及無索償折扣", "全保或第三者保險", "自負額及生效日期"],
+  pet: ["寵物種類及品種", "寵物年齡", "健康及既往病歷", "計劃級別及自負額"],
+};
+
+export function quotePrepLabels(category: string): string[] {
+  if (Object.hasOwn(quoteInputs, category)) return quoteInputs[category];
+  if (category === "medical") return QUOTE_PREP_ITEMS.map(item => item.label);
+  if (category === "top-up-medical" || category === "high-end-medical") {
+    return QUOTE_PREP_ITEMS.map(item => item.id === "plan-tier" ? "計劃級別" : item.label);
+  }
+  return ["計劃級別", "保障範圍", "所需保額", "保障年期"];
+}
 
 export type QuotePathwayMode =
   | "published-schedule"
@@ -55,10 +76,18 @@ function hasDigits(text: string | undefined | null): boolean {
  * Fail-closed: no official URL → no buy CTA; reference-only → no quote path claim.
  */
 export function quotePathway(product: Product): QuotePathway {
+  if (pendingIdentity(product)) {
+    return {
+      mode: "unknown", headline: "產品身份待核", snapshotText: "未確認香港保單及保費",
+      hasAgeTable: false, ageTableRowCount: 0, buyLabel: null, notes: null,
+      disclaimer: "無法確認銷售狀態，不代表產品已停售。",
+    };
+  }
   const notes = product.premium_notes?.trim() || null;
   const snapshotText = product.premium_range?.trim() || null;
   const curve = parsePremiumCurve(product.premium_notes);
   const buyUrl = purchaseUrl(product);
+  const accessLabel = quoteAccessLabel(product.id, buyUrl);
   const reference = isReferenceOnlyProduct(product);
 
   if (reference) {
@@ -83,7 +112,7 @@ export function quotePathway(product: Product): QuotePathway {
       hasAgeTable: true,
       ageTableRowCount: curve.rows.length,
       buyUrl,
-      buyLabel: buyUrl ? "往官網核對現行報價" : null,
+      buyLabel: buyUrl ? accessLabel ?? (product.quote_method === "adviser" ? "官方計劃及查詢途徑" : "往官網核對現行報價") : null,
       notes,
       disclaimer: "站內保費為官方文件快照，非個人報價；本站唔提供即時保費試算。",
     };
@@ -97,23 +126,31 @@ export function quotePathway(product: Product): QuotePathway {
       hasAgeTable: false,
       ageTableRowCount: 0,
       buyUrl,
-      buyLabel: buyUrl ? "往官網即時報價／核對" : null,
+      buyLabel: buyUrl ? accessLabel ?? "官方計劃及查詢途徑" : null,
       notes,
       disclaimer: "站內保費為官方文件快照，非個人報價；本站唔提供即時保費試算。",
     };
   }
 
   if (buyUrl) {
+    if (product.quote_method === "adviser") {
+      return {
+        mode: "official-quote-only", headline: "向保險公司或顧問查詢個別報價",
+        snapshotText, hasAgeTable: false, ageTableRowCount: 0, buyUrl,
+        buyLabel: accessLabel ?? "官方計劃及查詢途徑", notes,
+        disclaimer: "網站只提供產品資料，實際保費及投保資格以保險公司確定為準。",
+      };
+    }
     return {
       mode: "official-quote-only",
-      headline: "官方即時報價（需官網試算）",
+      headline: "向保險公司查詢個別保費",
       snapshotText,
       hasAgeTable: false,
       ageTableRowCount: 0,
       buyUrl,
-      buyLabel: "往官網即時報價",
+      buyLabel: accessLabel ?? "官方計劃及查詢途徑",
       notes,
-      disclaimer: "本站唔提供即時保費試算；實際保費以保險公司官網核保為準。",
+      disclaimer: "本站唔提供即時保費試算；實際保費及投保資格以保險公司確定為準。",
     };
   }
 

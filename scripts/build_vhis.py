@@ -2,26 +2,24 @@
 """Build VHIS （自願醫保） data pipeline for hk-insurance-compare.
 
 Usage:
-    python3 scripts/build_vhis.py [--skip-download]
+    python3 scripts/build_vhis.py --registry-from-csv STANDARD_CSV FLEXI_CSV [--retrieved-date YYYY-MM-DD]
 
-Downloads the official certified-plan data from vhis.gov.hk (or reuses the cache in
-scripts/.cache/ when --skip-download is given), builds the public registry
-public/data/vhis-plans.json, enriches the 12 existing medical products in
-public/data/insurance-data.json with their official certification numbers, and adds
-16 new insurer-level medical products for the providers not yet covered.
-Idempotent. Python 3 standard library only.
+Emit an isolated registry candidate to stdout. The obsolete full catalogue rebuild
+is disabled; it cannot safely update the current product catalogue.
 """
 
 import argparse
 import csv
+import hashlib
 import json
 import re
 import urllib.request
 import zipfile
 import xml.etree.ElementTree as ET
 from collections import defaultdict
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 # ---------------------------------------------------------------------------
 # Paths / constants
@@ -52,6 +50,30 @@ CERTS_LINE_PREFIX = "自願醫保認可產品全覽（vhis.gov.hk認可產品名
 GENERATED_NOTE = "由 scripts/build_vhis.py 自 vhis.gov.hk 官方認可產品名單自動生成；詳見 public/data/vhis-plans.json"
 
 TODAY = date.today().isoformat()
+BASELINE_JSON = REPO_ROOT / "docs" / "maintenance" / "vhis-baseline.json"
+
+def retrieval_date(value):
+    """Validate an explicitly supplied observation date, not a file mtime."""
+    try:
+        parsed = date.fromisoformat(value)
+    except ValueError as exc:
+        raise ValueError("retrieved date must be YYYY-MM-DD") from exc
+    if parsed.isoformat() != value or parsed > datetime.now(ZoneInfo("Asia/Hong_Kong")).date():
+        raise ValueError("retrieved date must be a valid, non-future YYYY-MM-DD")
+    return value
+
+def cached_registry_date(standard, flexi, explicit=None):
+    """Reuse the reviewed observation date only for byte-identical registry sources."""
+    if explicit:
+        return retrieval_date(explicit)
+    try:
+        baseline = json.loads(BASELINE_JSON.read_text(encoding="utf-8"))
+        for name, path in (("standard-plans.csv", standard), ("flexi-plans.csv", flexi)):
+            if hashlib.sha256(path.read_bytes()).hexdigest() != baseline["sources"][name]["sha256"]:
+                return None
+        return retrieval_date(baseline["checked_hk"])
+    except (OSError, KeyError, ValueError, TypeError):
+        return None
 
 # Government-standardised Standard Plan benefit table (verified from S00023 PlanDoc PDF).
 STANDARD_BENEFIT_PAIRS = [
@@ -183,7 +205,7 @@ def status_from_remarks(remarks):
         return "renewal-only"
     return "active"
 
-def build_registry(std_rows, flexi_rows):
+def build_registry(std_rows, flexi_rows, fetched_at=None):
     standard_plans = []
     for r in std_rows:
         remarks = r["remarks-zh-hk"].strip()
@@ -236,7 +258,8 @@ def build_registry(std_rows, flexi_rows):
         flexi_products.append(grp)
 
     return {
-        "fetched_at": TODAY,
+        "fetched_at": fetched_at,
+        "vhis_attribution": json.loads((REPO_ROOT / "src/lib/vhis-attribution.json").read_text(encoding="utf-8")),
         "source_urls": DOWNLOAD_URLS,
         "standard_plans": standard_plans,
         "flexi_products": flexi_products,
@@ -328,7 +351,7 @@ def zh_part(s):
     return re.split(r"[A-Za-z]", s)[0].replace("\n", "").strip()
 
 
-def provider_span(headers, col):
+def provider_span(headers, col, grid=None):
     """provider 標題欄 → 該公司成個欄位範圍（到下一個標題欄之前）。"""
     if col is None:
         return []
@@ -336,6 +359,13 @@ def provider_span(headers, col):
     start = col_index(col)
     nxt = [col_index(l) for l in letters if col_index(l) > start]
     end = min(nxt) - 1 if nxt else start
+    # A merged heading for the last insurer has no following provider to
+    # mark its end. Read consecutive entry-age columns, not notes or totals.
+    if not nxt and grid is not None:
+        in_use = {col_index(ref[:-1]) for ref, value in grid.items()
+                  if re.fullmatch(r"[A-Z]+6", ref) and re.fullmatch(r"\s*\d+\s*-\s*\d+\s*", value)}
+        while end + 1 in in_use:
+            end += 1
     def to_letter(n):
         s = ""
         while n:
@@ -440,7 +470,7 @@ def enrich_existing(data, registry):
                 "claim_summary": f"官方認可產品編號：標準計劃 {'、'.join(std_bases) or '無'}；靈活計劃 {'、'.join(flexi_bases) or '無'}",
                 "document": "自願醫保認可產品名單（vhis.gov.hk 官方 CSV 名單）",
                 "page": None,
-                "quote": f"標準計劃認可編號 {'、'.join(std_bases) or '無'}；靈活計劃認可編號 {'、'.join(flexi_bases) or '無'}（截至 {TODAY}）",
+                "quote": f"標準計劃認可編號 {'、'.join(std_bases) or '無'}；靈活計劃認可編號 {'、'.join(flexi_bases) or '無'}（名單查閱日 {registry['fetched_at']}）",
                 "url": LIST_PAGE_URL,
             })
         product["citations"] = cits
@@ -467,8 +497,8 @@ def build_new_product(spec, registry, grid_m, grid_f, headers_m, headers_f):
     # premium summary columns for this provider（男/女兩個 workbook 各自揀欄，再用全範圍欄位）
     col_m = find_provider_col(headers_m, spec["excel_kw"])
     col_f = find_provider_col(headers_f, spec["excel_kw"])
-    span_m = provider_span(headers_m, col_m)
-    span_f = provider_span(headers_f, col_f)
+    span_m = provider_span(headers_m, col_m, grid_m)
+    span_f = provider_span(headers_f, col_f, grid_f)
     m30 = fmt_money(premium_at(grid_m, span_m, 30))
     f30 = fmt_money(premium_at(grid_f, span_f, 30))
 
@@ -575,7 +605,7 @@ def build_new_product(spec, registry, grid_m, grid_f, headers_m, headers_f):
         "claim_summary": f"官方認可產品編號：標準計劃 {'、'.join(std_bases) or '無'}；靈活計劃 {'、'.join(flexi_bases) or '無'}",
         "document": "自願醫保認可產品名單（vhis.gov.hk 官方 CSV 名單）",
         "page": None,
-        "quote": f"標準計劃認可編號 {'、'.join(std_bases) or '無'}；靈活計劃認可編號 {'、'.join(flexi_bases) or '無'}（截至 {TODAY}）",
+        "quote": f"標準計劃認可編號 {'、'.join(std_bases) or '無'}；靈活計劃認可編號 {'、'.join(flexi_bases) or '無'}（名單查閱日 {registry['fetched_at']}）",
         "url": LIST_PAGE_URL,
     })
 
@@ -613,65 +643,24 @@ def update_categories(data):
     return med_count, med_premium
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Build VHIS registry and merge into insurance-data.json")
+    ap = argparse.ArgumentParser(description="Build an isolated VHIS registry candidate from local CSVs")
     mode = ap.add_mutually_exclusive_group()
-    mode.add_argument("--skip-download", action="store_true", help="reuse scripts/.cache/ files")
+    mode.add_argument("--skip-download", action="store_true", help="obsolete full rebuild (disabled)")
     mode.add_argument("--registry-from-csv", type=Path, nargs=2, metavar=("STANDARD_CSV", "FLEXI_CSV"),
                       help="emit a registry candidate to stdout using two local CSVs")
+    ap.add_argument("--retrieved-date", help="documented Hong Kong retrieval date for local CSVs (YYYY-MM-DD)")
     args = ap.parse_args(argv)
 
     if args.registry_from_csv:
         standard, flexi = args.registry_from_csv
-        print(json.dumps(build_registry(read_csv_rows(standard), read_csv_rows(flexi)), ensure_ascii=False, indent=2))
+        try:
+            observed = cached_registry_date(standard, flexi, args.retrieved_date)
+        except ValueError as exc:
+            ap.error(str(exc))
+        print(json.dumps(build_registry(read_csv_rows(standard), read_csv_rows(flexi), observed), ensure_ascii=False, indent=2))
         return
 
-    paths = download_all(args.skip_download)
-    std_rows = read_csv_rows(paths["standard-plans.csv"])
-    flexi_rows = read_csv_rows(paths["flexi-plans.csv"])
-
-    registry = build_registry(std_rows, flexi_rows)
-    grid_m = load_xlsx_grid(paths["premium-male.xlsx"])
-    grid_f = load_xlsx_grid(paths["premium-female.xlsx"])
-    headers_m = provider_header_columns(grid_m)
-    headers_f = provider_header_columns(grid_f)
-
-    with open(INSURANCE_JSON, encoding="utf-8") as f:
-        data = json.load(f)
-
-    # idempotency: drop previously generated 16 products before re-adding
-    data["products"] = [p for p in data["products"] if p.get("id") not in NEW_PRODUCT_IDS]
-
-    enriched = enrich_existing(data, registry)
-
-    added = []
-    for spec in NEW_INSURERS:
-        product = build_new_product(spec, registry, grid_m, grid_f, headers_m, headers_f)
-        data["products"].append(product)
-        added.append(product["id"])
-
-    data["generated_at"] = TODAY
-    med_count, med_premium = update_categories(data)
-
-    s = registry["summary"]
-    total_products = len(data["products"])
-    print("=== VHIS build summary ===")
-    print(f"registry: {s['standard_plan_count']} standard plans, {s['flexi_product_count']} flexi products, "
-          f"{s['flexi_level_count']} flexi levels, {s['total_cert_bases']} total cert bases")
-    print(f"insurance-data.json: {total_products} products total; medical={med_count}, insurers_with_premium={med_premium}")
-    print(f"enriched existing medical products: {len(enriched)} -> {', '.join(enriched)}")
-    print(f"added new medical products: {len(added)} -> {', '.join(added)}")
-    assert s["standard_plan_count"] == 33, s["standard_plan_count"]
-    assert s["flexi_product_count"] == 70, s["flexi_product_count"]
-    assert s["flexi_level_count"] == 546, s["flexi_level_count"]
-    assert med_count == 28, med_count
-    assert med_premium == 28, med_premium
-    assert total_products == 101, total_products
-    REGISTRY_JSON.parent.mkdir(parents=True, exist_ok=True)
-    with open(REGISTRY_JSON, "w", encoding="utf-8") as f:
-        json.dump(registry, f, ensure_ascii=False, indent=2)
-    with open(INSURANCE_JSON, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-    print("validation: OK")
+    ap.error("obsolete full catalogue rebuild disabled; use --registry-from-csv STANDARD_CSV FLEXI_CSV for a read-only candidate")
 
 if __name__ == "__main__":
     main()

@@ -1,5 +1,5 @@
 import type { Product } from "@/types/insurance";
-import { isReferenceOnlyProduct } from "./product-availability.ts";
+import { eligibleForRanking } from "./product-availability.ts";
 
 /**
  * Annual-premium spectrum per category, read strictly from each product's `premium_range` snapshot text.
@@ -19,13 +19,15 @@ export interface AnnualRange {
 
 type Period = "year" | "month" | "other";
 
-const MONEY = /(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)(?:\s*(?:–|-|—|~|至)\s*(?:HK\$|HKD|\$)?\s*([\d,]+(?:\.\d+)?))?/g;
+// This spectrum is denominated in HKD. A bare dollar sign (including the one
+// in US$) is not evidence of HKD, even immediately after an annual label.
+const MONEY = /(?:HK\$|HKD)\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?![\d.]|,\d{3})(?:\s*(?:–|-|—|~|至)\s*(?:HK\$|HKD)?\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?![\d.]|,\d{3}))?/gi;
 
 /** keyword → period, nearest one before an amount inside its clause wins */
 const KEYWORDS: [RegExp, Period][] = [
   [/[2-9]\s*年期?|兩年/g, "other"],
   [/每年|年繳|全年|年費|1\s*年期?|一年/g, "year"],
-  [/每月|月繳/g, "month"],
+  [/每月|月繳|月供/g, "month"],
   [/每日|每天|每程|單次|日旅程|天\s*$/g, "other"],
 ];
 
@@ -97,7 +99,7 @@ export interface CategorySpectrum {
 }
 
 export function categorySpectrum(categoryId: string, products: Product[]): CategorySpectrum | null {
-  const pool = products.filter((p) => p.category === categoryId && p.record_status !== "archived" && !isReferenceOnlyProduct(p));
+  const pool = products.filter((p) => p.category === categoryId && eligibleForRanking(p));
   const entries: SpectrumEntry[] = [];
   const unplaced: Product[] = [];
   for (const p of pool) {

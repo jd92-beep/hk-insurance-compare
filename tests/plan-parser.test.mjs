@@ -10,6 +10,14 @@ import {
 
 const dataset = () => JSON.parse(readFileSync("tests/fixtures/plan-parser-strings.json", "utf8"));
 
+test("未附編號的其他公司計劃不可錯配保柏名冊和價表", () => {
+  const p = { id:"medical-cigna", insurer:"Cigna", category:"medical", product_name_zh:"自願醫保",
+    plan_tiers:["標準計劃","附加 SMM"], coverage:[], citations:[] };
+  const tiers = parseProductPlanTiers(p);
+  assert.equal(tiers.length, 2);
+  assert.ok(tiers.every(tier => !tier.code));
+});
+
 test("AIA 自願醫保多級別子計劃成功解析並過濾純總結行", () => {
   const data = dataset();
   const aia = data.products.find((p) => p.id === "medical-aia");

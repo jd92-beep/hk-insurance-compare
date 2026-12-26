@@ -8,6 +8,7 @@ export interface GuideTip {
   title: string;
   /** 一句解釋 */
   detail: string;
+  source?: { label: string; href: string };
 }
 
 export interface GuideEntry {
@@ -55,11 +56,12 @@ export const GUIDES: GuideEntry[] = [
     tips: [
       {
         title: "樓齡同面積限制",
-        detail: "唔少計劃只保樓齡 40–55 年以下、設單位面積上限，舊樓業主投保前要先核實資格。",
+        detail: "計劃可能設樓齡、面積或物業用途限制；舊樓投保前要先核實資格及可能的自負額。",
       },
       {
         title: "財物保額點計",
-        detail: "按全屋財物總值定保額；電腦、首飾等貴重物品通常設單件分項上限，超額要申報。",
+        detail: "按全屋財物總值考慮保額；核對電腦、首飾等單件及分項上限，並向公司確認申報及額外保障安排。",
+        source: { label: "保監局：家居保險", href: "https://education.ia.org.hk/tc/product/building-or-home-insurance.html" },
       },
       {
         title: "第三者責任額",
@@ -81,15 +83,16 @@ export const GUIDES: GuideEntry[] = [
       },
       {
         title: "投保年齡限制",
-        detail: "大部分定期壽險接受 18–65 歲投保，越遲買保費越貴，部分計劃設最高保障年齡。",
+        detail: "新投保年齡、續保及最高保障年齡因計劃而異；比較時核對適用年齡、保費及保單條款。",
       },
       {
         title: "續保條款",
-        detail: "揀有「保證續保」嘅計劃，期滿後唔使重新核保都可以續；否則身體轉差可能買唔返。",
+        detail: "「保證續保」仍受保單所列年齡及條件規限，續保保費和條款未必不變；核對續保權及例外。",
+        source: { label: "保監局：保證續保", href: "https://education.ia.org.hk/tc/faq.html" },
       },
       {
         title: "吸煙界定",
-        detail: "吸煙者保費可以貴五成以上；各公司對「吸煙」定義唔同（有啲計電子煙），如實申報最重要。",
+        detail: "吸煙狀況可能影響保費及核保；各公司對吸煙的定義不同，應按問題如實申報。",
       },
     ],
   },
@@ -107,11 +110,13 @@ export const GUIDES: GuideEntry[] = [
       },
       {
         title: "等候期",
-        detail: "保單生效後 60–90 日內確診危疾一般唔賠，比較時留意邊間等候期最短。",
+        detail: "等候期內出現病徵或確診可能不受保；日數及起算點因計劃與疾病而異，須連同存活期和定義核對。",
+        source: { label: "保監局：危疾保障與等候期", href: "https://education.ia.org.hk/tc/product/critical-illness-insurance.html" },
       },
       {
         title: "早期危疾保障",
-        detail: "早期危疾（如原位癌）通常預支保額 20–30%，有啲計劃賠完唔扣減主要保額，分別好大。",
+        detail: "早期危疾病況的定義、賠償比例及會否扣減主要保額因計劃而異，要逐項核對。",
+        source: { label: "保監局：危疾定義與賠償", href: "https://education.ia.org.hk/tc/product/critical-illness-insurance.html" },
       },
     ],
   },
@@ -147,7 +152,8 @@ export const GUIDES: GuideEntry[] = [
       },
       {
         title: "自付費（墊底費）",
-        detail: "靈活計劃常見 HK$0–50,000 自付費選項，有公司醫保嘅人可以揀高自付費慳保費。",
+        detail: "自付費金額及計法因計劃而異；核對公司醫保賠款可否抵扣，並比較自付風險及保費。",
+        source: { label: "保監局：醫療保險", href: "https://education.ia.org.hk/tc/product/medical-insurance.html" },
       },
       {
         title: "病房級別",
@@ -191,7 +197,7 @@ export const GUIDES: GuideEntry[] = [
       },
       {
         title: "免核保加入門檻",
-        detail: "部分優質 Top-up 計劃只要你受保於指定團體醫保，即可免驗身、免繁複健康申報順利投保。",
+        detail: "部分計劃有簡化申請或轉換安排；是否免核保及能否獲接納，須按合資格條件、申請時限和公司審批核對。",
       },
       {
         title: "離職保證轉保權（Conversion）",
@@ -213,7 +219,8 @@ export const GUIDES: GuideEntry[] = [
       },
       {
         title: "NCD 無索償折扣",
-        detail: "連續冇索償每年累積折扣，最高可達六折；轉公司記得問可唔可以轉移 NCD。",
+        detail: "無索償折扣的級別、上限及轉移條件因公司而異；續保前核對索償紀錄同適用保費。",
+        source: { label: "保監局：汽車保險及無索償折扣", href: "https://education.ia.org.hk/tc/product/motor-insurance.html" },
       },
       {
         title: "墊底費",
@@ -232,6 +239,7 @@ export const GUIDES: GuideEntry[] = [
       {
         title: "法定僱主責任",
         detail: "法例規定僱主必須投購僱員補償保險（勞工保險），呢個係底線，唔可以慳。",
+        source: { label: "勞工處：僱員補償保險", href: "https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm" },
       },
       {
         title: "醫療同門診保障",
@@ -253,7 +261,8 @@ export const GUIDES: GuideEntry[] = [
     tips: [
       {
         title: "醫療賠償比例",
-        detail: "獸醫費通常按 50–90% 共同保險比例賠，加埋每年上限，實際賠幾多要計清楚。",
+        detail: "共同保險是投保人按條款自行分擔的比例，唔等於保險公司賠償比例；須同時核對自負額、分項及年度上限。",
+        source: { label: "保誠小冊子：共同保險定義（第2頁）", href: "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf#page=2" },
       },
       {
         title: "先天同已有疾病",
@@ -261,11 +270,12 @@ export const GUIDES: GuideEntry[] = [
       },
       {
         title: "投保年齡",
-        detail: "多數計劃要求寵物 6 個月至 8 歲內投保，年紀大嘅貓狗選擇會少好多，趁早買。",
+        detail: "新投保及續保年齡因計劃、寵物及保障而異；投保前核對最低日齡、最高年齡和續保條件。",
+        source: { label: "OneDegree：投保年齡及賠償比例例子", href: "https://www.onedegree.hk/zh-hk/faq/article/how-is-the-insured-age-of-a-pet-calculated" },
       },
       {
         title: "第三者責任",
-        detail: "狗隻咬傷人或搞爛人哋嘢，責任保障可以兜底；養大型犬嘅話呢項特別重要。",
+        detail: "狗隻造成他人受傷或財物損失時，是否賠償取決於法律責任、受保動物、除外事項及限額。",
       },
     ],
   },
@@ -281,6 +291,7 @@ export interface GlossaryTerm {
   /** 例句（hover／點擊展開顯示） */
   example: string;
   tag: GlossaryTag;
+  source?: { label: string; href: string };
 }
 
 export const GLOSSARY_FILTERS: Array<{ label: string; value: GlossaryTag | "全部" }> = [
@@ -294,7 +305,7 @@ export const GLOSSARY: GlossaryTerm[] = [
   {
     term: "保費",
     en: "Premium",
-    definition: "你畀保險公司嘅錢。可以年繳、月繳，繳費期越長總額通常越高。",
+    definition: "你按保單條件畀保險公司嘅錢。年繳或月繳的總額、費用及繳費年期須按計劃比較。",
     example: "「份醫保年繳保費 HK$3,600，月繳就每月 HK$310。」",
     tag: "錢",
   },
@@ -323,42 +334,45 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "不保事項",
     en: "Exclusions",
     definition: "保單列明唔賠嘅情況，例如先天性疾病、高危活動。投保前必讀。",
-    example: "「條款列明滑雪受傷屬不保事項，要買附加保障先包。」",
+    example: "「條款可能把某些活動列為不保；是否有適用附加保障須向公司核對。」",
     tag: "賠償",
   },
   {
     term: "自付費（自願醫保）",
     en: "Deductible, VHIS",
-    definition: "自願醫保靈活計劃常見：每年自付 HK$0–50,000 不等，自付費越高保費越平。",
-    example: "「揀 HK$16,000 自付費，保費平過零自付費版本成截。」",
+    definition: "部分自願醫保靈活計劃設自付費；金額、計算週期及對保費的影響因計劃而異。",
+    source: { label: "保監局：醫療保險", href: "https://education.ia.org.hk/tc/product/medical-insurance.html" },
+    example: "「比較同一計劃的不同自付費選項，核對各自保費及自己可能承擔的金額。」",
     tag: "錢",
   },
   {
     term: "NCD 無索償折扣",
     en: "No-Claim Discount",
-    definition: "汽車保險術語：連續年份冇索償，續保保費逐年打折。",
-    example: "「連續 5 年冇索償，NCD 去到 60%，續保平好多。」",
+    definition: "汽車保險常見的續保保費折扣；年期、上限及索償影響按保單和保險公司規則計算。",
+    source: { label: "保監局：無索償折扣", href: "https://education.ia.org.hk/tc/product/motor-insurance.html" },
+    example: "「假設保單按五年無索償提供60%折扣，折扣前保費HK$10,000，折後為HK$4,000；實際以公司規則為準。」",
     tag: "錢",
   },
   {
     term: "第三者責任",
     en: "Third-Party Liability",
     definition: "你令他人受傷或財物損失時嘅法律賠償責任，家居、汽車、寵物保險都常見。",
-    example: "「漏水浸到樓下，第三者責任保障幫你賠維修費。」",
+    example: "「漏水浸到樓下時，是否賠償須核對法律責任、漏水原因及條款。」",
     tag: "賠償",
   },
   {
     term: "冷靜期",
     en: "Cooling-off Period",
-    definition: "長期保單（人壽、危疾）簽發後一段時間內取消可全數退款（扣除市值調整）。",
-    example: "「人壽保單冷靜期 21 日內取消，可以全數退款。」",
+    definition: "適用的個人人壽保單可於冷靜期內取消。21個曆日一般由保單或冷靜期通知書交付後翌日起計，以較先交付者為準；已繳保費可退還，適用時或扣市值調整。",
+    source: { label: "保監局：冷靜期定義", href: "https://education.ia.org.hk/tc/tool/glossary.html" },
+    example: "「收到保單或冷靜期通知書後，核對較先交付日期、取消程序和適用退款安排。」",
     tag: "時間",
   },
   {
     term: "即時報價",
     en: "Instant Quote",
-    definition: "部分公司唔公開統一保費表，要輸入個人資料先報價。本站會如實標示，唔會估。",
-    example: "「汽車保險多數要即時報價，輸入車齡同駕駛年資先有價。」",
+    definition: "部分渠道提供按個人資料計算嘅網上報價；是否提供要按渠道確認，本站展示嘅參考保費唔係個人報價。",
+    example: "「汽車保險可按車輛同駕駛資料向相關渠道查詢報價。」",
     tag: "錢",
   },
 ];
@@ -395,9 +409,9 @@ export interface ClaimResources {
 export const CLAIM_RESOURCES: ClaimResources = {
   intro:
     "一般教育資訊，幫你認得常見字眼。賠唔賠、賠幾多，以保單條款同公司處理結果為準。",
-  notAdvisor: "本網站唔係中介人，唔提供投保建議。",
+  notAdvisor: "本網站提供資料比較，唔提供個人投保建議。",
   disclaimer:
-    "只做資料整理同比較，唔賣保險、唔做轉介。文件要求因公司而異，以保單為準；本站唔保證賠償，唔估算個案結果。",
+    "文件要求因公司而異，以保單為準；本站唔保證賠償，唔估算個案結果。",
   blocks: [
     {
       id: "before-buying",
@@ -449,19 +463,19 @@ export const CLAIM_RESOURCES: ClaimResources = {
 export const FAQS: FaqItem[] = [
   {
     q: "本站嘅數據可唔可以信？",
-    a: "整理自官方網站同 PDF，盡量附來源連結；快照唔等於現行條款，投保前以官方最新文件為準。",
+    a: "資料來自公司或政府文件、公開網站及部分第三方託管文件，並盡量附來源；快照唔等於現行條款，投保前向保險公司核對。",
   },
   {
     q: "點解有啲產品冇保費？",
-    a: "有公司只提供即時報價；本站唔估算，會標示「官網即時報價」。",
+    a: "未收錄公開保費唔代表可以即時報價；可向相關渠道查詢適用價格。",
   },
   {
-    q: "本站會唔會賣保險或轉介？",
-    a: "唔會。只做資料整理同比較，唔收保費、唔做轉介、唔持牌。",
+    q: "本站提供咩資料？",
+    a: "本站整理及比較保險資料，提供原文連結；唔提供個人投保建議。",
   },
   {
     q: "發現資料有誤點算？",
-    a: "去「關於數據」睇更正方法，或經產品頁官方來源向公司核實。",
+    a: "去「關於數據」睇更正方法，或經產品頁「資料來源」核對並向公司確認。",
   },
   {
     q: "「摘要命中」係咩意思？",

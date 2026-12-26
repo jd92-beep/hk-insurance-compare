@@ -6,6 +6,21 @@ const p = (extra={}) => ({id:'test',category:'travel',coverage:[],key_terms:[],e
 const ski = [{item:'滑雪',limit:'每次事故 HK$500'}];
 const travelTag = id => CATEGORY_FEATURE_TAGS.travel.find(t=>t.id===id);
 
+test('motor benefits do not imply deductibles are waived, NCD is protected or assistance is free', () => {
+  const match = (id, item, limit) => matchSingleFeature(
+    p({category:'motor', coverage:[{item, limit}]}),
+    CATEGORY_FEATURE_TAGS.motor.find(t => t.id === id)
+  ).matched;
+  assert.equal(match('windscreen-cover', '擋風玻璃', 'HK$5,000'), true);
+  assert.equal(match('windscreen-zero-excess-claim', '擋風玻璃', 'HK$5,000'), false);
+  assert.equal(match('windscreen-zero-excess-claim', '擋風玻璃免墊底費', 'HK$5,000'), true);
+  assert.equal(match('windscreen-cover', '第三者財產', '免墊底費'), false);
+  assert.equal(match('roadside-free-towing-24h', '緊急拖車', 'HK$2,000'), false);
+  assert.equal(match('ncd-protector-1claim-intact', '無索償折扣', '最高60%'), false);
+  assert.equal(match('personal-accident-driver', '受保駕駛者', '醫療費用 HK$4,000'), false);
+  assert.equal(match('ev-battery-charging-cable', '電動車', '拖車費用'), false);
+});
+
 test('negative key terms override a positive coverage row, not only the reverse',()=>{
   assert.equal(assessFeature(p({coverage:ski,key_terms:['不保障滑雪']}),['滑雪']).matched,false);
   assert.equal(assessFeature(p({coverage:[{item:'滑雪',limit:'不保障'}],key_terms:['滑雪保障 HK$500']}),['滑雪']).matched,false);

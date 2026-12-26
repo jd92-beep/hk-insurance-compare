@@ -1,0 +1,28 @@
+{
+  "/docs/brochures/high-end-cigna-global-guide-hk.pdf": {
+    "role": "brochure",
+    "version": "591048 CGHO Customer Guide EN 02/2026",
+    "effective_date": null,
+    "note": "香港產品頁所連。p19–20 金級影像與復康分別 US$30,000 與 US$10,000；網頁各 US$15,000。先核對適用續保批註，維持差異提示。",
+    "sha256": "df4c2a958e02bfc1f7687ed984ec76350f6cb4edf208817aa2d67103b435bbd4"
+  },
+  "/docs/brochures/high-end-cigna-global-hk.pdf": {
+    "role": "policy",
+    "version": "CGHO Policy Rules Hong Kong EN 02/2026",
+    "effective_date": null,
+    "note": "香港專屬條款，以頁尾版本為準，非劃一生效日。p4 地區資格；p7 預批、急症及減付；p14 續保。",
+    "sha256": "a21737fd83b76437304729310238c36d74ce5c7448e81aec59f0dbabecf5ceb3"
+  },
+  "https://www.cignaglobal.com/dvc-pdfs/Generic-178/en/200592%20CGHO%20Hong%20Kong%20Product%20Summary%20EN_02_2024.pdf": {
+    "role": "other",
+    "cross_check_for": "high-end-cigna-global",
+    "version": "200592 CGHO Hong Kong Product Summary EN 02/2024",
+    "sha256": "3784e580dd9a602501dbf24cfa94354960ca26f6319fbc3c18386c63dfd5027f",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.cignaglobal.com/individuals-families/international-health-insurance",
+    "pages": [
+      1
+    ],
+    "note": "較早概覽，只作身份及舊版比對；非本次更新適用的保障表。"
+  }
+}

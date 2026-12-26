@@ -36,10 +36,11 @@ jobs:
         # 診斷用途：lint 有 error 都唔准阻住後面 build/test 步驟
         continue-on-error: true
         run: npx eslint . --format json --output-file audit-evidence/eslint.json
-      - name: Build and tests
+      - name: Build and public-scope tests (private source checks run separately)
         run: |
+          set -euo pipefail
           npm run build 2>&1 | tee audit-evidence/build.txt
-          npm test 2>&1 | tee audit-evidence/unit-tests.txt
+          npm run test:public 2>&1 | tee audit-evidence/unit-tests.txt
           npm run test:filters 2>&1 | tee audit-evidence/filter-tests.txt
       - uses: actions/upload-artifact@v4
         if: always()

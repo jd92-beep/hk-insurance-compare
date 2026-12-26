@@ -59,6 +59,10 @@ function GlossaryCard({ term, index }: { term: GlossaryTerm; index: number }) {
           {open ? "收合例句" : "睇例句"}
         </span>
       </button>
+      {term.source && <a href={term.source.href} target="_blank" rel="noreferrer"
+        className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-paper underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper">
+        {term.source.label} <span className="sr-only">（新分頁開啟）</span>
+      </a>}
 
       <AnimatePresence initial={false}>
         {open && (

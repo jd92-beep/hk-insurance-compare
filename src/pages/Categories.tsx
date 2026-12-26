@@ -126,7 +126,7 @@ export default function Categories() {
                   {[
                     ["有公開保費嘅產品", `${premiumTotal} / ${products.length}`],
                     ["有公開保費嘅自願醫保", `${medical.filter((p) => p.premium_available).length} / ${medical.length}`],
-                    ["汽車保險（多數需即時報價）", `${motor.length} 份`],
+                    ["汽車保險收錄數", `${motor.length} 份`],
                     ["資料快照", generatedAt],
                   ].map(([label, value]) => (
                     <div key={label} className="flex flex-wrap justify-between gap-x-3 py-3">

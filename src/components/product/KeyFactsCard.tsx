@@ -3,6 +3,7 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 import { Link } from "react-router";
 import type { Product } from "@/types/insurance";
 import CertCodeChip from "@/components/product/CertCodeChip";
+import RenewalSourceNote from "@/components/vhis/RenewalSourceNote";
 import { deriveKeyFacts, extractCertEntries } from "@/components/product/vhis-utils";
 import { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 
@@ -118,13 +119,14 @@ export default function KeyFactsCard({
               {renewalOnly.length > 0 && (
                 <div className="flex flex-wrap items-center gap-2 border-t pt-2" style={{ borderColor: "var(--line)" }}>
                   <span className="shrink-0 rounded bg-amber-wash px-2 py-0.5 text-[11px] font-bold text-amber">
-                    只供續保
+                    名冊列為只供續保
                   </span>
                   <div className="flex flex-wrap items-center gap-1.5">
                     {renewalOnly.map((c) => (
                       <CertCodeChip key={c.code} code={c.code} renewalOnly />
                     ))}
                   </div>
+                  <RenewalSourceNote certs={renewalOnly.map(c => c.code)} />
                 </div>
               )}
             </div>
@@ -141,7 +143,7 @@ export default function KeyFactsCard({
                 )}
                 {facts.entryAge && (
                   <span className="rounded border bg-paper px-2 py-0.5 font-medium text-ink-soft" style={{ borderColor: "var(--line)" }}>
-                    新單年齡：0–{facts.entryAge} 歲
+                    新單年齡：{facts.entryAge}{/\d$/.test(facts.entryAge) ? " 歲" : ""}
                   </span>
                 )}
               </div>

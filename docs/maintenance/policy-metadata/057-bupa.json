@@ -1,0 +1,864 @@
+{
+  "/docs/brochures/bupa-mybasic-policy-2023.pdf": {
+    "sha256": "becfe0a521c3add85f1063a2b5d6491785b7d02617db11a19187ab1c6dc1cecc",
+    "role": "policy",
+    "version": "2023-01-01版",
+    "effective_date": null,
+    "note": "公司所連版本，詳見稅項及醫院定義補充文件。公司網頁的適用日期不等於政府認可版本或費率生效日。"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/Bupa-VHIS-offer-TnC-Jul2026": {
+    "sha256": "3a608bdbf5d4c451df444cf8d569bb564e63caf0304b4938fc3c54638d19e29e",
+    "role": "other",
+    "version": "2026-12申請期",
+    "effective_date": null,
+    "note": "保柏自願醫保指定新單的短期優惠，另須符合2027-01-01生效等條件。只作對照，沒有從標準保費扣減。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "S00020",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/mybasic/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by%20product/gpvhis/gp-offer-tnc": {
+    "sha256": "3a608bdbf5d4c451df444cf8d569bb564e63caf0304b4938fc3c54638d19e29e",
+    "role": "other",
+    "version": "2026-12申請期",
+    "effective_date": null,
+    "note": "保柏自願醫保指定新單的短期優惠，另須符合2027-01-01生效等條件。只作對照，沒有從標準保費扣減。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-01-000-05.pdf": {
+    "sha256": "490b1aca7a88d526037174247608f6fced9cd1b6a6bf93044c551525c133615b",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-01-000-05：保柏公司保單及補充文件。卓越只供續保。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-02-000-05.pdf": {
+    "sha256": "3ff780f1359541915ea8e67d159729802a14652d506c997bc6fa7a954ff3991d",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-02-000-05：保柏公司保單及補充文件。卓越只供續保。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-03-000-05.pdf": {
+    "sha256": "60a46ba392298fda9f46e447d1046ae896ed3ab7a28dbe979337282d5e7e535f",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-03-000-05：保柏公司保單及補充文件。卓越只供續保。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-04-000-05.pdf": {
+    "sha256": "dade118e3f8db5c71578ebdcfc2073b90583ec8f1168e67a843ba83ab23c25b3",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-04-000-05：保柏公司保單及補充文件。卓越只供續保。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-05-000-01.pdf": {
+    "sha256": "584d64d72cc4310aabbe6efef83521c72baa96668a84c53f0b051bc4164e0de2",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-05-000-01：保柏公司保單及補充文件。至臻可接受新申請。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-06-000-01.pdf": {
+    "sha256": "1ea90a4d6c7a0f61cb882ef0457b2a19284452e0176721e496ae0a63d9e06316",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-06-000-01：保柏公司保單及補充文件。至臻可接受新申請。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-07-000-01.pdf": {
+    "sha256": "b49519c6b65115fb72e9d491158a8f3f64d651990c5c172707dbfd98c7b8ae3d",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-07-000-01：保柏公司保單及補充文件。至臻可接受新申請。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/global-prestige-f00035-08-000-01.pdf": {
+    "sha256": "0686ed09207ad1c5be8d9d120cf8852bf160572d55738c4f941ecbabfb8218fd",
+    "role": "policy",
+    "version": "2025-03-01版",
+    "effective_date": null,
+    "note": "F00035-08-000-01：保柏公司保單及補充文件。至臻可接受新申請。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      2,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2025/gp-brochure-sob-tos.pdf": {
+    "sha256": "ce13e39a9361ee355f6793a3e5fddc8517f7daaff55581fe75e7806274e89d40",
+    "role": "brochure",
+    "version": "2026-04-01費率版",
+    "effective_date": null,
+    "note": "至臻：保障摘要標2025-03-01；標準費表為2026-04-01版。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      32,
+      33,
+      34,
+      38
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/gpvhis/2026/gp-prime-tos.pdf": {
+    "sha256": "98930f175598124391d21c939725327b9f7f93e6772f85785d06b3387cbce83e",
+    "role": "premium",
+    "version": "2026-04-01版",
+    "effective_date": null,
+    "note": "卓越四級只限續保，不以此作新單報價。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00035",
+    "pages": [
+      1
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/global-prestige/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/mybasic/bupa-mybasic-sob.pdf": {
+    "sha256": "8142fd4c5d7b7048d19f1a793eb6649e51fbe70fcc36dd9a26e672ae04999584",
+    "role": "brochure",
+    "version": "2021-01-01版",
+    "effective_date": null,
+    "note": "較早保障表只用作對照，不以此判斷現行版本。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "S00020",
+    "pages": [
+      1
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/mybasic/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/mybasic/mybasic-brochure.pdf": {
+    "sha256": "cc2b14c5d370600957af871e650d235b1843334aa1e0442e1f94cfd725196e66",
+    "role": "brochure",
+    "version": "2026-04-01版",
+    "effective_date": null,
+    "note": "保柏手冊：出生滿15日至80歲新投保。年繳及月繳340格與政府費表相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "S00020",
+    "pages": [
+      4,
+      23,
+      24
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/mybasic/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/myflexi/mf-policy-benefit-wo-benefit-schedule.pdf": {
+    "sha256": "17af1e23cdc674ce97a99679cc81a1cf63a28b87424394755ce1c74f1c521dfd",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "靈活配認可產品通用保單；六級保障額須另查所選保障表。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00029",
+    "pages": [
+      2
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/myflexi/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/by-product/myflexi/myflexi-sob.pdf": {
+    "sha256": "f27e4addd8e519bfd27fbc42afc0ae70a97584c34437ef94c9ca1135925d721c",
+    "role": "brochure",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "靈活配保障表及註解，另見認可保單及批註。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00029",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/myflexi/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_HK_0_Deductible_Contract_2025": {
+    "sha256": "0378e78c75c1bf7b6ab209e2115909ef5bdbb96476dfb6911fc1517f12f90d89",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-01-000-05 智選（0 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_HK_12000_Deductible_Contract_2025": {
+    "sha256": "013721e1f25f2570d27c9614726398877ba2d03f5a6e71c522f1b2c3d496b18f",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-02-000-05 智選（12,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_HK_40000_Deductible_Contract_2025": {
+    "sha256": "46918bed979c5eb47e110a8906a60eb093bd435a346e74ea2173e813181d71ff",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-03-000-05 智選（40,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_HK_80000_Deductible_Contract_2025": {
+    "sha256": "4277a9a5d857c6971c8478b716fc400d06b332b2910fb7db666313173bdcf80a",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-04-000-05 智選（80,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_Pro_HK_0_Deductible_Contract_2025": {
+    "sha256": "9bd3f32884e29f860c1f8131cf3196b44eb539940130b1f7844598a51d15bde3",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-09-000-03 倍智選（0 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_Pro_HK_12000_Deductible_Contract_2025": {
+    "sha256": "1576fad941095ae16c4f29d3fd040e8a893f4b46ba054daae9a491f6785be887",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-10-000-03 倍智選（12,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_Pro_HK_40000_Deductible_Contract_2025": {
+    "sha256": "8510ebd72bc5d4ecc6081c464af0ff0011f055f5b0ded8fcc9bdc2256f5d2592",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-11-000-03 倍智選（40,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Advance_Pro_HK_80000_Deductible_Contract_2025": {
+    "sha256": "37ee29606eecc00660b5cbec0a871dec86e7b068ea85516c3442cc8fa0350fd0",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-12-000-03 倍智選（80,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_HK_0_Deductible_Contract_2025": {
+    "sha256": "81178007c99709a16d5bd453ca5388d112b4daaf01b121cc57082c8dadb5ad5b",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-17-000-02 精選（0 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_HK_15000_Deductible_Contract_2025": {
+    "sha256": "b30c35895fe56b7deae651c752643daf7062d6e13472daafe30ca33d240f695e",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-18-000-02 精選（15,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_HK_50000_Deductible_Contract_2025": {
+    "sha256": "5583d7a3b1081f590aa521c87a6f6a80532ea3f561751e3879af38a2a1d40672",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-19-000-02 精選（50,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_HK_80000_Deductible_Contract_2025": {
+    "sha256": "55c862a0389ca785f4b077156128cbeee827fae0853e9bc760692cdbb1cd1d4b",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-20-000-02 精選（80,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_Pro_HK_0_Deductible_Contract_2025": {
+    "sha256": "31652aff6dea61f83a2ca8a6176b1425fc9f8de28e003f50c5a932e41755eef0",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-21-000-02 倍精選（0 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_Pro_HK_15000_Deductible_Contract_2025": {
+    "sha256": "d31e8ed2bd0da2683eb4f338924bf8bac5772f5b5d5dc09892d7959832693d04",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-22-000-02 倍精選（15,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_Pro_HK_50000_Deductible_Contract_2025": {
+    "sha256": "140e62981580bb4830d037361846d8c5b0e0086094a5ef84fb95f161792cb1f6",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-23-000-02 倍精選（50,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Core_Pro_HK_80000_Deductible_Contract_2025": {
+    "sha256": "ce5c351bf9e7210bf3e9efe0251a50867b84c12284bf44d6aa790804d02edb3f",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-24-000-02 倍精選（80,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      67
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_HK_0_Deductible_Contract_2025": {
+    "sha256": "844738e247dd981c186e2bfbbae2aa12b8cc6427cbf6c43c19dc49f4c4b817c7",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-05-000-05 尊尚（0 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_HK_12000_Deductible_Contract_2025": {
+    "sha256": "c75e34dcd5182241b1d9d28ff493ee72ba97263d9631ee110187f674ec2a96c5",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-06-000-05 尊尚（12,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_HK_40000_Deductible_Contract_2025": {
+    "sha256": "78e2ebd685018bd3b33d3cafd7a0c2c4daf45be6715189cefd6a41352d3fa9d9",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-07-000-05 尊尚（40,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_HK_80000_Deductible_Contract_2025": {
+    "sha256": "69364ce15a32c02e365e1bd089ea8076f507dac7997ab33c313a9114fccc8ab0",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-08-000-05 尊尚（80,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_Pro_HK_0_Deductible_Contract_2025": {
+    "sha256": "566210fb28850bf3121e117904bdc9abecc6acdc3e6df20e66a103a5830c934d",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-13-000-03 倍尊尚（0 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_Pro_HK_12000_Deductible_Contract_2025": {
+    "sha256": "a849f2609960b2da1b9e90952b7741a40502be6cc511d471bac0e564467171ed",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-14-000-03 倍尊尚（12,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_Pro_HK_40000_Deductible_Contract_2025": {
+    "sha256": "63d3baa1ea3945aa4435fcfe51574ea655c00922b7de234981dedab700e3dfc8",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-15-000-03 倍尊尚（40,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/dc/Hero_Deluxe_Pro_HK_80000_Deductible_Contract_2025": {
+    "sha256": "6cfdae7d0b62a02fc271d8857e08b9a76848330e6b030a499b997326adba14bc",
+    "role": "policy",
+    "version": "2025-04-01版",
+    "effective_date": null,
+    "note": "F00040-16-000-03 倍尊尚（80,000 港元自付費），中英文保障表金額與政府文件相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      2,
+      23,
+      24,
+      25,
+      29,
+      68
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/herosob.pdf": {
+    "sha256": "32166d14a58f55aa750ead7ae3ec70ef2b4fb05def2df37214d038c293c5ac9d",
+    "role": "brochure",
+    "version": "2026-04-01版",
+    "effective_date": null,
+    "note": "保障表及費表均為2026-04-01版；六組24個級別，按保單生效時年齡分三組，年繳及月繳共5,472格相符。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      55,
+      64,
+      73,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/-/media/files/pdf/myflexisob.pdf": {
+    "sha256": "532ec631eb32ee6d380d2dba9aa11466c5eb7fafc1ef15c195cbf1aa49b4c45c",
+    "role": "brochure",
+    "version": "2026-04-01費率版",
+    "effective_date": null,
+    "note": "保障表為2025-04-01版；年繳及月繳2,040格相符，升級另有共同保險、指定服務及限額。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00029",
+    "pages": [
+      6,
+      34,
+      42,
+      43,
+      44
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/myflexi/",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.bupa.com.hk/tc/medical-insurance/hero/-/media/files/pdf/Bupa-Hero-2026-TnC": {
+    "sha256": "3a608bdbf5d4c451df444cf8d569bb564e63caf0304b4938fc3c54638d19e29e",
+    "role": "other",
+    "version": "2026-12申請期",
+    "effective_date": null,
+    "note": "保柏自願醫保指定新單的短期優惠，另須符合2027-01-01生效等條件。只作對照，沒有從標準保費扣減。",
+    "cross_check_for": "medical-bupa",
+    "compared_to": "F00040",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_url": "https://www.bupa.com.hk/tc/medical-insurance/hero/",
+    "checked_at": "2026-12-24"
+  }
+}

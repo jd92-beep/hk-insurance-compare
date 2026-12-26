@@ -1,5 +1,8 @@
 import type { Product } from "../types/insurance";
-import { evidenceEntries, evidenceHref, sourceTarget } from "./pdf-evidence.ts";
+import { premiumExamples, sampleAmount, sampleColumns, sampleTitle } from "./premium-sample.ts";
+import { evidenceHref, sourceTarget } from "./pdf-evidence.ts";
+import { hideUnavailablePremium, recordStateLabel } from "./record-state-label.ts";
+import { productEvidence, type ClauseSource } from "../components/product/citation/clause-source.ts";
 
 interface BriefOptions { origin:string; snapshotDate:string; exportedAt:string; version:string }
 /** One table cell/heading, never executable HTML, a new Markdown block or a forged link. */
@@ -22,7 +25,7 @@ function pageLabel(row: Product["coverage"][number]): string {
   const raw=typeof row.source_url==="string"?new URLSearchParams(row.source_url.split("#")[1]??"").get("page"):null;
   const fragment=raw&&/^[1-9]\d*$/.test(raw)&&Number(raw)<=100000?Number(raw):null;
   if(direct&&fragment&&direct!==fragment)return `頁碼不一致：欄位${direct}／連結${fragment}，需覆核`;
-  return direct?`PDF實體頁 ${direct}`:fragment?`連結標示頁 ${fragment}（欄位未提供）`:"頁碼未提供，未推定第1頁";
+  return direct?`${row.source_url?.startsWith('/docs/')?'PDF實體頁':'原文標示頁'} ${direct}`:fragment?`連結標示頁 ${fragment}（欄位未提供）`:"頁碼未提供，未推定第1頁";
 }
 
 /** A portable public-data review brief, not an equivalent-benefit ranking or policy copy. */
@@ -39,21 +42,47 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
     "",`[重新開啟目前產品比較](${compare.href})`,""];
   if(new Set(products.map(p=>p.category)).size>1)lines.push("**注意：所選產品屬不同保險類別，不可按同一保額或保費直接排名。**","");
   for(const [index,p] of products.entries()){
-    const entries=new Map(evidenceEntries(p).filter(e=>e.kind==="coverage").map(e=>[e.index,e]));
+    const { entries: allEntries, clauses } = productEvidence(p);
+    const entries = new Map(allEntries.filter(e => e.kind === "coverage").map(e => [e.index, e]));
+    const status = recordStateLabel(p);
+    const hidePrice = hideUnavailablePremium(p);
+    const extraLinks = (refs?: { href: string }[]) => (refs ?? []).map((ref, i) =>
+      ` · [補充原文 ${i + 1}](${new URL(ref.href, base).href})`).join("");
+    const clauseLine = (text: string, source: ClauseSource) =>
+      "- " + briefText(text) + (source.exact
+        ? ` · [原文核對](${new URL(source.href, base).href})` + extraLinks(source.related)
+        : " · 原文待核");
     lines.push(`## ${index+1}. ${briefText(p.product_name_zh||p.product_name)}`,"",`公司：${briefText(p.insurer_zh)} / ${briefText(p.insurer)}`,`產品ID：${briefText(p.id)}`,`類別：${briefText(p.category)}`,`計劃層級（網站列示）：${briefText((p.plan_tiers??[]).join(" / "))}`,"",
       `[產品頁](${new URL(`/product/${encodeURIComponent(p.id)}`,base).href}) · [產品PDF中心](${new URL(`/documents?product=${encodeURIComponent(p.id)}`,base).href})`,"",
-      `網站保費參考文字（非即時同條件報價）：${briefText(p.premium_range)}`,`保費備註：${briefText(p.premium_notes)}`,"",
-      "### 保障資料（網站摘要）","","| 項目 | 列示限額／條件 | 引用頁碼 | 核對入口 |","|---|---|---|---|");
+      ...(status ? ["資料狀態：" + briefText(status), ""] : []),
+      ...(p.source_document_version ? ["文件版本：" + briefText(p.source_document_version), ""] : []),
+      ...(hidePrice ? ["未有可核實嘅新投保費。"] : [
+        `網站保費參考文字（非即時同條件報價）：${briefText(p.premium_range)}`, `保費備註：${briefText(p.premium_notes)}`,
+      ]), "",
+    );
+    for (const sample of hidePrice ? [] : premiumExamples(p)) {
+      lines.push(sampleTitle(sample) + "（" + sample.checked + "，非即時報價）：" + briefText(sample.scenario), "");
+      const columns = sampleColumns(sample);
+      for (const r of sample.rows) {
+        const price = r.noAge === undefined
+          ? columns.map(key => key.slice(3) + "歲 " + sampleAmount(sample, r[key])).join("／")
+          : sampleAmount(sample, r.noAge) + (sample.method === "form-default" ? "（預設畫面）" : "");
+        lines.push("- " + briefText(r.plan) + "：" + price +
+          (r.source && r.source !== sample.source ? "，來源：" + briefText(r.source) : ""));
+      }
+      lines.push("", briefText(sample.conditions), "來源：" + briefText(sample.source), "");
+    }
+    lines.push("### 保障資料（網站摘要）","","| 項目 | 列示限額／條件 | 引用頁碼 | 核對入口 |","|---|---|---|---|");
     if(!p.coverage.length)lines.push("| 未提供保障摘要 | 未提供 | 頁碼未提供 | 未提供安全可用來源 |");
     for(const [i,row] of p.coverage.entries()){
       const entry=entries.get(i);const raw=safeLink(row.source_url,base);
       const link=entry&&raw?`[PDF中心／來源核對](${new URL(evidenceHref(p.id,entry),base).href}) · [原來源](${raw})`:"未提供安全可用來源";
-      lines.push(`| ${briefText(row.item)} | ${briefText(row.limit)} | ${briefText(pageLabel(row))} | ${link} |`);
+      lines.push(`| ${briefText(row.item)} | ${briefText(row.limit)} | ${briefText(pageLabel(row))} | ${link}${extraLinks(clauses.supplements.get(i))} |`);
     }
     lines.push("","### 重要條款（網站摘要）","");
-    lines.push(...(p.key_terms?.length?p.key_terms.map(t=>`- ${briefText(t)}`):["未提供；不代表沒有條件。"]));
+    lines.push(...(p.key_terms?.length?p.key_terms.map((t,i)=>clauseLine(t, clauses.key_terms[i])):["未提供；不代表沒有條件。"]));
     lines.push("","### 不保事項（網站摘要，非完整保單）","");
-    lines.push(...(p.exclusions?.length?p.exclusions.map(t=>`- ${briefText(t)}`):["未提供；不代表全部受保。"]));
+    lines.push(...(p.exclusions?.length?p.exclusions.map((t,i)=>clauseLine(t, clauses.exclusions[i])):["未提供；不代表全部受保。"]));
     lines.push("","### 其他來源入口","");
     const sources=[...new Set((p.source_urls??[]).map(url=>safeLink(url,base)).filter((url):url is string=>!!url))];
     lines.push(...(sources.length?sources.map((url,i)=>`- [來源 ${i+1}（權威及適用版本待核對）](${url})`):["未提供安全可用來源。"]),"");

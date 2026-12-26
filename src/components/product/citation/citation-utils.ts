@@ -29,7 +29,7 @@ export const CITATION_GROUPS: CitationGroupMeta[] = [
 ];
 
 export function groupKeyOf(claimField: string): CitationGroupKey {
-  switch (claimField) {
+  switch (claimField.replace(/\[\d+\]$/, "")) {
     case "premium_range":
     case "premium_notes":
       return "premium";

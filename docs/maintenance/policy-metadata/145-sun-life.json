@@ -1,0 +1,94 @@
+{
+  "/docs/brochures/sun-life-hk-one-five-year-term-ii-brochure-tc.pdf": {
+    "role": "brochure",
+    "version": "1021833-C/08-2025",
+    "effective_date": null,
+    "note": "一年及五年定壽 II 獨立計劃與一年及五年附加保障分欄。第5頁調整權、續保後五年不變並列。網站兩個舊路徑為相同原件。",
+    "sha256": "4de89cb9516856baa825e75039cf3ab44f62988e0a338bbf5bd1884e247bc781"
+  },
+  "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf": {
+    "role": "brochure",
+    "version": "9010293-C/09-2026",
+    "effective_date": null,
+    "note": "永明香港 SunPlus。第6頁年費198旁為上標3，參見第2頁註3；特選客戶限制及非保證續保，不是定壽 II 附加給付。",
+    "sha256": "61da4566e09ff365ca3e66344d6c6458b8ceabe1bd45f8e0b31dbfae67eddb4f"
+  },
+  "/docs/brochures/sunlife-one-five-term-tc.pdf": {
+    "role": "brochure",
+    "version": "1021833-C/08-2025",
+    "effective_date": null,
+    "note": "一年及五年定壽 II 獨立計劃與一年及五年附加保障分欄。第5頁調整權、續保後五年不變並列。網站兩個舊路徑為相同原件。",
+    "sha256": "4de89cb9516856baa825e75039cf3ab44f62988e0a338bbf5bd1884e247bc781"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/One_Five_Term_EN.pdf": {
+    "role": "brochure",
+    "cross_check_for": "life-sun-life",
+    "version": "1021833-E/08-2025",
+    "sha256": "ce5f30d538339c6d6f851fa80c851caf01e6cba17fbc057721c5800b68ef0250",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/",
+    "pages": [
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "note": "英文版本比對金額、限制及表頭；不是任何一份完整合同。"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunPlus_PB_EN.pdf": {
+    "role": "brochure",
+    "cross_check_for": "life-sun-life",
+    "version": "9010293-E/09-2026",
+    "sha256": "c1093324a7297ce7b30483f2c66d5e34e848c7fdfcbec9f6fbdfb883a6e74bb2",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/life-insurance/term-life-insurance/sunplus/",
+    "pages": [
+      2,
+      6,
+      7,
+      8
+    ],
+    "note": "英文版本比對金額、限制及表頭；不是任何一份完整合同。"
+  },
+  "https://www.sunlife.com.hk/en/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/": {
+    "role": "web",
+    "version": "香港一年及五年定期壽險 II 產品頁",
+    "effective_date": null,
+    "note": "官網產品和文件入口。不是個人報價，不套用頁尾自選附加保障。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/en/insurance/life-insurance/term-life-insurance/sunplus/": {
+    "role": "web",
+    "version": "香港 SunPlus 產品頁",
+    "effective_date": null,
+    "note": "官網產品和文件入口。不是個人報價，不套用頁尾自選附加保障。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/": {
+    "role": "web",
+    "version": "香港定壽分類頁",
+    "effective_date": null,
+    "note": "官網產品和文件入口。不是個人報價，不套用頁尾自選附加保障。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/": {
+    "role": "web",
+    "version": "香港一年及五年定期壽險 II 產品頁",
+    "effective_date": null,
+    "note": "官網產品和文件入口。不是個人報價，不套用頁尾自選附加保障。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/sunplus/": {
+    "role": "web",
+    "version": "香港 SunPlus 產品頁",
+    "effective_date": null,
+    "note": "官網產品和文件入口。不是個人報價，不套用頁尾自選附加保障。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

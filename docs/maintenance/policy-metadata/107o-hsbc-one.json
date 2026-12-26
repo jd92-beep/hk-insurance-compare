@@ -1,0 +1,90 @@
+{
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/medical/vhis/one/premium-table-without-levy.pdf": {
+    "sha256": "10c60e1dada9301e9948a5c7423ebc9deefc6cade6408f39f0771f205a31eacc",
+    "cross_check_for": "vhis-F00079",
+    "role": "premium",
+    "version": "進階計劃保費表（未計徵費）",
+    "effective_date": "2026-11-30",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/one/",
+    "pages": [
+      1
+    ],
+    "note": "公司 with-levy、without-levy 兩個網址回傳相同原檔，內文明確未計徵費。按保費表內容而非檔名。",
+    "compared_to": "F00079",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/medical/vhis/one/premium-table-with-levy.pdf": {
+    "sha256": "10c60e1dada9301e9948a5c7423ebc9deefc6cade6408f39f0771f205a31eacc",
+    "cross_check_for": "vhis-F00079",
+    "role": "premium",
+    "version": "進階計劃保費表（未計徵費）",
+    "effective_date": "2026-11-30",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/one/",
+    "pages": [
+      1
+    ],
+    "note": "公司 with-levy、without-levy 兩個網址回傳相同原檔，內文明確未計徵費。按保費表內容而非檔名。",
+    "compared_to": "F00079",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/medical/vhis/one/product-brochure.pdf": {
+    "sha256": "1d05e6bd92531a490396b8aa2c34768bd2d659fc7cc837921bc2b29bb4e3604d",
+    "cross_check_for": "vhis-F00079",
+    "role": "brochure",
+    "version": "滙豐自願醫保進階計劃產品冊（2026年11月費率）",
+    "effective_date": null,
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/one/",
+    "pages": [
+      11,
+      12
+    ],
+    "note": "不連與連附加保障分開列示，逐格對照公司獨立費表及政府標準費表。",
+    "compared_to": "F00079",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/medical/vhis/one/policy-provisions.pdf": {
+    "sha256": "370466fe8eed0bf8f9f91603dfeb488ee4ed25aa56c40734f91d92b2962f0751",
+    "cross_check_for": "vhis-F00079",
+    "role": "policy",
+    "version": "F00079-01-000-01 公司v04 (0625)",
+    "effective_date": "2025-06-23",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/one/",
+    "pages": [
+      86,
+      87
+    ],
+    "note": "公司明列2025-06-23起生效；不可將附加保障視為所有超額80%。",
+    "compared_to": "F00079",
+    "checked_at": "2026-12-24"
+  },
+  "/docs/brochures/vhis-f00079-01-000-01-zh.pdf": {
+    "role": "policy",
+    "version": "F00079-01-000-01",
+    "sha256": "c104b9e614226ffddd754d99377ea47dcd6dd791b78d2108b5f599b097f8f413",
+    "effective_date": "2025-06-23",
+    "note": "公司列明適用日期。名冊與保費日期另列。"
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/medical/vhis/one/smm-policy-provisions.pdf": {
+    "sha256": "9b93a074de5bee8a73a6cbaa00eee6b19012dbda38983f07790c7be1b97da946",
+    "cross_check_for": "vhis-F00079",
+    "role": "policy",
+    "version": "F00079-01-001-01 公司v04 (0625)",
+    "effective_date": "2025-06-23",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/one/",
+    "pages": [
+      87,
+      88,
+      110
+    ],
+    "note": "公司明列2025-06-23起生效；不可將附加保障視為所有超額80%。",
+    "compared_to": "F00079",
+    "checked_at": "2026-12-24"
+  },
+  "/docs/brochures/vhis-f00079-01-001-01-zh.pdf": {
+    "role": "policy",
+    "version": "F00079-01-001-01",
+    "sha256": "636a199e71faf372f78291426672b597d259c81f7003935480e2b4e610eb41df",
+    "effective_date": "2025-06-23",
+    "note": "公司列明適用日期。名冊與保費日期另列。"
+  }
+}

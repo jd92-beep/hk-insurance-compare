@@ -1,3 +1,4 @@
+import { officialOnly } from "@/lib/pdf-delivery";
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 import { useCallback, useLayoutEffect, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -8,8 +9,8 @@ export const TOUR_KEY = "pdf-center-tour-v1";
 
 const STEPS = [
   { id: "picker", title: "① 揀文件", body: "先揀保險類別，再揀保險公司，最後揀產品。搵唔到？用上面嘅快速搜尋。" },
-  { id: "entries", title: "② 揀條款", body: "揀一項保障、條款或來源。有 PDF 頁碼嘅站內文件會打開指定頁。" },
-  { id: "viewer", title: "③ 對原文", body: "已核對嘅摘錄會喺站內 PDF 高亮。其他來源可開原檔或到官方網站查閱。" },
+  { id: "entries", title: "② 揀條款", body: officialOnly ? "揀一項保障、條款或來源，查看收錄時的原文及頁碼。" : "揀一項保障、條款或來源。有 PDF 頁碼嘅站內文件會打開指定頁。" },
+  { id: "viewer", title: "③ 對原文", body: officialOnly ? "可先看已收錄摘錄，再到來源下載相同版本並選擇本機 PDF；核對版本後可定位原文。" : "已核對嘅摘錄會喺站內 PDF 高亮。其他來源可開原檔或到官方網站查閱。" },
 ] as const;
 
 const PAD = 10;

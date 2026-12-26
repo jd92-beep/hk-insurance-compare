@@ -28,7 +28,7 @@ jobs:
           node "$RUNNER_TEMP/browser-tools/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Desktop/mobile routes and PDF interactions
         env:
-          AUDIT_STRICT: "false"
+          AUDIT_STRICT: "true"
         run: |
           node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173 > /tmp/insurance-preview.log 2>&1 &
           server=$!
@@ -37,9 +37,13 @@ jobs:
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/browser-tools/node_modules/playwright/index.mjs"
           node scripts/browser_travel_priorities.mjs
           node scripts/browser_review.mjs
-          node scripts/browser_pdf_review.mjs
-          node scripts/browser_pdf_integrity_review.mjs
+          # Public build has no private PDF bytes. These browser checks verify
+          # source links, excerpts, stale-reference handling and focus instead.
+          PDF_OFFICIAL_UI_BASE="http://127.0.0.1:4173" PDF_UI_PLAYWRIGHT="$PLAYWRIGHT_MODULE" node --test tests/pdf-official-ui.test.mjs tests/pdf-public-navigation.test.mjs
           node scripts/browser_stamp_review.mjs
+      # Private source bytes, rendered highlights and tamper/restore checks remain
+      # mandatory in a trusted local environment: scripts/browser_pdf_review.mjs
+      # and scripts/browser_pdf_integrity_review.mjs against a private dev server.
       - uses: actions/upload-artifact@v4
         if: always()
         with:

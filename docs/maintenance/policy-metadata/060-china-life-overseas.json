@@ -1,0 +1,171 @@
+{
+  "/docs/brochures/china-life-guard-terms-202304.pdf": {
+    "sha256": "f72c3b1995e85d16809fd564236f3cd079b671e5c217e53f4834cf52839aea1a",
+    "role": "policy",
+    "version": "S00021-01-000-02（另載補充文件乙及丙）",
+    "effective_date": null,
+    "note": "政府認可版本2021-04-01；公司原件p45稅款自2022-03-01生效、p46醫院定義自2023-04-01生效。勿將其當成基礎條款新版本。"
+  },
+  "/docs/brochures/china-life-h142-202606.pdf": {
+    "sha256": "7f50dc5732b642f005bd9e1e7ce060112315fda5b6e73c201ce4e76f3d2c4584",
+    "role": "brochure",
+    "version": "H142_202606",
+    "effective_date": null,
+    "note": "目視p8版號，並非檔名月份；p3一般投保年齡15天至80歲，網上渠道條件另核。"
+  },
+  "/docs/brochures/china-life-h143-h147-202606.pdf": {
+    "sha256": "1f7b1ad1735bb16dd4a8d281c7ff6417eb148e903a30b04d30d2199b8c722abe",
+    "role": "brochure",
+    "version": "H143-H147_202606",
+    "effective_date": null,
+    "note": "健康常伴及優越共用。p12印刷版號，p5一般投保年齡15天至80歲，保障至100歲、供款至99歲。"
+  },
+  "/docs/brochures/vhis-f00024-01-000-03-issuer-premium.pdf": {
+    "sha256": "3cd939adcacb53887b0c7e62f712f8fcf69fc4093395e95ec7a83b3e5830d342",
+    "role": "premium",
+    "version": "F00024-01-000-03 兩頁公司原表",
+    "effective_date": "2026-06-01",
+    "note": "年費與政府表一致，月費逐格與政府因子對照。"
+  },
+  "/docs/brochures/vhis-f00030-issuer-premium.pdf": {
+    "sha256": "e10144776d439850274bda131319e3668d0c44dcbf082b1f5368608829c161e9",
+    "role": "premium",
+    "version": "F00030 四級-03 八頁公司原表",
+    "effective_date": "2026-06-01",
+    "note": "半私家、半私家連附加、私家、私家連附加，雙數頁為月繳；連附加保障為整份報價，不再相加。"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2019-10/Voluntary-Health-Insurance-Scheme-Standard-Plan-Guard-Your-Health-Medical-Insurance-Plan_Premium-Table_zh_0.pdf": {
+    "sha256": "51c6457cd28cadf2709daa006a054328e3fb37cc28d134fa69356df8093c7d5c",
+    "role": "premium",
+    "version": "衛您健康／公司年及月繳表",
+    "effective_date": "2019-04-01",
+    "note": "與政府文件指紋不同，惟0–99歲年及月繳男女400格全部一致。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "S00021",
+    "pages": [
+      1,
+      2
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Medical_Insurance_Plan_Chi.pdf": {
+    "sha256": "09188898d89018d62cf5b9fa6cce7c6f38a932b41a850bd7a40ed8ebc14d1681",
+    "role": "policy",
+    "version": "F00024-01-000-03",
+    "effective_date": "2026-06-01",
+    "note": "新申請版本，基本年度限額為80萬，另有超額12萬及20%共保。檢查最新批註，舊單日期另核。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "F00024",
+    "pages": [
+      1,
+      28,
+      50,
+      51
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Medical_Insurance_Plan_TC.pdf": {
+    "sha256": "59ef3f52735067748bc3bf3996ebf394c713998d8b2c9c5e8cdcb1479262300d",
+    "role": "policy",
+    "version": "F00024-01-000-02（舊版）",
+    "effective_date": null,
+    "note": "同一路徑月份仍有舊版，官網列作不適用於新申請；舊42萬限額及未知病症漸進賠付不可套用-03。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "F00024",
+    "pages": [
+      1,
+      28
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Private_Chi.pdf": {
+    "sha256": "9a266ddc17993da25d3fb1ec694f0187f71c3fa29989cc0c7b9fd82c353b5cbe",
+    "role": "policy",
+    "version": "F00030-02-000-03 私家病房",
+    "effective_date": "2026-06-01",
+    "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "F00030",
+    "pages": [
+      1,
+      28,
+      29,
+      53,
+      54
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Private_with_SMM_Chi.pdf": {
+    "sha256": "733c95da447e410e9fecde2250f4246d0bcfefe62cd35a71e45a6b68f2a65c45",
+    "role": "policy",
+    "version": "F00030-02-001-03 私家病房連附加保障",
+    "effective_date": "2026-06-01",
+    "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "F00030",
+    "pages": [
+      1,
+      28,
+      29,
+      53,
+      54
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Semi-private_Chi.pdf": {
+    "sha256": "c9ace7196c99c4a337b8fb931bbdc82fb7e00685bd53da63ecee0bb0bcb37c8f",
+    "role": "policy",
+    "version": "F00030-01-000-03 半私家病房",
+    "effective_date": "2026-06-01",
+    "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "F00030",
+    "pages": [
+      1,
+      28,
+      29,
+      53,
+      54
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Semi-private_with_SMM_Chi.pdf": {
+    "sha256": "c77f2340a2a7b29a03c9f75bbf720d7325b7e3f9439cdfd0b437f170ca3e2e71",
+    "role": "policy",
+    "version": "F00030-01-001-03 半私家病房連附加保障",
+    "effective_date": "2026-06-01",
+    "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "F00030",
+    "pages": [
+      1,
+      28,
+      29,
+      53,
+      54
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.chinalife.com.hk/sites/default/files/product/files/H142/GuardYourHealthMedicalInsurancePlan_TC.pdf": {
+    "sha256": "fbebfec8b7271d49f9e2c1353aad4dbc002993e7f98b257ec56104878d81786f",
+    "role": "policy",
+    "version": "S00021-01-000-01（舊版）",
+    "effective_date": null,
+    "note": "官網列作不適用於新申請，不用舊頁碼及舊條件。",
+    "cross_check_for": "medical-china-life-overseas",
+    "compared_to": "S00021",
+    "pages": [
+      1,
+      29
+    ],
+    "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+    "checked_at": "2026-12-24"
+  }
+}

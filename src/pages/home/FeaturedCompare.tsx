@@ -1,23 +1,42 @@
 import { documentCount } from "@/lib/catalogue-sort";
 import { featuredMatrix } from "@/lib/featured-lines";
 import { QuoteLink } from "@/components/compare/TravelPlanPrices";
-import { travelPlanRows } from "@/lib/travel-plan-rows";
+import { travelPlanRows, travelPreview } from "@/lib/travel-plan-rows";
+import PremiumExample from "@/components/premium/PremiumExample";
 import { getInsurerColor } from "@/lib/insurer-colors";
 import { StampSealIcon } from "@/components/StampSealIcon";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import { useProducts } from "@/providers/InsuranceDataProvider";
-import { isReferenceOnlyProduct } from "@/lib/product-availability";
+import { eligibleForRanking } from "@/lib/product-availability";
 import { resolveCoverage } from "@/components/compare/canonical-benefits";
 import type { Product } from "@/types/insurance";
 
-// Fixed, distinct single-trip examples. FWD and bolttech share one schedule;
+// Fixed examples with different trip and annual assumptions. FWD and bolttech share one schedule;
 // never select both merely because their catalogue rows are the longest.
 function pickFeatured(travel: Product[]): Product[] {
   return ["travel-fwd", "travel-blue-cross", "travel-hang-seng"].flatMap(id => {
     const product = travel.find(row => row.id === id);
-    return product && !isReferenceOnlyProduct(product) ? [product] : [];
+    return product && eligibleForRanking(product) ? [product] : [];
   });
+}
+
+export function FeaturedPremium({ product }: { product: Product }) {
+  const sample = travelPlanRows(product);
+  const preview = travelPreview(product);
+  const published = !sample?.source && preview?.method === "published-table";
+  return <>
+    <QuoteLink product={product} />
+    {published && <PremiumExample product={product} />}
+    {!sample?.source && !published && <p className="mt-1 text-sm text-ink-soft">此比較示例未列參考保費</p>}
+    {sample?.source && <>
+      <p className="mt-1 text-sm font-semibold text-ink-soft">{sample.local && "公開費表例子 · "}{sample.basis}</p>
+      {sample.rows.map(row => <div key={row.name} className="flex justify-between gap-2 border-b border-line/60 py-1">
+        <span>{row.name}</span><strong className="tabular-nums">{row.price}</strong>
+      </div>)}
+      <p className="mt-2 text-sm text-ink-soft">{sample.note}</p>
+    </>}
+  </>;
 }
 
 /** S5 精選比較預覽 —示範用，唔係推薦。 */
@@ -39,9 +58,9 @@ export default function FeaturedCompare() {
     <section id="example" className="bg-paper-2">
       <div className="site-container grid gap-6 py-12 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <div><h2 className="home-title">同一程旅行，保障有咩分別？</h2>
+          <div><h2 className="home-title">旅遊保險，保障有咩分別？</h2>
           <p className="mt-4 max-w-prose text-ink-soft">
-            並排睇旅遊保險嘅參考保費同保障摘要。呢幾份只係示例，唔係推薦。實際保障範圍同限制請核對原文。
+            各欄嘅目的地、日數同投保條件未必相同。單次同全年保費唔可以直接比價。以下只係示例，唔係推薦。
           </p>
           {samePolicy && <p className="mt-1 text-sm text-ink-soft">部分欄位引用同一份保障表，唔代表唔同保障。</p>}
           </div>
@@ -49,7 +68,10 @@ export default function FeaturedCompare() {
             睇詳細比較 <ArrowRight size={18} aria-hidden="true" />
           </Link>
         </div>
-        <div className="min-w-0 overflow-x-auto rounded-2xl border bg-white" tabIndex={0} role="region" aria-label="旅遊保險比較示例">
+        <p id="featured-compare-hint" className="-mb-4 text-sm font-semibold text-ink-soft min-[950px]:hidden">
+          <span aria-hidden="true">↔ </span>左右滑動比較各計劃；用鍵盤可按左右方向鍵。
+        </p>
+        <div className="min-w-0 overflow-x-auto rounded-2xl border bg-white" tabIndex={0} role="region" aria-label="旅遊保險比較示例" aria-describedby="featured-compare-hint">
           <table className="w-full min-w-[870px] table-fixed text-left text-sm leading-relaxed">
             <caption className="sr-only">旅遊保險示範比較（非推薦）</caption>
             <thead>
@@ -67,19 +89,9 @@ export default function FeaturedCompare() {
             <tbody>
               <tr className="border-t">
                 <th scope="row" className="sticky left-0 bg-white p-4 align-top">保費參考</th>
-                {featured.map(p => {
-                  const sample = travelPlanRows(p);
-                  return <td className="border-l border-line p-4 align-top" key={p.id}>
-                    <QuoteLink product={p} label={sample?.source ? "官網報價" : "官網報價／未公開"} />
-                    {sample?.source && <>
-                      <p className="mt-1 text-sm font-semibold text-ink-soft">{sample.basis}</p>
-                      {sample.rows.map(row => <div key={row.name} className="flex justify-between gap-2 border-b border-line/60 py-1">
-                        <span>{row.name}</span><strong className="tabular-nums">{row.price}</strong>
-                      </div>)}
-                      <p className="mt-2 text-sm text-ink-soft">{sample.note}</p>
-                    </>}
-                  </td>;
-                })}
+                {featured.map(p => <td className="border-l border-line p-4 align-top" key={p.id}>
+                  <FeaturedPremium product={p} />
+                </td>)}
               </tr>
             </tbody>
             {groups.map(({ key, label, rows }) => <tbody key={key} className="border-t" data-benefit={key}>

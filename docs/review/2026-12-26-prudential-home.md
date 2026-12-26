@@ -1,0 +1,8 @@
+# 保誠精選「家居寶」｜home-prudential
+
+2026-12-26 香港。先看[保誠香港產品頁](https://www.prudential.com.hk/tc/products/home-and-pet/pruchoice-home-series/)，分開家居寶與名家寶，出租業主另見[業主寶](https://www.prudential.com.hk/tc/products/home-and-pet/pruchoice-home-landlord/)。[版本與 SHA-256](../maintenance/policy-metadata/136-prudential.json)。核對項目：
+
+- [中英雙語冊](https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruchoice-home-product-brochure.pdf) 11/23，連03/25申請表，兩語官網檔案相同。保額與年費適用於2022-03-01起的新申請，非實際簽發日期。現連頁未提供可確定適用的完整保單；舊08/14檔及[中介存檔](https://docs.navigator-insurance.com/dl/5911.pdf) GI3/PO0003E/P01 (06/23) 不能證明現行。勿把存檔的批註、索償期限或空置例外當作新單保證。
+- 實際PDF第2至3頁，核對視覺對行及第5至6頁英文：每年不論過失鄰居水濕5,000／8,000，身份盜用才是每宗15,000／30,000、每年30,000／60,000。家居意外全年20萬。第2頁中文裝修總額不超逾30萬、第5頁英文則低於，依第7頁英文優先，等額先問清楚。申請聲明空置不逾連續45日，並不推論之後一概拒賠。家傭物件無獨立總額，家傭造成第三者損害不等於僱員補償，寵物主人責任不等於寵物醫療費。六情境見 src/lib/homeRankingEvidence.ts，修訂後重建定位。
+- [基本年費表](https://www.prudential.com.hk/scws/pages/download/others/PURChoice-Home-Premium-Table.pdf) GI3/SR00273B/P01 (03/22) 與申請表第9頁逐行相符。13個面積組，小康只列首8組。500建築平方呎為港幣680／860，500實用平方呎為880／1,240；第10頁電器保養另加409或589，非基本年費。網上投保入口限身處香港使用，未取得即時報價；無須分30、60歲。[同時投保僱傭寶優惠](https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/promotion-home-and-maid-tnc.pdf)須符合同渠道等條件，並非普遍折扣。
+- [MoneySmart 小康](https://www.moneysmart.hk/zh-hk/home-insurance/prudential-pruchoice-home-insurance-harmony-plan)及[卓爾](https://www.moneysmart.hk/zh-hk/home-insurance/prudential-pruchoice-home-insurance-premier-plan)與官方兩級主要保障吻合；概覽的300萬屬名家寶，7折舊例截至2026-11-30不套用。[MoneyHero 舊文](https://www.moneyhero.com.hk/en/insurance/blog/home-insurance-guide-coverage)卓爾傢俬每件10萬、貴重財物每年20萬，未能確定差異原因，依現冊15萬、30萬。回歸測試 tests/prudential-home.test.mjs。

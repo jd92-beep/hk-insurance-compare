@@ -2,11 +2,14 @@
 // Check PDF.js text extraction independently of the PyMuPDF catalogue ledger.
 // This validates anchors, not the insurance interpretation of the quotation.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { mirroredPdfHash } from "../src/lib/pdf-integrity.ts";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { evidenceEntries, findQuoteHighlights, isScanRegion } from "../src/lib/pdf-evidence.ts";
-import { findCoverageHeading } from "../src/lib/pdf-coverage-heading.ts";
+import { findCoverageHeading, premiumAgeOnRow } from "../src/lib/pdf-coverage-heading.ts";
+import { visiblePdfText } from "../src/lib/pdf-visible-text.ts";
 
 const root = new URL("../public/", import.meta.url);
 const assets = folder => fileURLToPath(new URL("pdfjs/" + folder + "/", root));
@@ -20,8 +23,11 @@ let reviewedHeadings = 0;
 let baggageVerified = false;
 for (const [path, references] of files) {
   assert.ok(path.startsWith("/docs/"));
+  const data = new Uint8Array(readFileSync(new URL(path.slice(1), root)));
+  const hash = createHash("sha256").update(data).digest("hex");
+  assert.equal(hash, mirroredPdfHash(path), "asset changed: " + path);
   const task = getDocument({
-    data: new Uint8Array(readFileSync(new URL(path.slice(1), root))),
+    data,
     cMapUrl: assets("cmaps"), cMapPacked: true, standardFontDataUrl: assets("standard_fonts"),
     wasmUrl: assets("wasm"), verbosity: 0,
   });
@@ -29,14 +35,15 @@ for (const [path, references] of files) {
     const pdf = await task.promise;
     for (const [number, pageRefs] of Map.groupBy(references, e => e.page)) {
       const page = await pdf.getPage(number);
-      const content = await page.getTextContent();
+      const content = await visiblePdfText(pdf, page, hash);
       const { items } = content;
       const viewport = page.getViewport({ scale: 1 });
       const runs = items.filter(item => typeof item.str === "string").map(item => item.str);
       for (const entry of pageRefs) {
         const { highlight_segments: segments, scan_regions: regions, coverage_heading: reviewedText } = entry.review;
         // Amounts can recur elsewhere on the page. Locate the entire unique clause first.
-        const match = findQuoteHighlights(runs, entry.quote, segments);
+        const match = findQuoteHighlights(runs, entry.quote, entry.review.premium_cells ?? segments,
+          items.filter(t => typeof t.str === "string"));
         const label = entry.id + " " + entry.kind + "[" + entry.index + "] page " + number;
         if (regions?.length && ["no-text", "not-found"].includes(match.status)) {
           assert.ok(regions.every(isScanRegion), label);
@@ -44,7 +51,13 @@ for (const [path, references] of files) {
           scans++;
         } else {
           assert.equal(match.status, "matched", label);
-          assert.equal(match.spans.length, segments?.length ?? 1, label);
+          if (entry.review.premium_age) {
+            assert.ok(premiumAgeOnRow(content, match.spans[0], entry.review.premium_age), label + " age is not beside the quoted amount");
+          }
+          const physicalRows = segments?.length && segments.every(s => s && typeof s === "object" && "row" in s);
+          // One label and two physical benefit cells, not the order PDF text was painted.
+          const spanCount = physicalRows ? segments.length * 3 : entry.review.premium_cells?.cellCount ?? segments?.length ?? 1;
+          assert.equal(match.spans.length, spanCount, label);
           text++;
           if (reviewedText !== undefined) {
             assert.equal(entry.kind, "coverage", label);

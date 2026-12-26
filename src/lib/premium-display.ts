@@ -1,5 +1,5 @@
 import type { Product } from "../types/insurance";
-import { purchaseUrl } from "./product-availability.ts";
+import { hideUnavailablePremium, purchaseUrl } from "./product-availability.ts";
 import { calendarDate, hongKongDate, pastOrToday } from "./calendar-date.ts";
 
 export const PREMIUM_SNAPSHOT_DISCLAIMER =
@@ -52,7 +52,7 @@ export interface PromoDisplay {
 export function promoDisplay(product: Product, now: Date = new Date()): PromoDisplay {
   const none: PromoDisplay = { present: false, isReference: true, badgeLabel: "", disclaimer: PREMIUM_SNAPSHOT_DISCLAIMER };
   const promo = product.promo;
-  if (!promo || product.record_status === "archived" || product.record_status === "discontinued" || product.id === "travel-aig") return none;
+  if (!promo || product.record_status !== "active" || hideUnavailablePremium(product) || product.id === "travel-aig") return none;
   const start = calendarDate(promo.valid_from), end = calendarDate(promo.valid_until);
   const reviewed = pastOrToday(promo.reviewed_at, now), today = hongKongDate(now);
   if (!start || !end || !reviewed || start > end || start > today || end < today || reviewed < start || reviewed > end) return none;

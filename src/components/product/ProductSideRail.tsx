@@ -1,3 +1,4 @@
+import { publicSourceLink } from "@/lib/public-source-link";
 import type { CoverageItem, Product } from "@/types/insurance";
 import type { PlanTierItem } from "@/components/product/plan-parser";
 import CertCodeChip from "@/components/product/CertCodeChip";
@@ -27,6 +28,9 @@ export default function ProductSideRail({
   className,
 }: ProductSideRailProps) {
   const facts = deriveKeyFacts(product);
+  const claims = (selectedTier ? scopedCoverage : product.coverage) ?? [];
+  const annualCount = claims.filter(claim => claim.item.includes("每年保障限額")).length;
+  const lifetimeCount = claims.filter(claim => claim.item.includes("終身保障限額")).length;
 
   const annualText = selectedTier
     ? scopedCoverage?.find(claim => claim.item.includes("每年保障限額"))?.limit
@@ -129,6 +133,7 @@ export default function ProductSideRail({
               {selectedTier
                 ? `${selectedTier.name} 每年保障限額`
                 : "每年保障限額"}
+              {annualCount > 1 && "（其中一級示例，其他級別見保障表）"}
             </dt>
             <dd className="font-grotesk text-lg font-bold leading-snug text-ink">
               {annualLimit}
@@ -137,7 +142,9 @@ export default function ProductSideRail({
         )}
         {lifetimeLimit && (
           <div>
-            <dt className="text-small text-ink-faint">終身保障限額</dt>
+            <dt className="text-small text-ink-faint">
+              終身保障限額{lifetimeCount > 1 && "（其中一級示例）"}
+            </dt>
             <dd className="font-grotesk text-base font-bold leading-snug text-ink">
               {lifetimeLimit}
             </dd>
@@ -157,7 +164,7 @@ export default function ProductSideRail({
           <div key={point.label + point.text} className="border-t border-line pt-2">
             <dt className="font-bold text-ink">{point.label}</dt>
             <dd className="mt-1 leading-relaxed text-ink-soft">{point.text}
-              {point.source && <a className="ml-2 whitespace-nowrap text-sm font-semibold text-jade underline" href={point.source} target="_blank" rel="noreferrer">核對原文 ↗</a>}
+              {point.source && <a className="ml-2 whitespace-nowrap text-sm font-semibold text-jade underline" href={point.evidenceLink ?? publicSourceLink(point.source)?.url ?? `/documents?product=${encodeURIComponent(product.id)}`} target="_blank" rel="noreferrer">核對原文 ↗</a>}
             </dd>
           </div>
         ))}

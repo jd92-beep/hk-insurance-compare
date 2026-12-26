@@ -1,0 +1,55 @@
+{
+  "/docs/brochures/qbe-hk-motor-direct-brochure-202601.pdf": {
+    "role": "brochure",
+    "version": "直銷報價頁簡介（製作 2026-01-20）",
+    "effective_date": null,
+    "note": "直銷頁小冊子英文第3頁 NCD 列 HK$6,000，中文第5頁列 HK$60,000，須看保單而非把摘要金額用於排名。",
+    "sha256": "3a5563e44c8cff64004566b555b4f022a5775626049112fe9d854bb26f73a067"
+  },
+  "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf": {
+    "role": "policy",
+    "version": "MVAQMV-Q-2026 · 汽車超級保險（26頁）",
+    "effective_date": null,
+    "note": "2026-05-13 製作，非起保日。三級實測保單連結相同。第11／20頁 NCD 保護、舊換新要核承保表，財損基準另見第6／17頁。不是2304或2403。 覆核第11–12、20–21頁兩種文字的代用車、正常狀態交還、服務暫停及扣自負額括號位置差異。",
+    "sha256": "17f472f794a2565ea7640bedc27fb0cc9c0e799ca05e1aeeb980cc1ade8e29d8"
+  },
+  "/docs/brochures/qbe-qbe-motor-supersurance-brochure-1.pdf": {
+    "role": "brochure",
+    "version": "香港個人保險頁現連冊（製作 2026-02-06）",
+    "effective_date": null,
+    "note": "中英文 NCD 數字均 HK$60,000，所稱市值15%須按保單改核第一部分彌償限額15%。",
+    "sha256": "023382f8f1540998c4f388d67288168052c76672c597104530f0c2b7a576f924"
+  },
+  "https://hk-customer.qbe.com/motor/partner/MOTORDIR/lang/ZH": {
+    "role": "calculator",
+    "version": "MOTORDIR · 1.0.13 · 私家車報價第2步",
+    "effective_date": null,
+    "note": "從直銷網址重取小冊子及三級保單條款，再比對報價、保額及自負額。2025年四款電動車，各六種 NCD；共72個讀數，報價沒有列期別、徵費明細或實歲。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/hk/en/personal-insurance": {
+    "role": "web",
+    "version": "Private Motor · Motor Supersurance",
+    "effective_date": null,
+    "note": "英文產品身份及援助資訊。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/hk/en/service/faq": {
+    "role": "web",
+    "version": "QBE HK · Insurance Authority Levy",
+    "effective_date": null,
+    "note": "一般保費徵費日期、比率與上限；未假設已包含於報價。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/hk/zh-hk/personal-insurance": {
+    "role": "web",
+    "version": "香港個人保險｜私家車",
+    "effective_date": null,
+    "note": "中文產品頁：下載冊、投保書及網上報價連結。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

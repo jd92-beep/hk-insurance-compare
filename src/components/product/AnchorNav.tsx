@@ -17,7 +17,7 @@ export const PRODUCT_SECTIONS: AnchorSection[] = [
   { id: "pd-terms", num: "04", label: "主要條款" },
   { id: "pd-exclusions", num: "05", label: "不保事項" },
   { id: "pd-citations", num: "06", label: "資料出處" },
-  { id: "pd-sources", num: "07", label: "官方來源" },
+  { id: "pd-sources", num: "07", label: "資料來源" },
 ];
 
 const NAV_OFFSET = 100;

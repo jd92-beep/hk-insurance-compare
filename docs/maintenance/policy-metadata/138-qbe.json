@@ -1,0 +1,40 @@
+{
+  "/docs/brochures/qbe-hk-home-plus-brochure-202609.pdf": {
+    "role": "brochure",
+    "version": "QBE 家居綜合保險 · 18頁中英冊（PDF製作 2026-09-21）",
+    "effective_date": null,
+    "note": "報價入口 BROCHURE_HKG_HPK_EN.pdf 與靜態版本 SHA-256 相同。年費第9、17頁。核對第8、16頁可見水損自負額，勿用隱藏文字層。 第5頁英文表明列臨時住宿每日1,500／1,500／2,500，8及16頁自負額同額，中文13頁單位省略，兩者勿合併。個人意外在第7頁標為自選，第9頁列免費，網上有額度，查承保表。",
+    "sha256": "f271cb7dd5cc206463532b8062c44d32b10841c15fe4b0298f7da9c7578c799c"
+  },
+  "/docs/brochures/qbe-hk-home-plus-hpkhpq-2026.pdf": {
+    "role": "policy",
+    "version": "HPKHPQ-Q-2026 · Home Plus Protection Package（47頁）",
+    "effective_date": null,
+    "note": "新投保網上入口保單 PWORDING_HKG_HPK_CN.pdf 與靜態 PDF SHA-256 相同，實際內容為英文。以承保表及批註為準；非 MIL 續保。修訂代碼不作生效日。 第20頁管渠損毀與堵塞因果條款須與26頁清渠費除外並讀。第30頁個人意外分成人及兒童，第39頁已賠付部分不退費。",
+    "sha256": "026b4e0406d7bf75708b8fc631b9f292d2dc4f6dc800468ba9aad6ea79ff0350"
+  },
+  "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh": {
+    "role": "calculator",
+    "version": "QBE Home Plus · 新單報價第2步 · 1.0.83",
+    "effective_date": null,
+    "note": "住客及出租業主的建築、實用面積各7檔，84個年費。報價不問年齡；未申請或付款。重查時先重新下載入口內的保單及小冊子。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/hk/en/personal-insurance/home-insurance": {
+    "role": "web",
+    "version": "QBE HK · Home Plus Protection Package",
+    "effective_date": null,
+    "note": "英文產品身份及自選保障摘要。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/hk/zh-hk/personal-insurance/home-insurance": {
+    "role": "web",
+    "version": "QBE 香港 · 家居綜合保險",
+    "effective_date": null,
+    "note": "中文個人保險頁連往 QBE 家居網上報價。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

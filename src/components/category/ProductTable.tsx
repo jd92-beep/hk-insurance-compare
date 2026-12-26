@@ -1,7 +1,12 @@
+import { publicSourceLink } from "@/lib/public-source-link";
+import { officialOnly } from "@/lib/pdf-delivery";
+import { officialPdfSource } from "@/lib/pdf-sources";
 import MatchRank from "@/components/category/MatchRank";
+import ProductRecordState from "@/components/ProductRecordState";
+import { recordStateLabel } from "@/lib/record-state-label";
 import type { CategoryRank } from "@/lib/category-ranking";
 import { coverageRows, documentCount, nextOrder, orderProducts, premiumExamples, premiumLabel, tableColumns, type ColumnOrder } from "@/lib/catalogue-sort";
-import { deriveCardSellingPoints } from "@/lib/product-card-data";
+import { deriveCardSellingPoints, pendingIdentity } from "@/lib/product-card-data";
 import { getInsurerColor } from "@/lib/insurer-colors";
 import type { HomeRankedProduct } from "@/lib/homeRanking";
 import { HomeRankingCard } from "@/components/HomeRanking";
@@ -23,7 +28,7 @@ import { toast } from "sonner";
 import type { CoverageItem, Product } from "@/types/insurance";
 import type { FeatureMatchResult } from "@/lib/feature-filters";
 import PdfViewerDrawer from "@/components/product/PdfViewerDrawer";
-import { sourceHref } from "@/lib/pdf-evidence";
+import { evidenceHref, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 import { useCompare } from "@/providers/CompareProvider";
 import { cn } from "@/lib/utils";
 
@@ -59,6 +64,9 @@ function TableCoverageItem({
   onOpenDoc: (c: CoverageItem, productId: string) => void;
 }) {
   const href = sourceHref(item.source_url, item.page);
+  const target = sourceTarget(item.source_url, item.page);
+  const official = officialOnly && target?.local ? officialPdfSource(item.page ? `${target.url}#page=${item.page}` : item.source_url ?? target.url) : null;
+  const externalHref = officialOnly && target?.local ? official?.url : href;
   const pageText = item.page != null ? `P.${item.page}` : null;
 
   return (
@@ -93,16 +101,16 @@ function TableCoverageItem({
                 {pageText}
               </span>
             )}
-            <a
-              href={href}
+            {externalHref && <a
+              href={externalHref}
               target={`doc_viewer_${productId.replace(/[^a-zA-Z0-9_-]/g, "_")}`}
               rel="noreferrer"
               onClick={(e) => e.stopPropagation()}
               className="text-ink-faint transition-colors duration-200 hover:text-jade"
-              aria-label={item.item + "：在新分頁開啟官方文件"}
+              aria-label={item.item + (official?.sourcePageOnly ? "：在新分頁開啟官方來源頁" : "：在新分頁開啟來源")}
             >
               <ExternalLink size={11} className="shrink-0" />
-            </a>
+            </a>}
           </div>
         ) : (
           <span className="font-medium text-ink">{item.item}</span>
@@ -127,6 +135,7 @@ function ExpandedRow({
 }) {
   const coverage = coverageRows(product);
   const terms = product.key_terms ?? [];
+  const detailSource = publicSourceLink(product.source_urls?.[0]);
   return (
     <tr className="border-b" style={{ borderColor: "var(--line)" }}>
       <td colSpan={colSpan} className="bg-paper-2/60 px-5 py-0">
@@ -184,14 +193,14 @@ function ExpandedRow({
                   睇完整產品檔案
                   <ExternalLink size={13} />
                 </Link>
-                {product.source_urls?.[0] && (
+                {detailSource && (
                   <a
-                    href={product.source_urls[0]}
+                    href={detailSource.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-11 items-center gap-1 text-base font-medium text-jade hover:underline"
                   >
-                    官方來源
+                    {detailSource.sourcePageOnly ? "官方來源頁" : "資料來源"}
                     <ExternalLink size={12} />
                   </a>
                 )}
@@ -321,7 +330,7 @@ export default function ProductTable({
             const homeRank = homeRanks?.get(p.id);
             const matchRank = matchRanks?.get(p.id);
             const tiers = p.plan_tiers ?? [];
-            const sourceUrl = p.source_urls?.[0];
+            const sourceUrl = publicSourceLink(p.source_urls?.[0])?.url;
             const match = productMatchMap?.get(p.id);
             const enterDelay = i < 9 ? i * 0.05 : 0;
             return (
@@ -359,6 +368,8 @@ export default function ProductTable({
                         {p.product_name_zh || p.product_name}
                       </button>
                     </span>
+                    {recordStateLabel(p) && <span className="mt-1 block"><ProductRecordState product={p} /></span>}
+                    {tiers.some(t => /只供(?:現有保單)?續保/.test(t) && !/歲[^；。]{0,12}只供(?:現有保單)?續保/.test(t)) && <p className="mt-1 text-xs font-semibold leading-normal text-ink-soft">有計劃或級別只供現有保單續保，請核對所選級別。</p>}
                     {matchRank && <MatchRank result={matchRank} />}
                     {!matchRank && match && match.totalSelected > 0 && <p className="mt-2 text-sm text-ink-soft">摘要對照 {match.matchedCount}/{match.totalSelected} · 仍要核對原文</p>}
                     {homeRank && <HomeRankingCard result={homeRank} showBadge />}
@@ -374,16 +385,16 @@ export default function ProductTable({
 
                   <td className="px-4 py-4 align-top">
                     <p className="font-semibold text-ink">{premiumLabel(p)}</p>
-                    <p className="mt-1 text-sm leading-relaxed text-ink-soft">唔同年齡／計劃／保障期，唔可直接比價。</p>
-                    <details className="mt-2" onClick={(event) => event.stopPropagation()}>
+                    <p className="mt-1 text-sm leading-relaxed text-ink-soft">{pendingIdentity(p) ? "產品身份待核，暫不列出報價。" : "唔同年齡／計劃／保障期，唔可直接比價。"}</p>
+                    {!pendingIdentity(p) && <details className="mt-2" onClick={(event) => event.stopPropagation()}>
                       <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-jade">查看保費資料快照</summary>
                       <p className="mt-2 whitespace-normal break-words text-sm leading-relaxed text-ink-soft">{p.premium_range}</p>
                       {premiumExamples(p).map(example => (
                         <p key={example.index} className="mt-2 text-sm text-ink-soft">
-                          {example.item} <a href={example.url} target="_blank" rel="noreferrer" className="text-jade underline">原文 ↗</a>
+                          {example.item} <a href={officialOnly ? evidenceHref(p.id, example) : example.url} target="_blank" rel="noreferrer" className="text-jade underline">原文 ↗</a>
                         </p>
                       ))}
-                    </details>
+                    </details>}
                   </td>
 
                   {/* 計劃層級 */}
@@ -408,7 +419,7 @@ export default function ProductTable({
 
                   {/* 重點保障（保額完整顯示） */}
                   <td className="px-4 py-4 align-top">
-                    {point && <p><strong>{point.label}</strong> · {point.text} {point.source && <a className="text-jade underline" href={point.source} target="_blank" rel="noreferrer">原文 ↗</a>}</p>}
+                    {point && <p><strong>{point.label}</strong> · {point.text} {point.source && <a className="text-jade underline" href={point.evidenceLink ?? publicSourceLink(point.source)?.url ?? `/documents?product=${encodeURIComponent(p.id)}`} target="_blank" rel="noreferrer">原文 ↗</a>}</p>}
                     {!point && !keyCoverage.length && "未有可核對嘅保障摘要"}
                     <PriorityCardRows product={p} priorities={priorities} />
                     <ul className="flex flex-col gap-1.5">
@@ -444,7 +455,12 @@ export default function ProductTable({
                         <FileText size={13} />
                         {documentCount(p)} 份 PDF
                       </span>
-                      {sourceUrl && (
+                      {p.plan_official_urls ? (
+                        <Link to={"/product/" + p.id + "#pd-tiers"} onClick={e => e.stopPropagation()}
+                          className="inline-flex min-h-11 items-center text-jade underline">
+                          分計劃睇官網
+                        </Link>
+                      ) : sourceUrl && (
                         <a
                           href={sourceUrl}
                           target="_blank"
@@ -456,16 +472,16 @@ export default function ProductTable({
                           <ExternalLink size={12} />
                         </a>
                       )}
-                      {(purchaseUrl(p)) && (
+                      {!p.plan_official_urls && purchaseUrl(p) && (
                         <a
                           href={purchaseUrl(p)}
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={(e) => e.stopPropagation()}
                           className="inline-flex items-center gap-1 rounded bg-red text-paper hover:bg-red/90 px-2 py-0.5 text-sm font-bold min-h-11 shadow-2xs active:scale-95 transition-all"
-                          title="直達該保險公司官方投保／報價頁面"
+                          title="查看官方計劃及查詢途徑"
                         >
-                          <span>{p.premium_available ? "官網投保" : "官網報價"}</span>
+                          <span>官網資料及查詢</span>
                           <ExternalLink size={10} />
                         </a>
                       )}

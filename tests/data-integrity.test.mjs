@@ -16,3 +16,10 @@ test('a missing snapshot date is not silently replaced by a fabricated recent da
  const raw=dataset();delete raw.generated_at;assert.equal(parseInsuranceData(raw).generated_at,'未提供');
  assert.equal(safeFragment('#%ZZ'),'');assert.equal(safeFragment('#AXA'),'AXA');
 });
+test('archived classification links reject cross-company, circular and missing targets', () => {
+  for (const target of ['topup-bowtie-combat', 'medical-aia', 'not-a-product']) {
+    const raw = dataset();
+    raw.products.find(p => p.id === 'topup-bowtie-combat').canonical_product_id = target;
+    assert.throws(() => parseInsuranceData(raw), /舊分類/);
+  }
+});

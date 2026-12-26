@@ -1,5 +1,5 @@
 import type { Product } from "@/types/insurance";
-import { isReferenceOnlyProduct } from "./product-availability.ts";
+import { eligibleForRanking } from "./product-availability.ts";
 
 /**
  * Starter comparisons for /compare: for each category, ready-made sets of up to three products from
@@ -43,7 +43,7 @@ export function evidenceScore(p: Product): number {
 }
 
 function eligible(p: Product): boolean {
-  return !isReferenceOnlyProduct(p) && p.record_status !== "archived" && hasSourcedSummary(p);
+  return eligibleForRanking(p) && hasSourcedSummary(p);
 }
 
 /** Up to `maxSets` sets of ≤3 products (≥2), each set from distinct insurers; products never repeat across sets. */

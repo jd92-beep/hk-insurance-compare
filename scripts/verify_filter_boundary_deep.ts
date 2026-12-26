@@ -310,15 +310,21 @@ const partialCoverageProduct: any = {
   name: "Partial Coverage Product",
   insurer: "test",
   category: "travel",
+  record_status: "active",
   coverage: [
-    { item: "緊急醫療運送無上限", limit: undefined },
+    { item: "緊急醫療運送無上限", limit: undefined, source_url: "https://example.org/terms", quote: "緊急醫療運送無上限" },
     { item: "普通住院", limit: null },
   ],
   key_terms: ["業餘運動"],
+  citations: [{ claim_field: "key_terms[0]", claim_summary: "業餘運動", document: "公開條款", url: "https://example.org/terms", quote: "業餘運動保障", page: null }],
 };
 const resPartial = checkProductMatch(partialCoverageProduct, ["emergency-evac", "sports-cover"], "travel");
 assert(resPartial.matchedCount === 2, `Partial coverage matches both emergency-evac and sports-cover`);
 assert(resPartial.score === 100, `Partial coverage score is 100`);
+const withoutEvidence = { ...partialCoverageProduct, coverage: partialCoverageProduct.coverage.map(({source_url, quote, ...row}: any) => row), citations: [] };
+const resWithoutEvidence = checkProductMatch(withoutEvidence, ["emergency-evac", "sports-cover"], "travel");
+assert(resWithoutEvidence.matchedCount === 0, `Uncited partial coverage does not count as a verified match`);
+assert(resWithoutEvidence.score === 0, `Uncited partial coverage score is 0`);
 
 // 5.4 混合合法與非法 Tag IDs
 const mixedRes = filterAndRankProductsByFeatures(

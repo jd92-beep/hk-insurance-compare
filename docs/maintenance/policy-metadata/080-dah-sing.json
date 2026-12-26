@@ -1,0 +1,42 @@
+{
+  "/docs/brochures/dah-sing-homesure-ps-hms092024.pdf": {
+    "role": "policy",
+    "version": "HMS092024 · 21頁雙語保單及批註",
+    "effective_date": null,
+    "note": "銀行頁現連結 PS；須核對保險證書。p.12–13 每年限額，p.14 租客須遭起訴、裝修少於十萬元，p.16 個人責任離港首60日，p.19 寵物10歲特批，p.21 除外。",
+    "sha256": "79a0a1eb4a78425d545856dfe01e9856ede5f59b934d4c1e9efe402ade421618"
+  },
+  "/docs/brochures/dahsing-wmd_gi_homesure.pdf": {
+    "role": "brochure",
+    "version": "202303VHS1B · 大新銀行版",
+    "effective_date": null,
+    "note": "p.4 水損自負額分樓齡，勿當其他財物的250元；p.5 全部基本、自選樓宇及貓狗年費，未計徵費。寵物資格以批註確認。",
+    "sha256": "8b16f6b36a39dbe5039372c0e77f394e3c8d4f82167e1b04e977e0926b74577a"
+  },
+  "https://dahsing.com/html/en/insurance/general_insurance/general_insurance_offer.html": {
+    "role": "web",
+    "version": "大新銀行一般保險優惠細則（2026-12-31屆滿）",
+    "effective_date": null,
+    "note": "首年七折渠道以分行、熱線及已登入流動理財為限；產品頁所列網頁投保在細則未對應。",
+    "sha256": null
+  },
+  "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/BPS/product_brochure.pdf": {
+    "role": "brochure",
+    "cross_check_for": "home-dah-sing",
+    "version": "公司產品冊 202303VHS1A",
+    "sha256": "3401c4d4c5465c20c30970a92d095ad0b355f2e60df7b78d6bad25c75a9ee316",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.dahsinginsurance.com/product/3/household",
+    "pages": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11
+    ],
+    "note": "中英文冊第1–5、7–11頁正規化文字與銀行 202303VHS1B 相同，含45個基本年費、15個樓宇和6個寵物價格。版本碼不是保費生效日。"
+  }
+}

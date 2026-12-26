@@ -1,3 +1,4 @@
+import ProductRecordState from "@/components/ProductRecordState";
 import { useMemo, useState } from "react";
 import { Check, Search } from "lucide-react";
 import type { Product } from "@/types/insurance";
@@ -150,11 +151,7 @@ export default function ProductPicker({
                               <span className="font-grotesk">{p.insurer}</span>
                               <span className="ml-1.5">{p.insurer_zh}</span>
                             </span>
-                            {isReferenceOnlyProduct(p) && (
-                              <span className="mt-1 inline-flex rounded bg-paper-3 px-1.5 py-0.5 text-[10.5px] text-ink-faint">
-                                舊資料／暫不作新投保參考
-                              </span>
-                            )}
+                            <ProductRecordState product={p} />
                           </span>
                           {selected ? (
                             <span className="chip shrink-0 bg-jade-wash font-bold text-jade">

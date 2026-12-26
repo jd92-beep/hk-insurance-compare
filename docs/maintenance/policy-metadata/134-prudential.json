@@ -1,0 +1,75 @@
+{
+  "/docs/brochures/prudential-ci-offer-1026.pdf": {
+    "role": "promotion",
+    "version": "MKTX/PF0827C (10/26)",
+    "effective_date": "2026-10-01",
+    "note": "只引用第1至6頁的合資格危疾計劃，申請至2026年12月31日；2027年2月28日或之前發出。特級保障與基本回贈二選一。",
+    "sha256": "e61b3968cf86684c33cf7c3b862d5bb4bc1dce96d4f7b1ef68c4312b5404387a"
+  },
+  "/docs/brochures/prudential-cie3-hk-0826.pdf": {
+    "role": "brochure",
+    "version": "MKTX/QB0324C (08/26)_CIE3",
+    "effective_date": null,
+    "note": "香港產品冊，印次非條款生效日。保誠公開更名通知列明舊名「危疾加護保III」。",
+    "sha256": "7642e98a6c503803baa01a1f4d51a8fcebeb5d9b2c1d3e32ab1cedf68316ff93"
+  },
+  "/docs/brochures/prudential-pruhealth-critical-illness-extended-care-iii-product-brochure.pdf": {
+    "role": "brochure",
+    "version": "MKTX/QB0324E (08/26)_CIE3",
+    "effective_date": null,
+    "note": "香港英文版。持續前列腺癌附加要求為超過71歲（下次生日年齡），境外深切治療須屬三級護理醫院。",
+    "sha256": "0fe64bc194d542fb5cea79225ebc3e34f11ae191164e07112c89fe6b345fdab8"
+  },
+  "https://www.csb.gov.hk/english/admin/benefits/files/VHIS_plans_in_VMIS_2026-27.pdf": {
+    "role": "other",
+    "cross_check_for": "critical-illness-prudential",
+    "version": "公務員事務局 VMIS 2026/27",
+    "sha256": "2eb96b7ac86fde56b8c553be7aa97b2a063450aaae0b415e790192e0de07a6bc",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.csb.gov.hk/english/admin/benefits/files/VHIS_plans_in_VMIS_2026-27.pdf",
+    "pages": [
+      8
+    ],
+    "note": "第8頁核對名稱，非認可自願醫保，並非產品條款。"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/guide/shareholder-backed-participating-plan-booklet.pdf.coredownload.inline.pdf": {
+    "role": "other",
+    "cross_check_for": "critical-illness-prudential",
+    "version": "MKTX/QB0249C (02/25)_SHP",
+    "sha256": "9e33c420d29fdff7478c40c05e79f15adc9105e8fdc45117f21e32539dba95ee",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/tc/products/health/critical-illness/pruhealth-critical-illness-extended-care-iii/",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "note": "股東全資分紅計劃一般資料，非本計劃主約。"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/investment-mix-report/pruhealth-critical-illness-extended-care-iii-investment-mix.pdf.coredownload.inline.pdf": {
+    "role": "other",
+    "cross_check_for": "critical-illness-prudential",
+    "version": "最後更新 2026-03-31",
+    "sha256": "4eb8349d10a06b48b0aa30a044b2af62ac83691ed931097638d69647da00b3d2",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/tc/products/health/critical-illness/pruhealth-critical-illness-extended-care-iii/",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "note": "報告表一的港元、美元長期目標均為固定收益55%和股票類別45%，不等於實際資產或回報。"
+  },
+  "https://www.prudential.com.hk/tc/claims-and-services/tools/customer-notices/customer-notice-products-name-change/": {
+    "role": "web",
+    "version": "重要通知：計劃名稱更新",
+    "effective_date": "2026-08-24",
+    "note": "香港第11項，適用現有及新保單。僅更名，非保障或費率更新。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

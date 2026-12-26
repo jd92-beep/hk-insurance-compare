@@ -10,16 +10,16 @@ import {
 
 /** UI bullets only — honesty keywords stay; source of truth remains trust-methodology. */
 const COMPACT_RANK_BULLETS = [
-  { id: "default-sort", title: "預設＝摘要命中", body: "命中唔等於受保、批核或賠償。" },
+  { id: "default-sort", title: "按條件檢索", body: "選保障項目後可按摘要命中數排列；命中唔等於受保。" },
   { id: "user-sort", title: "可改排序", body: "只影響展示次序，唔係推薦。" },
-  { id: "no-sponsored", title: "唔係贊助排序", body: "唔賣保險、冇付費置頂。" },
-  { id: "no-lead-no-data", title: "唔賣資料", body: "冇 lead form；比較清單只存本機。" },
+  { id: "no-sponsored", title: "資料來源", body: "比較前可開啟原文核對保障同限制。" },
+  { id: "no-lead-no-data", title: "比較清單", body: "比較清單存喺呢部機嘅瀏覽器。" },
   { id: "no-suitability", title: "冇適合度分數", body: "命中數唔係個人建議。" },
 ];
 
 /**
  * Always-visible ranking methodology card.
- * Default sort is 摘要命中排序 — not sponsored, not suitability.
+ * Explains snapshot ordering, user-selected sorting and its limitations.
  */
 export default function HowWeRankCard({
   snapshotDate,
@@ -57,7 +57,7 @@ export default function HowWeRankCard({
       </div>
 
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-soft" data-testid="how-we-rank-always-visible">
-        預設＝摘要命中排序；唔係贊助、唔係適合度。可自行改排序。
+        未揀保障項目時按目錄次序；揀選後按摘要命中數排列。可自行改排序，唔係適合度評分。
       </p>
       <p className="mt-2 max-w-3xl text-xs leading-relaxed text-ink-faint">快照唔等於現行條款。</p>
 
@@ -112,7 +112,7 @@ export default function HowWeRankCard({
           )}
         </div>
         <p className="mt-3 text-xs leading-relaxed text-ink-faint">
-          預設＝摘要命中（唔係贊助）· 唔賣資料 · 冇適合度分數。
+          摘要命中唔等於受保 · 排名唔係適合度分數。
           {categoryId ? (
             <>
               {" "}

@@ -10,23 +10,20 @@ export const HOW_WE_RANK = {
   cardTitle: "我哋點樣排",
   cardKicker: "HOW WE RANK · 排序方法",
   alwaysVisibleLead:
-    "預設係「摘要命中排序」——只對照網站摘要同你揀嘅條件，唔係贊助位、佣金排名或適合度評分。可自行改排列。",
+    "未揀保障項目時按目錄次序；揀選後按摘要命中數排列，同分先列有公開保費嘅資料。可自行改排序；命中唔係適合度評分。",
   snapshotLabelPrefix: "資料快照",
   snapshotNote: "排序只反映快照摘要；快照唔等於現行條款。",
   defaultSortId: "default" as CatalogueSortId,
-  defaultSortLabel: "摘要命中排序",
-  defaultSortShort: "預設：摘要命中排序（非贊助）",
-  isSponsored: false,
-  hasLeadForms: false,
-  sellsData: false,
+  defaultSortLabel: "預設排列",
+  defaultSortShort: "預設按目錄次序；揀選保障後按摘要命中數排列",
   hasSuitabilityScores: false,
 } as const;
 
 export const HOW_WE_RANK_POINTS: ReadonlyArray<{ id: string; title: string; body: string }> = [
   {
     id: "default-sort",
-    title: "預設＝摘要命中排序",
-    body: "按快照摘要同你嘅條件呈現。命中唔等於受保、批核或賠償。",
+    title: "預設排列",
+    body: "未揀保障項目時按目錄次序；揀選後按摘要命中數排列。命中唔等於受保、批核或賠償。",
   },
   {
     id: "user-sort",
@@ -35,13 +32,13 @@ export const HOW_WE_RANK_POINTS: ReadonlyArray<{ id: string; title: string; body
   },
   {
     id: "no-sponsored",
-    title: "唔係贊助排序",
-    body: "唔賣保險、唔收轉介費、冇付費置頂。",
+    title: "核對資料來源",
+    body: "可開啟來源，核對適用保障、限制及版本。",
   },
   {
     id: "no-lead-no-data",
-    title: "冇留資料、唔賣資料",
-    body: "冇收集電話／電郵嘅 lead form；比較清單只存喺你部機。",
+    title: "比較清單",
+    body: "比較清單存喺呢部機嘅瀏覽器。",
   },
   {
     id: "no-suitability",
@@ -54,25 +51,21 @@ export const SORT_METHODOLOGY: ReadonlyArray<{
   id: CatalogueSortId;
   label: string;
   explanation: string;
-  sponsored: boolean;
 }> = [
   {
     id: "default",
-    label: "預設（摘要命中排序）",
-    explanation: "按快照摘要同目前條件對應呈現；冇商業排序。",
-    sponsored: false,
+    label: "預設排列",
+    explanation: "未揀保障項目時按目錄次序；揀選後按摘要命中數排列，同分先列有公開保費嘅資料。",
   },
   {
     id: "fit-score",
     label: "摘要符合項目由多至少",
-    explanation: "只喺揀咗保障項目時有用；分數係命中數，唔係適合度。",
-    sponsored: false,
+    explanation: "按已揀項目嘅摘要命中數排序；未揀項目時對照該類別全部項目。同分並列，唔係適合度。",
   },
   {
     id: "insurer-az",
     label: "公司英文名稱 A–Z",
     explanation: "純字母順序，唔代表品質排序。",
-    sponsored: false,
   },
 ] as const;
 
@@ -119,9 +112,9 @@ export const OFFICIAL_EDU_LINKS: ReadonlyArray<OfficialEduLink> = [
 
 export const TRUST_PANEL = {
   kicker: "TRUST · 本站邊界",
-  title: "唔收電話、唔開戶口、只指去官方",
+  title: "唔收電話、唔使開戶口，自己核對原文",
   lead:
-    "呢度係資料整理同比較工具，唔係中介人平台。你可以自己研究、自己改排序、自己核對官方文件；我哋唔需要你嘅聯絡方法先畀你睇資料。",
+    "呢度係資料整理同比較工具。你可以自己研究、自己改排序、自己核對官方文件；瀏覽資料毋須輸入聯絡方法。",
   promises: [
     {
       id: "no-account",
@@ -130,18 +123,18 @@ export const TRUST_PANEL = {
     },
     {
       id: "no-phone",
-      title: "唔收電話／電郵去「跟進」",
-      body: "站內冇 lead form，冇「留低電話我哋搵 agent 幫你」流程。你見到嘅連結，只會去本站頁面或下列官方教育／制度網站。",
+      title: "瀏覽毋須聯絡資料",
+      body: "瀏覽、搜尋同比較時毋須輸入電話或電郵；有來源連結時可按連結核對。",
     },
     {
       id: "official-only",
-      title: "官方連結先會列",
-      body: "教育同制度入口限於 vhis.gov.hk、education.ia.org.hk、icb.org.hk、ifec.org.hk、consumer.org.hk 等官方公開網站。本站唔代辦投保、唔代收投訴。",
+      title: "教育連結直達官方",
+      body: "教育同制度入口連往 vhis.gov.hk、education.ia.org.hk、icb.org.hk、ifec.org.hk、consumer.org.hk 等機構嘅官方公開網站。",
     },
     {
       id: "no-sell",
-      title: "唔賣資料、唔做轉介費",
-      body: "本站唔銷售保險、唔收轉介費，亦唔將你嘅搜尋／比較行為當商品出售。產品排序唔受付費影響。",
+      title: "核對保障同限制",
+      body: "比較摘要後，請按來源核對適用版本、條件及不保事項。",
     },
   ],
 } as const;
@@ -149,9 +142,9 @@ export const TRUST_PANEL = {
 export const VHIS_FRAUD_WARNING = {
   title: "VHIS 防騙提示",
   body:
-    "有關自願醫保嘅認可產品名單、計劃資料同稅務安排，只應以 www.vhis.gov.hk 及保監局官方域名公布為準。任何自稱「VHIS 官方代理」、要求你喺非官方網站填身份證／信用卡、或保證「一定批核／一定扣税」嘅訊息，都要提高警覺，並自行到官方網站核實。",
-  trustedHostLabels: ["www.vhis.gov.hk", "保監局官方域名（例如 education.ia.org.hk）"],
-  trustedHrefs: ["https://www.vhis.gov.hk", "https://education.ia.org.hk"],
+    "自願醫保認可產品名單見 www.vhis.gov.hk；扣稅資格查稅務局，保險消費資訊查保監局。有人要求喺來歷不明嘅網站填身份證或信用卡資料，請先核實。",
+  trustedHostLabels: ["www.vhis.gov.hk", "保監局官方域名（例如 education.ia.org.hk）", "www.ird.gov.hk"],
+  trustedHrefs: ["https://www.vhis.gov.hk", "https://education.ia.org.hk", "https://www.ird.gov.hk/chi/faq/vhis_qp.htm"],
 } as const;
 
 export const COMPLAINT_DATA_NOTE = {
@@ -191,7 +184,7 @@ export function isOfficialEduHref(href: string): boolean {
 /** True when a hostname is trusted for VHIS scheme information. */
 export function isTrustedVhisHost(hostname: string): boolean {
   const host = hostname.toLowerCase().replace(/^www\./, "");
-  return host === "vhis.gov.hk" || host === "ia.org.hk" || host.endsWith(".ia.org.hk");
+  return host === "vhis.gov.hk" || host === "ird.gov.hk" || host === "ia.org.hk" || host.endsWith(".ia.org.hk");
 }
 
 /* ── Medical path education (dimensions only; no “which is better”) ── */

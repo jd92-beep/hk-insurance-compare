@@ -45,11 +45,13 @@ try {
       await checkbox("先睇較低參考保費").check();
       await button("比較呢 5 項保障").click();
       await button("單次旅程").click();
-      // The current catalogue has three-day and seven-day examples, not daily quotes.
-      const shortTrip = page.getByRole("region", { name: "3 日旅程參考保費", exact: true });
+      // The current tariff is seven days. Do not mix in the separately scoped Asia-only basis.
+      const asiaOnly = page.getByRole("region", { name: "單次7日亞洲個人參考保費", exact: true });
       const week = page.getByRole("region", { name: "7 日旅程參考保費", exact: true });
-      await shortTrip.locator('article a[href^="/product/travel-zurich?"]').first().waitFor();
-      await week.waitFor();
+      await asiaOnly.locator('article a[href^="/product/travel-msig?"]').first().waitFor();
+      await week.locator('article a[href^="/product/travel-zurich?"]').first().waitFor();
+      assert.equal(await week.locator('article a[href^="/product/travel-msig?"]').count(), 0);
+      assert.equal(await asiaOnly.locator('article a[href^="/product/travel-zurich?"]').count(), 0);
       assert.equal(new URL(page.url()).searchParams.get("trip"), "single");
       await page.reload();
       // Each card is a tier, but the comparison tray must receive two distinct products.
@@ -58,7 +60,7 @@ try {
         const cards = week.locator("article").filter({ has: page.locator(`a[href^="/product/${id}?"]`) });
         await cards.first().getByRole("button", { name: "比較整款產品", exact: true }).click();
         assert.equal(await cards.getByRole("button", { name: "已加入整款產品", exact: true }).count(), await cards.count());
-        assert.equal(await shortTrip.locator(`a[href^="/product/${id}?"]`).count(), 0);
+        assert.equal(await asiaOnly.locator(`a[href^="/product/${id}?"]`).count(), 0);
       }
       await page.getByRole("button", { name: /開始比較（2\// }).click();
       const compare = page.getByRole("region", { name: "優先比較嘅旅保項目" });

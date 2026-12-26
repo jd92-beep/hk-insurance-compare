@@ -1,0 +1,78 @@
+{
+  "/docs/brochures/prudential-furkid-claim-0324.pdf": {
+    "role": "other",
+    "version": "GI3/FR00355B/P01 (03/24) 索償表",
+    "effective_date": null,
+    "note": "第5至7頁提交時限、第三者責任、獸醫證明；不是合約全本，勿作保單生效日。",
+    "sha256": "50d4a93346aacc7fceb6b82e3a8e8cb2fc6d46aa2dee3668db90c8712fa61561"
+  },
+  "/docs/brochures/prudential-hk-pruchoice-furkid-care-brochure.pdf": {
+    "role": "brochure",
+    "version": "GI3/BR00352B/P01 (03/24) + GI3/APP00353B/P01 (03/25)",
+    "effective_date": "2024-03-22",
+    "note": "升級版新申請。中英文兩個官方連結為同一檔。第2頁寄養每次／第5頁每日有異，以英文為準；第8至10頁另有資格及申報說明。",
+    "sha256": "8f6605459d7c3e129b3dc20b25e7102a879d8185d19f4299c4c487f2714977ba"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-furkid-care-insurance-product-brochure.pdf": {
+    "role": "brochure",
+    "cross_check_for": "pet-prudential",
+    "version": "GI3/BR00352B/P01 (03/24) + GI3/APP00353B/P01 (03/25)",
+    "sha256": "8f6605459d7c3e129b3dc20b25e7102a879d8185d19f4299c4c487f2714977ba",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "note": "與中文冊位元相同，留意第5頁日限額，生效日期按產品頁新申請。",
+    "effective_date": "2024-03-22"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/form/general-insurance-claim/pruchoice-furkid-care-claim-form.pdf": {
+    "role": "other",
+    "cross_check_for": "pet-prudential",
+    "version": "GI3/FR00355B/P01 (03/24)",
+    "sha256": "50d4a93346aacc7fceb6b82e3a8e8cb2fc6d46aa2dee3668db90c8712fa61561",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/en/claims-and-services/tools/download-library/",
+    "pages": [
+      1,
+      2,
+      5,
+      6,
+      7
+    ],
+    "note": "下載中心同款中英文索償申請表，非保單。"
+  },
+  "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-furkid-care-insurance/": {
+    "role": "web",
+    "version": "PRUChoice Furkid Care, upgrade",
+    "effective_date": "2024-03-22",
+    "note": "英文頁與中文頁列出同一新單適用日期，完整條款須向公司索取。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.prudential.com.hk/scws/pages/tc/customer-support/epurchase/furkid-care/": {
+    "role": "calculator",
+    "version": "香港 PRUeShop 立即購買入口",
+    "effective_date": null,
+    "note": "須身在香港才可繼續，未確認可匿名試算，未取得可重現售價。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.prudential.com.hk/tc/products/home-and-pet/pruchoice-furkid-care-insurance/": {
+    "role": "web",
+    "version": "香港寵愛寶，2024年3月22日版",
+    "effective_date": "2024-03-22",
+    "note": "重查計劃B醫療總額、晶片、計算案例及續保。官網標榜的比較有其指定日期。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

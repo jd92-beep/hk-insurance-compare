@@ -71,3 +71,12 @@ export function verifyProductIdentity(product, categoryName, observed) {
   for (const code of new Set(name.match(/[SF]\d{5}/g) ?? [])) if (!text.includes(code)) problems.push(`Missing certification code: ${code}`);
   return problems;
 }
+/** A company registration is not a policy. Never require a fictitious benefit for these records. */
+export function isUnidentifiedArchive(p) {
+  return p.record_status === 'archived' && p.identity_unconfirmed === true
+    && p.premium_available === false && !p.official_buy_url && !p.promo
+    && !p.premium_sample && !p.premium_trials?.length && !p.plan_official_urls
+    && [p.coverage, p.plan_tiers, p.exclusions].every(items => Array.isArray(items) && items.length === 0)
+    && Boolean(p.note?.trim()) && p.key_terms?.length > 0 && p.citations?.length > 0
+    && p.citations.every(c => /^key_terms\[\d+\]$/.test(c?.claim_field) && c.url && c.quote);
+}

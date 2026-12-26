@@ -1,0 +1,64 @@
+{
+  "/docs/brochures/chubb-hk-wisechoice-term-life-p149-tc-0723.pdf": {
+    "role": "brochure",
+    "version": "P149/TC/0723/HD（2023年7月）",
+    "effective_date": null,
+    "note": "中文小冊第2頁尾段續保說明方向與主約相反。須查 CLT5／CLT10 第37條；小冊不等於保單。",
+    "sha256": "55dc322834ced395878dba2ea788680da4c32e76a0101496c261427b34539e24"
+  },
+  "/docs/brochures/chubb-life-wisechoice-clt1-nb407-2307.pdf": {
+    "role": "policy",
+    "version": "CLT1 · NB407/23.07",
+    "effective_date": null,
+    "note": "網上渠道1年續保主約樣本，沒有個人資料頁或費率。特別核對第27及30至33條。",
+    "sha256": "2f2e27b16c69971733b868037b607fa4255b4e237a4896b21631ac40732c6a58"
+  },
+  "/docs/brochures/chubb-life-wisechoice-clt5-clt10-nb408-2307.pdf": {
+    "role": "policy",
+    "version": "CLT5／CLT10 · NB408/23.07",
+    "effective_date": null,
+    "note": "網上渠道5及10年續保主約樣本。第37條中英文均指期末餘期較短才改為按年續保。",
+    "sha256": "9731dfa3f60b3fef2ef9368cdc67b4f0b4f40d3efc2513daa317e850a8e5532c"
+  },
+  "https://apac.studio.chubb.com/static/v2-life/studio/hk/aeon/wise-choice/pweb-wc/docs/WiseChoice%20-%20T&C_2026.pdf": {
+    "role": "other",
+    "cross_check_for": "life-chubb-life",
+    "version": "AEON 信用卡推廣條款，2025-12-01 至 2026-12-31 23:59 香港時間",
+    "sha256": "c65485a0feacbdd425e115037629700331e811eebbc95ed5a8a694f6e208e50c",
+    "checked_at": "2026-12-24",
+    "source_url": "https://apac.studio.chubb.com/v2-life/hk/aeon/wise-choice/pweb-wc/zh-Hant-HK?localeId=zh-Hant-HK?utm_source=referral&utm_medium=chubb_website",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "報價頁另附，首年九折限合資格持卡人使用優惠碼，不計徵費。與 AEON 舊頁期限不同，未輸入卡號或試用優惠，不計入網站價格；優惠可改或終止。",
+    "effective_date": "2025-12-01"
+  },
+  "https://apac.studio.chubb.com/static/v2-life/studio/hk/aeon/wise-choice/pweb-wc/docs/WiseChoice_product_brochure_tc.pdf": {
+    "role": "brochure",
+    "cross_check_for": "life-chubb-life",
+    "version": "網上渠道 P149/TC/0723/HD",
+    "sha256": "98b72f36a66d6e274b98e2efab143940e7399dd0ac76b8b30bb7610491ada8bf",
+    "checked_at": "2026-12-24",
+    "source_url": "https://apac.studio.chubb.com/v2-life/hk/aeon/wise-choice/pweb-wc/zh-Hant-HK?localeId=zh-Hant-HK?utm_source=referral&utm_medium=chubb_website",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "官網及報價頁的 PDF 雜湊不同，四頁正文按頁正規化後一致。"
+  },
+  "https://www.chubb.com/content/dam/chubb-sites/chubb/hk-en/pdf/wisechoice_p149_en_0723.pdf": {
+    "role": "brochure",
+    "cross_check_for": "life-chubb-life",
+    "version": "P149/EN/0723（07/2023）",
+    "sha256": "8d3be3c90621dfe7f4298e7ff20850fb90cfa0511651d3d3cda364d9d4136892",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.chubb.com/hk-en/personal/wisechoice-term-life-protector.html",
+    "pages": [
+      2
+    ],
+    "note": "英文小冊尾段續保與 NB408/23.07 相符，中文小冊相反。"
+  }
+}

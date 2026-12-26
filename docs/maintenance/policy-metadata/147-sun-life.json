@@ -1,0 +1,80 @@
+{
+  "/docs/brochures/sun-life-stand-by-you-en-0825.pdf": {
+    "role": "brochure",
+    "version": "9010295-E/08-2025",
+    "effective_date": null,
+    "note": "第6頁註1限非手術後復康，19頁深度和海拔界線與中文用字有別。",
+    "sha256": "a8d3ae4a9b09178b6defdd0b9bae5659da88fee498842a3b30c7343e22d0b129"
+  },
+  "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf": {
+    "role": "brochure",
+    "version": "9010295-C/08-2025",
+    "effective_date": null,
+    "note": "第11頁三個年齡組，未列各格付款週期；第12–13頁保障表；完整合約向永明索取。",
+    "sha256": "cdd9355be638906a34c347b513b8dda3541760f63e869bc1b6f684ec2c209789"
+  },
+  "/docs/brochures/sunlife-hk-stand-by-you-surgery-schedule.pdf": {
+    "role": "other",
+    "version": "官網現連手術分類表（30頁）",
+    "effective_date": null,
+    "note": "只核手術類別，第12頁前十字韌帶重建術為大型。按常守護本身運動、傷害及醫療條件核賠。",
+    "sha256": "8a582f9ccd7757f82809c1edccb7cdb2c8f10ea82286fb90aa20dcf5670873a1"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/ClientOffer_EN.pdf": {
+    "role": "promotion",
+    "cross_check_for": "accident-sun-life",
+    "version": "2026 Q4 英文客戶優惠",
+    "sha256": "3fbee25383121876e6585b8a7c3c6ee7fcd4df994036dacbf0b5bf8fb1950f59",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/accident-and-disability/stand-by-you/",
+    "pages": [
+      14,
+      15,
+      23,
+      24
+    ],
+    "note": "現連第四季優惠，只核一般條件及常守護第72至80條，不作永久價格。"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_ClientOffer_EN.pdf": {
+    "role": "promotion",
+    "cross_check_for": "accident-sun-life",
+    "version": "2024-11 至 2025-03 常守護舊優惠（英）",
+    "sha256": "b0c9ae173a933e04a84dfa23208d675051b82f6eed9412d4e1e4db9198fb5b75",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_ClientOffer_EN.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "同一歷史例的英文對照，並非現行推廣或費率證明。"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_ClientOffer_TC.pdf": {
+    "role": "promotion",
+    "cross_check_for": "accident-sun-life",
+    "version": "2024-11 至 2025-03 常守護舊優惠",
+    "sha256": "74d199abaf8c2b308e5cee00cb0639074f29dcf71e4bfe5ca96b52f3712b4c38",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_ClientOffer_TC.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "只用於核對歷史35歲計劃1年繳示例，已過推廣期，不能推出現行表所有付款頻率。"
+  },
+  "https://www.sunlife.com.hk/en/insurance/health/accident-and-disability/stand-by-you/": {
+    "role": "web",
+    "version": "常守護英文產品頁",
+    "effective_date": null,
+    "note": "12月26日直接核對中英頁同列2026年12月31日截止，依所連第四季優惠冊第72至80條確認申請、繕發和回贈限制。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/": {
+    "role": "web",
+    "version": "常守護中文產品頁",
+    "effective_date": null,
+    "note": "產品冊、運動手術表及季度宣傳單張來源。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

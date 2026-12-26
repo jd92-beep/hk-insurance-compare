@@ -1,0 +1,194 @@
+{
+  "/docs/brochures/vhis-s00045-01-000-01-zh.pdf": {
+    "sha256": "2c5020e882366dd2b6b797bfdee1341274d2a024acbe73629d3bdd9f5662f1f0",
+    "role": "policy",
+    "version": "S00045-01-000-01",
+    "effective_date": "2021-05-21",
+    "note": "2026-07-17 終止自願醫保提供者註冊，政府停更，只供現有保單續保。存檔條款第 29 頁列年度限額，另看兩份補充及個人批註。"
+  },
+  "/docs/brochures/vhis-s00045-01-000-01-standard-premium.pdf": {
+    "sha256": "3e9f1a533d4bc36db98c33b64095fda6be77037585d9f0ad85e5627a81fd8bf1",
+    "role": "premium",
+    "version": "S00045-01-000-01 歷史年費表（未列生效日）",
+    "effective_date": null,
+    "note": "2026-07-17 終止自願醫保提供者註冊，政府停更，只供現有保單續保。表列 0–99 歲，按已屆年齡；與公司通知第7題續保表完全相同，非個人續保報價。"
+  },
+  "/docs/brochures/vhis-s00045-hospital.pdf": {
+    "role": "policy",
+    "version": "醫院定義補充",
+    "effective_date": "2023-04-01",
+    "note": "香港 S00045 歷史資料。2023-04-01 起，醫院定義納入指定香港公營及持牌私營醫院，護理、人員及機構限制仍適用。",
+    "supplement_for": "S00045-01-000-01"
+  },
+  "/docs/brochures/vhis-s00045-tax.pdf": {
+    "role": "policy",
+    "version": "稅項補充",
+    "effective_date": "2022-03-01",
+    "note": "香港 S00045 歷史資料。2022-03-01 起，合資格費用包括相關增值稅及商品與服務稅，已退還部分不賠。",
+    "supplement_for": "S00045-01-000-01"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-PlanDoc-e.pdf": {
+    "role": "policy",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "S00045 EN",
+    "sha256": "9001f7a271c88f42e79af1e2caf0e98818d9a635dbb2061b323a9ddcc0feb162",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+    "pages": [
+      30,
+      48,
+      49,
+      50
+    ],
+    "note": "保障表及意外補充。"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-VATGST-e.pdf": {
+    "role": "policy",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "2022-03-01 VAT / GST",
+    "sha256": "b3ff93c17d3cf810c68aa0aabe1481e8926d14ce1650be04e1fa5bd5abceecd1",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+    "pages": [
+      1
+    ],
+    "note": "歷史稅項補充英本。"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-Hospital-Definition-e.pdf": {
+    "role": "policy",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "2023-04-01 Hospital",
+    "sha256": "1df444368db51a73eac36e1124610900cf8efd31f392ed3805720bd4ddd3dea2",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+    "pages": [
+      1
+    ],
+    "note": "歷史醫院定義補充英本。"
+  },
+  "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20230329/Policy%20Provisions%20-%20ZA%20VHIS_EN_20230309_33312.pdf": {
+    "role": "policy",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "ZA VHIS EN 20230309",
+    "sha256": "f65fe0f73cf0f1b619ba09f80f22963d32d99b0c803152946faa22230ccea13b",
+    "checked_at": "2026-12-26",
+    "source_url": "https://app.za.group/en/banca/detail/299005",
+    "pages": [
+      33,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "note": "英文整合版；保障表與政府英本逐項比對，末附補充二、三。"
+  },
+  "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20230329/Policy%20Provisions%20%20-%20ZA%20VHIS_ZH_20230309%20(Clean)_33333.pdf": {
+    "role": "policy",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "ZA 自願醫保 ZH 20230309",
+    "sha256": "f7595b3c88eeac7f76f05f664957a80f5d179c7a5cf67456887a34ad3816bdf1",
+    "checked_at": "2026-12-26",
+    "source_url": "https://app.za.group/hk/banca/detail/299005",
+    "pages": [
+      31,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "note": "中文整合版，部分字型及補充三編號欄有缺，按政府條款及另列補充定位。"
+  },
+  "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20240531/ProductBrochure-ZA_VHIS_ZH_Banca_202405_50362.pdf": {
+    "role": "brochure",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "VS1-001-TC 銀行版 202405",
+    "sha256": "d578b5a76b46b1c6d2a53f504bd8c3b1da996ba07ed1ea873821ebd1411a865f",
+    "checked_at": "2026-12-26",
+    "source_url": "https://app.za.group/hk/banca/detail/299005",
+    "pages": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "note": "銀行歷史小冊投保年齡及保障，不代表仍可投保。"
+  },
+  "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20240531/ProductBrochure-ZA_VHIS_EN_Banca_202405_50360.pdf": {
+    "role": "brochure",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "ZA VHIS EN Banca 202405",
+    "sha256": "29ea68e2257c01e0abb0f71e3ba50bc6011f2c1552018f421639049adcf55747",
+    "checked_at": "2026-12-26",
+    "source_url": "https://app.za.group/en/banca/detail/299005",
+    "pages": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "note": "銀行歷史小冊。"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-StandardPremium-e.pdf": {
+    "role": "premium",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "S00045 歷史費表 EN",
+    "sha256": "ebf6d504da642b12f72e37d4f293521bd2083fdd6c4ec8d822142bdf89fef8ee",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "中英歷史表按每個已屆年齡及性別核對 200 個年費。未列生效日。"
+  },
+  "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210528/ZA-VHIS_Standard_Premium_Chi_4426.pdf": {
+    "role": "premium",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "S00045 歷史費表 TC",
+    "sha256": "3e9f1a533d4bc36db98c33b64095fda6be77037585d9f0ad85e5627a81fd8bf1",
+    "checked_at": "2026-12-26",
+    "source_url": "https://app.za.group/hk/banca/detail/299005",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "中英歷史表按每個已屆年齡及性別核對 200 個年費。未列生效日。"
+  },
+  "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210528/ZA-VHIS_Standard_Premium_Eng_4425.pdf": {
+    "role": "premium",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "S00045 歷史費表 EN",
+    "sha256": "ebf6d504da642b12f72e37d4f293521bd2083fdd6c4ec8d822142bdf89fef8ee",
+    "checked_at": "2026-12-26",
+    "source_url": "https://app.za.group/en/banca/detail/299005",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "中英歷史表按每個已屆年齡及性別核對 200 個年費。未列生效日。"
+  },
+  "https://cdn.zaticdn.com/if/ipage/prd/data/agreement/zh_HK/1002538.html": {
+    "role": "web",
+    "cross_check_for": "vhis-S00045",
+    "compared_to": "S00045",
+    "version": "ZA 自願醫保更新通知 1002538",
+    "sha256": "b3fd0a651f6f130671256eb68937e07b253e55c9de14439b4da8a55e5b32f811",
+    "checked_at": "2026-12-26",
+    "source_url": "https://bank.za.group/agreement/html/zh_HK/1002538",
+    "note": "通知及第2、4、7題：現有保單依約續保，不隨政府其後修訂更新；第7題連出的續保表與政府存檔相同，不作個人報價。"
+  }
+}

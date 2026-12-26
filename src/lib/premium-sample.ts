@@ -1,0 +1,99 @@
+import type { PremiumSample, Product } from "../types/insurance";
+import { calendarDate, pastOrToday } from "./calendar-date.ts";
+import { hideUnavailablePremium, isReferenceOnlyProduct } from "./product-availability.ts";
+
+const AGE_COLUMNS = ["age30", "age55", "age59", "age60"] as const;
+export type SampleColumn = typeof AGE_COLUMNS[number] | "noAge";
+
+function isSampleColumn(key: string): key is SampleColumn {
+  return key === "noAge" || AGE_COLUMNS.some(age => key === age);
+}
+
+/** Keep the website and downloaded comparison on the actual observed ages. */
+export function sampleColumns(sample: PremiumSample): SampleColumn[] {
+  if (sample.rows[0]?.noAge !== undefined) return ["noAge"];
+  return AGE_COLUMNS.filter(key => sample.rows.some(row => row[key] !== undefined));
+}
+
+function positiveMoney(n: unknown): n is number {
+  return typeof n === "number" && n > 0 && Number.isSafeInteger(Math.round(n * 100)) && Math.round(n * 100) / 100 === n;
+}
+
+const nonempty = (s: unknown): s is string => typeof s === "string" && !!s.trim();
+
+function officialSource(value: unknown, sources: string[]) {
+  if (!nonempty(value) || !sources.includes(value)) return false;
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password;
+  } catch { return false; }
+}
+
+export function validPremiumSample(value: unknown, sources: string[]): value is PremiumSample {
+  if (!value || typeof value !== "object") return false;
+  const s = value as PremiumSample;
+  if ((s.illustration !== undefined && (s.illustration !== true || s.method !== "published-table")) ||
+    !calendarDate(s.checked) || !nonempty(s.scenario) || !nonempty(s.conditions) ||
+    !["official-calculator", "published-table", "form-default", "official-display"].includes(s.method) ||
+    !["HKD", "USD"].includes(s.currency) || !officialSource(s.source, sources) ||
+    !Array.isArray(s.rows) || !s.rows.length) return false;
+  return s.rows.every(r => r && nonempty(r.plan) && (r.tier === undefined || nonempty(r.tier)) &&
+    (r.source === undefined || officialSource(r.source, sources)) &&
+    (r.tariffOnly === undefined || (r.tariffOnly === true && s.method === "published-table" && nonempty(r.tier) && r.noAge !== undefined && !!r.evidence?.noAge)) &&
+    (r.evidence === undefined || (s.method === "published-table" && !!r.evidence &&
+      typeof r.evidence === "object" && !Array.isArray(r.evidence) &&
+      Object.entries(r.evidence).every(([key, ref]) =>
+        isSampleColumn(key) &&
+        r[key] !== undefined && typeof ref === "string" && /^[a-f0-9]{1,16}$/.test(ref)))) &&
+    ((s.method !== "form-default" && s.method !== "official-display") || r.noAge !== undefined) &&
+    Object.keys(r).every(key => !/^age\d+$/.test(key) || isSampleColumn(key)) &&
+    (r.noAge !== undefined
+      ? positiveMoney(r.noAge) && AGE_COLUMNS.every(key => r[key] === undefined)
+      : AGE_COLUMNS.some(key => r[key] !== undefined) &&
+        AGE_COLUMNS.every(key => r[key] === undefined || positiveMoney(r[key])))) &&
+    new Set(s.rows.map(r => r.plan)).size === s.rows.length &&
+    s.rows.every(r => (r.noAge === undefined) === (s.rows[0].noAge === undefined));
+}
+
+function selectSample(product: Product, sample?: PremiumSample, tier?: string): PremiumSample | null {
+  if (!sample || product.record_status !== "active" || hideUnavailablePremium(product) || isReferenceOnlyProduct(product) || !pastOrToday(sample.checked) ||
+    !validPremiumSample(sample, product.source_urls)) return null;
+  const rows = sample.rows.filter(r => !tier || (r.tier ?? r.plan) === tier);
+  if (!rows.length) return null;
+  const source = rows.every(r => r.source === rows[0].source) ? rows[0].source ?? sample.source : sample.source;
+  return { ...sample, source, rows };
+}
+
+export function premiumSample(product: Product, tier?: string): PremiumSample | null {
+  return selectSample(product, product.premium_sample, tier);
+}
+
+// Never fold quotes from another channel into the base tariff or its sorting keys.
+export function premiumExamples(product: Product, tier?: string): PremiumSample[] {
+  const trials = Array.isArray(product.premium_trials) ? product.premium_trials : [];
+  return [premiumSample(product, tier), ...trials.map(t =>
+    t?.method === "official-calculator" ? selectSample(product, t, tier) : null
+  )].filter((s): s is PremiumSample => s !== null);
+}
+
+export function sampleTitle(s: PremiumSample) {
+  if (s.illustration) return "官方小冊子保費個案";
+  if (s.method === "official-display") return "官網標示保費";
+  if (s.method === "form-default") return "官網預設保費";
+  return s.method === "official-calculator" ? "官網試算例子" : "公開保費表例子";
+}
+
+/** Presentation only: the observation date is not a coverage or tariff date. */
+export function sampleTimeContext(s: PremiumSample) {
+  if (s.illustration) return "香港時間查核日唔等於個案投保日期；請核對小冊子個案條件。";
+  if (s.method === "published-table") return "香港時間查核日唔等於費表生效日期；請核對適用版本。";
+  if (s.method === "official-display") return "金額為香港時間查核日官網顯示例子，現時金額及條件可能不同。";
+  if (s.method === "form-default") return "金額為香港時間查核日的官網預設值，並非個人報價。";
+  return "金額為香港時間查核日試算快照；如列出的行程或生效日期已過，請按目前日期重新核對。";
+}
+export function sampleAmount(s: PremiumSample, amount?: number) {
+  if (amount === undefined) return "未取得";
+  return (s.currency === "HKD" ? "HK$" : "US$") + amount.toLocaleString("en-US", {
+    minimumFractionDigits: Number.isInteger(amount) ? 0 : 2, maximumFractionDigits: 2,
+  });
+}

@@ -11,10 +11,10 @@ two age columns per page), so the parser is deliberately strict:
     decided unambiguously the page is skipped;
   * the document must yield a contiguous run of ages with plausible values.
 
-Anything that fails is reported and left out, unless an individually reviewed extraction matches
+Unresolved failures prevent publishing a partial grid. A reviewed extraction must match
 both the current registry URL and the downloaded document hash. Monthly-only tables retain their
 monthly payment basis and are never presented as annual-payment quotes.
-Requires `pdftotext` (poppler). Usage: python3 scripts/build_vhis_flexi_premiums.py [--skip-download]
+Requires `pdftotext` (poppler). Usage: python3 scripts/build_vhis_flexi_premiums.py [--skip-download | --mirrors]
 """
 
 import argparse
@@ -60,6 +60,17 @@ def row_groups(line):
     toks = [(m.start(), m.end(), m.group()) for m in re.finditer(r"\S+", line)]
     if not toks or not AGE_TOKEN.match(toks[0][2]):
         return None
+    # A paired table can show unavailable values (e.g. smoker ages under 18)
+    # in the left age group while the right age group is valid. Preserve the
+    # original x positions for mode matching, and do not turn dashes into zero.
+    # Restrict this to exactly two blanks followed by a later age and two
+    # numeric payment columns; otherwise reject the row as before.
+    if (len(toks) == 6 and AGE_TOKEN.match(toks[0][2])
+            and toks[1][2] == toks[2][2] == "-"
+            and AGE_TOKEN.match(toks[3][2])
+            and age_of(toks[0][2]) < age_of(toks[3][2]) <= 130
+            and all(MONEY.match(t[2].rstrip("*")) for t in toks[4:])):
+        toks = toks[3:]
     groups, cur = [], None
     for i, (st, en, t) in enumerate(toks):
         nxt = toks[i + 1][2] if i + 1 < len(toks) else None
@@ -103,11 +114,44 @@ def parse_page(page, inherited=None):
     lines = page.splitlines()
     data = [(i, row_groups(l)) for i, l in enumerate(lines)]
     data = [(i, g) for i, g in data if g]
-    if len(data) < 8:
+    if not data:
         return None, inherited
     header = "\n".join(lines[: data[0][0]])
     cols = mode_columns(header) or (inherited or [])
-    if not cols:
+    # A single annual heading can be centred over the whole four-column table.
+    # Apply it to every column only when all rows and both labelled plan types
+    # unambiguously establish this layout; mixed modes keep positional logic.
+    four_column_annual = (
+        bool(mode_columns(header)) and {mode for _, mode in cols} == {"annual"}
+        and bool(re.search(r"Basic plan", header, re.I))
+        and bool(re.search(r"Policy rider", header, re.I))
+        and all(len(groups) == 1 and len(groups[0][1]) == 4 for _, groups in data)
+    )
+    if len(data) < 8:
+        # A final entry-age continuation can contain only one renewal row
+        # (e.g. TopCare age 127). Don't drop that cohort's higher premiums,
+        # but don't interpret examples or unlabelled fragments as a schedule.
+        ages = [groups[0][0] for _, groups in data]
+        if not (inherited and four_column_annual
+                and re.search(r"\bAttained\s+Age\b", header, re.I)
+                and re.search(r"\byears at Policy commencement\b", header, re.I)
+                and re.findall(r"\b(?:fe)?male\b", header.lower()) == ["male", "female"] * 2
+                and all(lines[i].strip().startswith(str(groups[0][0]) + "*") for i, groups in data)
+                and ages == list(range(ages[0], ages[0] + len(ages)))):
+            return None, inherited
+    # Some tables put ages 0–49 and 50–99 side by side under ONE centred
+    # annual label. Matching by distance to it drops the entire right half.
+    paired_sex_annual = (
+        bool(mode_columns(header)) and {mode for _, mode in cols} == {"annual"}
+        and len(re.findall(r"\bAttained\s+Age\b", header, re.I)) == 2
+        and re.findall(r"\b(?:fe)?male\b", header.lower()) == ["male", "female"] * 2
+        and all(len(groups) == 2 and groups[0][0] < groups[1][0]
+                and all(len(values) == 2 for _, values in groups) for _, groups in data)
+        and len({age for _, groups in data for age, _ in groups}) == 2 * len(data)
+    )
+    if four_column_annual or paired_sex_annual:
+        is_annual = lambda x: True  # noqa: E731
+    elif not cols:
         # no payment-mode label at all: only a single-mode schedule is safe to read as annual
         if re.search(r"Monthly|月繳|半年|季繳|Quarterly|Half", header, re.I):
             return None, inherited
@@ -168,36 +212,62 @@ def reviewed_fallback(level, pdf, overrides):
     return dict(override)
 
 
+def resolve_schedule(level, pdf, text, overrides):
+    """Use an explicitly prioritised review only for its exact source and bytes."""
+    override = overrides.get(level["cert_no"], {})
+    if override:
+        # A generic extraction of a different issue can look valid but lose
+        # form, currency, entry ages or the monthly-only payment basis.
+        reviewed = reviewed_fallback(level, pdf, overrides)
+        if not reviewed:
+            return None, "reviewed URL or PDF changed"
+        return reviewed, None
+    return parse_doc(text)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--skip-download", action="store_true")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--skip-download", action="store_true")
+    mode.add_argument("--mirrors", action="store_true", help="read checked-in government PDFs offline, not the live site")
     args = ap.parse_args()
-    CACHE.mkdir(parents=True, exist_ok=True)
+    mirrors = {}
+    if args.mirrors:
+        manifest = json.loads((REPO / "docs/review/pdf-version-evidence.json").read_text())
+        mirrors = {row["document_url"]: REPO / "public" / key.lstrip("/")
+                   for key, row in manifest.items() if row.get("document_url") and key.startswith("/docs/brochures/")}
+    else:
+        CACHE.mkdir(parents=True, exist_ok=True)
     registry = json.loads(REGISTRY.read_text())
     overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
-    levels = [(p["cert_base"], l) for p in registry["flexi_products"] if p.get("status") != "withdrawn" for l in p["levels"]]
+    levels = [lv for p in registry["flexi_products"] for lv in p["levels"] if lv["status"] != "withdrawn"]
     flexi, failures = {}, Counter()
-    for base, lv in levels:
-        pdf = CACHE / f'{lv["cert_no"]}.pdf'
-        if not (args.skip_download and pdf.exists()):
+    for lv in levels:
+        pdf = mirrors[lv["premium_doc_url"]] if args.mirrors else CACHE / f'{lv["cert_no"]}.pdf'
+        if not args.skip_download and not args.mirrors:
             urllib.request.urlretrieve(lv["premium_doc_url"], pdf)
-        txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout
-        parsed, why = parse_doc(txt)
-        if not parsed:
-            parsed = reviewed_fallback(lv, pdf, overrides)
+        if not pdf.is_file():
+            raise FileNotFoundError(f"Missing cached premium schedule: {pdf}")
+        txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+        parsed, why = resolve_schedule(lv, pdf, txt, overrides)
         if parsed:
             parsed["source"] = lv["premium_doc_url"]
             effective = re.search(r"Effective Date\s*\(DD/MM/YYYY\)\s*:\s*(\d{1,2})/(\d{1,2})/(\d{4})", txt, re.I)
             if effective:
                 day, month, year = effective.groups()
-                parsed["effective_date"] = f"{int(year):04}-{int(month):02}-{int(day):02}"
+                printed = f"{int(year):04}-{int(month):02}-{int(day):02}"
+                if parsed.get("effective_date", printed) != printed:
+                    raise ValueError(f'Conflicting premium date: {lv["cert_no"]}')
+                parsed["effective_date"] = printed
             flexi[lv["cert_no"]] = parsed
         else:
-            failures[why or "unknown"] += 1
+            failures[(lv["cert_no"], why or "unknown")] += 1
+    if not levels or failures or len(flexi) != len(levels):
+        raise ValueError(f"Not replacing flexi schedules with incomplete data: {dict(failures)}")
     data = json.loads(OUT.read_text())
     data["flexi"] = flexi
-    data["source"]["flexi_note"] = "靈活計劃：由各級別官方標準保費表抽取保費；個別月繳表另行標示。範圍涵蓋性別／吸煙習慣／基本計劃或附加契約等欄位。"
-    OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n")
+    data["source"]["flexi_note"] = "靈活計劃按各認可級別官方費表列示，月繳不當年繳。基本及附加保費分開，金額可因性別、吸煙習慣、生日及首次投保年齡而異。"
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     print(f"flexi levels parsed: {len(flexi)} / {len(levels)}; skipped: {dict(failures)}")
 
 

@@ -4,11 +4,11 @@ import { useInsuranceData } from "@/providers/InsuranceDataProvider";
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
 
 const CLAUSES = [
-  "資料（保費、保障、條款等）摘錄自保險公司官方網站及文件，僅供參考比較。",
+  "保費、保障同條款摘要只供比較。分銷商資料、第三方託管文件同歷史版本唔代表保險公司現行報價。",
   "快照日期以頁面為準；公司可隨時更新，本站唔保證即時、完整或準確。一切以官方最新文件及正式保單為準。",
-  "本站唔係持牌中介人，唔提供保險意見、唔賣保險、唔收投保費用。投保前請向持牌中介人或保險公司查詢，並細閱條款。",
-  "「官網即時報價」指公司按個人資料報價；本站唔估算保費。優惠須有官方來源、條件及有效日期先顯示。",
-  "使用本站資料引致嘅損失，本站概不負責。",
+  "本站提供資料整理及比較，唔提供個人投保建議。投保前請向持牌保險中介人或保險公司查詢，並細閱條款。",
+  "保費例子只適用於列明嘅條件，唔係個人報價；相關渠道是否提供即時報價須另行確認。優惠須有來源、條件及有效日期先顯示。",
+  "實際承保、保費及索償結果以適用保單及保險公司決定為準。",
 ];
 
 /**
@@ -50,9 +50,9 @@ export default function DisclaimerCard() {
             className="mt-8 flex flex-wrap items-center gap-3 border-t pt-5"
             style={{ borderColor: "rgba(217,142,4,.28)" }}
           >
-            <span className="chip bg-amber text-paper">資料快照：{generatedAt}</span>
+            <span className="chip bg-amber text-paper">目錄整理日期：{generatedAt}</span>
             <span className="text-small text-ink-soft">
-              資料來源：各保險公司官方網站及官方文件
+              資料來源：政府、保險公司、分銷商及第三方公開資料
             </span>
           </div>
         </motion.div>

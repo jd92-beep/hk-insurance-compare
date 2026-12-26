@@ -16,14 +16,32 @@ export function compareCertificates(left: string, right: string) {
   return certificateOrder.compare(left, right);
 }
 
+/** An exact full certificate link identifies one level, not the whole plan. */
+export function filterExactCertificate<T extends { cert_no: string }>(levels: T[], query: string): T[] {
+  const value = query.trim().toUpperCase();
+  return /^F\d{5}-\d{2}-\d{3}-\d{2}$/.test(value)
+    ? levels.filter(level => level.cert_no.toUpperCase() === value)
+    : levels;
+}
+
 export function lowerStandardPremium(premium: StandardAt | null, sex: "male" | "female"): PremiumRank | null {
+  if (premium?.renewalOnly || premium?.eligibilityUncertain || premium?.channelConflict || premium?.disputedSex === sex || premium?.period === "monthly") return null;
   const cell: AgeCell = premium?.[sex] ?? null;
   if (cell == null) return null;
   return { currency: "HKD", value: typeof cell === "number" ? cell : cell[0] };
 }
 
 export function lowerFlexiPremium(premium: FlexiAt | null): PremiumRank | null {
-  return !premium || premium.period === "monthly" ? null : { currency: premium.currency, value: premium.min };
+  if (!premium || premium.period === "monthly" || premium.disputed || premium.channelConflict ||
+      premium.riderOnly || premium.invalidForms) return null;
+  // Rank new business on the price of a basic policy, not the additional
+  // amount for a rider or the price for someone who enrolled younger.
+  const cohort = premium.formPrices?.find(row => !row.renewal);
+  if (premium.formPrices?.length && !cohort) return null;
+  const values = premium.policyRates;
+  const basic = values ? values.slice(0, values.length / 2) : cohort?.amounts.slice(0, 2);
+  const value = basic?.length ? Math.min(...basic) : premium.laterEntryMinimum ?? premium.min;
+  return { currency: premium.currency, value };
 }
 
 function comparePremiums(left: PremiumRank | null, right: PremiumRank | null, direction: number) {

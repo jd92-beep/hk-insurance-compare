@@ -41,3 +41,17 @@ export async function loadVerifiedPdf(url: string, signal: AbortSignal): Promise
   signal.throwIfAborted(); await verifyPdfBytes(bytes,expected); signal.throwIfAborted();
   return bytes;
 }
+
+/** A user-selected file stays local; it is never sent to the issuer or server. */
+export async function loadVerifiedLocalPdf(file: Blob, url: string, signal: AbortSignal): Promise<Uint8Array<ArrayBuffer>> {
+  const expected = mirroredPdfHash(url);
+  if (!expected) throw new Error("此文件未列入本站版本清單，無法核對本機檔案。");
+  signal.throwIfAborted();
+  if (file.size > MAX_PDF_BYTES) throw new Error("PDF 超出安全閱讀大小，請使用原檔連結。");
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  signal.throwIfAborted();
+  if (bytes.byteLength !== file.size) throw new Error("本機檔案讀取不完整，請重新選擇。");
+  await verifyPdfBytes(bytes, expected);
+  signal.throwIfAborted();
+  return bytes;
+}

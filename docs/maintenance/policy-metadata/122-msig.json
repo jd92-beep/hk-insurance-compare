@@ -1,0 +1,64 @@
+{
+  "/docs/brochures/msig-ihome-ihmad04.pdf": {
+    "role": "policy",
+    "version": "IHMAD04 / IHMAD04_CHI；P226、P229 及附加條款",
+    "effective_date": null,
+    "note": "IHM-A 三個下載入口實得同一37頁檔；網址 20250108 不是生效日。英文1–17頁優先，中文18–35頁為意譯，附頁36–37頁。",
+    "sha256": "c08d1be94cc4b75677dac67d45c2152b3d6775611a18f42d0b0cc436b8c05a38"
+  },
+  "/docs/brochures/msig-ihome_insurance_brochure_jul_2026.pdf": {
+    "role": "brochure",
+    "version": "H1048 (GL/07-26)",
+    "effective_date": null,
+    "note": "中英文官網連結 _1、_0 同檔；保障第4–7頁、保費第8頁及自負額第9頁。",
+    "sha256": "eb82a323b28d482a83541b27a1a3d3b77a9946628ccd9c28fd78d25a56d2cb9f"
+  },
+  "https://insure.msig.hk/Direct/en/home-insurance": {
+    "role": "web",
+    "version": "MSIG iHome 香港",
+    "effective_date": null,
+    "note": "同頁英文，透過 IHM-A 取得條款",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/Direct/zh/home-insurance": {
+    "role": "calculator",
+    "version": "MSIG iHome 香港",
+    "effective_date": null,
+    "note": "網上家居計劃選擇、推廣和保費",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/Direct/zh/home-insurance/quote": {
+    "role": "calculator",
+    "version": "MSIG Direct 網上報價｜iHome",
+    "effective_date": null,
+    "note": "須知列 iHome 樓齡少於50年，表單的「50年或以下」不等於承保確認。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/en/personal-insurance/ihome-insurance": {
+    "role": "web",
+    "version": "MSIG iHome 香港",
+    "effective_date": null,
+    "note": "英文版及 H1048 原檔",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/zh-hant/personal-insurance/ihome-domestic-helper-insurance": {
+    "role": "web",
+    "version": "MSIG iHome 香港",
+    "effective_date": null,
+    "note": "附家傭選項，注意面積末列文字差異",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/zh-hant/personal-insurance/ihome-insurance": {
+    "role": "web",
+    "version": "MSIG iHome 香港",
+    "effective_date": null,
+    "note": "家居財物 A／B 年費、保障及自負額；不同於舊 node/6031",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "checked_hk": "2026-12-26",
+  "as_of": "2026年11月30日",
+  "sources": {
+    "standard-plans.csv": {
+      "url": "https://www.vhis.gov.hk/public/data/standard-plans.csv",
+      "bytes": 30694,
+      "sha256": "5808c9f4ae539795bb23aad1a06e0a430dd30700ea36102c9216ab3f608a9cbf"
+    },
+    "flexi-plans.csv": {
+      "url": "https://www.vhis.gov.hk/public/data/flexi-plans.csv",
+      "bytes": 483348,
+      "sha256": "f226d1a8bb2e632932acbcd9d90815a0008e875aef18e2c705fae5ff44a2685f"
+    },
+    "premium-male.xlsx": {
+      "url": "https://www.vhis.gov.hk/doc/en/information_centre/Standard_Plan_Premium_Summary_Male.xlsx",
+      "bytes": 48510,
+      "sha256": "39de32b4d80f01c5d20b83d906d269403579b42e3674f536b2a62c09d2d8e2b9"
+    },
+    "premium-female.xlsx": {
+      "url": "https://www.vhis.gov.hk/doc/en/information_centre/Standard_Plan_Premium_Summary_Female.xlsx",
+      "bytes": 50524,
+      "sha256": "497cd452725a0515df98fa7071b01789fc816ee1359d5ddb32345694747ccd78"
+    }
+  },
+  "registry": {
+    "standard_plan_count": 33,
+    "flexi_product_count": 70,
+    "flexi_level_count": 546,
+    "total_cert_bases": 103
+  },
+  "pdf_check": {
+    "verification": "HTTP 200 and PDF SHA-256 equal to mirrors",
+    "started_utc": "2026-12-26T00:07:20.699381+00:00",
+    "last_request_utc": "2026-12-26T00:24:37.425465+00:00",
+    "count": 1158,
+    "ordered_json_sha256": "9092494cdff8a0df660d01b11a23123bc2e3f76f2f44c74a976fa3075ed6edbc"
+  },
+  "standard_rows": 6004,
+  "flexi_age_rows": 57666,
+  "flexi_both_forms": 55,
+  "flexi_rider_only": 59,
+  "offline_snapshots": {
+    "registry_json_sha256": "1a37830d2ad028a2ced4fecaa8a390db0d8dce3255255cfd5b245f841276f860",
+    "premiums_json_sha256": "f3dca2f3336aff039728658fc2b04399e483af3b38cee452edd555189438df56",
+    "flexi_overrides_json_sha256": "fcd00a347dcfbd8563096911f98adfe0a5b7b15fac5939e15e1247823ec1c003",
+    "provenance": "2026-12-26 government parsed registry and validated premium snapshot; offline hashes do not establish current government status. Registry and premiums JSON include the DATA.GOV.HK attribution. Excluding that field reproduces the checked data byte-for-byte."
+  }
+}

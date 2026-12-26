@@ -1,0 +1,47 @@
+{
+  "/docs/brochures/generali-hk-bravo-travel-brochure-en-aug24.pdf": {
+    "role": "brochure",
+    "version": "AH/BTJ/EN/AUG24",
+    "effective_date": null,
+    "note": "香港正式CMS，p1三等級自尊貴至標準、各三欄，全年中欄不適用。單次1–30日及郵輪附加、額外天數和全年個人與家庭另核。p2限額，郵輪限單次尊貴另購。冊碼非費率生效日。",
+    "sha256": "b64aa0845236ace9bcf2e22e2216c07165c047dd2169bcc9fea900f6345ec85b"
+  },
+  "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf": {
+    "role": "policy",
+    "version": "BTJ/202505",
+    "effective_date": null,
+    "note": "香港忠意旅遊保，英文1–15、中文16–31。官網31頁全文與既有鏡像相符（NFKC、去空白與軟連字、恢復五處連字號後116,864字符；正規化文字 SHA-256 920bc6380847d55098cb6cf357887b8b07615d4b7b642de9f07ce95132a7f093）。檔案雜湊屬既有鏡像；非當日再下載原檔。核查4d與5a同因扣減、6g及一般檢疫除外、11頁懷孕意外例外。",
+    "sha256": "86ef4fad30ab252c4461d9a03b389d3777eff8f7c6ac7de4cb6145724ee810c2"
+  },
+  "https://bravo.generali.com.hk/gtravel1": {
+    "role": "calculator",
+    "version": "單張 Buy Now 二維碼",
+    "effective_date": null,
+    "note": "實際追蹤至 BRAVO 暫停服務通告，非永久停售證據。未提交投保資料。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.generali.com.hk/EN_US/campaign/bravo-notice": {
+    "role": "web",
+    "version": "BRAVO 維護通告",
+    "effective_date": null,
+    "note": "旅遊及人身意外投保入口核對時導往維護通知，網上報價暫停。單張列個人參考表價，非即時優惠成交價。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector": {
+    "role": "web",
+    "version": "Bravo Travel Protector",
+    "effective_date": null,
+    "note": "香港一般保險，非忠意人壽。重查產品入口是否有更新條款、批註或費表。",
+    "sha256": null
+  },
+  "https://www.generali.com.hk/file-library/ef32648f-e3c9-4aff-9f2e-a00f7bd0a515/BravoTravelProtector_brochure_0824_Chi_final.pdf": {
+    "role": "brochure",
+    "version": "AH/BTJ/CH/AUG24",
+    "effective_date": null,
+    "note": "繁中官網單張對照英文版；不混用其他渠道或測試站舊價。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  }
+}

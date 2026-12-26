@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { comparableAmount, comparableBest } from '../src/lib/comparable-amount.ts';
 import { limitGroups, limitRows } from '../src/lib/evidence-chart.ts';
-const product=(id,limit)=>({id,insurer:'TEST',insurer_zh:'測試',product_name:id,product_name_zh:id,coverage:[{item:'醫療',limit}]});
+const product=(id,limit)=>({id,record_status:'active',insurer:'TEST',insurer_zh:'測試',product_name:id,product_name_zh:id,coverage:[{item:'醫療',limit,source_url:'https://example.test/source',quote:'synthetic evidence fixture'}]});
 test('conditional or negative prose cannot become an unconditional cap',()=>{
  for(const raw of ['不保：每年 HK$500','每年 HK$100（只限指定醫院）','每年 HK$100 或全數賠償','每年 HK$100 subject to approval','每年 HK$100 (except US)','每年HK$100 − 自負額']) assert.equal(comparableAmount(raw),null,raw);
 });
@@ -37,4 +37,11 @@ test('negative unlimited mentions are not presented as unlimited protection',()=
  assert.equal(limitRows([product('no','並非無上限')],'醫療')[0].status,'unsupported');
  assert.equal(limitRows([product('mixed','每年HK$100萬，終身無上限')],'醫療')[0].status,'unsupported');
  assert.equal(limitRows([product('yes','無上限（受條款限制）')],'醫療')[0].status,'unlimited');
+});
+test('unverified or non-active summaries cannot become numeric chart claims',()=>{
+ const unverified=product('unverified','每人每年 HK$200');
+ delete unverified.coverage[0].quote;
+ assert.equal(limitRows([unverified],'醫療')[0].status,'unsupported');
+ const archived=product('archive','每人每年 HK$200');archived.record_status='archived';
+ assert.equal(limitRows([archived],'醫療')[0].status,'unsupported');
 });

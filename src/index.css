@@ -110,6 +110,12 @@
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
     }
+    /* PDF.js rotates the text layer and counter-rotates individual runs.
+       Even a one-frame transition can capture a vertical box before both
+       transforms settle, leaving a permanent mark on the wrong row. */
+    .textLayer, .textLayer * {
+      transition-duration: 0s !important;
+    }
   }
 }
 

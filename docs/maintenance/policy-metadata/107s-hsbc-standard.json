@@ -1,0 +1,67 @@
+{
+  "/docs/brochures/vhis-s00042-tax.pdf": {
+    "sha256": "da63a2009956ed96159cd92a79f6786324515ee599f9a188182216e5a71ab70d",
+    "role": "policy",
+    "version": "稅項補充",
+    "effective_date": "2021-12-06",
+    "note": "符合條款的醫療服務費可包括相關增值稅及商品服務稅，已退還的稅款除外。核對公司合併檔第43頁。",
+    "supplement_for": "S00042-01-000-02"
+  },
+  "/docs/brochures/vhis-s00042-hospital.pdf": {
+    "sha256": "00ec9a93259e16d611fcb34098dbaac3982ab68eedd2305b75bd15822bba613f",
+    "role": "policy",
+    "version": "醫院定義補充",
+    "effective_date": "2023-02-06",
+    "note": "醫院定義包括香港指定公營及持牌私營醫院，人員及場所用途等限制仍適用。核對公司合併檔第44頁。",
+    "supplement_for": "S00042-01-000-02"
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/medical/vhis/standard/policy-provisions.pdf": {
+    "role": "policy",
+    "version": "S00042-01-000-02 滙豐保單條款含兩補充",
+    "effective_date": "2021-03-29",
+    "sha256": "56ff24ed66d3fdf3470ebe7a51c610e9011b077c458d686268424742062b5d9b",
+    "note": "公司列 -02 適用於2021-03-29起申請，主條款對照政府2021年3月版，2026-11-30為名冊及保費日期。補充在合併檔尾，與政府兩份各一頁的補充對照。",
+    "cross_check_for": "vhis-S00042",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/standard/",
+    "compared_to": "S00042",
+    "checked_at": "2026-12-24",
+    "pages": [
+      30,
+      43,
+      44
+    ]
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/medical/vhis/standard/premium-table-without-levy.pdf": {
+    "role": "premium",
+    "version": "S00042-01-000-02 滙豐標準保費表",
+    "effective_date": "2026-11-30",
+    "sha256": "2752dab8e21644a831e3bd0f4e1d554b1aa5a5bbf6667006d5d8ff688d87c1f1",
+    "note": "2026-11-30生效，0至99歲男／女年費與政府雙語表及兩份政府Excel AI欄200個金額一致。",
+    "cross_check_for": "vhis-S00042",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/standard/",
+    "compared_to": "S00042",
+    "checked_at": "2026-12-24",
+    "pages": [
+      1
+    ]
+  },
+  "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/medical/vhis/standard/2026-nov-product-brochure.pdf": {
+    "role": "brochure",
+    "version": "滙豐2026年11月標準計劃產品冊",
+    "effective_date": null,
+    "sha256": "fef85a3fe00b4ced7526ad01ce23a3e92bd3d602b032d403325d78429fd5c595",
+    "note": "核對投保年齡及渠道，非個人核保報價。",
+    "cross_check_for": "vhis-S00042",
+    "source_url": "https://www.hsbc.com.hk/zh-hk/insurance/products/medical-and-critical-illness/vhis/standard/",
+    "compared_to": "S00042",
+    "checked_at": "2026-12-24",
+    "pages": []
+  },
+  "/docs/brochures/vhis-s00042-01-000-02-zh.pdf": {
+    "sha256": "d6eb99e5d9a915b63d3cd4d934176c199b4a7ab1cdf4dcaf0166e2d6588297ac",
+    "role": "policy",
+    "version": "S00042-01-000-02",
+    "effective_date": "2021-03-29",
+    "note": "2021年3月版，-02 公司列明適用於2021-03-29起申請，另見兩份補充。2026-11-30為費率及名冊資料生效，並非主條款重寫。"
+  }
+}

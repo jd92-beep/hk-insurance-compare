@@ -139,7 +139,7 @@ export default function FamilyResearchPanel() {
       </div>
 
       <p className="mt-5 text-xs leading-relaxed text-ink-faint">
-        制度資料整理 · 非中介人 · 唔提供個人投保建議。
+        只整理制度資料，唔提供個人投保建議。
       </p>
     </section>
   );

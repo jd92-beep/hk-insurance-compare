@@ -337,7 +337,7 @@ function Catalogue({
     {/* 頁面底部快照日期與資料備註（依用戶指示移至頁底） */}
     <footer className="site-container mt-12 pb-6">
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-paper-2/70 px-5 py-3.5 text-sm text-ink-soft">
-        <span>資料快照日期：<strong className="font-grotesk font-bold text-ink">{generatedAt}</strong>（整理自官方文件快照；唔代表現行版本已逐條核實）</span>
+        <span>目錄整理日期：<strong className="font-grotesk font-bold text-ink">{generatedAt}</strong>（唔係保單生效日；個別來源、版本及核對日期見產品頁）</span>
         <Link to="/data-quality" className="font-semibold text-jade underline">查看覆核狀態與方法</Link>
       </div>
     </footer>

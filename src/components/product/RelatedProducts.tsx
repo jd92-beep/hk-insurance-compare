@@ -1,8 +1,10 @@
+import { publicSourceLink } from "@/lib/public-source-link";
 import { motion } from "framer-motion";
 import { ArrowRight, Check, ExternalLink, FileText, Plus } from "lucide-react";
 import { Link, useNavigate } from "react-router";
 import type { Product } from "@/types/insurance";
 import { categoryColor } from "@/lib/categories";
+import { isReferenceOnlyProduct, pendingIdentity } from "@/lib/product-availability";
 import { useCompare } from "@/providers/CompareProvider";
 import PriceRangeBar from "@/components/PriceRangeBar";
 import StampBadge from "@/components/StampBadge";
@@ -18,7 +20,7 @@ function CompactProductCard({ product }: { product: Product }) {
   const compare = useCompare();
   const color = categoryColor(product.category);
   const inTray = compare.has(product.id);
-  const sourceUrl = product.source_urls?.[0];
+  const sourceUrl = publicSourceLink(product.source_urls?.[0])?.url;
 
   return (
     <article
@@ -56,7 +58,7 @@ function CompactProductCard({ product }: { product: Product }) {
           style={{ borderColor: "var(--line)" }}
         >
           <div className="flex items-center gap-3 text-small text-ink-faint">
-            <span className="inline-flex items-center gap-1" title="官方文件">
+            <span className="inline-flex items-center gap-1" title="文件資料">
               <FileText size={13} />
               {product.documents_found?.length ?? 0}
             </span>
@@ -68,7 +70,7 @@ function CompactProductCard({ product }: { product: Product }) {
                 onClick={(e) => e.stopPropagation()}
                 className="inline-flex items-center gap-1 font-medium text-jade hover:underline"
               >
-                官方來源
+                資料來源
                 <ExternalLink size={12} />
               </a>
             )}
@@ -111,7 +113,7 @@ export default function RelatedProducts({
   catName: string;
 }) {
   const related = categoryProducts
-    .filter((p) => p.id !== current.id)
+    .filter((p) => p.id !== current.id && !isReferenceOnlyProduct(p) && !pendingIdentity(p))
     .sort((a, b) => Number(b.premium_available) - Number(a.premium_available))
     .slice(0, 6);
 

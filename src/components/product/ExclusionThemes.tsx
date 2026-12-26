@@ -1,5 +1,4 @@
 import { deriveExclusionThemes, EXCLUSION_THEMES_NOTE } from "@/lib/exclusion-themes";
-import type { ExclusionThemeSourceProduct } from "@/lib/exclusion-themes";
 import { cn } from "@/lib/utils";
 
 /**
@@ -7,21 +6,22 @@ import { cn } from "@/lib/utils";
  * ranking, never “stricter/looser”. Always shows original excerpt strings.
  */
 export default function ExclusionThemes({
-  product,
+  exclusions,
   compact = false,
   className,
 }: {
-  product: ExclusionThemeSourceProduct;
+  exclusions: string[];
   compact?: boolean;
   className?: string;
 }) {
-  const themes = deriveExclusionThemes(product);
+  // Coverage and general conditions often contain identical words for payable benefits.
+  const themes = deriveExclusionThemes({ exclusions });
   if (themes.length === 0) {
     return (
       <div className={cn("space-y-2", className)}>
         <p className="text-sm font-semibold text-ink-soft">不保主題檢索</p>
         <p className="text-base leading-relaxed text-ink-soft">
-          摘要未見明顯主題字眼。未命中唔等於受保；仍要核對保單原文不保事項。
+          暫未有可分類嘅不保節錄。
         </p>
         <p className="text-sm leading-relaxed text-ink-faint">{EXCLUSION_THEMES_NOTE}</p>
       </div>
@@ -50,7 +50,8 @@ export default function ExclusionThemes({
           </li>
         ))}
       </ul>
-      <div className={cn("space-y-3", compact && "text-sm")}>
+      <details className={cn("space-y-3", compact && "text-sm")}>
+        <summary className="cursor-pointer py-2 font-semibold text-jade">按主題睇不保節錄</summary>
         {themes.map((theme) => (
           <section key={theme.themeId} aria-label={`${theme.label}字面節錄`}>
             <h4 className="text-base font-bold text-ink">{theme.label}</h4>
@@ -70,7 +71,7 @@ export default function ExclusionThemes({
             </ul>
           </section>
         ))}
-      </div>
+      </details>
       <p className="text-sm leading-relaxed text-ink-faint">{EXCLUSION_THEMES_NOTE}</p>
     </div>
   );

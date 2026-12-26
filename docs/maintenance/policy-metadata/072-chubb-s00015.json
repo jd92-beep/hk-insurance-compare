@@ -1,0 +1,50 @@
+{
+  "/docs/brochures/vhis-s00015-transfer.pdf": {
+    "role": "other",
+    "version": "保單轉移公告",
+    "effective_date": "2023-12-01",
+    "note": "香港 S00015 歷史資料。2023-12-01 起，舊編號轉至 S00044-01-000-03，並非原有保單自動失效。"
+  },
+  "/docs/brochures/vhis-s00015-hospital.pdf": {
+    "role": "policy",
+    "version": "醫院定義補充",
+    "effective_date": "2023-04-01",
+    "note": "香港 S00015 歷史資料。2023-04-01 起，醫院定義納入指定香港公營及持牌私營醫院，護理、人員及機構限制仍適用。",
+    "supplement_for": "S00015-01-000-02"
+  },
+  "/docs/brochures/vhis-s00015-tax.pdf": {
+    "role": "policy",
+    "version": "稅項補充",
+    "effective_date": "2022-03-01",
+    "note": "香港 S00015 歷史資料。2022-03-01 起，自生效日起招致、符合條款的醫療費用，可包括相關增值稅及商品與服務稅。",
+    "supplement_for": "S00015-01-000-02"
+  },
+  "https://www.chubb.com/content/dam/chubb-sites/chubb-com/hk-en/personal/chubb-vhis-standard-plan/documents/pdf/vh_vb_nb383.23.04_tc_sample.pdf": {
+    "role": "policy",
+    "cross_check_for": "vhis-S00015",
+    "compared_to": "S00015",
+    "version": "NB383/23.04",
+    "sha256": "d75f5d777fe8b95eb13c920502b2cd51a401c7967d846c2d19e1f176f473255b",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.chubb.com/hk-zh/personal/chubb-vhis-standard-plan.html",
+    "pages": [
+      71,
+      72
+    ],
+    "note": "舊公司樣本另附增值稅及醫院定義補充。"
+  },
+  "https://www.chubb.com/content/dam/chubb-sites/chubb-com/hk-zh/personal/chubb-vhis-standard-plan/documents/pdf/chubb-vhis-standard-plan-tc.pdf": {
+    "role": "brochure",
+    "cross_check_for": "vhis-S00015",
+    "compared_to": "S00015",
+    "version": "安達標準計劃舊冊，歷史費表",
+    "sha256": "284a1cbc6c590efb15946443416b8f6d1b5f21d4530f2e7203ce349a3eb91ee7",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.chubb.com/hk-zh/personal/chubb-vhis-standard-plan.html",
+    "pages": [
+      13
+    ],
+    "note": "舊冊第13頁保費表列明日期（不是小冊整體生效日），金額與政府2022-10表相同；只供續保註腳由表齡81歲開始，政府舊表為82歲。",
+    "effective_date": "2022-10-01"
+  }
+}

@@ -1,11 +1,15 @@
+import { publicSourceLink } from "@/lib/public-source-link";
+import ProductRecordState from "@/components/ProductRecordState";
 import VerifiedPromotion from "@/components/VerifiedPromotion";
 import { quotePathway } from "@/lib/quote-pathway";
+import { Link } from "react-router";
 import { ExternalLink } from "lucide-react";
 import type { Product } from "@/types/insurance";
 import { useCategories } from "@/providers/InsuranceDataProvider";
 import HarbourBanner from "@/components/HarbourBanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CompareCTA from "@/components/product/CompareCTA";
+import PlanOfficialLinks from "@/components/product/PlanOfficialLinks";
 
 /** 超長產品名（多計劃並列）門檻 — product.md 附錄 4 */
 const LONG_NAME = 40;
@@ -48,8 +52,10 @@ export default function ProductHeader({ product, scopeName }: { product: Product
   const { isSeries } = series;
   const tiers = product.plan_tiers ?? [];
   const sources = product.source_urls ?? [];
+  const firstSource = publicSourceLink(sources[0]);
 
   const { buyUrl, buyLabel } = quotePathway(product);
+  const choosePlan = !scopeName && !!product.plan_official_urls;
   const plans = series.planNames.length ? series.planNames : tiers;
 
   return (
@@ -63,6 +69,7 @@ export default function ProductHeader({ product, scopeName }: { product: Product
           ]}
         />
         <h1 className="[overflow-wrap:anywhere]">{series.title}</h1>
+        <ProductRecordState product={product} />
         {!isSeries && (
           <p className="break-words">
             {product.insurer_zh} {product.insurer}
@@ -83,25 +90,29 @@ export default function ProductHeader({ product, scopeName }: { product: Product
         )}
         {!scopeName && <VerifiedPromotion product={product} />}
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-          <CompareCTA productId={product.id} fromPlan={!!scopeName} className="w-full sm:w-auto" />
-          {buyUrl && (
+          {product.canonical_product_id ? (
+            <Link className="btn-primary min-h-11" to={`/product/${encodeURIComponent(product.canonical_product_id)}`}>
+              查看正確分類的保障及保費
+            </Link>
+          ) : <CompareCTA productId={product.id} fromPlan={!!scopeName} className="w-full sm:w-auto" />}
+          {choosePlan ? <PlanOfficialLinks product={product} /> : buyUrl && (
             <a
               href={buyUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-1.5 font-bold text-jade underline-offset-4 hover:underline"
             >
-              {buyLabel ?? "往官網即時報價／核對"} <ExternalLink size={16} aria-hidden="true" />
+              {scopeName && product.plan_official_urls ? "睇該計劃官網" : buyLabel ?? "官方計劃及查詢途徑"} <ExternalLink size={16} aria-hidden="true" />
             </a>
           )}
-          {sources[0] && sources[0] !== buyUrl && (
+          {!choosePlan && firstSource && firstSource.url !== buyUrl && (
             <a
-              href={sources[0]}
+              href={firstSource.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-1.5 font-bold text-jade underline-offset-4 hover:underline"
             >
-              睇官方資料 <ExternalLink size={16} aria-hidden="true" />
+              {firstSource.sourcePageOnly ? "睇官方來源頁" : "睇來源資料"} <ExternalLink size={16} aria-hidden="true" />
             </a>
           )}
         </div>

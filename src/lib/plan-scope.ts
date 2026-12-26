@@ -2,7 +2,7 @@ import type { Product } from "../types/insurance";
 import { parseProductPlanTiers, type PlanTierItem } from "../components/product/plan-parser.ts";
 
 export type ScopedPlanText = { kind: "tier" | "shared"; text: string };
-type Field = "coverage" | "premium" | "term";
+type Field = "coverage" | "premium" | "premium-note" | "term";
 
 const contextOnly = /^(?:自選|另設|同系列另有|同系列其他|其他(?:相關|危疾)|附加保障|官方名單|職業類別\d+[:：]|計劃\s*[A-Z\d]+(?:及|或)\s*[A-Z\d]+可加購)/i;
 
@@ -33,10 +33,11 @@ function splitOutsideParentheses(text: string, delimiters: string): string[] {
 }
 const currency = "(?:HK\\$|HKD|US\\$|USD|CNY|RMB|港幣|港元|\\$)";
 const amount = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:[萬億])?";
+const excludedTierValue = /^(?:不適用|不保|不承保|不包括)$/;
 const uncovered = "不適用|不承保|不保|未核實|待核實";
 const valueLead = new RegExp(`^(?:${currency}\\s*\\d|\\d{1,3}[日天]\\s*${currency}|${amount}(?=\\s|$|[萬億元%/])|${uncovered}|無上限|不設限額|全數賠償|實際費用|按實際|只供|(?:每|最高|每日|每年|每宗|每次|每程|年繳|月繳|約|低至|自負額|不設)\\S)`, "i");
 const amountToken = new RegExp(`^(${currency}\\s*)?(${amount}(?:%|元)?|不適用|不承保|不保)(?=\\s|$|\\(|起|[,.，。])`, "i");
-const commonEnding = /^(?:受(?:保單|分項|條款|總限額|個別)|以(?:保單|官方|實際)|須|金額未包|保費(?:不含|未包)|[\d]+歲(?:或)?(?:以下|以上)(?:為相應|最高賠償額為所選)|隨行兒童一般為上述保障額|住院房間及膳食每日|適用住院或意外強制隔離條件|實際(?:保費|價格)|詳見|等候期)|^[(].*[)]$/;
+const commonEnding = /^(?:受(?:保單|分項|條款|總限額|個別)|以(?:保單|官方|實際)|須|附加契約未計基本保單保費|金額未包|保費(?:不含|未包)|[\d]+歲(?:或)?(?:以下|以上)(?:為相應|最高賠償額為所選)|隨行兒童一般為上述保障額|住院房間及膳食每日|適用住院或意外強制隔離條件|實際(?:保費|價格)|詳見|等候期)|^[(].*[)]$/;
 const rowCondition = /^(?:受(?:保單|分項|條款|總限額)|[\d]+歲(?:或)?(?:以下|以上)(?:為相應|最高賠償額為所選)|隨行兒童一般為上述保障額|適用住院或意外強制隔離條件|實際保費及優惠以官方報價為準)/;
 const allPlans = /(?:^(?:所有|全部|各個?|任何)\s*(?:計劃|級別)(?:均|皆|同樣|通用|\s*[:：])|(?:所有|全部)\s*(?:計劃|級別)(?:適用|相同|共用|\s*\))$)/;
 const unknown = /未核實|待核實|未收錄|未提供|保費待查|請向保險公司|實時報價|即時報價/;
@@ -48,6 +49,12 @@ function labelMap(tiers: readonly PlanTierItem[]) {
   for (const tier of tiers) {
     const short = tier.name.split(/\s+(?=[A-Za-z])|[(（]/, 1)[0];
     const names = [tier.name, short, tier.fullName.split(/[（(]/, 1)[0], tier.code ?? ""];
+    // Different issuers can share a VHIS name; only bind the exact name + base
+    // from a registered tier, never a foreign or unqualified duplicate name.
+    if (tier.isVhis && tier.code) {
+      const officialName = tier.fullName.split(/[：:]/, 1)[0].trim();
+      if (officialName) names.push(`${officialName} ${tier.code}`);
+    }
     const alias = tier.name.match(/^(?:Plan\s*|計劃\s*)([A-Z]|\d{1,2})\b/i);
     if (alias) {
       names.push(`計劃 ${alias[1]}`, `計劃${alias[1]}`, `Plan ${alias[1]}`);
@@ -140,26 +147,107 @@ function listValue(text: string, index: number, count: number) {
   return [prefix, money, suffix].filter(Boolean).join(" ");
 }
 
+// A full stop inside a labelled paragraph can introduce a sublimit or an
+// exclusion. Keep that qualification with the paragraph, but never inherit
+// a price, a new tier, or an amount on its own from a previous sentence.
+function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, field: Field) {
+  const chunks: string[] = [];
+  for (const block of splitOutsideParentheses(text.normalize("NFKC"), ";\n")) {
+    let paragraph = false;
+    for (const sentence of splitOutsideParentheses(block, "。").map(normalize).filter(Boolean)) {
+      const named = namedClause(sentence, labels);
+      const heading = sentence.includes(":") &&
+        (allPlans.test(sentence) || sentence.startsWith("適用條件:") || !!named?.id);
+      // A count of covered diseases is a qualifier, not a price or a bare benefit.
+      const diseaseCount = /^\d{1,3}種(?:兒童)?疾病/.test(sentence);
+      if (paragraph && !heading && !named &&
+          (diseaseCount || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
+          !(/^只(?:限|適用)/.test(sentence) && [...labels.keys()].some(label =>
+            label.length > 1 && sentence.toLowerCase().includes(label))) &&
+          !sentence.includes(":") && !legendAtStart(sentence, labels, field) &&
+          ![...labels.keys()].some(label => label.length > 1 && sentence.toLowerCase().includes(label))) {
+        chunks[chunks.length - 1] += "。" + sentence;
+      } else {
+        chunks.push(sentence);
+        paragraph = field !== "premium" && heading && !excludedTierValue.test(named?.value ?? "");
+      }
+    }
+  }
+  return chunks;
+}
+
 /** Scope only explicitly associated values; unlabelled amounts stay in the overview. */
 export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly PlanTierItem[], field: Field = "coverage"): ScopedPlanText | null {
   if (!text?.trim() || /^\s*(?:未核實|待核實|未收錄|未提供)/.test(text)) return null;
+  if (field === "premium-note") {
+    // Explicitly labelled conditions may apply to a family of plans, but not a
+    // separate buildings-only policy. Never treat these notes as sortable prices.
+    const notes = splitOutsideParentheses(normalize(text), "。;").map(normalize).filter(Boolean);
+    const noteLabels = new Map([...labelMap(tiers)].sort(([a], [b]) => b.length - a.length));
+    if (notes.length && notes.every(note => /^(?:所有計劃均適用|計劃 ?[A-Z\d]+(?:、[A-Z\d]+)+):/.test(note) ||
+        !!namedClause(note, noteLabels)?.id)) {
+      const own = notes.flatMap(note => scopePlanText(note, tier, tiers, "term") ?? []);
+      return own.length ? { kind: own.some(x => x.kind === "tier") ? "tier" : "shared",
+        text: own.map(x => x.text).join("；") } : null;
+    }
+    return scopePlanText(text, tier, tiers, "premium");
+  }
   const labels = new Map([...labelMap(tiers)].sort(([a], [b]) => b.length - a.length));
-  const chunks = splitOutsideParentheses(text.normalize("NFKC"), ";。\n").map(normalize).filter(Boolean);
+  // In the featured single-trip row the trip type prefixes both named
+  // amounts; the sentence after them is a condition, not a third amount.
+  if (field === "coverage" && text.startsWith("單次旅程：")) {
+    const single = text.match(/^單次旅程：標準計劃 (HK\$[\d,]+)；基本計劃 (HK\$[\d,]+)。(海外住院[^；。$]+。)$/);
+    if (single && labels.get("標準計劃") && labels.get("基本計劃") &&
+        labels.get("標準計劃") !== labels.get("基本計劃") && !/標準計劃|基本計劃/.test(single[3])) {
+      const amount = labels.get("標準計劃") === tier.id ? single[1] : labels.get("基本計劃") === tier.id ? single[2] : null;
+      return amount ? { kind: "tier", text: "單次旅程：" + amount + "。" + single[3] } : null;
+    }
+  }
+  // One contract can explicitly cover several named plans. Never infer
+  // membership from a range, or apply a series price to all those plans.
+  if (field === "term" || field === "coverage") {
+    const joint = normalize(text).match(/^共同條款\(([^():;]+)\):\s*([^;。]+)。?$/);
+    if (joint) {
+      const ids = joint[1].split("、").map(name => labels.get(name.trim().toLowerCase()));
+      return ids.length > 1 && ids.every(Boolean) && new Set(ids).size === ids.length &&
+        ids.includes(tier.id) && !unknown.test(joint[2]) && !/\/\s*(?:HK\$|US\$|\$)/i.test(joint[2]) &&
+        !joint[2].split(/[,、/]/).some(part => namedClause(part.trim(), labels))
+        ? { kind: "tier", text: joint[2] } : null;
+    }
+    // A malformed contract group must not fall through to individual clauses.
+    if (normalize(text).startsWith("共同條款(")) return null;
+  }
+  // A condition can name a subset within a family, e.g. "系列+ 計劃 1、2、3".
+  // Only accept an explicit, fully resolved list; never infer a range, or
+  // spread an amount across plans in the premium or benefit tables.
+  if (field === "term") {
+    const group = normalize(text).match(/^((?:[^:;、]+ )?計劃 ?)([A-Z\d]+(?:、[A-Z\d]+)+):\s*([^;]+)$/);
+    if (group) {
+      const ids = group[2].split("、").map(code => labels.get((group[1] + code).toLowerCase()));
+      return ids.every(Boolean) && new Set(ids).size === ids.length && ids.includes(tier.id) &&
+        !unknown.test(group[3]) ? { kind: "tier", text: group[3] } : null;
+    }
+  }
+  const chunks = scopeClauses(text, labels, field);
   const parts: string[] = [];
   const shared: string[] = [];
   let inherited: string[] | undefined;
   let last: "tier" | "shared" | undefined;
+  let conditionContinuation = false;
   for (const chunk of chunks) {
     const context = chunk.match(/^([^:]+):\s*(.*)$/);
     const contextRule = field === "premium" ? premiumContext : coverageContext;
-    const prefixed = context && contextRule.test(context[1]);
-    const inlineTrip = field === "premium" && !prefixed && chunk.match(/^(單次|全年)\s*(.*)$/);
+    // A full tier name such as 全年保障 is not a generic trip-type prefix.
+    const namedPeriod = field === "premium" && context && tiers.some(t => normalize(t.name) === context[1]);
+    const prefixed = context && !namedPeriod && contextRule.test(context[1]);
+    const inlineTrip = field === "premium" && !prefixed && !namedPeriod && chunk.match(/^(單次|全年)\s*(.*)$/);
     const prefix = prefixed ? context[1] : inlineTrip ? inlineTrip[1] : "";
     const value = prefixed ? context[2] : inlineTrip ? inlineTrip[2] : chunk;
     const legend = legendAtStart(value, labels, field);
     if (legend) inherited = legend.ids;
     const ageSubrow = value.includes("/") && /^(?:年齡|年屆|\d+\s*(?:歲|歲至|至|日))/.test(value);
     if (inherited && (legend || ageSubrow)) {
+      conditionContinuation = false;
       const position = inherited.indexOf(tier.id);
       const list = legend?.tail ?? value;
       const sameValue = legend && field !== "premium" && !list.includes("/") && valueLead.test(list) ? list : null;
@@ -175,6 +263,7 @@ export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly 
     }
     const named = labelledClauses(value, labels);
     if (named.length) {
+      conditionContinuation = false;
       last = undefined;
       inherited = undefined;
       for (const clause of named) {
@@ -183,16 +272,43 @@ export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly 
           anotherPlanStarts(clause.value.slice(match.index + 1), tier.id, labels));
         const own = (comma ? clause.value.slice(0, comma.index) : clause.value).trim();
         if (own.split(/[(]/).slice(1).some(part => anotherPlanStarts(part, tier.id, labels))) continue;
-        parts.push(prefix && !/^(?:不適用|不保|不承保)$/.test(own) ? `${prefix}：${own}` : own);
+        parts.push(prefix && !excludedTierValue.test(own) ? `${prefix}：${own}` : own);
         last = "tier";
       }
       continue;
     }
     const foreignQualifier = chunk.split(/[(,，]/).slice(1).some(part => anotherPlanStarts(part, tier.id, labels));
     const explicitlyShared = allPlans.test(chunk) || (tiers.length === 2 && /兩個計劃均適用/.test(chunk));
+    // A separately labelled qualification belongs to the preceding set of
+    // amounts or terms. Don't attach it to a missing or excluded tier.
+    if ((field === "coverage" || field === "term") && /^適用條件:/.test(chunk) && parts.length && !foreignQualifier &&
+        !excludedTierValue.test(parts[parts.length - 1])) {
+      parts.push(chunk);
+      last = "tier";
+      conditionContinuation = true;
+      inherited = undefined;
+      continue;
+    }
+    // Preserve an immediately following, explicitly worded restriction. Do
+    // not infer a new plan, free-standing amount or optional product from it.
+    if (conditionContinuation && last === "tier" && !foreignQualifier &&
+        /^(?:不保|不包括|不承保|自負|除外|須|必須|逾期)/.test(chunk) &&
+        !chunk.includes(":") && !/(?:其他|另(?:有|設|購)|自選)(?:計劃|級別|保障)/.test(chunk) &&
+        ![...labels.keys()].some(label => label.length > 1 && chunk.toLowerCase().includes(label))) {
+      parts.push(chunk);
+      inherited = undefined;
+      continue;
+    }
+    conditionContinuation = false;
     if (field !== "premium" && explicitlyShared && !unknown.test(chunk) && !foreignQualifier) {
       shared.push(chunk);
       last = "shared";
+    } else if (last === "shared" && !foreignQualifier &&
+        !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|部分計劃|其他計劃|只限(?:部分|指定|特定)計劃|自選|另(?:有|設|購))/i.test(chunk) &&
+        ![...labels.keys()].some(label => label.length > 1 && chunk.toLowerCase().includes(label))) {
+      // Semicolons can continue an explicitly all-plan condition; keep the
+      // qualification but never carry a new tier or standalone amount across.
+      shared.push(chunk);
     } else if (!foreignQualifier && (last && commonEnding.test(chunk) || parts.length && rowCondition.test(chunk))) {
       (last === "shared" ? shared : parts).push(chunk);
     } else {
@@ -200,6 +316,37 @@ export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly 
     }
     inherited = undefined;
   }
+  // Unlike a labelled benefit row, a standalone term has no item heading:
+  // a bare “不適用” would be a list entry with no identifiable subject.
+  if (field === "term" && !shared.length && parts.every(part => excludedTierValue.test(part))) return null;
   if (parts.length) return { kind: "tier", text: [...new Set([...parts, ...shared])].join("；") };
   return shared.length ? { kind: "shared", text: [...new Set(shared)].join("；") } : null;
+}
+
+/** Whether a selected-tier summary can hide part of an explicitly shared or
+ * mixed-tier statement. This is only a disclosure cue, never a price or claim. */
+export function needsCrossTierOriginal(text: string, scoped: string | null | undefined, tiers: readonly PlanTierItem[], field: Field): boolean {
+  if (!text?.trim() || tiers.length < 2) return false;
+  const labels = new Map([...labelMap(tiers)].sort(([a], [b]) => b.length - a.length));
+  const pieces = splitOutsideParentheses(normalize(text), ";。\n").map(normalize).filter(Boolean);
+  const compact = (value: string) => normalize(value).toLowerCase().replace(/[\s;；。,:：()（）]/g, "");
+  const visible = compact(scoped ?? "");
+  if (field === "premium-note") {
+    const named = pieces.map(piece => namedClause(piece, labels)?.id).filter(Boolean);
+    if (new Set(named).size > 1 && pieces.some(piece => !namedClause(piece, labels) && !visible.includes(compact(piece)))) return true;
+  }
+  let shared = false;
+  for (const piece of pieces) {
+    if (allPlans.test(piece) || (tiers.length === 2 && /兩個計劃均適用/.test(piece)) ||
+        ((field === "coverage" || field === "term") && /^適用條件:/.test(piece) &&
+          !!scoped && !excludedTierValue.test(normalize(scoped)))) {
+      shared = true;
+      if (!visible.includes(compact(piece))) return true;
+    } else if (namedClause(piece, labels)) {
+      shared = false;
+    } else if (shared && compact(piece).length >= 7 && !visible.includes(compact(piece))) {
+      return true;
+    }
+  }
+  return false;
 }

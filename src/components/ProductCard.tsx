@@ -1,3 +1,5 @@
+import { publicSourceLink } from "@/lib/public-source-link";
+import ProductRecordState from "@/components/ProductRecordState";
 import MatchRank from "@/components/category/MatchRank";
 import type { CategoryRank } from "@/lib/category-ranking";
 import type { HomeRankedProduct } from "@/lib/homeRanking";
@@ -27,6 +29,7 @@ import { handleCardClickNavigation } from "@/lib/card-navigation";
 import {
   deriveCardSellingPoints,
   deriveCardPlanTiers,
+  pendingIdentity,
 } from "@/lib/product-card-data";
 import { quotePathway } from "@/lib/quote-pathway";
 import VerifiedPromotion from "@/components/VerifiedPromotion";
@@ -100,11 +103,7 @@ export default function ProductCard({
                   {product.insurer_zh}{" "}
                   <span className="font-grotesk">{product.insurer}</span>
                 </span>
-                {historical && (
-                  <span className="rounded bg-amber-wash px-1.5 py-0.5 text-[10px] font-bold text-amber">
-                    歸檔參考
-                  </span>
-                )}
+                <ProductRecordState product={product} />
               </p>
 
               {homeRank?.badge && (
@@ -151,8 +150,8 @@ export default function ProductCard({
             {!homeRank?.plan && (planTiersInfo.tiers.length > 0 || planTiersInfo.vhisCode) && (
               <p className="mt-1 line-clamp-1 text-[12px] text-ink-soft" title={planTiersInfo.tiers.join(" · ")}>
                 {planTiersInfo.vhisCode && <span className="mr-1.5 font-grotesk font-bold text-jade">{planTiersInfo.vhisCode}</span>}
-                {planTiersInfo.tiers.slice(0, 2).join(" · ")}
-                {planTiersInfo.totalTierCount > 2 && <span className="text-ink-faint"> 等 {planTiersInfo.totalTierCount} 個計劃</span>}
+                {planTiersInfo.vhisSummary ?? planTiersInfo.tiers.slice(0, 2).join(" · ")}
+                {!planTiersInfo.vhisSummary && planTiersInfo.totalTierCount > 2 && <span className="text-ink-faint"> 等 {planTiersInfo.totalTierCount} 個計劃</span>}
               </p>
             )}
           </div>
@@ -163,7 +162,9 @@ export default function ProductCard({
           {/* 核心保障賣點：手寫剔號 + 一行重點 */}
           {!sellingPoints.length && (
             <p className="border-t border-dashed pt-3 text-sm text-ink-soft">
-              {historical ? product.key_terms[0] : "未能確認對應香港保單，暫不列出保障賣點。"}
+              {historical && !pendingIdentity(product) && product.key_terms[0]
+                ? product.key_terms[0]
+                : "未能確認對應香港保單，暫不列出保障賣點。"}
             </p>
           )}
           {!homeRank?.plan && sellingPoints.length > 0 && (
@@ -174,7 +175,7 @@ export default function ProductCard({
                   <span className={cn("min-w-0 text-ink", idx > 0 && !expanded && "line-clamp-1")} title={`${sp.label}：${sp.text}`}>
                     <span className="font-bold">{sp.label}</span>
                     <span className="text-ink-soft"> {sp.text}</span>
-                    {sp.source && (idx === 0 || expanded) && <a href={sp.source} target="_blank" rel="noreferrer" className="ml-1 inline-flex align-middle text-jade" aria-label={sp.label + "原文（新分頁）"}><ExternalLink size={14} /></a>}
+                    {sp.source && (idx === 0 || expanded) && <a href={sp.evidenceLink ?? publicSourceLink(sp.source)?.url ?? `/documents?product=${encodeURIComponent(product.id)}`} target="_blank" rel="noreferrer" className="ml-1 inline-flex align-middle text-jade" aria-label={sp.label + "原文（新分頁）"}><ExternalLink size={14} /></a>}
                   </span>
                 </li>
               ))}
@@ -201,7 +202,8 @@ export default function ProductCard({
               >
                 <div className="flex items-center justify-between">
                   <h4 className="font-bold text-ink">{pathway.headline}</h4>
-                  {pathway.buyUrl && (
+                  {product.plan_official_urls ? <Link to={detailHref + "#pd-tiers"}
+                    onClick={e => e.stopPropagation()} className="font-bold text-jade underline">分計劃睇官網</Link> : pathway.buyUrl && (
                     <a
                       href={pathway.buyUrl}
                       target="_blank"
@@ -209,7 +211,7 @@ export default function ProductCard({
                       className="inline-flex items-center gap-1 font-bold text-jade hover:underline text-xs"
                       onClick={(e) => e.stopPropagation()}
                     >
-                      <span>前往官網報價</span>
+                      <span>官網資料及查詢</span>
                       <ExternalLink size={11} aria-hidden="true" />
                     </a>
                   )}
@@ -265,15 +267,14 @@ export default function ProductCard({
                   <h4>主要不保事項與限制</h4>
                 </div>
                 <p className="mt-1.5 leading-relaxed text-ink">
-                  {product.exclusions[0] ||
-                    "未提供完整不保事項；投保前已有病症、高危活動及合約生效等候期等除外條款以原文為準。"}
+                  {product.exclusions[0] || "未核對到適用嘅不保事項，唔代表全部受保。"}
                 </p>
                 <Link
                   to={detailHref}
                   className="mt-2 inline-flex min-h-8 items-center gap-1 font-bold text-jade underline"
                   onClick={(e) => e.stopPropagation()}
                 >
-                  <span>查看全部限制及官方 PDF 原文</span>
+                  <span>{pendingIdentity(product) ? "查看核對記錄" : "查看限制及資料來源"}</span>
                   <ArrowRight size={13} aria-hidden="true" />
                 </Link>
               </section>

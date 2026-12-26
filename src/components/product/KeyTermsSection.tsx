@@ -11,6 +11,8 @@ import type { ClauseSource } from "@/components/product/citation/clause-source";
 import type { CitationEntry } from "@/components/product/citation/citation-utils";
 import { GlossaryMoreLink, GlossaryText } from "@/components/guides/GlossaryTerm";
 import { cn } from "@/lib/utils";
+import { mentionsLifeCoolingOff } from "@/lib/cooling-off";
+import CoolingOffNote from "@/components/common/CoolingOffNote";
 
 const PREVIEW_LEN = 40;
 const QUART_CSS = `cubic-bezier(${EASE_IN_OUT_QUART.join(",")})`;
@@ -25,11 +27,13 @@ export default function KeyTermsSection({
   sourceLinks,
   citationEntries,
   scopeName,
+  category,
 }: {
   terms: string[];
   sourceLinks: ClauseSource[];
   citationEntries?: CitationEntry[];
   scopeName?: string;
+  category: string;
 }) {
   const [open, setOpen] = useState<ReadonlySet<number>>(() => new Set([0]));
 
@@ -41,6 +45,9 @@ export default function KeyTermsSection({
       return next;
     });
   };
+
+  const noteIndex = terms.findIndex((term, i) => mentionsLifeCoolingOff(category,
+    open.has(i) ? term : term.length > PREVIEW_LEN ? `${term.slice(0, PREVIEW_LEN)}…` : term));
 
   return (
     <div>
@@ -56,7 +63,7 @@ export default function KeyTermsSection({
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-15% 0px" }}
-        transition={{ staggerChildren: 0.06 }}
+        transition={{ staggerChildren: Math.min(0.06, 0.4 / Math.max(terms.length, 1)) }}
         className="hairline-t"
       >
         {terms.map((term, i) => {
@@ -124,6 +131,7 @@ export default function KeyTermsSection({
               <div className="ml-8">
                 <ClauseSourceLink source={sourceLinks[i]} claim={term} />
               </div>
+              {i === noteIndex && <CoolingOffNote />}
             </motion.li>
           );
         })}

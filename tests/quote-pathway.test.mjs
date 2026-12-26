@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { quotePathway, publishedPremiumRows, LIVE_QUOTE_BOUNDARY, QUOTE_PREP_ITEMS } from '../src/lib/quote-pathway.ts';
+import { quotePathway, quotePrepLabels, publishedPremiumRows, LIVE_QUOTE_BOUNDARY, QUOTE_PREP_ITEMS } from '../src/lib/quote-pathway.ts';
 import { parseInsuranceData } from '../src/lib/data-integrity.ts';
 
 const data = parseInsuranceData(JSON.parse(readFileSync('public/data/insurance-data.json', 'utf8')));
@@ -10,6 +10,17 @@ const byId = Object.fromEntries(data.products.map((p) => [p.id, p]));
 test('live-quote boundary never claims the site calculates premiums', () => {
   assert.ok(LIVE_QUOTE_BOUNDARY.siteDoesNotQuote.includes('唔提供即時保費試算'));
   assert.ok(QUOTE_PREP_ITEMS.length >= 4);
+});
+
+test('quote preparation is relevant to the product, not a medical checklist for every policy', () => {
+  for (const [category, need] of Object.entries({life: '保額', home: '樓齡', travel: '目的地', 'domestic-helper': '家傭', motor: '駕駛', pet: '品種', accident: '職業', 'critical-illness': '繳費'})) {
+    const labels = quotePrepLabels(category);
+    assert.ok(labels.some(s => s.includes(need)), category);
+    assert.doesNotMatch(labels.join(' '), /病房|公司醫保|認可編號/);
+    assert.equal(new Set(labels).size, labels.length);
+  }
+  assert.match(quotePrepLabels('medical').join(' '), /認可編號/);
+  assert.doesNotMatch(quotePrepLabels('top-up-medical').join(' '), /認可編號/);
 });
 
 test('reference-only AIG has no official quote CTA', () => {

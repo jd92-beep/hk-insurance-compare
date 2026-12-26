@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "insurer": "AIG",
+  "insurer_zh": "美亞保險",
+  "products": [
+    {
+      "id": "motor-aig",
+      "name": "美亞私家車保險（三保／Auto Select 全保）",
+      "category": "motor",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "Replaced mismatched windscreen extracts and wrong third-party page with 36 distinct verified links across the v3 summary, November 2025 policy and glass service leaflet. Separated third-party and comprehensive schedules, valuation, the strictly lower NCD threshold, excesses, cancellation and EB001–009 conditions. No promotion or universal premium asserted. 美亞舊報價跳轉曾回傳403，現已另驗新表入口200及見到真實車輛資料欄，網站已改直達。 兩項汽車全保 EB001／EB003 分別補上單張限額列，與同頁碼但不同文件的條款配對。 NCD另連EB004嚴格低於門檻及轉保條文；車匙分列單張、保單表、EB005自付及24小時報案。 第13條由只指向非記名司機短標題改為覆蓋第三者財物墊底費、年齡與經驗、累計和記名例外，兩級均列相應條件。 汽車全保 EB001：按第3頁補租車實付日額、失竊發現後48小時內報警、持牌租車公司發票及尋回或提前修妥終止。修正分級後遺漏報警條件，第三者險不套用。 切換汽車全保保留全損批註；一般市值及投保估值較低者、EB002首年例外均另設定位。",
+      "limits": "AIG product and quote pages differ on commercial use and minimum cancellation fee timing. Both are disclosed. The old wording URL was dead; used the current Auto product page link. Public quote landing page verified; automated requests to the downstream AIG submission form returned 403. No individual quote obtained; third-party examples are driver-specific. Second check: accessible form requires policyholder and all named drivers to confirm driving, health and claims declarations before applying. No declarations submitted or simulated rate published.",
+      "status": "active",
+      "version": "香港直購版本，小冊子 20240813 v3 及官網汽車全保頁所列私家車合約 Nov 2025；以簽發保單表、條款及批註為準。",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://buy.aig.com.hk/aigb2c/app/b2c-auto/View/AutoInfo.html?lang=tc"
+      ],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "9c70ad6fd8eadcaba6717b829487add31e367328cec81165d883be561c673121",
+      "field_hashes": {
+        "id": "d48c1401115e9522da1e108762ab05b6ac34d2790175dea855f158e60ed10359",
+        "category": "a2a729a161e62a2abe07c8706516055962d8a6b234e8d45c1f17657a76ef69b7",
+        "insurer": "3941f170ca9b19b3db46fd2d62d4d6112ce0b631890d1e1c1c3592bfbaa81bc5",
+        "insurer_zh": "8f8415ca3152450656574b3f9864dcb9c1320e6b09feee5a075d77ab6c7bd7f3",
+        "product_name": "3ab987fff3b1291b97a61373dff397aecdef1b63fb688dfeda4212edeaad6f15",
+        "product_name_zh": "a9b5e6f8e456ff4bc379723c79a333bddf32239efd09b709b6ba6c5b3fbff766",
+        "plan_tiers": "1117274d4d8431baef5fce03b5b3e843abbf80ddc94d48ea0dde3a7bed3e89a1",
+        "premium_range": "61bb06e7e95dabbca53d2ffa6955cd610be3c13edd1ee35798d327584c5dcb7b",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "01c1a342b44fedc60959fb773489029014618110bdb4fb09228cb5b043d0c52c",
+        "key_terms": "a7e956b5bad772ce61f85f80caf54beb71093b65401748e756ee160c5b1649f2",
+        "exclusions": "e12d8fc46102324f18dc83fa77e01c4921dcf7bdfbfe202139f26bd8b622509a",
+        "source_urls": "e796e6feede3c9ee15718d5f14f77afdadf74e9384bd6969dd63db9ffdf149ca",
+        "documents_found": "522fd92299820a5ad357e3697d71e38c4bc64945f920a6a6ac31dd1360a8aa88",
+        "official_buy_url": "cb21db88dd32f96c735f5253b68e59d317ff13aa0ebfb6301b87219fbea1338e",
+        "review_notes": "19c60d9b98da23ea6a7491f7d0b9e66dc6d45cd7e0a1dfd22eac79c23aae848d",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "source_document_version": "aa58bc10dffa35cd0a94f2830ec0f7671b0b67fc629c41a32206c02cd052cad6",
+        "note": "5c8d094433e9dbf3c9a49e6d78ca4ca84537c201ea8b762d083d92896fff7d4d",
+        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+      },
+      "documents": [
+        {
+          "local_path": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf",
+          "official_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/private-motor-car_may2017_nov2019_dec2024_nov2025-88-no-markup.pdf",
+          "source_url": "https://www.aig.com.hk/zh/personal/auto",
+          "sha256": "ed6f19c4069da4b33aac9ded1831ec8dc964cf5a9068ec56f5ce5ac2c19d9f7d",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "May 2017/Nov 2019/Dec2024/Nov2025",
+          "role": "policy",
+          "checked_at": "2026-12-19",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[1]",
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "citations[2]",
+            "citations[30]",
+            "citations[31]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
+            "citations[3]",
+            "citations[40]",
+            "citations[41]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[10]",
+            "coverage[1]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "key_terms[0]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[19]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[3]"
+          ],
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "note": "第1頁頁腳列 May 2017/Nov 2019/Dec2024/Nov2025；為文件版本標識，不等於個人保單生效日。",
+          "references": {
+            "coverage[4]": {
+              "page": 3,
+              "target": "全新車首年以新換舊保障",
+              "record_sha256": "c84016ab0dfb99a9e32727b2be7c28b290383bf722458b3b0333ddb746158792"
+            },
+            "coverage[5]": {
+              "page": 3,
+              "target": "「零」折舊維修零件",
+              "record_sha256": "e3cd2af9a7a436bb2be462f6470368a864300f69ed4a8d65ace3241dbac314e4"
+            },
+            "coverage[6]": {
+              "page": 3,
+              "target": "7天租車保障",
+              "record_sha256": "f16d2d2a2917ca717e98a82c7d92350c3ca5aec1ce632dc7b533b1b3ed05ba6a"
+            },
+            "coverage[7]": {
+              "page": 3,
+              "target": "擋風玻璃保障",
+              "record_sha256": "691ba3e078a6d6c7e3962dd717ee8724e8eee23bbe34938cbd02e2dd40086cc3"
+            },
+            "coverage[8]": {
+              "page": 3,
+              "target": "無索償折扣保障",
+              "record_sha256": "e14528d975a2fc587f57d7e57b24144a51c322565504b181996ef8f45fcd7846"
+            },
+            "coverage[9]": {
+              "page": 3,
+              "target": "遺失車匙保障",
+              "record_sha256": "21129f632d098dbb7db998d47679296db0417f59f1cad502dfc647446f1fb088"
+            },
+            "coverage[10]": {
+              "page": 4,
+              "target": "24小時路面緊急援助",
+              "record_sha256": "46f7aea86cf9fb5badd9e328317dcb8881cb6faf671743f999535205b148cc07"
+            },
+            "citations[0]": {
+              "page": 1,
+              "target": "key_terms[0]",
+              "record_sha256": "9c3880a6b283cc4c1b4914820540b955d1e3addc8a41d171de71797326fcae8f"
+            },
+            "citations[1]": {
+              "page": 5,
+              "target": "key_terms[1]",
+              "record_sha256": "17f85bdb08f5e702a42dab92ca83cd93c51fa9accee9c9518718a6013e1a206c"
+            },
+            "citations[2]": {
+              "page": 1,
+              "target": "key_terms[2]",
+              "record_sha256": "2936dbc2331efc35a1fc093c50622b267e0b0dc5fd87318774baa4494c9ae488"
+            },
+            "citations[3]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "b12de5a6e0c7944cc9a9467312227cd3e072ea8d69042dd15ae35e81cfad1d00"
+            },
+            "citations[4]": {
+              "page": 1,
+              "target": "exclusions[0]",
+              "record_sha256": "1f7eebff6be7cde3c28fffc24675fb769c7d58dbbbab8258f11c649f5bd3a5ec"
+            },
+            "citations[5]": {
+              "page": 4,
+              "target": "exclusions[1]",
+              "record_sha256": "145a517ee287c91333f70c1fd7ed27d4fa852d703eca3ce6633dfdcb9f966a34"
+            },
+            "citations[6]": {
+              "page": 5,
+              "target": "exclusions[2]",
+              "record_sha256": "87e7ff89febc7abe205093396ecf2419acb250d8f74a0983a1b991d15a4cd417"
+            },
+            "citations[7]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "05ce1e764dcb89691726afbab02d6b196175ec61592c375be35a07fd246d7965"
+            },
+            "citations[8]": {
+              "page": 1,
+              "target": "key_terms[4]",
+              "record_sha256": "6d8b9b6c2e3ab065a4f9f4ffe6bdb50c6fbdbbc72103bc714053003b53dd259a"
+            },
+            "citations[9]": {
+              "page": 1,
+              "target": "key_terms[5]",
+              "record_sha256": "fdeda42cf67875963254ffc57847f9450aed1e2c2ab2f5978aa039375bd89068"
+            },
+            "citations[10]": {
+              "page": 3,
+              "target": "key_terms[6]",
+              "record_sha256": "ef0ba541e5ed04083ff1c8c6179fb00a4fad22af5656dfbd05d95815f977a7da"
+            },
+            "citations[11]": {
+              "page": 3,
+              "target": "key_terms[7]",
+              "record_sha256": "bdcd9f2efb3c844000655d4b0a9afa87732ad6402af40c292d5597f5645ed355"
+            },
+            "citations[12]": {
+              "page": 3,
+              "target": "key_terms[8]",
+              "record_sha256": "27bd43808f38e6a4b73d52dfc759839d26641c31ac0d131f29140442ab5cd063"
+            },
+            "citations[14]": {
+              "page": 4,
+              "target": "key_terms[10]",
+              "record_sha256": "b5994d958f8f718b36a36fac26562bfe5a41286846c93869b8a2e4c66d224e77"
+            },
+            "citations[15]": {
+              "page": 4,
+              "target": "key_terms[11]",
+              "record_sha256": "47cf48006c79812d9fc7f2ad8596671d4302ad67f57cf6bd8e8c95f5e4519ea6"
+            },
+            "citations[16]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "d9ed3189a9ac25358527348215ba818e698fb4f02170ab2c98aaec3021affd7e"
+            },
+            "citations[17]": {
+              "page": 5,
+              "target": "key_terms[13]",
+              "record_sha256": "88fd79804a27acf0b5090f94364a7cd1e0ae70284912221335f394cf93d7a13d"
+            },
+            "citations[18]": {
+              "page": 5,
+              "target": "premium_notes",
+              "record_sha256": "5baa765880c3b7fbd3b36c38e1f7187f04a44a18c0c3f85c7634eb3f6ad56a85"
+            },
+            "citations[19]": {
+              "page": 4,
+              "target": "key_terms[14]",
+              "record_sha256": "92db1a98ddf8f778debe064fbe3cb754720e444e652ed2f61489460da5ed6de6"
+            },
+            "citations[20]": {
+              "page": 4,
+              "target": "key_terms[15]",
+              "record_sha256": "3266bf3eb273ef9d624b06c52b1fb2ef000175d841e58c41357180229713d5fa"
+            },
+            "citations[21]": {
+              "page": 1,
+              "target": "key_terms[16]",
+              "record_sha256": "0b02bb1894a7a809d26dbaae8ce1dbe36b7aacece42b4205f7ca2a83508c09dc"
+            },
+            "citations[22]": {
+              "page": 1,
+              "target": "key_terms[17]",
+              "record_sha256": "74947f8d45dbc4f845c87f7f030a1ee97278c9527903bcdcf3ef824fab9e31d1"
+            },
+            "citations[23]": {
+              "page": 2,
+              "target": "key_terms[18]",
+              "record_sha256": "352f58ca98abacd46da07e89c93bc08c53dad20deefa1f6cf69f56ee10341f8d"
+            },
+            "citations[24]": {
+              "page": 2,
+              "target": "key_terms[19]",
+              "record_sha256": "1b0da667fbb3dcaf2983c5c44d824336f507e95e39be481fd2ad00bc0d707a49"
+            },
+            "citations[27]": {
+              "page": 3,
+              "target": "coverage[8]",
+              "record_sha256": "d8505678634adbd631be0a28d70795fdff53c1bce5d86f9f36b4079332dbc0ba"
+            },
+            "citations[28]": {
+              "page": 4,
+              "target": "coverage[9]",
+              "record_sha256": "eecd0d9a5198696284ea734b0f4fba8459cf799b779826103c073c66bd40c5c3"
+            },
+            "citations[29]": {
+              "page": 4,
+              "target": "coverage[9]",
+              "record_sha256": "9234df3cf48a8c8cabbd44ebc07800e5ca89f6d69bdedd110f29dee1148c1a2d"
+            },
+            "citations[30]": {
+              "page": 3,
+              "target": "coverage[8]",
+              "record_sha256": "891cd901bba50dde31aa3c10e99148056450426edfac1ec2663e3d79c2dd701f"
+            },
+            "citations[31]": {
+              "page": 3,
+              "target": "coverage[9]",
+              "record_sha256": "210a920e4e859a3028f0253e7f7b7739028651e0288aba7954096b9c9d323d61"
+            },
+            "citations[34]": {
+              "page": 2,
+              "target": "coverage[1]",
+              "record_sha256": "1f3fde4196a8421f8158f45d4cfd89ebf0dd2339d5f1f9e10f0bec7dc82ca353"
+            },
+            "citations[35]": {
+              "page": 3,
+              "target": "coverage[6]",
+              "record_sha256": "8400d95fb761a33229fbf16ee38e95424fd669cc8b06eb2514e627e1e808d79c"
+            },
+            "citations[36]": {
+              "page": 3,
+              "target": "coverage[6]",
+              "record_sha256": "ff9acb11bcde6fb195fc91381dfc2584195922eee6e9da3e4b115189ab994df2"
+            },
+            "citations[37]": {
+              "page": 3,
+              "target": "coverage[6]",
+              "record_sha256": "af106eb5d743b7f496b69717b96896770e65f73fb60d7e5da79b333a3f119ce8"
+            },
+            "citations[38]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "a4af61791fc2e750cea7b89a45c7077f8b589c0aef4ef9dd19ba73b68bda26d1"
+            },
+            "citations[39]": {
+              "page": 3,
+              "target": "coverage[6]",
+              "record_sha256": "d17bf3f2a41adaecee6222471de4f929980f614f620db047faad23a2e781bb44"
+            },
+            "citations[40]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "501a60373b356628cd0411c68281acf5a2e242cd2a614e878c8e9b272a623056"
+            },
+            "citations[41]": {
+              "page": 3,
+              "target": "key_terms[5]",
+              "record_sha256": "430965660728b32ddf1eba542571c37d1ba93ccbe0af460dd092178a81650415"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf",
+          "official_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20240813_auto_direct_comprehensive_brochure_v3.pdf",
+          "source_url": "https://www.aig.com.hk/zh/personal/auto",
+          "sha256": "80786d8329d4c970920b6a6bd9caf1544b9284b8cd2357d62ebd61eab75148f1",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "AUTO-HK-DIGITAL 07/2021",
+          "role": "brochure",
+          "checked_at": "2026-12-19",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[25]",
+            "citations[26]",
+            "citations[32]",
+            "citations[33]",
+            "coverage[0]",
+            "coverage[1]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "source_urls[2]"
+          ],
+          "pages": [
+            3
+          ],
+          "note": "第1頁文件代碼 AUTO-HK-DIGITAL 07/2021；代碼不等於生效日期。 產品簡介並非完整保單。",
+          "references": {
+            "coverage[0]": {
+              "page": 3,
+              "target": "第三者死亡或身體受傷",
+              "record_sha256": "1110e1c68d6c28d8233036b3daab3cb6433764ffedfe97eb47bc16031eb700a4"
+            },
+            "coverage[1]": {
+              "page": 3,
+              "target": "第三者財物損失",
+              "record_sha256": "ca50050b5b65ab3b76d81e22b9d96b6a875461bbf80934b85ab4a8b7dddbc6bd"
+            },
+            "coverage[2]": {
+              "page": 3,
+              "target": "自身汽車損毀",
+              "record_sha256": "b7d5caa4e448692a2a46b4262bae27feaf164173ce25c344b2704646d8f07d79"
+            },
+            "coverage[3]": {
+              "page": 3,
+              "target": "醫療費用",
+              "record_sha256": "8c75df7f8e035441a21acb0291c12ec18d2de6ef812f602a9ba2c1f381366cbf"
+            },
+            "citations[25]": {
+              "page": 3,
+              "target": "coverage[6]",
+              "record_sha256": "9ed933994a70ae45c032b1aaab3ee41455864d4c1387077d35491643a9c13ec2"
+            },
+            "citations[26]": {
+              "page": 3,
+              "target": "coverage[7]",
+              "record_sha256": "9982fb17946659e63b6230a2ea10fa969c8a8d631e55a42c1a5e1363c31f06e9"
+            },
+            "citations[32]": {
+              "page": 3,
+              "target": "coverage[8]",
+              "record_sha256": "64dd79362595a2fc540aab2ff22b47d41d08ceaae8f866af19f48ecaa1104cb6"
+            },
+            "citations[33]": {
+              "page": 3,
+              "target": "coverage[9]",
+              "record_sha256": "1ff2201e0b44a826fefa7afe15869182e0ef7671ed0955c63fc9e7eb15810904"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/aig-hk-auto-glass-service.pdf",
+          "official_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/auto_windscreen-service_flyer_final_002.pdf",
+          "source_url": "https://www.aig.com.hk/zh/personal/auto",
+          "sha256": "7add1e6696cb320aef4a62e1a5cd37c14a775d09b085fa20a01f4f4ee18ee343",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "other",
+          "checked_at": "2026-12-19",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[13]",
+            "key_terms[9]",
+            "source_urls[4]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "文件版本及生效日期未見明示；適用版本須核對。",
+          "references": {
+            "citations[13]": {
+              "page": 1,
+              "target": "key_terms[9]",
+              "record_sha256": "5cd3028ec376c9f44cf5ffc4ab3ec57f16fe584d7271bc68672ef3e6bce8ac36"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://buy.aig.com.hk/aigb2c/app/b2c-auto/View/AutoInfo.html?lang=tc",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "official_buy_url",
+            "source_urls[6]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/zh/campaign-pages/tips-to-get-a-car-insurance-quote",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[5]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/zh/personal/auto",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/zh/personal/car-insurance-quote",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        }
+      ]
+    },
+    {
+      "id": "travel-aig",
+      "name": "「旅遊智易保」保障計劃（已停售、不設續保）",
+      "category": "travel",
+      "review_state": "withdrawn-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "Historical only: verified June 2025 Chinese v8 and English v12 material still linked by AIG plus policy pages 3, 12, 16, 24, 27. Removed TravelSafe identity and quote pathway. Restored three tier rows, exact under-17 accident boundary, separate general cancellation, COVID and optional benefits and exclusions. All 40 brochure links checked in browser, including the two optional-benefit anchors that required heading review. 已停售旅遊智易保：第2頁限額旁另附第4頁未滿15歲子女護送條件。 歷史單張保留原行標題，新增核心及自選限額對照。非現售，不可新購或續保。",
+      "limits": "AIG FAQ says TravelWise cannot be bought or renewed, not that every AIG policy has ended. The product page links the unmodified 58-page contract separately. It and the English FAQ have different age wording at 70. The COVID table skips age 17, no amount inferred. Actual benefits depend on issued schedules and endorsements. Historic HK$17 is not a current premium.",
+      "status": "discontinued",
+      "version": "美亞香港 20250604 繁中單張 v8、英文 v12；合併保單條款檔 20240805（內含另設適用日期的批註），只供舊單參考。",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.aig.com.hk/zh/personal/travel-insurance"
+      ],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "382664f43fefa295723703abe2aed828faca87da63086cfaa63c0f2423b24acd",
+      "field_hashes": {
+        "id": "4516494d1e779564c83d290b2b1da6aa2328699788bd9b4da6b2a80dcabc28d3",
+        "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
+        "insurer": "3941f170ca9b19b3db46fd2d62d4d6112ce0b631890d1e1c1c3592bfbaa81bc5",
+        "insurer_zh": "8f8415ca3152450656574b3f9864dcb9c1320e6b09feee5a075d77ab6c7bd7f3",
+        "product_name": "3c4f524758f4edd156529abf22fef76a5c9e853892dc2c0d7357204b76733ef8",
+        "product_name_zh": "09591474091ba5c94af836ec8094cf8e799c9b4642cba9149b576963c1368c36",
+        "plan_tiers": "b19f27a8d076987d7df40accae5494c9e50e5e57c2cf5eaa5f71a337d60dcfca",
+        "premium_range": "5b9773f662178ea944dab78e0eb2f2ec69cc9fc32e6f246aafa94cdc7771aa0d",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "2ad0a5a06e21ecc8ac799515c3c2e1d3087d0f66de717fcc48ffaac99aedc096",
+        "key_terms": "275ef99f07b88cc7c36c53cf891bccae4f68a39264d029930ae08a0993d160e8",
+        "exclusions": "1fd01ee03c604701cbb1cf3c6652c3b2c50b79ae9542509acd76920539a528c2",
+        "source_urls": "78df1e6ea7e4571e75107cdf26376b9eb3e6f830d91ec0a7f6c88e58f0841d48",
+        "documents_found": "9112a1f6700271c289bba627778e3b56d41c760ace0f08dc53213b134a2fc6fc",
+        "trip_type": "6a4adbca11192a326f61110cda055762eb10de529ff037da568d56e23724242d",
+        "destination_scope": "d053d7d6bc8cca65832c208fe14a23f7c709f06dd5f503ad2ee6ed4bf76c450c",
+        "record_status": "4554955cd595aecef8df9d2837d1b53d5576a00b0d064c24281d37d9b18a4a02",
+        "last_verified_at": "9ad7b8ccdcb45adc8e180eb79693aabc8848a867db254ed25dc967e4be49260a",
+        "source_document_version": "c46278273c1d2e4b2d615ed34b13561c9ce66959f39cf6aa771ba265a6c79710",
+        "review_notes": "30c7b34686e2d38eed4c80babbf0165c3f4b0819892e200be5cded76bb28bfc1",
+        "pdf_file": "9815adc885ac0c6647244cbb62c0c20ef6467df4cdc635943fbdcd80a8de239c",
+        "document_name": "0e0f3b7670432fd9524a03e8511b8cdebd4809a5394b05e852c4ed5abbe142f5",
+        "note": "c377d9278e73a399cd8091eb4f738ed6a07d65501d9c4577403a855170d54268"
+      },
+      "documents": [
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/travelwise_pw_all_combined_20240805.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": "外部文件；未能從已保存證據確認文件版本或生效日期，應以適用原件為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_en_v12.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "premium",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[4]"
+          ],
+          "pages": [],
+          "note": "外部文件；未能從已保存證據確認文件版本或生效日期，應以適用原件為準。"
+        },
+        {
+          "local_path": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf",
+          "official_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_tc-v8.pdf",
+          "source_url": "https://www.aig.com.hk/zh/personal/travel-insurance",
+          "sha256": "b6638a3d62d297e616bd6d7c0d3b55249202017e4f1ba03be7f5d1801f4692e3",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "brochure",
+          "checked_at": "2026-12-19",
+          "source_status": "historical-product-withdrawn",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[13]",
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[1]",
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "citations[2]",
+            "citations[30]",
+            "citations[31]",
+            "citations[32]",
+            "citations[33]",
+            "citations[34]",
+            "citations[3]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[0]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[15]",
+            "coverage[16]",
+            "coverage[17]",
+            "coverage[18]",
+            "coverage[19]",
+            "coverage[1]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "exclusions[5]",
+            "key_terms[0]",
+            "key_terms[10]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "premium_notes",
+            "source_urls[1]"
+          ],
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            11,
+            18
+          ],
+          "note": "文件版本及生效日期未見明示；適用版本須核對。 產品簡介並非完整保單。 此為停售 TravelWise 歷史小冊子，非當前可購價格。",
+          "references": {
+            "coverage[0]": {
+              "page": 2,
+              "target": "緊急醫療費用",
+              "record_sha256": "8ae3b983219535cc4339f314730ab45d0e8c35681c9d490369f245ddb56c8b00"
+            },
+            "coverage[1]": {
+              "page": 2,
+              "target": "緊急醫療運送及運返費用",
+              "record_sha256": "6e808a6afe31daa792a5300c84d169883f7d3cc546532cf74b950d15ed8da62d"
+            },
+            "coverage[2]": {
+              "page": 4,
+              "target": "海外住院現金津貼",
+              "record_sha256": "959ef3aa7bdcceb927bbb66d5d33b111732ac18293f04fbae226029029011448"
+            },
+            "coverage[3]": {
+              "page": 2,
+              "target": "人身意外",
+              "record_sha256": "08a772699ec09a55d3567c76943559e01a70aaa4e4f309d9c5b904f7eb6fcd11"
+            },
+            "coverage[4]": {
+              "page": 2,
+              "target": "取消旅程（一般）",
+              "record_sha256": "82e792c980f84f2b032cc16b5b1c4ef70bf56b8648b741d639bd2f275c79c474"
+            },
+            "coverage[5]": {
+              "page": 2,
+              "target": "行李及個人物品",
+              "record_sha256": "8457a3930dfff4a62b986579efd02095a6ff89af6f75f58eb4e3b3a7b25a65fa"
+            },
+            "coverage[6]": {
+              "page": 2,
+              "target": "旅程延誤",
+              "record_sha256": "95d0db8bc91964f763b850e27bfbb17ae469e987666725376e68ce1a99000395"
+            },
+            "coverage[7]": {
+              "page": 2,
+              "target": "個人責任",
+              "record_sha256": "2bbeaa0404a6babfd95d7f545c5582ef9ad16e6c4da6cc2d32c0403ddac6ff43"
+            },
+            "coverage[8]": {
+              "page": 4,
+              "target": "回港後覆診",
+              "record_sha256": "a15b39fb4dfaf61b62ad5a94e250eee54979080adde74447ec4b81fd48258bf1"
+            },
+            "coverage[9]": {
+              "page": 2,
+              "target": "緊急啟程及子女護送",
+              "record_sha256": "953cbf0177a132a649ac82b39b9c326c44d52488815af062415412dbb9e4aea9"
+            },
+            "coverage[10]": {
+              "page": 5,
+              "target": "緊急入息援助",
+              "record_sha256": "b47e3d7df0f83d0a765d6a4c11bb2b302ca24ebba6ea33bd089ea45687a4381d"
+            },
+            "coverage[11]": {
+              "page": 5,
+              "target": "旅程中斷（一般）",
+              "record_sha256": "1a31f390361e3755c1a6f3662667eb74d8541668dcb2d4196b564b3fc5dda3db"
+            },
+            "coverage[12]": {
+              "page": 6,
+              "target": "行李延誤",
+              "record_sha256": "1f54791e0ee9a2462c609bffcdb3c6b87df749306585d9eea866511c75850a1b"
+            },
+            "coverage[13]": {
+              "page": 2,
+              "target": "個人金錢及旅遊證件",
+              "record_sha256": "03b55f2780e12b887e09be4a29d776f37a6d7542829b604cc9970f071bb0131d"
+            },
+            "coverage[14]": {
+              "page": 2,
+              "target": "意外身故信用卡欠款",
+              "record_sha256": "4dcfcb59ddbdf37a8fb71063f92b1ae5e3660b4edaaf7354513c402b1813b3f8"
+            },
+            "coverage[15]": {
+              "page": 2,
+              "target": "家居物品保障",
+              "record_sha256": "b1e23fe9255c1bc3d91e0a80e9442e9c04a352b452656fd3cd561a02a00c7aa8"
+            },
+            "coverage[16]": {
+              "page": 3,
+              "target": "新冠專項（醫療、運送及運返）",
+              "record_sha256": "0c43975c75d110006d859bcddcad83ca4939228e82ade03a03cbb3c127e8843f"
+            },
+            "coverage[17]": {
+              "page": 3,
+              "target": "新冠專項（取消或提早結束）",
+              "record_sha256": "c9a2ce31c9ef86ef446c0a11747917c3aadcc21b0f51e7ecdec092a12dae6751"
+            },
+            "coverage[18]": {
+              "page": 3,
+              "target": "新冠專項（海外隔離）",
+              "record_sha256": "37fce2dd74a6e480ae9b7478b6a5800ede8d30a0c8ef0ff7d26fae377f0b4a2e"
+            },
+            "coverage[19]": {
+              "page": 3,
+              "target": "高爾夫球（自選）",
+              "record_sha256": "88c701c997db5e5ae755d3fbbe619a7c4f383c0481ea3722b1682cc33a2a76b6"
+            },
+            "coverage[20]": {
+              "page": 3,
+              "target": "郵輪假期（自選）",
+              "record_sha256": "31befbc2f2278911eb28c57f65190f9cf9acb47872f6d54a44bbdfa11ff63866"
+            },
+            "coverage[21]": {
+              "page": 3,
+              "target": "水肺潛水（自選）",
+              "record_sha256": "bea7eee792ca1d176f498b0f8a47a22751c3a76281b29dc936491c1183aaad4d"
+            },
+            "citations[0]": {
+              "page": 18,
+              "target": "key_terms[0]",
+              "record_sha256": "0b75971545c3613f8aa96c4625e976ec8e6390f2b4af62ded63d43a72ccbd5f8"
+            },
+            "citations[1]": {
+              "page": 18,
+              "target": "key_terms[1]",
+              "record_sha256": "36b1a758175106a15a246f3c0a03d529ac8b337b9293ada2fc6adfe361e5e50b"
+            },
+            "citations[2]": {
+              "page": 18,
+              "target": "key_terms[2]",
+              "record_sha256": "a4b70848f40a0c2abc7b281847881210fdb47749479b83fb9e87575be81e4012"
+            },
+            "citations[3]": {
+              "page": 18,
+              "target": "key_terms[3]",
+              "record_sha256": "7d41907f9c3cf329d9fee7ef5c80d88c7e02a7b1b8d700031518bbb2343e7d8d"
+            },
+            "citations[4]": {
+              "page": 4,
+              "target": "key_terms[4]",
+              "record_sha256": "d29e962f2d336589de3914070c61b40763e6aa70fc1be539bde6742b0354fbb7"
+            },
+            "citations[5]": {
+              "page": 4,
+              "target": "exclusions[0]",
+              "record_sha256": "60a6fa6c5a37778cff7491942358f358edf48feb09e81906f03de9a5bdbe47d7"
+            },
+            "citations[6]": {
+              "page": 11,
+              "target": "exclusions[1]",
+              "record_sha256": "5ec4406db05224b38617a56416b27b67001fac5b9e8f49376672afab1b29b27f"
+            },
+            "citations[7]": {
+              "page": 11,
+              "target": "exclusions[2]",
+              "record_sha256": "312e27c7c425a84538214404a53dffd4a49bbc1e2b769450613c3eca0bd7de50"
+            },
+            "citations[8]": {
+              "page": 11,
+              "target": "exclusions[3]",
+              "record_sha256": "17bd29bb653e70c50b010dc27e5f786e157619c16c12cc48e81faa825cc4177f"
+            },
+            "citations[9]": {
+              "page": 6,
+              "target": "exclusions[4]",
+              "record_sha256": "0cf596341ae839448760e76ee3016ac55aaa6cba26cfaa0f0a3ca7e7c5755eec"
+            },
+            "citations[10]": {
+              "page": 11,
+              "target": "exclusions[5]",
+              "record_sha256": "a4d34199ca2e286aeec75af767a74731ae4b2faf2d4921e150e9c89c24bb6bdb"
+            },
+            "citations[11]": {
+              "page": 3,
+              "target": "key_terms[5]",
+              "record_sha256": "00d77717403723e61f7fa3f393b574f372555ba0a216ce8377f3cd6cac30fd79"
+            },
+            "citations[12]": {
+              "page": 5,
+              "target": "key_terms[6]",
+              "record_sha256": "8322233c254c7cc81e5cf3416043c09d31c10109c6a1310eba82ce5e93b75040"
+            },
+            "citations[13]": {
+              "page": 6,
+              "target": "key_terms[7]",
+              "record_sha256": "9724df0476065fe9cb27103884a5c94bd69dd1022cadaf9d09734d2d2c006aae"
+            },
+            "citations[14]": {
+              "page": 7,
+              "target": "key_terms[8]",
+              "record_sha256": "9bfc9476c1bd5070c87e950875ca09415da38fc80e127751f9f14565f3fcef06"
+            },
+            "citations[15]": {
+              "page": 5,
+              "target": "key_terms[9]",
+              "record_sha256": "140f9d921b8a52e721977f300931bb214638df30ff9215a53953a1a04a6279c2"
+            },
+            "citations[16]": {
+              "page": 3,
+              "target": "key_terms[10]",
+              "record_sha256": "04f88767f6e0ff94625eb6cb4cb7684db32ec497237ce02215d91c3c071b001a"
+            },
+            "citations[17]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "13278caaee617c84c35fee22ca7348b043c7cf5baf199d126aafbb6dc9f5f48d"
+            },
+            "citations[18]": {
+              "page": 4,
+              "target": "coverage[9]",
+              "record_sha256": "ba387766ea3fb73ee8854d2cd9e875ba92e44299e5ca732d5486f9fdbe8df1b5"
+            },
+            "citations[19]": {
+              "page": 2,
+              "target": "coverage[0]",
+              "record_sha256": "dbf65bdab2d97cb7649fdfa68f5952f2ed1e2e438b350868e5239357bddea223"
+            },
+            "citations[20]": {
+              "page": 2,
+              "target": "coverage[1]",
+              "record_sha256": "ce780c60169b7a885b6cd62bce719ef58fc841bf91391bddbc226076efe11321"
+            },
+            "citations[21]": {
+              "page": 2,
+              "target": "coverage[9]",
+              "record_sha256": "8a41b0d50a708395fab513d26746031a81698596ca1d24faf45d12709853eefa"
+            },
+            "citations[22]": {
+              "page": 2,
+              "target": "coverage[3]",
+              "record_sha256": "69d92ad20d452bf62a7f0615eecab4443ec37be9a5d0d869b1161900b2d00f99"
+            },
+            "citations[23]": {
+              "page": 3,
+              "target": "coverage[3]",
+              "record_sha256": "d54ad5402749300248e5f3f0999405fbae995956108de23adcef3a8027c26a97"
+            },
+            "citations[24]": {
+              "page": 2,
+              "target": "coverage[4]",
+              "record_sha256": "45ccada2ff4336aa95a7b205ba619ebacfae8089795df9aed21d33cc4d6a59f0"
+            },
+            "citations[25]": {
+              "page": 2,
+              "target": "coverage[10]",
+              "record_sha256": "bfa64d3b0fe086696067d3badbdd41ba5159c83f038291ae2a36da1595203cc6"
+            },
+            "citations[26]": {
+              "page": 2,
+              "target": "coverage[11]",
+              "record_sha256": "93f450ffcce64a1ce00444e95081f44b3c363d32983d42ef9b83f0d77709bf90"
+            },
+            "citations[27]": {
+              "page": 2,
+              "target": "coverage[5]",
+              "record_sha256": "a7485e3ebe93a036f95a648eb7500d1f24a38d74191a966e5e598da8747b2f3b"
+            },
+            "citations[28]": {
+              "page": 2,
+              "target": "coverage[13]",
+              "record_sha256": "4beb0f0c0bea53f0763389679fab21f190d308898884b6919a71f9e00eb9a923"
+            },
+            "citations[29]": {
+              "page": 2,
+              "target": "coverage[6]",
+              "record_sha256": "992e2f9f4faaad2c32855eb659e2214022adae4fe55073e788eea0d5877c0a41"
+            },
+            "citations[30]": {
+              "page": 2,
+              "target": "coverage[12]",
+              "record_sha256": "8f9387944ba791a2876949d1567342551f7146fd2b9180f76bff644c184fc371"
+            },
+            "citations[31]": {
+              "page": 3,
+              "target": "coverage[17]",
+              "record_sha256": "a73ca4af48beffc23d1aa85ac93475afbf3c6dfa19b752f1a69b630e633ad213"
+            },
+            "citations[32]": {
+              "page": 3,
+              "target": "coverage[19]",
+              "record_sha256": "50b89e92520d20e786e0bb7fc1a885460a9c16e8c39ca277fc4fb83529c74635"
+            },
+            "citations[33]": {
+              "page": 3,
+              "target": "coverage[20]",
+              "record_sha256": "dfa84d3c9a89438d75c3e72a3900ff150f32fd3b210bd423eba3a91596b47f7e"
+            },
+            "citations[34]": {
+              "page": 3,
+              "target": "coverage[21]",
+              "record_sha256": "206cf7308a371305bf4db3a3f17420f4984ba79fa05816c80e8df1dc395c86c6"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/personal/travel-insurance",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[3]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.aig.com.hk/zh/personal/travel-insurance",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        }
+      ]
+    }
+  ]
+}

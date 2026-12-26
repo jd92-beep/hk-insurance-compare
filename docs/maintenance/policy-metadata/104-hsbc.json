@@ -1,0 +1,54 @@
+{
+  "/docs/brochures/hsbc-hk-travelsurance-policy-20240623.pdf": {
+    "role": "policy",
+    "version": "STQ0624/J/E (J/A175a)",
+    "effective_date": "2024-06-23",
+    "note": "香港英文保單；此日為適用投保日，非發行日。p10與p16有超過／至少6小時分歧，p22通知31天及有條件60天。",
+    "sha256": "646fd1e1b25999708c508a39ab180c8fb96ba96ac12c3a2718133a8af8cc021e"
+  },
+  "/docs/brochures/hsbc-travelsurance-details-tc.pdf": {
+    "role": "premium",
+    "version": "STQ0624/S/CO/STQ&STZ (J/B119b)",
+    "effective_date": null,
+    "note": "p9每人基本保費，p10團體折扣及徵費，未印獨立費表生效日。",
+    "sha256": "a7a47b7e02679aa886f51708bb49b9242d3d98985e6060952d7d265adeb2c7b2"
+  },
+  "/docs/brochures/hsbc-travelsurance-policy-tc.pdf": {
+    "role": "policy",
+    "version": "STQ0624/J/C (J/A175c)",
+    "effective_date": "2024-06-23",
+    "note": "適用投保起日；繁中保單p10至12限額，p13至21限制，p22不保，p23申索；續保及終止p25至26。",
+    "sha256": "67010e11a50044add3242cdd300b8ea3bd3d9e88226dfeb67daf19d2736ad335"
+  },
+  "/docs/brochures/hsbc-travelsurance-winter-2026-tc.pdf": {
+    "role": "promotion",
+    "version": "滙豐及安盛冬季優惠 2026-11-21 至 2027-02-15",
+    "effective_date": "2026-11-21",
+    "note": "p3–4冬季投保期、最遲2027-03-14簽發；p1–2週五快閃另按日期，不能重疊。非保單生效期。",
+    "sha256": "d83c21542d24987cd9d2094c05508131798ce6e383c781ab9b03c655794a4336"
+  },
+  "https://insurance.hsbc.com.hk/travel-pws": {
+    "role": "calculator",
+    "version": "HSBC Get a quote｜TravelSurance",
+    "effective_date": null,
+    "note": "2026-12-24實測7組含徵費無碼及冬季碼合共14個金額。1成人，30及60同組；單次2027-01-10至16，多程同日起一年。另驗證自選醫療卡。不要用網站宣傳折數直接計算。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.hsbc.com.hk/zh-hk/insurance/products/travel/": {
+    "role": "web",
+    "version": "香港滙豐旅遊萬全保",
+    "effective_date": null,
+    "note": "級別、投保人、分銷、現行推廣碼及文件。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.hsbc.com.hk/zh-hk/insurance/products/travel/coverage/": {
+    "role": "web",
+    "version": "滙豐旅遊萬全保承保範圍",
+    "effective_date": null,
+    "note": "中英條款優先於網頁摘要。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  }
+}

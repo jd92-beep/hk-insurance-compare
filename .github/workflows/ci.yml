@@ -25,12 +25,12 @@ jobs:
         env:
           BUILD_VERSION_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: npm run check:version -- "$BUILD_VERSION_BASE"
-      - name: Catalogue, citation and excerpt integrity
-        run: npm run check:maintenance
+      - name: Catalogue, citation, original source mappings and excerpt metadata (no PDF bytes)
+        run: npm run check:public
       - name: ESLint (zero errors and warnings)
         run: npm run lint -- --max-warnings=0
-      - name: Targeted regression tests
-        run: npm test
+      - name: Regression tests (public checkout, original-file tests run privately)
+        run: npm run test:public
       - name: TypeScript and production build
         run: npm run build
       - name: Filter regression and boundary tests

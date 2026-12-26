@@ -1,3 +1,5 @@
+import { officialOnly } from "@/lib/pdf-delivery";
+import { officialPdfSource } from "@/lib/pdf-sources";
 import * as React from "react";
 import { ExternalLink, Eye } from "lucide-react";
 import { motion } from "framer-motion";
@@ -5,10 +7,14 @@ import type { CoverageItem } from "@/types/insurance";
 import SectionHeading, { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 import CitationRef from "@/components/product/citation/CitationRef";
 import type { CitationEntry } from "@/components/product/citation/citation-utils";
+import type { CoverageSupplement } from "@/components/product/citation/clause-source";
 import PdfViewerDrawer from "@/components/product/PdfViewerDrawer";
 import { Link } from "react-router";
-import { pendingEvidenceHref, sourceHref } from "@/lib/pdf-evidence";
+import { pendingEvidenceHref, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 import type { scopePlanText } from "@/lib/plan-scope";
+import { levelOf } from "@/lib/vhis-levels";
+import { explicitBenefitTiers } from "@/lib/explicit-benefit-tiers";
+import { useProduct } from "@/providers/InsuranceDataProvider";
 import { cn } from "@/lib/utils";
 
 /** 標準計劃保障表分組：限額行置頂，靈活計劃級別排尾，其餘為基本保障 */
@@ -50,6 +56,9 @@ function CoverageItemTitle({
   productId?: string;
 }) {
   const href = sourceHref(sourceUrl, page);
+  const target = sourceTarget(sourceUrl, page);
+  const official = officialOnly && target?.local ? officialPdfSource(page ? `${target.url}#page=${page}` : sourceUrl ?? target.url) : null;
+  const externalHref = officialOnly && target?.local ? official?.url : href;
   const hasDoc = Boolean(href && (documentName || page != null));
 
   return (
@@ -74,16 +83,16 @@ function CoverageItemTitle({
             />
           </button>
 
-          <a
-            href={href}
+          {externalHref && <a
+            href={externalHref}
             target={`doc_viewer_${(productId ?? "insurance").replace(/[^a-zA-Z0-9_-]/g, "_")}`}
             rel="noreferrer"
             className="inline-flex min-h-11 min-w-11 items-center justify-center text-ink-soft transition-colors hover:text-jade"
             title="在新分頁獨立開啟"
-            aria-label={`${item}：在新分頁開啟來源`}
+            aria-label={`${item}：在新分頁開啟${official?.sourcePageOnly ? "官方來源頁" : "來源"}`}
           >
             <ExternalLink size={12} className="shrink-0" />
-          </a>
+          </a>}
         </div>
       ) : (
         <span
@@ -111,39 +120,119 @@ function CoverageItemTitle({
   );
 }
 
-/** Keep the recorded claim intact for its PDF evidence link. */
-export default function CoverageSection({
-  coverage,
-  standardTable = false,
-  citationEntries,
-  productId,
-  scopedLimits,
-  scopeName,
-}: {
+type CoverageProps = {
   coverage: CoverageItem[];
+  supplements?: ReadonlyMap<number, CoverageSupplement[]>;
   standardTable?: boolean;
   citationEntries?: CitationEntry[];
   productId?: string;
   scopedLimits?: readonly ReturnType<typeof scopePlanText>[];
   scopeName?: string;
-}) {
-  const [activeDoc, setActiveDoc] = React.useState<{
-    isOpen: boolean;
-    pdfUrl?: string;
-    documentName?: string;
-    page?: number | null;
-    itemTitle?: string;
-    limitText?: string;
-    displayLimit?: string;
-    quote?: string;
-    coverageIndex?: number;
-  }>({
-    isOpen: false,
-  });
+};
 
-  const visibleCoverage = scopedLimits ? coverage.filter((_, i) => scopedLimits[i]) : coverage;
+type ActiveDoc = {
+  isOpen: boolean;
+  pdfUrl?: string;
+  documentName?: string;
+  page?: number | null;
+  itemTitle?: string;
+  limitText?: string;
+  displayLimit?: string;
+  quote?: string;
+  coverageIndex?: number;
+};
+
+/** Opening a document should not rerender every coverage row in a large schedule. */
+export default function CoverageSection(props: CoverageProps) {
+  const [activeDoc, setActiveDoc] = React.useState<ActiveDoc>({ isOpen: false });
+  return (
+    <div>
+      <CoverageList {...props} setActiveDoc={setActiveDoc} />
+      <PdfViewerDrawer
+        isOpen={activeDoc.isOpen}
+        onClose={() => setActiveDoc((prev) => ({ ...prev, isOpen: false }))}
+        pdfUrl={activeDoc.pdfUrl}
+        documentName={activeDoc.documentName}
+        page={activeDoc.page}
+        itemTitle={activeDoc.itemTitle}
+        limitText={activeDoc.limitText}
+        displayLimit={activeDoc.displayLimit}
+        scopeName={props.scopeName}
+        quote={activeDoc.quote}
+        coverageIndex={activeDoc.coverageIndex}
+        productId={props.productId}
+      />
+    </div>
+  );
+}
+
+const CoverageList = React.memo(function CoverageList({
+  coverage, supplements, standardTable = false, citationEntries,
+  productId, scopedLimits, scopeName, setActiveDoc,
+}: CoverageProps & { setActiveDoc: (doc: ActiveDoc) => void }) {
+  const product = useProduct(productId);
+  const [level, setLevel] = React.useState("");
+  const indices = new Map(coverage.map((claim, i) => [claim, i]));
+  const applicable = scopedLimits ? coverage.filter((_, i) => scopedLimits[i]) : coverage;
+  const levels = new Set(applicable.map(levelOf));
+  const canFilter = levels.size > 1 && !levels.has(undefined);
+  const selected = canFilter && levels.has(level) ? level : "";
+  const visibleCoverage = selected ? applicable.filter(claim => levelOf(claim) === selected) : applicable;
+  const [filter, setFilter] = React.useState("");
+  const query = filter.trim().toLowerCase();
+  const searchable = coverage.length > 60;
+  const [showAll, setShowAll] = React.useState(false);
+  const matches = query && searchable ? visibleCoverage.filter(c =>
+    (c.item + " " + (scopedLimits ? scopedLimits[indices.get(c)!]?.text : c.limit)).toLowerCase().includes(query)
+  ) : visibleCoverage;
+  const compact = canFilter && !selected && !scopeName && !showAll && !standardTable && matches.length > 500;
+  const displayed = compact ? matches.slice(0, 80) : matches;
+  const ListItem = matches.length > 80 ? "li" : motion.li;
   const limitFor = (c: CoverageItem) =>
-    scopedLimits ? scopedLimits[coverage.indexOf(c)]?.text ?? "此級別未有可核對資料" : c.limit;
+    scopedLimits ? scopedLimits[indices.get(c)!]?.text ?? "此級別未有可核對資料" : c.limit;
+
+  const conditionLinks = (c: CoverageItem) => {
+    const links = supplements?.get(indices.get(c)!);
+    if (!links?.length) return null;
+    const excluded = scopedLimits && /^(?:不適用|不承保|不受保|不包括)[。.]?$/.test(limitFor(c).trim());
+    const external = links.filter(link => link.external);
+    const supporting = !excluded && external.length > 0 ? (
+        <details className="min-w-0 text-left text-sm font-normal text-ink-soft">
+          <summary className="min-h-11 cursor-pointer py-3 font-bold text-jade">
+            相關原文位置（{external.length}）
+          </summary>
+          <p>只核對到外部文字，未有站內高亮。{productId === "critical-illness-blue" && "疾病名稱只供查找，完整定義請看原文。"}</p>
+          <ul className="divide-y divide-line">
+            {external.map(link => (
+              <li key={link.href}>
+                <Link to={link.href} className="block min-h-11 break-words py-2 text-jade hover:underline">
+                  {link.summary} · {link.page ? `第 ${link.page} 頁` : "外部網頁"}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null;
+    return <>{links.filter(link => !link.external).map(source => {
+      const schedule = source.summary.startsWith("級別對照：");
+      // A tier may be explicitly excluded even though another tier has
+      // conditions on another page. Keep the schedule showing both columns.
+      if (!schedule && excluded) return null;
+      const label = schedule ? "級別對照" : source.summary.startsWith("條款對照：") ?
+        source.summary.split(" · ").at(-1) : "適用條件";
+      return (
+        <Link
+          key={source.href}
+          to={source.href}
+          className="mr-3 inline-flex min-h-9 items-center text-sm font-bold text-jade underline-offset-4 hover:underline"
+          aria-label={`${c.item}：${label}第 ${source.page} 頁 · ${source.summary}`}
+          title={source.summary}
+        >
+          {label} · 第 {source.page} 頁
+        </Link>
+      );
+    })}{supporting}</>;
+  };
 
   const handleOpenDoc = (c: CoverageItem) => {
     if (!sourceHref(c.source_url, c.page)) return;
@@ -156,7 +245,7 @@ export default function CoverageSection({
       limitText: c.limit,
       displayLimit: scopeName ? limitFor(c) : undefined,
       quote: c.quote,
-      coverageIndex: coverage.indexOf(c),
+      coverageIndex: indices.get(c)!,
     });
   };
 
@@ -164,16 +253,50 @@ export default function CoverageSection({
     <div>
       <SectionHeading
         index="01"
-        title={scopeName ? `${scopeName}保障` : "保障一覽"}
+        title={scopeName ? `${scopeName.replace(/保障$/, "")}保障` : "保障一覽"}
         aside={citationEntries && <CitationRef entries={citationEntries} />}
       />
       <p className="mb-4 text-sm leading-relaxed text-ink-soft">
-        {scopeName
+        {!coverage.length
+          ? "未有可核實嘅保障項目。未列出唔代表受保或不保。"
+          : scopeName
           ? "以下列出可確認適用於呢個計劃嘅保障。其他項目可返系列總覽，再核對官方條款。"
           : "系列摘要可同時列出多個計劃。各項適用級別及條件請按保單原文核對。"}
       </p>
 
-      {scopeName && visibleCoverage.length === 0 ? (
+      {canFilter && (
+        <label className="mb-4 flex flex-wrap items-center gap-3 text-sm font-medium text-ink">
+          按認可級別睇保障
+          <select value={selected} onChange={event => { setLevel(event.target.value); setShowAll(false); }}
+            className="min-h-11 min-w-0 max-w-full rounded-lg border border-line bg-paper px-3">
+            <option value="">全部級別（{levels.size}）</option>
+            {[...levels].map(cert => {
+              const annual = applicable.find(c => c.item.startsWith("每年保障限額") && levelOf(c) === cert);
+              const title = annual?.limit.split("：")[0].replace(/ [FS]\d{5}$/, "");
+              const name = cert?.startsWith("F") ? annual?.limit.split("，")[1] : "";
+              return <option value={cert} key={cert}>{[cert, title, name].filter(Boolean).join(" · ")}</option>;
+            })}
+          </select>
+          <span role="status" className="text-ink-soft">{visibleCoverage.length} 項保障</span>
+        </label>
+      )}
+
+      {searchable && (
+        <label className="mb-4 flex flex-wrap items-center gap-3 text-sm text-ink">
+          搜尋保障
+          <input type="search" placeholder="保障項目、金額或認可編號" value={filter}
+            className="min-h-11 min-w-0 flex-1 rounded-lg border border-line bg-paper px-3 sm:max-w-sm"
+            onChange={event => { setFilter(event.target.value); setShowAll(false); }} />
+          {query && <span role="status" className="text-ink-soft">找到 {matches.length} 項</span>}
+        </label>
+      )}
+
+      {compact && <p className="mb-4 text-sm text-ink-soft">
+        顯示首 {displayed.length} 項，共 {matches.length} 項。可選擇認可級別或搜尋全部保障。
+      </p>}
+      {query && searchable && !matches.length ? (
+        <p className="py-3 text-sm text-ink-soft">搵唔到相符項目，試下其他字眼或清除搜尋。</p>
+      ) : scopeName && visibleCoverage.length === 0 ? (
         <p className="rounded-card border border-line bg-paper-2 p-4 text-ink-soft">
           暫未有可確認屬於呢個計劃嘅保障摘要。
         </p>
@@ -197,7 +320,7 @@ export default function CoverageSection({
                 </th>
               </tr>
             </thead>
-            {groupBenefitRows(visibleCoverage).map((group) => (
+            {groupBenefitRows(matches).map((group) => (
               <tbody key={group.label}>
                 <tr className="border-b" style={{ borderColor: "var(--line)" }}>
                   <td
@@ -246,6 +369,7 @@ export default function CoverageSection({
                         )}
                       >
                         <div>{effectiveLimit}</div>
+                        {conditionLinks(c)}
                       </td>
                     </tr>
                   );
@@ -259,19 +383,23 @@ export default function CoverageSection({
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-18% 0px" }}
-          transition={{ staggerChildren: 0.05 }}
+          transition={{ staggerChildren: Math.min(0.05, 0.4 / Math.max(visibleCoverage.length, 1)) }}
           className="hairline-t"
         >
-          {visibleCoverage.map((c, i) => {
+          {displayed.map((c, i) => {
             const effectiveLimit = limitFor(c);
+            const levels = product && !scopeName && !levelOf(c) && explicitBenefitTiers(product, effectiveLimit);
+            const plainRows = levels && !levels.notes.length && levels.rows.every(row => !row.detail) &&
+              [" ", "："].some(separator => levels.rows.map(row =>
+                row.label.split(/[（(]/, 1)[0] + separator + row.value).join("；") === effectiveLimit);
 
             return (
-              <motion.li
+              <ListItem
                 key={`${c.item}-${i}`}
-                variants={{
+                {...(ListItem === "li" ? {} : { variants: {
                   hidden: { opacity: 0, x: -16 },
                   show: { opacity: 1, x: 0, transition: { duration: 0.5, ease: EASE_OUT_EXPO } },
-                }}
+                } })}
                 className="hairline-b flex flex-col gap-1 px-2 py-4 transition-colors duration-300 hover:bg-paper-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8"
               >
                 <CoverageItemTitle
@@ -284,38 +412,29 @@ export default function CoverageSection({
                   productId={productId}
                 />
                 <div className="flex flex-col sm:max-w-[60%] sm:shrink-0 sm:items-end">
-                  <span
-                    className="text-[15px] leading-[1.7] text-ink-soft sm:text-right"
-                  >
-                    {effectiveLimit}
-                  </span>
+                  {plainRows ? <dl className="w-full divide-y divide-line/60 text-[15px] leading-[1.7] text-ink-soft sm:min-w-64">
+                    {levels.rows.map(({ label, value }) => (
+                      <div key={label} className="flex flex-wrap justify-between gap-x-4 py-0.5">
+                        <dt>{label}</dt>
+                        <dd className="ml-auto text-right font-semibold tabular-nums">{value}</dd>
+                      </div>
+                    ))}
+                  </dl> : <span className="text-[15px] leading-[1.7] text-ink-soft sm:text-right">{effectiveLimit}</span>}
+                  {conditionLinks(c)}
                 </div>
-              </motion.li>
+              </ListItem>
             );
           })}
         </motion.ul>
       )}
+      {compact && <button type="button" className="mt-3 min-h-11 rounded-full border border-line px-4 text-sm font-bold text-jade hover:bg-jade-wash"
+        onClick={() => setShowAll(true)}>顯示其餘 {matches.length - displayed.length} 項保障</button>}
       {standardTable && !scopeName && (
         <p className="mt-3 text-small text-ink-faint">
-          自願醫保標準計劃保障由政府劃一釐定，各認可產品基本保障完全相同。
+          自願醫保標準計劃須符合基本保障要求，個別計劃嘅額外保障、批註及保費可以不同。
         </p>
       )}
 
-      {/* 內置官方 PDF 原生抽屜閱讀器 */}
-      <PdfViewerDrawer
-        isOpen={activeDoc.isOpen}
-        onClose={() => setActiveDoc((prev) => ({ ...prev, isOpen: false }))}
-        pdfUrl={activeDoc.pdfUrl}
-        documentName={activeDoc.documentName}
-        page={activeDoc.page}
-        itemTitle={activeDoc.itemTitle}
-        limitText={activeDoc.limitText}
-        displayLimit={activeDoc.displayLimit}
-        scopeName={scopeName}
-        quote={activeDoc.quote}
-        coverageIndex={activeDoc.coverageIndex}
-        productId={productId}
-      />
     </div>
   );
-}
+});

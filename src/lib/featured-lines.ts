@@ -1,5 +1,19 @@
 /** Only transpose aligned, explicitly named tiers. Leave unfamiliar formats intact. */
 export function featuredLines(value: string): string[] {
+  // Newer schedules may list both age bands under each named plan instead
+  // of grouping plans under each age band. Transpose only complete, identical
+  // two-band records; keep all subsequent conditions verbatim.
+  const parts = value.split("；");
+  const records = parts.map(part => part.match(/^(經濟|特選|頭等|尊尚|智選|郵輪|標準|基本)計劃：\s*(\d+(?:日|歲)?至\d+歲)\s*(HK\$[\d,]+)，\s*(\d+(?:日|歲)?至\d+歲)\s*(HK\$[\d,]+)$/));
+  const count = records.findIndex(record => !record);
+  const end = count < 0 ? records.length : count;
+  const named = records.slice(0, end);
+  if (named.length >= 2 && !parts.slice(end).some(part => /^(?:經濟|特選|頭等|尊尚|智選|郵輪|標準|基本)計劃：/.test(part)) &&
+      named.every(record => record && record[2] === named[0]![2] && record[4] === named[0]![4]) &&
+      new Set(named.map(record => record![1])).size === named.length) {
+    return [named[0]![2], ...named.map(record => `${record![1]} ${record![3]}`),
+      named[0]![4], ...named.map(record => `${record![1]} ${record![5]}`), ...parts.slice(end)];
+  }
   const matrix = value.match(/^([^：；]+／[^：；]+)：([^；]+)；([^；]+)；(.+)$/);
   if (matrix) {
     const tiers = matrix[1].split("／");

@@ -1,0 +1,428 @@
+{
+  "home-axa": {
+    "tenant": {
+      "contents": "6404d9123d5e07be",
+      "liability": "dcbb2f8a42f92aec",
+      "lodging": "5e1d6092d4eb520c",
+      "tenant": "8b9288fafa87a155"
+    },
+    "owner": {
+      "contents": "6404d9123d5e07be",
+      "liability": "dcbb2f8a42f92aec",
+      "lodging": "5e1d6092d4eb520c"
+    },
+    "pet": {
+      "寵物及家居財物除外責任": "1e7912beab8ea043"
+    },
+    "helper": {
+      "helper-property": "30e0a6b7a40d0c8b",
+      "helper-comp": "5c0aed5e30abca4e"
+    },
+    "landlord": {
+      "rent-loss": "72dd32f2e78bdb8",
+      "liability": "dcbb2f8a42f92aec",
+      "租金損失條件": "16b9a2b9b97111ba",
+      "租金損失升級": "7aa355a2153236b6"
+    },
+    "leaks": {
+      "excess": "684c8c68cc141317"
+    }
+  },
+  "home-blue-cross": {
+    "tenant": {
+      "contents": "980d38717832cbfe",
+      "liability": "eebe7c9d3f2bd189",
+      "lodging": "6704fbfcc4b83120",
+      "tenant": "871c6e2c22fa0d8b"
+    },
+    "owner": {
+      "contents": "980d38717832cbfe",
+      "liability": "eebe7c9d3f2bd189",
+      "lodging": "6704fbfcc4b83120"
+    },
+    "pet": {
+      "pet-liability": "eebe7c9d3f2bd189",
+      "犬貓限制": "5437ea5b4205ebaf",
+      "pet-boarding": "6704fbfcc4b83120",
+      "pet-death-theft": "1ab592a76f78d5b1",
+      "pet-medical": "dc65e516f61c37e6",
+      "寵物醫療條件": "ace245b736ebfd99",
+      "pet-damage": "affe3138996b942f"
+    },
+    "helper": {
+      "helper-property": "4ddbd422094e62ff",
+      "helper-comp": "7526429f5b120614"
+    },
+    "landlord": {
+      "rent-loss": "9f669d9140f37ee5",
+      "default": "9f669d9140f37ee5",
+      "damage": "63dc7c246bf70540",
+      "定罪條件": "54ea2f2a6a999cc4",
+      "租金扣減": "34f941d00a8decda",
+      "liability": "eebe7c9d3f2bd189"
+    },
+    "leaks": {
+      "excess": "541a993ff42af627",
+      "鄰居財物損毀": "dd4e8339bf0d41a5"
+    }
+  },
+  "home-boc-group-insurance": {
+    "tenant": {
+      "contents": "e4843ffa59e4e0c7",
+      "liability": "a246f60d2f04434a",
+      "lodging": "565c3255ab015adb",
+      "租客適用性": "2b69b06ad5071836"
+    },
+    "owner": {
+      "contents": "e4843ffa59e4e0c7",
+      "liability": "a246f60d2f04434a",
+      "lodging": "565c3255ab015adb"
+    },
+    "pet": {
+      "pet-liability": "ea2c4676fdc512e4"
+    },
+    "helper": {
+      "helper-property": "a0fcb756b66b59a4",
+      "helper-comp": "fc0b67c0e8f8a716"
+    },
+    "landlord": {
+      "rent-loss": "565c3255ab015adb",
+      "damage": "95f450d8fa1e867c",
+      "liability": "d3871593742f2194",
+      "租客惡意破壞條件": "c752ad3503ec72ed",
+      "出租限制": "e9295e86b044380"
+    },
+    "leaks": {
+      "excess": "e4843ffa59e4e0c7",
+      "滲漏例外": "59a649705eb29b3d"
+    }
+  },
+  "home-chubb": {
+    "owner": {
+      "contents": "3414dcf05c08a2ec",
+      "liability": "602be2b1a00fbc02",
+      "lodging": "65992a7cfa058a8e",
+      "每件或每套": "d73ad964b513a300",
+      "空置通知": "cfd77a969cc1c8e6"
+    },
+    "tenant": {
+      "contents": "3414dcf05c08a2ec",
+      "liability": "602be2b1a00fbc02",
+      "lodging": "65992a7cfa058a8e",
+      "tenant": "ff38777f5dbe8ae5",
+      "每件或每套": "d73ad964b513a300"
+    },
+    "pet": {
+      "動物引致損失": "41a1e2039f8bee3f",
+      "寵物引致責任": "d23e93fba9857bfb"
+    },
+    "helper": {
+      "helper-property": "dbc21b5dba8c3596",
+      "同住條件": "dad3ca6b3edb878d",
+      "工傷責任": "5102d86d42d7c5d9"
+    },
+    "landlord": {
+      "樓宇事故租金損失": "d248d94e1b77eb53",
+      "租金限制": "aac73729c1b25bed",
+      "空置限制": "176e325c110c23a9"
+    },
+    "leaks": {
+      "excess": "5b95214f20e292af"
+    }
+  },
+  "home-dah-sing": {
+    "owner": {
+      "contents": "3bed68f36de4081b",
+      "liability": "e6e8fca3b00bdf64",
+      "lodging": "4344c34bb0ba3225"
+    },
+    "tenant": {
+      "contents": "3bed68f36de4081b",
+      "liability": "e6e8fca3b00bdf64",
+      "lodging": "4344c34bb0ba3225",
+      "tenant": "e6da2f0661370b4"
+    },
+    "landlord": {
+      "rent-loss": "4344c34bb0ba3225",
+      "damage": "8f0e785dbd17860a",
+      "liability": "e6e8fca3b00bdf64",
+      "起訴條件": "d752858bf8e8ca8d",
+      "出租限制": "674576eeb500f4b4"
+    },
+    "leaks": {
+      "excess": "26b15de80746f547"
+    },
+    "pet": {
+      "pet-medical": "b009a9495e0c1dad",
+      "年齡及等候期": "61edf522da00b88d",
+      "地區及自負額": "5a28cc75158ea98f",
+      "動物責任除外": "41fd9c6b3b693574"
+    },
+    "helper": {
+      "家庭成員定義": "28684853601a48d9",
+      "家居財物範圍": "75fa2a0806020f5c",
+      "僱員受傷": "c316f2a2a4f2892e"
+    }
+  },
+  "home-fwd": {
+    "tenant": {
+      "contents": "cf5bba519595303c",
+      "liability": "6bdce0bbb5f68c16",
+      "lodging": "1ccc3c1c04661640",
+      "tenant": "9f41774b6a786b81"
+    },
+    "owner": {
+      "contents": "cf5bba519595303c",
+      "liability": "6bdce0bbb5f68c16",
+      "lodging": "1ccc3c1c04661640"
+    },
+    "landlord": {
+      "liability": "6bdce0bbb5f68c16",
+      "出租限制": "87aa8e4fbb5dbc92",
+      "damage": "3d3a977b74f8f115"
+    },
+    "pet": {
+      "pet-liability": "a4d69c462fa9f727",
+      "pet-damage": "798f121a59837ea9"
+    },
+    "helper": {
+      "helper-property": "8459427589637f",
+      "受僱人士限制": "6345550ea8785543"
+    },
+    "leaks": {
+      "excess": "740ee66801c26073",
+      "慢性滲漏": "817a568d4cd32937"
+    }
+  },
+  "home-liberty": {
+    "owner": {
+      "contents": "c3263ea11a9d4ac2",
+      "liability": "5790271b874e8078",
+      "lodging": "e3ce6c19110ef6c2"
+    },
+    "tenant": {
+      "contents": "c3263ea11a9d4ac2",
+      "liability": "5790271b874e8078",
+      "lodging": "e3ce6c19110ef6c2"
+    },
+    "landlord": {
+      "出租限制": "f19f18dd70e33c7"
+    },
+    "leaks": {
+      "事故範圍": "5a40427bc829695a"
+    },
+    "helper": {
+      "自選保費": "f06f023ffe1cedd1",
+      "helper-comp": "350de43a06b4d374",
+      "helper-property": "292d94e213ea9840",
+      "helper-medical": "84e8cd167be4eba2"
+    }
+  },
+  "home-msig": {
+    "tenant": {
+      "contents": "30d60a8b6a363080",
+      "liability": "c9b8f37bd52e76d0",
+      "lodging": "ff7cd3eb1220cb86",
+      "tenant": "d6804cb82e3b31"
+    },
+    "owner": {
+      "contents": "30d60a8b6a363080",
+      "liability": "c9b8f37bd52e76d0",
+      "lodging": "ff7cd3eb1220cb86"
+    },
+    "pet": {
+      "pet-boarding": "ff7cd3eb1220cb86"
+    },
+    "helper": {
+      "helper-property": "dd93cc8d68e184fc",
+      "helper-comp": "cce86a55652bd3a4",
+      "helper-medical": "c4271380c677c076"
+    },
+    "landlord": {
+      "rent-loss": "5bb125d0b549565d"
+    },
+    "leaks": {
+      "excess": "bc53d06b7a9dfc2d",
+      "滲水及第三者": "ec95432f660e32d6"
+    }
+  },
+  "home-onedegree": {
+    "tenant": {
+      "contents": "f2552cf1c837e86e",
+      "liability": "ef32259b62a6847c",
+      "lodging": "c31270e5fb2837f1"
+    },
+    "owner": {
+      "contents": "f2552cf1c837e86e",
+      "liability": "ef32259b62a6847c",
+      "lodging": "c31270e5fb2837f1"
+    },
+    "pet": {
+      "pet-boarding": "c31270e5fb2837f1",
+      "pet-liability": "53055dfcf77b52a0",
+      "pet-damage": "8a87ed0bfcd1f02f",
+      "寵物損毀上限": "a8abbaef7ed10e0a"
+    },
+    "landlord": {
+      "rent-loss": "797119ffe85b5d39",
+      "default": "5e72a378591ceda9",
+      "damage": "1732b581576054a4",
+      "liability": "ef32259b62a6847c",
+      "租客破壞限額表": "d1c8d0eca21675af"
+    },
+    "leaks": {
+      "excess": "88ca83d9db2b7e7f",
+      "第三者水損": "1bf923d938589c68"
+    }
+  },
+  "home-prudential": {
+    "tenant": {
+      "contents": "7f2d6ab24da94185",
+      "liability": "8ffcc9ae79076877",
+      "lodging": "27de4268ee601cf7",
+      "tenant": "48c29321951956a3"
+    },
+    "owner": {
+      "contents": "7f2d6ab24da94185",
+      "liability": "8ffcc9ae79076877",
+      "lodging": "27de4268ee601cf7"
+    },
+    "pet": {
+      "pet-liability": "13664ad3d27bc671",
+      "受保寵物定義": "eea5424b6c7355d1"
+    },
+    "helper": {
+      "helper-property": "41cfd26b22b88821",
+      "家傭引致第三者損害": "15006ba7802508f4",
+      "家傭及物件定義": "86156fa1b8f7a507"
+    },
+    "leaks": {
+      "excess": "ad25e62eafc70691",
+      "鄰居水濕（不論過失）": "f959f596f7c11ce2",
+      "水濕和解條件": "a5c9570777368a7f"
+    }
+  },
+  "home-qbe": {
+    "tenant": {
+      "contents": "f110ecb1547d7c6e",
+      "liability": "f2a4939477c6e8b",
+      "lodging": "f7a056202a109cbd",
+      "tenant": "11e5e9388c6c5a61",
+      "臨時住宿自負額": "d94fe1bd511c0d0a",
+      "臨時住宿條件": "b940df56fcc7a94"
+    },
+    "owner": {
+      "contents": "f110ecb1547d7c6e",
+      "liability": "f2a4939477c6e8b",
+      "lodging": "f7a056202a109cbd",
+      "臨時住宿自負額": "d94fe1bd511c0d0a",
+      "臨時住宿條件": "b940df56fcc7a94"
+    },
+    "pet": {
+      "pet-boarding": "fbee4ddea7dff01d",
+      "pet-death-theft": "e7d94c412175c945"
+    },
+    "helper": {
+      "helper-property": "ae4130cfd298015f",
+      "helper-comp": "ab66f42c2f26afa9"
+    },
+    "landlord": {
+      "樓宇租金損失": "d2c4f516cb6c1b8f",
+      "default": "288b03c6e199af17",
+      "liability": "f2a4939477c6e8b"
+    },
+    "leaks": {
+      "excess": "f6fb5b563443b815",
+      "水管爆裂例外": "f07086b6c332898f",
+      "清渠及維修": "94190527c838ec41"
+    }
+  },
+  "home-zurich": {
+    "tenant": {
+      "contents": "web:6aaf943f647922aa",
+      "liability": "a8527903faea163a",
+      "lodging": "44b70ed356d1df8b",
+      "tenant": "30f189be4335acdc"
+    },
+    "owner": {
+      "contents": "web:6aaf943f647922aa",
+      "liability": "a8527903faea163a",
+      "lodging": "44b70ed356d1df8b"
+    },
+    "pet": {
+      "pet-liability": "d4187e6885fa5e87"
+    },
+    "helper": {
+      "家傭引致第三者損害": "91603038f8b9f535"
+    },
+    "leaks": {
+      "excess": "10f19fe58332b7ca"
+    }
+  },
+  "home-avo": {
+    "tenant": {
+      "contents": "70df94e5270dcd48",
+      "lodging": "d442e66776157792",
+      "liability": "2b72dd614488772a",
+      "tenant": "f863eae7d6b7f8e2",
+      "租約責任限制": "2db0df289bfb0551"
+    },
+    "owner": {
+      "contents": "49aa9a977a465510",
+      "lodging": "8bf7e328e2ca484b",
+      "liability": "8b09409d45902e4"
+    },
+    "pet": {
+      "pet-liability": "a7e0ca675e996f66",
+      "pet-boarding": "92b513a9a415648b",
+      "pet-death-theft": "14ff62e5ee0dac77",
+      "寵物身故條件": "c396fe57603e3afc",
+      "租客版毛孩保障": "a86e25d81859def9"
+    },
+    "helper": {
+      "helper-comp": "ecc841c48f2470b0",
+      "helper-property": "fa01aea93d737443",
+      "家傭全球性個人法律責任": "24d96be005a8c358",
+      "租客版家傭＋": "23c30dc62d3c4e64"
+    },
+    "landlord": {
+      "liability": "f909071a53a71d91",
+      "default": "be558e006e047ae0",
+      "rent-loss": "34066c00aa43c0ed",
+      "財物損毀觸發": "66a5522292785296",
+      "租金扣減": "a271dca415565ac6",
+      "多人租約限制": "6f18d9d764e8fcfe"
+    }
+  },
+  "home-hsbc": {
+    "tenant": {
+      "contents": "76cb59bd1f98b08",
+      "liability": "89f8dc1d5b870342",
+      "lodging": "22e38d77d9718416",
+      "tenant": "d3320a2dbf2d97c7"
+    },
+    "owner": {
+      "contents": "76cb59bd1f98b08",
+      "liability": "89f8dc1d5b870342",
+      "lodging": "22e38d77d9718416"
+    },
+    "pet": {
+      "pet-liability": "fe8e0f0cc7e9d791"
+    },
+    "helper": {
+      "helper-property": "f052ee5df9708e2c",
+      "helper-comp": "3d89b22b6f08be1d",
+      "helper-medical": "b07ef65e264dd764",
+      "家傭住院條件": "6d1209a9cf1dd2eb"
+    },
+    "landlord": {
+      "rent-loss": "67f664a3953d93d0",
+      "租金損失條件": "ce6fcbb5aaff50b8",
+      "default": "5f3e784472f6f653",
+      "liability": "89f8dc1d5b870342"
+    },
+    "leaks": {
+      "excess": "1716770601b9748d"
+    }
+  }
+}

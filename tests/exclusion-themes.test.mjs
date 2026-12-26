@@ -130,3 +130,31 @@ test('coverage rows can surface age wording without inventing reduction percenta
   // Notice copy must not embed an invented site-side % formula.
   assert.ok(!AGE_REDUCTION_NOTICE.includes('%'));
 });
+
+test('product and comparison exclusion headings do not import positive payments from other sections', async () => {
+  const [{ createServer }, { default: React }, { renderToStaticMarkup }] = await Promise.all([
+    import('vite'), import('react'), import('react-dom/server'),
+  ]);
+  const vite = await createServer({ server: { middlewareMode: true, hmr: false }, appType: 'custom', logLevel: 'error' });
+  try {
+    const { default: ExclusionsSection } = await vite.ssrLoadModule('/src/components/product/ExclusionsSection.tsx');
+    const { ExclusionThemesCell } = await vite.ssrLoadModule('/src/components/compare/cells.tsx');
+    const product = {
+      exclusions: ['參與專業運動'],
+      key_terms: ['兒童危疾另付現金'],
+      coverage: [{ item: '產前檢查', limit: '精神科治療費用可獲賠償' }],
+    };
+    const { MemoryRouter } = await import('react-router');
+    const views = [
+      React.createElement(ExclusionThemesCell, { product }),
+      React.createElement(ExclusionsSection, { ...product, keyTerms: product.key_terms, sourceLinks: [{ exact: true, href: "/documents" }] }),
+    ];
+    for (const view of views) {
+      const html = renderToStaticMarkup(React.createElement(MemoryRouter, null, view));
+      assert.match(html, /專業運動/);
+      assert.doesNotMatch(html, /精神科|產前|危疾另付|年齡相關字眼/);
+    }
+  } finally {
+    await vite.close();
+  }
+});

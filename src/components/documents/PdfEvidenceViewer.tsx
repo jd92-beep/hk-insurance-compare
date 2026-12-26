@@ -1,4 +1,7 @@
-import { loadVerifiedPdf } from "@/lib/pdf-integrity";
+import { loadVerifiedLocalPdf, loadVerifiedPdf, mirroredPdfHash } from "@/lib/pdf-integrity";
+import { pdfViewerError, type PdfViewerError } from "@/lib/pdf-viewer-error";
+import { pdfTextHash, visiblePdfText } from "@/lib/pdf-visible-text";
+import { highlightRegion } from "@/lib/pdf-highlight-region";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Minus, Plus } from "lucide-react";
@@ -6,11 +9,14 @@ import { getDocument, GlobalWorkerOptions, TextLayer } from "pdfjs-dist/legacy/b
 import type { PDFDocumentProxy, RenderTask } from "pdfjs-dist";
 import workerUrl from "pdfjs-dist/legacy/build/pdf.worker.min.mjs?url";
 import "pdfjs-dist/web/pdf_viewer.css";
-import { findQuoteHighlights, isScanRegion } from "@/lib/pdf-evidence";
-import type { PdfPageRegion, QuoteResult, QuoteSpan } from "@/lib/pdf-evidence";
-import { findCoverageHeading } from "@/lib/pdf-coverage-heading";
+import { findQuoteHighlights, isScanRegion, reviewedFragments } from "@/lib/pdf-evidence";
+import type { PdfPageRegion, PdfQuoteSegments, PdfTableSelection, QuoteResult, QuoteSpan, ReviewedExcerpt } from "@/lib/pdf-evidence";
+import { findCoverageHeading, premiumAgeOnRow } from "@/lib/pdf-coverage-heading";
 import type { CoverageHeading } from "@/lib/pdf-coverage-heading";
 import PdfToolbar from "@/components/documents/PdfToolbar";
+import LocalPdfOpen from "@/components/documents/LocalPdfOpen";
+import { officialPdfHref } from "@/lib/local-pdf-source";
+import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
 
 GlobalWorkerOptions.workerSrc = workerUrl;
 const STATUS: Record<QuoteResult["status"], string> = {
@@ -26,60 +32,89 @@ interface ViewerProps {
   page: number;
   quote?: string;
   highlightVerified?: boolean;
-  highlightSegments?: readonly string[];
+  highlightSegments?: PdfQuoteSegments | PdfTableSelection;
   scanRegions?: readonly PdfPageRegion[];
   coverageHeading?: CoverageHeading;
   selectionKey?: string;
   toolbarActions?: ReactNode;
   documentMode?: boolean;
   loadPdfBytes?: (signal: AbortSignal) => Promise<Uint8Array>;
+  officialOnly?: boolean;
+  officialUrl?: string;
+  sourcePageOnly?: boolean;
+  showOfficialLink?: boolean;
 }
 
 export default function PdfEvidenceViewer(props: ViewerProps) {
-  return <DocumentSession key={props.url} {...props} />;
+  return <DocumentSession key={`${props.url}|${!!props.officialOnly}`} {...props} />;
 }
 function DocumentSession({ url, page, quote = "", highlightVerified = false, highlightSegments, scanRegions, coverageHeading, selectionKey,
-  toolbarActions, documentMode = false, loadPdfBytes }: ViewerProps) {
-  const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
-  const [error, setError] = useState("");
+  toolbarActions, documentMode = false, loadPdfBytes, officialOnly = false, officialUrl, sourcePageOnly = false, showOfficialLink = true }: ViewerProps) {
+  const [pdf, setPdf] = useState<{ doc: PDFDocumentProxy; hash: string } | null>(null);
+  const [error, setError] = useState<PdfViewerError | null>(null);
+  const [attempt, setAttempt] = useState(0);
   const [zoom, setZoom] = useState(1);
+  const [localFile, setLocalFile] = useState<File | null>(null);
   useEffect(() => {
+    if (officialOnly && !localFile) return;
     let active = true;
     const controller = new AbortController();
     let loading: ReturnType<typeof getDocument> | undefined;
     const timeout = window.setTimeout(() => {
       controller.abort();
-      if (active) setError("文件讀取逾時，請重新開啟或使用原檔連結。");
+      if (active) setError(pdfViewerError(undefined, true));
       void loading?.destroy().catch(() => {});
     }, 30000);
-    const bytesPromise = documentMode && loadPdfBytes ? loadPdfBytes(controller.signal) : loadVerifiedPdf(url, controller.signal);
-    bytesPromise.then(bytes => {
+    const bytesPromise = localFile ? loadVerifiedLocalPdf(localFile, url, controller.signal) :
+      documentMode && loadPdfBytes ? loadPdfBytes(controller.signal) : loadVerifiedPdf(url, controller.signal);
+    bytesPromise.then(async bytes => {
+      const hash = !localFile && documentMode && loadPdfBytes ? await pdfTextHash(bytes) : mirroredPdfHash(url)!;
       if (!active) return;
       loading = getDocument({ data: bytes, cMapUrl: "/pdfjs/cmaps/", cMapPacked: true, standardFontDataUrl: "/pdfjs/standard_fonts/", wasmUrl: "/pdfjs/wasm/" });
-      return loading.promise;
-    }).then(doc => { if (active && doc && !controller.signal.aborted) setPdf(doc); })
-      .catch((reason: unknown) => { if (active) setError(controller.signal.aborted ? "文件讀取逾時，請重新開啟或使用原檔連結。" : reason instanceof Error ? reason.message : "未能核對文件版本，請使用原檔連結。"); })
+      const doc = await loading.promise;
+      if (active && !controller.signal.aborted) setPdf({ doc, hash });
+    })
+      .catch((reason: unknown) => { if (active) setError(pdfViewerError(reason, controller.signal.aborted)); })
       .finally(() => window.clearTimeout(timeout));
     return () => { active = false; window.clearTimeout(timeout); controller.abort(); void loading?.destroy().catch(() => {}); };
-  }, [url, documentMode, loadPdfBytes]);
+  }, [url, documentMode, loadPdfBytes, attempt, officialOnly, localFile]);
+  const excerptReview: ReviewedExcerpt | undefined = highlightVerified ? {
+    source: "", scope: "", checked_at: "",
+    ...(Array.isArray(highlightSegments) ? { highlight_segments: highlightSegments as PdfQuoteSegments } :
+      highlightSegments ? { premium_cells: highlightSegments as PdfTableSelection } : {}),
+  } : undefined;
+  const fragments = (quote ? reviewedFragments(quote, excerptReview) : []).filter(Boolean)
+    .map(fragment => reviewedQuoteDisplay(fragment, url, page, quote));
+  const localOption = <LocalPdfOpen page={page} fragments={fragments} verified={highlightVerified} heading={coverageHeading?.label} reviewedHeading={coverageHeading?.reviewedText} officialUrl={officialUrl}
+    sourcePageOnly={sourcePageOnly} showOfficialLink={showOfficialLink} canVerify={!!mirroredPdfHash(url)} onSelect={file => {
+      setError(null); setPdf(null); setLocalFile(file);
+    }} />;
+  if (officialOnly && !localFile && !pdf && !error) return <>{toolbarActions && <PdfToolbar actions={toolbarActions} />}{localOption}</>;
   if (!pdf || error) return <>
     {toolbarActions && <PdfToolbar actions={toolbarActions} />}
-    {error ? <p role="alert" className="p-6 text-red">{error}</p>
-      : <p role="status" className="p-6 text-ink-soft">{documentMode ? "正在載入 PDF…" : "正在核對 PDF 文件版本…"}</p>}
+    {error ? <><div className="p-6">
+      <p role="alert" className="text-red">{error.message}</p>
+      {error.retryable && !officialOnly && !localFile && <button type="button" className="mt-3 min-h-11 rounded-lg border border-line px-4 font-bold text-jade underline"
+        onClick={() => { setError(null); setPdf(null); setAttempt(value => value + 1); }}>重試載入 PDF</button>}
+    </div>{localOption}</> : <p role="status" className="p-6 text-ink-soft">{documentMode ? "正在載入 PDF…" : "正在核對 PDF 文件版本…"}</p>}
   </>;
+  const officialHref = officialOnly && showOfficialLink ? officialPdfHref(officialUrl, page, sourcePageOnly) : null;
+  const selectedActions = officialHref ? <>{toolbarActions}<a href={officialHref} target="_blank" rel="noopener noreferrer"
+    className="inline-flex min-h-11 items-center px-2 font-bold text-jade underline">開啟官方來源</a></> : toolbarActions;
   return <SelectedReference key={JSON.stringify([selectionKey, page, quote, highlightVerified, highlightSegments, scanRegions, coverageHeading, documentMode])}
-    pdf={pdf} page={page} quote={quote} highlightVerified={highlightVerified} highlightSegments={highlightSegments} scanRegions={scanRegions}
-    coverageHeading={coverageHeading} toolbarActions={toolbarActions} documentMode={documentMode} zoom={zoom} setZoom={setZoom} />;
+    pdf={pdf.doc} hash={pdf.hash} page={page} quote={quote} highlightVerified={highlightVerified} highlightSegments={highlightSegments} scanRegions={scanRegions}
+    coverageHeading={coverageHeading} toolbarActions={selectedActions} documentMode={documentMode} zoom={zoom} setZoom={setZoom} />;
 }
 
 const toolButton = "inline-flex min-h-11 min-w-10 items-center justify-center rounded-lg text-ink hover:bg-paper-2 disabled:opacity-35";
 
-function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegments, scanRegions, coverageHeading, toolbarActions, documentMode, zoom, setZoom }: {
+function SelectedReference({ pdf, hash, page, quote, highlightVerified, highlightSegments, scanRegions, coverageHeading, toolbarActions, documentMode, zoom, setZoom }: {
   pdf: PDFDocumentProxy;
+  hash: string;
   page: number;
   quote: string;
   highlightVerified: boolean;
-  highlightSegments?: readonly string[];
+  highlightSegments?: PdfQuoteSegments | PdfTableSelection;
   scanRegions?: readonly PdfPageRegion[];
   coverageHeading?: CoverageHeading;
   toolbarActions?: ReactNode;
@@ -109,7 +144,7 @@ function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegme
       }}>返回引用頁</button>}
     </PdfToolbar>
     {!valid && <p role="alert" className="bg-amber/10 p-3 text-sm">引用頁碼 {current} 超出文件範圍；現顯示第 1 頁，唔會冒認已定位。</p>}
-    <PdfPage pdf={pdf} page={shown} quote={valid && shown === page ? quote : ""}
+    <PdfPage pdf={pdf} hash={hash} page={shown} quote={valid && shown === page ? quote : ""}
       highlightVerified={highlightVerified} highlightSegments={valid && shown === page ? highlightSegments : undefined}
       scanRegions={valid && shown === page ? scanRegions : undefined}
       coverageHeading={valid && shown === page ? coverageHeading : undefined}
@@ -117,12 +152,13 @@ function SelectedReference({ pdf, page, quote, highlightVerified, highlightSegme
   </div>;
 }
 
-function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanRegions, coverageHeading, zoom, locateRequest, documentMode }: {
+function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments, scanRegions, coverageHeading, zoom, locateRequest, documentMode }: {
   pdf: PDFDocumentProxy;
+  hash: string;
   page: number;
   quote: string;
   highlightVerified: boolean;
-  highlightSegments?: readonly string[];
+  highlightSegments?: PdfQuoteSegments | PdfTableSelection;
   scanRegions?: readonly PdfPageRegion[];
   coverageHeading?: CoverageHeading;
   zoom: number;
@@ -133,10 +169,13 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
   const locatedPaint = useRef<string | null>(null);
   const [width, setWidth] = useState(0);
   const [paint, setPaint] = useState<{ key: string; status: string; rects: PdfPageRegion[] }>();
+  const [retryKey, setRetryKey] = useState<string>();
   const coverageLabel = coverageHeading?.label;
   const reviewedHeadingText = coverageHeading?.reviewedText;
-  const paintKey = JSON.stringify([page, quote, highlightVerified, highlightSegments, scanRegions, coverageLabel, reviewedHeadingText, width, zoom, documentMode]);
+  const premiumAge = coverageHeading?.premiumAge;
+  const paintKey = JSON.stringify([page, quote, highlightVerified, highlightSegments, scanRegions, coverageLabel, reviewedHeadingText, premiumAge, width, zoom, documentMode]);
   const currentPaint = paint?.key === paintKey ? paint : undefined;
+  const retry = retryKey === paintKey;
 
   useLayoutEffect(() => {
     if (host.current) host.current.scrollTop = 0;
@@ -163,11 +202,26 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
     if (!width) return;
     let active = true, render: RenderTask | undefined, textLayer: TextLayer | undefined;
     const target = canvas.current!, text = layer.current!, sheet = surface.current!;
+    // Rapid switching can exhaust a canvas context. Repaint the same verified
+    // PDF once on a fresh surface; never display marks over a failed canvas.
+    const failed = () => {
+      if (!active) return;
+      active = false;
+      locatedPaint.current = null;
+      if (retry) {
+        setPaint({ key: paintKey, status: "PDF 頁面繪製失敗，請使用原檔連結。", rects: [] });
+      } else {
+        setPaint(undefined);
+        setRetryKey(paintKey);
+      }
+    };
+    target.addEventListener("contextlost", failed);
     const work = async () => {
       const pdfPage = await pdf.getPage(page); if (!active) return;
       const natural = pdfPage.getViewport({ scale: 1 });
       const viewport = pdfPage.getViewport({ scale: Math.min(width, 1100) / natural.width * zoom });
-      const dpr = Math.min(devicePixelRatio || 1, 2, Math.sqrt(8_000_000 / (viewport.width * viewport.height)));
+      const dpr = Math.min(devicePixelRatio || 1, retry ? 1 : 2,
+        Math.sqrt((retry ? 4_000_000 : 8_000_000) / (viewport.width * viewport.height)));
       target.width = Math.floor(viewport.width * dpr); target.height = Math.floor(viewport.height * dpr);
       sheet.style.width = `${viewport.width}px`;
       sheet.style.height = `${viewport.height}px`;
@@ -176,7 +230,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
       render = pdfPage.render({ canvas: target, viewport, transform: [dpr, 0, 0, dpr, 0, 0] });
       // Observe cancellation immediately, before awaiting text extraction.
       const rendered = render.promise.then(() => ({ ok: true as const }), error => ({ ok: false as const, error }));
-      const content = await pdfPage.getTextContent(); if (!active) return;
+      const content = await visiblePdfText(pdf, pdfPage, hash); if (!active) return;
       textLayer = new TextLayer({ textContentSource: content, container: text, viewport });
       await Promise.all([rendered, textLayer.render()]).then(([outcome]) => { if (active && !outcome.ok) throw outcome.error; });
       // Zoom changes canvas size and nested scrollbar geometry. Measure after the new text layer has painted.
@@ -187,7 +241,9 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
         return;
       }
       const runs = textLayer.textContentItemsStr;
-      const found = findQuoteHighlights(runs, quote, highlightVerified ? highlightSegments : undefined);
+      const selection = highlightVerified ? highlightSegments : undefined;
+      const found = findQuoteHighlights(runs, quote, selection,
+        content.items.filter(t => "str" in t));
       if (highlightVerified && (found.status === "no-text" || found.status === "not-found") &&
           scanRegions?.length && scanRegions.every(isScanRegion)) {
         setPaint({
@@ -210,7 +266,7 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
         setPaint({ key: paintKey, status: STATUS[found.status], rects: [] });
         return;
       }
-      const heading = coverageLabel && (reviewedHeadingText || !highlightSegments?.length)
+      const heading = coverageLabel && (reviewedHeadingText || !highlightSegments || (Array.isArray(highlightSegments) && !highlightSegments.length))
         ? findCoverageHeading(content, natural, found.spans[0], { label: coverageLabel, reviewedText: reviewedHeadingText })
         : undefined;
       const origin = sheet.getBoundingClientRect();
@@ -225,12 +281,20 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
             const from = run === start.run ? start.offset : 0;
             const to = run === end.run ? end.offset : runs[run].length;
             if (!runs[run].slice(from, to).trim()) continue;
-            const node = textDivs[run]?.firstChild;
+            const div = textDivs[run];
+            const node = div?.firstChild;
             if (node?.nodeType !== Node.TEXT_NODE) return undefined;
             range.setStart(node, from);
             range.setEnd(node, to);
+            const item = content.items[run];
+            const horizontal = item && "str" in item && item.str === runs[run] &&
+              item.dir === "ltr" && !viewport.rotation && item.transform[0] > 0 &&
+              item.transform[1] === 0 && item.transform[2] === 0;
+            const drawnWidth = horizontal ? item.width * viewport.scale * viewport.userUnit : undefined;
+            const line = div.getBoundingClientRect();
             for (const r of range.getClientRects()) {
-              if (r.width > 0 && r.height > 0) boxes.push({ x: r.left - origin.left, y: r.top - origin.top, width: r.width, height: r.height });
+              const box = highlightRegion(r, line, origin, drawnWidth);
+              if (box) boxes.push(box);
             }
           }
           if (boxes.length === before) return undefined;
@@ -238,20 +302,23 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
         return boxes;
       };
       const headingBoxes = heading && measure(heading);
-      const boxes = headingBoxes ?? measure(found.spans);
+      const ageCell = premiumAge ? premiumAgeOnRow(content, found.spans[0], premiumAge) : undefined;
+      const boxes = premiumAge && !ageCell ? undefined
+        : headingBoxes ?? measure(ageCell ? [ageCell, ...found.spans] : found.spans);
       if (!active) return;
       setPaint({ key: paintKey,
         status: headingBoxes ? "已定位保障項目標題" : boxes ? STATUS.matched : "文字吻合，暫未能定位畫面。請用原檔核對。",
         rects: boxes ?? [],
       });
     };
-    work().catch(err => {
-      if (active && err?.name !== "RenderingCancelledException") {
-        setPaint({ key: paintKey, status: "PDF 頁面繪製失敗，請使用原檔連結。", rects: [] });
-      }
-    });
-    return () => { active = false; render?.cancel(); textLayer?.cancel(); };
-  }, [pdf, page, quote, highlightVerified, highlightSegments, scanRegions, coverageLabel, reviewedHeadingText, width, zoom, paintKey, documentMode]);
+    work().catch(failed);
+    return () => {
+      active = false;
+      target.removeEventListener("contextlost", failed);
+      render?.cancel();
+      textLayer?.cancel();
+    };
+  }, [pdf, hash, page, quote, highlightVerified, highlightSegments, scanRegions, coverageLabel, reviewedHeadingText, premiumAge, width, zoom, paintKey, documentMode, retry]);
   return <div ref={host} className="min-w-0 flex-1 overflow-auto bg-slate-100 [scrollbar-gutter:stable]" data-lenis-prevent>
     {(!documentMode || !currentPaint || currentPaint.status) && (
       <p role="status" data-pdf-match-status className="sticky left-0 border-b bg-paper px-3 py-1.5 text-xs text-ink-soft">
@@ -259,8 +326,8 @@ function PdfPage({ pdf, page, quote, highlightVerified, highlightSegments, scanR
       </p>
     )}
     <div ref={surface} className="relative mx-3 my-3 w-fit bg-white shadow-md [--scale-round-x:1px] [--scale-round-y:1px]">
-      <canvas ref={canvas} className="h-full w-full" aria-label={`PDF 第 ${page} 頁`} />
-      <div ref={layer} className="textLayer" />
+      <canvas key={retry ? "retry" : "first"} ref={canvas} className="h-full w-full" aria-label={`PDF 第 ${page} 頁`} />
+      <div key={retry ? "retry-text" : "first-text"} ref={layer} className="textLayer" />
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         {currentPaint?.rects.map((r, i) => <mark key={i} data-pdf-highlight className="absolute bg-yellow-200/45" style={{ left: r.x, top: r.y, width: r.width, height: r.height }} />)}
       </div>

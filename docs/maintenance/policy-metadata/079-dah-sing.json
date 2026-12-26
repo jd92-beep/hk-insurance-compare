@@ -1,0 +1,87 @@
+{
+  "/docs/brochures/dah-sing-vhis-s00019-mev2025-tc.pdf": {
+    "role": "brochure",
+    "version": "MEV2025 · 中文",
+    "effective_date": null,
+    "note": "由公司下載頁現列大新尚護康產品單張取回，計劃號碼 S00019-01-000-03。第5–7頁兩性各年齡與適用吸煙欄合共364個金額，與公司英文、政府中英文標準表相符。",
+    "sha256": "b858cab584baadf249bb0be0f9e30e3ec2320610c0c8e973e2b7abb52c9e7391"
+  },
+  "/docs/brochures/dah-sing-vhis-s00019-proposal-mev112025-a.pdf": {
+    "role": "other",
+    "version": "MEV112025_A · 空白申請書",
+    "effective_date": null,
+    "note": "大新下載頁連結 Z47FUHJ9，與同目錄下 Z47FUHJ9.pdf 雜湊一致。申請人須在港。第11頁聲明6與認可第15頁、第12頁附件中英年齡有異，需書面確認。",
+    "sha256": "033f9632640e882a88cd1eaaadebdbb1583d0f3040e1f72d9c415cb75abdbf5b"
+  },
+  "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/FWK8P8ZO/%E5%A4%A7%E6%96%B0%E4%BF%9D%E9%9A%AA%E3%80%8C%E5%B0%9A%E8%AD%B7%E5%BA%B7%E3%80%8D%E8%87%AA%E9%A1%98%E9%86%AB%E4%BF%9D%E6%A8%99%E6%BA%96%E8%A8%88%E5%8A%83%E6%A2%9D%E6%AC%BE%E5%8F%8A%E7%B4%B0%E5%89%87.pdf": {
+    "role": "policy",
+    "cross_check_for": "medical-dah-sing",
+    "version": "S00019 · 公司中英合本 04/2024",
+    "sha256": "282e76d45d68287c96bc9e41b67049a8cd72b83317e35a68a40001c17c369078",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.dahsinginsurance.com/download?lang=zh-HK",
+    "pages": [
+      32,
+      35,
+      41,
+      46,
+      47,
+      48,
+      53,
+      54
+    ],
+    "note": "54頁合本：中文第32–52頁主條款，53、54頁補充文件。與政府中文42頁版正文比對，差異為排版、標點及頁碼；保障表、手術表及資料頁按政府完整文件查核。"
+  },
+  "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/T7PVS0AR/T7PVS0AR.pdf": {
+    "role": "brochure",
+    "cross_check_for": "medical-dah-sing",
+    "version": "MEV2025 · English",
+    "sha256": "58bbb41f7daa57b9f6f35df67b44f9f1b98e8b93e885fc13fdeae2a92d0ed656",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.dahsinginsurance.com/download?lang=zh-HK",
+    "pages": [
+      2,
+      3,
+      5,
+      6,
+      7
+    ],
+    "note": "公司英文本5–7頁與中文小冊及政府現列標準表100行364個金額全同，與2024-11-05認可日期有別。"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-PlanDoc-e.pdf": {
+    "role": "policy",
+    "cross_check_for": "medical-dah-sing",
+    "version": "S00019-01-000-03 · English 04/2024",
+    "sha256": "09d9e10ce18d65706b80663b773869721aaa2df3a970466f46cad7ada9a1790f",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      22,
+      29,
+      30,
+      45,
+      46
+    ],
+    "note": "政府英文49頁版，第1–29頁與公司英文主條款正規化文字逐頁相同。政府另附保障表、手術表及保單資料頁，中文文件與英文文件頁數有別。",
+    "effective_date": "2024-11-05"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00019/S00019-01-000-03-StandardPremium-e.pdf": {
+    "role": "premium",
+    "cross_check_for": "medical-dah-sing",
+    "version": "S00019-01-000-03 · English",
+    "sha256": "229e13aaee56dfe5e9ed06f9eca3958424577f3e60509f4a07e66021da183ce0",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.vhis.gov.hk/en/consumer_corner/list-plans.html",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "note": "政府英文標準費表100行、全部364個金額與中文版、公司中英冊完全相同。",
+    "effective_date": "2019-04-01"
+  }
+}

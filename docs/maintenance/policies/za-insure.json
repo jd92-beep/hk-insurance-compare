@@ -1,0 +1,1703 @@
+{
+  "schema_version": 1,
+  "insurer": "ZA Insure",
+  "insurer_zh": "眾安人壽",
+  "products": [
+    {
+      "id": "critical-illness-za-insure",
+      "name": "眾安人壽「ZA 癌症保」",
+      "category": "critical-illness",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "ZA 癌症保 223030：中英文合約、產品概要、銀行及舊版對照，補兩年自殺限制、三類癌症定義及預支扣減、60日症狀、索償、復效及終止。30/60歲48個直銷試算及銀行4價、10Life同額覆核。63個引文及8個比較項目實點，見 docs/review/2026-12-26-za-cancer.md。 核對直銷2895概要與現連主約，修正概要官方原檔指向，補香港境內購買、惡性組織證據、60日中英措辭、既有疾病定義、內地醫院名單變動、受益人、不可異議及自動續保定價。",
+      "limits": "銀行舊文件列一年；直銷現連保單兩年，不以檔案日期推斷適用起日。冷靜期、終止觸發及中英定義、除外字眼不盡相同，須按個人保單釐清。試算未用優惠碼，徵費及核保另核，非保證續保價。",
+      "status": "active",
+      "version": "直銷頁 223030｜中英文保單 PDF 建立 2025-12-19（英文標題 20251127T），主頁概要 2895，未明示換版生效日",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://insure.za.group/v2/hk/product-detail/223030"
+      ],
+      "premium_examples": [
+        {
+          "field": "premium_sample",
+          "method": "official-calculator",
+          "checked_at": "2026-12-26",
+          "scenario": "ZA 直銷 · 年繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
+          "conditions": "直接選擇年繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
+          "source": "https://insure.za.group/v2/hk/product-detail/223030",
+          "rows": 12,
+          "sha256": "bc7d4374e961d794fbd23a0311440264efb7342bb9ad06648c36ae3613507177"
+        },
+        {
+          "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-26",
+          "scenario": "ZA 直銷 · 月繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
+          "conditions": "直接選擇月繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
+          "source": "https://insure.za.group/v2/hk/product-detail/223030",
+          "rows": 12,
+          "sha256": "411c414b2270750ae8d641b1497eca13211f0b99a56253d0ef361a5e4eebe30d"
+        }
+      ],
+      "certifications": {},
+      "catalogue_sha256": "891ef27ba3abf9ddcbb2c11999c9e5c472f87f8cdbe55fd7e1f1a661fe8fbf8a",
+      "field_hashes": {
+        "id": "18d0196bde3da4198eb262aea4e22e16b13d103b09adc5ba146b9beb80e29132",
+        "category": "a358dd5792537dbf932989bf30eddbf29c13e6cde731091cd6762d1ec7de8a93",
+        "insurer": "7d57177ed03d776e4ebf78ba577ba3bce4f3e76e323fd4ce3a93fd1b8c7cffa4",
+        "product_name": "192fea949d4dc108bd8959e8c500da8c9c7583960917b737f41bf8d20a0e1670",
+        "product_name_zh": "1608f99ddc946c1a79536b59b53a1bfb88f8790b03921a1c845b4925ebaefefb",
+        "plan_tiers": "8d65c6a08c5a6cea40a3523372245daa997187ccbce650f85a2abe28879e32c8",
+        "premium_range": "8f7b374217d7cf3020ad053d4af5c7220a8cd5a471e5e0c5c4cab3126787cf94",
+        "premium_notes": "996fe660be790a8a11f575e78c1a460a272e9165dc935a03d02717e8f7a82dfb",
+        "key_terms": "376bde7be46f95c1cf73985b3d026d97301b5c4fb8ff721e95b1bbf730365295",
+        "exclusions": "cc91e3d83a88e0b9e50018c0b18352c94380e5436c2ed46f8941b63037891e99",
+        "documents_found": "7e1be2a38ea0ede2d53842cc57f8ce7d2335277a0229fd63b33d53a2b14714f8",
+        "source_urls": "530c7b494a2b037df3c08a7d91ba20829fe841e37c8d2be9709b80ad945c5f9a",
+        "insurer_zh": "417cdf67e1ed78c9db3600b7d92058b4a19e26e5f200b2654bbdc3e355990b10",
+        "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "review_notes": "99c00a05c826ee75efe854988a7a47a40862edb8e47f90f5ee34d22b4c8f5a1d",
+        "official_buy_url": "ba1f0e107f639f04fb8349eed5a51a9def524546aea115e9766310466f6f1f58",
+        "source_document_version": "2494961ede4aeadeb2928daa64a39fe87b9172dff20a22f7b6873990408f6c16",
+        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737",
+        "product_type": "95f07af22553c250619b877ad8d4f32482b66abd829e84bb714be943da6a2a32",
+        "premium_example_basis": "9ce38668c569ba8534fab603b32b3e5373737880097f49a4cfbd71dcc4ff00e3",
+        "note": "8e1ad8edfd9c58ac42404b3a6bda89e7ec654faf62f6436c4171bd49fc917be0",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      "documents": [
+        {
+          "local_path": null,
+          "official_url": "https://cdn.za.group/life/backend/public-file/info/zh-hant/Policy%20Provisions%20-%20ZA%20%E7%99%8C%E7%97%87%E4%BF%9D.pdf",
+          "source_url": "https://cdn.za.group/life/backend/public-file/info/zh-hant/Policy%20Provisions%20-%20ZA%20%E7%99%8C%E7%97%87%E4%BF%9D.pdf",
+          "sha256": "4b0561600012fae3fa09f54fe486b8e2a1cef61cdf52d15c880c5616f2ab239a",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "舊版 搜尋索引的早期官網文件，PDF 建立 2020-04-17",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            6
+          ],
+          "note": "第6頁5.1列一年。兩個舊版網址內容完全相同，與香港直銷頁現連保單不同，不當作目前直銷或銀行新單條款。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20200925/Policy%20Provisions%20-%20ZA%20%E7%99%8C%E7%97%87%E4%BF%9D_1566.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/291004",
+          "sha256": "4b0561600012fae3fa09f54fe486b8e2a1cef61cdf52d15c880c5616f2ab239a",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "舊版 銀行連結 1566，PDF 建立 2020-04-17",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            6
+          ],
+          "note": "第6頁5.1列一年。兩個舊版網址內容完全相同，與香港直銷頁現連保單不同，不當作目前直銷或銀行新單條款。"
+        },
+        {
+          "local_path": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf",
+          "official_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Cancer%20Protection-TC.pdf",
+          "source_url": "https://insure.za.group/v2/hk/product-detail/223030",
+          "sha256": "d8a923b6834ae7f9e1be66c0f875a5f01a18a1c0bfb44c72ad0e5c82c8a58a41",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 癌症保 223030 繁中 11頁；PDF 建立 2025-12-19",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[12]",
+            "citations[13]",
+            "citations[14]",
+            "citations[15]",
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[1]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "citations[2]",
+            "citations[30]",
+            "citations[32]",
+            "citations[33]",
+            "citations[35]",
+            "citations[36]",
+            "citations[39]",
+            "citations[40]",
+            "citations[41]",
+            "citations[43]",
+            "citations[45]",
+            "citations[46]",
+            "citations[47]",
+            "citations[48]",
+            "citations[50]",
+            "citations[51]",
+            "citations[52]",
+            "citations[55]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[0]",
+            "coverage[1]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[6]",
+            "coverage[7]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "exclusions[5]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "premium_notes",
+            "source_urls[2]"
+          ],
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "note": "第2–4頁給付、索償、豁免及減保；第5–7頁寬限、復效、兩年自殺限制及60日症狀限制；第8–11頁定義。未明示換版日。",
+          "references": {
+            "coverage[0]": {
+              "page": 3,
+              "target": "癌症保障",
+              "record_sha256": "e25f7d607d7fdaf878f08dfcad8cc9b3ee1fcb20b24eb90278e87c1060a58ba5"
+            },
+            "coverage[1]": {
+              "page": 3,
+              "target": "原位癌或初期癌症",
+              "record_sha256": "dbd9968525d3adb1a463f0cc78cf7ce55c5b7355c90e55cd8e5881a1d4484ecc"
+            },
+            "coverage[2]": {
+              "page": 3,
+              "target": "保費豁免",
+              "record_sha256": "125c38870c38906a24723d8afd0a210fb13c2cfae9d7f387043ff05c9d144333"
+            },
+            "coverage[3]": {
+              "page": 2,
+              "target": "恩恤身故賠償",
+              "record_sha256": "cdd62d5ea042be3947ad4777eeabf94a941b2e5bfd90ae30496f9e816f4de5e3"
+            },
+            "coverage[7]": {
+              "page": 4,
+              "target": "減少保額",
+              "record_sha256": "aa5b4501243fc6b9d9f1280cb33205ed3c9652e9149676ffd3d4177dcba23a59"
+            },
+            "citations[1]": {
+              "page": 8,
+              "target": "coverage[0]",
+              "record_sha256": "60e4ebe102db9fa16cabfc34d0b4ec1db919db54319bf8bb922476202933c75d"
+            },
+            "citations[2]": {
+              "page": 4,
+              "target": "coverage[1]",
+              "record_sha256": "4a24656a070b5726bd33e428146c36c7354f0b0937ac2921f15e50d5a44574fd"
+            },
+            "citations[8]": {
+              "page": 5,
+              "target": "coverage[6]",
+              "record_sha256": "8f34bea5ceff59dda085f13732c220d87b3f75472e3889b15fc10d5561da9dfc"
+            },
+            "citations[9]": {
+              "page": 7,
+              "target": "coverage[6]",
+              "record_sha256": "1d5e83960d4b41f5cbaa78b1c7904ed7006cbe8f707071836e3693163e8366f6"
+            },
+            "citations[12]": {
+              "page": 1,
+              "target": "key_terms[1]",
+              "record_sha256": "fdd3cd5c5626a37445dcd808f64b355c306e207c7fa8bb2c39c4a7510e844fa4"
+            },
+            "citations[13]": {
+              "page": 8,
+              "target": "key_terms[2]",
+              "record_sha256": "4683ccc35e6106f56e1b96077ec1039d7c3907b396771c2d79242d1b41180a77"
+            },
+            "citations[14]": {
+              "page": 8,
+              "target": "key_terms[3]",
+              "record_sha256": "8ab9009e892a3ffba57682d4d731870da972039d2340f26a8bd4c8e72e406475"
+            },
+            "citations[15]": {
+              "page": 9,
+              "target": "key_terms[3]",
+              "record_sha256": "970fe945e13690e66b2b8ad68d679ae5a7d09a5f8d18ca4b8744a73fdac91d8d"
+            },
+            "citations[17]": {
+              "page": 9,
+              "target": "key_terms[4]",
+              "record_sha256": "1957c4a9c31c51c8355faf5dae4901dd4b9a439607d4b76a59fd14b54cfabfd7"
+            },
+            "citations[18]": {
+              "page": 9,
+              "target": "key_terms[5]",
+              "record_sha256": "d36deb6b4b3ada37ec853b314643da521d2b49cec2fffcec1d1921dadc936cfa"
+            },
+            "citations[19]": {
+              "page": 9,
+              "target": "key_terms[6]",
+              "record_sha256": "daa6b128d53f8723444f0a783a744d40d2c866fe9c494b577e1047f14b478559"
+            },
+            "citations[21]": {
+              "page": 3,
+              "target": "key_terms[7]",
+              "record_sha256": "e200d172667500eae0c7c5aa8c9f2eec67b1884e0fc6c739cdf0664972cd8ee2"
+            },
+            "citations[22]": {
+              "page": 4,
+              "target": "key_terms[7]",
+              "record_sha256": "01ca1342824fd70572bc7b129b96be7d68ef67ecca53ad2abff99823505cd3f0"
+            },
+            "citations[23]": {
+              "page": 4,
+              "target": "key_terms[8]",
+              "record_sha256": "5b5f65d098871d55bfcb0529bfa86b3d9cee2ef954f228c60b5e05231e6d082d"
+            },
+            "citations[24]": {
+              "page": 9,
+              "target": "key_terms[8]",
+              "record_sha256": "80f22962dc4f65f7e8b248a9d6e586f26eaa94d8ee3d859ad4080cac0fc97716"
+            },
+            "citations[25]": {
+              "page": 11,
+              "target": "key_terms[9]",
+              "record_sha256": "e941404814a74b436f41a3005bb0bc74b48f4a36784287257d134125f0bf81fa"
+            },
+            "citations[26]": {
+              "page": 2,
+              "target": "key_terms[10]",
+              "record_sha256": "4cd574d258fd3cb7acbd40073ea289c22c4856589e9c80f1f28d571fc97915ae"
+            },
+            "citations[27]": {
+              "page": 2,
+              "target": "key_terms[10]",
+              "record_sha256": "e435aa6808babdff61214489cf221e7be5130b4df977ea689937c0b430d69ff6"
+            },
+            "citations[28]": {
+              "page": 3,
+              "target": "key_terms[10]",
+              "record_sha256": "ddb4838e755b8077e4be336f8b599260344e19218be6a18578d7e7f370e2d645"
+            },
+            "citations[29]": {
+              "page": 3,
+              "target": "key_terms[11]",
+              "record_sha256": "835a9bf319529e30b8b420eb74876a845934924b7d8661b0c7ba42abfd0c8d1c"
+            },
+            "citations[30]": {
+              "page": 5,
+              "target": "key_terms[12]",
+              "record_sha256": "01238ff29d162cd148ab3695fdbffd40f101fd83d62a3c795c9cf4ffe7a933b4"
+            },
+            "citations[32]": {
+              "page": 5,
+              "target": "key_terms[13]",
+              "record_sha256": "58ca9a8f2fd1f89ea1d7924fc59140ccd317b84352cc4cc46672e67dbc1afff7"
+            },
+            "citations[33]": {
+              "page": 2,
+              "target": "key_terms[14]",
+              "record_sha256": "b684de8c2fb8400d26e597fc41fbdff20830b420d4d090cbd59de17b4caebb71"
+            },
+            "citations[35]": {
+              "page": 6,
+              "target": "key_terms[16]",
+              "record_sha256": "245f5f78904e7ad46cf686e0e425d6d8a509191c33dc210f3108280a31e1ae80"
+            },
+            "citations[36]": {
+              "page": 6,
+              "target": "key_terms[16]",
+              "record_sha256": "daa5bf7dd70dc487355348f0ad3089a178ba5c85935a27d1a9740f23292d4f6c"
+            },
+            "citations[39]": {
+              "page": 7,
+              "target": "key_terms[17]",
+              "record_sha256": "b9214914be244bb42d727c05f20ae1d315b0e063aaa6e474f4ad3728b6fa8620"
+            },
+            "citations[40]": {
+              "page": 7,
+              "target": "key_terms[17]",
+              "record_sha256": "bd16d535b37d7ba9d32040050fc8573c85615046c55e77c5f2306f25b8344cd1"
+            },
+            "citations[41]": {
+              "page": 6,
+              "target": "exclusions[0]",
+              "record_sha256": "f6693b16d05820d5394b632c367295a44beb10e0de323be6e407627346494cb8"
+            },
+            "citations[43]": {
+              "page": 6,
+              "target": "exclusions[1]",
+              "record_sha256": "7163a61b83bef29ddf5ffbffadad4ece551c2078244bdb58d38f84301012b6e1"
+            },
+            "citations[45]": {
+              "page": 10,
+              "target": "exclusions[1]",
+              "record_sha256": "d582522de946a6660ac915588e85faa73a93fe30c1d73c0b12c2889f47bd38d7"
+            },
+            "citations[46]": {
+              "page": 6,
+              "target": "exclusions[2]",
+              "record_sha256": "6b9ae83d3e9089f25e8045cc721775cf1a740fe8866794b8d44b0018502e28db"
+            },
+            "citations[47]": {
+              "page": 8,
+              "target": "exclusions[3]",
+              "record_sha256": "e20638094617cb1ad89f33191e84b382d781add68ff7ac28630e6ec47b5c64f1"
+            },
+            "citations[48]": {
+              "page": 8,
+              "target": "exclusions[4]",
+              "record_sha256": "442d611456ddd8c3d522da88bee93426c8d4d27183a906b3b11b38c4ba1e68b0"
+            },
+            "citations[50]": {
+              "page": 5,
+              "target": "exclusions[5]",
+              "record_sha256": "51af95a415bb4bfa6c148113903dfd8feb9d498a8dbae301296c48d998ad1a9a"
+            },
+            "citations[51]": {
+              "page": 6,
+              "target": "exclusions[5]",
+              "record_sha256": "87d04770f768234f735a7353f5e8ab103b3b1ff07fe1f54a347dc322b67b8626"
+            },
+            "citations[52]": {
+              "page": 5,
+              "target": "premium_notes",
+              "record_sha256": "026830df73955e6788d160bf69f2eee7822961d2572e626696e0c387bdc4fce1"
+            },
+            "citations[55]": {
+              "page": 2,
+              "target": "key_terms[18]",
+              "record_sha256": "2afe7e295f599e4e28a65c28acc457b79e1050471838fcb039f57f814822edca"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/za-cancer-223030-wording-en-20251127t.pdf",
+          "official_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Cancer%20Protection.pdf",
+          "source_url": "https://insure.za.group/v2/en/product-detail/223030",
+          "sha256": "d3688a1f181a0b5b39caf19a50c4ce1019581b87833fd9a8501d95db94ea8229",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA Cancer Protection 英文 20251127T 10頁；PDF 建立 2025-12-19",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[16]",
+            "citations[20]",
+            "citations[31]",
+            "citations[37]",
+            "citations[3]",
+            "citations[42]",
+            "citations[44]",
+            "citations[49]",
+            "citations[56]",
+            "citations[5]",
+            "coverage[1]",
+            "coverage[3]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[5]",
+            "key_terms[10]",
+            "key_terms[12]",
+            "key_terms[16]",
+            "key_terms[3]",
+            "key_terms[6]",
+            "source_urls[4]"
+          ],
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "note": "英文第5頁自殺、症狀起點及除外措辭，第7、8頁定義與中文對照。版本號非生效日。",
+          "references": {
+            "citations[3]": {
+              "page": 3,
+              "target": "coverage[1]",
+              "record_sha256": "604afd3d5647c0a0fdeddce19b218954ab9b1313b3bc633bde7aa0ec771c72e1"
+            },
+            "citations[5]": {
+              "page": 5,
+              "target": "coverage[3]",
+              "record_sha256": "ca269560b1384b3c72abbe72581abd5322e29be9c118bf6d23e8f0236ca95868"
+            },
+            "citations[16]": {
+              "page": 7,
+              "target": "key_terms[3]",
+              "record_sha256": "be9484f6f92eab2d815af44070b6bad5c5df5cfc83436f7b0ef87999825963a1"
+            },
+            "citations[20]": {
+              "page": 8,
+              "target": "key_terms[6]",
+              "record_sha256": "65bc4dd7fae1f6596aafb7c637a7403b64ecfea6ce57825b667330f4a7250392"
+            },
+            "citations[31]": {
+              "page": 4,
+              "target": "key_terms[12]",
+              "record_sha256": "d451fcca847b72a3462954fb7666ad9ee2f15da91b8bbfad1af5f227f9c6235e"
+            },
+            "citations[37]": {
+              "page": 6,
+              "target": "key_terms[16]",
+              "record_sha256": "abacf0694c7ddb4963c711ff20e073367342c93013cf50cb8a3298bb7e6700ec"
+            },
+            "citations[42]": {
+              "page": 5,
+              "target": "exclusions[0]",
+              "record_sha256": "548d8074061a5ca9c1fbbdf9c3e9420c885777d8a62d033f522c5328225297bd"
+            },
+            "citations[44]": {
+              "page": 5,
+              "target": "exclusions[1]",
+              "record_sha256": "ec2beb21b4950dc7113c096613eeba5ddc0a603437abbc936500963ad79147ad"
+            },
+            "citations[49]": {
+              "page": 5,
+              "target": "exclusions[5]",
+              "record_sha256": "7a2b5b3add69dadc0b7390da7276105f58e872830b1d174a5164e5672ad2408d"
+            },
+            "citations[56]": {
+              "page": 2,
+              "target": "key_terms[10]",
+              "record_sha256": "30a533eea70bc8df816b4b053feca8c19614fe4ab43c8087d18cf40edacfe23b"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.za.group/life/backend/public-file/info/en/Product%20Brochure%20-%20ZA%20Cancer%20Protection.pdf",
+          "source_url": "https://insure.za.group/v2/en/product-detail/223030",
+          "sha256": "4f01e13fb3ac09b153506e954ab1a3502ad3c97fc5fc82c74e416d8a792ee9e9",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 癌症保概要 英文 FAQ / 舊連結，PDF 建立 2020-04-29",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "交叉核對預支一次、原位／初期、主要癌症扣已付金額及恩恤身故。不是保單或換版起點。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210113/Product%20Brochure%20-%20ZA%20Cancer_ZH_2815.pdf",
+          "source_url": "https://insure.za.group/v2/hk/product-detail/223030",
+          "sha256": "55055e765c7f7d3c449985ff0158e85f9fc1f371b34705b8a04c9753c19f1a8e",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 癌症保概要 繁中 FAQ / 2815，PDF 建立 2021-01-13",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "交叉核對預支一次、原位／初期、主要癌症扣已付金額及恩恤身故。不是保單或換版起點。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210120/Product%20Brochure%20-%20ZA%20Cancer_EN_2896.pdf",
+          "source_url": "https://insure.za.group/v2/en/product-detail/223030",
+          "sha256": "58c641a027421d3b2d0f6d6c12a64831921981d7eeac55f28485514adca5200f",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 癌症保概要 英文主頁 / 2896，PDF 建立 2021-01-20",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "交叉核對預支一次、原位／初期、主要癌症扣已付金額及恩恤身故。不是保單或換版起點。"
+        },
+        {
+          "local_path": "/docs/brochures/za-hk-cancer-protection-summary-tc.pdf",
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210120/Product%20Brochure%20-%20ZA%20Cancer_ZH_2895.pdf",
+          "source_url": "https://insure.za.group/v2/hk/product-detail/223030",
+          "sha256": "afb94bdc4008dc3e24a2e3232a7a3e6b54cac35f20fac2763a572a5970eb733d",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "香港直銷主頁產品概要 ZH_2895；PDF 建立 2021-01-20",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[34]",
+            "citations[38]",
+            "citations[4]",
+            "citations[53]",
+            "citations[54]",
+            "citations[6]",
+            "citations[7]",
+            "coverage[0]",
+            "coverage[2]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "key_terms[0]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "premium_notes",
+            "source_urls[3]"
+          ],
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "note": "主頁於核對日仍連此冊，非保單。按現連保單核對終止時點及冷靜期差異。",
+          "references": {
+            "coverage[4]": {
+              "page": 1,
+              "target": "最低及最高投保額",
+              "record_sha256": "67818fac8ceacd66425fcdd3baf1e691566cfdadd0d303c05fe79fc023826839"
+            },
+            "coverage[5]": {
+              "page": 1,
+              "target": "投保年齡及年期",
+              "record_sha256": "433b106d75493b003a9dabd4294a6504782a0dfc5324cf10c3ab4782e5c8bf4d"
+            },
+            "coverage[6]": {
+              "page": 1,
+              "target": "續保及保費",
+              "record_sha256": "8bfa9923e688303ffe101f479b72b93219e86fbe1d2434ef76938deccd13b3a1"
+            },
+            "citations[0]": {
+              "page": 2,
+              "target": "coverage[0]",
+              "record_sha256": "bffe0e44c4736aacd128b7294f95d13ceb04da4ffb855fef0985ae27d68988a9"
+            },
+            "citations[4]": {
+              "page": 2,
+              "target": "coverage[2]",
+              "record_sha256": "907fbe3ef6c835029a8efd691e5c2d9f914cb725043c81bb2b133464b2791cda"
+            },
+            "citations[6]": {
+              "page": 1,
+              "target": "coverage[5]",
+              "record_sha256": "94fb217911c9719c01a862eadc3142c64a146464e6bbea6bb33d141f6e72a399"
+            },
+            "citations[7]": {
+              "page": 1,
+              "target": "coverage[6]",
+              "record_sha256": "c796caca9795624483fb4627f72f3105788c2f4f63cadf441180642765664955"
+            },
+            "citations[10]": {
+              "page": 2,
+              "target": "key_terms[0]",
+              "record_sha256": "4f9347203b4289159dea74eca02d70d4f3b9e303cabc27d2fb1f033b55c9550a"
+            },
+            "citations[11]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "37759d6b5821c913d15565e9bb6d6809e3b5827127b7896fbf0ab3d9721ac811"
+            },
+            "citations[34]": {
+              "page": 3,
+              "target": "key_terms[15]",
+              "record_sha256": "a3bf4ce57a9731cde73da0ff8fceec7fbf05e91c012f19a5681e91ffabebd3df"
+            },
+            "citations[38]": {
+              "page": 3,
+              "target": "key_terms[16]",
+              "record_sha256": "1b28ca94ba21114c26fbc28df3541bd65a0a68280bd22c3f3f62c5e0fb563e2d"
+            },
+            "citations[53]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "c7f357373b0bc825af5ac6584a4ba977e3bc3422d9ba0c76c2c37013ecacea52"
+            },
+            "citations[54]": {
+              "page": 4,
+              "target": "premium_notes",
+              "record_sha256": "211c9828b46695151ff3a8957ebc8c67d8e18d3e842104bcefbbe9de4f407c49"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210125/ProductBrochure_ZA_Cancer_ZH_banca_3021.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/291004",
+          "sha256": "53a07e3d72463614e67aac2f94b06482a9059ea01e366c8b8d7a39c7064bd272",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 癌症保概要 銀行代理 / 3021，PDF 建立 2021-01-25",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "交叉核對預支一次、原位／初期、主要癌症扣已付金額及恩恤身故。不是保單或換版起點。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210126/ProductBrochure_ZA_Cancer_ZH_banca_3032.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/291004",
+          "sha256": "53a07e3d72463614e67aac2f94b06482a9059ea01e366c8b8d7a39c7064bd272",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 癌症保概要 銀行 FAQ / 3032，PDF 建立 2021-01-25",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "交叉核對預支一次、原位／初期、主要癌症扣已付金額及恩恤身故。不是保單或換版起點。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://insure.za.group/v2/hk/product-detail/223030",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA Insure 223030 香港直銷｜2026-12-26 匿名保費及資格核對",
+          "role": "calculator",
+          "checked_at": "2026-12-26",
+          "source_status": "external",
+          "fields": [
+            "official_buy_url",
+            "premium_sample",
+            "premium_trials[0]",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "HK$100萬，男女30及60歲、兩個吸煙選項、1/5/10年，年繳月繳各自實測。另測網頁示例、年齡分界及銀行四價。見 docs/review/2026-12-26-za-cancer.md。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://insure.za.group/v2/en/product-detail/223030",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA Cancer Protection HK EN 223030",
+          "role": "web",
+          "checked_at": "2026-12-26",
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "保單及主冊另有舊FAQ文件，按版本分開。"
+        }
+      ]
+    },
+    {
+      "id": "life-za-insure",
+      "name": "ZA 人壽保",
+      "category": "life",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "ZA 人壽保：按 223035 現連中英保單及概要校正身故、保額年齡分層、加減保、寬限復效、續保及自殺限制。48個30/60歲直銷試算已在手機及桌面八個表面核對，另核銀行四價、10Life逐年20價及36個原文點擊。詳見 docs/review/2026-12-26-za-life.md。 修正寬限期英文原文誤連至索償證明，重配中英文索償證據，補明無指定受益人、兩年不可異議例外、欠款差異及自動續保重新定價。",
+      "limits": "直銷自殺限制兩年，銀行所連舊文件及10Life仍一年，不能推定舊單或銀行新單版本；文件建立日期非生效日。扣款、加保周年日及冷靜期起算有文字差異，按個人合約確認。試算未用優惠碼，徵費口徑待核，不是核保後或未來續保價。",
+      "status": "active",
+      "version": "ZA Insure 223035｜直銷頁現連中英文保單及產品概要，英文條款及兩冊標題 20251127T，未註明適用起日",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://insure.za.group/v2/hk/product-detail/223035"
+      ],
+      "premium_examples": [
+        {
+          "field": "premium_sample",
+          "method": "official-calculator",
+          "checked_at": "2026-12-26",
+          "scenario": "ZA 直銷 · 年繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
+          "conditions": "直接選擇年繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
+          "source": "https://insure.za.group/v2/hk/product-detail/223035",
+          "rows": 12,
+          "sha256": "0f16dd74749bd7bc71432e60fe04d198fada56c1650ef93ad20feba96acbfc58"
+        },
+        {
+          "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-26",
+          "scenario": "ZA 直銷 · 月繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
+          "conditions": "直接選擇月繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
+          "source": "https://insure.za.group/v2/hk/product-detail/223035",
+          "rows": 12,
+          "sha256": "c74f6599cb916a446c11acf49f96b5b9632d0644ad409c6741f393babcc57663"
+        }
+      ],
+      "certifications": {},
+      "catalogue_sha256": "0f99eb8a49d92e9b025ae566c97721b42f8522934f8319a89df8dd52d89b9efb",
+      "field_hashes": {
+        "id": "5daccb60b29a7971009b499b9c3f27348024ad62efc90c9d7f9fe201a0e18fdf",
+        "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
+        "insurer": "7d57177ed03d776e4ebf78ba577ba3bce4f3e76e323fd4ce3a93fd1b8c7cffa4",
+        "insurer_zh": "417cdf67e1ed78c9db3600b7d92058b4a19e26e5f200b2654bbdc3e355990b10",
+        "product_name": "6667f999e0835af4eb25f9b6bf0684d24aee200141a8c0ef69fc5b2f73abd922",
+        "product_name_zh": "a0922c0e7ee9cad34b2bc06d577e0a24185f9ebeacd88333faf4cfa5d6a48b28",
+        "product_type": "d2c9ed0fa0c9139d837c0a7e0d514dc2a9f002019b3bb9effad7527b401a7e97",
+        "plan_tiers": "8d65c6a08c5a6cea40a3523372245daa997187ccbce650f85a2abe28879e32c8",
+        "premium_range": "a986ca8edd128027810350d12ae640c269bf242489dcb094454862f64a4f4cb5",
+        "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "premium_notes": "3db4d91037bc5293b3c122bc2890b7a1b9824177cfff4dcd11cf586c7a4b949b",
+        "key_terms": "fde95d56a7fb3932761426c2f7ddd34d6c462651587af3bcfc1d45dfcab3de71",
+        "exclusions": "2e2d7f1e5ebb0926292dc510e10b0dc0166515c173c9a05efeea9a5358df6366",
+        "source_urls": "61352b73d8853894c1a6d2d24c297d58dc125fc6615995987e05a69d2e12a53b",
+        "documents_found": "7b362d263c6d7979c6d8eb54ccd266225023700ab5af3c5c53a6fd4d24ffd8cb",
+        "official_buy_url": "8ea0338606812d5ae1f5227c01f2e32781f80483f6ace582e4d7198c395427eb",
+        "review_notes": "9ca2f57a53b887513313ce15e83cf409fc43ae610b3c5c69f72a1861dcc72717",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "source_document_version": "c3fc39585d6daec4c5be875949aaa28f708cd293d989ad0ec2b76e2ed6c264c8",
+        "premium_example_basis": "9ce38668c569ba8534fab603b32b3e5373737880097f49a4cfbd71dcc4ff00e3",
+        "note": "c0bf53a33b3dd438d9029c5782f0d795fa1fcd8136df88c4347697fff472d053",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737"
+      },
+      "documents": [
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20200925/Policy%20Provisions%20-%20ZA%20%E4%BA%BA%E5%A3%BD%E4%BF%9D_1564.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/291006",
+          "sha256": "fc89e99de13fb2feb467fc093afb19a06828f8efb4950ba2ad2e69d4739e37ac",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "銀行頁 291006 所連舊條款｜PDF 建立 2020-04-17",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            6
+          ],
+          "note": "只作對照：自殺限制一年，與直銷現連兩年版不一致。文件建立日不是生效日，不據此判斷銀行新單或其他保單。"
+        },
+        {
+          "local_path": "/docs/brochures/life-za-insure-published-tc-hk.pdf",
+          "official_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Life%20Protection-TC.pdf",
+          "source_url": "https://insure.za.group/v2/hk/product-detail/223035",
+          "sha256": "66e1475d914faf73ac802bba5c7e63fed342ec7dd0207743312224160701374e",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 人壽保｜繁中，直銷頁 223035 現連本；PDF 建立 2025-12-19",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[11]",
+            "citations[12]",
+            "citations[13]",
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[20]",
+            "citations[21]",
+            "citations[23]",
+            "citations[24]",
+            "citations[26]",
+            "citations[28]",
+            "citations[30]",
+            "citations[4]",
+            "citations[7]",
+            "citations[8]",
+            "coverage[0]",
+            "coverage[2]",
+            "coverage[4]",
+            "coverage[5]",
+            "exclusions[0]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[16]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "premium_notes",
+            "source_urls[2]"
+          ],
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "note": "封面未明示生效日期。第6頁5.1自殺限制兩年。銀行代理頁 291006 仍連出一年限制的舊文件，不能移用。",
+          "references": {
+            "coverage[0]": {
+              "page": 2,
+              "target": "身故賠償",
+              "record_sha256": "8b0f3346ba47016f3a7abeb78d16701a12ed95fd3981c4bb5fceba44b282ced7"
+            },
+            "coverage[2]": {
+              "page": 3,
+              "target": "人生階段加保",
+              "record_sha256": "d11da98c3e00d795ca9a56334678b7e650a2938d524424d53a04a64be2dbbdeb"
+            },
+            "coverage[5]": {
+              "page": 3,
+              "target": "減少保額",
+              "record_sha256": "eaf2afb15bb70a281cce2411bd250abe583f69c9a7b727a732070d528974a3ba"
+            },
+            "citations[4]": {
+              "page": 4,
+              "target": "coverage[2]",
+              "record_sha256": "910805dacfd8439c7a26c033a71acd391d6de4a5cf84dcf17e877873543790fb"
+            },
+            "citations[7]": {
+              "page": 6,
+              "target": "coverage[4]",
+              "record_sha256": "8185714960111298cd7ac3d5f1efe3c9bd13fa38f3fbe1a336ea922e2d18ccbe"
+            },
+            "citations[8]": {
+              "page": 6,
+              "target": "coverage[4]",
+              "record_sha256": "38c9348b8c31283047bf72ff4e8ce1b97e5fed68815fe2d622b9b25ec58cd251"
+            },
+            "citations[11]": {
+              "page": 1,
+              "target": "key_terms[2]",
+              "record_sha256": "f1c72f811a9894edb854ee74342e6b0bbaf40c7b92bb420a6f11f166425220e1"
+            },
+            "citations[12]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "dfdcab34aa6f658277b8074bf13a930f977127895c338190a634f240b71f67f4"
+            },
+            "citations[13]": {
+              "page": 4,
+              "target": "key_terms[4]",
+              "record_sha256": "f48bf835e6abda2fb75d53c131a8a2229493cc98549302f5d9a646597fb5d7fe"
+            },
+            "citations[15]": {
+              "page": 4,
+              "target": "key_terms[6]",
+              "record_sha256": "99cd9d4bad282eae9c9e76c4c1bd5302fcbba9ee4b1bcc8f0757315ea83956f7"
+            },
+            "citations[16]": {
+              "page": 2,
+              "target": "key_terms[7]",
+              "record_sha256": "d52815348a213650b676d8b55367f70f3df0f555fb4ec7f19431fd4c158f3be9"
+            },
+            "citations[17]": {
+              "page": 3,
+              "target": "key_terms[8]",
+              "record_sha256": "da3a7c0d5efd24a1138ff5d07dbb479d1f652a77b7a7fdd5fa8e64ca2a54dc04"
+            },
+            "citations[18]": {
+              "page": 5,
+              "target": "key_terms[9]",
+              "record_sha256": "6453a2e2d85e898a17ace11804718fc71c48dfdd6c9f86da0e51b3caf6bced24"
+            },
+            "citations[20]": {
+              "page": 5,
+              "target": "key_terms[10]",
+              "record_sha256": "d6741f5e610d592fb44e74fb150f272f98cddfb01307b3d14ee3c71df5df3ca5"
+            },
+            "citations[21]": {
+              "page": 2,
+              "target": "key_terms[11]",
+              "record_sha256": "2ac46b52d7cd598bbcc10b8fb3ec93ecd085dad988b1b22165b1ccf865519573"
+            },
+            "citations[23]": {
+              "page": 6,
+              "target": "key_terms[13]",
+              "record_sha256": "78a85aaff294eaa86f2dbce728949b701cc00066e0b7c43cdaf3cfd3fb84f104"
+            },
+            "citations[24]": {
+              "page": 6,
+              "target": "key_terms[14]",
+              "record_sha256": "4b0ada8411da62be571f262864a7409e5776fef9a5c77bb54086cfae334a64da"
+            },
+            "citations[26]": {
+              "page": 6,
+              "target": "exclusions[0]",
+              "record_sha256": "9c23bdcb145f656358ca8f3ab5609bf198c0c78b85aaedc9660a3b30c4ffb8de"
+            },
+            "citations[28]": {
+              "page": 6,
+              "target": "premium_notes",
+              "record_sha256": "857f6638557271c877220a3ab2ea362083c38cc8c3b0e606ab136e8867ec7344"
+            },
+            "citations[30]": {
+              "page": 2,
+              "target": "key_terms[16]",
+              "record_sha256": "464dce4d1218841c85d6b37961a6b75c900dfc2d15bb459672b5c01f41d1ac62"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/life-za-insure-published-en-hk.pdf",
+          "official_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Life%20Protection.pdf",
+          "source_url": "https://insure.za.group/v2/en/product-detail/223035",
+          "sha256": "86536f622ce1942e349ccc65dc4268209c86aa6c3895de8a4a4c51dc77276641",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA Life Protection EN（標題 20251127T；PDF 建立 2025-12-19）",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[14]",
+            "citations[19]",
+            "citations[1]",
+            "citations[27]",
+            "citations[2]",
+            "coverage[0]",
+            "exclusions[0]",
+            "key_terms[5]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "note": "對照身故扣項、60歲後首個周年日界線、寬限、復效及自殺限制。編號不是簽單適用起日。",
+          "references": {
+            "citations[1]": {
+              "page": 2,
+              "target": "coverage[0]",
+              "record_sha256": "58483b5996a789e3cda56bef00f883f41eb466025f4a6511763bb68fa7eaad5c"
+            },
+            "citations[2]": {
+              "page": 2,
+              "target": "key_terms[8]",
+              "record_sha256": "44daf5f18069a45bcdddd835adb561f9cde71881acbbd98acaba6c188599c6cd"
+            },
+            "citations[14]": {
+              "page": 3,
+              "target": "key_terms[5]",
+              "record_sha256": "b7f5ce933cfca2eb2c54d168fea30dc99d950931049768ba78d7851b525defc9"
+            },
+            "citations[19]": {
+              "page": 4,
+              "target": "key_terms[9]",
+              "record_sha256": "ec858ad427be559bc5c6368c9dd5b7c2aebe7c7a7671986afd4fb9694b24b35e"
+            },
+            "citations[27]": {
+              "page": 5,
+              "target": "exclusions[0]",
+              "record_sha256": "d1102bcb007ca125dd49c04ef7ea6eae1873ab9b4336c0cef20c37bd5e8630bb"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.za.group/life/backend/public-file/info/zh-hant/Product%20Brochure%20-%20ZA%20%E4%BA%BA%E5%A3%BD%E4%BF%9D.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/291006",
+          "sha256": "bd5f90772a6ab8ef03b90b011b91d7b9e7304ca4c57a67e8e221befc7b4d3860",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "銀行頁常見問題另連產品小冊子｜PDF 建立 2020-04-29",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            3
+          ],
+          "note": "只作對照：自殺限制一年，與直銷現連兩年版不一致。文件建立日不是生效日，不據此判斷銀行新單或其他保單。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210125/ProductBrochure_ZA%20Life_ZH_banca_3018.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/291006",
+          "sha256": "06c6e6da550a38a89a1dbb29f1a1a4c15040e1d4ea601eef09466e18ead19eb8",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "銀行頁 291006 產品宣傳冊｜PDF 建立 2021-01-25",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "cross-check"
+          ],
+          "pages": [
+            3
+          ],
+          "note": "只作對照：自殺限制一年，與直銷現連兩年版不一致。文件建立日不是生效日，不據此判斷銀行新單或其他保單。"
+        },
+        {
+          "local_path": "/docs/brochures/cdn-product_20brochure_20-_20za_20life-tc.pdf",
+          "official_url": "https://cdn.zaticdn.com/life/common/website/v2/Product%20Brochure%20-%20ZA%20Life-TC.pdf",
+          "source_url": "https://insure.za.group/v2/hk/product-detail/223035",
+          "sha256": "153292c2ac7634e9b49f42f6b4a01a42275f9b61e18b0eb90171276615ef296c",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 人壽保 ZH 20251127T（PDF 建立 2025-12-19）",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[10]",
+            "citations[22]",
+            "citations[25]",
+            "citations[29]",
+            "citations[3]",
+            "citations[9]",
+            "coverage[1]",
+            "key_terms[0]",
+            "key_terms[12]",
+            "key_terms[15]",
+            "key_terms[1]",
+            "premium_notes",
+            "source_urls[4]"
+          ],
+          "pages": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "note": "第1頁部分數字有自訂字型，須按原頁或英文表對讀，另核第3頁兩年及第4頁冷靜期起點。",
+          "references": {
+            "citations[3]": {
+              "page": 1,
+              "target": "coverage[1]",
+              "record_sha256": "8802d2bb05b6438b3329d16f52e5d54b03380ebdf25a8f2b4f0b3fa6bbb0eba5"
+            },
+            "citations[9]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "096745050ec578154b5720333fd2a2efd5f8c666b2d68ce18fc8ad964c18045e"
+            },
+            "citations[10]": {
+              "page": 3,
+              "target": "key_terms[1]",
+              "record_sha256": "1296f714a7065cedc87e3f8f29a6aa46391de44dfde0b861e3181553fe4c74be"
+            },
+            "citations[22]": {
+              "page": 4,
+              "target": "key_terms[12]",
+              "record_sha256": "0555d55baf7816ea176a707b32b7fe062f1c4efa6862d3ab8f7e737d73fd7f15"
+            },
+            "citations[25]": {
+              "page": 5,
+              "target": "key_terms[15]",
+              "record_sha256": "09cba12877d8e420f3846c53ab48ea50adc8df5caf95516752c11b5b08ff118e"
+            },
+            "citations[29]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "083f1760c890fe3cb25110ffaae49e6878edac3f0bd109d3fbb019a49f49055a"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/za-life-223035-summary-en-20251127t.pdf",
+          "official_url": "https://cdn.zaticdn.com/life/common/website/v2/Product%20Brochure%20-%20ZA%20Life.pdf",
+          "source_url": "https://insure.za.group/v2/en/product-detail/223035",
+          "sha256": "cdf7fadc331a5803ce469acc77edf2649d19665be38c8922d4787d384f46e65d",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA Life EN 20251127T（PDF 建立 2025-12-19）",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[5]",
+            "citations[6]",
+            "coverage[0]",
+            "coverage[1]",
+            "coverage[3]",
+            "coverage[4]",
+            "source_urls[5]"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "第1頁年齡、保額、年期及繳付；第2頁身故、人生階段；第3頁冷靜期。",
+          "references": {
+            "coverage[1]": {
+              "page": 1,
+              "target": "保額上限",
+              "record_sha256": "2795a88b4650847497656ccc6c929256c49f6255fcdec79b34028c33b3c325b4"
+            },
+            "coverage[3]": {
+              "page": 1,
+              "target": "投保年齡及年期",
+              "record_sha256": "ad7a28a9896376c6644ea3b8ce07e0d8d213550cda0b9a6d2ed7d03f84514227"
+            },
+            "coverage[4]": {
+              "page": 1,
+              "target": "續保及保費",
+              "record_sha256": "aba81906159b81c5337329bece6d1464d962d7ba4e0d1c3ae87fb0976424bbdd"
+            },
+            "citations[0]": {
+              "page": 2,
+              "target": "coverage[0]",
+              "record_sha256": "4d324d7c2b924104004aa9f98aca4f103bcc59dfa3b2636322d5f5188d270a5d"
+            },
+            "citations[5]": {
+              "page": 1,
+              "target": "coverage[3]",
+              "record_sha256": "3007c31dca68fb84732d179dfa20df649532b7d505a2de8677fece575e8babda"
+            },
+            "citations[6]": {
+              "page": 1,
+              "target": "coverage[4]",
+              "record_sha256": "ea49f1fc6867d6da815d4e08b2ca258952a01b70adb768384f68fd19a029ab65"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://insure.za.group/v2/hk/product-detail/223035",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "香港直銷 223035｜2026-12-26 匿名試算",
+          "role": "calculator",
+          "checked_at": "2026-12-26",
+          "source_status": "external",
+          "fields": [
+            "official_buy_url",
+            "premium_sample",
+            "premium_trials[0]",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "1/5/10年期，HK$100萬，30/60歲男女各兩吸煙選項，月、年分別實測。另查上限、預設、最低例及20個年齡。見 docs/review/2026-12-26-za-life.md。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://insure.za.group/v2/en/product-detail/223035",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA Insure HK EN 223035",
+          "role": "web",
+          "checked_at": "2026-12-26",
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "現行英文版產品頁。版本以實際所連 PDF、條款及批註判別。"
+        }
+      ]
+    },
+    {
+      "id": "vhis-S00045",
+      "name": "ZA 自願醫保",
+      "category": "medical-registry",
+      "review_state": "registry-reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "按政府及 ZA 撤銷註冊通知保留歷史查閱，新增 2022 稅項、2023 醫院定義及 19 個條款原文定位；通知第 7 題的公司續保表與政府存檔相同。中英逐格覆核 100 個年齡、男女 200 個年費，桌面及手機實點 244 次，含全部年齡。見 docs/review/2026-12-26-za-vhis.md。",
+      "limits": "2026-07-17 政府停更，只供現有保單續保。公司未列費表生效日；22 歲舊宣傳案例並不符合標準表，未採用；個別續保金額及批註須另核。",
+      "registry_sha256": "faf5f744c2fd1fc0f329b72a27b76944ad23dbcbb07064509385598a258c9edf",
+      "plan_name": "ZA 自願醫保",
+      "registry_status": "withdrawn",
+      "level_statuses": [
+        "withdrawn"
+      ],
+      "issuer_page": null,
+      "status": "withdrawn",
+      "version": "S00045",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html"
+      ],
+      "premium_examples": [],
+      "certifications": {
+        "S00045": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-26",
+          "changes": "按政府及 ZA 撤銷註冊通知保留歷史查閱，新增 2022 稅項、2023 醫院定義及 19 個條款原文定位；通知第 7 題的公司續保表與政府存檔相同。中英逐格覆核 100 個年齡、男女 200 個年費，桌面及手機實點 244 次，含全部年齡。見 docs/review/2026-12-26-za-vhis.md。",
+          "limits": "2026-07-17 政府停更，只供現有保單續保。公司未列費表生效日；22 歲舊宣傳案例並不符合標準表，未採用；個別續保金額及批註須另核。",
+          "registry_sha256": "faf5f744c2fd1fc0f329b72a27b76944ad23dbcbb07064509385598a258c9edf",
+          "plan_name": "ZA 自願醫保",
+          "registry_status": "withdrawn",
+          "level_statuses": [
+            "withdrawn"
+          ],
+          "issuer_page": null
+        }
+      },
+      "catalogue_sha256": null,
+      "field_hashes": {},
+      "documents": [
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20230329/Policy%20Provisions%20%20-%20ZA%20VHIS_ZH_20230309%20(Clean)_33333.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/299005",
+          "sha256": "f7595b3c88eeac7f76f05f664957a80f5d179c7a5cf67456887a34ad3816bdf1",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 自願醫保 ZH 20230309",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            31,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "note": "中文整合版，部分字型及補充三編號欄有缺，按政府條款及另列補充定位。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20230329/Policy%20Provisions%20-%20ZA%20VHIS_EN_20230309_33312.pdf",
+          "source_url": "https://app.za.group/en/banca/detail/299005",
+          "sha256": "f65fe0f73cf0f1b619ba09f80f22963d32d99b0c803152946faa22230ccea13b",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA VHIS EN 20230309",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            33,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "note": "英文整合版；保障表與政府英本逐項比對，末附補充二、三。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-PlanDoc-e.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "9001f7a271c88f42e79af1e2caf0e98818d9a635dbb2061b323a9ddcc0feb162",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "S00045 EN",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            30,
+            48,
+            49,
+            50
+          ],
+          "note": "保障表及意外補充。"
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00045-hospital.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-Hospital-Definition-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "3d96a42f38f6ca4630b6491aa1fc119cd5fd0e85d9ba741ff796b75f4a60349b",
+          "cert": null,
+          "effective_date": "2023-04-01",
+          "plan_effective_date": null,
+          "version": "醫院定義補充",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-supplements.json:S00045-01-000-01"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "香港 S00045 歷史資料。2023-04-01 起，醫院定義納入指定香港公營及持牌私營醫院，護理、人員及機構限制仍適用。",
+          "supplement_for": "S00045-01-000-01",
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-Hospital-Definition-e.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "1df444368db51a73eac36e1124610900cf8efd31f392ed3805720bd4ddd3dea2",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "2023-04-01 Hospital",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "歷史醫院定義補充英本。"
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00045-tax.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-VATGST-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "e85d6c48c76f92d4d5a590ff206d266e4d2fae16a9c796d31aa5968f20d96bc7",
+          "cert": null,
+          "effective_date": "2022-03-01",
+          "plan_effective_date": null,
+          "version": "稅項補充",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-supplements.json:S00045-01-000-01"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "香港 S00045 歷史資料。2022-03-01 起，合資格費用包括相關增值稅及商品與服務稅，已退還部分不賠。",
+          "supplement_for": "S00045-01-000-01",
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-VATGST-e.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "b3ff93c17d3cf810c68aa0aabe1481e8926d14ce1650be04e1fa5bd5abceecd1",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "2022-03-01 VAT / GST",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "歷史稅項補充英本。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210528/ZA-VHIS_Standard_Premium_Chi_4426.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/299005",
+          "sha256": "3e9f1a533d4bc36db98c33b64095fda6be77037585d9f0ad85e5627a81fd8bf1",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "S00045 歷史費表 TC",
+          "role": "premium",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "中英歷史表按每個已屆年齡及性別核對 200 個年費。未列生效日。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210528/ZA-VHIS_Standard_Premium_Eng_4425.pdf",
+          "source_url": "https://app.za.group/en/banca/detail/299005",
+          "sha256": "ebf6d504da642b12f72e37d4f293521bd2083fdd6c4ec8d822142bdf89fef8ee",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "S00045 歷史費表 EN",
+          "role": "premium",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "中英歷史表按每個已屆年齡及性別核對 200 個年費。未列生效日。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-StandardPremium-e.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "ebf6d504da642b12f72e37d4f293521bd2083fdd6c4ec8d822142bdf89fef8ee",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "S00045 歷史費表 EN",
+          "role": "premium",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "中英歷史表按每個已屆年齡及性別核對 200 個年費。未列生效日。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20240531/ProductBrochure-ZA_VHIS_EN_Banca_202405_50360.pdf",
+          "source_url": "https://app.za.group/en/banca/detail/299005",
+          "sha256": "29ea68e2257c01e0abb0f71e3ba50bc6011f2c1552018f421639049adcf55747",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA VHIS EN Banca 202405",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "note": "銀行歷史小冊。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20240531/ProductBrochure-ZA_VHIS_ZH_Banca_202405_50362.pdf",
+          "source_url": "https://app.za.group/hk/banca/detail/299005",
+          "sha256": "d578b5a76b46b1c6d2a53f504bd8c3b1da996ba07ed1ea873821ebd1411a865f",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "VS1-001-TC 銀行版 202405",
+          "role": "brochure",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "note": "銀行歷史小冊投保年齡及保障，不代表仍可投保。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://cdn.zaticdn.com/if/ipage/prd/data/agreement/zh_HK/1002538.html",
+          "source_url": "https://bank.za.group/agreement/html/zh_HK/1002538",
+          "sha256": "b3fd0a651f6f130671256eb68937e07b253e55c9de14439b4da8a55e5b32f811",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "ZA 自願醫保更新通知 1002538",
+          "role": "web",
+          "checked_at": "2026-12-26",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00045"
+          ],
+          "pages": [],
+          "note": "通知及第2、4、7題：現有保單依約續保，不隨政府其後修訂更新；第7題連出的續保表與政府存檔相同，不作個人報價。"
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00045-01-000-01-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "2c5020e882366dd2b6b797bfdee1341274d2a024acbe73629d3bdd9f5662f1f0",
+          "cert": "S00045-01-000-01",
+          "effective_date": "2021-05-21",
+          "plan_effective_date": "2021-05-21",
+          "version": "S00045-01-000-01",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-plans.json:S00045-01-000-01.plan_doc_url",
+            "vhis-wording.json:S00045-01-000-01",
+            "vhis-wording.json:S00045-01-000-01.clauses[0]",
+            "vhis-wording.json:S00045-01-000-01.clauses[10]",
+            "vhis-wording.json:S00045-01-000-01.clauses[11]",
+            "vhis-wording.json:S00045-01-000-01.clauses[12]",
+            "vhis-wording.json:S00045-01-000-01.clauses[13]",
+            "vhis-wording.json:S00045-01-000-01.clauses[14]",
+            "vhis-wording.json:S00045-01-000-01.clauses[15]",
+            "vhis-wording.json:S00045-01-000-01.clauses[16]",
+            "vhis-wording.json:S00045-01-000-01.clauses[17]",
+            "vhis-wording.json:S00045-01-000-01.clauses[18]",
+            "vhis-wording.json:S00045-01-000-01.clauses[1]",
+            "vhis-wording.json:S00045-01-000-01.clauses[2]",
+            "vhis-wording.json:S00045-01-000-01.clauses[3]",
+            "vhis-wording.json:S00045-01-000-01.clauses[4]",
+            "vhis-wording.json:S00045-01-000-01.clauses[5]",
+            "vhis-wording.json:S00045-01-000-01.clauses[6]",
+            "vhis-wording.json:S00045-01-000-01.clauses[7]",
+            "vhis-wording.json:S00045-01-000-01.clauses[8]",
+            "vhis-wording.json:S00045-01-000-01.clauses[9]"
+          ],
+          "pages": [
+            12,
+            15,
+            16,
+            18,
+            19,
+            20,
+            29,
+            30,
+            46,
+            47,
+            48
+          ],
+          "note": "2026-07-17 終止自願醫保提供者註冊，政府停更，只供現有保單續保。存檔條款第 29 頁列年度限額，另看兩份補充及個人批註。",
+          "level": null,
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00045-01-000-01-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-StandardPremium-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "3e9f1a533d4bc36db98c33b64095fda6be77037585d9f0ad85e5627a81fd8bf1",
+          "cert": "S00045-01-000-01",
+          "effective_date": null,
+          "plan_effective_date": "2021-05-21",
+          "version": "S00045-01-000-01",
+          "role": "premium",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-anchors/S00045.json:S00045-01-000-01",
+            "vhis-plans.json:S00045-01-000-01.premium_doc_url"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "2026-07-17 終止自願醫保提供者註冊，政府停更，只供現有保單續保。表列 0–99 歲，按已屆年齡；與公司通知第7題續保表完全相同，非個人續保報價。",
+          "level": null,
+          "registry_status": "withdrawn",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "政府存檔與 ZA 停售通知第 7 題的續保表相同，按已屆年齡，未計徵費或附加保費。實付以個人續保通知為準。",
+          "has_registry_highlight": true
+        }
+      ]
+    }
+  ]
+}

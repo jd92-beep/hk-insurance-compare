@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { resolveCoverage } from "../src/components/compare/canonical-benefits.ts";
 import { featuredLines } from "../src/lib/featured-lines.ts";
 import { getInsurerColor } from "../src/lib/insurer-colors.ts";
-import { deriveCardSellingPoints, pendingIdentity } from "../src/lib/product-card-data.ts";
+import { deriveCardSellingPoints, deriveCompactPremium, pendingIdentity } from "../src/lib/product-card-data.ts";
 import { coverageRows, documentCount, nextOrder, orderProducts, premiumLabel, tableColumns } from "../src/lib/catalogue-sort.ts";
 import { isReferenceOnlyProduct } from "../src/lib/product-availability.ts";
 import { evidenceEntries } from "../src/lib/pdf-evidence.ts";
@@ -54,17 +54,29 @@ test("every non-historical identified card has a sourced point, with no invented
   assert.ok(!deriveCardSellingPoints(changed).some(row => row.text.includes("999,999,999")));
 });
 
+test("original Global Elite servicing forms do not prove a current price or new policy availability", () => {
+  const product = get("high-end-axa-global-elite");
+  assert.equal(product.product_name, "Global Elite Health Plan");
+  assert.equal(premiumLabel(product), "保費待核");
+  assert.equal(deriveCompactPremium(product).text, "保費待核");
+  assert.equal(product.record_status, "unverified");
+  assert.ok(!product.official_buy_url && !product.premium_sample && !product.premium_available);
+  assert.match(deriveCardSellingPoints(product)[0].evidenceLink, /kind=coverage/);
+  assert.ok(product.coverage.every(row => !/HK\$|US\$|港元|美元/.test(row.limit)));
+});
+
 test("column sort is stable, reversible, and separates quote examples and unknowns", () => {
-  const sample = [get("high-end-axa-global-elite"), get("high-end-manulife-supreme"), get("high-end-zurich-medelite")];
+  // The DBS ManuMaster tariff now has twelve verified age/option cells.
+  const sample = [get("high-end-bupa-elite"), get("high-end-aia-ceo"),
+    get("high-end-axa-global-elite"), get("high-end-manulife-supreme")];
   const selected = id => id === sample[1].id;
   const sorted = (key, direction) => orderProducts(sample, { key, direction }, selected);
-  assert.equal(premiumLabel(sample[1]), "需個別報價（有例子）");
-  assert.equal(sorted("premium", "ascending")[0], sample[1]);
-  assert.equal(sorted("premium", "descending")[0], sample[0]);
-  assert.equal(sorted("premium", "descending").at(-1), sample[2]);
+  assert.deepEqual(sample.map(premiumLabel), ["需個別報價", "需個別報價（有例子）", "保費待核", "有參考保費資料"]);
+  assert.deepEqual(sorted("premium", "ascending"), [sample[3], sample[1], sample[0], sample[2]]);
+  assert.deepEqual(sorted("premium", "descending"), [sample[0], sample[1], sample[3], sample[2]]);
   assert.equal(sorted("selected", "ascending")[0], sample[1]);
-  assert.equal(sorted("insurer", "ascending")[0], sample[0]);
-  assert.equal(sorted("insurer", "descending")[0], sample[2]);
+  assert.equal(sorted("insurer", "ascending")[0], sample[1]);
+  assert.equal(sorted("insurer", "descending")[0], sample[3]);
   for (const [key] of tableColumns) {
     const asc = nextOrder(null, key);
     const desc = nextOrder(asc, key);
@@ -72,19 +84,27 @@ test("column sort is stable, reversible, and separates quote examples and unknow
     assert.equal(desc.direction, "descending");
     assert.equal(orderProducts(sample, nextOrder(desc, key), selected), sample);
   }
-  assert.equal(documentCount(get("travel-fwd")), 1);
+  assert.equal(documentCount(get("travel-fwd")), 6);
 });
 
 test("repaired source rows resolve to the same contract, role and relevant section", () => {
   const hsbc = get("travel-hsbc");
   assert.doesNotMatch([...hsbc.exclusions, ...hsbc.key_terms].join(" "), /30米/);
-  assert.match(hsbc.coverage[10].quote, /greater than 40 metres/);
-  assert.match(hsbc.coverage[9].limit, /6,000/);
+  // The dive restriction is an exclusion, not a payable benefit. Keep the
+  // actual clause and 40m boundary tied to the new TC wording.
+  const dive = hsbc.exclusions.findIndex(text => text.includes("潛水超過40米"));
+  assert.ok(dive >= 0);
+  const wording = hsbc.citations.find(c => c.claim_field === "exclusions[" + dive + "]");
+  assert.match(wording.quote, /深水潛水.*潛水深度超過40米/);
+  assert.ok(wording.url.endsWith("hsbc-travelsurance-policy-tc.pdf#page=22"));
+  assert.ok(evidenceEntries(hsbc).some(e => e.kind === "citation" && e.index === hsbc.citations.indexOf(wording) && e.review));
+  assert.match(hsbc.coverage.find(row => row.item === "租車自負額").limit, /6,000/);
   assert.ok(get("travel-hang-seng").coverage.every(row => row.source_url.includes("chubb-travelsure-single")));
   const axa = get("home-axa");
-  assert.match(axa.coverage[6].item, /只限 Plan B/);
-  assert.match(axa.coverage[6].quote, /excluded for Plan A, C and D/);
-  for (const [p, indices] of [[hsbc, [4, 10]], [axa, [0, 1, 2, 6, 9, 13]]]) {
+  const lodging = axa.coverage.find(row => row.item === "臨時住宿");
+  assert.match(lodging.limit, /Plan A：不適用；Plan B：每日HK\$1,500、每保險期合共HK\$90,000；Plan C：不適用；Plan D：不適用/);
+  assert.match(lodging.quote, /excluded for Plan A, C and D/);
+  for (const [p, indices] of [[hsbc, hsbc.coverage.map((_, i) => i)], [axa, axa.coverage.map((_, i) => i)]]) {
     const claims = evidenceEntries(p).filter(e => e.kind === "coverage" && e.review);
     for (const index of indices) assert.ok(claims.some(e => e.index === index), p.id + " " + index);
   }

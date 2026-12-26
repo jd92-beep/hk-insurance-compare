@@ -22,7 +22,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node scripts/validate_citation_shapes.mjs
-      - run: npm test
+      - run: npm run test:public
       - run: npm run build
-      - name: Evidence boundary unit tests are part of npm test
+      - name: Evidence boundary unit tests are part of npm run test:public
         run: node --experimental-strip-types --test tests/evidence-boundary.test.mjs tests/premium-display.test.mjs

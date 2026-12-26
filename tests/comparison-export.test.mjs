@@ -35,3 +35,29 @@ test('actual selected products retain all coverage rows and input bytes are unto
  assert.equal(JSON.stringify(products),before);for(const p of products)for(const row of p.coverage)assert.ok(out.includes(row.item.replace(/[\\`*_[\]{}()#!|>~]/g,'\\$&').replaceAll('<','&lt;')),row.item);
  assert.ok(out.includes('未核實官方最新適用版本'));
 });
+
+test('the downloaded comparison uses actual sample ages, not the renewal-only age', () => {
+ const product = parseInsuranceData(JSON.parse(readFileSync('public/data/insurance-data.json'))).products.find(p=>p.id==='accident-bowtie');
+ const out=comparisonBrief([product],options).content;
+ assert.match(out,/30歲 HK\$62／55歲 HK\$92/);
+ assert.match(out,/30歲 HK\$48／55歲 HK\$63/);
+ assert.doesNotMatch(out,/60歲 HK\$/);
+});
+test('service records and uncertain identities do not leak hypothetical tariffs into the brief', () => {
+  for (const restriction of [{service_only: true}, {identity_unconfirmed: true}]) {
+    const p = { ...fixture, ...restriction, premium_available: true, premium_range: 'HK$987,654', premium_notes: 'HK$456,789' };
+    const out = comparisonBrief([p],options).content;
+    assert.doesNotMatch(out,/987,654|456,789/);
+    assert.match(out,/資料狀態：.*待核/);
+    assert.match(out,/未有可核實嘅新投保費/);
+  }
+});
+
+test('brief retains coverage supplements and clause evidence, not a guessed document for unresolved items', () => {
+  const p = JSON.parse(readFileSync('public/data/insurance-data.json')).products.find(x => x.id === 'topup-cigna-plus');
+  const out = comparisonBrief([p], options).content;
+  assert.match(out,/文件版本：/);
+  assert.match(out,/\[原文核對\]\(https:\/\/site.example\/documents\?product=topup-cigna-plus&kind=citation&entry=37&ref=[a-f0-9]+\)/);
+  assert.match(out,/kind=citation&entry=48&ref=/);
+  assert.match(comparisonBrief([fixture],options).content, /按條款 · 原文待核/);
+});

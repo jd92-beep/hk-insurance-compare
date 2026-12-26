@@ -2,7 +2,9 @@ import type { CategoryRank } from "@/lib/category-ranking";
 
 export default function MatchRank({ result }: { result: CategoryRank }) {
   const { position, tied, match } = result;
-  if (position === null) return <p className="text-sm text-ink-soft">參考記錄，不參與排名</p>;
+  if (position === null) return <p className="text-sm text-ink-soft">
+    {result.referenceOnly ? "參考記錄，不參與排名" : "未有符合所選項目的可核對摘要，不參與排名"}
+  </p>;
   return <details className="rounded-lg bg-jade-wash px-3 text-sm text-ink" data-prevent-card-click=""
     onClick={event => event.stopPropagation()}>
     <summary className="cursor-pointer py-2 font-semibold">

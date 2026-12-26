@@ -2,6 +2,20 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { sourceTarget, sourceHref, findQuote, findQuoteHighlights, isScanRegion, evidenceEntries, evidenceHref, resolveEvidence } from '../src/lib/pdf-evidence.ts';
+
+test('verified premium cells require the exact whole row and isolate the requested pair', () => {
+  const cells = ['552.00', '1', '1,080.00', '51', '281.00', '1', '551.00', '51'];
+  const quote = cells.join(' ');
+  const select = {firstCell: 0, cellCount: 2};
+  const page = ['552.00', '10', ...cells];
+  const hit = findQuoteHighlights(page, quote, select);
+  assert.equal(hit.status, 'matched');
+  assert.deepEqual(hit.spans.map(x => x.start.run), [2, 3]);
+  assert.equal(findQuoteHighlights([...cells, ...cells], quote, select).status, 'ambiguous');
+  assert.equal(findQuoteHighlights(['1552.00', ...cells.slice(1)], quote, select).status, 'not-found');
+  assert.equal(findQuoteHighlights(page, quote, {firstCell: 7, cellCount: 2}).status, 'not-found');
+  assert.equal(findQuoteHighlights(page, '552.00 1', select).status, 'no-quote');
+});
 import { findCoverageHeading } from '../src/lib/pdf-coverage-heading.ts';
 
 test('document addresses reject script URLs, protocol-relative paths and traversal', () => {
@@ -52,6 +66,22 @@ test('coverage labels follow the visible numbered cell without selecting interle
   assert.equal(findCoverageHeading({ items }, viewport, anchor, { label: '行李保障', reviewedText: '10. 行李保障' }), undefined);
 });
 
+test('explicit wrapping follows only the next lines of one reviewed heading', () => {
+  const items = [textRun('(d) 出院後門診輔', 78, 100), textRun('每保單年度 HK$6,000', 235, 100),
+    textRun('助保障', 96, 111)];
+  const anchor = findQuote(items.map(item => item.str), items[1].str);
+  const review = {label:'門診輔助保障', reviewedText:'(d) 出院後門診輔\n助保障'};
+  const get = () => findCoverageHeading({items}, viewport, anchor, review);
+  assert.deepEqual(get().map(x => x.start.run), [0, 2]);
+  items[2] = textRun('助保障', 235, 111);
+  assert.equal(get(), undefined);
+  items[2] = textRun('助保障', 96, 149);
+  assert.equal(get(), undefined);
+  items[2] = textRun('助保障', 96, 111);
+  items.push(textRun('(d) 出院後門診輔',78,200), textRun('助保障',96,211));
+  assert.equal(get(), undefined);
+});
+
 test('an otherwise exact label elsewhere on a page is not a coverage anchor', () => {
   const quote = '賠償在旅程中受保人攜帶及屬於受保人的物品';
   const items = [textRun('行李保障', 50, 200), textRun(quote, 339, 594)];
@@ -62,17 +92,25 @@ test('an otherwise exact label elsewhere on a page is not a coverage anchor', ()
 test('reviewed fragments stay inside the exact annual-limit row even if an amount repeats', () => {
   const { products } = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url)));
   const product = products.find(row => row.id === 'medical-bolttech');
-  const entry = evidenceEntries(product).find(row => row.kind === 'coverage' && row.item === '每年保障限額');
+  const entry = evidenceEntries(product).find(row => row.kind === 'coverage' && row.item === '每年保障限額（S00012）');
   assert.equal(entry.page, 31);
+  assert.equal(entry.review.coverage_heading, '保障項目(a) – (l) 的每年保障限額');
+  assert.match(entry.quote, /每保單年度\s*\$420,000/);
   const runs = ['其他限額', '保障項目', '(a) – (l)', '的', '每年保障', '限', '額', '每保單年度', '$420,000',
     '保障項目(a) – (l) 的終身保障限額', '無', '每保單年度', '$420,000'];
-  assert.deepEqual(findQuoteHighlights(runs, entry.quote, entry.review.highlight_segments), {
+  const chosen = [entry.review.coverage_heading, '每保單年度 $420,000'];
+  assert.deepEqual(findQuoteHighlights(runs, entry.quote, chosen), {
     status: 'matched',
     spans: [
       { start: { run: 1, offset: 0 }, end: { run: 6, offset: 1 } },
       { start: { run: 7, offset: 0 }, end: { run: 8, offset: 8 } },
     ],
   });
+  const items = runs.map((s, i) => textRun(s, i === 1 ? 40 : 310, 90 + i * 14));
+  items[1] = textRun(entry.review.coverage_heading, 40, 104);
+  const head = findCoverageHeading({items}, viewport, findQuote(runs, entry.quote),
+    {label:entry.item, reviewedText:entry.review.coverage_heading});
+  assert.deepEqual(head.map(span => span.start.run), [1]);
   assert.equal(findQuoteHighlights(runs, entry.quote, [runs[9]]).status, 'not-found');
 });
 test('reviewed scan regions must be finite, non-empty and inside the page', () => {
@@ -102,4 +140,33 @@ test('an approved excerpt stops qualifying if its claim, PDF bytes or plan scope
   const coverage = [...product.coverage];
   coverage[1] = { ...coverage[1], limit: '更新摘要後要再核對' };
   assert.ok(!relevant({ ...product, coverage }).review);
+});
+
+test('a page-break co-insurance row needs its unique heading anchor but must not paint the following benefit', () => {
+  const runs = ['共同保險', '20%', 'III. 額外保障'];
+  const quote = runs.join(' ');
+  const row = ['共同保險20%'];
+  const result = findQuoteHighlights(runs, quote, row);
+  assert.equal(result.status, 'matched');
+  assert.deepEqual(result.spans, [{start: {run: 0, offset: 0}, end: {run: 1, offset: 3}}]);
+  assert.equal(findQuoteHighlights(runs, row[0], row).status, 'no-quote');
+  assert.equal(findQuoteHighlights(runs, quote, ['20%']).status, 'no-quote');
+  assert.equal(findQuoteHighlights([...runs, ...runs], quote, row).status, 'ambiguous');
+  assert.equal(findQuoteHighlights(['共同保險', '120%', runs[2]], quote, row).status, 'not-found');
+});
+
+
+test('a short percentage needs a complete table anchor, adjoining cells and its selected long label', () => {
+  const label = 'The amount is doubled for female insured person';
+  const runs = ['Disfigurement of outward appearance.', label, 'Permanent loss of hair due to accident', '15%', '12%', '3%', '2%'];
+  const match = (r, parts) => findQuoteHighlights(r, r.join(' '), parts);
+  const hit = match(runs, [label, '3%']);
+  assert.equal(hit.status, 'matched');
+  assert.deepEqual(hit.spans.map(s => s.start.run), [1, 5]);
+  assert.equal(match(runs, ['3%']).status, 'no-quote');
+  assert.equal(match(runs, [label, '5%']).status, 'no-quote');
+  assert.equal(match(runs, [label, '2%']).status, 'no-quote');
+  assert.equal(match([...runs, '3%'], [label, '3%']).status, 'ambiguous');
+  assert.equal(match([label, '15%', '3%', '2%'], [label, '3%']).status, 'no-quote');
+  assert.equal(findQuote(runs, '3%').status, 'no-quote');
 });

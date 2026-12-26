@@ -1,0 +1,1031 @@
+{
+  "schema_version": 1,
+  "insurer": "Allianz",
+  "insurer_zh": "安聯保險",
+  "products": [
+    {
+      "id": "pet-allianz",
+      "name": "安聯香港寵物保障（原產品名稱待核）",
+      "category": "pet",
+      "review_state": "unidentified-with-disclosures",
+      "checked_at": "2026-12-20",
+      "changes": "核對香港個人險目錄、代理及比較網站後仍無法辨認原產品；已移除詳情、收藏及比較頁暗示可即時報價或有原文的介面。",
+      "limits": "保留一項「未核實」說明而非保障聲稱，無香港保單、銷售或停售證明，無可供測試的 PDF；並未引用境外產品、投資基金或旅保條款。",
+      "status": "unverified",
+      "version": null,
+      "canonical_product_id": null,
+      "official_urls": [],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "68c814c591ad241ced609a58b8295b67c558538e7681037a5318a97715b76a9d",
+      "field_hashes": {
+        "id": "a3ae2e6ccfa8c3dc8a350cfcf7363be597bce1ceca8c424f7099bd0180988324",
+        "category": "c01eb6fecad8a8ed59816a2998bb8054816172183445210988dcac60db857f43",
+        "insurer": "6131d5f90419119c6c0a59ea207e48edc4e95490e6a28f5ba0a14cde8e2899de",
+        "product_name": "8d245ad50a27426cdc969641f9b8879ff8072dde5d107e70a85b36dbb1934bdd",
+        "product_name_zh": "0722e42b6e1c776a14ed243874f110066c740042bcf48220981bf8f3f13a7823",
+        "plan_tiers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "premium_range": "a3a927f53cd5234593cae7113dd3311da42c963ffd516dc59a803725f1d612d2",
+        "premium_notes": "3f02e58caf159e3beab57ed79317e818adc0fb9f3d00008c97852172eaa262c4",
+        "key_terms": "a76cdd0e870545a2194f26d30af325b51d9118e058d98fc06f872bf131d78350",
+        "exclusions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "documents_found": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "source_urls": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "insurer_zh": "0f426b0aaeddb0d7e3e8917b20b977d8757b6473d5db1745675f478855b1797e",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "record_status": "e9f69bb9e95e952aee0f44087595446891c645b7eaaaa25f08688125c242778d",
+        "review_notes": "bcecf13608f54fcb0630d448ae373bb1932269e1bd3db51858fe73d972c69b55",
+        "note": "5c77e83ef68c2cdd3dd04f5c3030090800b905e8f6506330ba6bbc349825f19b",
+        "identity_unconfirmed": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      "documents": []
+    },
+    {
+      "id": "travel-allianz",
+      "name": "安聯香港旅遊保險（直銷）",
+      "category": "travel",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "直銷單次銅銀金及全年銀金分列，25個保障表項目及滑雪限制；醫療與覆診共用限額、交通意外與其他意外、延誤門檻、CFUR與普通取消分開。MoneyHero獨家級別非同一版本。 安聯保障表25列另連正式條款；補紅色警示取消／中斷各自的時間要求及50%上限、信用卡親屬與旅伴例外、證件報案時限。 一般取消與僅限金計劃的不可預見原因取消分列，避免銀計劃誤以為涵蓋第12.3節。第4頁兩列對讀。",
+      "limits": "官方單次與全年匿名試算均回400，沒有引用歷史價格。保障表由 MoneyHero 託管，額度已對照安聯直銷官網；CFUR全年6天要求及延誤剛滿門檻須向承保人確認。",
+      "status": "active",
+      "version": "AZTI2.1A（安聯香港官網條款）／B2C-AZTI2.1A（2025-12-16 保障表，逐項核對官網限額）",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.personal.allianz.com.hk/tc/travel-insurance-quote"
+      ],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "4c421d8d7109c36d12ea03c85611ed7c3984ca586a592e605af37d378ef85bdb",
+      "field_hashes": {
+        "id": "ed33911d355ba5d13e8e71a905e8cdf08ba9498acd3798a6cd10c19ceecc8852",
+        "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
+        "insurer": "6131d5f90419119c6c0a59ea207e48edc4e95490e6a28f5ba0a14cde8e2899de",
+        "insurer_zh": "0f426b0aaeddb0d7e3e8917b20b977d8757b6473d5db1745675f478855b1797e",
+        "product_name": "46432d11d2c96dd1c7b846271af2fc0596af8ba7786f4257aeb27f91b513c796",
+        "product_name_zh": "d929dc41b9b7097ec6317c941ecbbe184399cffee0b084cd6c8fe51a4ec0cb1e",
+        "plan_tiers": "f01c7f8dd6dad1a7bc53063e6183d46bc506bcd3faa610de3e94cf9a46388099",
+        "premium_range": "4edfc54dc7d119aa3cfa96909fa89a25c997472ec03f22f52da4e3ed00c0d1f6",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "32f188d1d5b538717db2ea7cec90cd0f19f7a2bb817a65546f27afc7e6c75115",
+        "key_terms": "261e779df37a929a217d2ecb582927e1a7c22c8fa13e08756ee8d98019e89ff3",
+        "exclusions": "305a853b8c7cc6b31d376a2a4f5088b1e379fa57f1f5c827f7aa28291ba4ff93",
+        "source_urls": "7c28da58f61597bbcf0c3f5bd140ffaa2f1d9ebb2036a87a2bb28125cecb1895",
+        "documents_found": "fa61d0e8d27f20ae3f0f897655d59cfdd355e411a24d3286cbd79a7a50dd6c1a",
+        "trip_type": "6a4adbca11192a326f61110cda055762eb10de529ff037da568d56e23724242d",
+        "destination_scope": "2a5766e4e36a9f5b79db4eb2beb09d6d7c58691c6be02fa9ff2cdae70915562f",
+        "official_buy_url": "64d884cd8de466a70f254cd22d908b878270bd3429e08461c39c39286c26b20f",
+        "source_document_version": "280a3c38b5e47176736226b356c386a125e984190e2af1f0f62a6dc9111c152c",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "review_notes": "65ceaa9fb98326fa6e39504987f8acbe4f2cebb30c20b9f49871df1f92e111e9",
+        "note": "5655f40e6d7214d18c0d0a8a758b37180889667acce9213e849b61da29a18eb8",
+        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      "documents": [
+        {
+          "local_path": "/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf",
+          "official_url": "https://allianzprd-2025-wd-h4h7ckehdxgfe8e5.southeastasia-01.azurewebsites.net/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf",
+          "source_url": "https://www.allianz-travel.com.hk/zh_HK/policy-wording.html",
+          "sha256": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "AZTI2.1A",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[13]",
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[1]",
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "citations[2]",
+            "citations[30]",
+            "citations[31]",
+            "citations[32]",
+            "citations[33]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
+            "citations[3]",
+            "citations[40]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[0]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[15]",
+            "coverage[16]",
+            "coverage[17]",
+            "coverage[18]",
+            "coverage[19]",
+            "coverage[1]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[22]",
+            "coverage[23]",
+            "coverage[24]",
+            "coverage[25]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "key_terms[0]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "premium_notes",
+            "source_urls[3]"
+          ],
+          "pages": [
+            25,
+            31,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "note": "第3頁文件代碼 AZTI2.1A；代碼不等於生效日期。 個人保單及批註可能不同。",
+          "references": {
+            "coverage[25]": {
+              "page": 31,
+              "target": "滑雪活動限制",
+              "record_sha256": "43d531b20a7df16e45484ae4dfc37c2389e66b6d7490695e1c6d71087c9eaec5"
+            },
+            "citations[0]": {
+              "page": 46,
+              "target": "key_terms[0]",
+              "record_sha256": "87f39c3c3e01371caca07a25518a4d271b01b8798135ad2af0954513741481b6"
+            },
+            "citations[1]": {
+              "page": 46,
+              "target": "key_terms[1]",
+              "record_sha256": "91a5a2dc50d62e16396c69633f5f6449216f2ace6bbb8a7328f1ca0ba157d4e5"
+            },
+            "citations[2]": {
+              "page": 34,
+              "target": "key_terms[2]",
+              "record_sha256": "835fe9d45aba8f18e90045770a82eb56bb5b568b3e4219719392e4e879d3b1f3"
+            },
+            "citations[3]": {
+              "page": 45,
+              "target": "key_terms[3]",
+              "record_sha256": "35b8e72275463fbcc98dbf3df487ac5f6a55f9a8a0f6b5a9d96506c627b9153c"
+            },
+            "citations[4]": {
+              "page": 47,
+              "target": "key_terms[4]",
+              "record_sha256": "cc02eecf1bbb331f78fc30b6d82bd97c7d8755611a4b12d58e515f1ae599d2dc"
+            },
+            "citations[5]": {
+              "page": 37,
+              "target": "key_terms[5]",
+              "record_sha256": "ce848bd8fdc660a2f17c14eef3e252ef71f101ed3d974a8ac891a69d105dd191"
+            },
+            "citations[6]": {
+              "page": 47,
+              "target": "exclusions[0]",
+              "record_sha256": "ec95caf4f57b9f10e4719bf647a0cff8e6faaa28d658fbd9094a7808fa779512"
+            },
+            "citations[7]": {
+              "page": 42,
+              "target": "exclusions[1]",
+              "record_sha256": "7dbeca948806918b7f764ac53e3d94fbea1659cad85bc011fdccaf64ac75f54b"
+            },
+            "citations[8]": {
+              "page": 31,
+              "target": "exclusions[2]",
+              "record_sha256": "8144245f29711b3fbd330c1065045c81f58bbb211c9d2ffdfc32022b9e66bae5"
+            },
+            "citations[9]": {
+              "page": 38,
+              "target": "exclusions[3]",
+              "record_sha256": "f3bcc00c4190044374192e1988394323393bf7fd54e7c223cc3b3b10059e9ea0"
+            },
+            "citations[10]": {
+              "page": 43,
+              "target": "exclusions[4]",
+              "record_sha256": "90c7aeacac4277df452d1bc71211e5330838c38280114811b59f3a77e6b134dd"
+            },
+            "citations[11]": {
+              "page": 25,
+              "target": "premium_notes",
+              "record_sha256": "b9b28b2a5b3a0ffa41a84f5a2892ac3d038ca55b3003a1c035a3dd30062097dc"
+            },
+            "citations[12]": {
+              "page": 42,
+              "target": "key_terms[6]",
+              "record_sha256": "3a09a14dc8931b93656517c35796c29760b0dcb5a5076c608b65c699187798ab"
+            },
+            "citations[13]": {
+              "page": 40,
+              "target": "key_terms[7]",
+              "record_sha256": "315e9ae76ec0b5908e209def0aa42b51778f17956ae84377c117f341d4c9023b"
+            },
+            "citations[14]": {
+              "page": 40,
+              "target": "key_terms[8]",
+              "record_sha256": "46c989986c9650969c723a8289e9c8832e8c601057e40fbab9348fd7bd7bb370"
+            },
+            "citations[15]": {
+              "page": 34,
+              "target": "key_terms[9]",
+              "record_sha256": "b79a8521070144bd846ac96fb429c930bcd8930ebe63c1457ea9015d56d4b43c"
+            },
+            "citations[16]": {
+              "page": 34,
+              "target": "coverage[0]",
+              "record_sha256": "613be15e64b55f4dafe9cd434f6b8733f8709f721cd3d157f7144cf4af791499"
+            },
+            "citations[17]": {
+              "page": 34,
+              "target": "coverage[1]",
+              "record_sha256": "17124852e0ce0ded88369fe4328c5b81cc4c6b9a83a69214cf2cd9eef148776e"
+            },
+            "citations[18]": {
+              "page": 34,
+              "target": "coverage[2]",
+              "record_sha256": "3ef5b3c2bc377eaa7d71f125b579632bf32e2e219cfcb5fee1db407d6464a3d6"
+            },
+            "citations[19]": {
+              "page": 35,
+              "target": "coverage[3]",
+              "record_sha256": "78d2d2cf5d52e7029b546c89706f78bdd8bdb37c30f2d2407d2a212c98cd73bf"
+            },
+            "citations[20]": {
+              "page": 36,
+              "target": "coverage[4]",
+              "record_sha256": "361c578ac223d4fbc445074b823d57db0d52276c05c5ab1c43ab648142d7a418"
+            },
+            "citations[21]": {
+              "page": 36,
+              "target": "coverage[5]",
+              "record_sha256": "c3619c89d6fa6d4c181a4eb91e2a4f47347a376409861d5e30331887024b1837"
+            },
+            "citations[22]": {
+              "page": 36,
+              "target": "coverage[6]",
+              "record_sha256": "db5ae3abddbc6c252903ba3f29d09e52a2459c92991983635c16672db02862b1"
+            },
+            "citations[23]": {
+              "page": 36,
+              "target": "coverage[7]",
+              "record_sha256": "9362c82795e8e39751a8003322e1ce688d42fb5cec163a2f7b417d34bf9e33bc"
+            },
+            "citations[24]": {
+              "page": 36,
+              "target": "coverage[8]",
+              "record_sha256": "b185bc14ae106177272dcb738c3503b75327dff67605439249264ab39bb1c264"
+            },
+            "citations[25]": {
+              "page": 37,
+              "target": "coverage[9]",
+              "record_sha256": "fb372622b2e9ef9455be07abf23f6a66cc8d75026ffbabbf79951649503393f7"
+            },
+            "citations[26]": {
+              "page": 37,
+              "target": "coverage[10]",
+              "record_sha256": "fad9e5de6355e3d826c08271f07e180686912048fe8e9b95ac0bd3fe5e5a8c90"
+            },
+            "citations[27]": {
+              "page": 38,
+              "target": "coverage[11]",
+              "record_sha256": "f14e38fc5bbeba69c87ee8b384a0b85b1d26e9bb2e90410ba255ba93477a8e55"
+            },
+            "citations[28]": {
+              "page": 39,
+              "target": "coverage[12]",
+              "record_sha256": "4b0c5d93a367234cab233f5fc269050ffb06c5ef18d7c7f19df650f566bd5048"
+            },
+            "citations[29]": {
+              "page": 39,
+              "target": "coverage[13]",
+              "record_sha256": "17a3819a2ec1a27001a1a5abca69f5468c5c1f362d5599e76d5ef92ae45a0c95"
+            },
+            "citations[30]": {
+              "page": 40,
+              "target": "coverage[14]",
+              "record_sha256": "05ba48c9f25de4b51a9c3462a2ee1c640ef53d2d7584f543a7540d12b6e68249"
+            },
+            "citations[31]": {
+              "page": 40,
+              "target": "coverage[15]",
+              "record_sha256": "263abdb0375b2d20d76d6f8879fc87d5a4717042e93370159d4526dc6e55661f"
+            },
+            "citations[32]": {
+              "page": 40,
+              "target": "coverage[16]",
+              "record_sha256": "804e3c3521e0f0ccd36e260e790dde2ec069ead4ca9716a5c4c91e21ff849a1b"
+            },
+            "citations[33]": {
+              "page": 41,
+              "target": "coverage[17]",
+              "record_sha256": "f3d3bdd74797f8b193168d5789eeafbe839519e0cfaf71e4e8ebe1b92e4989db"
+            },
+            "citations[34]": {
+              "page": 42,
+              "target": "coverage[18]",
+              "record_sha256": "052960a6afa6760244810babe2d8bbaf9e74c8d2528a9994b3488c9c8d218ebc"
+            },
+            "citations[35]": {
+              "page": 42,
+              "target": "coverage[19]",
+              "record_sha256": "9c81c69e1b4e6af27c67d6230f34c29d72b535089dd720e030adb1339e30f8f2"
+            },
+            "citations[36]": {
+              "page": 43,
+              "target": "coverage[20]",
+              "record_sha256": "b4330b30abbc26d9adffbf5c1686f007ff40997022971fabedc690193355f5ef"
+            },
+            "citations[37]": {
+              "page": 43,
+              "target": "coverage[21]",
+              "record_sha256": "add8f78ffd50da081ac0681371e06a7c8e1197cec6d3276dd1a6439e7ba21607"
+            },
+            "citations[38]": {
+              "page": 44,
+              "target": "coverage[22]",
+              "record_sha256": "4be4c462eb575dbe13ab10fa609c1500a1777f8ef2ab7b752e53492901bd43bf"
+            },
+            "citations[39]": {
+              "page": 44,
+              "target": "coverage[23]",
+              "record_sha256": "36f397e3d899c54cbcf0ac9f099068a79d020aceda8a1c979ae7b9306b29f790"
+            },
+            "citations[40]": {
+              "page": 44,
+              "target": "coverage[24]",
+              "record_sha256": "a8a15f18e7a314b0d2057995b1a5f1a93d931b37a9dfa0672a0c68bf7a0858de"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.personal.allianz.com.hk/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "AZTI2.1A",
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": "第3頁文件代碼 AZTI2.1A；代碼不等於生效日期。 個人保單及批註可能不同。 已存來源快照與本地鏡像雜湊相同。"
+        },
+        {
+          "local_path": "/docs/brochures/allianz-hk-travel-b2c-brochure-20251216.pdf",
+          "official_url": "https://mhgprod.blob.core.windows.net/moneyhero/strapi-uploads/20251023_R2_AZTI_2_1_A_B2_C_Travel_Brochure_6a7bc53dde.pdf",
+          "source_url": "https://www.allianz-travel.com.hk/zh_HK/products/single-trip.html",
+          "sha256": "580656d57488b5bafec92ef419f5e94d34933aa6f143d7af6977be7f4bf47ec9",
+          "cert": null,
+          "effective_date": "2025-12-16",
+          "plan_effective_date": null,
+          "version": null,
+          "role": "brochure",
+          "checked_at": "2026-12-20",
+          "source_status": "distributor-copy-checked-against-issuer",
+          "fields": [
+            "coverage[0]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[15]",
+            "coverage[16]",
+            "coverage[17]",
+            "coverage[18]",
+            "coverage[19]",
+            "coverage[1]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[22]",
+            "coverage[23]",
+            "coverage[24]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "source_urls[4]"
+          ],
+          "pages": [
+            4
+          ],
+          "note": "第1頁明示 Effective December 16, 2025；為小冊子適用日，不等於每份個人保單生效日。",
+          "references": {
+            "coverage[0]": {
+              "page": 4,
+              "target": "海外醫療費用",
+              "record_sha256": "5c41d4addbe796d7dffa36586414c6725a069ccc405dc145731d46e23a07f021"
+            },
+            "coverage[1]": {
+              "page": 4,
+              "target": "回港後覆診醫療費用",
+              "record_sha256": "ec9e5f6879f2ce1e091c9dd01261b8705599601e4ed29d5a9ddebee5e00ac405"
+            },
+            "coverage[2]": {
+              "page": 4,
+              "target": "中醫／脊醫／物理治療覆診",
+              "record_sha256": "40aa99e39ba926a0a39efe882b710b4308aec8b6cd509a9a3142ad508aa2d386"
+            },
+            "coverage[3]": {
+              "page": 4,
+              "target": "海外住院每日現金津貼",
+              "record_sha256": "09449eac4ccc624ee5e7f1fa51a9a93064ee67c31d7a2648cb5b3ba0278153ba"
+            },
+            "coverage[4]": {
+              "page": 4,
+              "target": "緊急醫療運送及遺體運返",
+              "record_sha256": "f60bde562d7e126ff569675c647d111a119ba08054c69d94ba909b52122fada1"
+            },
+            "coverage[5]": {
+              "page": 4,
+              "target": "親友探望",
+              "record_sha256": "4c5063a20759f4505aec44abc45e7b145df4f0c790a31d7cebba4a24cf811a12"
+            },
+            "coverage[6]": {
+              "page": 4,
+              "target": "親友回程",
+              "record_sha256": "ccfecfda83c34c00a1aaf1c3d55a8bb9e455ac0c24edab6d8682d15dd71b5cc2"
+            },
+            "coverage[7]": {
+              "page": 4,
+              "target": "隨行未獲照料子女送返",
+              "record_sha256": "5d1bd81b7a0ee1ad448f0ff25f01c8faf4b132100a2e0afbb13784da11d72224"
+            },
+            "coverage[8]": {
+              "page": 4,
+              "target": "公共交通工具個人意外",
+              "record_sha256": "3ff2417c31af421cf81113dd49bdfa573dbdda524e1f262bdbc175e4a49fae8e"
+            },
+            "coverage[9]": {
+              "page": 4,
+              "target": "其他個人意外",
+              "record_sha256": "b22733e47d950b81037b2bd68786414825cf63dab130dd1aeff314da22443944"
+            },
+            "coverage[10]": {
+              "page": 4,
+              "target": "行李及個人財物",
+              "record_sha256": "cb61a253625a7a354f75265b40869c83517438607b7aea75aaab5aab3dcf3bac"
+            },
+            "coverage[11]": {
+              "page": 4,
+              "target": "流動設備被盜竊",
+              "record_sha256": "033415d4418f28f2b1cd35124789fb48522147d9c28e56521cdf235b5599bad4"
+            },
+            "coverage[12]": {
+              "page": 4,
+              "target": "遺失個人現金",
+              "record_sha256": "6a660f7f88b6d39db1a374c4d2cb54c1ec06d3937b637f452124a3a125c61012"
+            },
+            "coverage[13]": {
+              "page": 4,
+              "target": "遺失旅遊證件",
+              "record_sha256": "84e2eab05ed8a7cb5cc6fef6a98540b6cd9f30d9ffb692966dabda3ffd48d92d"
+            },
+            "coverage[14]": {
+              "page": 4,
+              "target": "個人法律責任",
+              "record_sha256": "4af2972e923bab786f627fca6d0b398665627f91bb0cadaf62f9edb3b1ab3df3"
+            },
+            "coverage[15]": {
+              "page": 4,
+              "target": "旅程延誤",
+              "record_sha256": "fc5f3a4951ff41f305d6b435eb5b388d10905e784b6126d24fd77c57f2a93d1a"
+            },
+            "coverage[16]": {
+              "page": 4,
+              "target": "行李延誤津貼",
+              "record_sha256": "355307f4c9858041f508753cd5384b43cc06eec2539e97d54d6d3b083b44578d"
+            },
+            "coverage[17]": {
+              "page": 4,
+              "target": "普通旅程取消",
+              "record_sha256": "786b3bf0fd8e4dc01cac2eb87e63611510f65851f8f53db3bc346d69d4c35f34"
+            },
+            "coverage[18]": {
+              "page": 4,
+              "target": "因不可預見原因取消或更改旅程（CFUR）",
+              "record_sha256": "9ac905e6926b97e932a10f89293bc9aacf6b3abd8b129d8747b5568252fdc8ec"
+            },
+            "coverage[19]": {
+              "page": 4,
+              "target": "旅程中斷",
+              "record_sha256": "caaac21571764770fbf1d74b1c1cb1c4d332152e1ffa6f30b44ef094817244b2"
+            },
+            "coverage[20]": {
+              "page": 4,
+              "target": "變更旅程",
+              "record_sha256": "1e56c3366c7a36453be358e480f981084d7fe78de2dcf6364511a3da6a9d0283"
+            },
+            "coverage[21]": {
+              "page": 4,
+              "target": "租賃車輛自負額",
+              "record_sha256": "d20a06163f94c000e2dc84928220973552462d18ecc7483810156886427d7874"
+            },
+            "coverage[22]": {
+              "page": 4,
+              "target": "信用卡盜用及補領",
+              "record_sha256": "508e4ae0ec6f1948d2c0eadadeaa7dde73076aa786a317a7df70fad34f63734d"
+            },
+            "coverage[23]": {
+              "page": 4,
+              "target": "缺席海外預訂行程",
+              "record_sha256": "0615ef35285d3dbd34c4cda5f97bb89d2b5ede1d542826bfaa80585ca8ae2d60"
+            },
+            "coverage[24]": {
+              "page": 4,
+              "target": "家居物品保障",
+              "record_sha256": "210cf0a9517d2827b23da08e83eb45a575b9d92f3b3ba31a419b5047db1d43ca"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.allianz-travel.com.hk/zh_HK/policy-wording.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[6]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.allianz-travel.com.hk/zh_HK/products/annual-trip.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.allianz-travel.com.hk/zh_HK/products/single-trip.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.personal.allianz.com.hk/tc/travel-insurance-quote",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "official_buy_url",
+            "source_urls[5]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        }
+      ]
+    },
+    {
+      "id": "vhis-F00033",
+      "name": "安聯特級醫療保障",
+      "category": "medical-registry",
+      "review_state": "registry-reviewed-with-disclosures",
+      "checked_at": "2026-12-20",
+      "changes": "核對銀／金各含及不含附加醫療的四級。官方基本年限額按第25頁(a)–(l)及(1)–(5)，附加另標每傷病每保單年度上限及80%賠償。四級政府舊表逐齡定位。",
+      "limits": "政府由2022-07-01起停止更新，舊表1,600個數字不是現時續保價。比較站病房分類與安聯說明有差異，未將每日限額當作房級限制。",
+      "registry_sha256": "f8e788ccb7a782264dcac005972faa5796f86bef77cf3a2a5672f0740ac13c5d",
+      "plan_name": "安聯特級醫療保障",
+      "registry_status": "withdrawn",
+      "level_statuses": [
+        "withdrawn"
+      ],
+      "issuer_page": null,
+      "status": "withdrawn",
+      "version": "F00033",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html"
+      ],
+      "premium_examples": [],
+      "certifications": {
+        "F00033": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-20",
+          "changes": "核對銀／金各含及不含附加醫療的四級。官方基本年限額按第25頁(a)–(l)及(1)–(5)，附加另標每傷病每保單年度上限及80%賠償。四級政府舊表逐齡定位。",
+          "limits": "政府由2022-07-01起停止更新，舊表1,600個數字不是現時續保價。比較站病房分類與安聯說明有差異，未將每日限額當作房級限制。",
+          "registry_sha256": "f8e788ccb7a782264dcac005972faa5796f86bef77cf3a2a5672f0740ac13c5d",
+          "plan_name": "安聯特級醫療保障",
+          "registry_status": "withdrawn",
+          "level_statuses": [
+            "withdrawn"
+          ],
+          "issuer_page": null
+        }
+      },
+      "catalogue_sha256": null,
+      "field_hashes": {},
+      "documents": [
+        {
+          "local_path": "/docs/brochures/vhis-f00033-01-000-02-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-01-000-02-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "3291845eee65d463cc4e65f3b21c83a8c3286db488ac24f4bd7598749cc1c627",
+          "cert": "F00033-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-01-000-02",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-plans.json:F00033-01-000-02.plan_doc_url",
+            "vhis-wording.json:F00033-01-000-02"
+          ],
+          "pages": [
+            25
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-01-000-02 銀計劃，2021年4月1日生效，條款及保障；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "銀計劃",
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-01-000-02-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-01-000-02-StandardPremium-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "cdc6c37e95d5dfbe08ce704e31a7323d7fb8b767d34eaaa435b11b1a7db5ffb8",
+          "cert": "F00033-01-000-02",
+          "effective_date": "2021-04-01",
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-01-000-02",
+          "role": "premium",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-anchors/F00033.json:F00033-01-000-02",
+            "vhis-plans.json:F00033-01-000-02.premium_doc_url"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-01-000-02 銀計劃，認可版本於2021年4月1日生效；標準保費表：費率表於2021-04-01生效；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "銀計劃",
+          "registry_status": "withdrawn",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "已屆年齡，按所選級別列整份保單男／女年費；未計徵費，非現行續保費。",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-01-001-02-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-01-001-02-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "ce69f765f1c72ea4ff098737b8c2315d02c9f2c374875d69242f3ff904797ece",
+          "cert": "F00033-01-001-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-01-001-02",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-plans.json:F00033-01-001-02.plan_doc_url",
+            "vhis-wording.json:F00033-01-001-02"
+          ],
+          "pages": [
+            25
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-01-001-02 銀計劃+附加醫療費用保障，2021年4月1日生效，條款及保障；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "銀計劃+附加醫療費用保障",
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-01-001-02-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-01-001-02-StandardPremium-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "e7b14242fa9edb107dea7b641bad1648b833768142d908006cfbdd23d094a42c",
+          "cert": "F00033-01-001-02",
+          "effective_date": "2021-04-01",
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-01-001-02",
+          "role": "premium",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-anchors/F00033.json:F00033-01-001-02",
+            "vhis-plans.json:F00033-01-001-02.premium_doc_url"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-01-001-02 銀計劃+附加醫療費用保障，認可版本於2021年4月1日生效；標準保費表：費率表於2021-04-01生效；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "銀計劃+附加醫療費用保障",
+          "registry_status": "withdrawn",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "已屆年齡，按所選級別列整份保單男／女年費；未計徵費，非現行續保費。",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-02-000-02-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-02-000-02-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "31d7c97500dbcc5615e545cc3d50dd33597fa30ab71bc20b348755feec42352d",
+          "cert": "F00033-02-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-02-000-02",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-plans.json:F00033-02-000-02.plan_doc_url",
+            "vhis-wording.json:F00033-02-000-02"
+          ],
+          "pages": [
+            25
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-02-000-02 金計劃，2021年4月1日生效，條款及保障；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "金計劃",
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-02-000-02-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-02-000-02-StandardPremium-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "17bce61082819d0bd469cc5d17513c973921e15ef861b452a0b0a692b29f8412",
+          "cert": "F00033-02-000-02",
+          "effective_date": "2021-04-01",
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-02-000-02",
+          "role": "premium",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-anchors/F00033.json:F00033-02-000-02",
+            "vhis-plans.json:F00033-02-000-02.premium_doc_url"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-02-000-02 金計劃，認可版本於2021年4月1日生效；標準保費表：費率表於2021-04-01生效；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "金計劃",
+          "registry_status": "withdrawn",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "已屆年齡，按所選級別列整份保單男／女年費；未計徵費，非現行續保費。",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-02-001-02-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-02-001-02-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "9b20de894967dfefab54a8e30551d692ecedf2a1d8c11b3d5a7abcdebac8bb96",
+          "cert": "F00033-02-001-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-02-001-02",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-plans.json:F00033-02-001-02.plan_doc_url",
+            "vhis-wording.json:F00033-02-001-02"
+          ],
+          "pages": [
+            25
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-02-001-02 金計劃+附加醫療費用保障，2021年4月1日生效，條款及保障；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "金計劃+附加醫療費用保障",
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00033-02-001-02-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00033/F00033-02-001-02-StandardPremium-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "84d8f53d79c890c135afdacef78b6147a3485c6847c33207a89e999146b0abb0",
+          "cert": "F00033-02-001-02",
+          "effective_date": "2021-04-01",
+          "plan_effective_date": "2021-04-01",
+          "version": "F00033-02-001-02",
+          "role": "premium",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-anchors/F00033.json:F00033-02-001-02",
+            "vhis-plans.json:F00033-02-001-02.premium_doc_url"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "香港 安聯特級醫療保障 F00033-02-001-02 金計劃+附加醫療費用保障，認可版本於2021年4月1日生效；標準保費表：費率表於2021-04-01生效；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": "金計劃+附加醫療費用保障",
+          "registry_status": "withdrawn",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "已屆年齡，按所選級別列整份保單男／女年費；未計徵費，非現行續保費。",
+          "has_registry_highlight": true
+        }
+      ]
+    },
+    {
+      "id": "vhis-S00030",
+      "name": "安聯醫療保障",
+      "category": "medical-registry",
+      "review_state": "registry-reviewed-with-disclosures",
+      "checked_at": "2026-12-20",
+      "changes": "政府及安聯均確認提供者由2022-07-01起終止註冊，現有保單可按條款續保。移除錯配跳轉，標明政府停止更新。條款定位第18頁(a)–(l)合計每保單年度上限；舊表按年齡標示。",
+      "limits": "舊表年費及月費各100個年齡男女合計400格，非現行續保價；不加入現行排序。",
+      "registry_sha256": "f447cc9afbfededef81ac8429c818ca2f47f72fbc507db92151373f81cfc8c27",
+      "plan_name": "安聯醫療保障",
+      "registry_status": "withdrawn",
+      "level_statuses": [
+        "withdrawn"
+      ],
+      "issuer_page": null,
+      "status": "withdrawn",
+      "version": "S00030",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html"
+      ],
+      "premium_examples": [],
+      "certifications": {
+        "S00030": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-20",
+          "changes": "政府及安聯均確認提供者由2022-07-01起終止註冊，現有保單可按條款續保。移除錯配跳轉，標明政府停止更新。條款定位第18頁(a)–(l)合計每保單年度上限；舊表按年齡標示。",
+          "limits": "舊表年費及月費各100個年齡男女合計400格，非現行續保價；不加入現行排序。",
+          "registry_sha256": "f447cc9afbfededef81ac8429c818ca2f47f72fbc507db92151373f81cfc8c27",
+          "plan_name": "安聯醫療保障",
+          "registry_status": "withdrawn",
+          "level_statuses": [
+            "withdrawn"
+          ],
+          "issuer_page": null
+        }
+      },
+      "catalogue_sha256": null,
+      "field_hashes": {},
+      "documents": [
+        {
+          "local_path": "/docs/brochures/vhis-s00030-01-000-02-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00030/S00030-01-000-02-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "c280551baef18170dbe965d40fe652b229a4db207148d47a0fc7d1c7eefa3592",
+          "cert": "S00030-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "version": "S00030-01-000-02",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-plans.json:S00030-01-000-02.plan_doc_url",
+            "vhis-wording.json:S00030-01-000-02"
+          ],
+          "pages": [
+            18
+          ],
+          "note": "香港 安聯醫療保障 S00030-01-000-02 ，2021年4月1日生效，條款及保障；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": null,
+          "registry_status": "withdrawn",
+          "has_registry_highlight": true
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00030-01-000-02-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00030/S00030-01-000-02-StandardPremium-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "787c406e0261a24cce5881529eb764da40687d8bb48977f6b60d8196241d35f4",
+          "cert": "S00030-01-000-02",
+          "effective_date": "2021-04-01",
+          "plan_effective_date": "2021-04-01",
+          "version": "S00030-01-000-02",
+          "role": "premium",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "vhis-anchors/S00030.json:S00030-01-000-02",
+            "vhis-plans.json:S00030-01-000-02.premium_doc_url"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "香港 安聯醫療保障 S00030-01-000-02 ，認可版本於2021年4月1日生效；標準保費表：費率表於2021-04-01生效；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
+          "level": null,
+          "registry_status": "withdrawn",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "已屆年齡，男／女；不包括保費徵費，非現行續保費。",
+          "has_registry_highlight": true
+        }
+      ]
+    }
+  ]
+}

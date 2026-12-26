@@ -1,0 +1,37 @@
+{
+  "/docs/brochures/chubb-hk-serene-care-critical-illness-brochure-tc.pdf": {
+    "role": "brochure",
+    "version": "P190/PB/AGY_BKG/TC/0125/CM（2025年1月）",
+    "effective_date": null,
+    "note": "安達產品頁目前連結。p.15、17還原保障起算及p.19腫瘤不保須查正式保單；p.16當時投保額及費用，不等於適用報價。",
+    "sha256": "a344ab863bd4b6f7d3a56d289421b8b48f7f4a55988c972e88e66da9b4ca2d32"
+  },
+  "/docs/brochures/chubb-life-cie-guide-p190-tc-0125.pdf": {
+    "role": "other",
+    "version": "P190/CG/TC/0125/KD（2025年1月）",
+    "effective_date": null,
+    "note": "僅供額外醫療諮詢服務核對，非保險合約。",
+    "sha256": "8b4fe420b83867a0e2cbb2abb57633631105e4968911bc4fab14c88ef7fdc7e8"
+  },
+  "/docs/brochures/chubb-life-cie-p190-en-0125.pdf": {
+    "role": "brochure",
+    "version": "P190/PB/AGY_BKG/EN/0125/CM（2025年1月）",
+    "effective_date": null,
+    "note": "核對英文冊p.17確診日及p.19癌前腫瘤與中文差異，未取得主約。",
+    "sha256": "bae314d331e736880f3be295b49e3db469bd87200826e50232145f87d3539846"
+  },
+  "https://www.chubb.com/content/dam/chubb-sites/chubb/hk-en/pdf/cie_offer_agy_tc_1oct26.pdf": {
+    "role": "other",
+    "cross_check_for": "critical-illness-chubb-life",
+    "version": "代理渠道優惠 2026-10-01 至 2026-12-31（須在2027-02-28或以前繕發）",
+    "sha256": "f61e02df144ecd697041ba5548c2adbe5c7b581f02c925d32a38211ba3f56551",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.chubb.com/hk-zh/personal/cie.html",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "限合資格香港新單且須生效、按時繳費等。年度化首年基本保費10%於次年抵扣，非首期折扣；另有附條件的第三方服務，並非保單保證。不計入報價。",
+    "effective_date": "2026-10-01"
+  }
+}

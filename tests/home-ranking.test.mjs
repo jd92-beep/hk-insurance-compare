@@ -1,3 +1,5 @@
+import { PDF_DOCUMENT_HASHES } from '../src/lib/generated/pdf-manifest.ts';
+import { publicPdfScope } from './helpers/pdf-test-scope.mjs';
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
@@ -16,11 +18,11 @@ test("tenant shortlist uses one contract and plan per product, with role-specifi
   assert.match(homeRankReason(results), /高 20 分.*財物總上限.*13.3 分/);
   assert.equal(homeRankReason([first]), null);
   assert.match(first.plan, /家居至專寶\+ · 計劃1.*租客/);
-  assert.equal(first.badge, "已核實首位");
+  assert.equal(first.badge, "已核實項目首位");
   assert.equal(first.rows.find(row => row.evidence?.id === "contents").evidence.value, 3_000_000);
   assert.equal(second.product.id, hsbc.id);
   assert.match(second.plan, /計劃4.*租客/);
-  assert.equal(second.badge, "已核實次位");
+  assert.equal(second.badge, "已核實項目次位");
   assert.match(second.rows.find(row => row.evidence?.id === "tenant").evidence.text, /業主固定裝置/);
   assert.equal(second.score, second.rows.reduce((total, row) => total + row.points, 0));
 });
@@ -34,6 +36,18 @@ test("AXA tenant ranking uses the direct A/B schedule, not the C/D landlord amou
   assert.notEqual(tenant.rank, null);
   assert.match(landlord.plan, /Plan D.*出租業主/);
   assert.equal(landlord.rows.find(row => row.evidence?.id === "rent-loss").evidence.value, 75_000);
+});
+
+test("AXA ranking opens the reviewed clause and drops points when the underlying citation changes", () => {
+  const axa = structuredClone(home.find(p => p.id === "home-axa"));
+  const [before] = rankHomeProducts([axa], "tenant");
+  const contents = before.rows.find(r => r.evidence?.id === "contents");
+  assert.match(contents.evidence.evidenceHref, /^\/documents\?product=home-axa&kind=coverage&entry=0&ref=[0-9a-f]+$/);
+  axa.coverage[0].quote += " changed";
+  const [after] = rankHomeProducts([axa], "tenant");
+  assert.equal(after.rows[before.rows.indexOf(contents)].evidence, undefined);
+  assert.equal(after.rows[before.rows.indexOf(contents)].points, null);
+  assert.ok(after.score === null || after.score < before.score);
 });
 
 test("tenant, owner-occupier and landlord are the first shortcuts; old shared scenario maps to pets", () => {
@@ -57,7 +71,10 @@ test("ranking retains missing, historical and partial records without treating t
     }
     assert.ok(results.filter(row => row.rank !== null).length >= 7, scenario.id);
     assert.ok(results.filter(row => row.referenceOnly).some(row => row.product.id === "home-china-taiping"));
-    assert.ok(results.filter(row => row.referenceOnly).some(row => row.product.id === "home-fwd"));
+    const fwd = results.find(row => row.product.id === "home-fwd");
+    assert.equal(fwd.referenceOnly, false);
+    assert.ok(fwd.rank > 0, scenario.id);
+    assert.ok(fwd.rows.filter(row => row.evidence).every(row => row.evidence.evidenceHref?.startsWith("/documents?product=home-fwd&")));
   }
   const [single] = rankHomeProducts([blue], "tenant");
   assert.equal(single.score, 100);
@@ -87,11 +104,11 @@ test("exactly sourced zero excess is not unknown; tied second gets no badge", ()
   assert.equal(first.rows[0].evidence.value, 0);
   assert.equal(first.rows[0].points, 100);
   assert.equal(first.rank, 1);
-  assert.equal(first.badge, "已核實首位");
+  assert.equal(first.badge, "已核實項目首位");
   const seconds = others.filter(row => row.rank === 2);
   assert.ok(seconds.length > 1);
   assert.ok(seconds.every(row => row.tied && row.badge === null));
-  assert.equal(others.find(row => row.product.id === "home-qbe").score, null);
+  assert.equal(others.find(row => row.product.id === "home-qbe").score, 90);
 });
 
 test("pets and helpers rank independently, and optional terms stay labelled", () => {
@@ -99,7 +116,15 @@ test("pets and helpers rank independently, and optional terms stay labelled", ()
   const helpers = rankHomeProducts(home, "helper");
   assert.ok(pets.filter(row => row.rank !== null).length >= 9);
   assert.ok(helpers.filter(row => row.rank !== null).length >= 9);
-  assert.ok(pets.slice(0, 2).every(row => row.tied && row.badge === null));
+  const bluePet = pets.find(row => row.product.id === blue.id);
+  assert.equal(bluePet.score, 90);
+  assert.equal(bluePet.pendingPoints, 0);
+  const blueVet = bluePet.rows.find(row => row.evidence?.id === "pet-medical");
+  assert.equal(blueVet.points, 15);
+  assert.match(blueVet.evidence.text, /火災、搶劫或爆竊.*24小時.*3個月.*5,000/);
+  assert.match(blueVet.evidence.evidenceHref, /ref=/);
+  assert.equal(bluePet.rows.find(row => row.evidence?.id === "pet-damage").points, 0);
+  assert.ok(pets.filter(row => row.tied).every(row => row.badge === null));
   const pet = pets.find(row => row.product.id === "home-dah-sing");
   assert.equal(pet.score, 15);
   const medical = pet.rows.find(row => row.evidence?.id === "pet-medical");
@@ -118,11 +143,34 @@ test("pets and helpers rank independently, and optional terms stay labelled", ()
 test("landlord plans distinguish eligible rental loss, default, contents damage and building-only cover", () => {
   const [landlord, followup] = rankHomeProducts(home, "landlord");
   assert.match(landlord.plan, /計劃5.*未加購/);
+  assert.match(landlord.rows.find(row => row.evidence?.id === "damage").evidence.text, /24小時內報警.*定.*罪行/);
   assert.equal(landlord.rows.find(row => row.evidence?.id === "rent-loss").evidence.value, 240_000);
   assert.equal(followup.rows.find(row => row.evidence?.id === "default").evidence.optional, true);
   const avo = rankHomeProducts(home, "landlord").find(row => row.product.id === "home-avo");
-  assert.equal(avo.rows.find(row => row.label === "受保財物事故租金損失上限").points, null);
-  assert.ok(avo.rows.some(row => row.evidence?.id === "租金損失（樓宇自選組合）"));
+  const loss = avo.rows.find(row => row.label === "受保財物事故租金損失上限");
+  assert.equal(loss.points, 10);
+  assert.equal(loss.evidence.optional, true);
+  assert.equal(loss.evidence.value, 60_000);
+  assert.match(loss.evidence.text, /3個月租金.*較低/);
+  assert.match(avo.plan, /單一租客/);
+  assert.equal(avo.rows.find(row => row.evidence?.id === "財物損毀觸發").evidence.page, 10);
+  assert.equal(avo.rows.find(row => row.evidence?.id === "多人租約限制").evidence.page, 11);
+  const arrears = avo.rows.find(row => row.evidence?.id === "default");
+  assert.equal(arrears.points, 15);
+  assert.equal(arrears.evidence.optional, true);
+  assert.equal(arrears.evidence.page, 10);
+});
+
+test("Avo: preserve shared add-ons, explicit exclusions and unresolved water excess", () => {
+  const ranked = scenario => rankHomeProducts(home, scenario).find(r => r.product.id === "home-avo");
+  for (const scenario of ["pet", "helper"]) {
+    assert.match(ranked(scenario).plan, /租客/);
+    assert.ok(ranked(scenario).rows.some(r => r.evidence?.source.includes("hom-t-benefits")));
+  }
+  assert.equal(ranked("helper").rows.find(r => r.evidence?.id === "helper-comp").points, 0);
+  const water = ranked("leaks").rows.find(r => r.evidence?.id === "excess");
+  assert.equal(water.points, null);
+  assert.match(water.evidence.text, /1,500–20,000/);
 });
 
 test("every evidence row links an HTTPS official source or an existing bundled PDF, with PDF page locators", () => {
@@ -134,11 +182,135 @@ test("every evidence row links an HTTPS official source or an existing bundled P
       assert.ok(row.text);
       if (row.source.startsWith("/docs/brochures/")) {
         assert.ok(Number.isInteger(row.page) && row.page > 0);
-        assert.ok(existsSync(new URL(`../public${row.source}`, import.meta.url)), row.source);
+        assert.ok(publicPdfScope ? PDF_DOCUMENT_HASHES[row.source.split('#')[0]] : existsSync(new URL(`../public${row.source}`, import.meta.url)), row.source);
       } else {
         assert.equal(new URL(row.source).protocol, "https:");
         if (row.page !== undefined) assert.ok(Number.isInteger(row.page) && row.page > 0);
       }
+    }
+  }
+});
+
+test("Easy HomeCare uses current bolttech terms, not the other plan promoted to ineligible homes", () => {
+  const p = home.find(x => x.id === "home-fwd");
+  assert.equal(p.record_status, "active");
+  const row = (scenario, id) => rankHomeProducts([p],scenario)[0].rows.find(r => r.evidence?.id === id);
+  assert.equal(row("tenant","tenant").evidence.page, 8);
+  assert.equal(row("tenant","lodging").evidence.value, 1_000);
+  assert.equal(row("owner","contents").evidence.value, 500_000);
+  assert.equal(row("landlord","liability").evidence.value, 5_000_000);
+  assert.equal(row("landlord","damage").points, 0);
+  assert.equal(row("landlord","rent-loss"), undefined);
+  assert.equal(row("pet","pet-liability").points, 35);
+  assert.equal(row("pet","pet-damage").points, 0);
+  assert.equal(row("helper","helper-property").evidence.value, 5_000);
+  assert.equal(row("helper","helper-comp"), undefined);
+  assert.equal(row("leaks","excess").points, 90);
+  assert.equal(row("leaks","excess").evidence.page, 6);
+  assert.match(p.exclusions[0],/連續超過60天.*盜竊.*惡意破壞/);
+  assert.match(p.premium_notes, /378\.38.*378\.42.*0\.04/);
+  assert.deepEqual(p.premium_sample.rows.map(r=>r.noAge), Array(4).fill(420.42));
+  assert.deepEqual(p.premium_trials[0].rows.map(r=>r.noAge), Array(4).fill(378.38));
+});
+
+test("Liberty separates home and optional helper limits, and does not score an unanswered landlord or leak condition", () => {
+  const product = home.find(p => p.id === "home-liberty");
+  const ranked = scenario => rankHomeProducts([product], scenario)[0];
+  for (const scenario of ["owner", "tenant", "helper", "landlord", "leaks"]) {
+    const rows = ranked(scenario).rows.filter(r => r.evidence?.page);
+    assert.ok(rows.length > 0);
+    for (const r of rows) assert.match(r.evidence.evidenceHref, /^\/documents\?product=home-liberty&kind=/);
+  }
+  for (const s of ["landlord", "leaks"]) assert.equal(ranked(s).score, null);
+  const helper = ranked("helper").rows.filter(r => r.evidence);
+  assert.equal(helper.find(r => r.evidence.id === "helper-property").evidence.value, 10_000);
+  assert.ok(helper.every(r => r.evidence.optional));
+  assert.equal(product.premium_sample.rows.length, 14);
+  assert.deepEqual(product.premium_sample.rows.filter(r => r.tier === "Plan 1").map(r => r.noAge), [500, 600]);
+});
+
+
+
+test("all scored rows have a bound evidence entry and fail closed when sources disappear", () => {
+  for (const scenario of HOME_SCENARIOS) {
+    for (const result of rankHomeProducts(home, scenario.id)) {
+      for (const row of result.rows.filter(row => row.points !== null)) {
+        assert.match(row.evidence?.evidenceHref ?? "", /^\/documents\?product=/, `${result.product.id} ${scenario.id} ${row.label}`);
+      }
+    }
+    for (const id of ["home-avo", "home-hsbc", "home-zurich"]) {
+      const original = home.find(product => product.id === id);
+      const changed = { ...structuredClone(original), coverage: [], citations: [], source_urls: [] };
+      const result = rankHomeProducts([changed], scenario.id)[0];
+      assert.equal(result.score, null, `${id} ${scenario.id}`);
+    }
+  }
+});
+
+test("Avo and HSBC exact excerpts survive only while their source claims remain unchanged", () => {
+  for (const [id, expected] of [["home-avo", 56.7], ["home-hsbc", 80]]) {
+    const p = structuredClone(home.find(product => product.id === id));
+    const before = rankHomeProducts([p], "tenant")[0];
+    assert.equal(before.score, expected);
+    const evidence = before.rows.find(row => row.evidence?.id === "contents").evidence;
+    const params = new URLSearchParams(evidence.evidenceHref.split("?")[1]);
+    const field = params.get("kind") === "coverage" ? p.coverage : p.citations;
+    field[Number(params.get("entry"))].quote += " changed";
+    const after = rankHomeProducts([p], "tenant")[0];
+    assert.equal(after.rows.find(row => row.label === "家居財物總上限").points, null);
+    assert.ok(after.score < before.score);
+  }
+  const avo = rankHomeProducts([home.find(p => p.id === "home-avo")], "tenant")[0];
+  assert.equal(avo.rows.find(row => row.label === "列明租客專屬保障").points, 20);
+  assert.match(avo.rows.find(row => row.evidence?.id === "租約責任限制").evidence.text, /租約.*不保/);
+});
+
+test("Zurich web amount is bound to the exact quoted size-band entry", () => {
+  const original = home.find(product => product.id === "home-zurich");
+  // The insurer's reviewed size band is coverage[3]: 1,501+ gross or 1,201+ net,
+  // HK$1.25m comprehensive, without the optional additional contents cover.
+  for (const scenario of ["owner", "tenant"]) {
+    const before = rankHomeProducts([original], scenario)[0];
+    const row = before.rows.find(row => row.evidence?.id === "contents");
+    assert.equal(row.evidence.value, 1_250_000);
+    assert.match(row.evidence.evidenceHref, /kind=coverage&entry=3/);
+    for (const field of ["quote", "limit", "item", "source_url"]) {
+      const changed = structuredClone(original);
+      changed.coverage[3][field] += " changed";
+      const after = rankHomeProducts([changed], scenario)[0];
+      assert.equal(after.rows.find(row => row.label === "家居財物總上限").points, null, `${scenario} ${field}`);
+      assert.equal(after.pendingPoints, before.pendingPoints + row.weight, `${scenario} ${field}`);
+    }
+  }
+});
+
+
+test("PDF ranking citations are invalidated when product document identity changes", () => {
+  for (const id of ["home-avo", "home-hsbc"]) {
+    const product = structuredClone(home.find(row => row.id === id));
+    assert.notEqual(rankHomeProducts([product], "owner")[0].score, null);
+    product.source_document_version = "changed for test";
+    const changed = rankHomeProducts([product], "owner")[0];
+    assert.equal(changed.score, null);
+    assert.equal(changed.pendingPoints, 100);
+  }
+});
+
+test("Avo: a benefit table alone cannot earn points if qualifying clauses are changed", () => {
+  for (const [scenario, evidenceId, dependencies] of [
+    ["tenant", "tenant", ["租約責任限制"]],
+    ["landlord", "rent-loss", ["財物損毀觸發", "多人租約限制", "租金扣減"]],
+    ["landlord", "default", ["多人租約限制", "租金扣減"]],
+    ["pet", "pet-death-theft", ["寵物身故條件"]],
+  ]) {
+    const row = (p, id) => rankHomeProducts([p], scenario)[0].rows.find(r => r.evidence?.id === id);
+    for (const dependency of dependencies) {
+      const p = structuredClone(home.find(r => r.id === "home-avo"));
+      assert.ok(row(p, evidenceId).points > 0);
+      const params = new URLSearchParams(row(p, dependency).evidence.evidenceHref.split("?")[1]);
+      assert.equal(params.get("kind"), "citation");
+      p.citations[Number(params.get("entry"))].quote += " changed";
+      assert.equal(row(p, evidenceId).points, null, scenario + ":" + dependency);
     }
   }
 });

@@ -10,7 +10,10 @@ import {
 } from "@/providers/InsuranceDataProvider";
 import { categoryColor } from "@/lib/categories";
 import { getInsurerColor } from "@/lib/insurer-colors";
-import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
+import { comparableTiers, needsCrossTierOriginal, scopePlanText } from "@/lib/plan-scope";
+import { evidenceEntries, evidenceHref, pendingEvidenceHref } from "@/lib/pdf-evidence";
+import CrossTierOriginals, { type CrossTierOriginal } from "@/components/product/CrossTierOriginals";
+import { isReferenceOnlyProduct, pendingIdentity, withPlanDestination } from "@/lib/product-availability";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EmptyState from "@/components/EmptyState";
 import ProductHeader, { deriveSeriesInfo } from "@/components/product/ProductHeader";
@@ -34,7 +37,7 @@ import {
 } from "@/components/product/citation/citation-utils";
 import RelatedProducts from "@/components/product/RelatedProducts";
 import CompareCTA from "@/components/product/CompareCTA";
-import { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
+import SectionHeading, { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 
 const SECTION_SCROLL_MARGIN = { scrollMarginTop: "110px" } as const;
 
@@ -183,9 +186,47 @@ export default function ProductDetail() {
   const terms = scopeClauses(product.key_terms ?? [], clauseLinks.key_terms, selectedTier, planTiers);
   const exclusions = scopeClauses(product.exclusions ?? [], clauseLinks.exclusions, selectedTier, planTiers);
   const premiumRange = selectedTier ? scopePlanText(product.premium_range, selectedTier, planTiers, "premium")?.text ?? "" : product.premium_range;
-  const premiumNotes = selectedTier ? scopePlanText(product.premium_notes, selectedTier, planTiers, "premium")?.text ?? "" : product.premium_notes;
-  const premiumProduct = selectedTier ? {
-    ...product, premium_range: premiumRange, premium_notes: premiumNotes,
+  const premiumNotes = selectedTier ? scopePlanText(product.premium_notes, selectedTier, planTiers, "premium-note")?.text ?? "" : product.premium_notes;
+  // Disclosure is separate from scoped benefits and prices, so it cannot be
+  // consumed by comparisons, sorting or premium extraction.
+  const originals: Record<"coverage" | "premium" | "terms" | "exclusions", CrossTierOriginal[]> = {
+    coverage: [], premium: [], terms: [], exclusions: [],
+  };
+  if (selectedTier) {
+    const evidence = evidenceEntries(product);
+    const coverageEvidence = new Map(evidence.filter(entry => entry.kind === "coverage").map(entry => [entry.index, entry]));
+    coverage.forEach((row, index) => {
+      if (!needsCrossTierOriginal(row.limit, scopedLimits?.[index]?.text, planTiers, "coverage")) return;
+      const entry = coverageEvidence.get(index);
+      originals.coverage.push({ label: row.item, text: row.limit, sources: [{
+        href: entry ? evidenceHref(product.id, entry) : pendingEvidenceHref(product.id, "coverage", row.item),
+        label: entry ? "查看此項資料來源" : "查找來源（待核實）",
+      }] });
+    });
+    for (const [topic, section] of [["key_terms", "terms"], ["exclusions", "exclusions"]] as const) {
+      product[topic].forEach((text, index) => {
+        const scoped = scopePlanText(text, selectedTier, planTiers, "term")?.text;
+        if (!needsCrossTierOriginal(text, scoped, planTiers, "term")) return;
+        const source = clauseLinks[topic][index];
+        originals[section].push({ label: topic === "key_terms" ? `條款 ${index + 1}` : `不保事項 ${index + 1}`,
+          text, sources: [{ href: source.href, label: source.exact ? "查看此項資料來源" : "查找來源（待核實）" }] });
+      });
+    }
+    if (needsCrossTierOriginal(product.premium_notes, premiumNotes, planTiers, "premium-note")) {
+      const refs = evidence.filter(entry => entry.kind === "citation" &&
+        /^premium_notes(?:\[\d+\])?$/.test(product.citations?.[entry.index]?.claim_field ?? ""));
+      originals.premium.push({ label: "保費備註", text: product.premium_notes,
+        sources: refs.length ? refs.map(entry => ({ href: evidenceHref(product.id, entry),
+          label: `查看來源：${entry.document}${entry.page ? ` · 第 ${entry.page} 頁` : ""}` })) :
+          [{ href: `/documents?${new URLSearchParams({ product: product.id })}`, label: "查看系列資料來源（待核對）" }] });
+    }
+  }
+  const destination = withPlanDestination(product, selectedTier?.code ?? selectedTier?.fullName);
+  // A historical booklet can still contain a distinct illustration for each
+  // term. Keep its archive notice without showing the other terms' amounts.
+  const referenceOnly = isReferenceOnlyProduct(product) && !product.premium_available;
+  const premiumProduct = selectedTier && (!referenceOnly || premiumNotes) ? {
+    ...destination, premium_range: premiumRange, premium_notes: premiumNotes,
     premium_available: product.premium_available && Boolean(premiumRange || premiumNotes),
   } : product;
   const showKeyFacts = product.category === "medical" && !selectedTier;
@@ -193,13 +234,16 @@ export default function ProductDetail() {
   return (
     <div className="min-w-0 max-w-full overflow-x-clip">
       {/* S1 產品頁首 */}
-      <ProductHeader product={product} scopeName={selectedTier?.name} />
+      <ProductHeader product={destination} scopeName={selectedTier?.name} />
       {tierParam && !requestedTier && (
         <p role="note" className="site-container text-sm text-ink-soft">
           未能辨識連結指定嘅計劃，以下係系列總覽。
         </p>
       )}
 
+      {(product.show_scope_note || product.service_only) && product.note && (
+        <p className="site-container mb-4 text-sm leading-relaxed text-ink-soft">{product.note}</p>
+      )}
       <div className="site-container mb-6 grid items-stretch gap-6 empty:mb-0 lg:grid-cols-12">
         <ProductSideRail
           product={product}
@@ -227,6 +271,7 @@ export default function ProductDetail() {
               <CoverageSection
                 key={`${product.id}:${selectedTier?.id ?? "series"}`}
                 coverage={coverage}
+                supplements={clauseLinks.supplements}
                 productId={product.id}
                 standardTable={
                   product.category === "medical" &&
@@ -236,14 +281,18 @@ export default function ProductDetail() {
                 scopedLimits={scopedLimits}
                 scopeName={selectedTier?.name}
               />
+              <CrossTierOriginals rows={originals.coverage} section="coverage" />
             </section>
             <section id="pd-premium" style={SECTION_SCROLL_MARGIN}>
               <PremiumSection
                 product={premiumProduct}
+                exampleSource={product}
+                selectedCert={selectedTier?.code}
                 color={color}
                 scopeName={selectedTier?.name}
                 citationEntries={entriesForGroup(citationEntries, "premium")}
               />
+              <CrossTierOriginals rows={originals.premium} section="premium" />
             </section>
             <section id="pd-tiers" style={SECTION_SCROLL_MARGIN}>
               <PlanTiersSection
@@ -255,26 +304,35 @@ export default function ProductDetail() {
             </section>
             <section id="pd-terms" style={SECTION_SCROLL_MARGIN}>
               <KeyTermsSection
+                category={product.category}
                 terms={terms.claims}
                 sourceLinks={terms.sourceLinks}
                 scopeName={selectedTier?.name}
                 citationEntries={entriesForGroup(citationEntries, "terms")}
               />
+              <CrossTierOriginals rows={originals.terms} section="terms" />
             </section>
             <section id="pd-exclusions" style={SECTION_SCROLL_MARGIN}>
               <ExclusionsSection
                 exclusions={exclusions.claims}
-                keyTerms={terms.claims}
-                coverage={visibleCoverage}
                 sourceLinks={exclusions.sourceLinks}
                 scopeName={selectedTier?.name}
                 citationEntries={entriesForGroup(citationEntries, "exclusions")}
               />
+              <CrossTierOriginals rows={originals.exclusions} section="exclusions" />
             </section>
-            {/* 頁尾「資料出處」：逐條官方文件原文引文（無引文時唔顯示） */}
+            {/* Keep the source anchor useful even when no clause could be identified. */}
+            {!hasCitations && !selectedTier && (
+              <section id="pd-citations" style={SECTION_SCROLL_MARGIN}>
+                <SectionHeading index="06" title="資料出處" />
+                <p className="text-ink-soft">{pendingIdentity(product)
+                  ? product.note || "未確認對應嘅香港保單，暫時冇可供核對嘅原文。"
+                  : "未收錄獨立條款引文。請按各項保障標示嘅來源及下方文件核對。"}</p>
+              </section>
+            )}
             {hasCitations && (
               <section id="pd-citations" style={SECTION_SCROLL_MARGIN}>
-                <CitationsSection citations={product.citations ?? []} />
+                <CitationsSection key={product.id} citations={product.citations ?? []} />
               </section>
             )}
             {selectedTier && (

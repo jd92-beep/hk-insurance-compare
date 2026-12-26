@@ -31,7 +31,9 @@ export function productLifecycle(product: Product, generatedAt?: string, now: Da
   const status = normalizeStatus(product.record_status);
   return {
     status,
-    statusLabel: STATUS_LABEL[status],
+    statusLabel: product.id === "travel-aig" && status === "discontinued"
+      ? "已停售、不可續保，只供查閱舊保單"
+      : STATUS_LABEL[status],
     lastVerifiedAt: pastOrToday(product.last_verified_at, now),
     sourceDocumentVersion:
       typeof product.source_document_version === "string" && product.source_document_version

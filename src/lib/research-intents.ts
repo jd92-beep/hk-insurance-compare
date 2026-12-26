@@ -103,7 +103,7 @@ export const RESEARCH_INTENTS: ReadonlyArray<ResearchIntent> = [
   {
     id: "how-we-rank",
     label: "點樣排序",
-    hint: "摘要命中排序 · 非贊助",
+    hint: "摘要命中排序 · 唔評估個人需要",
     to: "/about",
     group: "guides",
     matchKeys: ["點樣排序", "排序方法", "how we rank", "摘要命中"],

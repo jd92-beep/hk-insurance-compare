@@ -1,13 +1,17 @@
+import { officialOnly } from "@/lib/pdf-delivery";
+import { officialPdfSource } from "@/lib/pdf-sources";
+import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
 import HarbourBanner from "@/components/HarbourBanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { lazy, memo, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Check, Copy, ExternalLink, FileText, HelpCircle, Layers, Search } from "lucide-react";
 import { useCategories, useInsuranceData, useProducts } from "@/providers/InsuranceDataProvider";
 import { categoryName, CATEGORY_ORDER } from "@/lib/categories";
-import { evidenceEntries, evidenceHref, resolveEvidence, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
+import { type EvidenceEntry, evidenceEntries, evidenceHref, resolveEvidenceFromEntries, reviewedFragments, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 
 import PdfCenterTour from "@/components/documents/PdfCenterTour";
+import ExternalPageCue from "@/components/documents/ExternalPageCue";
 
 const PdfEvidenceViewer = lazy(() => import("@/components/documents/PdfEvidenceViewer"));
 
@@ -25,11 +29,8 @@ export default function Documents() {
 
   // 1. 根據 URL requested 找到對應產品
   const currentProduct = useMemo(() => {
-    if (requested) {
-      const found = products.find((p) => p.id === requested);
-      if (found) return found;
-    }
-    return products[0];
+    // An obsolete product URL must never land on an unrelated policy.
+    return requested ? products.find((p) => p.id === requested) : products[0];
   }, [products, requested]);
 
   // 2. 第一級：保險類別 (Category)
@@ -64,6 +65,7 @@ export default function Documents() {
 
   const [userInsurer, setUserInsurer] = useState<string | null>(null);
   const selectedInsurer = useMemo(() => {
+    if (!currentProduct) return "";
     if (userInsurer && availableInsurers.some((i) => i.insurer === userInsurer)) {
       return userInsurer;
     }
@@ -143,7 +145,7 @@ export default function Documents() {
   }, [products, search]);
 
   const entries = useMemo(() => (product ? evidenceEntries(product) : []), [product]);
-  const resolved = product ? resolveEvidence(product, params) : { status: "missing" as const };
+  const resolved = resolveEvidenceFromEntries(entries, params);
   const topic = params.get("topic");
   const claim = params.get("claim");
   const pending = params.has("claim");
@@ -165,10 +167,18 @@ export default function Documents() {
     return () => cancelAnimationFrame(frame);
   }, [directSelection]);
   const target = selected ? sourceTarget(selected.url, selected.page) : null;
+  const official = target?.local ? officialPdfSource(selected?.page ? `${target.url}#page=${selected.page}` : selected?.url ?? target.url) : null;
+  const directHref = officialOnly && target?.local ? official?.url : sourceHref(selected?.url, selected?.page);
+  const reviewSource = selected?.review?.source && sourceTarget(selected.review.source)?.local === false
+    ? selected.review.source : undefined;
+  const sameSource = (a?: string | null, b?: string | null) => !!a && !!b && a.split("#")[0] === b.split("#")[0];
+  const displayTitle = product?.category === "medical" && product.product_name_zh.length > 40
+    ? selected && selected.kind !== "source" ? selected.document : "自願醫保系列"
+    : product?.product_name_zh;
   const repeated = selected?.quote
     ? new Set(entries.filter((e) => e.quote === selected.quote && e.kind === "coverage").map((e) => e.item)).size
     : 0;
-  const groupLabels = { coverage: "保障項目", citation: "條款引用", source: "其他來源" };
+
 
   const copy = async () => {
     if (!product || !selected) return;
@@ -187,7 +197,7 @@ export default function Documents() {
       <HarbourBanner scene="documents" compact>
         <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "PDF 中心" }]} />
         <h1>核對保單原文</h1>
-        <p>揀一項保障或條款，對照文件同頁碼。有已核對摘錄嘅文件會跳到高亮位置。最新版本請向官方核對。</p>
+        <p>{officialOnly ? "揀一項保障或條款，查看已收錄摘錄及來源；選擇相同版本 PDF 後可定位。最新版本請向官方核對。" : "揀一項保障或條款，對照文件同頁碼。有已核對摘錄嘅文件會跳到高亮位置。最新版本請向官方核對。"}</p>
         <button
           type="button"
           onClick={() => setReplayTour((n) => n + 1)}
@@ -197,7 +207,7 @@ export default function Documents() {
         </button>
       </HarbourBanner>
       <div className="site-container py-8">
-      {!loading && products.length > 0 && (replayTour > 0 || !directEntry) &&
+      {!loading && products.length > 0 && (replayTour > 0 || (product && !directEntry)) &&
         <PdfCenterTour key={replayTour} force={replayTour > 0} />}
 
       {loading && <p role="status">正在載入文件目錄…</p>}
@@ -292,6 +302,7 @@ export default function Documents() {
                   onChange={(e) => handleInsurerChange(e.target.value)}
                   className="min-h-10 w-full rounded-lg border border-line bg-paper px-3 py-1.5 text-xs font-semibold text-ink"
                 >
+                  {!selectedInsurer && <option value="" disabled>請選擇保險公司</option>}
                   {availableInsurers.map((ins) => (
                     <option key={ins.insurer} value={ins.insurer}>
                       {ins.insurer_zh} ({ins.insurer}) · {ins.count} 份產品
@@ -337,77 +348,37 @@ export default function Documents() {
                     </p>
                   </div>
                 ) : (
-                  <p className="text-xs text-ink-faint">此組合暫無產品</p>
+                  <p className="text-xs text-ink-faint">{selectedInsurer ? "此組合暫無產品" : "請先選擇保險公司"}</p>
                 )}
               </div>
             </div>
           )}
 
-          {/* 下方條款引用項目列表 */}
-          <div className="flex items-center justify-between text-xs font-bold text-ink-soft mb-2">
-            <span>條款及保障引用 ({entries.length})</span>
-            <span className="text-ink-faint">選擇查閱來源</span>
-          </div>
-
-          <div
-            data-tour="entries"
-            className="max-h-72 overflow-y-auto space-y-1.5 lg:max-h-[28rem] pr-1"
-            data-lenis-prevent
-          >
-            {entries.map((entry) => (
-              <button
-                key={`${entry.kind}-${entry.index}`}
-                onClick={() => {
-                  setParams(
-                    new URLSearchParams(evidenceHref(product.id, entry).split("?")[1])
-                  );
-                  setNotice("");
-                }}
-                aria-current={selected?.fingerprint === entry.fingerprint ? "true" : undefined}
-                className={`w-full rounded-xl border p-2.5 text-left text-xs transition-all cursor-pointer ${
-                  selected?.fingerprint === entry.fingerprint
-                    ? "border-jade bg-jade/10 shadow-xs"
-                    : "border-line/60 bg-paper hover:border-line-strong hover:bg-paper-2"
-                }`}
-              >
-                <div className="flex items-center justify-between gap-1 mb-1">
-                  <span className="font-bold text-[10px] uppercase text-jade">
-                    {groupLabels[entry.kind]}
-                  </span>
-                  <span className="font-grotesk text-[10px] text-ink-faint">
-                    {entry.page ? `PDF P.${entry.page}` : "頁碼未標註"}
-                  </span>
-                </div>
-                <span className="block font-medium text-ink line-clamp-2 leading-relaxed">
-                  {entry.item}
-                </span>
-                {entry.review && <span className="mt-1 block text-jade">已核對摘錄</span>}
-              </button>
-            ))}
-            {!loading && entries.length === 0 && (
-              <p className="p-3 text-xs text-ink-faint">
-                未有可安全開啟嘅來源，唔會代填文件。
-              </p>
-            )}
-          </div>
+          <EntryList key={product?.id} entries={entries} selected={selected?.fingerprint}
+            loading={loading} onChoose={(entry) => {
+              if (!product) return;
+              setParams(new URLSearchParams(evidenceHref(product.id, entry).split("?")[1]));
+              setNotice("");
+            }} />
         </aside>
 
         {/* 右側 PDF 閱讀器與摘錄詳情 */}
         <section ref={viewerRef} tabIndex={-1} aria-label="原文查閱" data-tour="viewer"
           className="min-w-0 scroll-mt-24 overflow-hidden rounded-2xl border border-line bg-paper">
           {product && (
-            <div className="border-b border-line p-5">
+            <div className="border-b border-line px-3 py-2 sm:px-4 sm:py-3">
               <Link
                 to={`/product/${product.id}`}
-                className="text-sm font-bold text-jade hover:underline flex items-center gap-1.5"
+                className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-xs font-bold text-jade hover:underline"
+                title={product.product_name_zh}
               >
-                <span>{product.insurer_zh} · {product.product_name_zh}</span>
-                <span className="text-xs">→ 前往產品詳情</span>
+                <span className="min-w-0 break-words">{product.insurer_zh} · {displayTitle}</span>
+                <span className="shrink-0 whitespace-nowrap">→ 前往產品詳情</span>
               </Link>
               {selected && (
                 <>
-                  <h2 className="mt-2 font-serif text-xl font-bold text-ink">{selected.item}</h2>
-                  <p className="mt-1 text-sm text-ink-soft">{selected.limit}</p>
+                  <h2 className="mt-1 break-words font-serif text-base font-bold leading-snug text-ink sm:text-lg">{selected.item}</h2>
+                  {selected.limit && <p className="mt-0.5 text-sm leading-snug text-ink-soft">{selected.limit}</p>}
                 </>
               )}
               {pending && (
@@ -418,35 +389,35 @@ export default function Documents() {
               )}
               {repeated > 1 && (
                 <p role="note" className="mt-3 rounded-lg bg-amber/10 p-3 text-xs text-ink">
-                  同一摘錄見於 {repeated} 項保障。請留意已核對嘅範圍。
+                  {repeated} 項保障有相同文字，可能來自不同級別或文件。請對照計劃名稱同版本。
                 </p>
               )}
               {selected?.review && (
-                <details className="mt-3 text-xs">
+                <details className="mt-1 text-xs">
                   <summary className="cursor-pointer py-1.5 font-semibold text-ink-soft hover:text-ink">
                     查看已核對摘錄
                   </summary>
                   <p className="mb-2 text-ink-soft">{selected.review.scope} · {selected.review.checked_at}</p>
                   <blockquote className="max-h-40 overflow-auto border-l-2 border-jade pl-3 py-1 text-ink leading-relaxed bg-paper-2/50 rounded-r">
-                    {selected.review.highlight_segments?.join(" … ") ?? selected.quote}
+                    {reviewedFragments(selected.quote, selected.review).map(fragment => reviewedQuoteDisplay(fragment, selected.url, selected.page, selected.quote)).join(selected.review.premium_cells ? " " : " … ")}
                   </blockquote>
                 </details>
               )}
-              <div className="mt-3 flex flex-wrap gap-2">
-                {target && (
+              <div className="mt-1 flex flex-wrap gap-1.5 [&>*]:max-sm:px-2">
+                {target && directHref && (
                   <a
                     className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-bold text-ink hover:bg-paper-2"
-                    href={sourceHref(selected?.url, selected?.page) ?? undefined}
+                    href={directHref ?? undefined}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <span>{target.local ? "鏡像原檔" : "來源網站"}</span>
+                    <span>{target.local ? (officialOnly ? (official?.sourcePageOnly ? "官方來源頁" : "官方原檔") : "鏡像原檔") : "來源網站"}</span>
                     <ExternalLink size={12} />
                   </a>
                 )}
-                {selected?.review && (
+                {reviewSource && (!officialOnly || !sameSource(reviewSource, directHref)) && (
                   <a className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-bold"
-                    href={selected.review.source} target="_blank" rel="noopener noreferrer">
+                    href={reviewSource} target="_blank" rel="noopener noreferrer">
                     核對來源 <ExternalLink size={12} />
                   </a>
                 )}
@@ -482,16 +453,33 @@ export default function Documents() {
                 fallback={<p role="status" className="p-6 text-sm text-ink-faint">正在載入 PDF 閱讀器…</p>}
               >
                 <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
-                  highlightVerified={!!selected?.review} highlightSegments={selected?.review?.highlight_segments}
-                  coverageHeading={selected?.kind === "coverage" ? { label: selected.item, reviewedText: selected.review?.coverage_heading } : undefined}
-                  scanRegions={selected?.review?.scan_regions} selectionKey={selected?.fingerprint} />
+                  highlightVerified={!!selected?.review} highlightSegments={selected?.review?.premium_cells ?? selected?.review?.highlight_segments}
+                  coverageHeading={selected?.kind === "coverage" ? { label: selected.item, reviewedText: selected.review?.coverage_heading }
+                    : selected?.review?.premium_age ? { label: "", premiumAge: selected.review.premium_age } : undefined}
+                  scanRegions={selected?.review?.scan_regions} selectionKey={selected?.fingerprint}
+                  officialOnly={officialOnly} officialUrl={official?.url ?? reviewSource} sourcePageOnly={official?.sourcePageOnly ?? true}
+                  showOfficialLink={!(directHref || reviewSource)} />
               </Suspense>
             </div>
           ) : (
             selected && (
               <div className="flex min-h-72 flex-col items-center justify-center gap-3 p-6 text-center text-ink-soft">
                 <FileText size={32} />
-                <p className="text-sm">此引用只有外部來源，未有可核對嘅本地 PDF。請直接到來源網站查看。</p>
+                {selected.kind !== "source" && (
+                  <p className="max-w-full break-words text-sm font-bold text-ink">{selected.document}</p>
+                )}
+                {selected.page && sourceHref(selected.url, selected.page)?.endsWith(`#page=${selected.page}`) ? (
+                  <>
+                    <p className="font-bold text-ink">外部 PDF · 第 {selected.page} 頁</p>
+                    <ExternalPageCue key={selected.fingerprint} entry={selected} />
+                    <p className="text-sm">未有站內副本，未能自動高亮。請開啟「來源網站」，如未自動跳頁，請直接前往第 {selected.page} 頁。</p>
+                  </>
+                ) : (
+                  <>
+                    <ExternalPageCue key={selected.fingerprint} entry={selected} availability={product?.record_status} />
+                    <p className="text-sm">此項引用外部資料，未有站內 PDF。請打開「來源網站」核對。</p>
+                  </>
+                )}
               </div>
             )
           )}
@@ -501,3 +489,90 @@ export default function Documents() {
     </>
   );
 }
+
+
+// A public plan can have thousands of rows. Keep the list searchable and
+// only repaint the two changing buttons when a different PDF is opened.
+function EntryList({ entries, selected, loading, onChoose }: {
+  entries: EvidenceEntry[];
+  selected?: string;
+  loading: boolean;
+  onChoose: (entry: EvidenceEntry) => void;
+}) {
+  const [filter, setFilter] = useState("");
+  const [showAll, setShowAll] = useState(false);
+  const query = filter.trim().toLowerCase();
+  const visible = useMemo(() => query ? entries.filter(entry =>
+    [entry.item, entry.limit, entry.document].some(v => v.toLowerCase().includes(query))
+  ) : entries, [entries, query]);
+  // A full VHIS series can have several thousand excerpts. Keep direct links
+  // selected, and search the whole set even before expanding the list.
+  const compact = !showAll && visible.length > 500;
+  const displayed = compact ? visible.slice(0, 80) : visible;
+  if (compact && selected && !displayed.some(row => row.fingerprint === selected)) {
+    const active = visible.find(row => row.fingerprint === selected);
+    if (active) displayed.unshift(active);
+  }
+  return (
+    <>
+      <div className="mb-2 flex items-center justify-between text-xs font-bold text-ink-soft">
+        <span aria-live="polite">條款及保障引用 ({query ? visible.length + " / " : ""}{entries.length})</span>
+        <span className="text-ink-faint">選擇查閱來源</span>
+      </div>
+      {entries.length > 30 && (
+        <input type="search" aria-label="搜尋此產品的原文" value={filter}
+          placeholder="項目、計劃或認可編號" onChange={event => { setFilter(event.target.value); setShowAll(false); }}
+          className="mb-2 min-h-11 w-full rounded-lg border border-line bg-paper px-3 text-sm" />
+      )}
+      <form data-tour="entries" data-lenis-prevent
+        className="max-h-72 space-y-1.5 overflow-y-auto pr-1 lg:max-h-[28rem]"
+        onSubmit={event => {
+          event.preventDefault();
+          const button = (event.nativeEvent as SubmitEvent).submitter;
+          if (!(button instanceof HTMLButtonElement)) return;
+          const entry = entries.find(row => row.fingerprint === button.value);
+          if (entry) onChoose(entry);
+        }}>
+        {displayed.map(entry => (
+          <EntryButton key={entry.fingerprint} entry={entry} current={selected === entry.fingerprint} />
+        ))}
+        {compact && <button type="button" onClick={() => setShowAll(true)}
+          className="min-h-11 w-full rounded-lg border border-line text-sm font-bold text-jade hover:bg-jade-wash">
+          顯示其餘 {visible.length - displayed.length} 項原文
+        </button>}
+        {!loading && !visible.length && (
+          <p className="p-3 text-xs text-ink-faint">
+            {query ? "搵唔到相符項目，試下其他字眼。" : "未有可安全開啟嘅來源，唔會代填文件。"}
+          </p>
+        )}
+      </form>
+    </>
+  );
+}
+
+const EntryButton = memo(function EntryButton({entry, current}: {entry: EvidenceEntry; current: boolean}) {
+  const groupLabels = { coverage: "保障項目", citation: "條款引用", source: "其他來源" };
+  return (
+    <button type="submit" value={entry.fingerprint}
+      aria-current={current ? "true" : undefined}
+      className={`w-full rounded-xl border p-2.5 text-left text-xs transition-all cursor-pointer ${
+        current
+          ? "border-jade bg-jade/10 shadow-xs"
+          : "border-line/60 bg-paper hover:border-line-strong hover:bg-paper-2"
+      }`}
+    >
+      <div className="flex items-center justify-between gap-1 mb-1">
+        <span className="font-bold text-[10px] uppercase text-jade">
+          {groupLabels[entry.kind]}
+        </span>
+        <span className="font-grotesk text-[10px] text-ink-faint">
+          {entry.page ? `PDF P.${entry.page}` : "頁碼未標註"}
+        </span>
+      </div>
+      <span className="block font-medium text-ink line-clamp-2 leading-relaxed">
+        {entry.item}
+      </span>
+      {entry.review && <span className="mt-1 block text-jade">已核對摘錄</span>}
+    </button>
+  );
+});

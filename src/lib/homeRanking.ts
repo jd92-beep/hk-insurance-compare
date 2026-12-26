@@ -1,6 +1,8 @@
 import type { Product } from "../types/insurance";
 import { HOME_EVIDENCE, HOME_REFERENCE_EVIDENCE } from "./homeRankingEvidence.ts";
-import { isReferenceOnlyProduct } from "./product-availability.ts";
+import { eligibleForRanking } from "./product-availability.ts";
+import { evidenceEntries, evidenceHref } from "./pdf-evidence.ts";
+import anchors from "./generated/home-ranking-links.json" with { type: "json" };
 
 type Criterion = {
   id: string;
@@ -71,6 +73,9 @@ export function parseHomeScenario(value: string | null): HomeScenarioId | null {
 
 export interface HomeEvidenceRow {
   id: string;
+  evidenceHref?: string;
+  /** Independent qualifying clauses needed in addition to a reviewed amount. */
+  requires?: readonly string[];
   /** Numeric amounts are HKD; a 1 benchmark uses a verified yes (1) / no (0). */
   value?: number;
   text: string;
@@ -102,16 +107,35 @@ export function rankHomeProducts(products: readonly Product[], scenario: HomeSce
   const criteria: readonly Criterion[] = HOME_SCENARIOS.find(option => option.id === scenario)!.criteria;
   const scored = products.map((product): HomeRankedProduct => {
     const profile = HOME_EVIDENCE[product.id]?.[scenario] ?? HOME_REFERENCE_EVIDENCE[product.id];
-    const referenceOnly = isReferenceOnlyProduct(product) || Boolean(profile?.referenceOnly);
+    const keys = (anchors as Record<string, Record<string, Record<string, string>>>)[product.id]?.[scenario];
+    const entries = keys ? evidenceEntries(product) : [];
+    const sources = profile?.rows.map(row => {
+      const key = keys?.[row.id];
+      // A missing mapping can still explain a condition, but never supply points.
+      if (!key) return row.value === undefined ? row : { ...row, value: undefined };
+      // Web facts are bound to a specific catalogue entry and its complete quote.
+      // Unlike reviewed PDFs this fingerprint does not monitor the live website.
+      const entry = key.startsWith("web:")
+        ? entries.find(e => e.fingerprint === key.slice(4) && e.kind === "coverage" &&
+            e.quote.trim() && e.page === null && e.url.split("#")[0] === row.source)
+        : entries.find(e => e.reviewKey === key && e.review && e.page === row.page &&
+            e.url.split("#")[0] === row.source);
+      // A changed PDF or claim invalidates both the highlighted link and its points.
+      return entry ? { ...row, evidenceHref: evidenceHref(product.id, entry) } : undefined;
+    }).filter((r): r is HomeEvidenceRow => !!r);
+    const referenceOnly = !eligibleForRanking(product) || Boolean(profile?.referenceOnly);
     const rows: HomeRankedProduct["rows"] = criteria.map(criterion => {
-      const evidence = profile?.rows.find(row => row.id === criterion.id);
+      const candidate = sources?.find(row => row.id === criterion.id);
+      const supported = candidate?.requires?.every(id => sources?.some(row =>
+        row.id === id && row.id !== criterion.id && row.evidenceHref));
+      const evidence = supported === false && candidate ? { ...candidate, value: undefined } : candidate;
       const value = evidence?.value;
       const fraction = value === undefined ? null : Math.min(value / criterion.benchmark, 1);
       const points = referenceOnly || fraction === null ? null :
         Math.round(criterion.weight * (criterion.lowerIsBetter ? 1 - fraction : fraction) * 10) / 10;
       return { label: criterion.label, weight: criterion.weight, points, evidence, yesNo: criterion.benchmark === 1 };
     });
-    for (const evidence of profile?.rows ?? []) {
+    for (const evidence of sources ?? []) {
       if (!criteria.some(criterion => criterion.id === evidence.id)) {
         rows.push({ label: evidence.id, points: null, evidence });
       }
@@ -138,8 +162,8 @@ export function rankHomeProducts(products: readonly Product[], scenario: HomeSce
     row.rank = firstWithScore + 1;
     row.tied = firstWithScore < index || comparable[index + 1]?.score === row.score;
     if (!row.tied) {
-      if (row.rank === 1) row.badge = "已核實首位";
-      if (row.rank === 2 && comparable[0].badge) row.badge = "已核實次位";
+      if (row.rank === 1) row.badge = "已核實項目首位";
+      if (row.rank === 2 && comparable[0].badge) row.badge = "已核實項目次位";
     }
   });
   return scored;

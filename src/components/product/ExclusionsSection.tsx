@@ -7,7 +7,6 @@ import type { ClauseSource } from "@/components/product/citation/clause-source";
 import type { CitationEntry } from "@/components/product/citation/citation-utils";
 import ExclusionThemes from "@/components/product/ExclusionThemes";
 import AgeReductionNotice from "@/components/product/AgeReductionNotice";
-import type { CoverageItem } from "@/types/insurance";
 import { cn } from "@/lib/utils";
 
 /**
@@ -16,21 +15,15 @@ import { cn } from "@/lib/utils";
  */
 export default function ExclusionsSection({
   exclusions,
-  keyTerms,
-  coverage,
   sourceLinks,
   citationEntries,
   scopeName,
 }: {
   exclusions: string[];
-  keyTerms?: string[];
-  coverage?: CoverageItem[];
   sourceLinks: ClauseSource[];
   citationEntries?: CitationEntry[];
   scopeName?: string;
 }) {
-  const themeSource = { exclusions, key_terms: keyTerms, coverage };
-
   return (
     <div>
       <SectionHeading
@@ -39,8 +32,8 @@ export default function ExclusionsSection({
         aside={citationEntries && <CitationRef entries={citationEntries} />}
       />
       <div className="mb-6 space-y-4">
-        <ExclusionThemes product={themeSource} />
-        <AgeReductionNotice product={themeSource} />
+        <ExclusionThemes exclusions={exclusions} />
+        <AgeReductionNotice product={{ exclusions }} />
       </div>
       <motion.div
         initial={{ opacity: 0, y: 24 }}

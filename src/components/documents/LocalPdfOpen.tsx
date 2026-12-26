@@ -1,0 +1,40 @@
+import { officialPdfHref } from "@/lib/local-pdf-source";
+
+export default function LocalPdfOpen({ page, fragments, verified, heading, reviewedHeading, officialUrl, sourcePageOnly, showOfficialLink, canVerify, onSelect }: {
+  page: number;
+  fragments: readonly string[];
+  verified: boolean;
+  heading?: string;
+  reviewedHeading?: string;
+  officialUrl?: string;
+  sourcePageOnly?: boolean;
+  showOfficialLink?: boolean;
+  canVerify: boolean;
+  onSelect: (file: File) => void;
+}) {
+  const href = officialPdfHref(officialUrl, page, sourcePageOnly);
+  return <div className="min-h-0 flex-1 overflow-auto" data-lenis-prevent><section className="m-4 rounded-xl border border-line bg-paper-2 p-4 text-sm text-ink" aria-label="使用本機 PDF 核對">
+    <h3 className="font-bold">使用本機 PDF 核對</h3>
+    <p className="mt-2">如官方來源仍提供相同版本，請自行下載 PDF 再選擇檔案；版本指紋相同後會顯示第 {page} 頁{verified ? "並定位已核對的原文" : "；未核對的摘錄不會自動高亮"}。版本不同時無法定位。</p>
+    {showOfficialLink !== false && (href ? <a className="mt-2 inline-flex min-h-11 items-center font-bold text-jade underline" href={href} target="_blank" rel="noopener noreferrer">開啟官方來源（新分頁）</a> : <p className="mt-2 text-ink-soft">暫未提供可用的官方來源連結。</p>)}
+    {heading && <p className="mt-2 break-words">保障項目：{heading}</p>}
+    {verified && reviewedHeading && <p className="mt-2 break-words">已收錄文件標題（並非 PDF 畫面）：{reviewedHeading}</p>}
+    {fragments.length > 0 && <div className="mt-3" data-local-pdf-excerpt>
+      <p className="font-semibold">{verified ? "已收錄原文摘錄" : "原文摘錄（尚待核對）"}</p>
+      <blockquote className="mt-1 max-h-40 overflow-auto whitespace-pre-line break-words border-l-2 border-jade pl-3 leading-relaxed">
+        {fragments.map((fragment, index) => <span key={index}>{index > 0 && " … "}{verified ? <mark className="rounded-sm bg-yellow-100 text-ink">{fragment}</mark> : fragment}</span>)}
+      </blockquote>
+      <p className="mt-1 text-ink-soft">以上係收錄時嘅文字，並非 PDF 畫面高亮。文字間距經整理，表格欄位同註腳位置請參照原頁。</p>
+    </div>}
+    <label className="mt-3 flex w-fit min-h-11 items-center rounded-lg border border-line bg-paper px-4 font-bold text-jade focus-within:ring-2 focus-within:ring-jade has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50">
+      選擇本機 PDF
+      <input type="file" accept="application/pdf,.pdf" className="sr-only" disabled={!canVerify} onChange={event => {
+        const file = event.currentTarget.files?.[0];
+        event.currentTarget.value = "";
+        if (file) onSelect(file);
+      }} />
+    </label>
+    {!canVerify && <p className="mt-2 text-ink-soft">此文件未有可核對的版本指紋，暫未能使用本機檔案定位。</p>}
+    <p className="mt-2 text-ink-soft">檔案只在此瀏覽器的記憶體處理，不會由本站上載；離開閱讀器後需重新選擇。請勿選用載有個人資料的保單。</p>
+  </section></div>;
+}

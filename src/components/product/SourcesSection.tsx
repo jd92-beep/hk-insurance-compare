@@ -1,11 +1,15 @@
+import { officialOnly } from "@/lib/pdf-delivery";
+import { publicSourceLink } from "@/lib/public-source-link";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
 import { productLifecycle } from "@/lib/product-lifecycle";
+import { pendingIdentity } from "@/lib/product-availability";
 import { Link } from "react-router";
 import { motion } from "framer-motion";
 import { ExternalLink, FileText } from "lucide-react";
 import type { Product } from "@/types/insurance";
 import SectionHeading, { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 import { labelForSourceUrl } from "@/components/product/vhis-utils";
+import { sourceHostLabel } from "@/lib/source-display";
 
 function domainOf(url: string): string {
   try {
@@ -27,40 +31,52 @@ function fileNameOf(url: string): string {
 }
 
 /**
- * S2.7 官方來源：全部 source_urls + documents_found 文件 chips。
+ * 資料來源：全部 source_urls + documents_found 文件 chips。
  * vhis.gov.hk 官方文件（條款及保障 PDF／標準保費表 PDF／認可名單／數據 CSV）
- * 用人性化標籤顯示；認唔出嘅 URL 維持原文連結。逐條引文出處喺 06「資料出處」。
+ * 用人性化標籤顯示；其他來源以託管者標籤及原文連結顯示。逐條引文出處喺 06「資料出處」。
  */
 export default function SourcesSection({ product }: { product: Product }) {
   const { generatedAt } = useInsuranceData();
+  const lifecycle = productLifecycle(product, generatedAt);
   const sources = product.source_urls ?? [];
   const docs = product.documents_found ?? [];
 
   return (
     <div>
-      <SectionHeading index="07" title="官方來源" />
+      <SectionHeading index="07" title="資料來源" />
       <div className="mb-5 rounded-xl border border-line bg-paper-2/50 p-4 text-sm text-ink-soft">
-        <p>資料快照：{generatedAt} · 本站唔提供即時報價，實際保費及保障以保險公司文件為準。</p>
-        {productLifecycle(product).status === "unverified" && (
+        <p>{lifecycle.lastVerifiedAt
+          ? <>本產品資料覆核：<time dateTime={lifecycle.lastVerifiedAt}>{lifecycle.lastVerifiedAt}</time></>
+          : <>資料快照：{generatedAt}</>} · 非即時更新，實際保費及保障以保險公司文件為準。</p>
+        {lifecycle.status === "unverified" && (
           <p role="note" className="my-2 border-l-2 border-amber pl-3 text-ink">尚未完成逐項核實，請按所選計劃及版本核對保障、保費同適用條件。</p>
         )}
-        <p>{productLifecycle(product).statusLabel} · 文件版本：{product.source_document_version || "未提供"}</p>
+        <p>{lifecycle.statusLabel} · 文件版本：{lifecycle.sourceDocumentVersion || "未提供"}</p>
         {product.review_notes?.length ? <details className="mt-2">
           <summary className="cursor-pointer font-semibold text-ink">查看資料覆核說明</summary>
           {product.review_notes.map(note => <p className="mt-2" key={note}>{note}</p>)}
         </details> : null}
         <Link to={`/data-quality?product=${encodeURIComponent(product.id)}`} className="mt-2 inline-block text-jade underline">查看逐條證據狀態</Link>
       </div>
-      <Link to={`/documents?${new URLSearchParams({ product: product.id })}`} className="btn-ghost mb-5 min-h-11">到 PDF 中心逐條核對</Link>
+      {!pendingIdentity(product) && <Link to={`/documents?${new URLSearchParams({ product: product.id })}`} className="btn-ghost mb-5 min-h-11">到 PDF 中心逐條核對</Link>}
       <motion.ul
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-15% 0px" }}
-        transition={{ staggerChildren: 0.06 }}
+        transition={{ staggerChildren: Math.min(0.06, 0.4 / Math.max(sources.length, 1)) }}
         className="hairline-t"
       >
         {sources.map((url) => {
-          const labelled = labelForSourceUrl(url);
+          if (officialOnly && url.startsWith("/docs/brochures/")) {
+            const mapped = publicSourceLink(url);
+            return <motion.li key={url} className="hairline-b py-4 text-sm">
+              {mapped ? <a href={mapped.url} target="_blank" rel="noopener noreferrer" className="font-bold text-jade underline">
+                {mapped.sourcePageOnly ? "來源頁（文件版本請另核對）" : "已核對的文件來源"} ↗</a>
+                : <Link to={`/documents?product=${encodeURIComponent(product.id)}`} className="font-bold text-jade underline">已收錄文件：查產品文件記錄</Link>}
+            </motion.li>;
+          }
+          const hostLabel = sourceHostLabel(url);
+          const labelled = hostLabel === "香港政府網站" ? labelForSourceUrl(url) : null;
           return (
             <motion.li
               key={url}
@@ -76,7 +92,7 @@ export default function SourcesSection({ product }: { product: Product }) {
                 </span>
               ) : (
                 <span className="chip mt-[1px] shrink-0 bg-jade-wash font-bold text-jade">
-                  官方
+                  {hostLabel}
                 </span>
               )}
               <div className="min-w-0 flex-1">
@@ -129,7 +145,7 @@ export default function SourcesSection({ product }: { product: Product }) {
         <div className="mt-5">
           <p className="mb-2 flex items-center gap-1.5 text-small font-bold text-ink">
             <FileText size={14} aria-hidden="true" />
-            官方文件（{docs.length} 份）
+            文件資料（{docs.length} 份）
           </p>
           <div className="flex flex-wrap gap-1.5">
             {docs.map((d) => (
@@ -141,9 +157,9 @@ export default function SourcesSection({ product }: { product: Product }) {
         </div>
       )}
 
-      <p className="mt-5 text-small text-ink-faint">
-        連結將於新分頁開啟，內容以保險公司網站為準。
-      </p>
+      {sources.length > 0 && <p className="mt-5 text-small text-ink-faint">
+        連結將於新分頁開啟；發布或託管來源不代表內容、適用版本或承保條款已核實。請向保險公司核對。
+      </p>}
     </div>
   );
 }

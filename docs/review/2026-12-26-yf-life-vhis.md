@@ -1,0 +1,56 @@
+# 萬通保險｜自願醫保（2026-12-26 香港）
+
+[維護索引](../maintenance/policy-register.md) · [文件版本、來源及逐檔指紋](../maintenance/policy-metadata/150-yf-life.json) · [政府認可產品名單](https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html) · [公司入口](https://www.yflife.com/tc/product/health/vhis-hongkong/)
+
+四個網站分頁，共23個級別。認可名單及標準費表列 2026-01-01；這並不表示每份合約都於當日修訂。先查完整認可編號、公司條款目錄及適用於新單或續保的版本，再看費表。不要以網頁日期、文件上載日或投保冊印刷日取代生效日。
+
+## 版本與差異
+
+- [「稅」優惠](https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-medical-plan/) S00025：-02。[公司條款目錄](https://www.yflife.com/sites/default/files/product/supporting_document/TVM_Terms-and-Benefits_TC_EN.pdf)列最新樣本適用於2023-01-01起生效的申請及續保。公司冊 PSP-187-V1-0425H，另有2026年費表。宣傳標題的終身字眼不代替[第12頁續保至100歲](https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=12)。不察覺且理應不察覺的已有病症按首三個保單年度0%、25%、50%，第4年起按限額全數；三款靈活計劃則按各自條文，不能照搬。
+- [「稅」安心](https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-plus-medical-plan/) F00020：**10款只供續保**。[條款索引](https://www.yflife.com/sites/default/files/product/supporting_document/TVP_Terms-and-Benefits_TC_EN.pdf) V4-0925H，1至4及其M版用 -03，X、XM 用 -01。[公司年費表](https://www.yflife.com/sites/default/files/product/supporting_document/TVP-RT-TC.pdf)標明只供續保。計劃2英文索引主機 www1 無法解析，同一公司 www 主機相同路徑的英文樣本和政府版逐頁文字吻合。
+- **X、XM 雜項開支有原文歧義**。[X中文38頁](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-PlanDoc-c.pdf#page=38)及[XM中文38頁](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-PlanDoc-c.pdf#page=38)印 $14.500；[X英文46頁](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-PlanDoc-e.pdf#page=46)及[XM英文46頁](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-PlanDoc-e.pdf#page=46)印 $14,500。兩份公司樣本也各與政府同語版本一致。第4頁兩種正式語文同等有效，有歧義取較有利保單持有人的詮釋。本站並列原文、提供兩個畫面及提示先向公司書面確認，未獲書面勘誤。M版的其他保障 (d) 是意外額外津貼；(g) 自選額外醫療不屬表列 (a)–(d) 年額，須先扣去指定 (d) 賠償再按80%計，不把兩個上限相加。
+- [「稅」卓越](https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-prestige-medical-plan/) F00065：公司冊 PSP-011-V4-0126H，[現行 -02](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-03-000-02-PlanDoc-c.pdf#page=51)年度1,200萬、每人終身6,000萬，與所有四個公司樣本一致。[10Life $30,000自付頁](https://www.10life.com/zh-HK/products/medical/YF-TaxVantagePrestigeMedicalPlan-SEMIPRIVATE-ASIA-30000d-HKD-Male-NS) 顯示的年度1,000萬、終身4,000萬，吻合[政府 -01 歷史版](https://www.vhis.gov.hk/doc/certifiedplan/hfp/F00065/F00065-03-000-01-PlanDoc-c.pdf#page=51)，不是 -02 的數字。四個自付費額年費不分性別。注意亞洲定義包括澳紐，亞洲外非急症及急症逗留限制的後果不是一律不保；見第40–43頁分項及公式。第44–45頁60日規定只針對指定嚴重疾病自付費豁免。
+- [「稅」優選](https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-primechoice-medical-plan/) F00080：-01，樣本印07-2025。[公司獨立費表](https://www.yflife.com/sites/default/files/brochure/medical_2026/TVPC-RT-TC.pdf)和政府表自1月1日起，[公司小冊 PSP-202-V2-0626H](https://www.yflife.com/sites/default/files/brochure/VHIS/2026/TVPC-TC.pdf#page=25)第25–30頁自6月1日起；8級×100歲數×男女共1,600個基本保費相同。第31–33頁另列癌症附加費率，不算入基本年費。M系列額外 (d) 的20%共同保險與升房系數有別於安心。[10Life 計劃1M](https://www.10life.com/zh-HK/products/medical/YF-TaxVantagePrimeChoicePlan1M-WARD-GLOBAL-0d-HKD-Male-NS)列基本55萬及自選10萬，不能當成劃一65萬。
+- [VHISGuide 標準](https://vhisguide.com/premium-index/yf-life/S00025-01-000)、[安心1](https://vhisguide.com/premium-index/yf-life/F00020-01-000)及[優選1](https://vhisguide.com/premium-index/yf-life/F00080-01-000)只屬次級交叉核對；MoneyHero、MoneySmart 未找到足以逐一比對完整版本的資料。無法推斷個人批註、核保、徵費或限時優惠，不以模型賠償率代替條款。
+
+## 逐級核對
+
+下列連結分別到政府中文保障表及費表，均為港元。左男／右女，單一數字為不分性別；實際年齡，非下次生日。年度總額只涵蓋表列組別；分項限額、共同保險、地域及病房條件另計。各級費表第2頁另列半年、季、月因數0.52／0.262／0.0883，未當成獨立核保價。
+
+| 認可編號／條款 | 級別／費表 | 年度限額 | 30歲 | 60歲 |
+|---|---|---:|---:|---:|
+| [S00025-01-000-02](https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=31) | [標準](https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-StandardPremium-Bilingual.pdf#page=1) | 420,000 | 2,020／3,360 | 7,567／9,803 |
+| [F00020-01-000-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-PlanDoc-c.pdf#page=38) | [計劃 1・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-StandardPremium-Bilingual.pdf#page=1) | 600,000 | 4,320／7,184 | 16,180／20,957 |
+| [F00020-01-001-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-001-03-PlanDoc-c.pdf#page=39) | [計劃 1M・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-001-03-StandardPremium-Bilingual.pdf#page=1) | 600,000 | 4,976／8,275 | 18,633／24,138 |
+| [F00020-02-000-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-000-03-PlanDoc-c.pdf#page=38) | [計劃 2・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-000-03-StandardPremium-Bilingual.pdf#page=1) | 850,000 | 6,881／11,309 | 25,321／33,353 |
+| [F00020-02-001-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-001-03-PlanDoc-c.pdf#page=39) | [計劃 2M・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-001-03-StandardPremium-Bilingual.pdf#page=1) | 850,000 | 8,156／13,410 | 30,032／39,530 |
+| [F00020-03-000-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-000-03-PlanDoc-c.pdf#page=38) | [計劃 3・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-000-03-StandardPremium-Bilingual.pdf#page=1) | 1,350,000 | 11,545／17,746 | 42,174／52,897 |
+| [F00020-03-001-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-001-03-PlanDoc-c.pdf#page=39) | [計劃 3M・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-001-03-StandardPremium-Bilingual.pdf#page=1) | 1,350,000 | 13,557／20,839 | 49,517／62,109 |
+| [F00020-04-000-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-000-03-PlanDoc-c.pdf#page=38) | [計劃 4・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-000-03-StandardPremium-Bilingual.pdf#page=1) | 2,000,000 | 15,183／22,596 | 57,702／67,435 |
+| [F00020-04-001-03](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-001-03-PlanDoc-c.pdf#page=39) | [計劃 4M・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-001-03-StandardPremium-Bilingual.pdf#page=1) | 2,000,000 | 20,366／30,304 | 77,387／90,441 |
+| [F00020-05-000-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-PlanDoc-c.pdf#page=38) | [計劃 X・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-StandardPremium-Bilingual.pdf#page=1) | 550,000 | 3,782／5,964 | 14,160／17,396 |
+| [F00020-05-001-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-PlanDoc-c.pdf#page=39) | [計劃 XM・續保](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-StandardPremium-Bilingual.pdf#page=1) | 550,000 | 4,355／6,869 | 16,308／20,037 |
+| [F00065-01-000-02](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-01-000-02-PlanDoc-c.pdf#page=51) | [0 港元自付費](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-01-000-02-StandardPremium-Bilingual.pdf#page=1) | 12,000,000 | 15,307 | 49,737 |
+| [F00065-02-000-02](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-02-000-02-PlanDoc-c.pdf#page=51) | [15,000 港元自付費](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-02-000-02-StandardPremium-Bilingual.pdf#page=1) | 12,000,000 | 8,662 | 27,778 |
+| [F00065-03-000-02](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-03-000-02-PlanDoc-c.pdf#page=51) | [30,000 港元自付費](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-03-000-02-StandardPremium-Bilingual.pdf#page=1) | 12,000,000 | 6,711 | 21,596 |
+| [F00065-04-000-02](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-04-000-02-PlanDoc-c.pdf#page=51) | [100,000 港元自付費](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-04-000-02-StandardPremium-Bilingual.pdf#page=1) | 12,000,000 | 4,833 | 15,545 |
+| [F00080-01-000-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-PlanDoc-c.pdf#page=41) | [計劃 1](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-StandardPremium-Bilingual.pdf#page=1) | 550,000 | 2,890／3,688 | 10,250／9,221 |
+| [F00080-01-001-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-001-01-PlanDoc-c.pdf#page=41) | [計劃 1M](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-001-01-StandardPremium-Bilingual.pdf#page=1) | 550,000 | 4,445／5,673 | 15,769／14,186 |
+| [F00080-02-000-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-000-01-PlanDoc-c.pdf#page=41) | [計劃 1+](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-000-01-StandardPremium-Bilingual.pdf#page=1) | 600,000 | 3,389／4,325 | 12,024／10,817 |
+| [F00080-02-001-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-001-01-PlanDoc-c.pdf#page=41) | [計劃 1M+](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-001-01-StandardPremium-Bilingual.pdf#page=1) | 600,000 | 5,214／6,654 | 18,497／16,640 |
+| [F00080-03-000-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-000-01-PlanDoc-c.pdf#page=41) | [計劃 2](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-000-01-StandardPremium-Bilingual.pdf#page=1) | 850,000 | 4,825／6,158 | 17,118／15,399 |
+| [F00080-03-001-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-001-01-PlanDoc-c.pdf#page=41) | [計劃 2M](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-001-01-StandardPremium-Bilingual.pdf#page=1) | 850,000 | 7,423／9,473 | 26,335／23,690 |
+| [F00080-04-000-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-000-01-PlanDoc-c.pdf#page=41) | [計劃 3](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-000-01-StandardPremium-Bilingual.pdf#page=1) | 2,000,000 | 9,419／12,020 | 33,414／30,059 |
+| [F00080-04-001-01](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-001-01-PlanDoc-c.pdf#page=41) | [計劃 3M](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-001-01-StandardPremium-Bilingual.pdf#page=1) | 2,000,000 | 14,490／18,492 | 51,405／46,244 |
+
+## 下次點查
+
+1. 政府中英本、公司目錄內相應中英樣本各取一份。重核23組保障表：496個金額欄、83處百分比；只有上述 X／XM 兩個金額欄標點有異，不是整份中英文逐字相同。醫院及稅項補充分別跟其所列日期或保單生效日；分層保障樣板留空的項目不能當成獲批。
+2. 按 PDF 實際欄位而非擷取字串次序。男女費表左半頁的文字物件順序為男、歲數、女，右半頁為歲數、男、女；卓越同一行為兩組歲數與費用。全部4,200個基本年費與萬通費表吻合，標準另核政府2026-11-30男女一覽表 AQ 欄。10個續保級別不可加入新申請排序。
+3. 更新相應文件指紋、vhis-anchors、vhis-wording、vhis-supplements、費率及產品原文索引，再跑 `node --experimental-strip-types --test tests/yf-life-vhis.test.mjs` 和 `node --experimental-strip-types scripts/verify_vhis_highlights.mjs S00025 F00020 F00065 F00080`。本輪桌面及手機均核對所有歲數（共8,400個畫面金額），名單抽屜490次，排序卡12次，1,121個條款／收費連結實點成功，另測比較入口。
+
+## 第二輪再核對（香港 2026-12-26）
+
+- 卓越四個自付費選項：[地域補充第40至42頁](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-03-000-02-PlanDoc-c.pdf#page=40)須與保障表同讀。亞洲外非急症不代表所有項目拒賠。亞洲外急症要分事發前365天當地逗留不超過60天及超過60天；一般公式先調整病房因子，才扣已賠款，並比較第3(a)(ii)節。升房減賠不可直接套用別款保單的計算次序。
+- 醫療意外事故的30天條件與完全及永久傷殘的6個月持續期為不同測試。優惠、安心、優選各級別已另引其定義，例：[優惠 p.30](https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf#page=30)、[安心 p.31](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-PlanDoc-c.pdf#page=31)、[優選 p.33](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-PlanDoc-c.pdf#page=33)。
+- [優選計劃3中介頁](https://www.lifetego.com/medical-itemized-protection/yfltaxvantageprimechoice-3-m50)列50歲男性 HK$19,814，對應[政府首年標準表](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-000-01-StandardPremium-Bilingual.pdf)。其促銷的渠道及適用資格不可延伸為所有客戶或實時報價。

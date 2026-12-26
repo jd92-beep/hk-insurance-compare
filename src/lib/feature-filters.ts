@@ -1,3 +1,5 @@
+import { eligibleClaimIndices } from "./claim-source-eligibility.ts";
+import { eligibleForRanking } from "./product-availability.ts";
 import { assessFeature } from "./feature-evidence.ts";
 import type { Product } from "../types/insurance";
 
@@ -42,7 +44,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "rental-car",
       label: "自駕遊租車自負額保障 (Rental Vehicle Excess)",
-      keywords: ["租車", "rental car", "rental vehicle excess", "車輛自負額", "海外租車", "私家車或露營車"],
+      keywords: ["租車自負額", "租車墊底費", "租車自負費", "rental vehicle excess", "rental car excess", "車輛自負額"],
     },
     {
       id: "sports-cover",
@@ -62,7 +64,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "baggage-delay",
       label: "行李延誤緊急生活津貼",
-      keywords: ["行李延誤", "應急物品", "應急物資", "應急用品", "應急津貼", "行李延誤應急"],
+      keywords: ["行李延誤", "行李延遲", "行李延誤應急", "誤送行李"],
     },
     {
       id: "trip-cancel-cfar",
@@ -81,7 +83,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "cruise-cover",
-      label: "郵輪假期專屬保障（泊岸延誤/取消）",
+      label: "郵輪相關保障（核對泊岸延誤／取消）",
       keywords: ["郵輪", "郵輪假期", "遊輪", "岸上觀光", "泊岸延誤", "環球郵輪計劃"],
     },
     {
@@ -91,8 +93,8 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "pet-care-cover",
-      label: "同行毛孩醫療 / 留港寵物寄宿保障",
-      keywords: ["寵物", "毛孩", "留港寵物", "寵物照顧", "寵物同行", "寵物緊急寄養", "延誤寄宿"],
+      label: "同行毛孩醫療 / 寵物寄養（核對條件）",
+      keywords: ["同行寵物醫療", "同行毛孩醫療", "同行毛孩海外醫療", "額外寵物住宿", "寵物照顧服務", "寵物緊急寄養", "寵物寄宿", "寵物寄養", "留港寵物照顧"],
     },
     {
       id: "outbound-alert",
@@ -106,8 +108,8 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "credit-card-theft",
-      label: "信用卡被盜用簽賬及個人錢財保障",
-      keywords: ["信用卡", "未獲授權", "被盜用", "盜用簽賬", "個人錢財", "現金意外遺失", "流動支付被盜用"],
+      label: "信用卡盜用或個人錢財（核對條款）",
+      keywords: ["信用卡被盜", "信用卡盜用", "未經授權使用信用卡", "盜用簽賬", "個人錢財", "現金意外遺失", "流動支付被盜用"],
     },
     {
       id: "family-bundle",
@@ -116,33 +118,33 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "overbooked-flight",
-      label: "機位超賣 / 航空取消重訂機票交通津貼",
-      keywords: ["機位超賣", "超賣", "航空公司超額預訂", "取消旅程", "重新訂位", "額外交通", "延遲啟程", "更改行程", "超額預訂"],
+      label: "公共交通超額預訂 / 航班取消重訂（核對條件）",
+      keywords: ["機位超賣", "航班超賣", "航空公司超額預訂", "航班超額預訂", "機位超額預訂", "航班取消重訂", "航班取消重新訂位"],
     },
     {
       id: "loss-travel-docs",
       label: "遺失護照 / 旅行證件重發及補辦費用",
-      keywords: ["旅行證件", "遺失護照", "護照", "簽證", "補領證件", "補發證件", "重發費用", "額外住宿費用", "重辦簽證"],
+      keywords: ["旅行證件", "旅遊證件", "遺失護照", "護照遺失", "補領證件", "補發證件", "重辦簽證"],
     },
     {
       id: "sports-equipment-extra",
       label: "自攜專用運動器材 / 高爾夫及滑雪裝備損壞",
-      keywords: ["運動器材", "高爾夫", "滑雪裝備", "潛水裝備", "自行車", "單車", "體育器材", "一桿進洞", "運動用具"],
+      keywords: ["運動器材", "高爾夫球器材", "高爾夫球裝備", "滑雪裝備", "潛水裝備", "體育器材", "運動用具"],
     },
     {
       id: "home-burglary-while-away",
-      label: "外遊期間香港寓所爆竊及家居財物損毀",
-      keywords: ["家居爆竊", "外遊期間家居", "住所爆竊", "寓所被竊", "家居盜竊", "入屋犯法", "香港住所", "家居財物被竊"],
+      label: "家居爆竊相關保障（核對地點及期間）",
+      keywords: ["家居爆竊", "外遊期間家居", "住所爆竊", "寓所被竊", "家居盜竊", "家居財物被竊"],
     },
     {
       id: "schengen-compliant",
-      label: "申根簽證合規高額醫療 (Schengen Compliant €30,000+)",
-      keywords: ["申根", "Schengen", "申根合規", "歐洲申根", "30,000歐元", "申根簽證", "1,200,000"],
+      label: "申根簽證相關醫療保障（核對簽證要求）",
+      keywords: ["申根", "Schengen", "申根合規", "歐洲申根", "申根簽證"],
     },
     {
       id: "delay-cash-allowance",
-      label: "航班延誤現金津貼 (不論原因滿5-6小時即賠)",
-      keywords: ["延誤現金", "滿5小時", "滿6小時", "現金賠償", "延誤津貼", "每滿5小時", "每滿6小時", "現金津貼"],
+      label: "航班延誤現金津貼（核對原因及時數）",
+      keywords: ["航班延誤現金", "旅程延誤現金", "行程延誤現金", "航班延誤津貼", "旅程延誤津貼", "行程延誤津貼", "延誤現金"],
     },
     {
       id: "lost-wallet-cash",
@@ -162,7 +164,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "overseas-car-rental-breakdown",
       label: "海外自駕壞車拖車及公路救援支援",
-      keywords: ["壞車", "公路救援", "自駕救援", "車輛自負額", "租車支援", "租車損壞"],
+      keywords: ["壞車拖車", "車輛故障拖車", "公路救援", "自駕救援", "租車救援", "租車支援"],
     },
   ],
 
@@ -171,7 +173,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "tax-deduction",
       label: "自願醫保扣稅資料",
-      keywords: ["稅務扣減", "扣稅", "HK$8,000", "8,000", "8000", "課稅年度", "自願醫保認可", "可扣稅"],
+      keywords: ["稅務扣減", "扣稅", "自願醫保認可", "可扣稅"],
     },
     {
       id: "full-cover",
@@ -290,12 +292,12 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "zero-deductible-plan",
-      label: "零自負額 / 全數由首元起賠 (zsh 墊底)",
+      label: "零自負額／首元起賠相關條款（核對適用範圍）",
       keywords: ["零自付", "0自付", "零墊底", "0墊底", "零自負額", "0自負額", "無自負額", "免自付費", "首元起賠"],
     },
     {
       id: "corporate-gap-deductible",
-      label: "特設自負額以銜接公司醫保 (HK.6萬 - 5萬墊底)",
+      label: "自付額選項／銜接公司醫保（核對條件）",
       keywords: ["16,000", "20,000", "25,000", "30,000", "50,000", "銜接公司醫保", "公司醫保搭檔", "特設自付費", "自選自付費"],
     },
   ],
@@ -339,7 +341,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "dialysis-cover",
-      label: "門診血液透析及洗腎全數賠償",
+      label: "門診血液透析及洗腎（核對賠償限額）",
       keywords: ["洗腎", "透析", "血液透析", "腹膜透析", "門診透析", "門診洗腎"],
     },
     {
@@ -394,12 +396,12 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "day-surgery-center",
-      label: "日間醫療中心手術及內窺鏡全數賠償",
+      label: "日間醫療中心手術及內窺鏡（核對賠償限額）",
       keywords: ["日間醫療中心", "日間中心", "日間手術", "門診手術", "內窺鏡", "胃鏡", "腸鏡", "微創手術", "門診內窺鏡", "日間手術中心"],
     },
     {
       id: "asia-region-cover",
-      label: "亞洲保障範圍 (性價比最高 / 涵蓋澳紐日本)",
+      label: "亞洲保障範圍（核對涵蓋地區）",
       keywords: ["亞洲", "亞洲及澳紐", "亞洲保障", "亞洲範圍", "亞洲計劃", "亞洲地區"],
     },
     {
@@ -415,7 +417,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "deductible-waiver-at-retirement",
       label: "指定年齡免核保調低自負額 (50/55/60/65歲轉換權)",
-      keywords: ["調低自付費", "減自負額", "免核保調低", "免驗身減自付", "50歲", "55歲", "60歲", "65歲", "自負額調低權", "無須核保調低"],
+      keywords: ["調低自付費", "減自負額", "免核保調低", "免驗身減自付", "自負額調低權", "無須核保調低"],
     },
     {
       id: "china-grade-3a-direct-billing",
@@ -424,7 +426,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "heavy-ion-proton-therapy",
-      label: "質子重離子尖端治癌技術全額賠償",
+      label: "質子／重離子治療（核對賠償限額）",
       keywords: ["質子", "重離子", "質子治療", "重離子治療", "養和質子", "先進放射治療", "癌症質子"],
     },
   ],
@@ -434,7 +436,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "smm-excess",
       label: "附加醫療（SMM；核對自付比例）",
-      keywords: ["SMM", "差額賠償", "超額賠償", "超額差額", "超額醫療", "80%", "85%", "90%"],
+      keywords: ["SMM", "差額賠償", "超額賠償", "超額差額", "超額醫療"],
     },
     {
       id: "shortfall-cover",
@@ -513,13 +515,13 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "smm-80-85-ratio",
-      label: "SMM 差額賠償 80%–85% (超額醫療補助)",
-      keywords: ["80%", "85%", "SMM", "80%–85%", "80%賠償", "85%賠償", "超額醫療"],
+      label: "SMM／超額醫療賠償比例（核對實際比例）",
+      keywords: ["SMM", "80%–85%", "超額醫療"],
     },
     {
       id: "high-deductible-full-reimburse",
-      label: "扣除墊底後 100% 全數實報實銷",
-      keywords: ["全數賠償", "100%", "全額賠償", "扣除自付費後全數", "100%實報實銷", "零自付"],
+      label: "全數賠償相關條款（核對自付費及上限）",
+      keywords: ["全數賠償", "全額賠償", "扣除自付費後全數", "100%實報實銷"],
     },
     {
       id: "conversion-on-retirement-resignation",
@@ -781,8 +783,8 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "angioplasty-minor-advance",
-      label: "心臟血管成形術 (通波仔) 及原位癌早期預支 20%-25%",
-      keywords: ["通波仔", "血管成形術", "原位癌", "早期危疾", "預支", "20%", "25%"],
+      label: "血管成形術／原位癌及早期危疾（核對預支比例）",
+      keywords: ["通波仔", "血管成形術", "原位癌", "早期危疾"],
     },
     {
       id: "unknown-virus-icu-benefit",
@@ -826,7 +828,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "accidental-disability",
       label: "永久傷殘（核對等級及比例）",
-      keywords: ["永久傷殘", "完全殘廢", "永久完全傷殘", "喪失肢體", "失明", "雙目失明", "100%", "150%", "斷肢", "完全及永久", "永久部分傷殘", "分級賠償", "失聰"],
+      keywords: ["永久傷殘", "完全殘廢", "永久完全傷殘", "喪失肢體", "失明", "雙目失明", "斷肢", "完全及永久", "永久部分傷殘", "分級賠償", "失聰"],
     },
     {
       id: "daily-hospital-cash",
@@ -974,18 +976,18 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "compassionate-death",
-      label: "恩恤身故數日內即時應急撫恤現金",
+      label: "恩恤身故或應急撫恤（核對付款條件）",
       keywords: ["恩恤身故", "即時援助", "身故體恤", "恩恤保障", "撫恤金", "應急現金", "恩恤撫恤金", "身亡撫恤金"],
     },
     {
       id: "guaranteed-renewable",
       label: "續保年齡與重驗相關條款（摘要檢索）",
-      keywords: ["保證續保", "續保至80歲", "續保至85歲", "續保至100歲", "可續保至", "終身續保", "保證可續保", "85歲", "100歲", "保證續保權益", "80歲"],
+      keywords: ["保證續保", "續保至80歲", "續保至85歲", "續保至100歲", "可續保至", "終身續保", "保證可續保", "保證續保權益"],
     },
     {
       id: "suicide-clause",
       label: "自殺相關條款及不保期",
-      keywords: ["自殺", "自殺條款", "一年後自殺", "首年不保自殺", "13個月", "一年內自殺", "滿1年後自殺", "自殺受保", "首年後自殺涵蓋條款"],
+      keywords: ["自殺", "自殺條款", "一年後自殺", "首年不保自殺", "一年內自殺", "滿1年後自殺", "自殺受保", "首年後自殺涵蓋條款"],
     },
     {
       id: "split-policy-option",
@@ -1053,13 +1055,13 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "ncd-protection",
-      label: "無索償折扣 (NCD) 守護保障",
+      label: "無索償折扣（NCD）條款",
       keywords: ["NCD", "無索償折扣", "無索償保證", "NCD保護", "維持折扣", "No Claim Discount", "無賠償折扣", "NCD 守護", "NCD 折扣保護"],
     },
     {
       id: "windscreen-cover",
-      label: "擋風玻璃獨立免自負額賠償",
-      keywords: ["擋風玻璃", "車窗玻璃", "天窗", "玻璃維修", "免自負額", "免墊底", "車窗破損", "擋風玻璃保障", "擋風玻璃獨立免墊底"],
+      label: "擋風玻璃及車窗保障",
+      keywords: ["擋風玻璃", "車窗玻璃", "天窗", "玻璃維修", "車窗破損", "擋風玻璃保障", "擋風玻璃獨立免墊底"],
     },
     {
       id: "towing-service",
@@ -1069,7 +1071,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "new-car-replacement",
       label: "新車首年全損以新換舊保障",
-      keywords: ["新車換新", "新車全損", "以新代舊", "車輛替換", "新車賠償", "同廠全新", "全新車", "新車替換", "以新換舊", "同款新車"],
+      keywords: ["新換舊賠償", "新車換新", "新車全損", "以新代舊", "車輛替換", "新車賠償", "同廠全新", "全新車", "新車替換", "以新換舊", "同款新車"],
     },
     {
       id: "zero-depreciation",
@@ -1079,22 +1081,22 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "courtesy-car",
       label: "維修期間代步車 / 租車代步津貼",
-      keywords: ["代用車輛", "代步車", "租車 / 代用車輛", "租用代用車輛", "7天租車", "代步", "臨時代用汽車", "車輛維修期間代步車津貼"],
+      keywords: ["代用車租金", "代用車輛", "代步車", "租車 / 代用車輛", "租用代用車輛", "7天租車", "代步", "臨時代用汽車", "車輛維修期間代步車津貼"],
     },
     {
       id: "ev-protection",
-      label: "電動車 (EV) 電池及專屬充電配件保障",
+      label: "電動車（EV）相關條款",
       keywords: ["電動車", "EV", "充電器", "充電纜", "電池損壞", "家用充電設備", "充電樁", "電動車電池", "電動車 (EV) 充電配件專項保障"],
     },
     {
       id: "cross-border-gba",
       label: "港車北上 / 港粵通跨境車險附加保障",
-      keywords: ["港粵通", "等效先認", "廣東省", "跨境", "港車北上", "港粵通汽車險"],
+      keywords: ["廣東及港珠澳大橋", "港粵通", "等效先認", "廣東省", "跨境", "港車北上", "港粵通汽車險"],
     },
     {
       id: "personal-accident-driver",
-      label: "司機及乘客個人意外傷亡保障",
-      keywords: ["個人意外", "司機意外", "司機及乘客", "受保駕駛者", "人身意外保障", "交通意外身故", "駕駛者個人意外", "司機個人意外傷亡保障"],
+      label: "司機或乘客個人意外（核對對象）",
+      keywords: ["記名司機人身意外", "司機意外", "乘客意外身故", "人身意外保障", "交通意外身故", "駕駛者個人意外", "司機個人意外傷亡保障"],
     },
     {
       id: "medical-expenses",
@@ -1103,12 +1105,12 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "claims-recovery",
-      label: "第三者責任無過失法律索償追討服務",
-      keywords: ["追討服務", "第三者責任追討", "索償追討", "第三者責任追討服務", "索償追討服務"],
+      label: "追討索償服務",
+      keywords: ["追討索償服務", "追討服務", "第三者責任追討", "索償追討", "第三者責任追討服務", "索償追討服務"],
     },
     {
       id: "named-driver-discount",
-      label: "指定駕駛者專屬保費折扣及低自負額",
+      label: "記名或非記名司機條款",
       keywords: ["指定駕駛者", "記名司機", "指定司機", "記名駕駛者", "非指定駕駛者自負額", "非記名司機", "指定駕駛人", "指定駕駛者專屬保費折扣"],
     },
     {
@@ -1118,7 +1120,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "tyre-rim-protection",
-      label: "輪胎爆胎及輪圈獨立破損免扣自負額更換",
+      label: "輪胎及輪圈損毀",
       keywords: ["輪胎破損", "爆胎", "輪圈損毀", "車軨", "輪胎更換", "輪胎意外", "爆胎保障", "輪圈破損"],
     },
     {
@@ -1133,33 +1135,33 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "ncd-protector-1claim-intact",
-      label: "無索償折扣 (NCD) 守護 (索償一次不扣減 NCD)",
-      keywords: ["NCD", "無索償折扣", "NCD保護", "NCD 守護", "維持折扣", "No Claim Discount"],
+      label: "無索償折扣保護（核對門檻）",
+      keywords: ["無索償折扣保障", "無索償折扣保護", "NCD保護", "NCD 守護", "維持折扣", "No Claim Discount Protection"],
     },
     {
       id: "windscreen-zero-excess-claim",
-      label: "擋風玻璃獨立免自負額賠償 (不扣 NCD)",
-      keywords: ["擋風玻璃", "免自負額", "免墊底", "車窗玻璃", "玻璃維修", "擋風玻璃保障"],
+      label: "玻璃索償免墊底費（另核對 NCD）",
+      keywords: ["擋風玻璃免自負額", "擋風玻璃免墊底", "擋風玻璃獨立免墊底", "玻璃維修免墊底", "玻璃維修免自負額"],
     },
     {
       id: "new-for-old-first-year",
-      label: "新車首年全損以同廠同款全新車更換 (以新代舊)",
+      label: "全新車更換（核對年期及車款）",
       keywords: ["新車全損", "以新代舊", "新車換新", "全新車", "同廠全新", "以新換舊", "同款新車"],
     },
     {
       id: "zero-depreciation-original-parts",
-      label: "零件更換維修原廠全新零折舊率賠償",
-      keywords: ["零折舊", "不設折舊", "全新零件", "折舊率豁免", "無折舊", "「零」折舊率修理"],
+      label: "全新或原廠零件（核對折舊）",
+      keywords: ["全新零件", "原廠零件", "原廠規格配件"],
     },
     {
       id: "ev-battery-charging-cable",
-      label: "電動車 (EV) 電池及家用充電樁/線專屬保障",
-      keywords: ["電動車", "EV", "充電器", "充電纜", "電池損壞", "家用充電設備", "充電樁"],
+      label: "充電設備及充電線",
+      keywords: ["充電器", "充電纜", "充電線", "家用充電設備", "充電樁"],
     },
     {
       id: "roadside-free-towing-24h",
-      label: "24小時免費路邊救援及拖車支援",
-      keywords: ["24小時免費拖車", "緊急拖車", "道路救援", "路邊支援", "搭橋搭電", "爆胎換軚"],
+      label: "免費救援或拖車（核對適用條件）",
+      keywords: ["免費拖車", "免費緊急拖車", "免費道路救援", "免費路邊支援", "免費路邊救援"],
     },
   ],
 
@@ -1168,7 +1170,7 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     {
       id: "statutory-ec",
       label: "僱員補償及僱主責任",
-      keywords: ["僱員補償", "100,000,000", "1億", "僱主法定責任", "勞工保險", "勞保", "僱主責任", "僱主法律責任", "法定僱員補償責任"],
+      keywords: ["僱員補償", "僱主法定責任", "勞工保險", "勞保", "僱主責任", "僱主法律責任", "法定僱員補償責任"],
     },
     {
       id: "medical-surgery",
@@ -1257,12 +1259,12 @@ export const CATEGORY_FEATURE_TAGS: Record<string, FeatureFilterTag[]> = {
     },
     {
       id: "statutory-ec-100m-labour",
-      label: "法定僱員補償責任 1 億港元 (勞工保險標配)",
-      keywords: ["100,000,000", "1億", "法定僱員補償", "僱主法定責任", "勞保", "僱員補償"],
+      label: "僱員補償責任（核對限額及法定要求）",
+      keywords: ["法定僱員補償", "僱主法定責任", "勞保", "僱員補償"],
     },
     {
       id: "clinical-card-outpatient-direct",
-      label: "門診醫療卡 / 網絡西醫診所免找數診治",
+      label: "門診或醫療卡（核對網絡及直付條件）",
       keywords: ["門診費用", "網絡西醫", "門診醫療卡", "醫療卡", "診所診症", "門診保障", "西醫網絡"],
     },
     {
@@ -1470,7 +1472,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
   medical: [
     {
       id: "tax-saver-entry",
-      label: "💰 稅務扣減 / 高性價比入門",
+      label: "💰 稅務扣減 / 入門保障",
       icon: "💰",
       description: "扣稅相關條款檢索；唔係保費保證",
       tagIds: ["tax-deduction", "day-surgery", "guaranteed-renewal", "unknown-pre-existing"],
@@ -1478,7 +1480,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "hospital-full-cover",
-      label: "🏥 住院手術全額保障",
+      label: "🏥 住院手術全數賠償條款",
       icon: "🏥",
       description: "住院手術全數賠償、免找數、ICU",
       tagIds: ["full-cover", "cashless", "advanced-imaging", "icu-care"],
@@ -1506,41 +1508,41 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
   "high-end-medical": [
     {
       id: "corporate-topup-value",
-      label: "💼 打工仔配合公司醫保慳保費",
+      label: "💼 公司醫保與自負額",
       icon: "💼",
-      description: "利用高墊底費平玩高端全保，退休免核保降自負額",
+      description: "核對自負額、公司醫保及退休後調整條款",
       tagIds: ["deductible-options", "full-cover-all", "high-annual-limit", "unlimited-lifetime"],
       featureIds: ["deductible-options", "full-cover-all", "high-annual-limit", "unlimited-lifetime"],
     },
     {
       id: "cancer-precision-full-cover",
-      label: "⚡ 癌症質子標靶全包專案",
+      label: "⚡ 癌症標靶及質子治療",
       icon: "⚡",
-      description: "標靶藥與質子重離子全數賠償，造影零共同保險",
+      description: "核對標靶藥、質子重離子及造影嘅保障條款",
       tagIds: ["advanced-cancer-proton", "advanced-imaging-zero-copay", "full-cover-all", "post-hosp-rehab"],
       featureIds: ["advanced-cancer-proton", "advanced-imaging-zero-copay", "full-cover-all", "post-hosp-rehab"],
     },
     {
       id: "private-room-cashless",
-      label: "👑 私家房免找數直通車",
+      label: "👑 私家房與免找數",
       icon: "👑",
-      description: "入住標準私家房免降級打折，私家醫院免找數直出",
+      description: "核對私家房調整及醫院免找數條件",
       tagIds: ["private-room", "cashless-global", "full-cover-all", "icu-no-limit"],
       featureIds: ["private-room", "cashless-global", "full-cover-all", "icu-no-limit"],
     },
     {
       id: "global-crossborder-freedom",
-      label: "🌐 亞洲環球名醫就醫自由",
+      label: "🌐 亞洲環球醫療網絡",
       icon: "🌐",
-      description: "亞洲環球名醫網絡直付，享國際第二專家會診",
+      description: "核對地域、醫療網絡直付及第二醫療意見",
       tagIds: ["cashless-global", "second-opinion-concierge", "high-annual-limit", "full-cover-all"],
       featureIds: ["cashless-global", "second-opinion-concierge", "high-annual-limit", "full-cover-all"],
     },
     {
       id: "family-lifetime-care",
-      label: "🛡️ 家庭三代終身無憂方案",
+      label: "🛡️ 家庭保障與續保",
       icon: "🛡️",
-      description: "終身無額度上限每年重置，保證終身續保包出院護理",
+      description: "核對年度限額重置、續保及出院護理條款",
       tagIds: ["unlimited-lifetime", "high-annual-limit", "post-hosp-rehab", "deductible-options"],
       featureIds: ["unlimited-lifetime", "high-annual-limit", "post-hosp-rehab", "deductible-options"],
     },
@@ -1558,7 +1560,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "career-transition-seamless",
-      label: "🔄 離職退休無縫銜接轉保",
+      label: "🔄 離職退休轉保條款",
       icon: "🔄",
       description: "離職／退休保證轉保條件",
       tagIds: ["guaranteed-conversion", "simplified-underwriting", "guaranteed-renewal-80", "shortfall-cover"],
@@ -1566,7 +1568,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "zero-out-of-pocket-offset",
-      label: "💳 零自付墊底費抵銷方案",
+      label: "💳 自負額抵銷條款",
       icon: "💳",
       description: "公司醫保賠款可否抵銷墊底費",
       tagIds: ["deductible-offset", "smm-excess", "surgery-shortfall", "cancer-supplement"],
@@ -1586,7 +1588,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
   home: [
     {
       id: "smart-tenant",
-      label: "🏢 租客無憂首選",
+      label: "🏢 租客：財物與責任",
       icon: "🏢",
       description: "租客：財物、數碼、責任、漏水",
       tagIds: ["tenant-plan", "gadget-electronics", "water-leakage", "frozen-food"],
@@ -1594,7 +1596,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "owner-comprehensive",
-      label: "🏡 自住業主旗艦",
+      label: "🏡 自住業主：財物與責任",
       icon: "🏡",
       description: "自住：財物、外牆分攤、裝修",
       tagIds: ["owner-occupier", "building-third-party", "renovation-cover", "temp-accommodation"],
@@ -1602,7 +1604,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "landlord-guard",
-      label: "💰 收租業主防坑收息",
+      label: "💰 出租業主：租金與財物",
       icon: "💰",
       description: "收租：租金欠繳、惡意破壞、凶宅",
       tagIds: ["landlord-protection", "building-third-party", "owner-occupier"],
@@ -1630,7 +1632,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
   "critical-illness": [
     {
       id: "young-budget-pure-protection",
-      label: "🚀 年輕人高性價比純保障首選",
+      label: "🚀 年輕人：早期危疾及心血管",
       icon: "🚀",
       description: "免體檢純保障；早期危疾及心血管",
       tagIds: ["simplified-exam-free", "early-stage-cis", "premium-waiver", "stroke-cardio-extra"],
@@ -1726,7 +1728,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "mortgage-shield",
-      label: "🏢 房貸抵押保障 (供樓無憂)",
+      label: "🏢 房貸抵押保障",
       icon: "🏢",
       description: "按揭保障、買樓加保、末期預支",
       tagIds: ["mortgage-protection", "term-life", "life-milestone-increase", "terminal-illness"],
@@ -1770,7 +1772,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "budget-weekend",
-      label: "🛡️ 假日司機 / 三保性價比之王",
+      label: "🛡️ 假日司機 / 第三者責任",
       icon: "🛡️",
       description: "三保：第三者責任、拖車",
       tagIds: ["third-party-only", "towing-service", "windscreen-cover"],
@@ -1798,7 +1800,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
   "domestic-helper": [
     {
       id: "new-helper-full",
-      label: "✈️ 新聘菲印傭全方位保障",
+      label: "✈️ 新聘家傭保障項目",
       icon: "✈️",
       description: "新聘：失蹤／補聘、更換、門診、遣返",
       tagIds: ["statutory-ec", "re-hiring-expenses", "free-replacement-name", "clinical-outpatient", "repatriation-service"],
@@ -1814,7 +1816,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "critical-illness-surgery",
-      label: "🏥 外傭大病住院手術無憂",
+      label: "🏥 家傭大病住院及手術",
       icon: "🏥",
       description: "大病手術、癌症心意金、遣返、替工",
       tagIds: ["medical-surgery", "critical-illness-helper", "repatriation-service", "service-interruption"],
@@ -1822,7 +1824,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "practical-basic",
-      label: "💰 性價比實用基礎方案",
+      label: "💰 家傭基礎保障項目",
       icon: "💰",
       description: "法定僱補、休假意外、牙科、中醫",
       tagIds: ["statutory-ec", "rest-day-accident", "dental-care", "clinical-bonesetter"],
@@ -1874,7 +1876,7 @@ export const CATEGORY_PERSONA_PRESETS: Record<string, PersonaPreset[]> = {
     },
     {
       id: "lost-pet-care",
-      label: "🔍 走失尋寵安心防護 (尋寵廣告+寄宿)",
+      label: "🔍 寵物走失及寄宿保障",
       icon: "🔍",
       description: "走失尋寵廣告、賞金、寵物寄宿",
       tagIds: ["lost-pet-advertising", "emergency-boarding", "third-party-dog"],
@@ -1903,6 +1905,63 @@ export function getCategoryScenarioPresets(categoryId: string): ScenarioPreset[]
 
 /** 檢測單一產品是否命中指定特點標籤 */
 export function matchSingleFeature(product: Product, tag: FeatureFilterTag): { matched: boolean; matchedKeyword?: string } {
+  if (product.category === "travel" && (tag.id === "overbooked-flight" || tag.id === "home-burglary-while-away" || tag.id === "pet-care-cover")) {
+    // Match broad/mixed headings only when the *same* summary establishes the
+    // relevant subject. Keep all original exclusions and negative/unknown checks.
+    const text = (row: {item: string; limit: string}) => `${row.item} ${row.limit}`;
+    const scope = tag.id === "overbooked-flight"
+      ? (value: string) => /航班取消重訂|航班取消重新訂位/i.test(value) || (/超額預訂|超額訂票|超賣/i.test(value) && /公共交通|交通工具|航空|航班|機位|超額訂票/i.test(value))
+      : tag.id === "home-burglary-while-away"
+        ? (value: string) => /家居|住所|寓所|居所/i.test(value) && /爆竊|入屋盜竊/i.test(value)
+        : (value: string) => /寵物|毛孩/i.test(value) && /寄養|寄宿|住宿|犬舍|貓舍|同行.{0,8}醫療/i.test(value);
+    const scopedTerms = tag.id === "overbooked-flight" ? ["超額預訂", "超額訂票", "超賣"]
+      : tag.id === "home-burglary-while-away" ? ["爆竊", "入屋盜竊"]
+      : ["寵物", "毛孩"];
+    return assessFeature({ ...product, coverage: product.coverage?.filter(row => scope(text(row))),
+      key_terms: product.key_terms?.filter(scope) }, [...tag.keywords, ...scopedTerms]);
+  }
+  if (product.category === "critical-illness" && tag.id === "loss-of-independent-existence") {
+    // ADL criteria or a lump-sum definition alone do not establish an annuity
+    // or a recurring living allowance. Both concepts must occur in one claim.
+    const sameClaim = (value: string) => value.split(/[；;。\n]/u).some(clause =>
+      /喪失獨立生活能力|日常生活活動|\bADL\b|無法自理|獨立生活能力/i.test(clause) &&
+      /年金|每月.{0,12}(?:津貼|給付|賠償|收入|支付)|按月.{0,12}(?:津貼|給付|賠償|收入|支付)|月繳.{0,12}(?:津貼|給付|賠償|收入)|護理津貼|傷殘年金/i.test(clause));
+    return assessFeature({ ...product, coverage: (product.coverage ?? []).filter(row => sameClaim(`${row.item} ${row.limit}`)),
+      key_terms: (product.key_terms ?? []).filter(sameClaim) }, tag.keywords);
+  }
+  if (product.category === "medical" && tag.id === "zero-deductible-plan") {
+    // The generic zero-deductible filter intentionally suppresses broad
+    // reimbursement synonyms. These terms are already specific to zero;
+    // keep explicit 自付／墊底 synonyms searchable as well.
+    return assessFeature(product, tag.keywords.map(word => word === "零自負額" ? "零自負" : word));
+  }
+  if (product.category === "medical" && tag.id === "private-ward-tier") {
+    // "半私家房" and "semi-private" contain the private-room search terms,
+    // but do not establish a private room. Preserve genuinely separate matches.
+    const withoutSemi = (text: string) => text.replace(/半私家(?:病)?房?|semi[\s-]*private/gi, "半房");
+    return assessFeature({ ...product,
+      coverage: product.coverage?.map(row => ({ ...row, item: withoutSemi(row.item), limit: withoutSemi(row.limit) })),
+      key_terms: product.key_terms?.map(withoutSemi), exclusions: product.exclusions?.map(withoutSemi),
+    }, tag.keywords);
+  }
+  if (product.category === "medical" && tag.id === "corporate-gap-deductible") {
+    const amountTerms = tag.keywords.filter(word => /^\d[\d,]*$/.test(word));
+    const textual = assessFeature(product, tag.keywords.filter(word => !amountTerms.includes(word)));
+    if (textual.matched || textual.status === "excluded-or-conditional") return textual;
+    // Bare amounts occur in benefit limits (including 420,000), so accept the
+    // amount path only where the listed amount is explicitly a deductible.
+    const amount = "(16,000|20,000|25,000|30,000|50,000)";
+    const deductible = "(?:自付費|自付額|自負額|墊底費|deductible)";
+    const scoped = new RegExp(`(?:^|[^\\d])${amount}(?!\\d)\\s*(?:港元|元|hkd)?\\s*${deductible}|${deductible}\\s*(?:為|:|：|港元|hkd|hk\\$|\\$|\\s)*${amount}(?!\\d)`, "i");
+    const hasScopedAmount = (text: string) => scoped.test(text.normalize("NFKC"));
+    const coverage = product.coverage?.filter(row => hasScopedAmount(`${row.item} ${row.limit}`));
+    const key_terms = product.key_terms?.filter(hasScopedAmount);
+    const result = assessFeature({ ...product, coverage, key_terms,
+      exclusions: product.exclusions?.filter(hasScopedAmount) }, amountTerms);
+    const actual = [...(coverage ?? []).map(row => `${row.item} ${row.limit}`), ...(key_terms ?? [])]
+      .map(text => text.normalize("NFKC").match(scoped)).find(Boolean);
+    return result.matched && actual ? { ...result, matchedKeyword: actual[1] ?? actual[2] } : result;
+  }
   return assessFeature(product, tag.keywords);
 }
 
@@ -1927,13 +1986,19 @@ export function checkProductMatch(
     };
   }
 
+  const eligible = eligibleClaimIndices(product);
+  const positiveProduct = { ...product,
+    coverage: (product.coverage ?? []).filter((_, i) => eligible.coverage.has(i)),
+    key_terms: (product.key_terms ?? []).filter((_, i) => eligible.terms.has(i)),
+  };
   const matchedTags: FeatureFilterTag[] = [];
   const missingTags: FeatureFilterTag[] = [];
   const matchedKeywords: string[] = [];
 
   for (const tag of relevantTags) {
     const res = matchSingleFeature(product, tag);
-    if (res.matched) {
+    const supported = eligibleForRanking(product) && res.matched && matchSingleFeature(positiveProduct, tag).matched;
+    if (supported) {
       matchedTags.push(tag);
       if (res.matchedKeyword) matchedKeywords.push(res.matchedKeyword);
     } else {

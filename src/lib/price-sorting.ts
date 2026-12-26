@@ -2,6 +2,9 @@ import type { Product } from "../types/insurance";
 import type { PlanTierItem } from "../components/product/plan-parser.ts";
 import { deriveKeyFacts, extractCertEntries, standardPremiumBasis } from "../components/product/vhis-utils.ts";
 import { comparableTiers, scopePlanText } from "./plan-scope.ts";
+import { isReferenceOnlyProduct, pendingIdentity, pendingPremium } from "./product-availability.ts";
+import { premiumExamples } from "./premium-sample.ts";
+import reviewedVhisExamples from "./generated/vhis-price-examples.json" with { type: "json" };
 
 export interface FlatProductItem {
   key: string;
@@ -14,52 +17,62 @@ export interface FlatProductItem {
   priceDisplay: string;
   isQuoteOnly: boolean;
   priceBasis?: string;
+  priceSource?: string;
+  priceCertificate?: string;
+  pricePlanSource?: string;
+  priceObservation?: { checked: string; scenario: string; conditions: string };
+  priceSortNote?: string;
 }
 
-/**
- * 嘗試由字串中提取金額並按單位（月/日/年）換算為基準年費數值。
- */
-function parseAmountFromText(text: string): { amount: number; display: string } | null {
-  if (!text) return null;
-
-  // 1. 匹配月繳模式，如「HK$1,504/月」或「約HK$138/月」
-  const monthMatch = text.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)\s*(?:[／/]|每)\s*月/i);
-  if (monthMatch) {
-    const val = parseFloat(monthMatch[1].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      return {
-        amount: Math.round(val * 12),
-        display: `約 HK$${Math.round(val * 12).toLocaleString()} /年（HK$${val.toLocaleString()}/月）`,
-      };
+/** Parse only explicit period-labelled HKD examples. Ambiguous terms stay unranked. */
+function parseAmountFromText(text: string): { amount: number; basis: string; note: string } | null {
+  if (!text || /(?:只供|只限|僅供).{0,10}續保|續保專用|不接受新(?:單|投保)|優惠後|折扣後|推廣價|首年優惠|(?:優惠|推廣).{0,8}首年/.test(text)) return null;
+  const money = String.raw`((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?![\d.萬億]|,\d{3})`;
+  type Hit = { amount: number; index: number; age?: number; renewal: boolean; firstYear: boolean };
+  const collect = (patterns: RegExp[]): Hit[] => {
+    const hits: Hit[] = [];
+    for (const pattern of patterns) for (const m of text.matchAll(pattern)) {
+      const offset = m[0].search(/HK\$|HKD/i);
+      const index = m.index! + offset;
+      if (offset < 0 || hits.some(hit => hit.index === index)) continue;
+      const prefix = text.slice(Math.max(0, m.index! - 25), m.index!);
+      // Never rank an amount explicitly labelled as an optional rider or sum insured.
+      if (/(?:附加契約|附約|另加|保障額|保額|自付費|墊底費)[^；;。\d]{0,12}$/.test(prefix)) continue;
+      const age = prefix.match(/(?:^|[^\d])(\d{1,3})\s*歲\s*$/)?.[1];
+      const amount = Number(m[1].replaceAll(",", ""));
+      if (Number.isFinite(amount) && amount > 0) hits.push({ amount, index, age: age ? Number(age) : undefined, renewal: /續保\s*$/.test(prefix), firstYear: /首年\s*$/.test(prefix) });
     }
+    return hits.sort((a,b) => a.index - b.index);
+  };
+  const annual = collect([
+    new RegExp(String.raw`(?:年繳|年費|每年)(?:保費)?(?:最低至|低至|約|為)?\s*(?:HK\$|HKD)\s*${money}`, "gi"),
+    new RegExp(String.raw`(?:HK\$|HKD)\s*${money}(?:\s*[-至–—]\s*(?:(?:HK\$|HKD)\s*)?[\d,.]+)?\s*[／/]\s*年`, "gi"),
+    new RegExp(String.raw`(?:基本)?1年(?:期)?\s*(?:HK\$|HKD)\s*${money}`, "gi"),
+  ]);
+  let selected = annual.length === 1 ? annual[0] : undefined;
+  // The site's explicit age-30 / age-60 snapshots are comparable only on the
+  // named age-30 value. Never take an unlabelled second amount as that age.
+  if (annual.length > 1 && annual.every(hit => hit.age !== undefined) &&
+      annual.filter(hit => hit.age === 30).length === 1) selected = annual.find(hit => hit.age === 30);
+  if (selected) {
+    const term = selected.renewal ? "續保年繳" : selected.firstYear ? "首年年繳" : "年繳";
+    return { amount: selected.amount, basis: `${term}例子`, note: `排序依據：${selected.age ? selected.age + "歲" : ""}${term} HK$${selected.amount.toLocaleString("en-HK", { maximumFractionDigits: 2 })}` };
   }
+  if (annual.length) return null;
+  const monthly = collect([
+    new RegExp(String.raw`(?:月繳|每月)(?:保費)?(?:最低至|低至|約|為)?\s*(?:HK\$|HKD)\s*${money}`, "gi"),
+    new RegExp(String.raw`(?:HK\$|HKD)\s*${money}\s*[／/]\s*月(?!繳)`, "gi"),
+  ]);
+  if (monthly.length !== 1) return null;
+  return { amount: monthly[0].amount, basis: "月繳例子（不作年繳換算）", note: `排序依據：月繳 HK$${monthly[0].amount.toLocaleString("en-HK", { maximumFractionDigits: 2 })}` };
+}
 
-  // 2. 匹配日繳模式，如「HKD 9/日起」或「每日約 HK$28 起」
-  const dayMatch = text.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)\s*(?:[／/]|每)\s*日/i);
-  if (dayMatch) {
-    const val = parseFloat(dayMatch[1].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      return {
-        amount: Math.round(val * 365),
-        display: `約 HK$${Math.round(val * 365).toLocaleString()} /年（約HK$${val}/日）`,
-      };
-    }
-  }
-
-  // 3. 匹配年繳模式，如「年繳保費（30歲）：男性約 HK$2,153」
-  const yearMatch = text.match(/(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)(?:\s*[-至–]\s*(?:HK\$|HKD|\$)?[\d,.]+)?\s*[／/]年/i)
-    ?? text.match(/(?:年繳|每年|1年期?)(?:保費)?(?:最低至|低至|約|為)?\s*(?:HK\$|HKD)\s*([\d,]+(?:\.\d+)?)(?![\d,.萬億])/i);
-  if (yearMatch) {
-    const val = parseFloat(yearMatch[1].replace(/,/g, ""));
-    if (!isNaN(val) && val > 0) {
-      return {
-        amount: Math.round(val),
-        display: `約 HK$${Math.round(val).toLocaleString()} /年`,
-      };
-    }
-  }
-
-  return null;
+// The tier parser may separate a final, explicitly common qualification from
+// the selected amount. Keep it visible alongside a sortable snapshot.
+function withCommonPremiumConditions(scoped: string, range: string): string {
+  const common = range.split(/[；;]/).map(part => part.trim())
+    .filter(part => /^(?:適用條件|(?:所有|全部)計劃均適用)[：:]/.test(part));
+  return [scoped, ...common.filter(part => !scoped.includes(part))].join("；");
 }
 
 /**
@@ -69,9 +82,101 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   numericPrice: number | null;
   priceDisplay: string;
   isQuoteOnly: boolean;
+  priceBasis?: string;
+  priceSource?: string;
+  priceCertificate?: string;
+  pricePlanSource?: string;
+  priceObservation?: { checked: string; scenario: string; conditions: string };
+  priceSortNote?: string;
 } {
-  if (product.premium_available !== true) return quoteOnly;
+  if (pendingIdentity(product)) return unconfirmed;
+  if (isReferenceOnlyProduct(product)) return historical;
+  if (pendingPremium(product)) return { ...unconfirmed, priceDisplay: "保費待核" };
+  if (product.record_status !== "active") return {
+    numericPrice: null, isQuoteOnly: true,
+    priceDisplay: product.premium_range?.trim() || "未提供參考保費",
+    priceBasis: "產品內容未核實，不作保費排序",
+  };
+  if (product.premium_available !== true) return product.quote_method === "adviser"
+    ? { ...quoteOnly, priceDisplay: "需個別報價" } : quoteOnly;
   const range = product.premium_range ?? "";
+  // This catalogue entry states a single shared scenario followed by two
+  // named plan amounts. Require the complete reviewed structure: if it
+  // changes, fail closed rather than assigning a rate to the wrong plan.
+  if (product.id === "accident-fwd" && tier) {
+    const match = range.normalize("NFKC").match(/^香港居民、職業類別1、原有保額HK\$500,000參考年費:標準計劃HK\$(\d+)、更心安計劃HK\$(\d+),非個人報價,另計徵費。$/);
+    const index = tier.name === "標準計劃" ? 1 : tier.name === "更心安計劃" ? 2 : 0;
+    if (match && index) return { numericPrice: Number(match[index]), priceDisplay: range, isQuoteOnly: false,
+      priceBasis: "香港居民、職業類別1、原有保額HK$500,000參考年費" };
+  }
+  // Whole-contract two-year premium is not a one-year rate. Preserve both
+  // the exact term and levy qualification on the corresponding plan cards.
+  if (product.id === "domestic-helper-fwd" && tier) {
+    const match = range.normalize("NFKC").match(/^一年保單:HK\$(\d+);兩年保單:兩年合共HK\$((?:\d{1,3}(?:,\d{3})+|\d+));適用條件:以上為未計徵費的基本保費。$/);
+    if (match && tier.name === "一年保單") return {
+      numericPrice: Number(match[1]), priceDisplay: `一年保單：HK$${match[1]}；未計徵費的基本保費。`,
+      isQuoteOnly: false, priceBasis: "一年保單基本保費，未計徵費" };
+    if (match && tier.name === "兩年保單") return {
+      numericPrice: null, priceDisplay: `兩年保單：兩年合共HK$${match[2]}；未計徵費的基本保費，不作一年保費排序。`,
+      isQuoteOnly: false };
+  }
+  // A reviewed example is bound to a specific active government certificate and
+  // its verified PDF; never infer a basic rate from a rider or a range minimum.
+  const reviewed = reviewedVhisExamples as Record<string, { cert: string; level: string; amount: number; sex: string; nonSmoker: boolean; effectiveDate: string | null; officialUrl: string; planDocUrl: string; period?: string; nearestBirthday?: boolean }>;
+  const certs = extractCertEntries(product).filter(c => !c.renewalOnly);
+  const cert = tier?.isVhis ? tier.code : !tier ? certs.find(c => c.kind === "standard" && reviewed[c.code])?.code ?? certs.find(c => reviewed[c.code])?.code : undefined;
+  if (tier?.isVhis && tier.renewalOnly) return {
+    numericPrice: null, priceDisplay: "只供現有保單續保；不作新單保費比較", isQuoteOnly: false };
+  const example = cert ? reviewed[cert] : undefined;
+  if (example) {
+    const who = example.sex === "male" ? "男" : "不分性別";
+    const ageBasis = example.nearestBirthday ? "最接近生日年齡" : "";
+    const smoker = example.nonSmoker ? "・非吸煙者" : "";
+    if (example.period === "monthly") return {
+      numericPrice: null, isQuoteOnly: false, priceCertificate: example.cert, pricePlanSource: example.planDocUrl, priceSource: example.officialUrl,
+      priceDisplay: `HK$${example.amount.toLocaleString("en-HK", { maximumFractionDigits: 2 })} /月（30歲${who}${smoker}；${example.level}；${example.cert}；未計徵費）`,
+    };
+    return { numericPrice: example.amount,
+      priceDisplay: `HK$${example.amount.toLocaleString("en-HK", { maximumFractionDigits: 2 })} /年（${ageBasis}30歲${who}${smoker}・基本計劃；${example.level}；${example.cert}；${example.effectiveDate ? example.effectiveDate + "起" : "保費表未列生效日"}）`,
+      isQuoteOnly: false, priceBasis: `自願醫保 ${ageBasis}30 歲港元年繳基本計劃例子`, priceCertificate: example.cert, pricePlanSource: example.planDocUrl, priceSource: example.officialUrl };
+  }
+  // When a reviewed series has no comparable rate for one tier, do not turn
+  // another policy form's published premium into an immediate-quote claim.
+  if ((tier?.isVhis && certs.some(c => reviewed[c.code])) ||
+      (product.category === "medical" && !!product.plan_official_urls && (tier?.isVhis || !tier))) return {
+    numericPrice: null, priceDisplay: "已公開保費；未有可比較基本計劃例子", isQuoteOnly: true };
+  if (product.premium_example_basis) {
+    // Never assign a series-wide illustration to another tier or turn its face
+    // value into a price. Only the explicitly annual HKD premium is sortable.
+    let display = range;
+    if (tier && product.plan_tiers.length > 1) {
+      const scoped = scopePlanText(range, tier, comparableTiers(product), "premium");
+      if (!scoped || scoped.kind !== "tier") return quoteOnly;
+      display = withCommonPremiumConditions(scoped.text, range);
+      // For example an optional rider has a published tariff but does not
+      // include the required underlying policy. Show it without ranking it.
+      if (!product.premium_example_basis.includes(tier.name) || /附加契約|另付主約/.test(tier.name + display))
+        return { numericPrice: null, priceDisplay: display, isQuoteOnly: false };
+    }
+    // A one-year and two-year tariff names the whole term, not a
+    // recurring instalment. Sort by the first term, never by the sum.
+    const example = display.match(/年繳\s*HK\$((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?![\d.萬億]|,\d{3})/)
+      ?? display.match(/(?:^|[：:])1年\s*HK\$([\d,]+(?:\.\d+)?)\s*[／/]2年\s*HK\$[\d,]+/);
+    const amount = Number(example?.[1].replace(/,/g, ""));
+    // These two range summaries identify the exact dated 30-year-old male,
+    // non-smoker annual ZA trial; never attach another sample by amount alone.
+    const zaTerm = (product.id === "life-za-insure" || product.id === "critical-illness-za-insure") && tier &&
+      /^(?:1|5|10)年期$/.test(tier.name) &&
+      /^年繳 HK\$[\d,]+\(30歲非吸煙男性,保額 HK\$1,000,000,直銷試算\)$/.test(display.normalize("NFKC"));
+    const observations = zaTerm ? premiumExamples(product, tier.name).filter(sample =>
+      sample.method === "official-calculator" && sample.currency === "HKD" &&
+      sample.scenario.includes("年繳") && sample.scenario.includes("HK$1,000,000") &&
+      sample.rows.some(row => row.tier === tier.name && row.plan === `${tier.name} · 男 · 非吸煙 · 年繳` && row.age30 === amount)) : [];
+    const observation = observations.length === 1 ? observations[0] : undefined;
+    return { numericPrice: Number.isFinite(amount) && amount > 0 ? amount : null,
+      priceDisplay: display, isQuoteOnly: false, priceBasis: product.premium_example_basis,
+      ...(observation ? { priceObservation: { checked: observation.checked, scenario: observation.scenario, conditions: observation.conditions } } : {}) };
+  }
 
   // 若標註未收錄或必須向公司查詢
   const isExplicitUnknown =
@@ -81,7 +186,7 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   if (isExplicitUnknown) {
     return {
       numericPrice: null,
-      priceDisplay: "需往官網即時報價",
+      priceDisplay: "需向保險公司查詢",
       isQuoteOnly: true,
     };
   }
@@ -90,7 +195,8 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   if (tier && product.plan_tiers.length > 1) {
     const scoped = scopePlanText(range, tier, comparableTiers(product), "premium");
     const parsed = scoped ? parseAmountFromText(scoped.text) : null;
-    if (parsed) return { numericPrice: parsed.amount, priceDisplay: parsed.display, isQuoteOnly: false };
+    if (parsed) return { numericPrice: parsed.amount, priceDisplay: withCommonPremiumConditions(scoped!.text, range), isQuoteOnly: false, priceBasis: parsed.basis, priceSortNote: parsed.note };
+    if (scoped) return { numericPrice: null, priceDisplay: withCommonPremiumConditions(scoped.text, range) + "（期間或條件未能可靠比較，請查保費表）", isQuoteOnly: false };
     return quoteOnly;
   }
 
@@ -113,15 +219,18 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   if (parsed) {
     return {
       numericPrice: parsed.amount,
-      priceDisplay: parsed.display,
+      priceDisplay: range,
       isQuoteOnly: false,
+      priceBasis: parsed.basis,
+      priceSortNote: parsed.note,
     };
   }
 
-  // 兜底為 quote only
+  // Preserve published text when no safe common period can be identified.
+  if (range.trim()) return { numericPrice: null, priceDisplay: range + "（期間或條件未能可靠比較，請查保費表）", isQuoteOnly: false };
   return {
     numericPrice: null,
-    priceDisplay: "需往官網即時報價",
+    priceDisplay: product.quote_method === "adviser" ? "需個別報價" : "需向保險公司查詢",
     isQuoteOnly: true,
   };
 }
@@ -152,7 +261,9 @@ export function isTravelTierPureSingle(tier: PlanTierItem): boolean {
 }
 
 type TravelPrice = Pick<FlatProductItem, "numericPrice" | "priceDisplay" | "isQuoteOnly" | "priceBasis">;
-const quoteOnly: TravelPrice = { numericPrice: null, priceDisplay: "需往官網即時報價", isQuoteOnly: true };
+const quoteOnly: TravelPrice = { numericPrice: null, priceDisplay: "需向保險公司查詢", isQuoteOnly: true };
+const unconfirmed: TravelPrice = { numericPrice: null, priceDisplay: "產品身份待核", isQuoteOnly: true };
+const historical: TravelPrice = { ...quoteOnly, priceDisplay: "歷史參考，非現行報價" };
 
 function fromSnapshot(raw: string, basis: string, display: (formatted: string) => string): TravelPrice {
   const amount = Number(raw.replaceAll(",", ""));
@@ -175,7 +286,7 @@ function tierSample(range: string, tier: PlanTierItem | undefined, annual: boole
     const days = entry[2] ?? fixedDays?.[1];
     if (!days) return quoteOnly;
     return fromSnapshot(entry[3], `${days} 日旅程`, value => fixedDays
-      ? `單次（${days}日）：約 HK$${value}`
+      ? `單次（${days}日${/單次\s*\d+\s*[日天]個人參考保費/.test(section) ? "・個人" : ""}）：約 HK$${value}`
       : `單次：約 HK$${value} 起`);
   });
   // A product-wide starting price is only meaningful on a common trip basis.
@@ -194,8 +305,13 @@ function explicitTravelTierPrice(product: Product, annual: boolean, tier?: PlanT
       const money = clause.match(/\bHK\$\s*([\d,]+(?:\.\d+)?)/i);
       if (!money) continue;
       const days = clause.match(/(\d+)\s*[天日]/)?.[1];
-      if (annual) samples.push(fromSnapshot(money[1], "全年", value => `全年：約 HK$${value} /年`));
-      else if (days) samples.push(fromSnapshot(money[1], `${days} 日旅程`, value => `單次（${days}日）：約 HK$${value}`));
+      // Do not select a family price as the minimum for an individual comparison.
+      if (/家庭/.test(clause)) continue;
+      if (/^(?:全年全球|單次\d+日亞洲)個人\s+HK\$/.test(clause)) {
+        const basis = clause.slice(0, money.index).trim();
+        samples.push(fromSnapshot(money[1], basis, value => `${basis}：HK$${value}`));
+      } else if (annual) samples.push(fromSnapshot(money[1], "全年", () => clause));
+      else if (days) samples.push(fromSnapshot(money[1], `${days} 日旅程`, () => clause));
     }
   }
   if (!samples.length || new Set(samples.map(sample => sample.priceBasis)).size !== 1) return undefined;
@@ -203,6 +319,14 @@ function explicitTravelTierPrice(product: Product, annual: boolean, tier?: PlanT
 }
 
 export function extractTravelSinglePrice(product: Product, tier?: PlanTierItem): TravelPrice {
+  if (pendingIdentity(product)) return unconfirmed;
+  if (isReferenceOnlyProduct(product)) return historical;
+  if (pendingPremium(product)) return { ...unconfirmed, priceDisplay: "保費待核" };
+  if (product.record_status !== "active") return {
+    numericPrice: null, isQuoteOnly: true,
+    priceDisplay: product.premium_range?.trim() || "未提供參考保費",
+    priceBasis: "產品內容未核實，不作保費排序",
+  };
   if (product.premium_available !== true) return quoteOnly;
   const range = product.premium_range ?? "";
   if (tier && isTravelTierPureAnnual(tier)) return quoteOnly;
@@ -220,6 +344,14 @@ export function extractTravelSinglePrice(product: Product, tier?: PlanTierItem):
 }
 
 export function extractTravelAnnualPrice(product: Product, tier?: PlanTierItem): TravelPrice {
+  if (pendingIdentity(product)) return unconfirmed;
+  if (isReferenceOnlyProduct(product)) return historical;
+  if (pendingPremium(product)) return { ...unconfirmed, priceDisplay: "保費待核" };
+  if (product.record_status !== "active") return {
+    numericPrice: null, isQuoteOnly: true,
+    priceDisplay: product.premium_range?.trim() || "未提供參考保費",
+    priceBasis: "產品內容未核實，不作保費排序",
+  };
   if (tier && isTravelTierPureSingle(tier)) return { ...quoteOnly, priceDisplay: "只限單次旅程" };
   if (product.premium_available !== true) return quoteOnly;
   const range = product.premium_range ?? "";
@@ -261,7 +393,7 @@ export function flattenProductsForPriceSort(
       const sample = trip === "all" ? quoteOnly : priceFor(product);
       // A general product starting price cannot be assigned to every named tier.
       // Show individual tier cards only when the snapshot names tier prices.
-      const namedTiers = product.premium_available === true && trip !== "all" &&
+      const namedTiers = product.record_status === "active" && product.premium_available === true && trip !== "all" &&
         tiers.some(tier => tierSample(product.premium_range, tier, trip === "annual")?.numericPrice != null ||
           explicitTravelTierPrice(product, trip === "annual", tier)?.numericPrice != null);
       if (namedTiers && tiers.length) {
@@ -280,7 +412,7 @@ export function flattenProductsForPriceSort(
     if (tiers.length > 1) {
       if (tiers.every(tier => extractItemPrice(product, tier).isQuoteOnly)) {
         items.push({ key: product.id, product, title: product.product_name_zh || product.product_name,
-          insurer: product.insurer, insurerZh: product.insurer_zh, ...extractItemPrice(product) });
+          insurer: product.insurer, insurerZh: product.insurer_zh, ...extractItemPrice(product), priceBasis: extractItemPrice(product).priceBasis ?? product.premium_example_basis });
         continue;
       }
       for (const tier of tiers) {
@@ -289,12 +421,18 @@ export function flattenProductsForPriceSort(
           key: `${product.id}-${tier.id}`,
           product,
           tier,
-          title: `${tier.name}${tier.code ? ` (${tier.code})` : ""}`,
+          title: `${tier.name}${tier.code && !tier.name.includes(tier.code) ? ` (${tier.code})` : ""}`,
           insurer: product.insurer,
           insurerZh: product.insurer_zh,
           numericPrice: pricing.numericPrice,
           priceDisplay: pricing.priceDisplay,
           isQuoteOnly: pricing.isQuoteOnly,
+          priceBasis: pricing.priceBasis,
+          priceSource: pricing.priceSource,
+          priceCertificate: pricing.priceCertificate,
+          pricePlanSource: pricing.pricePlanSource,
+          priceObservation: pricing.priceObservation,
+          priceSortNote: pricing.priceSortNote,
         });
       }
     } else {
@@ -308,6 +446,12 @@ export function flattenProductsForPriceSort(
         insurerZh: product.insurer_zh,
         numericPrice: pricing.numericPrice,
         priceDisplay: pricing.priceDisplay,
+        priceBasis: pricing.priceBasis ?? product.premium_example_basis,
+        priceSource: pricing.priceSource,
+        priceCertificate: pricing.priceCertificate,
+        pricePlanSource: pricing.pricePlanSource,
+        priceObservation: pricing.priceObservation,
+        priceSortNote: pricing.priceSortNote,
         isQuoteOnly: pricing.isQuoteOnly,
       });
     }

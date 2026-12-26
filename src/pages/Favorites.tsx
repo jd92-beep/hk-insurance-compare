@@ -1,3 +1,5 @@
+import { hideUnavailablePremium } from "@/lib/record-state-label";
+import ProductRecordState from "@/components/ProductRecordState";
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import {
@@ -267,18 +269,23 @@ export default function Favorites() {
                           </Link>
                         </h2>
 
+                        <ProductRecordState product={product} />
+
                         {/* 計劃層級標籤 */}
                         {(() => {
                           const tiersData = deriveCardPlanTiers(product);
                           const sellingPoints = deriveCardSellingPoints(product);
-                          const compactPrem = deriveCompactPremium(product);
+                          const compactPrem = hideUnavailablePremium(product)
+                            ? { text: "保費及現售資格待核", subtext: "未有可核實嘅新投保費" }
+                            : deriveCompactPremium(product);
 
                           return (
                             <div className="mt-2.5 flex flex-col gap-2.5">
                               {/* 級別膠囊 */}
                               {tiersData.tiers.length > 0 && (
                                 <div className="flex flex-wrap items-center gap-1.5">
-                                  {tiersData.tiers.slice(0, 3).map((tier, idx) => (
+                                  {tiersData.vhisSummary ? <span className="text-sm text-ink-soft">{tiersData.vhisSummary}</span> :
+                                    tiersData.tiers.slice(0, 3).map((tier, idx) => (
                                     <span
                                       key={idx}
                                       className="border-l-2 border-jade pl-2 text-sm font-medium text-ink-soft"
@@ -288,7 +295,7 @@ export default function Favorites() {
                                   ))}
                                   {tiersData.deductibles && (
                                     <span className="text-sm text-ink-soft">
-                                      自付費: {tiersData.deductibles}
+                                      自付費{tiersData.multiple && "例子"}：{tiersData.deductibles}
                                     </span>
                                   )}
                                 </div>
@@ -314,8 +321,10 @@ export default function Favorites() {
                                 <span className="text-sm font-medium text-ink-faint">
                                   {compactPrem.subtext || "官方快照"}
                                 </span>
-                                <span className="font-grotesk text-sm font-bold text-ink">
-                                  {compactPrem.text}
+                                <span className="min-w-0 space-y-2 break-words text-sm font-semibold leading-relaxed text-ink">
+                                  {compactPrem.text.split("；").filter(Boolean).map((part, i) => (
+                                    <span key={i} className="block border-line [&:not(:first-child)]:border-t [&:not(:first-child)]:pt-2">{part}</span>
+                                  ))}
                                 </span>
                               </div>
                             </div>
@@ -355,7 +364,11 @@ export default function Favorites() {
                         </div>
 
                         {/* 官方投保 / 報價 */}
-                        {buyUrl && (
+                        {!hideUnavailablePremium(product) && (product.plan_official_urls ? (
+                          <Link to={detailHref + "#pd-tiers"} className="inline-flex min-h-11 items-center justify-center font-bold text-jade underline">
+                            分計劃睇官網
+                          </Link>
+                        ) : buyUrl && (
                           <a
                             href={buyUrl}
                             target="_blank"
@@ -363,10 +376,10 @@ export default function Favorites() {
                             onClick={(e) => e.stopPropagation()}
                             className="inline-flex items-center justify-center gap-1 text-sm font-bold text-red hover:underline pt-1"
                           >
-                            <span>前往保險公司官方投保 / 報價</span>
+                            <span>{product.quote_method === "adviser" ? "官方計劃及查詢途徑" : "前往保險公司官方投保 / 報價"}</span>
                             <ExternalLink size={12} />
                           </a>
-                        )}
+                        ))}
                       </div>
                     </div>
                   </article>

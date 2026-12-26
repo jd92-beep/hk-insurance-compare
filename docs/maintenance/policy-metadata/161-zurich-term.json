@@ -1,0 +1,60 @@
+{
+  "/docs/brochures/zurich-hk-term-life-01407-et-1026-en.pdf": {
+    "role": "policy",
+    "version": "ZLI-DTL-PRO-LIT-01407-ET-1026 (EN)",
+    "effective_date": null,
+    "note": "英文實體第5、9及11頁：週年日、冷靜期通知、退費起點、移居及支付限制。與中文頁次不同。",
+    "sha256": "4006264e54a5d1a7589fc1f18e06fbaeadf2eb4cd37c2fcc0c8845de630776ff"
+  },
+  "/docs/brochures/zurich-hk-term-life-01410-et-1026-tc.pdf": {
+    "role": "brochure",
+    "version": "ZLI-DTL-PRO-1PB-01410-ET-1026",
+    "effective_date": null,
+    "note": "據實體第1頁核對投保上限及年齡，第2頁核對自殺退費起點，第3頁查冷靜期。",
+    "sha256": "c7cf3424623c0b8b6fc3546a3b4f3a750eadc0d845115d06e7227304323f03e7"
+  },
+  "/docs/brochures/zurich-hk-term-life-02737-et-0425.pdf": {
+    "role": "promotion",
+    "version": "ZLI-DTL-CAP-TNC-02737-ET-0425｜DS-EG-DTL-35P",
+    "effective_date": null,
+    "note": "網址含2026，版本碼尾0425，非固定截止日。須核對活動指定期、申請及簽發；折後另計徵費。",
+    "sha256": "2606ee0cddb35b5a31f2543737a5293698ef4a48ef9d0d812aac47ffb6469fa2"
+  },
+  "/docs/brochures/zurich-hk-term-life-policy-provisions-tc.pdf": {
+    "role": "policy",
+    "version": "ZLI-DTL-PRO-LIT-01407-ET-1026",
+    "effective_date": null,
+    "note": "網售條款，實體第4頁至第10頁為印刷16至22。注意2.3一次性、3.4續保變價、6.15兩年及較遲日起算。",
+    "sha256": "3ebab07bf1164a1c1490f7c6fc3fb18f8f260837b5b9f0b6d5076daf6822058d"
+  },
+  "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-term-life-insurance-plan/factsheet_en.pdf": {
+    "role": "brochure",
+    "cross_check_for": "life-zurich-term",
+    "version": "ZLI-DTL-PRO-1PB-01410-ET-1026 (EN)",
+    "sha256": "f05895e9aa24d070af6d456a36eb16e63ffd3f977e81fdca37c5e7d70c2bcc83",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.zurich.com.hk/en/products/term-life/zurich-term-life-insurance-plan",
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "note": "英文同版，核對繕發年齡、保額上限、末期疾病及自殺退款。"
+  },
+  "https://www.zurich.com.hk/en/products/term-life/zurich-term-life-insurance-plan": {
+    "role": "web",
+    "version": "Zurich Term Life Insurance Plan",
+    "effective_date": null,
+    "note": "登入前頁面核對現行兩年自殺條款，勿採舊快取。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan": {
+    "role": "web",
+    "version": "網上投保｜至安心定期壽險計劃",
+    "effective_date": null,
+    "note": "浮動欄30歲例子未列續保年期，不能當年繳或排序；19歲示例另查備註，核對推廣、投保地域及退費。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

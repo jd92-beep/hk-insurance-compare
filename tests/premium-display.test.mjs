@@ -93,10 +93,10 @@ test('travel CFAR and ordinary cancellation are not the same canonical row', () 
   assert.ok(keys.includes('cancellation'));
   const cfarRow = resolved.matched.find(r => r.key === 'cancellation-cfar');
   const ordinaryRow = resolved.matched.find(r => r.key === 'cancellation');
-  assert.equal(cfarRow.limits[0], 'HK$10,000');
+  assert.equal(cfarRow.limits[0], '來源待核（網站摘要：HK$10,000）');
   assert.equal(cfarRow.limits[1], undefined);
   assert.equal(ordinaryRow.limits[0], undefined);
-  assert.equal(ordinaryRow.limits[1], 'HK$5,000');
+  assert.equal(ordinaryRow.limits[1], '來源待核（網站摘要：HK$5,000）');
 });
 
 test('travel hospital cash and admission deposit are separate rows', () => {
@@ -107,9 +107,9 @@ test('travel hospital cash and admission deposit are separate rows', () => {
   const cash = resolved.matched.find(r => r.key === 'hospital-cash');
   const deposit = resolved.matched.find(r => r.key === 'admission-deposit');
   assert.ok(cash && deposit);
-  assert.equal(cash.limits[0], '每日HK$500');
+  assert.equal(cash.limits[0], '來源待核（網站摘要：每日HK$500）');
   assert.equal(cash.limits[1], undefined);
-  assert.equal(deposit.limits[1], 'HK$10,000');
+  assert.equal(deposit.limits[1], '來源待核（網站摘要：HK$10,000）');
 });
 
 test('a product overview groups identical limit text without losing its source scopes', () => {
@@ -123,8 +123,8 @@ test('a product overview groups identical limit text without losing its source s
   ]);
   const medical = resolved.matched.find(row => row.key === 'medical');
   assert.deepEqual(medical.limits, [
-    '醫療費用（基本）／醫療費用（尊尚）：每宗 HK$10,000；受條款限制；醫療費用（住院）：每日 HK$1,000',
-    'HK$5,000',
+    '醫療費用（基本）／醫療費用（尊尚）：來源待核（網站摘要：每宗 HK$10,000；受條款限制）；醫療費用（住院）：來源待核（網站摘要：每日 HK$1,000）',
+    '來源待核（網站摘要：HK$5,000）',
   ]);
 });
 

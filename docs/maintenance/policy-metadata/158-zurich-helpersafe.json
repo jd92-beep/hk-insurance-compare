@@ -1,0 +1,61 @@
+{
+  "/docs/brochures/zurich-hk-helpersafe-zdh-002-06-2021.pdf": {
+    "role": "policy",
+    "version": "ZDH-002-06-2021",
+    "effective_date": null,
+    "note": "兩語直連同檔。第1節僱員補償、外傭第1至10節、第11節附加。英文第1頁至少6小時、第2頁90日從生效日起算，與中文有異。",
+    "sha256": "1ef454a3df9e9af6a325573b69e44e09cc0931feadb66a7fa247b033225a2d37"
+  },
+  "/docs/brochures/zurich-hk-helpersafe-zdh-003-05-2022c.pdf": {
+    "role": "brochure",
+    "version": "ZDH-003-05-2022C",
+    "effective_date": null,
+    "note": "官網現連含徵費表價，第3頁。標準兩年及特級一年附加費同額，必須按行列核對。",
+    "sha256": "0d55597a0a47de8e55de6fa53d678abc7d56dd4d68584e3d7750062f796021f1"
+  },
+  "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/domestic-helper-insurance/helpersafedhplan_brochure_en.pdf": {
+    "role": "brochure",
+    "cross_check_for": "domestic-helper-zurich",
+    "version": "ZDH-003-05-2022E",
+    "sha256": "8bb11087bc7670891bb9ca84451e4b6202c77e45eeb4ac46c87117b98da66cb3",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.zurich.com.hk/en/products/home/helpersafe-insurance-plan",
+    "pages": [
+      3,
+      4
+    ],
+    "note": "英文官方表同樣列出946、1,798、150、300、300、600、350，另有明確徵費註腳。"
+  },
+  "https://www.labour.gov.hk/tc/faq/cap282a_whole.htm": {
+    "role": "web",
+    "version": "勞工處｜第282章問答",
+    "effective_date": null,
+    "note": "工傷14日、死亡7日，與報保險公司不同。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm": {
+    "role": "web",
+    "version": "勞工處｜強制僱員補償投保",
+    "effective_date": null,
+    "note": "以每宗事故及僱員人數劃分，不是每位僱員的固定賠償。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.zurich.com.hk/en/products/home/helpersafe-insurance-plan": {
+    "role": "web",
+    "version": "Helpersafe｜promotion terms to 2027-01-03",
+    "effective_date": null,
+    "note": "比對優惠須於截止日或以前簽發並生效，並核對特級宣傳上限非第11節獨立上限。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.zurich.com.hk/zh-hk/products/home/helpersafe-insurance-plan": {
+    "role": "web",
+    "version": "「傭易保」｜保障及投保入口 FAQ",
+    "effective_date": null,
+    "note": "浮動一年優惠欄及兩年計劃每年優惠欄與冊子費表未有相同徵費口徑證據。三入口中英文六次直取及頁內點擊遇403，不以推廣示價代替報價。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

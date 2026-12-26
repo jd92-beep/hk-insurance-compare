@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-Deep enrichment script for all travel insurance products.
-Brings all 19 travel products up to 12-16 coverage items with full parity across:
+Historical enrichment for travel records that have not yet been audited.
+The archived, unmatched listing is intentionally excluded. Legacy topics included:
 - Overseas medical & outpatient
 - Follow-up medical (Chinese bonesetter/physio)
 - Emergency medical evacuation & repatriation
@@ -596,112 +596,7 @@ ENRICHED_COVERAGE = {
         }
     ],
 
-    "travel-manulife": [
-        {
-            "item": "海外醫療費用及住院補償",
-            "limit": "優越 HK$1,500,000 / 精選 HK$1,000,000 / 基本 HK$500,000（全項免自負額）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 2,
-            "quote": "海外醫療費用優越計劃高達港幣1,500,000元，實報實銷海外急病或意外醫療支出。"
-        },
-        {
-            "item": "緊急醫療運送及送返",
-            "limit": "不設上限（24小時全球緊急醫療網絡專屬運送服務）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 2,
-            "quote": "緊急醫療運送及遺體運返服務不設賠償金額上限。"
-        },
-        {
-            "item": "回港覆診醫療費用",
-            "limit": "返港後90天內覆診醫療開支高達 HK$50,000（含跌打中醫治療）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 2,
-            "quote": "返港後90天內覆診醫療開支高達港幣50,000元。"
-        },
-        {
-            "item": "個人意外身故及傷殘",
-            "limit": "最高 HK$1,200,000",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 3,
-            "quote": "個人意外身故及永久傷殘保障。"
-        },
-        {
-            "item": "取消旅程 / 縮短旅程保障",
-            "limit": "高達 HK$50,000（嚴重傷病、親屬身故、暴動或天災）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 3,
-            "quote": "因不可預見之指明事故取消或縮短旅程，最高賠償不可退還旅費港幣50,000元。"
-        },
-        {
-            "item": "旅程延誤現金賠償（每滿6小時）",
-            "limit": "每滿6小時延誤賠償 HK$300（最高賠償港幣3,000元）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 3,
-            "quote": "公共交通工具延誤每滿6小時，提供港幣300元現金津貼。"
-        },
-        {
-            "item": "行李延誤應急津貼",
-            "limit": "抵達後行李延誤達6小時，購買必需生活用品最高 HK$1,500",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 4,
-            "quote": "寄艙行李延誤達6小時，購買緊急必需品最高港幣1,500元。"
-        },
-        {
-            "item": "行李及個人物品保障",
-            "limit": "高達 HK$20,000（每件/套物品上限 HK$3,000）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 4,
-            "quote": "個人行李及財物因失竊或損壞，最高賠償額達港幣20,000元。"
-        },
-        {
-            "item": "手提電話及手提電腦保障",
-            "limit": "手提電話損失高達 HK$2,000；手提電腦最高 HK$5,000",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 4,
-            "quote": "手提電話意外損壞或失竊賠償上限為港幣2,000元。"
-        },
-        {
-            "item": "租車自負額保障 (Rental Vehicle Excess)",
-            "limit": "高達 HK$5,000（涵蓋自駕遊車輛碰撞及被盜之保險自負額）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 4,
-            "quote": "旅途中合法租賃私家車碰撞之保險自負額最高賠償港幣5,000元。"
-        },
-        {
-            "item": "業餘極限及休閒運動",
-            "limit": "承保業餘滑雪、水肺潛水（深度30米以內）、滑浪、登山健行等休閒體育",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 5,
-            "quote": "自動承保非專業性之業餘運動。"
-        },
-        {
-            "item": "個人第三者責任保障",
-            "limit": "高達 HK$2,500,000（法定第三者人身傷亡及財物損壞責任）",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 5,
-            "quote": "個人法律責任保障額高達港幣2,500,000元。"
-        },
-        {
-            "item": "現金及旅行證件遺失",
-            "limit": "個人金錢及補領簽證機票費用最高 HK$3,000–HK$5,000",
-            "source_url": "https://www.manulife.com.hk/zh-hk/individual/products/general-insurance/travel-insurance.html",
-            "document_name": "宏利旅遊保障計劃小冊子及保單條款",
-            "page": 4,
-            "quote": "現金及旅行證件損失保障。"
-        }
-    ],
+    # Archived Manulife listing: neither the insurer nor the claimed policy could be established.
 
     "travel-starr": [
         {
@@ -1025,16 +920,19 @@ ENRICHED_COVERAGE = {
     ]
 }
 
-# Apply to products
+# These historical rows are not verified replacements for a policy audit.
+audited = json.loads((REPO_ROOT / "docs/maintenance/policy-audits.json").read_text(encoding="utf-8"))["products"]
 updated_count = 0
 for p in data["products"]:
     pid = p.get("id")
-    if pid in ENRICHED_COVERAGE:
+    if pid in ENRICHED_COVERAGE and pid not in audited:
         p["coverage"] = ENRICHED_COVERAGE[pid]
         updated_count += 1
         print(f"  ✓ Enriched {pid}: now {len(p['coverage'])} items")
 
-with open(DATA_PATH, "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, indent=2)
+if updated_count:
+    with open(DATA_PATH, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
 print(f"🎉 成功深度擴展 {updated_count} 款旅遊保險的細項保障！")

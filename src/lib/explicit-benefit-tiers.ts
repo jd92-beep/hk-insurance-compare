@@ -15,6 +15,12 @@ const ageBand = /^\d+(?:日|歲)?\s*(?:至|–|—|-)\s*\d+歲$/;
 const currency = "(?:HK\\$|HKD|USD|US\\$|港幣|港元|澳門幣|MOP|RMB|CNY|人民幣)";
 const currencyAtStart = new RegExp(`^${currency}\\s*\\d`, "i");
 const amount = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:[萬億])?";
+// A named tier may quote two complete age bands in the same sentence.
+// Require both labels and currencies; never split a general condition at a comma.
+const twoAgeBands = new RegExp(
+  String.raw`^(\d+(?:日|歲)?至\d+歲)\s*(${currency}${amount})，\s*(\d+(?:日|歲)?至\d+歲)\s*(${currency}${amount})$`,
+  "i",
+);
 const exclusion = "不適用|不承保|不保|不包括|無保障";
 const amountAtStart = new RegExp(`^(${currency}\\s*)?(${amount}(?:%|元)?|${exclusion})(?!\\d|[.,]\\d)`, "i");
 const moneyAtStart = new RegExp(`^(?:屬|每(?:保單年度|保險期|宗事故|[年日天週次宗程台部人]|[0-9]+小時)|最高|上限|總額|合計|各|均|為)*\\s*${currency}\\s*\\d`, "i");
@@ -220,7 +226,10 @@ export function explicitBenefitTiers(product: Product, text: string): TierResult
       const qualified = heading ? `${heading}：${value}` : value;
       const row = rows.get(label);
       if (!row) {
-        rows.set(label, { label, value: qualified });
+        const bands = qualified.match(twoAgeBands);
+        rows.set(label, bands ? {
+          label, value: `${bands[1]} ${bands[2]}`, detail: `${bands[3]} ${bands[4]}`,
+        } : { label, value: qualified });
       } else if (continuedAge) {
         row.detail = row.detail ? `${row.detail}；${qualified}` : qualified;
       } else {

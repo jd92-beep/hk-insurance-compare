@@ -1,0 +1,41 @@
+{
+  "/docs/brochures/cigna-hk-plus-medical-0725-tc.pdf": {
+    "role": "brochure",
+    "version": "CA/Brochure/0023/0725_C_GI",
+    "effective_date": null,
+    "note": "香港現行繁體版，並非完整保單；p5 級別、p6 共用上限、p9 折算、p10 續保、pp12–13 不保。",
+    "sha256": "f8a3d439593cf3c13b208a0f02123fc4bf6051b1a24602bd1668d3e7d9a4c03f"
+  },
+  "/docs/brochures/cigna-hk-plus-medical-benefit-schedule-en.pdf": {
+    "role": "brochure",
+    "version": "CA/Brochure/0023/0725_E_GI",
+    "effective_date": null,
+    "note": "與中版同步。p6 Private Nursing 與中文「家中看護」不可擴充解釋，查證正式合約。",
+    "sha256": "c8cabde857b6dc0a49069e7080454fa8ef1ec9cff014cc099e888407ab2c3f83"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/reg-dis/s25d-products-transferred-en.pdf": {
+    "role": "other",
+    "cross_check_for": "topup-cigna-plus",
+    "version": "Section 25D – products transferred, Cigna General to Chubb Insurance",
+    "sha256": "b767253a0777e7c957f2956b0fe2d9212f64fe90c3cd66e0756fff6fa99e5ca7",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.cigna.com.hk/en/reg-dis/s25d-transfer-cigna-general-business-to-chubb",
+    "pages": [
+      1
+    ],
+    "note": "信諾轉讓清單未列 Cigna Plus Medical Plan、Cigna Global Health Options 或 VHIS 系列。已完成的部分業務轉讓不代表全系列已轉。",
+    "effective_date": "2026-12-09"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/zh-hant/product/Plus_brochure_TC.pdf": {
+    "role": "brochure",
+    "cross_check_for": "topup-cigna-plus",
+    "version": "CA/Brochure/0023/0623_C_GI",
+    "sha256": "5a976127126d160acc7775c0b8fadec55837153b76d38a207c5f82f412702b3d",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/plus",
+    "pages": [
+      14
+    ],
+    "note": "舊版產品冊，非目前香港產品頁下載版本。以 0725_C_GI 為準。"
+  }
+}

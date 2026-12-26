@@ -20,7 +20,7 @@ type StatusKind = "full" | "partial" | "quote";
 
 function statusOf(row: LedgerRow): { kind: StatusKind; label: string } {
   if (row.withPremium >= row.products) return { kind: "full", label: "保費較齊" };
-  if (row.withPremium <= 1) return { kind: "quote", label: "多為即時報價" };
+  if (row.withPremium <= 1) return { kind: "quote", label: "公開保費資料較少" };
   return { kind: "partial", label: "部分公開" };
 }
 

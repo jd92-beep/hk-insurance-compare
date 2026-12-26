@@ -26,6 +26,36 @@ export interface Citation {
   url: string;
 }
 
+/** A dated, reproducible observation, not a tariff for price sorting. No personal data. */
+export interface PremiumSample {
+  /** A worked example in a brochure, not a general premium schedule. */
+  illustration?: true;
+  method: "official-calculator" | "published-table" | "form-default" | "official-display";
+  checked: string;
+  source: string;
+  scenario: string;
+  conditions: string;
+  currency: "HKD" | "USD";
+  rows: Array<{
+    plan: string;
+    /** Exact selector name when the plan label also describes an option. */
+    tier?: string;
+    /** A verified extra duration/household in the rate grid, not a headline comparison price. */
+    tariffOnly?: true;
+    /** When a variant uses its own official quotation page. */
+    source?: string;
+    /** Reviewed PDF rows, keyed by the evidence version rather than a mutable array index. */
+    evidence?: Partial<Record<"age30" | "age55" | "age59" | "age60" | "noAge", string>>;
+    age30?: number;
+    /** Used for the last new-business age where a 60-year-old cannot apply. */
+    age55?: number;
+    age59?: number;
+    age60?: number;
+    /** Form did not ask age. Never duplicate this into the age columns. */
+    noAge?: number;
+  }>;
+}
+
 export interface Product {
   id: string;
   category: string;
@@ -37,6 +67,13 @@ export interface Product {
   coverage: CoverageItem[];
   premium_range: string;
   premium_available: boolean;
+  /** One explicitly scoped illustration; not a starting price or a personal quote. */
+  premium_example_basis?: string;
+  premium_sample?: PremiumSample;
+  /** Additional official quotes with their own channel, assumptions and date. */
+  premium_trials?: PremiumSample[];
+  /** Product/adviser contact page, not an instant online quotation engine. */
+  quote_method?: "adviser";
   premium_notes: string;
   key_terms: string[];
   exclusions: string[];
@@ -56,12 +93,23 @@ export interface Product {
   discounted_price?: number;
   /** Candidate official destination; not proof of current availability. */
   official_buy_url?: string;
+  /** Explicit product destinations by certificate root or exact non-VHIS tier name. */
+  plan_official_urls?: Record<string, string>;
   /**
    * Optional site-record lifecycle. Absent = unknown — not proof the product
    * is currently on sale or that any document was re-verified.
    */
   /** Explicit partial-review limitations; never a blanket freshness badge. */
   review_notes?: string[];
+  /** No identified Hong Kong policy. Not evidence of either sale or withdrawal. */
+  identity_unconfirmed?: boolean;
+  /** Only servicing/claims procedures verified; not new-business terms or a quote. */
+  service_only?: boolean;
+  /** Editorial scope note. Not a policy quotation or a sale confirmation. */
+  note?: string;
+  show_scope_note?: boolean;
+  /** Old, incorrectly classified record; never another policy or quote. */
+  canonical_product_id?: string;
   record_status?: "active" | "unverified" | "discontinued" | "archived";
   last_verified_at?: string | null;
   source_document_version?: string | null;

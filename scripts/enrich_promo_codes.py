@@ -1,6 +1,9 @@
+"""Historical promotional snapshots. Not evidence for a current policy."""
 import json
+from pathlib import Path
 
-path = 'public/data/insurance-data.json'
+path = Path("public/data/insurance-data.json")
+audited = json.loads(Path("docs/maintenance/policy-audits.json").read_text(encoding="utf-8"))["products"]
 with open(path, 'r', encoding='utf-8') as f:
     d = json.load(f)
 
@@ -58,12 +61,14 @@ promo_updates = {
 count = 0
 for p in d['products']:
     pid = p.get('id')
-    if pid in promo_updates:
+    if pid in promo_updates and pid not in audited:
         p['promo'] = promo_updates[pid]
         count += 1
         print(f"Updated promo for {pid}: {p['promo']['tag']} | {p['promo']['code']}")
 
-with open(path, 'w', encoding='utf-8') as f:
-    json.dump(d, f, ensure_ascii=False, indent=2)
+if count:
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(d, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
-print(f"Enriched {count} products with verified market codes.")
+print(f"Enriched {count} products with historical codes. Check terms and availability before use.")

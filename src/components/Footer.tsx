@@ -22,8 +22,9 @@ export default function Footer() {
             <Link to="/" className="inline-flex items-center gap-2 text-xl font-bold text-white">
               <img src="/brand/logo-mark-sm.png" alt="" width={36} height={36} />保險明選
             </Link>
-            <p className="mt-4">整理香港保險公司嘅公開資料，<br />唔賣保險，亦唔收轉介費。</p>
-            {data && <p className="mt-4">{insurers.length} 間公司，{products.length} 份產品檔案<br />資料快照：{generatedAt}</p>}
+            <p className="mt-4">整理香港保險公開資料，<br />提供資料比較，唔提供個人投保建議。</p>
+            <Link to="/about#disclosure" className="inline-flex min-h-11 items-center font-bold text-white underline underline-offset-4">收費及利益披露</Link>
+            {data && <p className="mt-4">{insurers.length} 間公司，{products.length} 份產品檔案<br />目錄整理日期：{generatedAt}<br />個別核對日期見產品頁。</p>}
           </div>
           <nav aria-label="頁尾保險類別">
             <Link className="font-bold text-white hover:underline" to="/categories">全部保險類別</Link>

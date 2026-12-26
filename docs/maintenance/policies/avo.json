@@ -1,0 +1,2336 @@
+{
+  "schema_version": 1,
+  "insurer": "Avo",
+  "insurer_zh": "Avo 保險",
+  "products": [
+    {
+      "id": "home-avo",
+      "name": "Avo 家居保障",
+      "category": "home",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "67項保障按自住、租客、出租分列；修正過往索償門檻、家傭與寵物限制、欠租條件及分數。以官網實際切換三種身份，加入基本及升級六個年費，核對預設選項及分頁。 自住及租客的美食家保障列明餐廳須持牌或獲許可；補接寵物、家傭、境外責任、食物中毒、停課及兒童住院等24個給付條件。 按HOM-T第2.1.4項及共用保單補列租客責任與純租約例外；HOM-L自選租金損失包含家居財物事故，記明須單一租客、按金、最低損失、判決及多名租客限制。情境分數須同時有金額及適用條件連結。 寵物意外死亡第4.1.2項連同所有指定事故及每隻金額整段標示；同頁相近文字屬另一項，不以孤立句末定位。 出租業主選項直接列第6.3節不足1個月租金及多名租客一般不保，補鄰近物業、指定死亡情況和保存租務紀錄／及時追討先決條件，租金上限不代替實際給付。 同一選項亦保留租賃損失觸發及紀錄條件。",
+      "limits": "未輸入地址或個別樓宇資料，徵費及折扣未確認。自負額按個案變動，不能用最低值評分。4條網頁位置已實查，另121個 PDF 引用逐項開啟，含全部67個左欄標題。",
+      "status": "active",
+      "version": "自住、租客、出租業主保障概要及共用保單條款（01082026）",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.heyavo.com/zh-hk/products/home"
+      ],
+      "premium_examples": [
+        {
+          "field": "premium_sample",
+          "method": "official-calculator",
+          "checked_at": "2026-12-20",
+          "scenario": "年繳 · 按住所用途切換，保留各方案預設保障。",
+          "conditions": "未填物業資料或優惠碼，未確認是否包括徵費。最高保障額及自選組合另行報價。",
+          "source": "https://www.heyavo.com/zh-hk/products/home",
+          "rows": 6,
+          "sha256": "5020e2900f8bafd0f6a8c70148a60aa6f1e032cbd0065bccf2471cf254d848cd"
+        }
+      ],
+      "certifications": {},
+      "catalogue_sha256": "9e3b7506ad8b1798c7f00a82e391ac12e674e48138d7d6ade2f301e424003f83",
+      "field_hashes": {
+        "id": "9dec85d0d4608a31a32f6100ad7ccd002bf4f9ea79e9c4349be7714fe2014c38",
+        "category": "58695d278ec15833c2ff83f37fa90b05fc3418ad22a91b5f26851f54c26be52a",
+        "insurer": "bb19d2d4cd5dd53442e38dbb46f68422cbbe366eec588f362799ebaefd647512",
+        "insurer_zh": "4ca365d215c37fea18fed305e2e82dba9d1ef3d291e3f0f7079ad2eecc500b30",
+        "product_name": "50515bd89a48bf06110d4b84152ee4e994e7a663703396f6746d7cfe22c9d17c",
+        "product_name_zh": "93d9f2521adbed4c084c9db941819cc02d062f4b335d68a8dc3deb3a223decfd",
+        "plan_tiers": "9c947fd813baac2f38eb8d906b4df242cf572e161b907aa5ae18ef8ba43ec226",
+        "premium_range": "7fe8baef41e1204494ff7cda9592730e3793565216d17f8385dcd32d54c043fb",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "9d2a57ac059a93390d5a28c23644660d32047a95873b7cf8f77323040b423a2d",
+        "key_terms": "dae55ec9bf80d04ec0e86a291dc62876275e5f69f66c6e85e102bc75b77aaa21",
+        "exclusions": "fcf1f6b870ffd392987655d281b1c5ef1c4b38c2760ef6165e159ba3418e66c6",
+        "source_urls": "be621a7a7959a8278389913016a4997c916e04717ad2ae99a4aea2178151a96b",
+        "documents_found": "d497c768b8334baa5e4d408b43b9800b9dfda02de2947c1111edf49a9d297cd1",
+        "official_buy_url": "96caf3c5222e1aff19fe7b906be9fc0571017f2c16e6b78a3dccd6a5112e962b",
+        "review_notes": "dcbd5f3a9cae468ff78033964a40ff9f4b7a9b6e3e5a69a25829c260130c8123",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "source_document_version": "86e63a99044f8179d496f7cede39464f0709cd9d05a555c3682e69dac1cd0aad",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "note": "7746c0d23c1912822179c1bfeb5f32a390fbf5f91e33490eb62fc4e2a12e2e76",
+        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+      },
+      "documents": [
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_zh&plan=HOM-L",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "POL-PES-01082026-HOC-E",
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": "第1頁文件代碼 POL-PES-01082026-HOC-E；代碼不等於生效日期。 個人保單及批註可能不同。 已保存相同文件的本地鏡像。"
+        },
+        {
+          "local_path": "/docs/brochures/avo-home-hom-o-policy-zh.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_zh&plan=HOM-O",
+          "source_url": "https://www.heyavo.com/zh-hk/products/home",
+          "sha256": "d61d46f7a73d0cf1f8b6054a9940ee020ea644b924885f99b465f86124b8c194",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "POL-PES-01082026-HOC-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[13]",
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[1]",
+            "citations[20]",
+            "citations[21]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "citations[2]",
+            "citations[30]",
+            "citations[31]",
+            "citations[32]",
+            "citations[33]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
+            "citations[3]",
+            "citations[40]",
+            "citations[41]",
+            "citations[42]",
+            "citations[43]",
+            "citations[44]",
+            "citations[45]",
+            "citations[46]",
+            "citations[47]",
+            "citations[48]",
+            "citations[4]",
+            "citations[50]",
+            "citations[51]",
+            "citations[52]",
+            "citations[53]",
+            "citations[54]",
+            "citations[55]",
+            "citations[56]",
+            "citations[57]",
+            "citations[58]",
+            "citations[59]",
+            "citations[5]",
+            "citations[60]",
+            "citations[61]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[17]",
+            "coverage[19]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[22]",
+            "coverage[26]",
+            "coverage[27]",
+            "coverage[28]",
+            "coverage[29]",
+            "coverage[35]",
+            "coverage[47]",
+            "coverage[48]",
+            "coverage[49]",
+            "coverage[50]",
+            "coverage[51]",
+            "coverage[55]",
+            "coverage[56]",
+            "coverage[57]",
+            "coverage[58]",
+            "coverage[5]",
+            "coverage[65]",
+            "coverage[66]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "exclusions[5]",
+            "exclusions[6]",
+            "exclusions[7]",
+            "exclusions[8]",
+            "key_terms[0]",
+            "key_terms[10]",
+            "key_terms[12]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "premium_notes",
+            "source_urls[4]"
+          ],
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ],
+          "note": "第1頁文件代碼 POL-PES-01082026-HOC-E；代碼不等於生效日期。 個人保單及批註可能不同。",
+          "references": {
+            "citations[0]": {
+              "page": 13,
+              "target": "key_terms[0]",
+              "record_sha256": "f4b1f5c64e25ff12242c7d2d4b57a02640bd29e0c25e92293b4cab054eeef5ed"
+            },
+            "citations[1]": {
+              "page": 16,
+              "target": "key_terms[1]",
+              "record_sha256": "55fec042256f65db17f81c658c674fec49786e58e41fedfb9db00551405b5e20"
+            },
+            "citations[2]": {
+              "page": 4,
+              "target": "key_terms[2]",
+              "record_sha256": "5a55787f7e9b922c0e5ba6f62262993dd8c4eb313b3d8484f7d108429383e3f1"
+            },
+            "citations[3]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "3fa73427dc7c263983c1c32d0f5b5a664d9ce1d19b886f4b23bc23638f4aadbe"
+            },
+            "citations[4]": {
+              "page": 8,
+              "target": "key_terms[4]",
+              "record_sha256": "dc4f2fe9fc145664c73efae5f5af0513c51684e9c2313e9def4fcd5a109b4f3a"
+            },
+            "citations[5]": {
+              "page": 10,
+              "target": "key_terms[5]",
+              "record_sha256": "3dc69b6663b7babac4f69d8103b491dad9ffdcbac4b701825282a0e9f593a510"
+            },
+            "citations[6]": {
+              "page": 11,
+              "target": "key_terms[6]",
+              "record_sha256": "e64071835ba648afc677ab96edfbb44a164d4f51f3cbca7ffec0bb4145b87c62"
+            },
+            "citations[7]": {
+              "page": 11,
+              "target": "key_terms[7]",
+              "record_sha256": "794ea85f7fedc21ff2d763ed094dda60e041a80e5f1abb70122871dcd2818d08"
+            },
+            "citations[8]": {
+              "page": 6,
+              "target": "exclusions[0]",
+              "record_sha256": "55d9fdc95c62160dc8b77f0c6f58c6060c2e01ddaa2d6860c02e843a03e280e1"
+            },
+            "citations[9]": {
+              "page": 6,
+              "target": "exclusions[1]",
+              "record_sha256": "629ab2220a22d2181d820c52e4fcd3f5009c12a05fcd58e22d2b009ac95565ce"
+            },
+            "citations[10]": {
+              "page": 6,
+              "target": "exclusions[2]",
+              "record_sha256": "adea3fdbc374198e51a380011156d95ec360093916bd396edae831ae849b7234"
+            },
+            "citations[11]": {
+              "page": 12,
+              "target": "exclusions[3]",
+              "record_sha256": "e4c4c7576c87ed33db52a3996acaeba856d67be640df55420d632d9c7a5defac"
+            },
+            "citations[12]": {
+              "page": 8,
+              "target": "exclusions[4]",
+              "record_sha256": "54b7537f6641f8406a0edf9364eea3ac4c8a1071db9aa454f5540678e07d0cd4"
+            },
+            "citations[13]": {
+              "page": 3,
+              "target": "key_terms[8]",
+              "record_sha256": "c0fe7dd9d9ec685fb468c8efbec14206b538a54babdf4e35d97f992ed3a5ebff"
+            },
+            "citations[14]": {
+              "page": 8,
+              "target": "key_terms[9]",
+              "record_sha256": "72f14b6873a3432eea29da373d1bbd1c0696567dd9f22dee606dadbcf0e1ee33"
+            },
+            "citations[15]": {
+              "page": 6,
+              "target": "exclusions[5]",
+              "record_sha256": "ddb8bc8359337f8c78a16bc3dc716abde8269ae3d5363874d53ae15564ef6157"
+            },
+            "citations[16]": {
+              "page": 6,
+              "target": "exclusions[6]",
+              "record_sha256": "be4f5e06dae26ceb0e20e86a758bf7ce0066437fdf8e620f4157cb900adc943a"
+            },
+            "citations[17]": {
+              "page": 6,
+              "target": "exclusions[7]",
+              "record_sha256": "5f01f2ae4bf4b25e12637780855c2b2f3613a1eb7b9472184f1425f417067956"
+            },
+            "citations[18]": {
+              "page": 4,
+              "target": "key_terms[10]",
+              "record_sha256": "b71fe95ee323d3304fb63cf510e18abdd9639901a144651af5c855a77d682fa3"
+            },
+            "citations[20]": {
+              "page": 10,
+              "target": "key_terms[12]",
+              "record_sha256": "ec920e1f0183cd2ceb917c92ede4277e71c3ae50d7e8e36df6cdc151a3efdef0"
+            },
+            "citations[21]": {
+              "page": 15,
+              "target": "premium_notes",
+              "record_sha256": "f7c29d85d05b2f93a60f40b302fe738140af74fe9d07809fea247c98b23b27fc"
+            },
+            "citations[25]": {
+              "page": 5,
+              "target": "coverage[5]",
+              "record_sha256": "1617b52cb3774ceeb17574b318bbf61f19b1e47c46cd18a55de003c5e4cc0590"
+            },
+            "citations[26]": {
+              "page": 5,
+              "target": "coverage[35]",
+              "record_sha256": "ad3e21cbf623c4aabb20df0dba847e9f9bd6610de42ac266cd9a2eb9566216df"
+            },
+            "citations[27]": {
+              "page": 3,
+              "target": "coverage[5]",
+              "record_sha256": "71c639609114aa02637fd5d1118ae77b1e014a56d8f3dbfacbe6de6d7b141b24"
+            },
+            "citations[28]": {
+              "page": 3,
+              "target": "coverage[35]",
+              "record_sha256": "373a871baea1890a147da52907ac0a5e9c27eb6bd6feb5a48058510689355c8b"
+            },
+            "citations[29]": {
+              "page": 6,
+              "target": "coverage[17]",
+              "record_sha256": "9900e28614c8584a875136a53c2235f89875d8c4f9b878f3999e0500cb45e00d"
+            },
+            "citations[30]": {
+              "page": 6,
+              "target": "coverage[47]",
+              "record_sha256": "a1be485b05290b08a71df4cbf0e803837d3b463ae591fecd5682fa303af017a4"
+            },
+            "citations[31]": {
+              "page": 7,
+              "target": "coverage[19]",
+              "record_sha256": "f7877265d2dc28a30b43622b0209b0f007ea2d5a23f15491f6e89cd783077e74"
+            },
+            "citations[32]": {
+              "page": 7,
+              "target": "coverage[48]",
+              "record_sha256": "73444089da215af43835181a12d5141d4cc1b77bb3aaefb996ce72bbd1d7773b"
+            },
+            "citations[33]": {
+              "page": 7,
+              "target": "coverage[20]",
+              "record_sha256": "de3e90c2612a8af16bd19e94a8f60002ea553ea8ddb0da195c47e6ae73d3ebbb"
+            },
+            "citations[34]": {
+              "page": 7,
+              "target": "coverage[49]",
+              "record_sha256": "0cf16f091cda496e436954e16e6e56a4ba7352d606d9bc6e82495bedd285c83e"
+            },
+            "citations[35]": {
+              "page": 8,
+              "target": "coverage[20]",
+              "record_sha256": "37ac48e3e0a5ea393cd62f715755e3894fac924d3ccb61d180c1f13ca72f3279"
+            },
+            "citations[36]": {
+              "page": 8,
+              "target": "coverage[49]",
+              "record_sha256": "9261f6851ce29a861bd99e459106a8d5ac27e8f414fb5a1ece5caffef645ce80"
+            },
+            "citations[37]": {
+              "page": 8,
+              "target": "coverage[21]",
+              "record_sha256": "2f88620de555d6888bf8467ee5fbb597b15cabd69dd2ef9d1cb612b352add83e"
+            },
+            "citations[38]": {
+              "page": 8,
+              "target": "coverage[50]",
+              "record_sha256": "477991b0599b8800e457e008ba0031d8366d24952f2633e9a9ce70b5bafaef74"
+            },
+            "citations[39]": {
+              "page": 9,
+              "target": "coverage[22]",
+              "record_sha256": "84e255e9e5958ee99d4168b8a32b7f58111461812e2faecfaf667ed6db66f3d3"
+            },
+            "citations[40]": {
+              "page": 9,
+              "target": "coverage[51]",
+              "record_sha256": "4ddd8540491a19751a6c26ea2a9d011771477fdea039e30ab308c4d48141d7cf"
+            },
+            "citations[41]": {
+              "page": 9,
+              "target": "coverage[22]",
+              "record_sha256": "6af79254667110b3d825059a578910180f528f54753eb80b5e34b7b7b5a897f4"
+            },
+            "citations[42]": {
+              "page": 9,
+              "target": "coverage[51]",
+              "record_sha256": "5e733d7bee51b9ad15f3dcdd577dec5624d898652edeee8b7ebf1710d4cf6735"
+            },
+            "citations[43]": {
+              "page": 9,
+              "target": "coverage[26]",
+              "record_sha256": "93cd83ac74cac4bd709b0619cdfe294f66f5ce258156c880f3ef7201c3e1818a"
+            },
+            "citations[44]": {
+              "page": 9,
+              "target": "coverage[55]",
+              "record_sha256": "e3644e7f5684a81b9c1801786db67a75db7d3fe111451d0e40b2dd33e3c345b1"
+            },
+            "citations[45]": {
+              "page": 10,
+              "target": "coverage[27]",
+              "record_sha256": "c67056fa8602f523aa8e824761332ea67c19967ed616ac0db6fe1dc3a3559282"
+            },
+            "citations[46]": {
+              "page": 10,
+              "target": "coverage[56]",
+              "record_sha256": "305fb3fc78e5bf4a78f7238e9af0064632ea797b15fd0121a52d6796fdc33975"
+            },
+            "citations[47]": {
+              "page": 10,
+              "target": "coverage[28]",
+              "record_sha256": "f24ff973413ee6d44ea96e6b17c2a07858ee50e542d2e0e3c1286a009b18f526"
+            },
+            "citations[48]": {
+              "page": 10,
+              "target": "coverage[57]",
+              "record_sha256": "4fab253708a72ca576b611c329194ccb9c7aff0b99308a54a86b287904fa82a6"
+            },
+            "citations[50]": {
+              "page": 7,
+              "target": "coverage[58]",
+              "record_sha256": "10a047aba4a31157f1e050767df78cd69654723fd0f18b80f9dee9afaa1b74b5"
+            },
+            "citations[51]": {
+              "page": 11,
+              "target": "coverage[29]",
+              "record_sha256": "d91e0c10c2c356dca3448265546340ed3688937c604ffb2259740048744bc35c"
+            },
+            "citations[52]": {
+              "page": 11,
+              "target": "coverage[65]",
+              "record_sha256": "8ccacff5853d443b08b83f5406161d0418a45e5b5c06b416145da726f363fed9"
+            },
+            "citations[53]": {
+              "page": 11,
+              "target": "exclusions[8]",
+              "record_sha256": "721815346e4424ebcd4c0dd0c4937c9c104bf527be60cbaa12846e5ea1f235e9"
+            },
+            "citations[54]": {
+              "page": 10,
+              "target": "coverage[66]",
+              "record_sha256": "d00a697429cf6ea5215cdab95d006817c2a0a045b23dd75d2ea5f335c1775848"
+            },
+            "citations[55]": {
+              "page": 10,
+              "target": "coverage[66]",
+              "record_sha256": "781d72428799d5cf2c39e076ab1f4d774adfa06c6a0158ae0bf5822e9a7fd094"
+            },
+            "citations[56]": {
+              "page": 11,
+              "target": "coverage[66]",
+              "record_sha256": "2615844bcd5b571973ef2e55709c87237cb4a793c48deaf8f96549c56ebe9c69"
+            },
+            "citations[57]": {
+              "page": 11,
+              "target": "coverage[66]",
+              "record_sha256": "d6bcb7cfa757225907cef7580e5e0a29964e97d8ec1535c564201bed1ca1fa27"
+            },
+            "citations[58]": {
+              "page": 10,
+              "target": "coverage[66]",
+              "record_sha256": "b47fc586f37f6259bc3d1c2ad276d8d7ffdc183e74f987a9c11f4505874a399c"
+            },
+            "citations[59]": {
+              "page": 11,
+              "target": "coverage[66]",
+              "record_sha256": "f6a047cc06f1d1ea01c7b4cd433df94f1ba0af4fed387b6a2833a2a3f637803f"
+            },
+            "citations[60]": {
+              "page": 11,
+              "target": "key_terms[6]",
+              "record_sha256": "407dd662510ad06e1b36b0ace12aeb03962517a85902b4ee31b55f92c5e9a37b"
+            },
+            "citations[61]": {
+              "page": 11,
+              "target": "key_terms[6]",
+              "record_sha256": "f752b3be2791549989614a4d9752c7a8c80178fe859b34287fcb3d7ba6e3a87c"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-home-hom-l-benefits-zh.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-L",
+          "source_url": "https://www.heyavo.com/zh-hk/products/home/landlord",
+          "sha256": "12e52953fd6105db862b64375690f92c908ee9454d7da004003ae52a25e1b8e9",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "BEN-PES-01082026-HLC-E",
+          "role": "other",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "coverage[59]",
+            "coverage[60]",
+            "coverage[61]",
+            "coverage[62]",
+            "coverage[63]",
+            "coverage[64]",
+            "coverage[65]",
+            "coverage[66]",
+            "source_urls[6]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "第1頁文件代碼 BEN-PES-01082026-HLC-E；代碼不等於生效日期。",
+          "references": {
+            "coverage[59]": {
+              "page": 1,
+              "target": "家居財物（出租業主）",
+              "record_sha256": "75ea730ee0ef2d82661174cb68fe3216a7ae32fbd3ccf57d936768287cc64e36"
+            },
+            "coverage[60]": {
+              "page": 1,
+              "target": "貴重物品（出租業主）",
+              "record_sha256": "bfea43116260731f4ebb25fca7c2fcbc813949de9236fa04a7f400b6579e7ad9"
+            },
+            "coverage[61]": {
+              "page": 1,
+              "target": "家用電器（出租業主）",
+              "record_sha256": "918a08e5d6de23debf6c7534b44c7936ae1afe7ff800e064071f5c59e99dccfc"
+            },
+            "coverage[62]": {
+              "page": 1,
+              "target": "清理碎礫（出租業主）",
+              "record_sha256": "4ed6b66664a7de780084df828afbd304fedbf0bfbd16222cdd8ee90b42e05381"
+            },
+            "coverage[63]": {
+              "page": 1,
+              "target": "室外家居財物（出租業主）",
+              "record_sha256": "f55c9439f81fba93af5c92b47236e158b4d2808d8e9f2d29c8c80d41e317ba41"
+            },
+            "coverage[64]": {
+              "page": 1,
+              "target": "法律責任（出租業主）",
+              "record_sha256": "a0d16b18fffd68ed325fab64e21f2e243cdbd67e2989218b9195912e2c10dc7c"
+            },
+            "coverage[65]": {
+              "page": 1,
+              "target": "樓宇意外損失（出租業主）",
+              "record_sha256": "53ab5cfc263f33b9cea1b644606fa678932c3c6b9be36baf9d66d9cc409ae19f"
+            },
+            "coverage[66]": {
+              "page": 1,
+              "target": "租金損失（出租業主）",
+              "record_sha256": "523b83a0dac8bb9e22973690322598f7739ce6eb6f531bb3536d9a02f573f867"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-home-hom-o-benefits-zh.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-O",
+          "source_url": "https://www.heyavo.com/zh-hk/products/home",
+          "sha256": "c7cfc8d788697b6e787ed280b61f6a1adbeb66173a72f84eeb3eca5251203678",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "BEN-PES-01082026-HOC-E",
+          "role": "other",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "coverage[0]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[15]",
+            "coverage[16]",
+            "coverage[17]",
+            "coverage[18]",
+            "coverage[19]",
+            "coverage[1]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[22]",
+            "coverage[23]",
+            "coverage[24]",
+            "coverage[25]",
+            "coverage[26]",
+            "coverage[27]",
+            "coverage[28]",
+            "coverage[29]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "第1頁文件代碼 BEN-PES-01082026-HOC-E；代碼不等於生效日期。",
+          "references": {
+            "coverage[0]": {
+              "page": 1,
+              "target": "家居財物（自住）",
+              "record_sha256": "dad454d6bf2016173ede64db2dbf4567262b932222b209ddad8915f84c3b9acd"
+            },
+            "coverage[1]": {
+              "page": 1,
+              "target": "貴重物品（自住）",
+              "record_sha256": "bdf01a5f0216be7c273b8db7f112963600f7cdcfe6b92671d374d16975d9f671"
+            },
+            "coverage[2]": {
+              "page": 1,
+              "target": "家用電器（自住）",
+              "record_sha256": "df4b950b0a455e0ba1f49c6e7318391b6cc8766b7925e4c175e89e2b41c7a914"
+            },
+            "coverage[3]": {
+              "page": 1,
+              "target": "清理碎礫（自住）",
+              "record_sha256": "950a3642149c1433f0cae7be23c5adf7cc08128736d7bb6643f02f3deec6fb90"
+            },
+            "coverage[4]": {
+              "page": 1,
+              "target": "臨時居所（自住）",
+              "record_sha256": "ae4ca3b5b8a185bfd8395ca76733266799d42a8935b7c1a32b3ae9f30884ef64"
+            },
+            "coverage[5]": {
+              "page": 1,
+              "target": "寵物臨時居所（自住）",
+              "record_sha256": "efb888dc19fb7fc973f45b29ff4793a5b8c69a1c327a41eceab487da279254ce"
+            },
+            "coverage[6]": {
+              "page": 1,
+              "target": "現金及信用卡盜用（自住）",
+              "record_sha256": "185a897d366ac063b3dc5c9f83ead4154e82a8867ea4f32322c9e2e60a34185e"
+            },
+            "coverage[7]": {
+              "page": 1,
+              "target": "補領信用卡及個人文件（自住）",
+              "record_sha256": "ac072c39527a132e7c64e9053fcf2864ef705f2ee88d5422911a2539d3973b43"
+            },
+            "coverage[8]": {
+              "page": 1,
+              "target": "鎖匙更換（自住）",
+              "record_sha256": "adfd377616b8d88bdc7dfb67f1fb528ea7c2578524f4af3f0df36acbc598e508"
+            },
+            "coverage[9]": {
+              "page": 1,
+              "target": "窗戶、鎖及鎖匙更換（自住）",
+              "record_sha256": "7d93b6ced87e7597966405e885e0b18abc097fb37e52676d7df03e27c2b46a69"
+            },
+            "coverage[10]": {
+              "page": 1,
+              "target": "公共事業故障（自住）",
+              "record_sha256": "c5e27a83fd3212b41ce0b2196ae2270179bfe18c3ab42133f9f946fec2430141"
+            },
+            "coverage[11]": {
+              "page": 1,
+              "target": "冷藏食物（自住）",
+              "record_sha256": "b3547ed7f013ddc311fb7911766ee7f2ed3120f53cf59dadcd8c3c9a3d81b2a0"
+            },
+            "coverage[12]": {
+              "page": 1,
+              "target": "酒類飲品（自住）",
+              "record_sha256": "da7e71dee04571ffaee50b6bb9755e88e561fd98dd5c8777ffc67b860ab7c4f6"
+            },
+            "coverage[13]": {
+              "page": 1,
+              "target": "個人電腦及遊戲主機（自住）",
+              "record_sha256": "07eacad72ac6e295a9a9836836cf8f676a028777669a8cce0ee61563ebf6a40f"
+            },
+            "coverage[14]": {
+              "page": 1,
+              "target": "全球個人物品（自住）",
+              "record_sha256": "a302e58506187b316ce09e5c52baf6a1f601c0d72bdbba502ce059f8046f63de"
+            },
+            "coverage[15]": {
+              "page": 1,
+              "target": "室外家居財物（自住）",
+              "record_sha256": "ac681d035007bb4885af6cc95ac926bd6c61c7a4631b4f969d412e7eca43ce55"
+            },
+            "coverage[16]": {
+              "page": 2,
+              "target": "家中辦公室設備（自住）",
+              "record_sha256": "b183001e54420d2850152d9998befabffbbd5bdd7a98031b559893e7a9f42f24"
+            },
+            "coverage[17]": {
+              "page": 2,
+              "target": "家傭個人物件（自住）",
+              "record_sha256": "e5cba05e9ad700e77f86c62d2b15b246e22548bc8a1d753f1cf678f09ef6ef51"
+            },
+            "coverage[18]": {
+              "page": 2,
+              "target": "法律責任（自住）",
+              "record_sha256": "5c53ab527e234b6889449073c1f392ba9ea4b24a84574089ddc85f5ffa1a7085"
+            },
+            "coverage[19]": {
+              "page": 2,
+              "target": "全球性個人法律責任（自住）",
+              "record_sha256": "b2a72ec53f97c045173e7186ed5c75e34ee888a4f44cc951b6fbe5f8ad1b2b9a"
+            },
+            "coverage[20]": {
+              "page": 2,
+              "target": "家傭全球性個人法律責任（自住）",
+              "record_sha256": "e3da72d5b4cab51940c0529e89ab34bd7f39ee3af08437324416fa36c14ca7ea"
+            },
+            "coverage[21]": {
+              "page": 2,
+              "target": "寵物主人法律責任（自住）",
+              "record_sha256": "f47feb040316a7f0e47bba4c5f11a2dcfcd8c03f920a946c0399756c1d5bafa0"
+            },
+            "coverage[22]": {
+              "page": 2,
+              "target": "食物中毒（自住）",
+              "record_sha256": "3f5bef2f30a50d3100b24a94bec0354d5675f263b8e06f8a8449379766f946d0"
+            },
+            "coverage[23]": {
+              "page": 2,
+              "target": "人體工學受傷（自住）",
+              "record_sha256": "357c424bbca81a67825a00e85342365750c812a0aa2f901c8117ae08cc3383af"
+            },
+            "coverage[24]": {
+              "page": 2,
+              "target": "精神健康治療（自住）",
+              "record_sha256": "d37c94874018875a4bbb1024e54f88625b83d3440588b10e14ff538f643d144f"
+            },
+            "coverage[25]": {
+              "page": 2,
+              "target": "意外死亡（自住）",
+              "record_sha256": "19616535b7882f75ea62cd2ed534fb97e08bb062de1ade8a77083a655312a63d"
+            },
+            "coverage[26]": {
+              "page": 2,
+              "target": "寵物意外死亡（自住）",
+              "record_sha256": "a6465323425e8283360bc098ba0fda7c88cb7ccc19ac328581a45b3c477ccaba"
+            },
+            "coverage[27]": {
+              "page": 2,
+              "target": "學校停課津貼（自住）",
+              "record_sha256": "75e1bad86d0efdc9c22b24eff84a2b9a8b38d56f70cdd2476d8b4c87b8017ac3"
+            },
+            "coverage[28]": {
+              "page": 2,
+              "target": "學校意外住院現金（自住）",
+              "record_sha256": "9b4618597ec96103418b4ac08f1574430d51d900fad73ae6f8040681522f1764"
+            },
+            "coverage[29]": {
+              "page": 2,
+              "target": "樓宇意外損失（自住）",
+              "record_sha256": "783a882dfa0e533425c4f8ad08a2c46df50d2278ba867766f9e48bfc8f04cdce"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-home-hom-t-benefits-zh.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-T",
+          "source_url": "https://www.heyavo.com/zh-hk/products/home",
+          "sha256": "122f3fde68a75b482804caaba51680613556c8c66f82990ef6c546ec4e342b18",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "BEN-PES-01082026-HTC-E",
+          "role": "other",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[49]",
+            "coverage[30]",
+            "coverage[31]",
+            "coverage[32]",
+            "coverage[33]",
+            "coverage[34]",
+            "coverage[35]",
+            "coverage[36]",
+            "coverage[37]",
+            "coverage[38]",
+            "coverage[39]",
+            "coverage[40]",
+            "coverage[41]",
+            "coverage[42]",
+            "coverage[43]",
+            "coverage[44]",
+            "coverage[45]",
+            "coverage[46]",
+            "coverage[47]",
+            "coverage[48]",
+            "coverage[49]",
+            "coverage[50]",
+            "coverage[51]",
+            "coverage[52]",
+            "coverage[53]",
+            "coverage[54]",
+            "coverage[55]",
+            "coverage[56]",
+            "coverage[57]",
+            "coverage[58]",
+            "source_urls[5]"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "第1頁文件代碼 BEN-PES-01082026-HTC-E；代碼不等於生效日期。",
+          "references": {
+            "coverage[30]": {
+              "page": 1,
+              "target": "家居財物（租客）",
+              "record_sha256": "cddc860442d5b8cabd4be4357256f8ef0d51950af40b4e8eaae7c2cd45854b24"
+            },
+            "coverage[31]": {
+              "page": 1,
+              "target": "貴重物品（租客）",
+              "record_sha256": "66264aacaeaf5a78fe0cd620d4b21d05898dc4853e2083377e950aa9e60ef261"
+            },
+            "coverage[32]": {
+              "page": 1,
+              "target": "家用電器（租客）",
+              "record_sha256": "341917c5c516e883487d0e1a9432106a434b61f1d5df96fbd2b3314d99bf7a75"
+            },
+            "coverage[33]": {
+              "page": 1,
+              "target": "清理碎礫（租客）",
+              "record_sha256": "3f7a683ce0d3f44cf2948aac902865d96247d5784cd7a31c58f16f5046c6633a"
+            },
+            "coverage[34]": {
+              "page": 1,
+              "target": "臨時居所（租客）",
+              "record_sha256": "4c493869b20c3cd44dcda0417c3a7c70047ab789a4b0a6a9f76437047737fdf1"
+            },
+            "coverage[35]": {
+              "page": 1,
+              "target": "寵物臨時居所（租客）",
+              "record_sha256": "f7ab61e0cd7c47000d758268ae6ba96306718f1ea8f0812e778d49c2cc5d3d8b"
+            },
+            "coverage[36]": {
+              "page": 1,
+              "target": "現金及信用卡盜用（租客）",
+              "record_sha256": "e159c291e7b1b3afd7f80378da9196d2a00657dd4b73886c8d586f795389b64f"
+            },
+            "coverage[37]": {
+              "page": 1,
+              "target": "補領信用卡及個人文件（租客）",
+              "record_sha256": "0f543885edeb87a1d5dac3ea442601f72ff125e6adc3a0845a28dd9cd6a95442"
+            },
+            "coverage[38]": {
+              "page": 1,
+              "target": "鎖匙更換（租客）",
+              "record_sha256": "1da0110ddcf11ac499715e6da33a352403b1c8eff582572b460837fc99d1f82c"
+            },
+            "coverage[39]": {
+              "page": 1,
+              "target": "窗戶、鎖及鎖匙更換（租客）",
+              "record_sha256": "b8d664393565abeaaa530dbdbb4beb1122a7a289feefebd7526859774b515ce9"
+            },
+            "coverage[40]": {
+              "page": 1,
+              "target": "公共事業故障（租客）",
+              "record_sha256": "592475accb91d2a04b8aaaaeae0bc8397f1ad83a4998f720b2991809b74a84f3"
+            },
+            "coverage[41]": {
+              "page": 1,
+              "target": "冷藏食物（租客）",
+              "record_sha256": "7d3c9debdb5fc6839a2019e76c1e33345316608aa59662fcde626b5a79d3ed02"
+            },
+            "coverage[42]": {
+              "page": 1,
+              "target": "酒類飲品（租客）",
+              "record_sha256": "a0bca70cca83829079e18033e143eb52f81ea71b5f3432723adcc54950242e6c"
+            },
+            "coverage[43]": {
+              "page": 1,
+              "target": "個人電腦及遊戲主機（租客）",
+              "record_sha256": "87bcd26e06f2570a4c8b1fb75dd7c6943ff3e08ee2df4aadcac6cb914e77c3c4"
+            },
+            "coverage[44]": {
+              "page": 1,
+              "target": "全球個人物品（租客）",
+              "record_sha256": "7cd1d8ef89466c6dfe45174976e26778c1de2dbdbfac2f40af80ae1ada6e5bd7"
+            },
+            "coverage[45]": {
+              "page": 1,
+              "target": "室外家居財物（租客）",
+              "record_sha256": "77bf7263758d1466f18f3e48ba2e765d050162f991aeaf47a22d3d58f52b3f41"
+            },
+            "coverage[46]": {
+              "page": 2,
+              "target": "家中辦公室設備（租客）",
+              "record_sha256": "b64632cfb62d7027d3f77e1a0883c12bc7322a45c835852716c6d6c29c522070"
+            },
+            "coverage[47]": {
+              "page": 2,
+              "target": "家傭個人物件（租客）",
+              "record_sha256": "b789474af6da3f6ed2dcc9c4d757098e217fcc2c367bcec0076886b43ea8fac8"
+            },
+            "coverage[48]": {
+              "page": 2,
+              "target": "全球性個人法律責任（租客）",
+              "record_sha256": "954d609ccc4c6b62541e6979ebec36895846d477b0a5851de6ceabcfb79dbef4"
+            },
+            "coverage[49]": {
+              "page": 2,
+              "target": "家傭全球性個人法律責任（租客）",
+              "record_sha256": "83228abfe3b63cc434e2f0cb1ee6fc2b86e03bc70ac3370ae42a012175a37674"
+            },
+            "coverage[50]": {
+              "page": 2,
+              "target": "寵物主人法律責任（租客）",
+              "record_sha256": "39ea5c5394db35effe7d5eae8480ecc466f249c16e52a1bb1a18647ad1c416ce"
+            },
+            "coverage[51]": {
+              "page": 2,
+              "target": "食物中毒（租客）",
+              "record_sha256": "c193b8a8cfa5486df7848cd8d9e7830e88d9d27c501434bada72838a76d710ef"
+            },
+            "coverage[52]": {
+              "page": 2,
+              "target": "人體工學受傷（租客）",
+              "record_sha256": "2aeea47ab9d51ee288f7a252c6423d7e609f92a3ee6dc103b0fa5fadc694f60b"
+            },
+            "coverage[53]": {
+              "page": 2,
+              "target": "精神健康治療（租客）",
+              "record_sha256": "f41e1c1e1db97c1437f6b938223cfde908c3c6934ccf1c2adf80287031a31caa"
+            },
+            "coverage[54]": {
+              "page": 2,
+              "target": "意外死亡（租客）",
+              "record_sha256": "8c3a8a0f10707e1602f9f3d3dfc05a4996ae12d6347fe536e2fc63849ce6e310"
+            },
+            "coverage[55]": {
+              "page": 2,
+              "target": "寵物意外死亡（租客）",
+              "record_sha256": "6738d3d7b5254e51ca93f7151b68be931e225c4b51407641beea1387ab43ee41"
+            },
+            "coverage[56]": {
+              "page": 2,
+              "target": "學校停課津貼（租客）",
+              "record_sha256": "eeabd13f89c2aa660c95ff65e4e2c08a23d4b39dcde6c094f1626ca1251bbbde"
+            },
+            "coverage[57]": {
+              "page": 2,
+              "target": "學校意外住院現金（租客）",
+              "record_sha256": "4a9236224dc571cd7136f4d8f3206b9f2c9a48703cd627b9a23162e45e43a082"
+            },
+            "coverage[58]": {
+              "page": 2,
+              "target": "法律責任（租客）",
+              "record_sha256": "929a0afa42584e59c030faa5c403775e71cb09f778832f502d368ec3b71f336a"
+            },
+            "citations[49]": {
+              "page": 2,
+              "target": "coverage[58]",
+              "record_sha256": "f307651896effba9e95daee7f6ea2c1e2cd811cb491815bf19c76937924d9475"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/zh-hk/products/home",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[19]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "key_terms[11]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "official_buy_url",
+            "premium_sample",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+          "references": {
+            "citations[19]": {
+              "page": null,
+              "target": "key_terms[11]",
+              "record_sha256": "922c1182d087b47c6ba6d2827d702be43289ecfabaa683bced92eb428c4e48d9"
+            },
+            "citations[22]": {
+              "page": null,
+              "target": "key_terms[13]",
+              "record_sha256": "2934a26db85c555c640bed29488f7b626416d2e7b981516445cf6735c48dfc2b"
+            },
+            "citations[23]": {
+              "page": null,
+              "target": "key_terms[14]",
+              "record_sha256": "e80cd15bbb3a1e292c1ab3e7f64cd232ac5cbac29c4d099dcf4b69610dfa5c14"
+            },
+            "citations[24]": {
+              "page": null,
+              "target": "key_terms[15]",
+              "record_sha256": "4c3af0dff5cdfd2454a90a174499faa7fb2801227cdab6d2e9ae6354673c3926"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/zh-hk/products/home/landlord",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "premium_sample.rows[4]",
+            "premium_sample.rows[5]",
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        }
+      ]
+    },
+    {
+      "id": "medical-avo",
+      "name": "Avo自願醫保（標準）計劃（S00043）",
+      "category": "medical",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-20",
+      "changes": "核對14項保障及8條款、6不保；修正門診、投保年齡、香港精神科住院，分非吸煙及吸煙男女性年繳，官網逐一試算男女30及60歲，與表列非吸煙者相符。",
+      "limits": "政府及保險公司表400格一致。政府與公司新版手術表日期不同，沒有將個別手術作等同推定；新單和扣稅兩項由官網直接支持，桌面及手機已點擊確認連結，非站內 PDF。",
+      "status": "active",
+      "version": "Avo自願醫保（標準）計劃 S00043 2021年12月1日",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.heyavo.com/zh-hk/products/vhis"
+      ],
+      "premium_examples": [
+        {
+          "field": "premium_sample",
+          "method": "official-calculator",
+          "checked_at": "2026-12-20",
+          "scenario": "安我標準計劃 S00043 · 官網按性別及實際年齡預覽年費",
+          "conditions": "未輸入優惠碼。預覽未問吸煙狀況，四個數值與非吸煙者標準表一致。唔適用於推算吸煙者保費，實付另須核對核保結果及徵費。",
+          "source": "https://www.heyavo.com/zh-hk/products/vhis",
+          "rows": 2,
+          "sha256": "bdf8fa3687f66d9c843ea22bfe55aba3e386e87c50076a27b34f0a06f1bfa2c4"
+        }
+      ],
+      "certifications": {
+        "S00043": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-20",
+          "changes": "標記非吸煙者為名冊顯示價，官方表分男女及煙齡狀況，全100歲數400個價格／空欄比對；補15日及續保年齡、年度上限定位。",
+          "limits": "醫衞局版本及公司新版文件控制號不同：費率及核心上限一致，手術表須按實際保單版本。無月繳表。",
+          "registry_sha256": "e73e6211df585cedb518ef42110176de2ce06d747d23dff93e7195d5e5e246fa",
+          "plan_name": "Avo自願醫保（標準）計劃",
+          "registry_status": "active",
+          "level_statuses": [
+            "active"
+          ],
+          "issuer_page": "https://www.heyavo.com/zh-hk/products/vhis"
+        }
+      },
+      "catalogue_sha256": "5afcf0f75c6d5983978aa1bf4f77258d3c3690d141cdf4ab0120e3f330dc23da",
+      "field_hashes": {
+        "id": "ab2559fe43eaa64b75ffebcf73cc7c371c48475436300ff4d09f9d25c905102d",
+        "category": "b41d81e22da55c3af6d162d92f1a4e5cef4fc257fe534c49686e294365a04b6c",
+        "insurer": "bb19d2d4cd5dd53442e38dbb46f68422cbbe366eec588f362799ebaefd647512",
+        "insurer_zh": "4ca365d215c37fea18fed305e2e82dba9d1ef3d291e3f0f7079ad2eecc500b30",
+        "product_name": "6cedfdaf26bc5aef5ef44a357431d605a805e106cd7e25f1683654f16585a825",
+        "product_name_zh": "5ed933beab4e26411ebaff986071f17886665c0882b3c4a9ce5985ac60735548",
+        "plan_tiers": "cd994c2905a55b0fceba569efa41f1e5119c4b94526b3550109daf4e401a20dd",
+        "premium_range": "9facc76b4c81922fead4799381fcbbc65e6adee1a659902837cbb3952349aaad",
+        "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "premium_notes": "b6a1bf7dc0a8c6e98da3a10194742d91d3d05c53d47b40a079d83d43a5a17e0a",
+        "key_terms": "8f8fa03c2b00c7234cba723a962dc466d2f82d7744f5f57787dfd69439b855fa",
+        "exclusions": "cb2e850b2341be30a9a9393ed330b285aebe55fe6edbe98d41b327f75410d7ff",
+        "source_urls": "0e1c83c2905835a1abb2ea1a940d69569a7c54ef939d6c076837adf872e238fe",
+        "documents_found": "61fac05cac6e34417f624426f1d5e336bb63be52c53cf4d6a8cb67cf3d8189d9",
+        "note": "2762f73c3efaf9f604423284ee7d521381355661545dc869383f4a841c4a66d8",
+        "official_buy_url": "c28373367c776edea8de277f631ce44ab6598d48eaf31fbd9628b40c58def0ab",
+        "review_notes": "8f4c3d523e7f09830188e855229dd55c49fe936883f8be918b62049927ef48b8",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "plan_official_urls": "785e85259575edbdcf298667b6289eba7f68e84f6d7437f8b9f4552d67d7c2c1",
+        "source_document_version": "11ee48c8a33babc4f2c06b292b4d69be71b225a5f84b0f7a786e30d43550ba0c",
+        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+      },
+      "documents": [
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/v0/products/VHS/document?name=policy_wording_zh",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[3]"
+          ],
+          "pages": [],
+          "note": "外部文件；未能從已保存證據確認文件版本或生效日期，應以適用原件為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/v0/products/VHS/document?name=premium_schedule",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "premium",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[4]"
+          ],
+          "pages": [],
+          "note": "外部文件；未能從已保存證據確認文件版本或生效日期，應以適用原件為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/v0/products/VHS/document?name=benefit_schedule_zh",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "other",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": "外部文件；未能從已保存證據確認文件版本或生效日期，應以適用原件為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/zh-hk/products/vhis",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[6]",
+            "key_terms[6]",
+            "official_buy_url",
+            "plan_official_urls.S00043",
+            "premium_sample",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+          "references": {
+            "citations[6]": {
+              "page": null,
+              "target": "key_terms[6]",
+              "record_sha256": "8a4b0eed7591b4a96fb614490fd2073faebf57b98b12fd4f9ccf642727b82ded"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/tc/consumer_corner/tax-deduction.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[7]",
+            "key_terms[7]",
+            "source_urls[5]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+          "references": {
+            "citations[7]": {
+              "page": null,
+              "target": "key_terms[7]",
+              "record_sha256": "212ee0a3e397452ef32a7106f800391f3c839bf7088bada8e369552dbd3bf3f1"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "09f79e8726556a24120ce20d409cb23ceea0efcb580d6bdfb08da5a088d3f7e5",
+          "cert": "S00043-01-000-01",
+          "effective_date": null,
+          "plan_effective_date": "2021-12-01",
+          "version": "S00043-01-000-01",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[13]",
+            "citations[1]",
+            "citations[2]",
+            "citations[3]",
+            "citations[4]",
+            "citations[5]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[0]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[1]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "exclusions[5]",
+            "key_terms[0]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "source_urls[6]",
+            "vhis-plans.json:S00043-01-000-01.plan_doc_url",
+            "vhis-wording.json:S00043-01-000-01"
+          ],
+          "pages": [
+            3,
+            8,
+            11,
+            13,
+            14,
+            15,
+            21,
+            22
+          ],
+          "note": "香港 Avo自願醫保（標準）計劃 S00043-01-000-01 ，2021年12月1日生效，條款及保障；只適用於此級別。",
+          "level": null,
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[0]": {
+              "page": 21,
+              "target": "每年保障限額",
+              "record_sha256": "caa7d8375bbc5891215c53172b2bc79c7f07f446c121b0ba297294f64fa4d5ec"
+            },
+            "coverage[1]": {
+              "page": 21,
+              "target": "終身保障限額",
+              "record_sha256": "24493e0cc71233391e58f03cab36d05f909d1a4831292e1e49f7ebf50513c4c0"
+            },
+            "coverage[2]": {
+              "page": 21,
+              "target": "病房及膳食",
+              "record_sha256": "a111205b86e80ad7a14c7a78ca37f62ce4f9269849cc4613f6f0b3b0b33073ad"
+            },
+            "coverage[3]": {
+              "page": 21,
+              "target": "雜項開支",
+              "record_sha256": "7d6e83c313c1a6a43c07c6b225e19eb09473f9da0a11fc89a45c7975da4831f1"
+            },
+            "coverage[4]": {
+              "page": 21,
+              "target": "主診醫生巡房費",
+              "record_sha256": "073964f9a724f81d05c5a3c9c5e25c0dd04de9cd42d42a880c2c535b10688f2f"
+            },
+            "coverage[5]": {
+              "page": 21,
+              "target": "專科醫生費",
+              "record_sha256": "95157788ac580710d47303c22b4492fbc743effdb990f5e04d63018ea3212c47"
+            },
+            "coverage[6]": {
+              "page": 21,
+              "target": "深切治療",
+              "record_sha256": "bc2b50436e18bb26a3ea0eac5fbe14974001657308f007dba3d185a01456b52e"
+            },
+            "coverage[7]": {
+              "page": 21,
+              "target": "外科醫生費",
+              "record_sha256": "7d13c261e6bdd4c640a584d95f2f151d5cd6950c9c129b5cd130f2ff18ae8fb8"
+            },
+            "coverage[8]": {
+              "page": 21,
+              "target": "麻醉科醫生費",
+              "record_sha256": "a48f536f5ff9f59181cffd19e581de940ab71109f5f984fdd090f959aa45da2b"
+            },
+            "coverage[9]": {
+              "page": 21,
+              "target": "手術室費",
+              "record_sha256": "c19bb630867eb19fcc996740d19f8fd35fd26a7228616952210c93d6d5b0acf1"
+            },
+            "coverage[10]": {
+              "page": 21,
+              "target": "訂明診斷成像檢測",
+              "record_sha256": "267c6455a19ce9ea4d5e7c85bfe4a1808c5a0ed96a806da830d9db54a595b818"
+            },
+            "coverage[11]": {
+              "page": 21,
+              "target": "訂明非手術癌症治療",
+              "record_sha256": "cf90508d68b433021a839075a5766ac5085061148f0e6076e4fc1544a20689fd"
+            },
+            "coverage[12]": {
+              "page": 21,
+              "target": "入院前後／日間手術前後門診護理",
+              "record_sha256": "27116ffdd87d7cc8a3b4aa09bb5ec446579ba6cb9fd4a8a543db48d82287b57d"
+            },
+            "coverage[13]": {
+              "page": 21,
+              "target": "精神科治療",
+              "record_sha256": "56e302191f237313f90888bcf49181f947fd44fb76df554fde78eef00dc8d2a7"
+            },
+            "citations[0]": {
+              "page": 11,
+              "target": "key_terms[0]",
+              "record_sha256": "80af1d76d24a900748ce4ac79d7bc6d48b37774783d4611d376c69057850e6d7"
+            },
+            "citations[1]": {
+              "page": 8,
+              "target": "key_terms[1]",
+              "record_sha256": "c08c69285c78ad5b4c04d262a73ffd37bf7e1d5b65eff0b0ebee06ad3a795017"
+            },
+            "citations[2]": {
+              "page": 14,
+              "target": "key_terms[2]",
+              "record_sha256": "52e247debd687f039839c6f1e3793759ea450ff76524b837726f8876ed3e1a6c"
+            },
+            "citations[3]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "cf90a4d50cd7b724d8ff6718cb232719093921e24f5788c300d62ceb8f02b8bc"
+            },
+            "citations[4]": {
+              "page": 22,
+              "target": "key_terms[4]",
+              "record_sha256": "1266a6b1465b79a5632d193b0c31513e01ad62173f845ed6c5d91e702c0d4f8c"
+            },
+            "citations[5]": {
+              "page": 13,
+              "target": "key_terms[5]",
+              "record_sha256": "63ba683bc8c730247bfeb466a5844605c9e9324ab84e6285441a1c1eeb1537cd"
+            },
+            "citations[8]": {
+              "page": 14,
+              "target": "exclusions[0]",
+              "record_sha256": "f1c7d9ffc511fedf56eddc7690d4224db5f4a63c1d58ae2dd5c012716d5c9e20"
+            },
+            "citations[9]": {
+              "page": 15,
+              "target": "exclusions[1]",
+              "record_sha256": "78e61a7d26623d6e9b397ca0c34dbb562e882e1f3baa99fe3feddaddc18c4e5e"
+            },
+            "citations[10]": {
+              "page": 15,
+              "target": "exclusions[2]",
+              "record_sha256": "99aa5b8e8baccdc84e03586cf4604a0647df0a458817c1d0395927cc18ca30cd"
+            },
+            "citations[11]": {
+              "page": 15,
+              "target": "exclusions[3]",
+              "record_sha256": "7f8a462e5f186d069aeb7602e4fd46f985e7b6c30d3b71c7c28a5a808ed341d9"
+            },
+            "citations[12]": {
+              "page": 15,
+              "target": "exclusions[4]",
+              "record_sha256": "7717d1c165fe523caba4a34bb9e02095c2b3f39c446a9d2ee643b7335d95db69"
+            },
+            "citations[13]": {
+              "page": 15,
+              "target": "exclusions[5]",
+              "record_sha256": "77fb7b836f329967004f7ebb4a1a461470ab3cb7d056d00ef7c3bf33ca9421c0"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00043-01-000-01-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "e8d22bd23298c1cef7ac8b5bc62a85f2dbd2d9c3d5689204c8d2a1292f48e6e5",
+          "cert": "S00043-01-000-01",
+          "effective_date": "2021-12-01",
+          "plan_effective_date": "2021-12-01",
+          "version": "S00043-01-000-01",
+          "role": "premium",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[7]",
+            "vhis-anchors/S00043.json:S00043-01-000-01",
+            "vhis-plans.json:S00043-01-000-01.premium_doc_url",
+            "vhis-premiums.json:S00043"
+          ],
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "note": "香港 Avo自願醫保（標準）計劃 S00043-01-000-01 ，認可版本於2021年12月1日生效；標準保費表：費率表於2021-12-01生效；只適用於此級別。",
+          "level": null,
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "實際年齡，81歲起只限續保，未計徵費",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[14]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "b96e90e7dc7246586fe396062c7bdec7785b06bf936120913028a59ecefc199a"
+            },
+            "citations[15]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "650471ead818b3fcbd8ae726d49f11c225ebf6af6c2975d777122aa0a329c998"
+            },
+            "citations[16]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "538899e9d26b9b6cded6f6726a97c83e14e4a04bb7d7c2a696304cd0f140fdd2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pet-avo",
+      "name": "Avo 香港寵物保障（原產品名稱待核）",
+      "category": "pet",
+      "review_state": "unidentified-with-disclosures",
+      "checked_at": "2026-12-20",
+      "changes": "實查香港產品目錄及舊連結404，消委會原表圖像更正搜尋結果錯置；移除錯配家居保單直接引文，保留身份待核資料，不展示報價及投保。",
+      "limits": "不能確認原紀錄有對應現行香港獨立寵物保單；家居附加並非獨立寵物醫療保單。不能以404推定停售，無可歸屬的賠償、保費或原文。",
+      "status": "unverified",
+      "version": null,
+      "canonical_product_id": null,
+      "official_urls": [],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "b3a4f8f0161698f2214227c4eefae820057b09095be7e43faca0fe9c15a3b29c",
+      "field_hashes": {
+        "id": "c818edf3135758f0e04115e3b0de06f7f44e27c136c3e0f87988ffd1ee76f158",
+        "category": "c01eb6fecad8a8ed59816a2998bb8054816172183445210988dcac60db857f43",
+        "insurer": "bb19d2d4cd5dd53442e38dbb46f68422cbbe366eec588f362799ebaefd647512",
+        "product_name": "13d1031e8838426824c0874f355524697dd9134de5cbaad6c280030445637591",
+        "product_name_zh": "1bee221fe439cea324dd84224267de2a3d76d07a75ff069341644c5d320ce07c",
+        "plan_tiers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "premium_range": "a3a927f53cd5234593cae7113dd3311da42c963ffd516dc59a803725f1d612d2",
+        "premium_notes": "3f02e58caf159e3beab57ed79317e818adc0fb9f3d00008c97852172eaa262c4",
+        "key_terms": "a76cdd0e870545a2194f26d30af325b51d9118e058d98fc06f872bf131d78350",
+        "exclusions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "documents_found": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "source_urls": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "insurer_zh": "dfe7299a8de17c3376ca88dbe68e870a82b843314075c49c1a007385c63ba400",
+        "review_notes": "ae9e11753df61bd515016739e953e9032c8be91e8e20995cd74eaf3855c48579",
+        "record_status": "e9f69bb9e95e952aee0f44087595446891c645b7eaaaa25f08688125c242778d",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "note": "946a6ddef304ecdf004ac460f7cb755c9d230e438932ead1e80e661c85afe02c",
+        "identity_unconfirmed": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      "documents": []
+    },
+    {
+      "id": "travel-avo",
+      "name": "Avo「全球暢行旅遊保障」",
+      "category": "travel",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "重新取得七份官網 PDF，53個原文引用逐項核對；實際選日本單次7天1成人官網折前 Lite 177 / Plus 259，分開單次、全年及其他平台產品。 核對官方英文原件 POL／BEN-PES-01082026-TRE-E；第5.3、6.1、6.4項訂正為最少連續6小時，補充接駁機延誤不可累計、旅程後醫療、輔導及寵物要求。 補旅程取消三類上限、24小時及7／30日條件、警示比例、兌換服務費及同程索償限制。",
+      "limits": "官網優惠碼的截止日與顯示不一致，只列折前顯示額，不保證成交。表單只問成人數目，並非兩個年齡的獨立報價。加購有各自限制。 中文保障表寫超過6小時，英文表與條款寫最少6小時，按語言效力條款採用英文；行李津貼另須符合到達後未送回條件。",
+      "status": "active",
+      "version": "保障表 BEN-PES-01082026-TRC-E／TRE-E、條款 POL-PES-01082026-TRC-E／TRE-E；中英有差異以英文為準，附加保障另看批註。",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.heyavo.com/zh-hk/products/travel"
+      ],
+      "premium_examples": [
+        {
+          "field": "premium_sample",
+          "method": "official-calculator",
+          "checked_at": "2026-12-20",
+          "scenario": "香港來回日本 · 單次 7 日（2027-01-11 至 01-17）· 1 成人",
+          "conditions": "官網列出嘅折扣前單次保費，已包括徵費，未加購額外保障。推廣期限未能確認，唔計優惠。",
+          "source": "https://www.heyavo.com/zh-hk/products/travel",
+          "rows": 2,
+          "sha256": "adf93834ae720008afd843dc3ffacec8ea1b095edb210e7a9424301c8616bd9e"
+        }
+      ],
+      "certifications": {},
+      "catalogue_sha256": "3ca586b35a394d1c64ea3c5a3607abf149e659072a644dd7395e4f4d4017030a",
+      "field_hashes": {
+        "id": "58f5d4b72f0ac089bfcd80a0bba67e8d2688b2357acb6de78be5cb640ee5b691",
+        "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
+        "insurer": "bb19d2d4cd5dd53442e38dbb46f68422cbbe366eec588f362799ebaefd647512",
+        "insurer_zh": "dfe7299a8de17c3376ca88dbe68e870a82b843314075c49c1a007385c63ba400",
+        "product_name": "18de180995cb1f62127d685400c8eb5911d2cf06f6909851a598ae7d14b92f68",
+        "product_name_zh": "5fb16cd2e3634e088c3490f222ebd5589ec994c8bc1757a0c5e5c3d7b0872997",
+        "plan_tiers": "8453af34ffb9b1e8dac233262985125a3d2908fbadc82e86595bbbae02c18f6e",
+        "premium_range": "71a11fb137ca8821442696832569c57df6080672fcbd83b6fa40bc767afbf2a5",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "636798a65fdd984a642a1d62618056008370f0837091aa68309b503285c65761",
+        "key_terms": "c4f945b2be32a5b5cd1e064924c711777f3cf3ee6fbfda7ae1c279a9045eff52",
+        "exclusions": "a2d732cc346496ffa371b932cf564c824ea0a91a286591224960dfc72b688c08",
+        "source_urls": "776d824f6e4117a24f6e738b207641abda050f90f097b762962a2cd05e133478",
+        "documents_found": "807ec9e091bbc3d72852fe5241f6dc6faa844e0bb5ce36939e2c3b1e7a48582f",
+        "trip_type": "6a4adbca11192a326f61110cda055762eb10de529ff037da568d56e23724242d",
+        "destination_scope": "2a5766e4e36a9f5b79db4eb2beb09d6d7c58691c6be02fa9ff2cdae70915562f",
+        "official_buy_url": "f2f7cd4a863749658c397e047cf1c970727d70628ca26b604c31b1be402fbf81",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "review_notes": "e250a31dc09b00464fd144a06947ee031cb3762413da5f6c1183769bc9170d77",
+        "source_document_version": "22cb766a1460c25d938964209104a0b8615f9b9ec5db6f7df6ef0f1c5ddf5d8d",
+        "note": "2a1f117f83cb66838d606022ebd05dc0f16f872133d07c05f04d7475651691dc",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+      },
+      "documents": [
+        {
+          "local_path": "/docs/brochures/avo-trs01-benefits-202608-en.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_en&plan=TRS01",
+          "source_url": "https://www.heyavo.com/en/products/travel",
+          "sha256": "ac490b726d85efd51c417aca480c383a71d99ba29c4f28cfb70c77af278a26c0",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "BEN-PES-01082026-TRE-E",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[19]",
+            "coverage[23]",
+            "coverage[24]",
+            "coverage[25]",
+            "coverage[26]",
+            "coverage[27]",
+            "key_terms[13]",
+            "source_urls[9]"
+          ],
+          "pages": [
+            2
+          ],
+          "note": "全球暢行旅遊英文保障表 BEN-PES-01082026-TRE-E，TRS01 官網英文產品頁列明的版本，與中文版本不一致時以英文為準。",
+          "references": {
+            "coverage[23]": {
+              "page": 2,
+              "target": "旅程更改",
+              "record_sha256": "382fe129ef0a86dd7580b82bd2470edb4b6b4428063624d922ac14860ab370e2"
+            },
+            "coverage[24]": {
+              "page": 2,
+              "target": "延誤額外住宿",
+              "record_sha256": "8346e88e6412314b80d82a63b33a986c18d1a2a8af8bba28742defa7426a80f3"
+            },
+            "coverage[25]": {
+              "page": 2,
+              "target": "旅程延誤津貼",
+              "record_sha256": "fc2fc1711024600f33f65bd2f70ab207c224790a80d0ec12be8a58b0f9dcde06"
+            },
+            "coverage[26]": {
+              "page": 2,
+              "target": "行李延誤津貼",
+              "record_sha256": "1757d34036f22942b70bae56d826c48c954963f29e34e3ef0cf06abb9ff59923"
+            },
+            "coverage[27]": {
+              "page": 2,
+              "target": "額外寵物住宿",
+              "record_sha256": "fff241b8f8439ee10939d5847b385ba0869f5e33d93425962ce3e7b3cd472861"
+            },
+            "citations[19]": {
+              "page": 2,
+              "target": "key_terms[13]",
+              "record_sha256": "07a8354b5ae4055ff558ff467452b66c7d8f8c7e673b2e4e376cff664cb5a76c"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-trs01-competition-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=competition_extension&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "de32e69a3472feba407d9b0e32eb9b92ebde103a11c866f486bbb2f2d44b3da0",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "END-PES-01082026-TRM-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[16]",
+            "citations[17]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "source_urls[7]"
+          ],
+          "pages": [
+            3,
+            4
+          ],
+          "note": "第1頁文件代碼 END-PES-01082026-TRM-E；代碼不等於生效日期。 自選批註須按保單表及所需額外保費適用。 此為正式批註而非一般宣傳資料，須連同主保單及保單表閱讀。",
+          "references": {
+            "citations[16]": {
+              "page": 3,
+              "target": "key_terms[10]",
+              "record_sha256": "41930469cd30e675ba7f2ce8658e7f152b4de1804b0dd3824ee039830222d774"
+            },
+            "citations[17]": {
+              "page": 4,
+              "target": "key_terms[11]",
+              "record_sha256": "ad69ccb53cec49a418e71074b916fc934d97c32f46ea53c3333b799c300b4021"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-trs01-covid-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=covid_extension&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "714b5667ffeab9445f47b60e651a7b6e1f85e28edd625b052d22801dbdf3d28c",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "END-PES-01082026-TRA-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[13]",
+            "key_terms[7]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "第1頁文件代碼 END-PES-01082026-TRA-E；代碼不等於生效日期。 此為正式批註而非一般宣傳資料，須連同主保單及保單表閱讀。",
+          "references": {
+            "citations[13]": {
+              "page": 1,
+              "target": "key_terms[7]",
+              "record_sha256": "43bc57ee78e149b8d475b44158b2be57571d20e7750e738f4b7a83f2d93c514d"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-trs01-policy-202608-en.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=policy_wording_en&plan=TRS01",
+          "source_url": "https://www.heyavo.com/en/products/travel",
+          "sha256": "8db20a1a53fee358493e52ee7768154977c1574f22318b06bfc12cfcb8e37d01",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "POL-PES-01082026-TRE-E",
+          "role": "policy",
+          "checked_at": "2026-12-26",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "citations[30]",
+            "citations[31]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
+            "citations[40]",
+            "citations[41]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[23]",
+            "coverage[24]",
+            "coverage[25]",
+            "coverage[26]",
+            "coverage[27]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "source_urls[8]"
+          ],
+          "pages": [
+            5,
+            7,
+            8,
+            9,
+            13
+          ],
+          "note": "全球暢行旅遊英文條款 POL-PES-01082026-TRE-E，TRS01 官網英文產品頁列明的版本，與中文版本不一致時以英文為準。",
+          "references": {
+            "citations[20]": {
+              "page": 9,
+              "target": "key_terms[14]",
+              "record_sha256": "360b9a7bef7dedc81421cc4b1752d273809e193b50691cb97efa9b91184634c2"
+            },
+            "citations[21]": {
+              "page": 13,
+              "target": "key_terms[15]",
+              "record_sha256": "162222cd5056fdec69e77e342801732064ce2a5d910b00f7fd3456f8b5aeeac4"
+            },
+            "citations[22]": {
+              "page": 5,
+              "target": "coverage[4]",
+              "record_sha256": "48a71ee67d118ef181f7eafa91d0c911bc8c72e0f3fef756905a44a8336017bf"
+            },
+            "citations[23]": {
+              "page": 5,
+              "target": "coverage[5]",
+              "record_sha256": "5a65246fc12937b041f5d775643edba26d64222137029d9824b37923be4a3b75"
+            },
+            "citations[24]": {
+              "page": 5,
+              "target": "coverage[6]",
+              "record_sha256": "ae5b39647eb0a9ccf81bcbd2f2d7d7edd9fe4a00e8ce10aab652ce1c542869f7"
+            },
+            "citations[25]": {
+              "page": 5,
+              "target": "coverage[7]",
+              "record_sha256": "dcc0f1df5f7c4d6da74d7e2fe7d796060bc85e76aff17639caa9b2a411052464"
+            },
+            "citations[26]": {
+              "page": 5,
+              "target": "coverage[8]",
+              "record_sha256": "c6c89c6861610c8dd694bfe62b0ade28f40e09e0b8d8ae31d5ecf4fd7e86b7e6"
+            },
+            "citations[27]": {
+              "page": 8,
+              "target": "coverage[23]",
+              "record_sha256": "b8dc77dc531a1a6854ad77d4bdb628bcc0743061ceb7f72370816f606b1bc28e"
+            },
+            "citations[28]": {
+              "page": 9,
+              "target": "coverage[24]",
+              "record_sha256": "4e4d57e525da12e3e34a67babd8ac224b679369ec145dab6d99528aa38098e69"
+            },
+            "citations[29]": {
+              "page": 9,
+              "target": "coverage[25]",
+              "record_sha256": "7842b51ce248ca38238c1c5f91ab7ae5e519db0e4f081f8f31a62112b0898b3b"
+            },
+            "citations[30]": {
+              "page": 9,
+              "target": "coverage[26]",
+              "record_sha256": "c9eb2c2643aa6d599c37e428cf0bd5ee7576d1697dec40a1580bcecbab3bbe9e"
+            },
+            "citations[31]": {
+              "page": 9,
+              "target": "coverage[27]",
+              "record_sha256": "2850bef91606e7054754766dced215bb6fca96b24683a0ee0413964b551b186f"
+            },
+            "citations[34]": {
+              "page": 7,
+              "target": "coverage[20]",
+              "record_sha256": "0082b9fea2a80ef031033d5524472bdc8191bb5c14b60d8adcf31c6312cda40c"
+            },
+            "citations[35]": {
+              "page": 7,
+              "target": "coverage[20]",
+              "record_sha256": "fca440e32f86c15883c84ddfab515e60d0cd64f70a52c330a61cdc5ed46968c6"
+            },
+            "citations[36]": {
+              "page": 7,
+              "target": "coverage[20]",
+              "record_sha256": "5fbb5c6eb54a1a289e94685bab1427846b54f40e94c29f1a8a2557119a041480"
+            },
+            "citations[37]": {
+              "page": 8,
+              "target": "coverage[20]",
+              "record_sha256": "cb02fd86d85b59a5439c750b0db4e01a8f5abefbcbb30d6662c9521e336d943e"
+            },
+            "citations[38]": {
+              "page": 8,
+              "target": "coverage[21]",
+              "record_sha256": "c1a768d0b9cdbb5d0236f97118607f2af3ef6b3ce592f1e86e8f2c67628f50a3"
+            },
+            "citations[39]": {
+              "page": 8,
+              "target": "coverage[20]",
+              "record_sha256": "d5ed9b48ce890046fff386e27fc7eb7544fbcc8b10c03e82a136cd249b7365e9"
+            },
+            "citations[40]": {
+              "page": 8,
+              "target": "coverage[21]",
+              "record_sha256": "664ce0131af80551933b499fbc5b75c5e42c996c25fdc8569f192e761594b3dd"
+            },
+            "citations[41]": {
+              "page": 7,
+              "target": "key_terms[16]",
+              "record_sha256": "b294a79bf075283ab7db9ce410b0735540b5a3fada676fc194c04cff21fb8c04"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=policy_wording_zh&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "9aed3ea1f20bd57502f52bc20f8e65043185383f1ef0afebacd2b618934d160f",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "POL-PES-01082026-TRC-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[1]",
+            "citations[2]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[30]",
+            "exclusions[0]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "key_terms[0]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "premium_notes",
+            "source_urls[2]"
+          ],
+          "pages": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            9,
+            11,
+            12,
+            13,
+            15
+          ],
+          "note": "第1頁文件代碼 POL-PES-01082026-TRC-E；代碼不等於生效日期。 個人保單及批註可能不同。",
+          "references": {
+            "coverage[30]": {
+              "page": 6,
+              "target": "全球轉介服務",
+              "record_sha256": "913b8d1b8decced47d2d755022cde8c0c0d4ed6bae9fe1c349881feeb93bf445"
+            },
+            "citations[0]": {
+              "page": 2,
+              "target": "key_terms[0]",
+              "record_sha256": "0a0ce028620e1cf8aa4e3dd0cb8a5bf8c72233d472fb608148bb7602945489eb"
+            },
+            "citations[1]": {
+              "page": 13,
+              "target": "key_terms[1]",
+              "record_sha256": "cef70558b14aa0d7a561417a1dcfeef3df4936bdc392079d243aaec8e60f7248"
+            },
+            "citations[2]": {
+              "page": 3,
+              "target": "key_terms[2]",
+              "record_sha256": "7f8568f6009ea521c36fe826b5205595c03608190c7172048c1874d4880660d9"
+            },
+            "citations[4]": {
+              "page": 9,
+              "target": "key_terms[4]",
+              "record_sha256": "d5be9165dd5bca9900e2a3367dc14d28d6d20973fe3747a5ce46b480f0486e64"
+            },
+            "citations[5]": {
+              "page": 11,
+              "target": "exclusions[0]",
+              "record_sha256": "b2daac4faaa48f2b843863f28baabd72486e5ed4fcda41987a2193ae0d31e023"
+            },
+            "citations[6]": {
+              "page": 12,
+              "target": "exclusions[1]",
+              "record_sha256": "29f84168df6fa78350cec7425831cceb0051ca96c52db720f07a5e6956ce247f"
+            },
+            "citations[7]": {
+              "page": 12,
+              "target": "exclusions[2]",
+              "record_sha256": "0d895c1f19ea1b65cbb4cb4532ed159cda05acefbf8810fc7556ace7acb52b95"
+            },
+            "citations[8]": {
+              "page": 12,
+              "target": "exclusions[3]",
+              "record_sha256": "4e695b8af99f72e8878cc62057fa232b337f70b7239ba7fbb14a0e6ea9e40cd6"
+            },
+            "citations[9]": {
+              "page": 7,
+              "target": "exclusions[4]",
+              "record_sha256": "51153820acd028f835eb5d7c3343a89b57396d225b38f5d0a7f2f61a529fe8cf"
+            },
+            "citations[10]": {
+              "page": 1,
+              "target": "key_terms[5]",
+              "record_sha256": "f690c86360da09bdcc845f48d83e3da18b7c439168b10b8dbae98be2d3e4789d"
+            },
+            "citations[11]": {
+              "page": 15,
+              "target": "key_terms[6]",
+              "record_sha256": "b4dd3953654775fafc7ca1677b2732c145c12e6761e677cef586759c3cd43c5b"
+            },
+            "citations[12]": {
+              "page": 15,
+              "target": "premium_notes",
+              "record_sha256": "b0c76d6521836af700d24ef733dd457b376f7d25a33f4d43bdbf9e43a1ba9669"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-trs01-prewedding-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=prewedding_extension&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "e016e1e27cd278a391769694519696ce0c2a1d4e69f206e01a28b14d0acb0516",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "END-PES-01082026-TRW-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[18]",
+            "coverage[33]",
+            "key_terms[12]",
+            "source_urls[6]"
+          ],
+          "pages": [
+            5,
+            8
+          ],
+          "note": "第1頁文件代碼 END-PES-01082026-TRW-E；代碼不等於生效日期。 自選批註須按保單表及所需額外保費適用。 此為正式批註而非一般宣傳資料，須連同主保單及保單表閱讀。",
+          "references": {
+            "coverage[33]": {
+              "page": 8,
+              "target": "婚紗攝影及婚禮附加保障",
+              "record_sha256": "7de23fa5df5883a76c0d08ed0819b1d83ef2a366e0e821ad94ebeb784fe12b04"
+            },
+            "citations[18]": {
+              "page": 5,
+              "target": "key_terms[12]",
+              "record_sha256": "5ffe2fec84aa14db923bc1549b6d459c7287631f5dcb5dbdb7504540d4c55c0b"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-trs01-water-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=water_extension&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "ec25340429d8b23bf171f1c73855c87d508aedf1f05fcc623ac40cb1f39512ef",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "END-PES-01082026-TRT-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[15]",
+            "coverage[32]",
+            "key_terms[9]",
+            "source_urls[5]"
+          ],
+          "pages": [
+            4,
+            6
+          ],
+          "note": "第1頁文件代碼 END-PES-01082026-TRT-E；代碼不等於生效日期。 自選批註須按保單表及所需額外保費適用。 此為正式批註而非一般宣傳資料，須連同主保單及保單表閱讀。",
+          "references": {
+            "coverage[32]": {
+              "page": 6,
+              "target": "水上運動附加保障",
+              "record_sha256": "4ec0878cd56b8c5aebfee9df3e4184946ea9b9397e846fc18727bcb831b7b787"
+            },
+            "citations[15]": {
+              "page": 4,
+              "target": "key_terms[9]",
+              "record_sha256": "27b9a18c83506d0d778820b447d9097138ae20532ac6aec13376fae524dd6a81"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-trs01-winter-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=winter_extension&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "af1d329d9b37070c9a51bed506e25ba8d68f43901399c49fa74c378351ff1118",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "END-PES-01082026-TRN-E",
+          "role": "policy",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[14]",
+            "coverage[31]",
+            "key_terms[8]",
+            "source_urls[4]"
+          ],
+          "pages": [
+            4,
+            7
+          ],
+          "note": "第1頁文件代碼 END-PES-01082026-TRN-E；代碼不等於生效日期。 自選批註須按保單表及所需額外保費適用。 此為正式批註而非一般宣傳資料，須連同主保單及保單表閱讀。",
+          "references": {
+            "coverage[31]": {
+              "page": 7,
+              "target": "冬季運動附加保障",
+              "record_sha256": "25879c981219d65d17b4d89b6d39a3ddbcf8debb0e6cb5b02d99d8b4fadee5c5"
+            },
+            "citations[14]": {
+              "page": 4,
+              "target": "key_terms[8]",
+              "record_sha256": "d1dcd0d638163360fe11b6210338da4b15fbd1ba6bfca8c6315095901f2d05f4"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/avo-worldwide-travel-trs01-benefit-schedule-202608.pdf",
+          "official_url": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01",
+          "source_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "sha256": "dde9e0564ac75167f5786153bc39b926bed765473a35f6084034369b37297633",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "BEN-PES-01082026-TRC-E",
+          "role": "other",
+          "checked_at": "2026-12-20",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[32]",
+            "citations[33]",
+            "citations[3]",
+            "coverage[0]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[15]",
+            "coverage[16]",
+            "coverage[17]",
+            "coverage[18]",
+            "coverage[19]",
+            "coverage[1]",
+            "coverage[20]",
+            "coverage[21]",
+            "coverage[22]",
+            "coverage[28]",
+            "coverage[29]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "coverage[9]",
+            "key_terms[3]",
+            "source_urls[1]"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "第1頁文件代碼 BEN-PES-01082026-TRC-E；代碼不等於生效日期。",
+          "references": {
+            "coverage[0]": {
+              "page": 1,
+              "target": "公共交通意外人身保障",
+              "record_sha256": "4691f920cee1db33c768e68932d69af08f49684fcd43373f2bec8c1f5fe1ffb8"
+            },
+            "coverage[1]": {
+              "page": 1,
+              "target": "其他意外人身保障",
+              "record_sha256": "0cd134899d0b80b6ec960403ceb25bd385ed2b40f14b51bec40e4c475a3102ed"
+            },
+            "coverage[2]": {
+              "page": 1,
+              "target": "醫療費用保障",
+              "record_sha256": "2de82b489359887ea4a8744af15509a1bf8157af5817a38e6db841f6ff534526"
+            },
+            "coverage[3]": {
+              "page": 1,
+              "target": "病房及膳食費",
+              "record_sha256": "1fe2f8630711b1d6d5fb1cfd4b9efff31c53c0116ff013ebde3270bfa9f1385b"
+            },
+            "coverage[4]": {
+              "page": 1,
+              "target": "回港覆診醫療費用",
+              "record_sha256": "5556a44f0e045ea997f7a5448b41cf6d78ea65874f95de4203651260840b08f5"
+            },
+            "coverage[5]": {
+              "page": 1,
+              "target": "中醫物理治療及脊醫覆診",
+              "record_sha256": "69b33ccf67d8b2cfcf4caef16953483a573cc975e33954fd5b82aed7b7d99311"
+            },
+            "coverage[6]": {
+              "page": 1,
+              "target": "休養期酒店及交通",
+              "record_sha256": "59984fb5bfd8afa21caaaa31e076374da21aae23598d1aedab1f664759de92ff"
+            },
+            "coverage[7]": {
+              "page": 1,
+              "target": "海外住院津貼",
+              "record_sha256": "29aaf26824dde617a4450360c23ee508ea8b291813e0fcb47e7ed7aadf7f8508"
+            },
+            "coverage[8]": {
+              "page": 1,
+              "target": "創傷輔導費用",
+              "record_sha256": "47708b733b8c3339882649c0ed6fa42f195fed22159626dc1e6238a3e88d0237"
+            },
+            "coverage[9]": {
+              "page": 1,
+              "target": "傷殘輔助設施",
+              "record_sha256": "3f15d56a1400c2aa8d56e5ea86d69877bf0d67db2e36ed0314779e4a8b96b42b"
+            },
+            "coverage[10]": {
+              "page": 1,
+              "target": "緊急醫療救援及運送",
+              "record_sha256": "d117676d224cbd32ed7c8b71f8b4e31b548b268fec4d99ed556a12129691c396"
+            },
+            "coverage[11]": {
+              "page": 1,
+              "target": "運送遺體或骨灰",
+              "record_sha256": "de7cb2b4ad2615b7800cea65311c043be822ca58355ac776c18ab62f1b7f386c"
+            },
+            "coverage[12]": {
+              "page": 1,
+              "target": "入院按金保證",
+              "record_sha256": "9b3fa3926350bb022f7f47d3ed8f1c6815449d25105ebacb82916c8bf2c87646"
+            },
+            "coverage[13]": {
+              "page": 1,
+              "target": "親友恩恤探訪",
+              "record_sha256": "4ffe51b388e103ad0f5d5f5b8eb79eed3a2e9f1d1bb94d70f7c37e32b2ef04e9"
+            },
+            "coverage[14]": {
+              "page": 1,
+              "target": "護送子女返港",
+              "record_sha256": "b4b7fd5a6556446a4fd2f988472063a441a3e3113ebf71230bad06c98871312e"
+            },
+            "coverage[15]": {
+              "page": 2,
+              "target": "個人行李",
+              "record_sha256": "b2e13a70795321c6aff46227448b0aa4409e6971cc782c0458db6ff9cf4406ea"
+            },
+            "coverage[16]": {
+              "page": 2,
+              "target": "手提電話及電子產品",
+              "record_sha256": "35752462e1048601091cb4b27912bbd37d3a58b74e6c4d929809ebcbc03267be"
+            },
+            "coverage[17]": {
+              "page": 2,
+              "target": "遺失個人錢財",
+              "record_sha256": "e2906077bf6c0f438b1568d118c2e51bf921eef986c573c774f436f15ca29006"
+            },
+            "coverage[18]": {
+              "page": 2,
+              "target": "遺失旅遊證件",
+              "record_sha256": "fcef1b2be56b232f129731d47b49f49ba5d413273e20de1c989e45b7c2dd571b"
+            },
+            "coverage[19]": {
+              "page": 2,
+              "target": "購買必需品緊急費用",
+              "record_sha256": "0b624a3cdd9600dc33905927baa723681aade19a72edc07a6cdfe0be6afebc20"
+            },
+            "coverage[20]": {
+              "page": 2,
+              "target": "旅程取消或阻礙",
+              "record_sha256": "c865e388967c991e2cb0f478489dcee9cf983382cae8751a354dcd49ce257d01"
+            },
+            "coverage[21]": {
+              "page": 2,
+              "target": "取消行程兌換安排及缺席活動",
+              "record_sha256": "e19422ffc9ca0bc710a33d9daed4e837ca792fd817d8df8015a60f6fa037c00b"
+            },
+            "coverage[22]": {
+              "page": 2,
+              "target": "旅程中斷",
+              "record_sha256": "0bda198aeb04b6448df499fab9eb89b5b8c4531b2c576e750862ba685a5e0225"
+            },
+            "coverage[28]": {
+              "page": 2,
+              "target": "海外租車自負額",
+              "record_sha256": "b2c93e4f5e38e45dbb68d6552c95920506797c36e8a3d97c108cb2c56829cf41"
+            },
+            "coverage[29]": {
+              "page": 2,
+              "target": "個人責任",
+              "record_sha256": "787c6c66286e02132b41462a10a75acd723aaa50ce7a9ca0ed3ab07bfcb74b5f"
+            },
+            "citations[3]": {
+              "page": 2,
+              "target": "key_terms[3]",
+              "record_sha256": "aaccf309643fb5a1a94a6f98e18d997e240f967440c67794c8635124db1a4762"
+            },
+            "citations[32]": {
+              "page": 2,
+              "target": "coverage[20]",
+              "record_sha256": "0976b082a2ac78729562f9e76e7d9de9261b8816e07eedcc4e2c8616e6a06f46"
+            },
+            "citations[33]": {
+              "page": 2,
+              "target": "coverage[20]",
+              "record_sha256": "aec4fd4adb4b6daf8eac4c0e892aff0d5e816cf693bf4ca415bca00515080ad8"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/en/products/travel",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[10]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.heyavo.com/zh-hk/products/travel",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "official_buy_url",
+            "premium_sample",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        }
+      ]
+    }
+  ]
+}

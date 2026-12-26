@@ -1,3 +1,4 @@
+import { registerEvidenceSnapshot } from "@/lib/pdf-evidence";
 import { parseInsuranceData } from "@/lib/data-integrity";
 import { createContext, useContext, useEffect, useMemo, useState, useCallback } from "react";
 import type { ReactNode } from "react";
@@ -32,7 +33,9 @@ export function InsuranceDataProvider({ children }: { children: ReactNode }) {
     loadInsuranceJson()
       .then(json => {
         if (cancelled) return;
-        setData(parseInsuranceData(json));
+        const snapshot = parseInsuranceData(json);
+        for (const product of snapshot.products) registerEvidenceSnapshot(product);
+        setData(snapshot);
         setLoading(false);
       })
       .catch((err: unknown) => {

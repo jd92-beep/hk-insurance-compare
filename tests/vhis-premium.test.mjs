@@ -2,17 +2,31 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { cellText, clampAge, flexiAt, flexiProductAt, scheduleAge, standardAt } from '../src/lib/vhis-premium.ts';
+import { standardPremiumAgeNote, standardPremiumBasis } from '../src/components/product/vhis-utils.ts';
 
 const data = JSON.parse(readFileSync('public/data/vhis-premiums.json', 'utf8'));
 const insurance = JSON.parse(readFileSync('public/data/insurance-data.json', 'utf8'));
 
+test('AIA standard listing uses basic annual premiums and exposes entry-age limits', () => {
+  const rate = standardAt(data, 'S00013', 30);
+  assert.equal(cellText(rate.male), 'HK$2,324.80');
+  assert.equal(cellText(rate.female), 'HK$3,586.40');
+  assert.equal(standardPremiumBasis('S00013'), '基本計劃（非附加契約）');
+  assert.match(standardPremiumAgeNote('S00013', 0), /15日/);
+  assert.equal(standardPremiumAgeNote('S00013', 1), undefined);
+  assert.match(standardPremiumAgeNote('S00012', 0), /15日/);
+  assert.equal(standardPremiumAgeNote('S00012', 1), undefined);
+  assert.equal(standardAt(data, 'S00013', 80).renewalOnly, false);
+  assert.equal(standardAt(data, 'S00013', 81).renewalOnly, true);
+});
+
 test('standard plan premiums agree with the 30-year-old figure already in the product snapshot', () => {
-  // build_vhis.py wrote "標準計劃年繳保費（30歲）：男性約 HK$1,993／女性約 HK$2,576" for S00012 from the same summary
+  // S00012 provides distinct annual and monthly columns in its government schedule.
   const s = standardAt(data, 'S00012', 30);
   assert.equal(s.male, 1993);
   assert.equal(s.female, 2576);
   const bolttech = insurance.products.find((p) => p.id === 'medical-bolttech');
-  assert.match(bolttech.premium_range, /男性約 HK\$1,993／女性約 HK\$2,576/);
+  assert.match(bolttech.premium_range, /S00012：30歲年繳標準保費：男 HK\$1,993／女 HK\$2,576，月繳：男 HK\$180／女 HK\$232/);
 });
 
 test('every active standard plan has a premium for a 30-year-old', () => {
@@ -38,7 +52,10 @@ test('reviewed standard schedules use the right age basis and entry-age band', (
   assert.deepEqual(chubb.male, [3523, 3604]);
   assert.deepEqual(chubb.female, [4451, 4555]);
   assert.equal(chubb.birthDateDependent, true);
-  assert.equal(standardAt(data, 'S00044', 81).eligibilityUncertain, true);
+  // Age-nearest 81 can price an 80-year-old applicant, not a new 81-year-old.
+  assert.equal(standardAt(data, 'S00044', 80).renewalOnly, false);
+  assert.equal(standardAt(data, 'S00044', 81).renewalOnly, true);
+  assert.equal(standardAt(data, 'S00044', 81).eligibilityUncertain, false);
   assert.equal(standardAt(data, 'S00044', 82).renewalOnly, true);
 });
 
@@ -57,7 +74,7 @@ test('flexi schedules map attained age to the schedule row (next-birthday schedu
   assert.equal(scheduleAge('attained', 30), 30);
   // Cigna F00012 annual non-smoker / smoker at 30 = 6,126 / 7,134 (official schedule)
   assert.deepEqual(flexiAt(data, 'F00012-01-000-03', 30), { min: 6126, max: 7134, currency: 'HKD' });
-  // Bowtie F00023: annual 6,966 at 30 — the monthly 645 column must not leak in
+  // MSIG F00023: annual 6,966 at 30 — the monthly 645 column must not leak in
   assert.deepEqual(flexiAt(data, 'F00023-01-000-02', 30), { min: 6966, max: 6966, currency: 'HKD' });
   // AIA USD schedule with annual + half-yearly columns: annual only
   assert.deepEqual(flexiAt(data, 'F00025-04-000-03', 30), { min: 2198, max: 2198, currency: 'USD' });
@@ -75,8 +92,12 @@ test('monthly-only schedules stay monthly and never mix with an annual range', (
   const bowtie = flexiAt(data, 'F00031-01-000-08', 30);
   assert.deepEqual(bowtie, { min: 254, max: 433, currency: 'HKD', period: 'monthly' });
   assert.deepEqual(flexiAt(data, 'F00060-01-000-07', 30), { min: 909, max: 909, currency: 'HKD', period: 'monthly' });
-  assert.deepEqual(flexiAt(data, 'F00057-01-000-02', 30), { min: 13888, max: 13888, currency: 'HKD' });
-  assert.deepEqual(flexiAt(data, 'F00072-01-000-01', 30), { min: 4917, max: 6464, currency: 'HKD' });
+  assert.deepEqual(flexiAt(data, 'F00057-01-000-02', 30), {
+    min: 13888, max: 13888, currency: 'HKD', laterEntryMinimum: 13888,
+    entryPrices: [{ start: 0, end: 59, amount: 13888, renewal: false }],
+  });
+  assert.equal(flexiAt(data, 'F00072-01-000-01', 30), null);
+  assert.deepEqual(flexiAt(data, 'F00072-01-000-02', 30), { min: 5076, max: 6673, currency: 'HKD' });
   const both = flexiProductAt(data, ['F00031-01-000-08', 'F00057-01-000-02'], 30);
   assert.equal(both.length, 2);
   assert.equal(both.find(value => value.period === 'monthly').min, 254);

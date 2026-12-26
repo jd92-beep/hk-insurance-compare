@@ -1,0 +1,45 @@
+{
+  "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf": {
+    "role": "policy",
+    "version": "LBC EBMS V072026H",
+    "effective_date": null,
+    "note": "香港樣本版本；只計智．升 A–C。樣本不含個別保障表，保單生效日與批註需另核。",
+    "sha256": "bfb2186e50f1059474cf18c3da4f39031d7ffe2209b8d10a6271dff1b67e273c"
+  },
+  "/docs/brochures/fwd-ebeyond-eboost-202609-tc.pdf": {
+    "role": "premium",
+    "version": "PMH286AC2609／PMH286PTC2607",
+    "effective_date": "2026-07-06",
+    "note": "日期只指第26、27頁智．升費表；年度和每月分列，實歲加一。下次生日71至100歲標為只供續保。第13、14頁為保障表，善終周期見分歧。",
+    "sha256": "ae99249f89a1b9854f3ce11bf8bdca4c98511a9b0db17ba2b1a8353669eb4b9b"
+  },
+  "/docs/brochures/fwd-eboost-channel-offer-20261231.pdf": {
+    "role": "other",
+    "version": "指定渠道 2026-08-08 至 2026-12-31",
+    "effective_date": null,
+    "note": "非保費表或通用批單；須2027-02-28或之前繕發。第2頁第2、5條因編碼缺損按版面逐行標示。",
+    "sha256": "d3f02c7cd4bc8a2e0d276d997fb59b7f557113407028503204ffd4faa8acc59e"
+  },
+  "/docs/brochures/fwd-hk-ebeyond-eboost-current-en.pdf": {
+    "role": "brochure",
+    "version": "EBeyond_EN (2026_0924)",
+    "effective_date": null,
+    "note": "智．升英文冊 p14 善終列每保單年；歷史網投索引寫每保單。中英文標準表600個數值一致。",
+    "sha256": "3031d98496b5a2e5249a8e3658c6af8601b00188859a221d8f8d3d9489c3b3f3"
+  },
+  "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt7aa1a91097f53827/EBeyond-Medical-Insurance-Solution-TC-1.pdf": {
+    "role": "brochure",
+    "cross_check_for": "topup-fwd-supplementary",
+    "version": "EBeyond_TC (2026_0929) R1",
+    "sha256": "ae99249f89a1b9854f3ce11bf8bdca4c98511a9b0db17ba2b1a8353669eb4b9b",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.fwd.com.hk/online-insurance/ebeyond-medical-employee-benefit/",
+    "pages": [
+      13,
+      14,
+      26,
+      27
+    ],
+    "note": "網投舊索引所連官方PDF，與現行中文產品頁全27頁文字相同；不能據此證明現在可網投。"
+  }
+}

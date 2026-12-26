@@ -19,7 +19,7 @@ export function productRevision(p: Product): string {
   const input = JSON.stringify(["saved-comparison-v1",p.id,p.category,p.insurer,p.insurer_zh,p.product_name,p.product_name_zh,
     p.plan_tiers,p.premium_range,p.premium_notes,p.premium_available,p.original_price,p.discounted_price,p.official_buy_url,
     p.promo,p.trip_type,p.destination_scope,p.key_terms,p.exclusions,p.coverage.map(c=>[c.item,c.limit,c.source_url,c.page,c.quote,c.document_name]),
-    evidenceEntries(p).map(e=>e.fingerprint)]);
+    evidenceEntries(p).map(e=>e.fingerprint), ...(p.premium_sample ? [p.premium_sample] : []), ...(p.premium_trials ?? [])]);
   let hash=14695981039346656037n;
   for(const ch of input) hash=BigInt.asUintN(64,(hash^BigInt(ch.codePointAt(0)!))*1099511628211n);
   return hash.toString(16).padStart(16,"0");

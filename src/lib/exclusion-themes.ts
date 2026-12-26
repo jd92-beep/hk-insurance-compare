@@ -43,10 +43,10 @@ export const EXCLUSION_THEME_LABELS: Record<ExclusionThemeId, string> = {
 
 /** UI honesty note — keep aligned with tests. */
 export const EXCLUSION_THEMES_NOTE =
-  "主題只係摘要字面檢索：命中唔代表已證實不保；冇命中唔等於受保。請核對保單原文。";
+  "只檢索不保節錄嘅字眼：命中唔代表已證實不保；冇命中唔等於受保。請核對保單原文。";
 
 export const AGE_REDUCTION_NOTICE =
-  "摘要有提到年齡相關限制／扣減字眼，請打開原文核對；唔代表已證實扣減幅度";
+  "節錄提到年齡或兒童、長者，請打開原文核對；唔代表已證實扣減幅度";
 
 /** Consumer Council-style senior/kid reduction language — lexical warning only. */
 export const AGE_REDUCTION_LEXICAL_PATTERN =

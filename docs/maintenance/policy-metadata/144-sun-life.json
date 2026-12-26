@@ -1,0 +1,933 @@
+{
+  "/docs/brochures/sun-life-vhis-f00026-brochure-2026-10.pdf": {
+    "sha256": "a7b7b59676303279008790ec986e7fe01e9c93911d93623d68660df9a6dba6cc",
+    "role": "brochure",
+    "version": "永明港稱心醫療保 9010250/10-2026",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-10-01，年、半年、月三表與政府逐格核對。"
+  },
+  "/docs/brochures/sun-life-vhis-f00026-hospital-definition.pdf": {
+    "sha256": "b33ef957f8486d900aee37360013533e40ca2b09f6b7afdd496bf91cda2a2cda",
+    "role": "policy",
+    "version": "F00026 醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "supplement_for": [
+      "F00026-01-000-03",
+      "F00026-01-001-03"
+    ]
+  },
+  "/docs/brochures/sun-life-vhis-f00026-vatgst.pdf": {
+    "sha256": "6c8488c7f221a94e1159a2c3eb1100a21098b9b344e214fd353ca4756bcfaaa8",
+    "role": "policy",
+    "version": "F00026 稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "supplement_for": [
+      "F00026-01-000-03",
+      "F00026-01-001-03"
+    ]
+  },
+  "/docs/brochures/sun-life-vhis-f00063-brochure-2026-04.pdf": {
+    "sha256": "3a7292ce01cfdecb051d92039eeac1579a05c6f3f66eede48fd17e525ade808f",
+    "role": "brochure",
+    "version": "永明港卓越醫療保 9010265/04-2026",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。"
+  },
+  "/docs/brochures/sun-life-vhis-f00063-hospital-definition.pdf": {
+    "sha256": "6a3e355cedaa75492ed15f5a01c26aec7660fe50381f96f89d3d088005acc213",
+    "role": "policy",
+    "version": "F00063 醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "supplement_for": [
+      "F00063-01-000-01",
+      "F00063-02-000-01",
+      "F00063-03-000-01",
+      "F00063-04-000-01"
+    ]
+  },
+  "/docs/brochures/sun-life-vhis-f00063-vatgst.pdf": {
+    "sha256": "bd1395300a8ea58994a7e69a906d9abb38ef68fad8c5280eceb1d87c1200aae7",
+    "role": "policy",
+    "version": "F00063 稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "supplement_for": [
+      "F00063-01-000-01",
+      "F00063-02-000-01",
+      "F00063-03-000-01",
+      "F00063-04-000-01"
+    ]
+  },
+  "/docs/brochures/sun-life-vhis-f00066-brochure-2026-04.pdf": {
+    "sha256": "0475c37447568f7bb9b1ce38ec2cde4321f38bc9e1898a0d68a076659afbf49d",
+    "role": "brochure",
+    "version": "永明港無憂醫療保 9010266/04-2026",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。"
+  },
+  "/docs/brochures/sun-life-vhis-f00066-hospital-definition.pdf": {
+    "sha256": "10edebbf2bbbdb11439d6d361a9b5e9dd647902b1822ba596646f2b2a8e6b27f",
+    "role": "policy",
+    "version": "F00066 醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "supplement_for": [
+      "F00066-01-000-01",
+      "F00066-02-000-01",
+      "F00066-03-000-01",
+      "F00066-04-000-01"
+    ]
+  },
+  "/docs/brochures/sun-life-vhis-f00066-vatgst.pdf": {
+    "sha256": "75f0a9ef819c24734a174a3ac8635f2797abb2e3a4b5129e82d88f07cada66a6",
+    "role": "policy",
+    "version": "F00066 稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。本計劃內附稅項補充列保單生效日起，須核對實際批單。",
+    "supplement_for": [
+      "F00066-01-000-01",
+      "F00066-02-000-01",
+      "F00066-03-000-01",
+      "F00066-04-000-01"
+    ]
+  },
+  "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf": {
+    "sha256": "b14bea8f57f333f22367d91249f8866a2d7537bb7cd16553ef922ec160a9efd8",
+    "role": "promotion",
+    "version": "永明客戶優惠 2026 Q4",
+    "effective_date": "2026-10-01",
+    "note": "優惠第51至54條，適用三款靈活計劃，非標準保費。"
+  },
+  "/docs/brochures/sun-life-vhis-s00018-brochure-2026-04.pdf": {
+    "sha256": "5d72a8a45508695b4016f24699c699db9aa9e1d6746dd1ad93d0aef294583031",
+    "role": "brochure",
+    "version": "永明港健康醫療保 9010249/04-2026",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。"
+  },
+  "/docs/brochures/sun-life-vhis-s00018-hospital-definition.pdf": {
+    "sha256": "2f604dc07092e7edcab5a94fa42a482b0a10517d8ae1f76e04d89c2d73114e12",
+    "role": "policy",
+    "version": "S00018 醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "supplement_for": "S00018-01-000-02"
+  },
+  "/docs/brochures/sun-life-vhis-s00018-vatgst.pdf": {
+    "sha256": "450126ad8cf30581c0b5b3bad3292ca3d15861f8b94139da04519cbabc93bcf4",
+    "role": "policy",
+    "version": "S00018 稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "supplement_for": "S00018-01-000-02"
+  },
+  "/docs/brochures/vhis-f00026-01-000-03-zh.pdf": {
+    "sha256": "352c7be164919011bfac1e4ba24c2cbacd327ff63ee06d96956cd732d5a9fc79",
+    "role": "policy",
+    "version": "F00026-01-000-03 永明港稱心醫療保",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00026-01-001-03-zh.pdf": {
+    "sha256": "332abbc74d960c7fd2c2cdfab50bb7a421100e2d951e5ff8c949ba6f5e674689",
+    "role": "policy",
+    "version": "F00026-01-001-03 永明港稱心醫療保",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00063-01-000-01-zh.pdf": {
+    "sha256": "fd31e871b06a5745120b73058cdca3f32e89bec94876a269b9e18c467a373f5f",
+    "role": "policy",
+    "version": "F00063-01-000-01 永明港卓越醫療保",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00063-02-000-01-zh.pdf": {
+    "sha256": "7f8623680b3e708c9fd6db5ab1c8a58f66ba5247edaf877c3008e96d2d4cc75e",
+    "role": "policy",
+    "version": "F00063-02-000-01 永明港卓越醫療保",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00063-03-000-01-zh.pdf": {
+    "sha256": "a3fe89cf448c3443874a8760e0c1bcc8e47272e8b9052d1011be8d08b1b13799",
+    "role": "policy",
+    "version": "F00063-03-000-01 永明港卓越醫療保",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00063-04-000-01-zh.pdf": {
+    "sha256": "e0cd31c24676a72053fbc536f6119ee6e333da73531537e026833beaaec07665",
+    "role": "policy",
+    "version": "F00063-04-000-01 永明港卓越醫療保",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00066-01-000-01-zh.pdf": {
+    "sha256": "5feaeb994a9b5c3717a75b26771ab15617bf0be6d4238709747706923a9f92d5",
+    "role": "policy",
+    "version": "F00066-01-000-01 永明港無憂醫療保",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00066-02-000-01-zh.pdf": {
+    "sha256": "f7d7d32861a3a9fa496c4b9e5c9883d444307f8332bc4784efb088250a7b746b",
+    "role": "policy",
+    "version": "F00066-02-000-01 永明港無憂醫療保",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00066-03-000-01-zh.pdf": {
+    "sha256": "e5a560a9b46fa156601961f5df38d2db2ec62bbfaaec8cfedcfb28f64b85802b",
+    "role": "policy",
+    "version": "F00066-03-000-01 永明港無憂醫療保",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-f00066-04-000-01-zh.pdf": {
+    "sha256": "6f8894c94a5c4a3f14bbe524d0ab5a6e852b566a40b1d15fae589d1aa5780a6e",
+    "role": "policy",
+    "version": "F00066-04-000-01 永明港無憂醫療保",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。費表生效日不代表整份條款日期。"
+  },
+  "/docs/brochures/vhis-s00018-01-000-02-zh.pdf": {
+    "sha256": "9c15178f624cc8337d171ab73f136bab8ce0402862f0e3e5c80675e22fc2dfd9",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明港健康醫療保",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。費表生效日不代表整份條款日期。"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/List%20of%20designated%20hospitals%20in%20mainland%20China.pdf": {
+    "sha256": "5f57299deea102cfd962b7b3e349f04bf5df69736c0acda86b4b222cc3a469fc",
+    "role": "other",
+    "version": "內地指定醫院名單 2026-09",
+    "effective_date": null,
+    "note": "服務網絡不等於受保範圍，須按服務當日核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Mainland_China_VIP_Hospital_Network.pdf": {
+    "sha256": "195bd55f571cdd07aea5e38a4ded4e2f90c1db695378533c7ed0e7815eb0a4cf",
+    "role": "other",
+    "version": "內地陪診服務名單",
+    "effective_date": null,
+    "note": "服務網絡不等於受保範圍，須按服務當日核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Network_Hospitals_with_Cashless_Arrangement.pdf": {
+    "sha256": "0288d6812e1e7776e040c4f4c0be161cc81160a3c365ceaad625663cb4b33b3a",
+    "role": "other",
+    "version": "免找數網絡名單 2026-05",
+    "effective_date": null,
+    "note": "服務網絡不等於受保範圍，須按服務當日核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Hospital%20Definition%20Supplement_EN.pdf": {
+    "sha256": "648356221b5837e7da0b40f39457b9f7264cb52388eeb35d863b5bb5e4207919",
+    "role": "policy",
+    "version": "S00018 永明英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Hospital%20Definition%20Supplement_TC.pdf": {
+    "sha256": "6d585809f036df6a44e88b5b3866c19b2a8691555e260e1807f84c61f7aef517",
+    "role": "policy",
+    "version": "S00018 永明中文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Hospital%20Definition%20Supplement_EN.pdf": {
+    "sha256": "0a4aead1d3f7ad9f37cfc851a5825b7f483d265fe0395f632ce063bc078c3f12",
+    "role": "policy",
+    "version": "F00066 永明英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Hospital%20Definition%20Supplement_TC.pdf": {
+    "sha256": "bc7ded1d5c0287d4284946dd40a86d19cb2d95536c39ba54655f4b122b405e69",
+    "role": "policy",
+    "version": "F00066 永明中文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%201%20(Chi).pdf": {
+    "sha256": "46ecd4a0c1166ee74ceaaaea21d1bbdb8b4b06643be4f3533f7ee8c195dfef30",
+    "role": "policy",
+    "version": "F00066-01-000-01 永明中本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%201%20(Eng).pdf": {
+    "sha256": "b8e712cc47227e0c80cc0b2fea82e9ae1487de4a5813734046033c1a16af91a4",
+    "role": "policy",
+    "version": "F00066-01-000-01 永明英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%202%20(Chi).pdf": {
+    "sha256": "e5f36ab746fe48411d931ce6d5c99a152e1ba78f0eeb64b9a2c1c47f4b844513",
+    "role": "policy",
+    "version": "F00066-02-000-01 永明中本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%202%20(Eng).pdf": {
+    "sha256": "d7161c25340744048231d853857b22da510cc13bd9050462bbe409a94e9ecfef",
+    "role": "policy",
+    "version": "F00066-02-000-01 永明英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%203%20(Chi).pdf": {
+    "sha256": "35926c52aa0e041f4a7895b091a0e19785985272561a729091e6e2f460ec1b73",
+    "role": "policy",
+    "version": "F00066-03-000-01 永明中本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%203%20(Eng).pdf": {
+    "sha256": "8dba3d3bcb4f198abdd521d2975c90e6a24e2e119503b4b612ba5c9c503079ea",
+    "role": "policy",
+    "version": "F00066-03-000-01 永明英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%204%20(Chi).pdf": {
+    "sha256": "6fc5d3bf7971aa9395f870a86b854ff03e6848bc82beb587fb71ae9432f80a56",
+    "role": "policy",
+    "version": "F00066-04-000-01 永明中本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Preferred%20Plan%204%20(Eng).pdf": {
+    "sha256": "86cebabfd805dd5b8598f908d25e77f11103af43895a8151dd764e533885c851",
+    "role": "policy",
+    "version": "F00066-04-000-01 永明英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%201%20Chi.pdf": {
+    "sha256": "e779a26c80071bb2dfe6bb7e5d4628ae549fb8f4f47f2a1825a9a0a12df7be61",
+    "role": "policy",
+    "version": "F00063-01-000-01 永明中本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%201%20Eng.pdf": {
+    "sha256": "33c8f5165da68d4fb6fb64067e39a74fda667901b25225fe630607a6be66fdd0",
+    "role": "policy",
+    "version": "F00063-01-000-01 永明英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%202%20Chi.pdf": {
+    "sha256": "705ad43c47ccc408e56eb3ce5b038e86ece54d1efe8fc05a4e9a6bd38d3d5fb7",
+    "role": "policy",
+    "version": "F00063-02-000-01 永明中本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%202%20Eng.pdf": {
+    "sha256": "90eb5e631c059ea81330b13b3c3181d1b8f4f78dcb3ed82406f546515309616d",
+    "role": "policy",
+    "version": "F00063-02-000-01 永明英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%203%20Chi.pdf": {
+    "sha256": "9b16974c5dabc38ef36bfffbf5851a920118bdee7c113e518782a853b052e793",
+    "role": "policy",
+    "version": "F00063-03-000-01 永明中本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%203%20Eng.pdf": {
+    "sha256": "6e09d815cd7f7a73e1a6c72133eaebc8fe30d348360138de5d62c56548c7baa5",
+    "role": "policy",
+    "version": "F00063-03-000-01 永明英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%204%20Chi.pdf": {
+    "sha256": "9413671600d0a9b6105fac3ad746af5f8c5e20f0b36a0550388b36dd9444b163",
+    "role": "policy",
+    "version": "F00063-04-000-01 永明中本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20-%20Plan%204%20Eng.pdf": {
+    "sha256": "5a7bcd9bb20c5b8acd37c65535b44b36a3a68ac1ada21fe57ca33a832fa57f7b",
+    "role": "policy",
+    "version": "F00063-04-000-01 永明英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20Hospital%20Definition%20Supplement_EN.pdf": {
+    "sha256": "ccd99e597e497a02cc63d0e01ef401781734f55024fb0cc2f3590e7b5f67b453",
+    "role": "policy",
+    "version": "F00063 永明英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20Prestige%20Hospital%20Definition%20Supplement_TC.pdf": {
+    "sha256": "d3ba73fc48146280a58e497d6d9430ffa4abd006ec3c6fde59510150228ff937",
+    "role": "policy",
+    "version": "F00063 永明中文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20VAT%20GST%20Supplement%20Chi%20watermark.pdf": {
+    "sha256": "bd6f1e058fdcab625edb74627e298667e0c9d27c825e6e99a98758cc228a5714",
+    "role": "policy",
+    "version": "S00018 永明中文稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth%20VAT%20GST%20Supplement%20Eng%20watermark.pdf": {
+    "sha256": "2b07f689664378b052cacb37bbd8b83724edd3dd5f54c8b97f13016e02e8cb65",
+    "role": "policy",
+    "version": "S00018 永明英文稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealthPlus_Scheme1_EN.pdf": {
+    "sha256": "5bc2eaa8806bb76bd0f364381055297bd973db78bafb10e0c7665458cdc052cd",
+    "role": "policy",
+    "version": "F00026-01-000-03 永明英本",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
+    "compared_to": "F00026"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealthPlus_Scheme1_TC.pdf": {
+    "sha256": "228adc485eb04907d54d2d3580cb5f57033c74db0a00959cde5224291bd14045",
+    "role": "policy",
+    "version": "F00026-01-000-03 永明中本",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
+    "compared_to": "F00026"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealthPlus_Scheme2_EN.pdf": {
+    "sha256": "eb6d2647b0abc20bd5ee129fc6d39dd5e113a52052d3907080a3c52bf3d3b31d",
+    "role": "policy",
+    "version": "F00026-01-001-03 永明英本",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
+    "compared_to": "F00026"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealthPlus_Scheme2_TC.pdf": {
+    "sha256": "b8aba3b0d410e18d1ec0a068ab538318e478b24bb4780bd0577b9c7c7abd4e6b",
+    "role": "policy",
+    "version": "F00026-01-001-03 永明中本",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
+    "compared_to": "F00026"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_EN.pdf": {
+    "sha256": "45c0fcc5c8b2fbdd04ac8cc9c508451de5d0d1d5c15c3259b8c4d96d0b9842fd",
+    "role": "brochure",
+    "version": "WeHealth EN 2026-04-01",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Plus_EN.pdf": {
+    "sha256": "d9714ba67f4e4a6aa4e21d9bb0e6057d0f239ebf12958e08dc9dc9716d7cf946",
+    "role": "brochure",
+    "version": "WeHealth Plus EN 2026-10-01",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-10-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
+    "compared_to": "F00026"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Preferred_EN.pdf": {
+    "sha256": "0d3262ac85222c173cfff28584cb662fdd78097cf458cb7e76c30cce3205e50a",
+    "role": "brochure",
+    "version": "WeHealth Preferred EN 2026-04-01",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
+    "compared_to": "F00066"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Prestige_EN.pdf": {
+    "sha256": "2d45bd788f83439acbc03911fa891aa23b9f02db6ec3e68f07735240be7d2353",
+    "role": "brochure",
+    "version": "WeHealth Prestige EN 2026-04-01",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+    "compared_to": "F00063"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Schedule%20of%20Surgical%20Procedures_Chi.pdf": {
+    "sha256": "879ed64cd2ee823fb3d7d87f5341a8beab87494f9665a51ca2cb73c4122ecf79",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明中保障及手術表",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Schedule%20of%20Surgical%20Procedures_Eng.pdf": {
+    "sha256": "7caa7291e94f65c9da1c7532db8d5d92a59f845793bcee3e4e40f9229df6de79",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明英保障及手術表",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Supplement%20A_Chi.pdf": {
+    "sha256": "3fb7a4597131fbdc96e93a159a505f9d32f3cd3524c36b827d3c6ad418204774",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明中補充甲",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Supplement%20A_Eng.pdf": {
+    "sha256": "ae34bf7615928cf8284ff0d1ae9fdc3f21451c5a974dd71a5c36487afd6dd83d",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明英補充甲",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Terms%20and%20Conditions_Chi.pdf": {
+    "sha256": "422821431d917a5ac70cf01af69f2d47145b53f741d9090dde0193b208364af9",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明中條款",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Terms%20and%20Conditions_Eng.pdf": {
+    "sha256": "6867f7c0a5cdca7b96ac5e6f804752f6d9772befbf4b96bc2386a83c01fcd643",
+    "role": "policy",
+    "version": "S00018-01-000-02 永明英條款",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/",
+    "compared_to": "S00018"
+  },
+  "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/": {
+    "sha256": null,
+    "role": "web",
+    "version": "WeHealth Plus official documents",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-10-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/": {
+    "sha256": null,
+    "role": "web",
+    "version": "WeHealth Preferred official documents",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/": {
+    "sha256": null,
+    "role": "web",
+    "version": "WeHealth Prestige official documents",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/en/insurance/health/voluntary-health-insurance-scheme/wehealth/": {
+    "sha256": null,
+    "role": "web",
+    "version": "WeHealth official documents",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/": {
+    "sha256": null,
+    "role": "web",
+    "version": "香港永明自願醫保",
+    "effective_date": null,
+    "note": "總頁仍見稱心舊尾碼 -02；以單項頁、小冊子及政府 -03 為準。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/": {
+    "sha256": null,
+    "role": "calculator",
+    "version": "永明港稱心醫療保 產品及即時標準保費",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-10-01，年、半年、月三表與政府逐格核對。匿名30及60歲計算結果相符。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/": {
+    "sha256": null,
+    "role": "calculator",
+    "version": "永明港無憂醫療保 產品及即時標準保費",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。匿名30及60歲計算結果相符。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/": {
+    "sha256": null,
+    "role": "calculator",
+    "version": "永明港卓越醫療保 產品及即時標準保費",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。匿名30及60歲計算結果相符。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/": {
+    "sha256": null,
+    "role": "calculator",
+    "version": "永明港健康醫療保 產品及即時標準保費",
+    "effective_date": null,
+    "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。匿名30及60歲計算結果相符。",
+    "checked_at": "2026-12-26"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-01-000-03-PlanDoc-e.pdf": {
+    "sha256": "afa7dc495d3fa4afe42f98ad58fea3cb1422b6cd3f19703bdcadef044ff0b32d",
+    "role": "policy",
+    "version": "F00026-01-000-03 政府英本",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00026"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-01-001-03-PlanDoc-e.pdf": {
+    "sha256": "db5aa001571b17f501467da777fac116a3455f3ca8d5dfd2ad87d3ba74e615d1",
+    "role": "policy",
+    "version": "F00026-01-001-03 政府英本",
+    "effective_date": null,
+    "note": "現行 -03，甲乙及兩項補充，舊 -02 不套用。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00026"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-Hospital-Definition-e.pdf": {
+    "sha256": "cfe9cb5c26dfe656aa8eeeedfcdcb15ec580d8fb52f87aac0e5c7d51cf643eec",
+    "role": "policy",
+    "version": "F00026 政府英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00026"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-VATGST-e.pdf": {
+    "sha256": "565410cfa11167aae6fda824cb722368fd064c745757b8b7e410338f74269f1f",
+    "role": "policy",
+    "version": "F00026 政府英文稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00026"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-01-000-01-PlanDoc-e.pdf": {
+    "sha256": "ee72491dca3849ab318608ca93b8b4f29599daa17b2e92e24e70f38b049f9f72",
+    "role": "policy",
+    "version": "F00063-01-000-01 政府英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00063"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-02-000-01-PlanDoc-e.pdf": {
+    "sha256": "fff2929f85279069adfc040a0ce8cacae9c3bccc0d9f3635be02581150f275c0",
+    "role": "policy",
+    "version": "F00063-02-000-01 政府英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00063"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-03-000-01-PlanDoc-e.pdf": {
+    "sha256": "ec3161f1253c6e0782244fedb49ca87b93aea229d0629ac0f0f3470259b3d7e6",
+    "role": "policy",
+    "version": "F00063-03-000-01 政府英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00063"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-04-000-01-PlanDoc-e.pdf": {
+    "sha256": "dc5d2bb255e5d7a35573f974a9bcdde807d7e43f0a2932af7cc7773b748360e8",
+    "role": "policy",
+    "version": "F00063-04-000-01 政府英本",
+    "effective_date": null,
+    "note": "公司另附標準保障表、稅項補充，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00063"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-Hospital-Definition-e.pdf": {
+    "sha256": "5f6f8fa93b0bfb0909efcb0566f640ae494eabde9081074b78a238696667da77",
+    "role": "policy",
+    "version": "F00063 政府英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00063"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-VATGST-e.pdf": {
+    "sha256": "09bbfac6b3cb0155741c9631e13beadcbb7c8226b7e28632d47bc20f39048da1",
+    "role": "policy",
+    "version": "F00063 政府英文稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00063"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-01-000-01-PlanDoc-e.pdf": {
+    "sha256": "9a1639d0795e5025fa8fd406671add676d3be575f401a07e460fc608d5f147d5",
+    "role": "policy",
+    "version": "F00066-01-000-01 政府英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00066"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-02-000-01-PlanDoc-e.pdf": {
+    "sha256": "a77a9bcc02b2ab30bec1053391498e899fc801fac2e5209af9e9a2f6b9d657ca",
+    "role": "policy",
+    "version": "F00066-02-000-01 政府英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00066"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-03-000-01-PlanDoc-e.pdf": {
+    "sha256": "9322f00a92e8e4ae145cfa86d39c305076aedcc0eb3c0006493ec042a890636d",
+    "role": "policy",
+    "version": "F00066-03-000-01 政府英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00066"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-04-000-01-PlanDoc-e.pdf": {
+    "sha256": "0267dfa92f63a7a7d35bbb5e88b1da746c3048e331f73e48e7401322a5f794f9",
+    "role": "policy",
+    "version": "F00066-04-000-01 政府英本",
+    "effective_date": null,
+    "note": "稅項內附以保單生效日起計，政府另列2022-02-17，醫院定義另核。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00066"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-Hospital-Definition-e.pdf": {
+    "sha256": "b79b72eb0f33bcd6a2d2a27c8e8f78d97e9b35eb990340cf011d38a222ae59cd",
+    "role": "policy",
+    "version": "F00066 政府英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00066"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-VATGST-e.pdf": {
+    "sha256": "a4f640dd6a3500aaed8f467caf9f22767dd3d606344ce0cdb0e27fdfbfd816aa",
+    "role": "policy",
+    "version": "F00066 政府英文稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。本計劃內附稅項補充列保單生效日起，須核對實際批單。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "F00066"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-e.pdf": {
+    "sha256": "c0f9ed026170819d8cce166a0a0e535d1068edb6f182277f3c344c1f3d3aeb43",
+    "role": "policy",
+    "version": "S00018-01-000-02 政府英本",
+    "effective_date": null,
+    "note": "永明分三份條款、補充甲及手術保障表，另有稅項及醫院定義。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "S00018"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-Hospital-Definition-e.pdf": {
+    "sha256": "b6da385a6bcc3dbde58e511a8d9f1723b4f160dad51f091d30a6286aaa1f04d3",
+    "role": "policy",
+    "version": "S00018 政府英文醫院定義補充",
+    "effective_date": "2023-02-10",
+    "note": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "S00018"
+  },
+  "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-VATGST-e.pdf": {
+    "sha256": "88c2a3177424d54674e394ea1dd8172c1a306721d8ba76f70f94bf0ce1391c4c",
+    "role": "policy",
+    "version": "S00018 政府英文稅項補充",
+    "effective_date": "2022-02-17",
+    "note": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
+    "checked_at": "2026-12-26",
+    "cross_check_for": "medical-sun-life",
+    "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+    "compared_to": "S00018"
+  }
+}

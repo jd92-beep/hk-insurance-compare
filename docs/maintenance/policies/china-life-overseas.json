@@ -1,0 +1,3336 @@
+{
+  "schema_version": 1,
+  "insurer": "China Life (Overseas)",
+  "insurer_zh": "中國人壽（海外）",
+  "products": [
+    {
+      "id": "life-china-life-overseas",
+      "name": "盈豐寶終身保險計劃（升級版）· 舊冊參考",
+      "category": "life",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-24",
+      "changes": "比對兩組202012中英文小冊子，拆開8個供款年期、各自保證現金比例和日期。修正身故扣款、附加保障、退保及費用；不再把舊例利率或終期紅利列作現行保障。40歲女性8個示例只按年期顯示，各自核對同一行的年期及金額標記。",
+      "limits": "查閱公司現行產品目錄未找到同名計劃的新單合約或費率；外部舊頁不證明現售或停售。列作歷史參考，不能投保、報價、按價格排序，個人合約及批註另核。",
+      "status": "archived",
+      "version": "C230–C233_202012 及 C234–C237_202012 中英文產品冊（版號並非保單生效日期）",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.chinalife.com.hk/zh-hk/about-us/news-center/cli-overseas-launched-superior-wealth-plus-whole-life-plan"
+      ],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "f766195b54a4adbc6872e530b6f663ea8951ce7255aea93fde8e97ec180c4d03",
+      "field_hashes": {
+        "id": "df613e05eee3ba983a14d0d8b8ae9a786787e767f95b27df9023d6b2fdd8b3f7",
+        "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
+        "insurer": "a49a9e98458d594166b18141d17ff00dd95f7d108498c22c51473363abc64c40",
+        "insurer_zh": "bc478a8b26206f68167bc9f787f0d284c30f31d26e66184583a5eace9a4bf9f3",
+        "product_name": "a3ca14f83250b90035a25bcc73237be49edfb508a7ac3d3c8f5ed87d527c8a53",
+        "product_name_zh": "f4dd92c3ba065b1c0150efaaa70e7b9a28f0023d27032d63ef230d40d78849bf",
+        "product_type": "2a5ecd7fc702c065ba3bc49c4f9af21f5286babf4b239568eeea08ee8e14fbed",
+        "plan_tiers": "71ab15d52f5d7d3e8062c7bcefde1813449c44a83ee966f40e5757cf35eaff94",
+        "premium_range": "b714404dbbbb63325004f8a655d7fa70e365533e066a9551f1cbcdf32f2965e5",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "ea6e6f9fba5050a51d8a64d35b8046a64d62375b34fbe074a624ae6e8f123116",
+        "key_terms": "eedf000323242148c1de7467387425e259b00c3d9a72561aa95fc6c18b1b7042",
+        "exclusions": "4c980c64619d29d0b91d8ed9baada81ca5f983d69dff96bfbe0845964bc52461",
+        "source_urls": "56874faad95e6695b0861b027d0b258968edd7cb69be0d6df7ec5879cafcf029",
+        "documents_found": "93082d2c27a8550f5593bc6362b95ce5b77a84f6a5d4f29725d0d4050731943a",
+        "review_notes": "ef876fcaf3148964ccd4e842d0045fb6b7a785715674dc75ce6320a612894bc7",
+        "record_status": "755fa0b108c82d33e224d3866283218cc2acb6d675e2111fe650ffa5f2c7ec58",
+        "source_document_version": "5ca77edc99d95349fd1895455f41aaa2be55399bfb424a34d0ff69c2b14743d0",
+        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803",
+        "note": "748dff42ac25fa13cf2d36d29ae841c826feac05f793c8af7e566281db89ed8d",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      "documents": [
+        {
+          "local_path": "/docs/brochures/life-china-life-overseas-en-hk.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2021-03/superior-wealth-plus-whole-life-plan_C230_C231_C232_C233_EN.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/about-us/news-center/cli-overseas-launched-superior-wealth-plus-whole-life-plan",
+          "sha256": "75aff2c06d64bb1b950d7da7e9bc0934fa36d4f9ff96ba4b5b18c26c18619e8a",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "C230–C233_202012",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[13]",
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "premium_notes",
+            "source_urls[5]"
+          ],
+          "pages": [
+            3
+          ],
+          "note": "英文舊冊，第3頁40歲女性歷史例子，並非現價。",
+          "references": {
+            "citations[13]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "9766b4f39c8c7046cbc95d0899bb9f26c6fd526094394fbdf723b7ef9d500170"
+            },
+            "citations[14]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "b013cedb32f77d7de887621333c2ca9683c3a4c5918fc50838b9f079d79ea839"
+            },
+            "citations[15]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "71d444f5ce54d56a51d3c4c69b546c04d2245926f10c8bedc82de8f2262315da"
+            },
+            "citations[16]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "9d694827356ac945dbe32be75545fa0ab11a3d78179f6c1c2caa2f0e35bc35e4"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/chinalife-superior-wealth-plus-c230-c233-tc.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2021-03/superior-wealth-plus-whole-life-plan_C230_C231_C232_C233_TC.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/about-us/news-center/cli-overseas-launched-superior-wealth-plus-whole-life-plan",
+          "sha256": "a0eeef55762948a460979f29cca530647179b2d71445dfb6dd27f48f30c4864b",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "C230–C233_202012",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[1]",
+            "citations[2]",
+            "citations[3]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[0]",
+            "coverage[1]",
+            "coverage[2]",
+            "coverage[3]",
+            "coverage[4]",
+            "coverage[5]",
+            "coverage[6]",
+            "coverage[7]",
+            "coverage[8]",
+            "exclusions[0]",
+            "key_terms[0]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "source_urls[4]"
+          ],
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "note": "舊冊，6／8／12／18年供款。不是合約或現售證明。",
+          "references": {
+            "coverage[0]": {
+              "page": 2,
+              "target": "身故賠償（C230–C233）",
+              "record_sha256": "010a9eab03d64e6ad0d941d1df114f8bf0f0477d4531b65c5de7b837cfcd7078"
+            },
+            "coverage[1]": {
+              "page": 2,
+              "target": "保證可支取現金（C230–C233）",
+              "record_sha256": "0e03385474895213ae2c38b462a885a70ae90a30c6ee380fb464fb0c5f5ac6c6"
+            },
+            "coverage[2]": {
+              "page": 2,
+              "target": "保證現金派發時間（6年供款）",
+              "record_sha256": "51dc7dda013d1d562252743ed70f952c6ca6a6963784b12e93d6195a89efe906"
+            },
+            "coverage[3]": {
+              "page": 2,
+              "target": "保證現金派發時間（8年供款）",
+              "record_sha256": "4e6394b25cf430aab76bbe3dffc9aa302a0a3ec160119359987a1ac9e6cb4350"
+            },
+            "coverage[4]": {
+              "page": 2,
+              "target": "保證現金派發時間（12年供款）",
+              "record_sha256": "607b6a25f1d23536f26096d2ae4f6f74c2cbc2d5ffe7f74f87646d7a33e61d0c"
+            },
+            "coverage[5]": {
+              "page": 2,
+              "target": "保證現金派發時間（18年供款）",
+              "record_sha256": "811c3c8704e9d2afb4662f2d18ddfdb87b2bb230d33572cf7c3d3307825f24b8"
+            },
+            "coverage[6]": {
+              "page": 2,
+              "target": "非保證紅利（C230–C233）",
+              "record_sha256": "87231e09ea22f09120a3f3720e7ded9c38938e5e5097de4f6209c66428c4c513"
+            },
+            "coverage[7]": {
+              "page": 2,
+              "target": "期滿利益（C230–C233）",
+              "record_sha256": "f5c8c681ba70b8fa37988ad3cbf422e9d9efc359676810b6f8170240a3be2a9d"
+            },
+            "coverage[8]": {
+              "page": 2,
+              "target": "自選附加保障（C230–C233）",
+              "record_sha256": "19344597a9b5eb3ec715b48dc4539dcfd113e1dd8a46893f867b44b4f30f9078"
+            },
+            "citations[0]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "2e0575223d83d85c66b8f05d80353fce88e432f391f58021bc4d4969a3004003"
+            },
+            "citations[1]": {
+              "page": 2,
+              "target": "key_terms[1]",
+              "record_sha256": "67589de2a38ef5a1574d47ad789188455d302ec2b9f744de331f3688fa5207d7"
+            },
+            "citations[2]": {
+              "page": 3,
+              "target": "key_terms[2]",
+              "record_sha256": "31cd6b52b6c33d54549fa0fd2325ab0f4fcc0706d4c4c2291cbfbec5f1ac2081"
+            },
+            "citations[3]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "d0414a243ea545b4fdf68e6d6813bdb2f09d8e4ec469199dfbf00c07d05d996d"
+            },
+            "citations[4]": {
+              "page": 3,
+              "target": "key_terms[4]",
+              "record_sha256": "cfe5225a40412f44918121e2ef15cbad516f75bd1f38aa9d3f609c29ae6d6c18"
+            },
+            "citations[5]": {
+              "page": 3,
+              "target": "key_terms[5]",
+              "record_sha256": "12ce5aaab72777c723d8f9831dcbca8a5b1f557682cdaf362c09ca79b09215b3"
+            },
+            "citations[6]": {
+              "page": 4,
+              "target": "key_terms[6]",
+              "record_sha256": "c625320fa680f9014710d068f3d450fbea0ed63aa61995d581daf018a7eb76a8"
+            },
+            "citations[7]": {
+              "page": 4,
+              "target": "key_terms[7]",
+              "record_sha256": "41b0b4aa43cd391975b0a878722bac51809159568e08fd26e1e9f8879b03f891"
+            },
+            "citations[8]": {
+              "page": 3,
+              "target": "key_terms[8]",
+              "record_sha256": "436732162a2e492fe484a6e8aa799d19bf96c8de5411a5f339688e4372b52ef4"
+            },
+            "citations[9]": {
+              "page": 4,
+              "target": "key_terms[9]",
+              "record_sha256": "685d046909b98b4b19b4cc30874b935c994776496d0a791dd99677f9f64f3cf7"
+            },
+            "citations[10]": {
+              "page": 4,
+              "target": "key_terms[10]",
+              "record_sha256": "5b3a537f84c09f7399e5d50c9c8ae39b064e626d7596edd04517d89d305c4c2f"
+            },
+            "citations[11]": {
+              "page": 4,
+              "target": "exclusions[0]",
+              "record_sha256": "728b955d10cc522528815e1f507fee6626cf6a1802d157abf4b6522047329b2d"
+            },
+            "citations[12]": {
+              "page": 4,
+              "target": "key_terms[11]",
+              "record_sha256": "a7b001a59274afbee7c3812a88d182c8f474488dec7cbdfd5f68b66a8f9d1831"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/chinalife-superior-wealth-plus-c234-c237-en.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2021-03/superior-wealth-plus-whole-life-plan_C234_C235_C236_C237_EN.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/about-us/news-center/cli-overseas-launched-superior-wealth-plus-whole-life-plan",
+          "sha256": "0b6238dffa0dd3b662bad0d558b7a156b8186d0f7b8c58ae2a9ff06ea21b009c",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "C234–C237_202012",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[30]",
+            "citations[31]",
+            "citations[32]",
+            "citations[33]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "premium_notes",
+            "source_urls[7]"
+          ],
+          "pages": [
+            3
+          ],
+          "note": "英文舊冊，第3頁40歲女性歷史例子，並非現價。",
+          "references": {
+            "citations[30]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "c3cc44c5378691b9c9a47f79a59f726231c8a4fb113240f313c62b4b39cf5b30"
+            },
+            "citations[31]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "15540af6cd469831d4745d349bc49b204ceb01db45c92394b47bdf7720d5f026"
+            },
+            "citations[32]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "2527731573dde15cf90c070af1c64a6c9d58d04cdf9c722fc8cdde7fc0e55f41"
+            },
+            "citations[33]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "8d19be2c347446e045e2466a5921c499cd25eefc45e69d16c214a31b5ef49f54"
+            },
+            "citations[34]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "92c44fba6fbc57233607f6e1d0970cf70da7eab6cb7c54ceeee5c71a512e8691"
+            },
+            "citations[35]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "23ab2f1c24ad4e6d4208eecf7e3869b01648c01d2b3db6f06b43c416d957ace5"
+            },
+            "citations[36]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "ae271272dc4ad1afad7426db6bc1f930fd0c49dad7bb26de0e0cd05b4564b84f"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/chinalife-superior-wealth-plus-c234-c237-tc.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2021-03/superior-wealth-plus-whole-life-plan_C234_C235_C236_C237_TC_0.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/about-us/news-center/cli-overseas-launched-superior-wealth-plus-whole-life-plan",
+          "sha256": "167015fad90c47e69997627d56b003605e9495e131147c0d03000983a54791be",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "C234–C237_202012",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
+            "coverage[10]",
+            "coverage[11]",
+            "coverage[12]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[15]",
+            "coverage[16]",
+            "coverage[17]",
+            "coverage[9]",
+            "exclusions[1]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[19]",
+            "key_terms[20]",
+            "key_terms[21]",
+            "key_terms[22]",
+            "key_terms[23]",
+            "source_urls[6]"
+          ],
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "note": "舊冊，5／10／15／20年供款。不是合約或現售證明。",
+          "references": {
+            "coverage[9]": {
+              "page": 2,
+              "target": "身故賠償（C234–C237）",
+              "record_sha256": "0772c4e576d23975e8dcf5ecf6152c4265c16de8a086cb1d84366ce4c210f996"
+            },
+            "coverage[10]": {
+              "page": 2,
+              "target": "保證可支取現金（C234–C237）",
+              "record_sha256": "58ff73342a8c2a0ca2a043dfc52d20b67907b7ff4ecf580994c4e1b3923b4bd3"
+            },
+            "coverage[11]": {
+              "page": 2,
+              "target": "保證現金派發時間（5年供款）",
+              "record_sha256": "db71a7e678b334953c04758de9e92dd1b75cb4708e64b81e7a952441b2f761d2"
+            },
+            "coverage[12]": {
+              "page": 2,
+              "target": "保證現金派發時間（10年供款）",
+              "record_sha256": "5378c4030a9d3bb48183566452b5dbca5a38ec47cab089113352f976acb4cb03"
+            },
+            "coverage[13]": {
+              "page": 2,
+              "target": "保證現金派發時間（15年供款）",
+              "record_sha256": "4bdd3441f6422089e3cddcf4752918fff47929266268c2b1887d9b7b2874714f"
+            },
+            "coverage[14]": {
+              "page": 2,
+              "target": "保證現金派發時間（20年供款）",
+              "record_sha256": "97834852778a8f25adcb9008439bb124969dd40812dfae2c840928babb1db6c4"
+            },
+            "coverage[15]": {
+              "page": 2,
+              "target": "非保證紅利（C234–C237）",
+              "record_sha256": "09b04222b182c78ccb7de6dcf21da0442680ae8e1a01ea8bc9b3394555e94a21"
+            },
+            "coverage[16]": {
+              "page": 2,
+              "target": "期滿利益（C234–C237）",
+              "record_sha256": "d9b5666e4b308acb418965ec94933c718d7eda19f1a664d33479c6962ca7b6f1"
+            },
+            "coverage[17]": {
+              "page": 2,
+              "target": "自選附加保障（C234–C237）",
+              "record_sha256": "46e721654046a2fa9be5c7ac403ea5efca64c5f89139b31f3610f81188525386"
+            },
+            "citations[17]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "12373ff145e93a38d3687a59c0fd999111065398da689a9db416ea884f646385"
+            },
+            "citations[18]": {
+              "page": 2,
+              "target": "key_terms[13]",
+              "record_sha256": "06cd06277f0b88ba217a0c2180f17c50e5345eeb59c17b3e5dae3d5e98b39124"
+            },
+            "citations[19]": {
+              "page": 3,
+              "target": "key_terms[14]",
+              "record_sha256": "25de5c86291f78cb79eb75b192ed64bb35582957a011d9576ed240056e3d3b46"
+            },
+            "citations[20]": {
+              "page": 3,
+              "target": "key_terms[15]",
+              "record_sha256": "2fa727bb567d9ee6aeaa82ae9630e8e424aa33de6cf031910af188d9557102e9"
+            },
+            "citations[21]": {
+              "page": 3,
+              "target": "key_terms[16]",
+              "record_sha256": "af233b67f7a318a315435105dce088ecea83a9faa355acf5e2a2f803691b4093"
+            },
+            "citations[22]": {
+              "page": 3,
+              "target": "key_terms[17]",
+              "record_sha256": "bfcf62fdd9cd2e5ec694956bd73c88f09d241f724ac51fce44ce3ed3447b8048"
+            },
+            "citations[23]": {
+              "page": 4,
+              "target": "key_terms[18]",
+              "record_sha256": "cc5ee5416927689549ef0a398d048364109532ddf2326fed33474ccde45ccfbd"
+            },
+            "citations[24]": {
+              "page": 4,
+              "target": "key_terms[19]",
+              "record_sha256": "7ee3bc64f4a67cec1e9732d050e9ce7739e9ec5deebfc743c5665fc2c5f1ce03"
+            },
+            "citations[25]": {
+              "page": 3,
+              "target": "key_terms[20]",
+              "record_sha256": "951faaf11dcd4e0a197d02ca1ff7ef5e117301634ac082d3f8d166ac373f2ce1"
+            },
+            "citations[26]": {
+              "page": 4,
+              "target": "key_terms[21]",
+              "record_sha256": "67ca8eab3f65ac6880378515c701d487039bdeed964ce1b06e3e51701fc8f78b"
+            },
+            "citations[27]": {
+              "page": 4,
+              "target": "key_terms[22]",
+              "record_sha256": "aeff420b4f68d7b02e8576ccf531b4606925346a10d666ba6c004ccb417c4a6b"
+            },
+            "citations[28]": {
+              "page": 4,
+              "target": "exclusions[1]",
+              "record_sha256": "a32bbcfb58a12770cc10e57151f8fa2cbf7d332a3b859b48cee55b94ccd3ed45"
+            },
+            "citations[29]": {
+              "page": 4,
+              "target": "key_terms[23]",
+              "record_sha256": "d0989f5a1ffb57d0ab16e4c0c48c0e13c1d3e7f3e443219cc6032e195acbf2ec"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/zh-hk/about-us/news-center/cli-overseas-launched-superior-wealth-plus-whole-life-plan",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/zh-hk/products/dividend-philosophy-and-investment-strategy",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[3]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/life-protection",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/savings",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "medical-china-life-overseas",
+      "name": "衛您健康醫療保險計劃（S00021）／健康常伴醫療保險計劃（F00024）／健康常伴優越醫療保險計劃（F00030）",
+      "category": "medical",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-26",
+      "changes": "按現售6個認可編號核對主條款、補充文件、143項保障及130項引用；-03基本年度限額為80萬、110萬或150萬，附加、病房及未知已有病症按版本分開。年／月男女2,400格按政府及公司原表核算，補回續保與投保年齡限制。 S00021 等候期比例對準第19頁；F00024 超額年度限額與20%分頁核對。五個靈活級別補意外24小時日症及先額外後基本、事故30日身故和責任確認；移除相鄰項目字母。 另補第二次索償的同日計法、醫生書面建議及術後照顧90日跨頁限制，移除兩個下一行字母。",
+      "limits": "一般新單由15天至80歲。H142及H143網上渠道核對時暫停服務，舊索引未更新；只列未計徵費、個別核保及優惠的表價。小冊子3處按目視核對定位。",
+      "status": "active",
+      "version": "政府認可版本生效日：衛您健康醫療保險計劃 S00021 2021年4月1日；政府認可版本生效日：健康常伴醫療保險計劃 F00024 2026年6月1日；政府認可版本生效日：健康常伴優越醫療保險計劃 F00030 2026年6月1日；衛您健康標準保費表2019年4月1日生效，補充文件乙、丙分別2022年3月1日及2023年4月1日生效；健康常伴及優越標準保費表2026年6月1日生效",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+        "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical"
+      ],
+      "premium_examples": [],
+      "certifications": {
+        "F00024": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-24",
+          "changes": "確認-03自2026-06-01生效；年度基本限額80萬、超額12萬及20%共保；未知已有病症首30日不賠。修正續保及出生年齡標示；200格年費對公司表、200格公司月費對官方因子均相符。",
+          "limits": "政府表只列年費與月費因子，月費引用另一本公司表；舊網上渠道索引仍列-02，實測系統維護，並非個人報價。",
+          "registry_sha256": "ebc012833d8bde07b05e3f0f8042a5f385cfece75c321841ca12ed0d87250cbe",
+          "plan_name": "健康常伴醫療保險計劃",
+          "registry_status": "active",
+          "level_statuses": [
+            "active"
+          ],
+          "issuer_page": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan"
+        },
+        "F00030": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-24",
+          "changes": "現行四級-03：半私家及私家基本年度限額分別110萬及150萬；只有連附加保障級別另有24萬及48萬超額保障。核對四級800個年費及800個月費。新投保15天至80歲，81–99歲只供續保。",
+          "limits": "政府表只列年費及月繳因子，月繳切換公司費表第2、4、6、8頁；不套用舊網上渠道或第三方舊腎透析限額，保費未計徵費及核保。",
+          "registry_sha256": "23af6453aee160e9c21990286004f23de0f5ca336d5979dfb51ba17431fedc86",
+          "plan_name": "健康常伴優越醫療保險計劃",
+          "registry_status": "active",
+          "level_statuses": [
+            "active"
+          ],
+          "issuer_page": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan"
+        },
+        "S00021": {
+          "review_state": "registry-reviewed-with-disclosures",
+          "checked_at": "2026-12-24",
+          "changes": "認可版本2021-04-01，費表2019-04-01，另收錄公司2022及2023年兩補充文件。政府及公司400格相符，限定左右男女欄同齡兩組、末兩行短欄及81–99歲續保；新增0歲出生15日註釋。",
+          "limits": "公司電子渠道列18–80歲，與手冊一般投保年齡有別。H142實測系統維護；標價不計徵費、核保及合資格優惠，非即時報價。",
+          "registry_sha256": "f8804b90dae8412e139b90c5cc8da6f4f5f06ebe45e01f695396641896b27823",
+          "plan_name": "衛您健康醫療保險計劃",
+          "registry_status": "active",
+          "level_statuses": [
+            "active"
+          ],
+          "issuer_page": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical"
+        }
+      },
+      "catalogue_sha256": "c84fdf784dbbc6013a52dac0b8e20614b1a6335ebf61d085ca3b6f04f1ce0f38",
+      "field_hashes": {
+        "id": "276b00da8061a0407a3d26cf86e2a07b6fe73c3ed9a7dcb5c1695bec2f7756c8",
+        "category": "b41d81e22da55c3af6d162d92f1a4e5cef4fc257fe534c49686e294365a04b6c",
+        "insurer": "a49a9e98458d594166b18141d17ff00dd95f7d108498c22c51473363abc64c40",
+        "insurer_zh": "bc478a8b26206f68167bc9f787f0d284c30f31d26e66184583a5eace9a4bf9f3",
+        "product_name": "53f35f61f8cba1511f5a47e60c876e2caa578de1ceaecc155aaa0212a5d89ff3",
+        "product_name_zh": "f83e9693b01f23b1a66e4a043c5bde2f44e01500cd5d5adb0d7353a3c654f0dc",
+        "plan_tiers": "a655fe1864f6873ef370f1ae7c49471e105683544a81bafaf57dc0d14e540974",
+        "premium_range": "72167a1a73e0a477bcdbbd95637e0828fd8ae6c7859b3b0c778dc7ca4821e6b3",
+        "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "premium_notes": "fe02577c4cd388b8e3ac565356395b5c0b9d09548fc1a3dd7e232e120e2d5981",
+        "key_terms": "64a65f34c47f4b89e8e187a1b4b990cf058149aed38f765e37013234cb4a88e6",
+        "exclusions": "1343fa6225db543ad5f4443ffc73b3c468c25cc587017f86c5f0fdc163b19b6a",
+        "source_urls": "88f705d7a586896af846292c177583e6294f6b717d2ef4b7f5462ce3e382aaf0",
+        "documents_found": "c7475bacffff8584efeefb535fda012afa22f04ef200f0a318cc2bb2fa7e5e07",
+        "note": "e9a23419387c8d68828790652a3df79c0ff35ec31665c9f5d5078959d855cb1e",
+        "review_notes": "6e87de02ae5abb0c356698a5168d866cd1cc3ce2c66939a0dae3f89a7f15a91d",
+        "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "official_buy_url": "f0efa320fdc0edfaa02bbf41d9452b2ffa5a93831cc68d9132c5dc7b185681ea",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "plan_official_urls": "d53f004edb20b3fff82db4bdb9d92e1d18278d3ffc8e81640455eb4dd271234e",
+        "source_document_version": "a5f6d25bdcec4512af90d9ced5249ae23d775807a5364dd57ba085704f3c6c37",
+        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+      },
+      "documents": [
+        {
+          "local_path": "/docs/brochures/china-life-guard-terms-202304.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2023-05/Guard%20Your%20Health%20Medical%20Insurance%20Plan_Chi.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+          "sha256": "f72c3b1995e85d16809fd564236f3cd079b671e5c217e53f4834cf52839aea1a",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "S00021-01-000-02（另載補充文件乙及丙）",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[26]",
+            "citations[27]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            45,
+            46
+          ],
+          "note": "政府認可版本2021-04-01；公司原件p45稅款自2022-03-01生效、p46醫院定義自2023-04-01生效。勿將其當成基礎條款新版本。",
+          "references": {
+            "citations[26]": {
+              "page": 45,
+              "target": "key_terms[12]",
+              "record_sha256": "e136576205cd8544728e3e8fc3cbacb4c361f630f1f831bb3630aa56b8b31fd7"
+            },
+            "citations[27]": {
+              "page": 46,
+              "target": "key_terms[13]",
+              "record_sha256": "e6d2c7015609f1f710e81b04e6bcf23a151a4d5ad58fca90686fd3ecf31cfe27"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Medical_Insurance_Plan_Chi.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "09188898d89018d62cf5b9fa6cce7c6f38a932b41a850bd7a40ed8ebc14d1681",
+          "cert": null,
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00024-01-000-03",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.F00024"
+          ],
+          "pages": [
+            1,
+            28,
+            50,
+            51
+          ],
+          "note": "新申請版本，基本年度限額為80萬，另有超額12萬及20%共保。檢查最新批註，舊單日期另核。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Medical_Insurance_Plan_TC.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "59ef3f52735067748bc3bf3996ebf394c713998d8b2c9c5e8cdcb1479262300d",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "F00024-01-000-02（舊版）",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.F00024"
+          ],
+          "pages": [
+            1,
+            28
+          ],
+          "note": "同一路徑月份仍有舊版，官網列作不適用於新申請；舊42萬限額及未知病症漸進賠付不可套用-03。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Private_Chi.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "9a266ddc17993da25d3fb1ec694f0187f71c3fa29989cc0c7b9fd82c353b5cbe",
+          "cert": null,
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00030-02-000-03 私家病房",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.F00030"
+          ],
+          "pages": [
+            1,
+            28,
+            29,
+            53,
+            54
+          ],
+          "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Private_with_SMM_Chi.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "733c95da447e410e9fecde2250f4246d0bcfefe62cd35a71e45a6b68f2a65c45",
+          "cert": null,
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00030-02-001-03 私家病房連附加保障",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.F00030"
+          ],
+          "pages": [
+            1,
+            28,
+            29,
+            53,
+            54
+          ],
+          "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Semi-private_Chi.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "c9ace7196c99c4a337b8fb931bbdc82fb7e00685bd53da63ecee0bb0bcb37c8f",
+          "cert": null,
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00030-01-000-03 半私家病房",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.F00030"
+          ],
+          "pages": [
+            1,
+            28,
+            29,
+            53,
+            54
+          ],
+          "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Semi-private_with_SMM_Chi.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "c77f2340a2a7b29a03c9f75bbf720d7325b7e3f9439cdfd0b437f170ca3e2e71",
+          "cert": null,
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00030-01-001-03 半私家病房連附加保障",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.F00030"
+          ],
+          "pages": [
+            1,
+            28,
+            29,
+            53,
+            54
+          ],
+          "note": "按官網現售連結及政府對照確認；封面可能只印系列編號。核對病房、是否連附加、透析及捐贈者限額及批註。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/product/files/H142/GuardYourHealthMedicalInsurancePlan_TC.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+          "sha256": "fbebfec8b7271d49f9e2c1353aad4dbc002993e7f98b257ec56104878d81786f",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "S00021-01-000-01（舊版）",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00021"
+          ],
+          "pages": [
+            1,
+            29
+          ],
+          "note": "官網列作不適用於新申請，不用舊頁碼及舊條件。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2019-10/Voluntary-Health-Insurance-Scheme-Standard-Plan-Guard-Your-Health-Medical-Insurance-Plan_Premium-Table_zh_0.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+          "sha256": "51c6457cd28cadf2709daa006a054328e3fb37cc28d134fa69356df8093c7d5c",
+          "cert": null,
+          "effective_date": "2019-04-01",
+          "plan_effective_date": null,
+          "version": "衛您健康／公司年及月繳表",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "official-comparison-only",
+          "fields": [
+            "certifications.S00021"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "與政府文件指紋不同，惟0–99歲年及月繳男女400格全部一致。"
+        },
+        {
+          "local_path": "/docs/brochures/china-life-h142-202606.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/H142_2026_05_%E8%A1%9B%E6%82%A8%E5%81%A5%E5%BA%B7%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E8%A8%88%E5%8A%83_TC.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+          "sha256": "7f50dc5732b642f005bd9e1e7ce060112315fda5b6e73c201ce4e76f3d2c4584",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "H142_202606",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[28]",
+            "key_terms[14]",
+            "source_urls[6]"
+          ],
+          "pages": [
+            3
+          ],
+          "note": "目視p8版號，並非檔名月份；p3一般投保年齡15天至80歲，網上渠道條件另核。",
+          "references": {
+            "citations[28]": {
+              "page": 3,
+              "target": "key_terms[14]",
+              "record_sha256": "29c77ab69da7958de7a5dd018b165cfa9fe7428cf4da4fc85700407fc1e4bb99"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/china-life-h143-h147-202606.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/H143-H147_2026_05_%E5%81%A5%E5%BA%B7%E5%B8%B8%E4%BC%B4%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E7%B3%BB%E5%88%97_TC.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "1f7b1ad1735bb16dd4a8d281c7ff6417eb148e903a30b04d30d2199b8c722abe",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "H143-H147_202606",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[112]",
+            "citations[70]",
+            "key_terms[37]",
+            "key_terms[60]",
+            "source_urls[9]"
+          ],
+          "pages": [
+            5
+          ],
+          "note": "健康常伴及優越共用。p12印刷版號，p5一般投保年齡15天至80歲，保障至100歲、供款至99歲。",
+          "references": {
+            "citations[70]": {
+              "page": 5,
+              "target": "key_terms[37]",
+              "record_sha256": "4e64658e9edba373a38ebce717909d363795b6778052c21af5a8f86e034afd08"
+            },
+            "citations[112]": {
+              "page": 5,
+              "target": "key_terms[60]",
+              "record_sha256": "51366dcc7a5e36aceaf4d53708858a3837f4781030845721d7df93d2d094b801"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "official_buy_url",
+            "plan_official_urls.F00024",
+            "plan_official_urls.F00030",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "plan_official_urls.S00021",
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00024-01-000-03-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00024/F00024-01-000-03-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "eb40bdf7c6c16aa3df098d9347a1c13a65b22d5eb4a1da7f6830558ae7e4cc49",
+          "cert": "F00024-01-000-03",
+          "effective_date": null,
+          "plan_effective_date": "2026-06-01",
+          "version": "F00024-01-000-03",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[130]",
+            "citations[131]",
+            "citations[136]",
+            "citations[141]",
+            "citations[146]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
+            "citations[40]",
+            "citations[41]",
+            "citations[42]",
+            "citations[43]",
+            "citations[44]",
+            "citations[45]",
+            "citations[46]",
+            "citations[47]",
+            "citations[48]",
+            "citations[49]",
+            "citations[50]",
+            "citations[51]",
+            "citations[52]",
+            "citations[53]",
+            "citations[54]",
+            "citations[55]",
+            "citations[56]",
+            "citations[57]",
+            "citations[58]",
+            "citations[59]",
+            "citations[60]",
+            "citations[61]",
+            "citations[62]",
+            "citations[63]",
+            "citations[64]",
+            "citations[65]",
+            "citations[66]",
+            "citations[67]",
+            "citations[68]",
+            "citations[69]",
+            "coverage[105]",
+            "coverage[111]",
+            "coverage[116]",
+            "coverage[121]",
+            "coverage[126]",
+            "coverage[12]",
+            "coverage[132]",
+            "coverage[138]",
+            "coverage[17]",
+            "coverage[1]",
+            "coverage[23]",
+            "coverage[29]",
+            "coverage[35]",
+            "coverage[45]",
+            "coverage[50]",
+            "coverage[56]",
+            "coverage[66]",
+            "coverage[71]",
+            "coverage[77]",
+            "coverage[7]",
+            "coverage[83]",
+            "coverage[88]",
+            "coverage[94]",
+            "coverage[99]",
+            "exclusions[14]",
+            "exclusions[15]",
+            "exclusions[16]",
+            "exclusions[17]",
+            "exclusions[18]",
+            "exclusions[19]",
+            "exclusions[20]",
+            "exclusions[21]",
+            "exclusions[22]",
+            "exclusions[23]",
+            "exclusions[24]",
+            "exclusions[25]",
+            "exclusions[26]",
+            "exclusions[27]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[19]",
+            "key_terms[20]",
+            "key_terms[21]",
+            "key_terms[22]",
+            "key_terms[23]",
+            "key_terms[24]",
+            "key_terms[25]",
+            "key_terms[26]",
+            "key_terms[27]",
+            "key_terms[28]",
+            "key_terms[29]",
+            "key_terms[30]",
+            "key_terms[31]",
+            "key_terms[32]",
+            "key_terms[33]",
+            "key_terms[34]",
+            "key_terms[35]",
+            "key_terms[36]",
+            "source_urls[7]",
+            "vhis-plans.json:F00024-01-000-03.plan_doc_url",
+            "vhis-wording.json:F00024-01-000-03"
+          ],
+          "pages": [
+            4,
+            5,
+            8,
+            11,
+            12,
+            14,
+            15,
+            16,
+            19,
+            20,
+            21,
+            28,
+            29,
+            30,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "note": "香港 健康常伴醫療保險計劃 F00024-01-000-03 健康常伴醫療保險計劃，認可計劃版本於2026年6月1日生效，條款及保障；只適用於此級別。",
+          "level": "健康常伴醫療保險計劃",
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[1]": {
+              "page": 36,
+              "target": "每年保障限額（F00024）",
+              "record_sha256": "19e58a8915d0b43f6e2a10e66b3f50102c4fb51612df58d8f683ec4c71a9b474"
+            },
+            "coverage[7]": {
+              "page": 36,
+              "target": "終身保障限額（F00024）",
+              "record_sha256": "e1348987441d53800bbb97bc4cb60ef6eaa39975705454d73795aabf5db6ca64"
+            },
+            "coverage[12]": {
+              "page": 36,
+              "target": "合資格病房（F00024）",
+              "record_sha256": "bc730bdfe63e851dc326652cdefaa4f66f068d2863c697c4f39690107beb0ee3"
+            },
+            "coverage[17]": {
+              "page": 36,
+              "target": "超額醫療附加保障（F00024）",
+              "record_sha256": "f593675059ff6c1ed5d3ca9580b8b3d9d6f5ddafc359c1d84a514cb95eb9f1df"
+            },
+            "coverage[23]": {
+              "page": 36,
+              "target": "病房及膳食（F00024）",
+              "record_sha256": "a577ac60adf88fbe273bed054db918a7bbcb1cdfbf81920c55a63d2b406c6e4a"
+            },
+            "coverage[29]": {
+              "page": 36,
+              "target": "主診醫生巡房費（F00024）",
+              "record_sha256": "ce29bc39ee910425c31918d26e83ae1152dd48929c35879266b322af1866e271"
+            },
+            "coverage[35]": {
+              "page": 36,
+              "target": "住院或日間手術前後門診（F00024）",
+              "record_sha256": "73b1deaf020bfb60b6338cbb555f9655c4d8c3ce6968c6fda3e186ab2af60c7a"
+            },
+            "coverage[45]": {
+              "page": 36,
+              "target": "外科醫生費（F00024）",
+              "record_sha256": "70ac03b339f32a2b07f797bee5e5f5d5da7ca40792b1fdbac44218529dc65e4a"
+            },
+            "coverage[50]": {
+              "page": 37,
+              "target": "大灣區指定醫院指定手術現金（F00024）",
+              "record_sha256": "4cfc78775d65df2b6dfeb29d02c0dd8f58011bf999128d51f7edbb3d769058f3"
+            },
+            "coverage[56]": {
+              "page": 36,
+              "target": "專科醫生費（F00024）",
+              "record_sha256": "17feac782758ccfd0b32ee2a50e5c32e7bedf4ad088a001f6e2cc809404a58a0"
+            },
+            "coverage[66]": {
+              "page": 37,
+              "target": "恩恤身故賠償（F00024）",
+              "record_sha256": "a4fc32817d74cfabd10ee6b6e38a269c06ba97d81596d0d46858ca91f36e6714"
+            },
+            "coverage[71]": {
+              "page": 37,
+              "target": "意外急症門診（F00024）",
+              "record_sha256": "808abb4cb1dc2fa5f836046cdecdb338adaabbf03fe578e14356251e76ed49a3"
+            },
+            "coverage[77]": {
+              "page": 36,
+              "target": "手術室費（F00024）",
+              "record_sha256": "88085ca6ed6607ebdd6d014d6a1fa92713d52d39e46243b8b1ffcc0159277930"
+            },
+            "coverage[83]": {
+              "page": 36,
+              "target": "深切治療（F00024）",
+              "record_sha256": "cc9ae6b092929b443096335c5c6f738461af43a35affcc555417073310448fad"
+            },
+            "coverage[88]": {
+              "page": 37,
+              "target": "第二次索償現金（F00024）",
+              "record_sha256": "720a1b4bafde09d8d3b3221e8e142a08f9421c506be04a18940e498d866d18c2"
+            },
+            "coverage[94]": {
+              "page": 36,
+              "target": "精神科治療（F00024）",
+              "record_sha256": "bc93f1c1b9ddb781fde06386068995bb48f708a57a0d43bba032656ce650ea5e"
+            },
+            "coverage[99]": {
+              "page": 37,
+              "target": "術後家中看護（F00024）",
+              "record_sha256": "82ee22b6debe3251d280478e80a9630c3a56dab7c6e573bc9c36124351deb16e"
+            },
+            "coverage[105]": {
+              "page": 36,
+              "target": "訂明診斷成像檢測（F00024）",
+              "record_sha256": "e7592e148ca17d777067aee567895ec35353213b19fc66c8b7cf9a9307c03c44"
+            },
+            "coverage[111]": {
+              "page": 36,
+              "target": "訂明非手術癌症治療（F00024）",
+              "record_sha256": "962eedd1e479a090e46ec9d286743371c675a2bc3fa6caa14917781ba9bb535f"
+            },
+            "coverage[116]": {
+              "page": 37,
+              "target": "醫療事故身故賠償（F00024）",
+              "record_sha256": "5362379b4984cac1dbd222b8cbe8c146d6eb2f42e9c38d159b70a55f03a15cf1"
+            },
+            "coverage[121]": {
+              "page": 37,
+              "target": "門診腎透析（F00024）",
+              "record_sha256": "c2f6a3ed8eed0d15d44d02472a7b68e77e126028859497d648ba2dedef47e020"
+            },
+            "coverage[126]": {
+              "page": 37,
+              "target": "陪床費（F00024）",
+              "record_sha256": "471de46471c71d33899067d1ce0a004eeb676f947560afded05f8b686a7f37df"
+            },
+            "coverage[132]": {
+              "page": 36,
+              "target": "雜項開支（F00024）",
+              "record_sha256": "1c00f07bbbbe5f24eefda55c7cfe5f02a070bd3f17cf1859ef1b8c875f260e34"
+            },
+            "coverage[138]": {
+              "page": 36,
+              "target": "麻醉科醫生費（F00024）",
+              "record_sha256": "c3873bbd8a490d3bc107019097b93093d612386dff3c775a4c9bf57f07b41fcc"
+            },
+            "citations[34]": {
+              "page": 16,
+              "target": "key_terms[15]",
+              "record_sha256": "29a48471688c0f4353585ebca33f52810ec1f27a4e90844416e8b2816e290882"
+            },
+            "citations[35]": {
+              "page": 19,
+              "target": "key_terms[16]",
+              "record_sha256": "3b1e8218ce45c7fd33ef25ef0ec3a6b593e9de94644d4fa93ae264b7b6935d84"
+            },
+            "citations[36]": {
+              "page": 19,
+              "target": "key_terms[17]",
+              "record_sha256": "007930d33f550e7d3c5e19083f39d02d9b2472a07317a2b652799d1dd7e9d594"
+            },
+            "citations[37]": {
+              "page": 12,
+              "target": "key_terms[18]",
+              "record_sha256": "378579da8bb513af87b1b23b7c5608e7170ad659d8630bc6f5d22412913d516a"
+            },
+            "citations[38]": {
+              "page": 4,
+              "target": "key_terms[19]",
+              "record_sha256": "c18fdb11b18889e906636017c189f9bf2cedc4c1ea81127ac4739a5b7f7a6ae6"
+            },
+            "citations[39]": {
+              "page": 5,
+              "target": "key_terms[20]",
+              "record_sha256": "6bfb2b2bd52feb3b5eaf9435de0c9a9220ef25f3ae93060c3352bfb8e5a19f5f"
+            },
+            "citations[40]": {
+              "page": 11,
+              "target": "key_terms[21]",
+              "record_sha256": "319640e47a6212510e0c051eb5f04580f46cbcf727dacb394ff4e0de80922471"
+            },
+            "citations[41]": {
+              "page": 14,
+              "target": "key_terms[22]",
+              "record_sha256": "1bcbdd1b8664f33d2d05a52c5a480b606e088eac73cc64496ca47a4e6f5daf91"
+            },
+            "citations[42]": {
+              "page": 8,
+              "target": "key_terms[23]",
+              "record_sha256": "791a2110e711cebbed3c9ada439b5ab467cccc777673972ba57c20164a47c707"
+            },
+            "citations[43]": {
+              "page": 15,
+              "target": "key_terms[24]",
+              "record_sha256": "fb37e78dd3dd2078290bb5d6eedd5be57fdad20eb9a56dec0e3b8de0a0f24627"
+            },
+            "citations[44]": {
+              "page": 28,
+              "target": "key_terms[25]",
+              "record_sha256": "2eca11c9305aaec764963b3748507e7632d40f29b16eb9626b0ea29c788b5a98"
+            },
+            "citations[45]": {
+              "page": 37,
+              "target": "key_terms[26]",
+              "record_sha256": "417d2848aff8def0ccbf6dd383e26e0688766810be35328270b946d6954d57f0"
+            },
+            "citations[46]": {
+              "page": 32,
+              "target": "key_terms[27]",
+              "record_sha256": "b5408e41c5decd2c3f32041c0b9f272a98176991b8618bfe5c494e5e4dd541d5"
+            },
+            "citations[47]": {
+              "page": 33,
+              "target": "key_terms[28]",
+              "record_sha256": "96b59560cce4bd93dcaa85a05f587d2cea7417479ccbf0baa620fde1997e0baa"
+            },
+            "citations[48]": {
+              "page": 34,
+              "target": "key_terms[29]",
+              "record_sha256": "ef5651c8d850e5e0053f030a17e200697ecff2e606dbf813ad96eebcb02450a0"
+            },
+            "citations[49]": {
+              "page": 29,
+              "target": "key_terms[30]",
+              "record_sha256": "fc4b288851cdbd7e45c69fec1f0c5504ff9c30e5c376ba6259130e7cde818189"
+            },
+            "citations[50]": {
+              "page": 29,
+              "target": "key_terms[31]",
+              "record_sha256": "451bafb524426f35ed34d7d0077bc39593213f0340d477ccf8f5b88e72610499"
+            },
+            "citations[51]": {
+              "page": 30,
+              "target": "key_terms[32]",
+              "record_sha256": "3b3c8ed35492e73f1d740f424c2195c558d07f9db0e129742cbc78810c765025"
+            },
+            "citations[52]": {
+              "page": 35,
+              "target": "key_terms[33]",
+              "record_sha256": "50e85ad24875865ebe4312d3b12dbb5705031802b1e5d265c372cc7c40dc0a77"
+            },
+            "citations[53]": {
+              "page": 35,
+              "target": "key_terms[34]",
+              "record_sha256": "85a2d043494a5fdca8b9c044a3d09259777e13221f0913dffc761272d9d19fa1"
+            },
+            "citations[54]": {
+              "page": 35,
+              "target": "key_terms[35]",
+              "record_sha256": "5ce671f4920e3ba58ca04f93ade1c9749061b82e757fecb4156fdfa41a438b7e"
+            },
+            "citations[55]": {
+              "page": 20,
+              "target": "exclusions[14]",
+              "record_sha256": "21323d6b20b692c4caa47bd2ca35f6418be64b7331b1ea10a32b2a055d5b96a4"
+            },
+            "citations[56]": {
+              "page": 20,
+              "target": "exclusions[15]",
+              "record_sha256": "4bd189700e38f19eea697ecd3403b272b0402238233cf931ea4b7674c43357be"
+            },
+            "citations[57]": {
+              "page": 20,
+              "target": "exclusions[16]",
+              "record_sha256": "d6200e2a47d51255c4b5297c9f7660046ff67a95b5e678eac81afd72ad766b7c"
+            },
+            "citations[58]": {
+              "page": 20,
+              "target": "exclusions[17]",
+              "record_sha256": "a7254a28fed685179906c65d2162c1b0985220ab53eeb5948d95072ede23524e"
+            },
+            "citations[59]": {
+              "page": 20,
+              "target": "exclusions[18]",
+              "record_sha256": "36a57708728084f6a38d1bbb1c53ec6ccf09b573cf2b5a5fd1cb351c8b514ab8"
+            },
+            "citations[60]": {
+              "page": 20,
+              "target": "exclusions[19]",
+              "record_sha256": "2f138804ae702da46f60e65f08ba0a91a768791afcb53869a6e5fd3c508baa6e"
+            },
+            "citations[61]": {
+              "page": 20,
+              "target": "exclusions[20]",
+              "record_sha256": "2be30b291c3ea3c782ef1525b252366fd11d0fce6cf3a079d183ef328edff7f8"
+            },
+            "citations[62]": {
+              "page": 21,
+              "target": "exclusions[21]",
+              "record_sha256": "c6b3efcd57ccb8192c139e1b16334db470bbec5058f7746ab67018bb4cfb637f"
+            },
+            "citations[63]": {
+              "page": 21,
+              "target": "exclusions[22]",
+              "record_sha256": "ee4510982c66aaa5c7d4ddb84446ac01cca851fc9b6d2b31bdd8b84cf5c066d5"
+            },
+            "citations[64]": {
+              "page": 21,
+              "target": "exclusions[23]",
+              "record_sha256": "3a16bf2954d29ccd2b65a73f02b8e6378860a3f059e41e8cfe6c5f0bb44d7761"
+            },
+            "citations[65]": {
+              "page": 21,
+              "target": "exclusions[24]",
+              "record_sha256": "e0d9743cbf46be22db3afcf450d0a14abb1a4060f3aad32450060271510f0aab"
+            },
+            "citations[66]": {
+              "page": 21,
+              "target": "exclusions[25]",
+              "record_sha256": "a1983a9a68d737a3c3dbf78dd830164e4e56a0e555f57fd81b876f124fee836e"
+            },
+            "citations[67]": {
+              "page": 21,
+              "target": "exclusions[26]",
+              "record_sha256": "af93db64d0632ded6a02264fb416e80675cacfd0a3b536de24984486d63522fd"
+            },
+            "citations[68]": {
+              "page": 21,
+              "target": "exclusions[27]",
+              "record_sha256": "2c2548df0d247334d559ef667a627f6b379f255ac9ce29684b352578ebd2dade"
+            },
+            "citations[69]": {
+              "page": 28,
+              "target": "key_terms[36]",
+              "record_sha256": "723ff49ca21279f86ad7f29498dad9afc4070273945dd7fad3b1b8d9ba6660f3"
+            },
+            "citations[130]": {
+              "page": 37,
+              "target": "coverage[17]",
+              "record_sha256": "d4b4aa38cd576d16bb1900f728501b8b0afc7ea8d58a8cfd2c68833f56e5be28"
+            },
+            "citations[131]": {
+              "page": 35,
+              "target": "coverage[71]",
+              "record_sha256": "d0b70fb045839fd54f43320a6188383a72cd02707b2df167333bf36fff9f97fa"
+            },
+            "citations[136]": {
+              "page": 29,
+              "target": "coverage[116]",
+              "record_sha256": "58b598da12a5efdee17e9816bdb5f8e6e7ab84c55556afbbbabcd3edbdc4fc75"
+            },
+            "citations[141]": {
+              "page": 29,
+              "target": "coverage[88]",
+              "record_sha256": "569d9613cd8d2acdd34ce5218b63beee65bf82997bac17c15576ac417d3ca012"
+            },
+            "citations[146]": {
+              "page": 35,
+              "target": "coverage[99]",
+              "record_sha256": "9a738cea625f67b97339fee7821eea583ec269ef411d25d64481e6bfd4bee02b"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00024-01-000-03-issuer-premium.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Medical_Insurance_Plan_Premium_Table.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "3cd939adcacb53887b0c7e62f712f8fcf69fc4093395e95ec7a83b3e5830d342",
+          "cert": "F00024-01-000-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00024-01-000-03 兩頁公司原表",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[72]",
+            "citations[74]",
+            "premium_notes",
+            "source_urls[10]",
+            "vhis-anchors/F00024.json:F00024-01-000-03.monthly"
+          ],
+          "pages": [
+            2
+          ],
+          "note": "年費與政府表一致，月費逐格與政府因子對照。",
+          "level": "健康常伴醫療保險計劃",
+          "period": "monthly",
+          "currency": "HKD",
+          "scope": "中國人壽（海外）原表實列月費，未計徵費及優惠。政府表只列年費及月繳因子。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[72]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "889bb7b4875a40d3039373833263413c4895748390e7ed66d247e55c913cf592"
+            },
+            "citations[74]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "e4b54e3209285ad89bb4e72b10076d0f4ec78de153d860fa33423d4b9dd878a8"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00024-01-000-03-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00024/F00024-01-000-03-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "a3c99707832093dd08950e2641a98546a2dfc07b816799f3e14763010ae17cdb",
+          "cert": "F00024-01-000-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": "2026-06-01",
+          "version": "F00024-01-000-03",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[71]",
+            "citations[73]",
+            "citations[75]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[8]",
+            "vhis-anchors/F00024.json:F00024-01-000-03",
+            "vhis-plans.json:F00024-01-000-03.premium_doc_url",
+            "vhis-premiums.json:F00024-01-000-03"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "香港 健康常伴醫療保險計劃 F00024-01-000-03 健康常伴醫療保險計劃，認可版本於2026年6月1日生效；標準保費表：費率表於2026-06-01生效；只適用於此級別。",
+          "level": "健康常伴醫療保險計劃",
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "政府標準年費；上次生日年齡。一般新投保由出生後15日至80歲，未計徵費、個別加費或折扣。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[71]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "15e8ae2d4ac64f58b7b76b58668647d67d438867e48519773bd90865b95a80ec"
+            },
+            "citations[73]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "94d8d78971ff51cbfe830262d65c51886d4b71589301e700500e90b31268f9dc"
+            },
+            "citations[75]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "8c8974869d5540a84c88b3ebfad40da899d2638d1681c267d57b878dfabad0d0"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-01-000-03-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-01-000-03-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "5b410db4f750a20d120577616dcf82e18add5b91125159b3e210f3c80aadab5b",
+          "cert": "F00030-01-000-03",
+          "effective_date": null,
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-01-000-03",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[100]",
+            "citations[101]",
+            "citations[102]",
+            "citations[103]",
+            "citations[104]",
+            "citations[105]",
+            "citations[106]",
+            "citations[107]",
+            "citations[108]",
+            "citations[109]",
+            "citations[110]",
+            "citations[111]",
+            "citations[132]",
+            "citations[137]",
+            "citations[142]",
+            "citations[147]",
+            "citations[148]",
+            "citations[76]",
+            "citations[77]",
+            "citations[78]",
+            "citations[79]",
+            "citations[80]",
+            "citations[81]",
+            "citations[82]",
+            "citations[83]",
+            "citations[84]",
+            "citations[85]",
+            "citations[86]",
+            "citations[87]",
+            "citations[88]",
+            "citations[89]",
+            "citations[90]",
+            "citations[91]",
+            "citations[92]",
+            "citations[93]",
+            "citations[94]",
+            "citations[95]",
+            "citations[96]",
+            "citations[98]",
+            "citations[99]",
+            "coverage[100]",
+            "coverage[106]",
+            "coverage[112]",
+            "coverage[117]",
+            "coverage[122]",
+            "coverage[127]",
+            "coverage[133]",
+            "coverage[139]",
+            "coverage[13]",
+            "coverage[18]",
+            "coverage[24]",
+            "coverage[2]",
+            "coverage[30]",
+            "coverage[36]",
+            "coverage[40]",
+            "coverage[46]",
+            "coverage[51]",
+            "coverage[57]",
+            "coverage[61]",
+            "coverage[67]",
+            "coverage[72]",
+            "coverage[78]",
+            "coverage[84]",
+            "coverage[89]",
+            "coverage[8]",
+            "coverage[95]",
+            "exclusions[28]",
+            "exclusions[29]",
+            "exclusions[30]",
+            "exclusions[31]",
+            "exclusions[32]",
+            "exclusions[33]",
+            "exclusions[34]",
+            "exclusions[35]",
+            "exclusions[36]",
+            "exclusions[37]",
+            "exclusions[38]",
+            "exclusions[39]",
+            "exclusions[40]",
+            "exclusions[41]",
+            "key_terms[38]",
+            "key_terms[39]",
+            "key_terms[40]",
+            "key_terms[41]",
+            "key_terms[42]",
+            "key_terms[43]",
+            "key_terms[44]",
+            "key_terms[45]",
+            "key_terms[46]",
+            "key_terms[47]",
+            "key_terms[48]",
+            "key_terms[49]",
+            "key_terms[50]",
+            "key_terms[51]",
+            "key_terms[52]",
+            "key_terms[53]",
+            "key_terms[54]",
+            "key_terms[55]",
+            "key_terms[56]",
+            "key_terms[57]",
+            "key_terms[58]",
+            "source_urls[11]",
+            "vhis-plans.json:F00030-01-000-03.plan_doc_url",
+            "vhis-wording.json:F00030-01-000-03"
+          ],
+          "pages": [
+            4,
+            5,
+            8,
+            11,
+            12,
+            14,
+            15,
+            16,
+            19,
+            20,
+            21,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-01-000-03 半私家病房，認可計劃版本於2026年6月1日生效，條款及保障；只適用於此級別。",
+          "level": "半私家病房",
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[2]": {
+              "page": 39,
+              "target": "每年保障限額（半私家）（F00030）",
+              "record_sha256": "7c0a8fb715d2186732c14b69d60e791f913030adfa00071c803229ef9b0317a3"
+            },
+            "coverage[8]": {
+              "page": 39,
+              "target": "終身保障限額（半私家）（F00030）",
+              "record_sha256": "729b867c049ac82878669ec79fb404c0dc32934056f7564ffe2112bed655c04c"
+            },
+            "coverage[13]": {
+              "page": 38,
+              "target": "合資格病房級別（半私家）（F00030）",
+              "record_sha256": "9c6f342a928677d86e7138f53aeaf1a31028a1290f27c37552f8d129fc53a27f"
+            },
+            "coverage[18]": {
+              "page": 38,
+              "target": "超額醫療附加保障（半私家）（F00030）",
+              "record_sha256": "fa06b66e5d0213a817651f70e0a8c0e9856113f5ecb5735ddfb0d3b51bc65668"
+            },
+            "coverage[24]": {
+              "page": 38,
+              "target": "病房及膳食（半私家）（F00030）",
+              "record_sha256": "958c5003b9ab2ce3eb5494d4a5cd2ffef7b06638931a6cbe26178b6dc7fd966d"
+            },
+            "coverage[30]": {
+              "page": 38,
+              "target": "主診醫生巡房費（半私家）（F00030）",
+              "record_sha256": "6e7625827fb784acf0f6e3976a971851c57320b0364fded04dd93325bb12f9fc"
+            },
+            "coverage[36]": {
+              "page": 38,
+              "target": "住院或日間手術前後門診（半私家）（F00030）",
+              "record_sha256": "667a92a0f09bb11bb1cdbbdeb933e4ee6af917c1ae7d49ccacbbd32cfa4dc9a5"
+            },
+            "coverage[40]": {
+              "page": 39,
+              "target": "器官捐贈者保障（半私家）（F00030）",
+              "record_sha256": "e5964319e1c22aa64e3cdb43bb3ef5e78a96e6c09ddf3cf97147a7595fc364da"
+            },
+            "coverage[46]": {
+              "page": 38,
+              "target": "外科醫生費（半私家）（F00030）",
+              "record_sha256": "079882381c7fc480bbed231e31a3b0912e6aca6e63c3a0baa908fb713ab4fb16"
+            },
+            "coverage[51]": {
+              "page": 39,
+              "target": "大灣區指定醫院指定手術現金（半私家）（F00030）",
+              "record_sha256": "0457c2d23b79cb0225fc06c0230b41057afbe98426f0857809c238f03632b7da"
+            },
+            "coverage[57]": {
+              "page": 38,
+              "target": "專科醫生費（半私家）（F00030）",
+              "record_sha256": "b5d659169eef375cbdec089ef14ce0c22c5d1103e7bdc72c20d9f76ecc52e64d"
+            },
+            "coverage[61]": {
+              "page": 39,
+              "target": "復康治療（半私家）（F00030）",
+              "record_sha256": "8f123e5ee04fe4ec92cd6e08b32c22d99c091b1c6d310b25706f033aa1cc7c5f"
+            },
+            "coverage[67]": {
+              "page": 39,
+              "target": "恩恤身故賠償（半私家）（F00030）",
+              "record_sha256": "62865fc52794977c28cda561b8d2a448c97e06f561633c2acc0fc41e93002ee2"
+            },
+            "coverage[72]": {
+              "page": 38,
+              "target": "意外急症門診（半私家）（F00030）",
+              "record_sha256": "e00cbb04353dda0534be92d1c63713f35e85f737d2ce6e3488ef3b11361d658b"
+            },
+            "coverage[78]": {
+              "page": 38,
+              "target": "手術室費（半私家）（F00030）",
+              "record_sha256": "68759805b6272c229ea50a8e1c1dbfeba85a97f0a3ba828b338251a431148560"
+            },
+            "coverage[84]": {
+              "page": 38,
+              "target": "深切治療（半私家）（F00030）",
+              "record_sha256": "df59c57eb6dd3a84a83caffbb0bc2062723223d28f54e420ccb36494d8b0506f"
+            },
+            "coverage[89]": {
+              "page": 39,
+              "target": "第二次索償現金（半私家）（F00030）",
+              "record_sha256": "426a5ea8dfd297475ecc8704bda18e60bfd089179cea4fda055e5401e9a4520d"
+            },
+            "coverage[95]": {
+              "page": 38,
+              "target": "精神科治療（半私家）（F00030）",
+              "record_sha256": "e5b035f76a49665c7a6aed157ef1d820816066801ce47180929a897db8f5cc5b"
+            },
+            "coverage[100]": {
+              "page": 38,
+              "target": "術後家中看護（半私家）（F00030）",
+              "record_sha256": "f2358b2fd9e1063893a88f1637d4b3b4b48eae286a739d680a015f6d2281d922"
+            },
+            "coverage[106]": {
+              "page": 38,
+              "target": "訂明診斷成像檢測（半私家）（F00030）",
+              "record_sha256": "69064b15e0ac2999daa17cf9800c4a175c471ec8676d5a81f70036a8c2804a30"
+            },
+            "coverage[112]": {
+              "page": 38,
+              "target": "訂明非手術癌症治療（半私家）（F00030）",
+              "record_sha256": "edd000197cb2f06094476a64d7d1345442173feaccd11c1c86ec767e80a199ef"
+            },
+            "coverage[117]": {
+              "page": 39,
+              "target": "醫療事故身故賠償（半私家）（F00030）",
+              "record_sha256": "42ee7cf1db2936d6e7488d2489268ada1b094eef568e9e41919d280d1d5f59cb"
+            },
+            "coverage[122]": {
+              "page": 39,
+              "target": "門診腎透析（半私家）（F00030）",
+              "record_sha256": "44ae64f33d0dceea101d23e6bcc193c4454f6af9463f6acf11949f7b21b60018"
+            },
+            "coverage[127]": {
+              "page": 38,
+              "target": "陪床費（半私家）（F00030）",
+              "record_sha256": "c32adfdcc7b64effbe1939fa7a770443b2d89564e91ab3fefe40412074a28d76"
+            },
+            "coverage[133]": {
+              "page": 38,
+              "target": "雜項開支（半私家）（F00030）",
+              "record_sha256": "e8f6bc706409011f0b141f0c68cf8d8ce61a34d5d3c91a225ae7ee12a589a6f9"
+            },
+            "coverage[139]": {
+              "page": 38,
+              "target": "麻醉科醫生費（半私家）（F00030）",
+              "record_sha256": "3cfff19e1538694780e8608803fc23cdea80c7ef9526d253921b6bbd646f2b6a"
+            },
+            "citations[76]": {
+              "page": 16,
+              "target": "key_terms[38]",
+              "record_sha256": "1a7fc2d114339175a222b206e0c79e3dc47005d120e3d2b5b365968fbb73dafa"
+            },
+            "citations[77]": {
+              "page": 19,
+              "target": "key_terms[39]",
+              "record_sha256": "91eec962dba0fe82d7d17bd433a63d102d61d3b4ad7ec09e4a2e9b75719018ea"
+            },
+            "citations[78]": {
+              "page": 19,
+              "target": "key_terms[40]",
+              "record_sha256": "15cf11d7a9214735b0f4a0ecd0875d0d0a8ce11f5d1bd27f596754c00332b0ac"
+            },
+            "citations[79]": {
+              "page": 12,
+              "target": "key_terms[41]",
+              "record_sha256": "c21825ea474ca9b6ab60dc94249036419a0f72d91e2a1908ba020689015800b6"
+            },
+            "citations[80]": {
+              "page": 4,
+              "target": "key_terms[42]",
+              "record_sha256": "2b1f6d108836566147a016f9f2b9e5fd18da70419618e848ceaa4a94b5cbf8fd"
+            },
+            "citations[81]": {
+              "page": 5,
+              "target": "key_terms[43]",
+              "record_sha256": "dae018cdd5c3a43050d652aa63ea0aee96f97dd748ff013f00fd287db7b1bb87"
+            },
+            "citations[82]": {
+              "page": 11,
+              "target": "key_terms[44]",
+              "record_sha256": "8b17837eb47fb3585a4d017a50611926ed4c0c9274a58b89b6a6049786caada0"
+            },
+            "citations[83]": {
+              "page": 14,
+              "target": "key_terms[45]",
+              "record_sha256": "1b66fe77c30af42ab4125fb617762714f568b4cbdbe637f32c69952515af2845"
+            },
+            "citations[84]": {
+              "page": 8,
+              "target": "key_terms[46]",
+              "record_sha256": "b5a6d933fc272ccac9ddfeba7eefa8fabb1c48f7af12b618da4c7714a1cc71eb"
+            },
+            "citations[85]": {
+              "page": 15,
+              "target": "key_terms[47]",
+              "record_sha256": "954cbca21b82478ca32be168a8101b2742deda34f7dc94fef31d4278a38ef4c6"
+            },
+            "citations[86]": {
+              "page": 28,
+              "target": "key_terms[48]",
+              "record_sha256": "ea8f855e5d54172f9bae70dce535f5f8d25bc33f3e38d82d81ce375b3327a3b0"
+            },
+            "citations[87]": {
+              "page": 29,
+              "target": "key_terms[49]",
+              "record_sha256": "ec1c3c4585d536c5b16ad5c806d48d2ff022f783d2f8213743a63e14e0a8ebf9"
+            },
+            "citations[88]": {
+              "page": 30,
+              "target": "key_terms[50]",
+              "record_sha256": "4bd1a7fe08e22af80c547c0278ed3dc964e446fe205d1a6279c6934cbfc6b05d"
+            },
+            "citations[89]": {
+              "page": 30,
+              "target": "key_terms[51]",
+              "record_sha256": "2dda2c18f11b9a590c652966c34d1725bda3667a275608bcec6cb9f0eaf4419c"
+            },
+            "citations[90]": {
+              "page": 31,
+              "target": "key_terms[52]",
+              "record_sha256": "ab97a7ff77f47c4b4a6ebfe87413342d3d298c6163c9501bbc09e25b1d793b32"
+            },
+            "citations[91]": {
+              "page": 32,
+              "target": "key_terms[53]",
+              "record_sha256": "9ae9a841f62c8197a301c4eb3091a03799c08b769e4c582a14096bc56fe7ec5c"
+            },
+            "citations[92]": {
+              "page": 32,
+              "target": "key_terms[54]",
+              "record_sha256": "38b67cacfae5df8194bfd13e657340c9de7ba59c821061cf6f1413d77be86e32"
+            },
+            "citations[93]": {
+              "page": 33,
+              "target": "key_terms[55]",
+              "record_sha256": "b34337915ec76d71fda84ebbad3f7c514297659b65bd7ab78dcd779b19c2b200"
+            },
+            "citations[94]": {
+              "page": 36,
+              "target": "key_terms[56]",
+              "record_sha256": "778902c54bf16b4167bafb2baf030788b8b10eca8f4090b6e6edfd075448ec30"
+            },
+            "citations[95]": {
+              "page": 37,
+              "target": "key_terms[57]",
+              "record_sha256": "1413fc2dca55bfd254bdef1d6bfcedce979d63e2d8971c895bfb9b44fee7ec5c"
+            },
+            "citations[96]": {
+              "page": 35,
+              "target": "key_terms[58]",
+              "record_sha256": "2bd2fc0cc1f3b23573ba71b55d0b318f55567be8ef022257f9d40b6b5c181255"
+            },
+            "citations[98]": {
+              "page": 20,
+              "target": "exclusions[28]",
+              "record_sha256": "e62541a3231984f2bc0294584da5025ec1fd51201161285e3c4800e71a92f64c"
+            },
+            "citations[99]": {
+              "page": 20,
+              "target": "exclusions[29]",
+              "record_sha256": "c25ea3a941e9c3f3ed009e1c63d04c3e62ab963408d984ee3d3dab340f188210"
+            },
+            "citations[100]": {
+              "page": 20,
+              "target": "exclusions[30]",
+              "record_sha256": "e82162c71bd22da6798a89a977e9b4c724f69c8347c72d48834b4ce048ae4d00"
+            },
+            "citations[101]": {
+              "page": 20,
+              "target": "exclusions[31]",
+              "record_sha256": "d482a10ee6847853160dedcfcaaea8f96b4b5e0b93967a6ae9381b22c5cf79cd"
+            },
+            "citations[102]": {
+              "page": 20,
+              "target": "exclusions[32]",
+              "record_sha256": "32a773311a99a49580c8500a665e505f01a96c45b8db666752b4f514c32b8e5f"
+            },
+            "citations[103]": {
+              "page": 20,
+              "target": "exclusions[33]",
+              "record_sha256": "1d6dcd99961d185ff1145f5d89cf09ea27dd407e4e661cd13e9d16bf3f70c4c1"
+            },
+            "citations[104]": {
+              "page": 20,
+              "target": "exclusions[34]",
+              "record_sha256": "b5d07e9e28432e1bc3b9109b3353f90ab703f5ef2ce214a0de6b394ebaf2931d"
+            },
+            "citations[105]": {
+              "page": 21,
+              "target": "exclusions[35]",
+              "record_sha256": "057a8803b1ce3e9b77747ba3a5e49f46005281f82cec5817375b4c5ebbbe7a4d"
+            },
+            "citations[106]": {
+              "page": 21,
+              "target": "exclusions[36]",
+              "record_sha256": "c8b92d8e6dadffc9cf7043b46d299fb35fb9cbcb02c7c353a6ee4b1c92280479"
+            },
+            "citations[107]": {
+              "page": 21,
+              "target": "exclusions[37]",
+              "record_sha256": "b7bdc56609617808a430501740fba31ace77072591c7972463d1a240a0b0cecb"
+            },
+            "citations[108]": {
+              "page": 21,
+              "target": "exclusions[38]",
+              "record_sha256": "3e5be606aa8ee1c27aeb866b40bed5e92d5519c18ee3c8c8ba7879a011ae35e3"
+            },
+            "citations[109]": {
+              "page": 21,
+              "target": "exclusions[39]",
+              "record_sha256": "f6e13ad3f89c5bf6a7e5e59ac36f356078d3eccfa9ea33e77a1c3999f34817e6"
+            },
+            "citations[110]": {
+              "page": 21,
+              "target": "exclusions[40]",
+              "record_sha256": "c076412b060cdf7edb852d29240f08f053a6f62f78a478aad33bdd0cffa3ff4d"
+            },
+            "citations[111]": {
+              "page": 21,
+              "target": "exclusions[41]",
+              "record_sha256": "ceeaa8b7082393bbc411b35a37064210c854b02eb0c04c096bb67d215ab37492"
+            },
+            "citations[132]": {
+              "page": 30,
+              "target": "coverage[72]",
+              "record_sha256": "21f8efe4da6bdbf3f72365a80df8d5beca32bd8665bd28064e45c93a1bd81ce9"
+            },
+            "citations[137]": {
+              "page": 32,
+              "target": "coverage[117]",
+              "record_sha256": "76e0855b9bc03f3e888a1adb3524b5c15778ac650ec06f3fd8efb89cff612c7e"
+            },
+            "citations[142]": {
+              "page": 32,
+              "target": "coverage[89]",
+              "record_sha256": "0784efd57413d88081a0c7d0ca269b00f6cdd66ac88d08c0320cb2291477ba8c"
+            },
+            "citations[147]": {
+              "page": 30,
+              "target": "coverage[100]",
+              "record_sha256": "cce81c231bb49fcd93c8d1acabb01cea142fd6874379eab9b060098af2598491"
+            },
+            "citations[148]": {
+              "page": 39,
+              "target": "coverage[100]",
+              "record_sha256": "55cbf3a6ac82279bc59489be8616a796a6c1f551a6bb3e7c97cf151147693efd"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-01-000-03-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-01-000-03-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "4e43faed7c08b69b5367ddf8341755af9437ce1f656b349da5ada2dd2830b15f",
+          "cert": "F00030-01-000-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-01-000-03",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[113]",
+            "citations[115]",
+            "citations[117]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[12]",
+            "vhis-anchors/F00030.json:F00030-01-000-03",
+            "vhis-plans.json:F00030-01-000-03.premium_doc_url",
+            "vhis-premiums.json:F00030-01-000-03"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-01-000-03 半私家病房，認可版本於2026年6月1日生效；標準保費表：費率表於2026-06-01生效；只適用於此級別。",
+          "level": "半私家病房",
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "政府標準年費；上次生日年齡。一般新投保由出生後15日至80歲，未計徵費、個別加費或折扣。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[113]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "3c4545e8959f9cb9f0e4e408ad3fc94a0a0819a8e59cfb36e9624dca9fa5fa09"
+            },
+            "citations[115]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "8be199c50426d00f68be34dd2bc835c0b60b626e71adb8307388624882b148f0"
+            },
+            "citations[117]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "fbd744b2f3222bf15ea37d9201b9e5c6d5d054d7a8a03ff69cd637a304b42522"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-issuer-premium.pdf",
+          "official_url": "https://www.chinalife.com.hk/sites/default/files/2026-06/Healthy_Life_Premier_Medical_Insurance_Plan_Premium_Table.pdf",
+          "source_url": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-flexi-plan-healthy-life-medical-insurance-plan",
+          "sha256": "e10144776d439850274bda131319e3668d0c44dcbf082b1f5368608829c161e9",
+          "cert": "F00030-01-000-03 / F00030-01-001-03 / F00030-02-000-03 / F00030-02-001-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": null,
+          "version": "F00030 四級-03 八頁公司原表",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[114]",
+            "citations[116]",
+            "citations[119]",
+            "citations[121]",
+            "citations[123]",
+            "citations[125]",
+            "citations[127]",
+            "citations[129]",
+            "premium_notes",
+            "source_urls[19]",
+            "vhis-anchors/F00030.json:F00030-01-000-03.monthly",
+            "vhis-anchors/F00030.json:F00030-01-001-03.monthly",
+            "vhis-anchors/F00030.json:F00030-02-000-03.monthly",
+            "vhis-anchors/F00030.json:F00030-02-001-03.monthly"
+          ],
+          "pages": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "note": "半私家、半私家連附加、私家、私家連附加，雙數頁為月繳；連附加保障為整份報價，不再相加。",
+          "level": "半私家病房 / 半私家病房連附加保障 / 私家病房 / 私家病房連附加保障",
+          "period": "monthly",
+          "currency": "HKD",
+          "scope": "中國人壽（海外）原表實列月費，未計徵費及優惠。政府表只列年費及月繳因子。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[114]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "0d317f9c737ce50503f864073a146907ef1488d9ea1de4377d2d64719b266d46"
+            },
+            "citations[116]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "36ebd17ef31f0f2a83dba15a43395b26ed49fd6393c56e9241b5b30d57814c2b"
+            },
+            "citations[119]": {
+              "page": 4,
+              "target": "premium_notes",
+              "record_sha256": "4c423b9ac08970727fe42976d82706b659b984b11676e77dfd0df314218919ed"
+            },
+            "citations[121]": {
+              "page": 4,
+              "target": "premium_notes",
+              "record_sha256": "43264a1dd015226294b41fbb722d1daebe802871871740fdf3a581e5e1da5dee"
+            },
+            "citations[123]": {
+              "page": 6,
+              "target": "premium_notes",
+              "record_sha256": "0d478f10088d8bf76dcf439ad450ab97ff5ca5e646780ceb7fe01e0cf3e3833d"
+            },
+            "citations[125]": {
+              "page": 6,
+              "target": "premium_notes",
+              "record_sha256": "643bad7100156def3830a64b6c00a5e67f41cae1a4ad7c1b84063086c99adfbe"
+            },
+            "citations[127]": {
+              "page": 8,
+              "target": "premium_notes",
+              "record_sha256": "56d1e26e2c95bbcb724dd6a7d260d32b78a20c1e41d327ce52c02abf34764599"
+            },
+            "citations[129]": {
+              "page": 8,
+              "target": "premium_notes",
+              "record_sha256": "c3de5d91a533c0db17cffffba34bd8fd86177b819d4dd1afde856ba7ceb913a4"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-01-001-03-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-01-001-03-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "50375f33bbf7a8941fe2180dab61ad64e64a8f18f9bd1316b5a35c62a9adfd75",
+          "cert": "F00030-01-001-03",
+          "effective_date": null,
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-01-001-03",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[133]",
+            "citations[138]",
+            "citations[143]",
+            "citations[149]",
+            "citations[150]",
+            "citations[97]",
+            "coverage[101]",
+            "coverage[107]",
+            "coverage[113]",
+            "coverage[118]",
+            "coverage[123]",
+            "coverage[128]",
+            "coverage[134]",
+            "coverage[140]",
+            "coverage[14]",
+            "coverage[19]",
+            "coverage[25]",
+            "coverage[31]",
+            "coverage[37]",
+            "coverage[3]",
+            "coverage[41]",
+            "coverage[47]",
+            "coverage[52]",
+            "coverage[58]",
+            "coverage[62]",
+            "coverage[68]",
+            "coverage[73]",
+            "coverage[79]",
+            "coverage[85]",
+            "coverage[90]",
+            "coverage[96]",
+            "coverage[9]",
+            "key_terms[59]",
+            "source_urls[13]",
+            "vhis-plans.json:F00030-01-001-03.plan_doc_url",
+            "vhis-wording.json:F00030-01-001-03"
+          ],
+          "pages": [
+            30,
+            32,
+            38,
+            39
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-01-001-03 半私家病房連附加保障，認可計劃版本於2026年6月1日生效，條款及保障；只適用於此級別。",
+          "level": "半私家病房連附加保障",
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[3]": {
+              "page": 39,
+              "target": "每年保障限額（半私家連附加）（F00030）",
+              "record_sha256": "66d982fe60941c14345922bdb3659a2c689520f937514cf910b12e839488e8bc"
+            },
+            "coverage[9]": {
+              "page": 39,
+              "target": "終身保障限額（半私家連附加）（F00030）",
+              "record_sha256": "a3243c26ae4ee8b30752a7a78a76778d5692609d2c0c2051bd0f31c485a7c191"
+            },
+            "coverage[14]": {
+              "page": 38,
+              "target": "合資格病房級別（半私家連附加）（F00030）",
+              "record_sha256": "aba83793c5b2272ec5589fc880c0c0f0472979f8373417d5b04e5b38011c685f"
+            },
+            "coverage[19]": {
+              "page": 38,
+              "target": "超額醫療附加保障（半私家連附加）（F00030）",
+              "record_sha256": "8de99106757e165cad629b699542a398617168410e868f85d4e1060e08fe3135"
+            },
+            "coverage[25]": {
+              "page": 38,
+              "target": "病房及膳食（半私家連附加）（F00030）",
+              "record_sha256": "93c54ca26a5f90504a7df811a810212ceb4b0a6d155b95e256c990f7e72b80df"
+            },
+            "coverage[31]": {
+              "page": 38,
+              "target": "主診醫生巡房費（半私家連附加）（F00030）",
+              "record_sha256": "273b249f1dfc51b8dfea2bbb36d0b29ce405d57fdf532a496be8106e32aa3edb"
+            },
+            "coverage[37]": {
+              "page": 38,
+              "target": "住院或日間手術前後門診（半私家連附加）（F00030）",
+              "record_sha256": "1a3597e95567c12187403999803507f21f41a92fd4eb51442490b90ff4cc15ca"
+            },
+            "coverage[41]": {
+              "page": 39,
+              "target": "器官捐贈者保障（半私家連附加）（F00030）",
+              "record_sha256": "95865c4b30189c0ca5fd420db80fd311d6d6560ca960068866579c5e9d7de921"
+            },
+            "coverage[47]": {
+              "page": 38,
+              "target": "外科醫生費（半私家連附加）（F00030）",
+              "record_sha256": "6e2d3bec4be1a43df110b8b9964fe8a7ffb1dbdf774b2740c792233a241dc2b9"
+            },
+            "coverage[52]": {
+              "page": 39,
+              "target": "大灣區指定醫院指定手術現金（半私家連附加）（F00030）",
+              "record_sha256": "e6216c353b75cce659d44654f29ffbc533fe4127cad384185dfebdf8215208fd"
+            },
+            "coverage[58]": {
+              "page": 38,
+              "target": "專科醫生費（半私家連附加）（F00030）",
+              "record_sha256": "f569fe473b6f8cfb8ca13843a7246f24e297a8102318f667264aa4b6335ad979"
+            },
+            "coverage[62]": {
+              "page": 39,
+              "target": "復康治療（半私家連附加）（F00030）",
+              "record_sha256": "ac67f146b00a42fba870855354a4d2c2cb0991a66d9fba9dd48e4a3953b3b5ad"
+            },
+            "coverage[68]": {
+              "page": 39,
+              "target": "恩恤身故賠償（半私家連附加）（F00030）",
+              "record_sha256": "f4fad7e864f227427022328073eb5f32d844ed6605fcf479963e88dd52645c1a"
+            },
+            "coverage[73]": {
+              "page": 38,
+              "target": "意外急症門診（半私家連附加）（F00030）",
+              "record_sha256": "be9a9eb8f882ea64d8a027dc00e0b6fb5142908110f4eb1806b192f2aff39659"
+            },
+            "coverage[79]": {
+              "page": 38,
+              "target": "手術室費（半私家連附加）（F00030）",
+              "record_sha256": "e30a3a27576192566464026b82fee1793d91b9998e939b941e1821e7654dae88"
+            },
+            "coverage[85]": {
+              "page": 38,
+              "target": "深切治療（半私家連附加）（F00030）",
+              "record_sha256": "abe082a8d7455427c97a980d555ac30832c77e34d100457202ad126f84667518"
+            },
+            "coverage[90]": {
+              "page": 39,
+              "target": "第二次索償現金（半私家連附加）（F00030）",
+              "record_sha256": "3170b053c73285bf28d7dbeb95508f39e46e4ddc325cf35d7e9756bbfa5a9086"
+            },
+            "coverage[96]": {
+              "page": 38,
+              "target": "精神科治療（半私家連附加）（F00030）",
+              "record_sha256": "7ab31bd0e05300524ceb722efe06ae55d1579be8d666e3495571157f127d91e4"
+            },
+            "coverage[101]": {
+              "page": 38,
+              "target": "術後家中看護（半私家連附加）（F00030）",
+              "record_sha256": "92922a023102c40f9fd972354f35d95459b7f0d376fb9f69982970221e84ca2c"
+            },
+            "coverage[107]": {
+              "page": 38,
+              "target": "訂明診斷成像檢測（半私家連附加）（F00030）",
+              "record_sha256": "fbd9abfdd848b3cbf3cd0b9c59c2b59de842dbcbe715990f98d02b74c4180574"
+            },
+            "coverage[113]": {
+              "page": 38,
+              "target": "訂明非手術癌症治療（半私家連附加）（F00030）",
+              "record_sha256": "a2890af2f7d97fbb277d73b21c1e976c3e06c16256483672caa3f76c386e5922"
+            },
+            "coverage[118]": {
+              "page": 39,
+              "target": "醫療事故身故賠償（半私家連附加）（F00030）",
+              "record_sha256": "27051a34b652cdfeac9c205410a41b7eccf1da03f7953c8758ea205b9c60bc34"
+            },
+            "coverage[123]": {
+              "page": 39,
+              "target": "門診腎透析（半私家連附加）（F00030）",
+              "record_sha256": "0cafcbf204b023711c3fb3e95e0a48462fa8d1aeeadad97a59134d4f5bbd655f"
+            },
+            "coverage[128]": {
+              "page": 38,
+              "target": "陪床費（半私家連附加）（F00030）",
+              "record_sha256": "bef8c8365ae87e5376dccb5b460c87403567e7a19c4ae696d7644a0a8dff6d3b"
+            },
+            "coverage[134]": {
+              "page": 38,
+              "target": "雜項開支（半私家連附加）（F00030）",
+              "record_sha256": "c1c0ea12a8e25c27dcdc134ecd5d4011b20ac2202352a87a9c47020a74666318"
+            },
+            "coverage[140]": {
+              "page": 38,
+              "target": "麻醉科醫生費（半私家連附加）（F00030）",
+              "record_sha256": "9d84018f379cf860b457bbe455123b435861336b3ab5187761e5f538dd2b43f2"
+            },
+            "citations[97]": {
+              "page": 39,
+              "target": "key_terms[59]",
+              "record_sha256": "4c014fec89220095c3075194b03dedd07f737c17a090d7642d0a87fdda605e81"
+            },
+            "citations[133]": {
+              "page": 30,
+              "target": "coverage[73]",
+              "record_sha256": "eecfb0f57b3b6429d3da050b37b988168efb8a734c33cd5613c806936c92d577"
+            },
+            "citations[138]": {
+              "page": 32,
+              "target": "coverage[118]",
+              "record_sha256": "943346662bdec6a49a1c9705b93087ca5342df73975be70544c9eade33070701"
+            },
+            "citations[143]": {
+              "page": 32,
+              "target": "coverage[90]",
+              "record_sha256": "2e39a7f759bd8053e93e8e2f641a80493d12535ba77ac4513c8186338e2b4d23"
+            },
+            "citations[149]": {
+              "page": 30,
+              "target": "coverage[101]",
+              "record_sha256": "70f17f701d97f5e274d955a5450021a65397b917445ffeda4d2e8d8866730b99"
+            },
+            "citations[150]": {
+              "page": 39,
+              "target": "coverage[101]",
+              "record_sha256": "8f91db857893f6ab91a8027600a264bd6c96f4505f0ed1ec4712248f6c308566"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-01-001-03-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-01-001-03-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "4f8d9f01cf3c1805da78fcfed0bdac102e72446eb70d575eb00a688aeac3eb94",
+          "cert": "F00030-01-001-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-01-001-03",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[118]",
+            "citations[120]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[14]",
+            "vhis-anchors/F00030.json:F00030-01-001-03",
+            "vhis-plans.json:F00030-01-001-03.premium_doc_url",
+            "vhis-premiums.json:F00030-01-001-03"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-01-001-03 半私家病房連附加保障，認可版本於2026年6月1日生效；標準保費表：費率表於2026-06-01生效；只適用於此級別。",
+          "level": "半私家病房連附加保障",
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "政府標準年費；上次生日年齡。一般新投保由出生後15日至80歲，未計徵費、個別加費或折扣。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[118]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "56581061d416e9ff5077a280d01dbfcd21aad3b9f58e486219505cfad94635d1"
+            },
+            "citations[120]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "8896d6b767d7d7c5aa9b3371ab4c7c1642e8cfb37b55213f7f84ac00aba4438a"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-02-000-03-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-02-000-03-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "9cc7e4a7e9f5d8090357136e0d4ad41872f889ad40c7431eea21d0f58dd6379f",
+          "cert": "F00030-02-000-03",
+          "effective_date": null,
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-02-000-03",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[134]",
+            "citations[139]",
+            "citations[144]",
+            "citations[151]",
+            "coverage[102]",
+            "coverage[108]",
+            "coverage[10]",
+            "coverage[114]",
+            "coverage[119]",
+            "coverage[124]",
+            "coverage[129]",
+            "coverage[135]",
+            "coverage[141]",
+            "coverage[15]",
+            "coverage[20]",
+            "coverage[26]",
+            "coverage[32]",
+            "coverage[38]",
+            "coverage[42]",
+            "coverage[48]",
+            "coverage[4]",
+            "coverage[53]",
+            "coverage[59]",
+            "coverage[63]",
+            "coverage[69]",
+            "coverage[74]",
+            "coverage[80]",
+            "coverage[86]",
+            "coverage[91]",
+            "coverage[97]",
+            "source_urls[15]",
+            "vhis-plans.json:F00030-02-000-03.plan_doc_url",
+            "vhis-wording.json:F00030-02-000-03"
+          ],
+          "pages": [
+            30,
+            32,
+            38,
+            39
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-02-000-03 私家病房，認可計劃版本於2026年6月1日生效，條款及保障；只適用於此級別。",
+          "level": "私家病房",
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[4]": {
+              "page": 39,
+              "target": "每年保障限額（私家）（F00030）",
+              "record_sha256": "3169407b8b3833a982e44dec86f2bf405732c2cf26ba391337c4e8bc63243d0b"
+            },
+            "coverage[10]": {
+              "page": 39,
+              "target": "終身保障限額（私家）（F00030）",
+              "record_sha256": "fb1b19dd6e13fcb1b524dde105cc7368e827eb2cadde2c94f1c9a4923ad4c555"
+            },
+            "coverage[15]": {
+              "page": 38,
+              "target": "合資格病房級別（私家）（F00030）",
+              "record_sha256": "a709b0ce2e0cb12ccfa9c004ef54061982885f540c0e9df9cadc769ae9eb75cd"
+            },
+            "coverage[20]": {
+              "page": 38,
+              "target": "超額醫療附加保障（私家）（F00030）",
+              "record_sha256": "b92ce7234c2eb0dbf4abd09e1328c82cd4f183a122fb8de0188de16c0c5c78ef"
+            },
+            "coverage[26]": {
+              "page": 38,
+              "target": "病房及膳食（私家）（F00030）",
+              "record_sha256": "1b93e7c950ef921f2cbd48e22f2cbb5608a23bf32680dd4db17dad1931bee176"
+            },
+            "coverage[32]": {
+              "page": 38,
+              "target": "主診醫生巡房費（私家）（F00030）",
+              "record_sha256": "0fa8078262240492d9e4c9ae69acedfee7264fee0c4ee115c9bb4e0c3e029e28"
+            },
+            "coverage[38]": {
+              "page": 38,
+              "target": "住院或日間手術前後門診（私家）（F00030）",
+              "record_sha256": "f2754166decbac4b28f9fe90bb95857f5201ea9f78b390bcf478c897b49dafd9"
+            },
+            "coverage[42]": {
+              "page": 39,
+              "target": "器官捐贈者保障（私家）（F00030）",
+              "record_sha256": "e48b50e7a470d0cf9606462de683954589b522bf6ca0d26cd7cc91ae5b8fd09c"
+            },
+            "coverage[48]": {
+              "page": 38,
+              "target": "外科醫生費（私家）（F00030）",
+              "record_sha256": "68de1be60dfcf4fe1779bb975acfea5b9b5890c45884d5d6333e4dc0622ef4b4"
+            },
+            "coverage[53]": {
+              "page": 39,
+              "target": "大灣區指定醫院指定手術現金（私家）（F00030）",
+              "record_sha256": "b57c4fdf295e21b481bb979ae9b653ef3d6f1e4106f082e0cadd396c4b47bc88"
+            },
+            "coverage[59]": {
+              "page": 38,
+              "target": "專科醫生費（私家）（F00030）",
+              "record_sha256": "0962e828607d031f64418aa2d5c11c7558b474e88bf4ef29b9d834ff740e415c"
+            },
+            "coverage[63]": {
+              "page": 39,
+              "target": "復康治療（私家）（F00030）",
+              "record_sha256": "28978da6a3c9dd3444193e0e1da6a529ed37deb15e614d7ec81ea98edcb74a11"
+            },
+            "coverage[69]": {
+              "page": 39,
+              "target": "恩恤身故賠償（私家）（F00030）",
+              "record_sha256": "7bc260c4582d460b67813fb7e20bd345b23bf816e2e9701925044e69aefb2299"
+            },
+            "coverage[74]": {
+              "page": 38,
+              "target": "意外急症門診（私家）（F00030）",
+              "record_sha256": "8eebc3a7a0095245ecb158be09ff0e51c333e5d1206d25f4716923a6cfdcb326"
+            },
+            "coverage[80]": {
+              "page": 38,
+              "target": "手術室費（私家）（F00030）",
+              "record_sha256": "e8f78ec7330af641c14d075994a1a65398535d62d727fc499b5b51f2d1684bd9"
+            },
+            "coverage[86]": {
+              "page": 38,
+              "target": "深切治療（私家）（F00030）",
+              "record_sha256": "5d2fc79caaf841dc39c809635e075f204ec6aebf59554f874e716f7fdbabc9b3"
+            },
+            "coverage[91]": {
+              "page": 39,
+              "target": "第二次索償現金（私家）（F00030）",
+              "record_sha256": "49d5deb6a031bf48f21f69194f864cac0bdc9c7da4374b8d8831fdb0c47e86cb"
+            },
+            "coverage[97]": {
+              "page": 38,
+              "target": "精神科治療（私家）（F00030）",
+              "record_sha256": "5bd97763f5047efce15087d861e9af9368c829a23e009e3cf6048228088f1bb8"
+            },
+            "coverage[102]": {
+              "page": 38,
+              "target": "術後家中看護（私家）（F00030）",
+              "record_sha256": "3c4d3991521e4434240b0c465ceb22658bd15236b318e51625c40a1b3a34104d"
+            },
+            "coverage[108]": {
+              "page": 38,
+              "target": "訂明診斷成像檢測（私家）（F00030）",
+              "record_sha256": "bd702e7974d587dd0363a6188c0cc9f1a81345a194d71cdea83d037268224ac5"
+            },
+            "coverage[114]": {
+              "page": 38,
+              "target": "訂明非手術癌症治療（私家）（F00030）",
+              "record_sha256": "76a2501faf641173f54d8a53aeb236512f29ba4ff0a9f07bcdc890cbd459f1d9"
+            },
+            "coverage[119]": {
+              "page": 39,
+              "target": "醫療事故身故賠償（私家）（F00030）",
+              "record_sha256": "3df8f45bb65be3681a0a168abd0feaedbdf30ab5526cfa296e9258d9df9f5857"
+            },
+            "coverage[124]": {
+              "page": 39,
+              "target": "門診腎透析（私家）（F00030）",
+              "record_sha256": "732e00baecf875c400999d1fb6b5c21ae8213c88f15a7f09f39b7462b2fd302e"
+            },
+            "coverage[129]": {
+              "page": 38,
+              "target": "陪床費（私家）（F00030）",
+              "record_sha256": "524fdf62a663859620d8e66b60d71461520c951b08c5ec01b18e0f8e5e44bfcf"
+            },
+            "coverage[135]": {
+              "page": 38,
+              "target": "雜項開支（私家）（F00030）",
+              "record_sha256": "d58b84446755f7533f387836d72335ef1c8026fd21ef4e245122e1b26b63482b"
+            },
+            "coverage[141]": {
+              "page": 38,
+              "target": "麻醉科醫生費（私家）（F00030）",
+              "record_sha256": "e4ee5877985c821d7b08f90a97fa6ff2e654d80d305ade0149b034462bd50979"
+            },
+            "citations[134]": {
+              "page": 30,
+              "target": "coverage[74]",
+              "record_sha256": "9dfb4f10e7043c51e4911ba94cf76820119597f9c56d92bf4f478aecbd710aa1"
+            },
+            "citations[139]": {
+              "page": 32,
+              "target": "coverage[119]",
+              "record_sha256": "6e4bf2b49755aa84a9be9aa671ba35d360c4f98e34292549d4307f3a45909c2d"
+            },
+            "citations[144]": {
+              "page": 32,
+              "target": "coverage[91]",
+              "record_sha256": "c0d2ff0e01942403ab68d43568c8bed0db89f780b145e2b2eca3e62f08120ebe"
+            },
+            "citations[151]": {
+              "page": 30,
+              "target": "coverage[102]",
+              "record_sha256": "385a759948fdcb11c77d00d28b35efea090cc629d15bd27f6acfd58b5b33d676"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-02-000-03-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-02-000-03-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "d73d3895758f9a2e4e8d1e261dc94a0893e7b35aa460690f0509c411c3082f60",
+          "cert": "F00030-02-000-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-02-000-03",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[122]",
+            "citations[124]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[16]",
+            "vhis-anchors/F00030.json:F00030-02-000-03",
+            "vhis-plans.json:F00030-02-000-03.premium_doc_url",
+            "vhis-premiums.json:F00030-02-000-03"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-02-000-03 私家病房，認可版本於2026年6月1日生效；標準保費表：費率表於2026-06-01生效；只適用於此級別。",
+          "level": "私家病房",
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "政府標準年費；上次生日年齡。一般新投保由出生後15日至80歲，未計徵費、個別加費或折扣。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[122]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "e3c4b75f338482d46d273e542fed5f4edf0015e9263e39b3f1df491a8fce6239"
+            },
+            "citations[124]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "cc78acc580825ce95fbb06d4f2d9392acf60f8702193dc4b6b734785ef83eb7b"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-02-001-03-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-02-001-03-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "fad49ed1231f03b3744fb4b4f5b2be04998132f9f150782ec6d61efac4e46c32",
+          "cert": "F00030-02-001-03",
+          "effective_date": null,
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-02-001-03",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[135]",
+            "citations[140]",
+            "citations[145]",
+            "citations[152]",
+            "citations[153]",
+            "coverage[103]",
+            "coverage[109]",
+            "coverage[115]",
+            "coverage[11]",
+            "coverage[120]",
+            "coverage[125]",
+            "coverage[130]",
+            "coverage[136]",
+            "coverage[142]",
+            "coverage[16]",
+            "coverage[21]",
+            "coverage[27]",
+            "coverage[33]",
+            "coverage[39]",
+            "coverage[43]",
+            "coverage[49]",
+            "coverage[54]",
+            "coverage[5]",
+            "coverage[60]",
+            "coverage[64]",
+            "coverage[70]",
+            "coverage[75]",
+            "coverage[81]",
+            "coverage[87]",
+            "coverage[92]",
+            "coverage[98]",
+            "source_urls[17]",
+            "vhis-plans.json:F00030-02-001-03.plan_doc_url",
+            "vhis-wording.json:F00030-02-001-03"
+          ],
+          "pages": [
+            30,
+            32,
+            38,
+            39
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-02-001-03 私家病房連附加保障，認可計劃版本於2026年6月1日生效，條款及保障；只適用於此級別。",
+          "level": "私家病房連附加保障",
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[5]": {
+              "page": 39,
+              "target": "每年保障限額（私家連附加）（F00030）",
+              "record_sha256": "66890d51831c5318a43e1a1401d946e148411f5f123c921291b07485508dd63a"
+            },
+            "coverage[11]": {
+              "page": 39,
+              "target": "終身保障限額（私家連附加）（F00030）",
+              "record_sha256": "6e07d22866a20de30297d7e1f6d26dfb5da9d5b31ad101bca39be5485c9152c5"
+            },
+            "coverage[16]": {
+              "page": 38,
+              "target": "合資格病房級別（私家連附加）（F00030）",
+              "record_sha256": "4352d02350856b73bdb46fc518c33e286053e3211d6d62f60dfcc79169fa3349"
+            },
+            "coverage[21]": {
+              "page": 38,
+              "target": "超額醫療附加保障（私家連附加）（F00030）",
+              "record_sha256": "88f4f4d797e5b313947a71f77d0f1808f26977e1c08ba70f02c6f6eeac961710"
+            },
+            "coverage[27]": {
+              "page": 38,
+              "target": "病房及膳食（私家連附加）（F00030）",
+              "record_sha256": "ab826d6d5586ec2255d8c985f5644b8cd7097a5c7591218e23e753f2323912d8"
+            },
+            "coverage[33]": {
+              "page": 38,
+              "target": "主診醫生巡房費（私家連附加）（F00030）",
+              "record_sha256": "3d365e2ab230326d5c130edada27caeb788582a6bf13b9b42329833010584d96"
+            },
+            "coverage[39]": {
+              "page": 38,
+              "target": "住院或日間手術前後門診（私家連附加）（F00030）",
+              "record_sha256": "cda75b81ffbf17b5defac397f2f4f783698dbeb7ce5815222dfa534b4d43a54e"
+            },
+            "coverage[43]": {
+              "page": 39,
+              "target": "器官捐贈者保障（私家連附加）（F00030）",
+              "record_sha256": "8dd3984766f527870db42f94f2df27a97151362c693068e940eaaf5babba9733"
+            },
+            "coverage[49]": {
+              "page": 38,
+              "target": "外科醫生費（私家連附加）（F00030）",
+              "record_sha256": "073343e4174697b4593a469a58d3b23484ecb31b8f2ddbfeb3a13a7570d99963"
+            },
+            "coverage[54]": {
+              "page": 39,
+              "target": "大灣區指定醫院指定手術現金（私家連附加）（F00030）",
+              "record_sha256": "049ffb59bb48f1552ad5567330109c5f02e03b82fab9040cf287b5dfc86a7985"
+            },
+            "coverage[60]": {
+              "page": 38,
+              "target": "專科醫生費（私家連附加）（F00030）",
+              "record_sha256": "731e58bb25440f1dbe5f6c0b8f9436892e418779952935234e453a5cc491bcf1"
+            },
+            "coverage[64]": {
+              "page": 39,
+              "target": "復康治療（私家連附加）（F00030）",
+              "record_sha256": "617bfd81d59e49434f926f70bf2eae6adab67db739692fa765bca09c1abe5bb0"
+            },
+            "coverage[70]": {
+              "page": 39,
+              "target": "恩恤身故賠償（私家連附加）（F00030）",
+              "record_sha256": "bd6a383bb0f02e6325c920cbfce77dedf69249f04dea7496f176df545c7a5935"
+            },
+            "coverage[75]": {
+              "page": 38,
+              "target": "意外急症門診（私家連附加）（F00030）",
+              "record_sha256": "84e5a68b70a0e7571e9074755a6f0ef88c0eaef06b1887e2ecb5044cef1368d9"
+            },
+            "coverage[81]": {
+              "page": 38,
+              "target": "手術室費（私家連附加）（F00030）",
+              "record_sha256": "7f168ccc6480a9990e6b79aa1bb656bb6f238be153f861d313b8d2a4e14b4d62"
+            },
+            "coverage[87]": {
+              "page": 38,
+              "target": "深切治療（私家連附加）（F00030）",
+              "record_sha256": "4364f3ed79926d418192119479af7f6e2369e65e8a11aef41f5091b438efe7e6"
+            },
+            "coverage[92]": {
+              "page": 39,
+              "target": "第二次索償現金（私家連附加）（F00030）",
+              "record_sha256": "cfac9a4a5093eefc45982757a28c0a1de673f57596e9e43c88070c44eb19b779"
+            },
+            "coverage[98]": {
+              "page": 38,
+              "target": "精神科治療（私家連附加）（F00030）",
+              "record_sha256": "4d7c2d11effa5db332d556674aca5a802ecf21371a352c1a148317433553e681"
+            },
+            "coverage[103]": {
+              "page": 38,
+              "target": "術後家中看護（私家連附加）（F00030）",
+              "record_sha256": "00f5c9ffed9c7b7f5996831b8467466ea70a49251eb4ad133b65006a2236e999"
+            },
+            "coverage[109]": {
+              "page": 38,
+              "target": "訂明診斷成像檢測（私家連附加）（F00030）",
+              "record_sha256": "dd7962e69439bc4c050867af9b1361e19e0c085ba46bac175e02c0f2f0bb324b"
+            },
+            "coverage[115]": {
+              "page": 38,
+              "target": "訂明非手術癌症治療（私家連附加）（F00030）",
+              "record_sha256": "3a2c3a6e1e7f322fbcc06824334f4878ec3b9fb6e4c8c02a945711521d4858c0"
+            },
+            "coverage[120]": {
+              "page": 39,
+              "target": "醫療事故身故賠償（私家連附加）（F00030）",
+              "record_sha256": "0f94a41445d9ae6d9402593f6c76ade824d9d050f4f3365d77908d4aa33cba95"
+            },
+            "coverage[125]": {
+              "page": 39,
+              "target": "門診腎透析（私家連附加）（F00030）",
+              "record_sha256": "d9d308a789ac0ff883e6c7c7e7d95c3fb77094809169bfb6c71472837466015c"
+            },
+            "coverage[130]": {
+              "page": 38,
+              "target": "陪床費（私家連附加）（F00030）",
+              "record_sha256": "e5b936da193c6971c4d547611de1af233952a6fd4c5985575cc1b177eaa9299c"
+            },
+            "coverage[136]": {
+              "page": 38,
+              "target": "雜項開支（私家連附加）（F00030）",
+              "record_sha256": "ee6969fa38e07eac93777702a371cc706b61470d42549f3e860db6eeea9c760b"
+            },
+            "coverage[142]": {
+              "page": 38,
+              "target": "麻醉科醫生費（私家連附加）（F00030）",
+              "record_sha256": "b76c738a9f85b9e1344ab469e26b98d1b420593975a5dbd11ce9964971907163"
+            },
+            "citations[135]": {
+              "page": 30,
+              "target": "coverage[75]",
+              "record_sha256": "329848859c86f2f6d33b7c1f09866a452c511db4cb3e1e441f5d725082815668"
+            },
+            "citations[140]": {
+              "page": 32,
+              "target": "coverage[120]",
+              "record_sha256": "8498ac01efc270fc08f7fe4e6fb842eff8a4449cc2ad4989e45f9001af123e06"
+            },
+            "citations[145]": {
+              "page": 32,
+              "target": "coverage[92]",
+              "record_sha256": "43d91337258db9c6dd78757645f1ec2b7012bcc7a04f2135a4ac6cccc521cba0"
+            },
+            "citations[152]": {
+              "page": 30,
+              "target": "coverage[103]",
+              "record_sha256": "5e5e0b17a8c8882e36bc7933dc8ed29dc560cfbcc7c30f163eabe48dc9635c19"
+            },
+            "citations[153]": {
+              "page": 39,
+              "target": "coverage[103]",
+              "record_sha256": "0fcc37bb8d32ef4102ff7a88a3b511ef847f25472469a26639a4abc466bd0a0b"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-f00030-02-001-03-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00030/F00030-02-001-03-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
+          "sha256": "94678dbb8f9249a72e639a88a481b11cc1a67587ed2a39f229810c75c1c67d75",
+          "cert": "F00030-02-001-03",
+          "effective_date": "2026-06-01",
+          "plan_effective_date": "2026-06-01",
+          "version": "F00030-02-001-03",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[126]",
+            "citations[128]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[18]",
+            "vhis-anchors/F00030.json:F00030-02-001-03",
+            "vhis-plans.json:F00030-02-001-03.premium_doc_url",
+            "vhis-premiums.json:F00030-02-001-03"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "香港 健康常伴優越醫療保險計劃 F00030-02-001-03 私家病房連附加保障，認可版本於2026年6月1日生效；標準保費表：費率表於2026-06-01生效；只適用於此級別。",
+          "level": "私家病房連附加保障",
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "政府標準年費；上次生日年齡。一般新投保由出生後15日至80歲，未計徵費、個別加費或折扣。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[126]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "693c6a218401a9fbaa932dfdf3839295c0fcdf66feff133f270a3de34297b0e0"
+            },
+            "citations[128]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "d54fa243d4dcf11316dd39dadb3bf5647a1b49dfa58e64713294f2988fc4c2b4"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00021-01-000-02-zh.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-PlanDoc-c.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "e5e47797a44061bb1a33805becc64175e9984c1966f2379c244f72f5209f234f",
+          "cert": "S00021-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "version": "S00021-01-000-02",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[10]",
+            "citations[11]",
+            "citations[12]",
+            "citations[13]",
+            "citations[14]",
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[1]",
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "citations[25]",
+            "citations[2]",
+            "citations[3]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "citations[7]",
+            "citations[8]",
+            "citations[9]",
+            "coverage[0]",
+            "coverage[104]",
+            "coverage[110]",
+            "coverage[131]",
+            "coverage[137]",
+            "coverage[22]",
+            "coverage[28]",
+            "coverage[34]",
+            "coverage[44]",
+            "coverage[55]",
+            "coverage[65]",
+            "coverage[6]",
+            "coverage[76]",
+            "coverage[82]",
+            "coverage[93]",
+            "exclusions[0]",
+            "exclusions[10]",
+            "exclusions[11]",
+            "exclusions[12]",
+            "exclusions[13]",
+            "exclusions[1]",
+            "exclusions[2]",
+            "exclusions[3]",
+            "exclusions[4]",
+            "exclusions[5]",
+            "exclusions[6]",
+            "exclusions[7]",
+            "exclusions[8]",
+            "exclusions[9]",
+            "key_terms[0]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[1]",
+            "key_terms[2]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[5]",
+            "key_terms[6]",
+            "key_terms[7]",
+            "key_terms[8]",
+            "key_terms[9]",
+            "source_urls[4]",
+            "vhis-plans.json:S00021-01-000-02.plan_doc_url",
+            "vhis-wording.json:S00021-01-000-02"
+          ],
+          "pages": [
+            4,
+            5,
+            8,
+            11,
+            12,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            29
+          ],
+          "note": "香港 衛您健康醫療保險計劃 S00021-01-000-02 ，認可計劃版本於2021年4月1日生效，條款及保障；只適用於此級別。",
+          "level": null,
+          "registry_status": "active",
+          "has_registry_highlight": true,
+          "references": {
+            "coverage[0]": {
+              "page": 29,
+              "target": "每年保障限額（S00021）",
+              "record_sha256": "5525b58b8bdab4b5915b0e4f7010f4a70e6e496d84f9553bb06a1c31d13d87b2"
+            },
+            "coverage[6]": {
+              "page": 29,
+              "target": "終身保障限額（S00021）",
+              "record_sha256": "01ca794fc48fb65714acf5d1d95d8919fb6bdbb41ecbfbdac525fa304c47bbd8"
+            },
+            "coverage[22]": {
+              "page": 29,
+              "target": "病房及膳食（S00021）",
+              "record_sha256": "5ea04b1c6c8eb92838ad6e8c81222dee711ead687355f9a0a3b41ad39271c06d"
+            },
+            "coverage[28]": {
+              "page": 29,
+              "target": "主診醫生巡房費（S00021）",
+              "record_sha256": "74930135caeb5b7c71ff9d640a37b3626c7e0c2d967fa4cef22118ea799660d4"
+            },
+            "coverage[34]": {
+              "page": 29,
+              "target": "住院或日間手術前後門診（S00021）",
+              "record_sha256": "421a633c3c40f0b2bcc2100efe9b022c66aee97b4c2d9df85ea82a6b1197eb6b"
+            },
+            "coverage[44]": {
+              "page": 29,
+              "target": "外科醫生費（S00021）",
+              "record_sha256": "ffbb14e6399fc1dbc49da80a2ec86ad27b91923766d26a3c8bb3108ed7e77e99"
+            },
+            "coverage[55]": {
+              "page": 29,
+              "target": "專科醫生費（S00021）",
+              "record_sha256": "f4c61e979fac3e0f068139ef08b549f46f3d9f69e011e9f401f64b9ecedbbf8e"
+            },
+            "coverage[65]": {
+              "page": 29,
+              "target": "恩恤身故賠償（S00021）",
+              "record_sha256": "3db0d923f30cde16c83a2b7acb2f0469213a571fbefbb35a2128b6d5603d92d3"
+            },
+            "coverage[76]": {
+              "page": 29,
+              "target": "手術室費（S00021）",
+              "record_sha256": "11790b1d1be999f883ecfa1d7eb67994942965e6ee48c02786da1d4e588b64c6"
+            },
+            "coverage[82]": {
+              "page": 29,
+              "target": "深切治療（S00021）",
+              "record_sha256": "1b93be430ac7323d4f7934dbe9c0f88b7ad1083db26b6691cb0c3650a205b8bc"
+            },
+            "coverage[93]": {
+              "page": 29,
+              "target": "精神科治療（S00021）",
+              "record_sha256": "371ba3bcda85e0bd9eea1d0dc671c2fa99127b94c8730d5ca22d1045be2e362a"
+            },
+            "coverage[104]": {
+              "page": 29,
+              "target": "訂明診斷成像檢測（S00021）",
+              "record_sha256": "6764240ace242dec1f13ade7e12613a1edb5e6da13f8aafe009ffb93e34889c1"
+            },
+            "coverage[110]": {
+              "page": 29,
+              "target": "訂明非手術癌症治療（S00021）",
+              "record_sha256": "7caa9214dc023ad5d8348759cf957a4f2b01f70d79e87749802ae1e37fdc51b0"
+            },
+            "coverage[131]": {
+              "page": 29,
+              "target": "雜項開支（S00021）",
+              "record_sha256": "c46154b3aed51a4735b246d7430853c4274a7bb3cb2c5c4ac605ba0c46131095"
+            },
+            "coverage[137]": {
+              "page": 29,
+              "target": "麻醉科醫生費（S00021）",
+              "record_sha256": "f6ddccc8d21dd34ef102d2a892220a73a183385acd41aeda55dffaad98306beb"
+            },
+            "citations[0]": {
+              "page": 15,
+              "target": "key_terms[0]",
+              "record_sha256": "1908264353e58e35d85a0a5b346d331922c207327937c893c3df99f1f81dd7ff"
+            },
+            "citations[1]": {
+              "page": 15,
+              "target": "key_terms[1]",
+              "record_sha256": "e22b18fcba130d9c438ae15896469b7d132327ad6dc90bc05c508a1c5932fad8"
+            },
+            "citations[2]": {
+              "page": 29,
+              "target": "key_terms[2]",
+              "record_sha256": "c3e78e1ee24b80b2b18163028762dd36d5aba4c1718fbad7e70f7e3a3184c004"
+            },
+            "citations[3]": {
+              "page": 18,
+              "target": "key_terms[3]",
+              "record_sha256": "c9831a448edc787e067deaf5de9bd1b178efaeddcd6c00a4d0deaf06b289804d"
+            },
+            "citations[4]": {
+              "page": 19,
+              "target": "key_terms[4]",
+              "record_sha256": "501e8f78146165f19fab1003b0812d4feaeab40e6fe8f15300802d699d8e7951"
+            },
+            "citations[5]": {
+              "page": 12,
+              "target": "key_terms[5]",
+              "record_sha256": "09604f5ee85a98754fccca9d850a9a2c74ffde5af340c0366d516832de1dcc1e"
+            },
+            "citations[6]": {
+              "page": 4,
+              "target": "key_terms[6]",
+              "record_sha256": "845911e320d0efbba8f361cf205d9c07d28f19d3ffb74316b4691c8f8ed33716"
+            },
+            "citations[7]": {
+              "page": 5,
+              "target": "key_terms[7]",
+              "record_sha256": "6a0a1f6978598c10dfee5b15637d4b097bf3c02d04767f5b439117bd80608d03"
+            },
+            "citations[8]": {
+              "page": 11,
+              "target": "key_terms[8]",
+              "record_sha256": "ec70ab715d49f07a618807f30c9571172cdc8eb2c7be213bb905cb05096baaba"
+            },
+            "citations[9]": {
+              "page": 14,
+              "target": "key_terms[9]",
+              "record_sha256": "efa1d82e2a0a8a89f7c95ad69d1a1b557ccea63515dcd0685ea789f831d15407"
+            },
+            "citations[10]": {
+              "page": 18,
+              "target": "key_terms[10]",
+              "record_sha256": "d62b212e03f137d34abbbb605e1621f20043173959e581e99b10c07c3c7cd9da"
+            },
+            "citations[11]": {
+              "page": 8,
+              "target": "key_terms[11]",
+              "record_sha256": "2a8fd0784dfeee347b1cfa2b9b18baf8b45842d40336ed1db2eb4beade0d491c"
+            },
+            "citations[12]": {
+              "page": 20,
+              "target": "exclusions[0]",
+              "record_sha256": "e624e3366de53b968671d54b0913c8bd3c022d7537e58883f3727e88b1aafbd1"
+            },
+            "citations[13]": {
+              "page": 20,
+              "target": "exclusions[1]",
+              "record_sha256": "bd10bb24b38f435fa1e852c976a867ae020c6d3fa2a8e9fabe259db8c3bd50f7"
+            },
+            "citations[14]": {
+              "page": 20,
+              "target": "exclusions[2]",
+              "record_sha256": "d54b6146bd1df0ecaa314291842c98a254b1655747a548546b20e92c2313ad82"
+            },
+            "citations[15]": {
+              "page": 20,
+              "target": "exclusions[3]",
+              "record_sha256": "1c5231a2fceaf18e62208534bf9ed14d84d8e1ba078f4cf8301ae35fae28a673"
+            },
+            "citations[16]": {
+              "page": 20,
+              "target": "exclusions[4]",
+              "record_sha256": "117d9c705f8ce6a06ca7f28d94bd2e52f4879a684dfcbaf66548cb58c93e4dc1"
+            },
+            "citations[17]": {
+              "page": 20,
+              "target": "exclusions[5]",
+              "record_sha256": "b39c70beacd5bbc911d048a66d44b25b4057649e3f1adfd2b49cd860c362b5cb"
+            },
+            "citations[18]": {
+              "page": 20,
+              "target": "exclusions[6]",
+              "record_sha256": "c71cafd32b2ab44d21d76d8bfbac73d819770d8c761dcc3de0702941b4b1a106"
+            },
+            "citations[19]": {
+              "page": 21,
+              "target": "exclusions[7]",
+              "record_sha256": "22a52f7a0f2ba455461af51feae6ea6d606a13809a7ead2fe9d7b55fe74d0988"
+            },
+            "citations[20]": {
+              "page": 21,
+              "target": "exclusions[8]",
+              "record_sha256": "1b91b6020ec216e6eb67fe2dd595a09da278851b0814a8ae30cb87348bd8cd63"
+            },
+            "citations[21]": {
+              "page": 21,
+              "target": "exclusions[9]",
+              "record_sha256": "205a244d94c511688a94f3c2ce1c55295d52099c5a6776bbdcdae6ecc1fdcf61"
+            },
+            "citations[22]": {
+              "page": 21,
+              "target": "exclusions[10]",
+              "record_sha256": "47fef3a59c60f3214345906b08fa1dce8fa2892b27b59dcb983e18003eb1c0a0"
+            },
+            "citations[23]": {
+              "page": 21,
+              "target": "exclusions[11]",
+              "record_sha256": "0d001d0da08cd92f176909db4f39c91c009cdbe7a20b6c857cbccabe3708450a"
+            },
+            "citations[24]": {
+              "page": 21,
+              "target": "exclusions[12]",
+              "record_sha256": "10be42e26c4933a5efe7517c2b21f7e2b17a31ddc0ac0d935be2a53471db2cc1"
+            },
+            "citations[25]": {
+              "page": 21,
+              "target": "exclusions[13]",
+              "record_sha256": "ef1925f19f101160b6b941a263f762a4e3edc887574017cfc45316657dbb0e4a"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/vhis-s00021-01-000-02-standard-premium.pdf",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00021/S00021-01-000-02-StandardPremium-Bilingual.pdf",
+          "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+          "sha256": "4e51d5918628c7d80e5c28c2b2cf888c7e60cee38ebf94a6cf96909d866dbe2f",
+          "cert": "S00021-01-000-02",
+          "effective_date": "2019-04-01",
+          "plan_effective_date": "2021-04-01",
+          "version": "S00021-01-000-02",
+          "role": "premium",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[29]",
+            "citations[30]",
+            "citations[31]",
+            "citations[32]",
+            "citations[33]",
+            "premium_notes",
+            "premium_range",
+            "source_urls[5]",
+            "vhis-anchors/S00021.json:S00021-01-000-02",
+            "vhis-plans.json:S00021-01-000-02.premium_doc_url",
+            "vhis-premiums.json:S00021"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "note": "香港 衛您健康醫療保險計劃 S00021-01-000-02 ，認可版本於2021年4月1日生效；標準保費表：費率表於2019-04-01生效；只適用於此級別。",
+          "level": null,
+          "registry_status": "active",
+          "period": "annual",
+          "currency": "HKD",
+          "scope": "上次生日年齡；一般投保由出生後15日至80歲，網上渠道限18至80歲。年繳及月繳表價均未計徵費及優惠。",
+          "has_registry_highlight": true,
+          "references": {
+            "citations[29]": {
+              "page": 1,
+              "target": "premium_range",
+              "record_sha256": "96ecba6307e0767e83a67879684613c1c90d71fca8ca6205448b032f4088220f"
+            },
+            "citations[30]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "8e5f2ba1b99f40f2abf3f39dabce1dc3a87820a6c089c0045ad60f09f4d6c205"
+            },
+            "citations[31]": {
+              "page": 1,
+              "target": "premium_notes",
+              "record_sha256": "4c24410c52c60bdf7097c6328019f0e1246046ed90cd04caa93bb746ad28dae4"
+            },
+            "citations[32]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "b1fd71a54a951550771f72adf7f43369eaba5cb6b6590bf5026d5f549f9ed332"
+            },
+            "citations[33]": {
+              "page": 2,
+              "target": "premium_notes",
+              "record_sha256": "0aea5913352d60e55a00c9bb073757df2bddaf34748ad3cc40a8b933b76da4cc"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

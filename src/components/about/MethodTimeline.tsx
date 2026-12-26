@@ -10,13 +10,13 @@ export default function MethodTimeline() {
   const steps = [
     {
       icon: Files,
-      title: "從官網搜集資料",
+      title: "查閱保單同公開資料",
       body: `逐間記錄產品名、計劃級別、保障同賠償上限。快照涵蓋 ${insurers.length || "—"} 間公司、${categories.length || "—"} 類保險，唔代表全市場。`,
     },
     {
       icon: BookOpenCheck,
       title: "保留原文連結",
-      body: "產品頁「官方來源」列出搵到嘅產品頁、冊子、條款、保費表或自負額列表。欄位齊全唔等於已逐條核實。",
+      body: "產品頁「資料來源」列出產品頁、單張、條款同保費表。部分文件由分銷商或第三方提供，請核對簽發公司、版本及適用渠道。",
     },
     {
       icon: TableProperties,
@@ -27,7 +27,7 @@ export default function MethodTimeline() {
 
   return (
     <section className="site-container py-12 md:py-16">
-      <h2 className="h3-style text-ink">由官方文件到比較表</h2>
+      <h2 className="h3-style text-ink">由原文到比較表</h2>
       <ol className="mt-6 grid gap-6 md:grid-cols-3 md:gap-10">
         {steps.map(({ icon: Icon, title, body }) => (
           <li key={title} className="border-t border-line pt-5">

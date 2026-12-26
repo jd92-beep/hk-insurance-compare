@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import type { Product } from "@/types/insurance";
 import { evidenceChipLabel, productEvidenceSummary } from "@/lib/evidence-status";
 import { productLifecycle } from "@/lib/product-lifecycle";
+import { pendingIdentity } from "@/lib/product-availability";
 import { cn } from "@/lib/utils";
 
 /**
@@ -44,12 +45,12 @@ export default function EvidenceChip({
       >
         資料核查
       </Link>
-      <Link
+      {!pendingIdentity(product) && <Link
         to={docsHref}
         className="inline-flex min-h-11 items-center text-[12px] font-semibold text-jade underline underline-offset-2 hover:opacity-80"
       >
         原文
-      </Link>
+      </Link>}
     </span>
   );
 }

@@ -1,7 +1,9 @@
-import { useEffect, useRef, useState } from "react";
+import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useParams } from "react-router";
 import { useProduct } from "@/providers/InsuranceDataProvider";
-import { evidenceEntries, evidenceHref, sourceTarget } from "@/lib/pdf-evidence";
+import { evidenceEntries, evidenceHref } from "@/lib/pdf-evidence";
+import { publicSourceLink } from "@/lib/public-source-link";
 import { motion } from "framer-motion";
 import { ArrowUpRight, ChevronDown, Stamp } from "lucide-react";
 import type { Citation } from "@/types/insurance";
@@ -27,11 +29,31 @@ const HIGHLIGHT_MS = 2000;
  * 產品無 citations 時由 ProductDetail 判斷唔渲染呢個 section。
  */
 export default function CitationsSection({ citations }: { citations: Citation[] }) {
-  const entries = buildCitationEntries(citations);
-  const groups = groupEntries(entries);
+  const { productId } = useParams();
+  const product = useProduct(productId);
+  const entries = useMemo(() => buildCitationEntries(citations), [citations]);
+  // A series can have hundreds of policy references. Hash the evidence once
+  // per product, using the original indices (not the sorted display numbers).
+  const sources = useMemo(() => {
+    const links = new Map<Citation, string>();
+    if (product) {
+      for (const entry of evidenceEntries(product)) {
+        if (entry.kind !== "citation") continue;
+        const citation = product.citations?.[entry.index];
+        if (citation) links.set(citation, evidenceHref(product.id, entry));
+      }
+    }
+    return links;
+  }, [product]);
   const total = entries.length;
+  const [filter, setFilter] = useState("");
 
   const [expanded, setExpanded] = useState(false);
+  const query = expanded && total > 80 ? filter.trim().toLowerCase() : "";
+  const matches = useMemo(() => query ? entries.filter(({ citation: c }) =>
+    [c.document, c.claim_summary, c.quote].some(text => text.toLowerCase().includes(query))
+  ) : entries, [entries, query]);
+  const groups = groupEntries(matches);
   const [highlightNum, setHighlightNum] = useState<number | null>(null);
   const highlightTimer = useRef<number | null>(null);
 
@@ -41,6 +63,7 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
       const num = (e as CustomEvent<number>).detail;
       const target = entries.find((en) => en.num === num);
       if (!target) return;
+      setFilter("");
       // 目標喺收摺區 → 展開
       const flatIndex = entries.indexOf(target);
       if (flatIndex >= COLLAPSE_THRESHOLD) setExpanded(true);
@@ -71,11 +94,20 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
         以下係呢頁資料嘅原文出處（共 {total} 條）
       </p>
 
+      {expanded && total > 80 && (
+        <label className="mb-4 flex flex-wrap items-center gap-3 text-sm font-medium">
+          搜尋出處
+          <input type="search" value={filter} placeholder="認可編號、原文或文件名稱"
+            onChange={event => setFilter(event.target.value)}
+            className="min-h-11 min-w-0 flex-1 rounded-lg border border-line bg-paper px-3 sm:max-w-sm" />
+          <span role="status" className="text-ink-soft">找到 {matches.length} 條</span>
+        </label>
+      )}
       <motion.div
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-12% 0px" }}
-        transition={{ staggerChildren: 0.05 }}
+        transition={{ staggerChildren: Math.min(0.05, 0.4 / total) }}
         className="flex flex-col gap-3"
       >
         {groups.map(({ meta, items }) => (
@@ -94,7 +126,9 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
               return (
                 <CitationCard
                   key={entry.num}
+                  plain={total > 80}
                   entry={entry}
+                  href={sources.get(entry.citation) ?? publicSourceLink(entry.citation.url, entry.citation.page)?.url ?? (productId ? `/documents?product=${encodeURIComponent(productId)}` : undefined)}
                   color={meta.color}
                   highlighted={highlightNum === entry.num}
                 />
@@ -107,7 +141,7 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
       {total > COLLAPSE_THRESHOLD && (
         <button
           type="button"
-          onClick={() => setExpanded((v) => !v)}
+          onClick={() => { setFilter(""); setExpanded((v) => !v); }}
           aria-expanded={expanded}
           className="mt-4 inline-flex items-center gap-1.5 rounded-full border bg-transparent px-4 py-2 font-sans text-small font-bold text-ink transition-colors duration-300 hover:bg-paper-3"
           style={{ borderColor: "var(--line-strong)" }}
@@ -122,7 +156,7 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
       )}
 
       <p className="mt-4 text-small text-ink-faint">
-        引文按個別資料來源節錄。完整保障及賠償條件以適用保單為準。
+        摘錄有調整文字間距，表格欄位同註腳位置請參照原頁。完整保障及賠償條件以適用保單為準。
       </p>
     </div>
   );
@@ -131,26 +165,27 @@ export default function CitationsSection({ citations }: { citations: Citation[] 
 /** 單條引文卡：編號 + Serif italic 原文（3px 類別色引文線）+ metadata + 「飛去出處 ↗」 */
 function CitationCard({
   entry,
+  href,
   color,
   highlighted,
+  plain,
 }: {
+  plain: boolean;
   entry: CitationEntry;
+  href?: string;
   color: string;
   highlighted: boolean;
 }) {
   const { citation, num } = entry;
-  const { productId } = useParams();
-  const product = useProduct(productId);
-  const evidence = product && evidenceEntries(product).find(e => e.kind === "citation" && e.index === product.citations?.indexOf(citation));
-  const href = evidence ? evidenceHref(product!.id, evidence) : sourceTarget(citation.url)?.url;
+  const Article = plain ? "article" : motion.article;
 
   return (
-    <motion.article
+    <Article
       id={citationAnchorId(num)}
-      variants={{
+      {...(plain ? {} : { variants: {
         hidden: { opacity: 0, y: 18 },
         show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: EASE_OUT_EXPO } },
-      }}
+      } })}
       style={{ scrollMarginTop: "110px" }}
       className={cn(
         "paper-card flex gap-4 p-5 transition-colors duration-700 max-md:flex-col max-sm:p-4",
@@ -168,10 +203,12 @@ function CitationCard({
       <div className="min-w-0 flex-1">
         {/* 原文（Noto Serif TC italic + 3px 類別色引文線） */}
         <blockquote
-          className="border-l-[3px] pl-3.5 font-serif text-[15px] italic leading-[1.85] text-ink"
+          className="whitespace-pre-line break-words border-l-[3px] pl-3.5 font-serif text-[15px] italic leading-[1.85] text-ink"
           style={{ borderColor: color }}
         >
-          {citation.quote}
+          {citation.claim_summary.startsWith("級別對照：")
+            ? citation.quote.replaceAll("\uf0fc", " ✓ ").replaceAll("\uf0fb", " ✗ ")
+            : reviewedQuoteDisplay(citation.quote, citation.url, citation.page, citation.quote)}
         </blockquote>
 
         {/* metadata：文件名（粗體）+ 頁碼 chip + claim_summary 小字標籤 */}
@@ -196,6 +233,6 @@ function CitationCard({
         核對原文
         <ArrowUpRight size={14} aria-hidden="true" />
       </a>
-    </motion.article>
+    </Article>
   );
 }

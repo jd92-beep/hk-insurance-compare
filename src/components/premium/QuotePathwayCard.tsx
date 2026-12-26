@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import type { Product } from "@/types/insurance";
 import { MOTION } from "@/lib/motion-runtime";
 import {
-  QUOTE_PREP_ITEMS,
+  quotePrepLabels,
   quotePathway,
 } from "@/lib/quote-pathway";
 import { cn } from "@/lib/utils";
@@ -28,7 +28,7 @@ export default function QuotePathwayCard({
 
   return (
     <motion.section
-      aria-label="官方報價途徑"
+      aria-label="官方資料及查詢途徑"
       initial={{ opacity: 0, y: MOTION.enterY * 0.6, scale: 0.98 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, margin: "-10% 0px" }}
@@ -37,7 +37,7 @@ export default function QuotePathwayCard({
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="eyebrow text-jade">OFFICIAL QUOTE PATH · 官方報價途徑</p>
+          <p className="eyebrow text-jade">OFFICIAL INFORMATION · 官方資料及查詢</p>
           <h3 className="mt-2 font-serif text-xl font-bold text-ink md:text-2xl">{pathway.headline}</h3>
         </div>
         {pathway.buyUrl && pathway.buyLabel && (
@@ -46,7 +46,7 @@ export default function QuotePathwayCard({
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-[10px] bg-red px-4 text-small font-bold text-paper shadow-xs transition-all hover:scale-105 hover:bg-red-deep active:scale-95"
-            title="報價結果以保險公司為準"
+            title="資料及適用條件以保險公司為準"
           >
             {pathway.buyLabel}
             <ExternalLink size={14} aria-hidden="true" />
@@ -74,20 +74,20 @@ export default function QuotePathwayCard({
         <p className="mt-3 text-sm leading-relaxed text-ink-soft">{pathway.notes}</p>
       )}
 
-      {!compact && (
+      {!compact && pathway.buyUrl && (
         <div className="mt-5">
-          <h4 className="text-base font-bold text-ink">官網報價前準備</h4>
+          <h4 className="text-base font-bold text-ink">查詢保費前可先準備</h4>
           <ul className="mt-3 grid grid-cols-1 gap-2 fold:grid-cols-2">
-            {QUOTE_PREP_ITEMS.map((item, index) => (
+            {quotePrepLabels(product.category).map((label, index) => (
               <motion.li
-                key={item.id}
+                key={label}
                 initial={{ opacity: 0, x: -12 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: MOTION.duration.fast, delay: index * 0.03 }}
                 className="rounded-lg border border-line bg-paper px-3 py-2.5"
               >
-                <span className="block text-sm font-bold text-ink">{item.label}</span>
+                <span className="block text-sm font-bold text-ink">{label}</span>
               </motion.li>
             ))}
           </ul>

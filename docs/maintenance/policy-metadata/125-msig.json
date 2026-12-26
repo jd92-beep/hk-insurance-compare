@@ -1,0 +1,72 @@
+{
+  "/docs/brochures/msig-ihelper-policy-idhcg01-202609.pdf": {
+    "role": "policy",
+    "version": "IDHCG01 / IDHCG01_CHI；A160",
+    "effective_date": null,
+    "note": "IDH-IDHD 直銷頁現連檔與 20260915100224 同雜湊，檔名非生效日。第12–22頁英文為準。查每宗事故、家傭替換、14及90天、取消及多重保障。",
+    "sha256": "e3128997e60cfac35cd87fe79a0edfadf2a34fe6c3c87aec1d02ee2f250277a7"
+  },
+  "/docs/brochures/msig-ihelper_insurance_brochure_sept_2026.pdf": {
+    "role": "brochure",
+    "version": "H1040 (GL/09-26)",
+    "effective_date": null,
+    "note": "中英產品頁現連9月版，兩檔內容相同；第4–5、8–9頁。表價按1年或2年整期，自選2投保時須未滿45歲。不是 iHome 附加保障。",
+    "sha256": "234ee240e555019d0f490d3b8618da58378e0a605f3660922af1b585862dc510"
+  },
+  "https://insure.msig.hk/Direct/en/GetLatestPDF?code=IDH-IDHD": {
+    "role": "policy",
+    "version": "IDH-IDHD 最新樣本入口",
+    "effective_date": null,
+    "note": "每次檢查實際跳轉、雜湊及條款編號，勿以網址不變推定版本相同。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/Direct/en/domestichelper-insurance": {
+    "role": "web",
+    "version": "MSIG Direct iHelper",
+    "effective_date": null,
+    "note": "核對當月活動、條款及申請資格。僱員補償依保單每次事故，而非推廣文字的每年。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/Direct/zh/domestichelper-insurance": {
+    "role": "web",
+    "version": "MSIG Direct iHelper",
+    "effective_date": null,
+    "note": "核對當月活動、條款及申請資格。僱員補償依保單每次事故，而非推廣文字的每年。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/Direct/zh/domestichelper-insurance/quote": {
+    "role": "calculator",
+    "version": "iHelper 直銷報價步驟1；2026-12-25 實測",
+    "effective_date": null,
+    "note": "2026-12-26 起保。兩類家傭、1/2年、無碼及 MSIG20，合計56個報價。沒有年齡欄；未滿45歲限制另核。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/en/personal-insurance/ihelper-insurance": {
+    "role": "web",
+    "version": "MSIG 香港 iHelper 產品頁",
+    "effective_date": null,
+    "note": "獨立家傭，非家居附加。比對9月版下載連結及保障表。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/sites/msig_hk/files/iHelper%20Insurance%20Brochure_Sept%202026_0.pdf": {
+    "role": "brochure",
+    "version": "H1040 (GL/09-26) 中文產品頁副本",
+    "effective_date": null,
+    "note": "與中英文共用產品冊 SHA-256 相同，3月舊連結已移除。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/zh-hant/personal-insurance/ihelper-insurance": {
+    "role": "web",
+    "version": "MSIG 香港 iHelper 產品頁",
+    "effective_date": null,
+    "note": "獨立家傭，非家居附加。比對9月版下載連結及保障表。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  }
+}

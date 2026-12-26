@@ -1,0 +1,84 @@
+{
+  "/docs/brochures/zurich-hk-care-critical-illness-01981-t-1124.pdf": {
+    "role": "brochure",
+    "version": "ZLI-DCI-PRO-1PB-01981-T-1124",
+    "effective_date": null,
+    "note": "第3–4頁合併表格、5頁列表、6–7頁兩個30歲假設個案。按下次生日年齡，兩例性別、保額與供款條件不同。",
+    "sha256": "8b33b18b1b3ec2d1d1efafdf12897acd81783a3e58d37ad4f1d6b56e2dda886c"
+  },
+  "/docs/brochures/zurich-hk-care-critical-illness-ncb-provisions.pdf": {
+    "role": "policy",
+    "version": "ZLI-DCI-PRO-LIT-01992-ET-1124｜NCB（60頁）",
+    "effective_date": null,
+    "note": "無索償保費回贈；不可按編號覆蓋另版。中文第39–40頁、英文第7–9頁。危疾定義所引條號有偏移，按正文2.9／2.10及 docs/maintenance/zurich-care-definitions.md 查頁。",
+    "sha256": "ab6171c7de8b8b8143aafae0a39a16e4b4be9ef5f97f465b3d1867631dd277c6"
+  },
+  "/docs/brochures/zurich-hk-care-critical-illness-pure-provisions.pdf": {
+    "role": "policy",
+    "version": "ZLI-DCI-PRO-LIT-01992-ET-1124｜Pure（61頁）",
+    "effective_date": null,
+    "note": "非保費回贈；看實體第40–41、56頁、英文第7–9、27–28頁。早期2.8／嚴重2.9。保證續保至85與到期86分開；§2.6及§5.1的最後一天界線需核對個人保單。",
+    "sha256": "403c15a285e8e3d117284ca0305659983d17707213dda62bb8b4166e8be4490a"
+  },
+  "/docs/brochures/zurich-hk-care-dca-26-01.pdf": {
+    "role": "promotion",
+    "version": "ZLI-DCI-CAP-TNC-02558-ET-0425｜DS-EG-DCA-26-01",
+    "effective_date": null,
+    "note": "整付保費優惠1%，不可套用十年供款優惠。網址含2026不等於指定期。",
+    "sha256": "4c9d371f17be4acfcd1b436f3defaaf19d21710a7bfc53769744ff30248943bc"
+  },
+  "/docs/brochures/zurich-hk-care-dca10-26-01.pdf": {
+    "role": "promotion",
+    "version": "ZLI-DCI-CAP-TNC-02558-ET-0425｜DS-EG-DCA10-26-01",
+    "effective_date": null,
+    "note": "回贈十年繳費；兩頁正文與整付優惠相同但檔案雜湊不同，各跟自己官網連結。指定期及徵費另計。",
+    "sha256": "a17a4bca3cf0a1564409639db43e8da6448d179a49dda0537907f62701484ba0"
+  },
+  "/docs/brochures/zurich-hk-care-dcb-26-01.pdf": {
+    "role": "promotion",
+    "version": "ZLI-DCI-CAP-TNC-02558-ET-0425｜DS-EG-DCB-26-01",
+    "effective_date": null,
+    "note": "非回贈一頁。合資格首3個月合共10元非月費，指定期無固定截止日期可核實。",
+    "sha256": "8abf6515b2af5fd775ea280b0e297ee0c2e80aa370bca542fbafe98fc947e88c"
+  },
+  "/docs/brochures/zurich-hk-care-hospitals-00720-t-1121.pdf": {
+    "role": "other",
+    "version": "ZLI-PRO-LIT-00720-T-1121｜更新 2021-10-31",
+    "effective_date": null,
+    "note": "58頁。名單第2頁的更新日期，非保單生效日。官網現連但另註可更改，須向公司確認適用性。",
+    "sha256": "da03cefd1e6341591121ffde6285a472ee35fe4a007557f2a442a5a15905acae"
+  },
+  "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-care-critical-illness-insurance-plan/product_factsheet_en.pdf": {
+    "role": "brochure",
+    "cross_check_for": "critical-illness-zurich-care",
+    "version": "ZLI-DCI-PRO-1PB-01981-E-1124",
+    "sha256": "1d8c6c88210d9ae103ac288827de2d46cf6276070dd3d94e19f849873f99d743",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.zurich.com.hk/en/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan",
+    "pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "note": "同版英文，核對保障額、合計限額及示例；不以推廣倒推新單保費。"
+  },
+  "https://www.zurich.com.hk/en/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan": {
+    "role": "web",
+    "version": "Zurich Care Critical Illness Insurance Plan",
+    "effective_date": null,
+    "note": "英文限制條文寫明合計按保額110%，中文網頁簡述遺漏計算基數，兩版保單均列明。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan": {
+    "role": "web",
+    "version": "至全護危疾保障計劃｜網上投保",
+    "effective_date": null,
+    "note": "25、35、45歲男非煙10萬保額整元月費示例不含徵費，並非完整費率。另有兩個下次生日30歲假設個案。辦理須在香港，未取60歲新報價。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

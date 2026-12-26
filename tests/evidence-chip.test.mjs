@@ -35,6 +35,7 @@ const product = (extra = {}) => ({
 
 test('evidence chip label reports field presence and never verification or suitability', () => {
   assert.equal(evidenceChipLabel({ complete: 0, total: 0 }), '來源欄位：未提供 · 最新性未核實');
+  assert.equal(evidenceChipLabel({ complete: 0, total: 1 }), '來源欄位：0/1 · 未有完整來源');
   assert.equal(evidenceChipLabel({ complete: 1, total: 2 }), '來源欄位：1/2 較齊 · 最新性未核實');
   assert.equal(evidenceChipLabel({ complete: 3, total: 3 }), '來源欄位：3/3 較齊 · 最新性未核實');
   const label = evidenceChipLabel(productEvidenceSummary(product({

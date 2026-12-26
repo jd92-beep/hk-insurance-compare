@@ -1,0 +1,56 @@
+import { readFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { premiumExamples } from '../src/lib/premium-sample.ts';
+import { comparableTiers, scopePlanText } from '../src/lib/plan-scope.ts';
+import { rankHomeProducts } from '../src/lib/homeRanking.ts';
+import { extractItemPrice } from '../src/lib/price-sorting.ts';
+
+const home = JSON.parse(readFileSync('public/data/insurance-data.json')).products.find(p => p.id === 'home-onedegree');
+const tiers = comparableTiers(home);
+const limit = (label, i) => scopePlanText(home.coverage.find(c => c.item.startsWith(label)).limit, tiers[i], tiers, 'coverage').text;
+
+test('OneDegree Home: verified owner calculator values, not a sortable tariff or a per-age quote', () => {
+  assert.equal(extractItemPrice(home).numericPrice, null);
+  const base = [[1086,760],[1458,1020],[1872,1310]];
+  const preselected = [[1706,1194],[2078,1454],[2492,1744]];
+  for (const [i, tier] of home.plan_tiers.entries()) {
+    const [owner, rents, extras, pets] = premiumExamples(home, tier);
+    const values = (table, prefix) => table.rows.filter(row => row.plan.startsWith(prefix + ' · ')).map(row => {
+      assert.equal(row.tier, tier);
+      assert.equal(row.age30, undefined);
+      assert.equal(row.age60, undefined);
+      return row.noAge;
+    });
+    assert.deepEqual(values(owner, '500呎'), base[i]);
+    assert.deepEqual(values(rents, '租戶基本'), base[i]);
+    assert.deepEqual(values(rents, '出租基本'), base[i]);
+    assert.deepEqual(values(extras, '結構＋停課及住院'), preselected[i]);
+    assert.deepEqual(values(extras, '家電維修'), i === 2 ? [3202,2241] : []);
+    assert.notDeepEqual(values(pets, '租戶＋責任及損毀'), values(pets, '租戶＋責任'));
+  }
+});
+
+test('OneDegree Home: keep exclusions and tier-specific amounts after filtering', () => {
+  for (let i = 0; i < tiers.length; i++) {
+    assert.ok(limit('臨時住宿', i).includes(['50,000','75,000','100,000'][i]));
+    assert.match(limit('家居財物', i), /不足額投保/);
+    assert.match(limit('室內裝修', i), i === 0 ? /^不適用$/ : /60日.*爆喉/);
+    assert.match(limit('家電維修', i), i === 2 ? /40,000.*電視屏幕.*不保/ : /^不適用$/);
+    assert.match(limit('租客蓄意', i), /20,000.*200,000.*定罪/);
+  }
+  for (const page of [56,59,60]) {
+    assert.ok(home.citations.some(x => x.page === page && x.url.endsWith('odhk-homev8.pdf#page=' + page)));
+  }
+});
+
+test('OneDegree Home: tie home ranking to evidence and never use pet daily lodging for a person', () => {
+  for (const scenario of ['tenant','owner','landlord','leaks','pet','helper']) {
+    const [result] = rankHomeProducts([home], scenario);
+    const row = id => result.rows.find(e => e.evidence?.id === id)?.evidence;
+    for (const r of result.rows) if (r.evidence) assert.match(r.evidence.evidenceHref, /[?&]ref=[a-f0-9]+/);
+    if (scenario === 'leaks') assert.equal(row('excess').value, 1500);
+    if (scenario === 'tenant' || scenario === 'owner') assert.equal(row('lodging').value, undefined);
+    if (scenario === 'helper') assert.ok(result.rows.every(r => !r.evidence));
+  }
+});

@@ -3,7 +3,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CATEGORY_ORDER } from '../src/lib/categories.ts';
-import { CANONICAL_INSURERS } from './product_identity.mjs';
+import { CANONICAL_INSURERS, isUnidentifiedArchive } from './product_identity.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -212,6 +212,21 @@ console.log(`${c('green', '✔')} [5/8] 已提供來源網址的格式檢查完�
 // Check 6: 保障條款 (Coverage) 結構與空值檢驗
 // ─────────────────────────────────────────────────────────────
 for (const p of data.products) {
+  if (p.service_only === true || p.identity_unconfirmed === true) {
+    if (p.premium_available || p.premium_sample || p.premium_trials?.length || p.official_buy_url ||
+        p.promo || Object.keys(p.plan_official_urls ?? {}).length || /(?:HK\$|US\$|USD|HKD)\s*\d/i.test([p.premium_range, p.premium_notes].join(' '))) {
+      reportIssue(6, '服務或待核項目', p.id, 'premium_range', '未核實保單身份或只有服務資料，不能列出報價、保費或投保入口');
+    }
+    if (p.service_only && (p.identity_unconfirmed || p.record_status !== 'unverified')) {
+      reportIssue(6, '服務資料', p.id, 'service_only', '服務資料須屬可識別的待核產品');
+    }
+  }
+  if (p.record_status === 'archived' && p.identity_unconfirmed === true) {
+    if (!isUnidentifiedArchive(p)) {
+      reportIssue(6, '未辨識封存項目', p.id, 'coverage', '未能辨識保單的封存紀錄只能保留有來源的說明，不可列保障、級別或報價');
+    }
+    continue;
+  }
   if (!Array.isArray(p.coverage) || p.coverage.length === 0) {
     reportIssue(6, '保障項目結構', p.id, 'coverage', 'coverage 必須為非空數組');
     continue;
@@ -291,7 +306,8 @@ const CORRUPT_PATTERNS = [
   { regex: /undefined/, name: 'undefined (變數洩漏)' },
   { regex: /\bNaN\b/, name: 'NaN (計算錯誤)' },
   { regex: /\[object Object\]/, name: '[object Object] (物件字串化錯誤)' },
-  { regex: /null(?![":,\]\}])/, name: '孤立 null 殘留' },
+  // PDF excerpts can contain “null and void”, including normalized text without spaces.
+  { regex: /null(?![":,\]\}]|\s*and\s*void)/, name: '孤立 null 殘留' },
   { regex: /\$\$/, name: '雙重貨幣符號 $$' },
 ];
 

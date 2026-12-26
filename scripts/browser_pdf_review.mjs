@@ -32,9 +32,9 @@ try {
         await page.keyboard.press('Enter');
         await tour.waitFor({ state: 'hidden' });
       }
-      const followUp = page.locator('[data-tour="entries"]').getByRole('button', { name: /回港後90天覆診/ }).first();
+      const followUp = page.locator('[data-tour="entries"]').getByRole('button', { name: /回港後覆診/ }).first();
       await followUp.click();
-      await page.locator('[data-tour="viewer"]').getByRole('heading', { name: '回港後90天覆診', exact: true }).waitFor();
+      await page.locator('[data-tour="viewer"]').getByRole('heading', { name: '回港後覆診', exact: true }).waitFor();
       await waitForVisibleHighlight(page);
       const initialMarks = await page.locator('[data-pdf-highlight]').count();
       await page.getByRole('button', { name: '放大 PDF', exact: true }).click();

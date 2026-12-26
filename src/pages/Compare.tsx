@@ -1,3 +1,5 @@
+import ProductRecordState from "@/components/ProductRecordState";
+import SharedCertificationNotice from "@/components/compare/SharedCertificationNotice";
 import { PriorityComparison } from "@/components/TravelPriorityResults";
 import { emptyPriorities, lastPriorities, readPriorities, writePriorities } from "@/lib/travel-priorities";
 import { priceDisplay } from "@/lib/premium-display";
@@ -105,6 +107,7 @@ function FilledSlot({
           {product.product_name_zh || product.product_name}
         </Link>
 
+        <ProductRecordState product={product} />
         {product.category !== "travel" && <>
           <EvidenceChip product={product} generatedAt={generatedAt} className="pt-0.5" />
 
@@ -272,6 +275,7 @@ export default function Compare() {
           onRestore={restoreSaved}
         />
 
+        <SharedCertificationNotice products={products} />
         <PriorityComparison key={priorities.selected.join(",")} products={products} priorities={priorities} />
         {isMobile ? (
           <MobileCompare products={products} onRemove={compare.remove} />

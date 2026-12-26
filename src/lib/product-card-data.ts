@@ -1,16 +1,22 @@
-import { evidenceEntries } from "./pdf-evidence.ts";
+import { evidenceEntries, evidenceHref } from "./pdf-evidence.ts";
+import { levelOf } from "./vhis-levels.ts";
+import { isReferenceOnlyProduct, pendingIdentity, pendingPremium } from "./product-availability.ts";
+export { pendingIdentity };
 import type { Product } from "@/types/insurance";
 
 export interface CardSellingPoint {
   label: string;
   text: string;
   source?: string;
+  /** Keep the original source and open the corresponding reviewed page, not just the PDF file. */
+  evidenceLink?: string;
 }
 
 export interface CardPlanTiers {
   tiers: string[];
   totalTierCount: number;
   vhisCode?: string | null;
+  vhisSummary?: string;
   deductibles?: string | null;
   multiple: boolean;
 }
@@ -31,42 +37,28 @@ function cleanText(str?: string | null): string {
 }
 
 /** Product-specific exceptions: never borrow another product or a later edition's benefits. */
-const spotlights: Record<string, CardSellingPoint> = {
-  "critical-illness-bowtie": {
-    label: "多重危疾保障",
-    text: "多重保障及早期兼多重保障版本，受保期內嚴重危疾最多索償 5 次，須符合等候期及個別疾病條件。",
-    source: "https://www.bowtie.com.hk/en/insurance/critical-illness",
-  },
-  "high-end-axa-global-elite": {
-    label: "預先授權",
-    text: "非緊急入院或手術前可申請確認保障，獲批後可按條件安排免找數。",
-    source: "https://www.axa.com.hk/zh/pre-authorisation",
-  },
+const spotlights: Record<string, Pick<CardSellingPoint, "label" | "text"> & { fingerprint: string }> = {
   "medical-bolttech": {
     label: "智適簡標準計劃",
-    text: "每年重新計算保障限額，保證續保至 100 歲。可由多名保單持有人共同投保。",
-    source: "https://bolttechinsurance.hk/brochure/VHIS.pdf",
+    text: "繳付保費並符合續保條款及例外規定下，保證續保至 100 歲。",
+    fingerprint: "926de5e60918c644",
   },
   "travel-cntaiping": {
     label: "2019 年舊版",
     text: "尊貴、優越及標準計劃單次最長 182 日，中國計劃最長 60 日。",
-    source: "/docs/brochures/china-taiping-hk-comprehensive-travel-2019-policy.pdf#page=10",
+    fingerprint: "5b9355c4c041c974",
   },
   "home-china-taiping": {
     label: "工銀分銷・2021 年 3 月舊版",
-    text: "計劃一／二／三家居財物上限分別為 HK$120 萬／80 萬／30 萬；水損墊底費 HK$1,000。",
-    source: "/docs/brochures/china-taiping-icbc-domestic-care-2021-leaflet.pdf#page=1",
+    text: "家居財物水損自付 HK$1,000，其他意外 HK$500。與太平公司舊冊不同。",
+    fingerprint: "a6e425f923852342",
   },
   "motor-china-taiping": {
-    label: "綜合保險",
-    text: "包括意外碰撞、火焚、偷竊或惡意行為引致嘅車身損失。",
-    source: "https://www.hk.cntaiping.com/product/110763.html",
+    label: "綜合保險・建行亞洲2019年舊冊",
+    text: "舊冊列明意外碰撞、火焚、偷竊或惡意行為引致嘅車身損失，不能當作現行保障。",
+    fingerprint: "db32eb34190aa2f1",
   },
 };
-
-export function pendingIdentity(product: Product): boolean {
-  return product.product_name_zh?.includes("原產品名稱待核") ?? false;
-}
 
 /** A local filename alone is not a review. An external extract needs a URL and quotation. */
 export function sourcedCoverage(product: Product, entries = evidenceEntries(product)) {
@@ -79,13 +71,21 @@ export function sourcedCoverage(product: Product, entries = evidenceEntries(prod
 
 /** Keep a point and its own source together: different benefits can have identical amounts. */
 export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
+  if (pendingIdentity(product)) return [];
   const special = spotlights[product.id];
-  const points = special ? [special] : [];
+  const points: CardSellingPoint[] = [];
   const negative = /未核實|待核|未提供|未收錄|未列|未見|未核到|不保(?!事項)|不(?:涵蓋|包括|承保|適用)|非無條件保證/;
   const entries = evidenceEntries(product);
+  // A hand-written summary is valid only for the reviewed edition and clause.
+  if (special) {
+    const clause = entries.find(e => e.review && e.fingerprint === special.fingerprint);
+    if (clause) points.push({ label: special.label, text: special.text, source: clause.url, evidenceLink: evidenceHref(product.id, clause) });
+  }
   const coverage = sourcedCoverage(product, entries).filter(row => row.limit && !negative.test(row.limit));
   const priority = product.category === "home"
     ? /家居物品|家居財物|室內財物|家庭財物|法律責任/
+    : product.category === "critical-illness"
+    ? /嚴重危疾|危疾保障|多重危疾|早期危疾/
     : /每年(?:最高)?保障(?:限額|總額)|終身保障限額|海外醫療|醫療費用|身故|危疾保障/;
   const secondary = /病房|手術|業餘及休閒運動|嚴重危疾|公眾責任|第三者|救援|緊急醫療運送/;
   const weight = (item: string) => priority.test(item) ? 0 : secondary.test(item) ? 1 : 2;
@@ -95,10 +95,17 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
     if (points.length === 3) break;
     if (!row.item || /依細項上限|^詳見保單/.test(row.limit)) continue;
     const text = cleanText(row.limit);
-    const label = /^(海外|緊急)?醫療費用$/.test(row.item) ? "醫療保障"
+    const label = product.id === "home-china-taiping" && row.source_url?.includes("domestic-care-202101.pdf")
+      ? "太平公司・2021 年 1 月舊版 " + row.item
+      : /^(海外|緊急)?醫療費用$/.test(row.item) ? "醫療保障"
       : row.item === "緊急醫療運送" ? "全球救援" : row.item;
     if (points.some(p => p.label === label)) continue;
-    points.push({ label, text, ...(row.source_url && { source: row.source_url }) });
+    const reviewed = entries.find(e => e.kind === "coverage" && e.review && product.coverage[e.index] === row);
+    points.push({
+      label, text,
+      ...(row.source_url && { source: row.source_url }),
+      ...(reviewed && { evidenceLink: evidenceHref(product.id, reviewed) }),
+    });
   }
   if (points.length) return points;
   // Some series have no single benefits table: quote a scoped, cited plan instead.
@@ -110,7 +117,7 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
         !/每保單年度|保證續保|不設終身|免驗身|多重賠償|種危疾|個人責任保障/.test(citation.claim_summary) ||
         negative.test(citation.claim_summary)) continue;
     if (!points.some(p => p.text === citation.claim_summary)) {
-      points.push({ label: "條款重點", text: citation.claim_summary, source: citation.url });
+      points.push({ label: "條款重點", text: citation.claim_summary, source: citation.url, evidenceLink: evidenceHref(product.id, entry) });
     }
   }
   return points;
@@ -121,6 +128,11 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
  */
 export function deriveCardPlanTiers(product: Product): CardPlanTiers {
   const rawTiers = product.plan_tiers || [];
+  // Identical commercial names may denote different issuers. Count the
+  // registered bases, not deduplicated names or deductible/currency options.
+  const codes = rawTiers.map(line => line.match(/認可編號\s+([SF]\d{5})(?!\d)/)?.[1]);
+  const byCode = product.category === "medical" && codes.length > 1 &&
+    codes.every(Boolean) && new Set(codes).size === codes.length;
   const cleanTiers: string[] = [];
   let vhisCode: string | null = null;
 
@@ -143,6 +155,7 @@ export function deriveCardPlanTiers(product: Product): CardPlanTiers {
     if (name.length > 22) {
       name = name.split(/[：:;；]/)[0].trim();
     }
+    if (byCode && vhisMatch) name = name.split(/[：:]/, 1)[0] + " " + vhisMatch[1];
     if (name && !cleanTiers.includes(name)) {
       cleanTiers.push(name);
     }
@@ -153,17 +166,25 @@ export function deriveCardPlanTiers(product: Product): CardPlanTiers {
   const dedCov = (product.coverage || []).find((c) =>
     /自付費|自負額|墊底費/i.test(c.item)
   );
-  if (dedCov && dedCov.limit && !/未提供|未收錄/i.test(dedCov.limit)) {
-    const numbers = dedCov.limit.match(/(?:HK\$|HKD|\$)\s*[\d,]+(?:萬)?/gi);
-    if (numbers && numbers.length > 1) {
-      deductibles = [...new Set(numbers)].slice(0, 4).join(" · ");
-    }
+  // Keep currencies, eligibility, and the tier each amount belongs to.
+  if (dedCov?.limit && !/未提供|未收錄|未核實|待核實/i.test(dedCov.limit)) {
+    deductibles = dedCov.limit;
   }
 
+  let vhisSummary: string | undefined;
+  if (byCode) {
+    const standard = codes.filter(code => code?.startsWith("S")).length;
+    const levels = new Set(product.coverage.map(levelOf));
+    const complete = !levels.has(undefined) && codes.every(code =>
+      [...levels].some(level => level?.startsWith(code + "-")));
+    vhisSummary = [standard && "標準 " + standard + " 個", standard < codes.length && "靈活 " + (codes.length - standard) + " 個",
+      complete && "共 " + levels.size + " 個級別"].filter(Boolean).join(" · ");
+  }
   return {
     tiers: cleanTiers.slice(0, 4),
     totalTierCount: cleanTiers.length,
-    vhisCode,
+    vhisCode: byCode ? null : vhisCode,
+    vhisSummary,
     deductibles,
     multiple: cleanTiers.length > 1,
   };
@@ -173,65 +194,37 @@ export function deriveCardPlanTiers(product: Product): CardPlanTiers {
  * 提取卡片首屏極簡參考保費（單行展示，不顯示繁瑣長段文字）
  */
 export function deriveCompactPremium(product: Product): CompactPremiumInfo {
+  if (pendingIdentity(product)) {
+    return { text: "產品身份待核", isQuoteOnly: true, subtext: "未確認香港保單及保費" };
+  }
+  if (isReferenceOnlyProduct(product)) {
+    return { text: "歷史參考", isQuoteOnly: true, subtext: "不作現行報價" };
+  }
   const range = product.premium_range || "";
+  if (pendingPremium(product)) {
+    return { text: "保費待核", isQuoteOnly: true, subtext: "未有可確認嘅現行保費" };
+  }
   if (!product.premium_available || !range.trim()) {
-    return { text: "需往官網即時報價", isQuoteOnly: true, subtext: "官網為準" };
-  }
-
-  // 旅遊保險優先匹配日費
-  if (product.category === "travel") {
-    const dayMatch = range.match(
-      /(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)?\s*日/i
-    );
-    if (dayMatch) {
-      return {
-        text: `單次每日約 HK$${dayMatch[1]} 起`,
-        isQuoteOnly: false,
-        subtext: "資料快照",
-      };
+    if (product.quote_method === "adviser") {
+      return { text: "需個別報價", isQuoteOnly: true, subtext: "向保險公司或顧問查詢" };
     }
+    return { text: "需向保險公司查詢", isQuoteOnly: true, subtext: "官網為準" };
   }
 
-  // 匹配月費
-  const monthMatch = range.match(
-    /(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)\s*月/i
-  );
-  if (monthMatch) {
-    return {
-      text: `每月約 HK$${monthMatch[1]} 起`,
-      isQuoteOnly: false,
-      subtext: "資料快照",
-    };
+  // One age / sex / certificate example cannot establish a minimum premium.
+  if (product.premium_example_basis) {
+    return { text: range, isQuoteOnly: false, subtext: "例子，並非最低價或個人報價" };
+  }
+  if (product.category === "medical") {
+    return { text: range.split("。", 1)[0], isQuoteOnly: false, subtext: "標準保費例子，並非個人報價" };
   }
 
-  // 匹配日費
-  const dayMatch = range.match(
-    /(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)\s*(?:\/|每)?\s*日/i
-  );
-  if (dayMatch) {
-    return {
-      text: `每日約 HK$${dayMatch[1]} 起`,
-      isQuoteOnly: false,
-      subtext: "資料快照",
-    };
-  }
-
-  // A bare amount has no billing period; never relabel a trip/package as annual.
-  if (product.category === "travel" || !/每年|年繳|年費|年保費|\/年|一年/i.test(range)) {
-    return { text: "查看保費及計劃條件", isQuoteOnly: false, subtext: "資料快照" };
-  }
-
-  // 匹配年費
-  const yearMatch = range.match(
-    /(?:每年|年繳|每年約)?\s*(?:HK\$|HKD|\$)\s*([\d,]+(?:\.\d+)?)/i
-  );
-  if (yearMatch) {
-    return {
-      text: `每年約 HK$${yearMatch[1]} 起`,
-      isQuoteOnly: false,
-      subtext: "資料快照",
-    };
-  }
-
-  return { text: "官方即時報價", isQuoteOnly: true, subtext: "官網為準" };
+  // A leading amount may be a face value, excess or lump sum, and "$"
+  // may be part of US$. Do not invent a currency, a minimum or an interval.
+  // Preserve the complete basis for multi-amount and multi-tier examples.
+  return {
+    text: range.replace(/^年費\s*(?=HK\$|HKD)/i, "每年 "),
+    isQuoteOnly: false,
+    subtext: "參考保費及適用條件",
+  };
 }

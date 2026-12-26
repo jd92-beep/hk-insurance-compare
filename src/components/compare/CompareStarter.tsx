@@ -5,6 +5,7 @@ import type { Product } from "@/types/insurance";
 import { useCategories, useProducts } from "@/providers/InsuranceDataProvider";
 import { CATEGORY_ORDER } from "@/lib/categories";
 import { presetsFor } from "@/lib/compare-presets";
+import { isReferenceOnlyProduct } from "@/lib/product-availability";
 import { resolveCoverage } from "@/components/compare/canonical-benefits";
 
 /** Preview same-category sets before opening the full comparison. */
@@ -23,7 +24,7 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
   const sets = useMemo(() => presetsFor(catId, all), [catId, all]);
   const preset = sets[Math.min(setIdx, sets.length - 1)];
   const products = useMemo(
-    () => (preset ? preset.ids.map((id) => all.find((p) => p.id === id)).filter((p): p is Product => Boolean(p)) : []),
+    () => (preset ? preset.ids.map((id) => all.find((p) => p.id === id && !isReferenceOnlyProduct(p))).filter((p): p is Product => Boolean(p)) : []),
     [preset, all],
   );
   const coverage = useMemo(() => (products.length ? resolveCoverage(products).matched.slice(0, 2) : []), [products]);
@@ -99,7 +100,7 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
                 <dl className="mt-4 grid flex-1 content-start gap-3 text-sm">
                   <div>
                     <dt className="text-ink-soft">產品參考保費</dt>
-                    <dd className="mt-0.5 line-clamp-2 font-bold text-ink">{p.premium_available ? p.premium_range : "官網報價／未公開"}</dd>
+                    <dd className="mt-0.5 line-clamp-2 font-bold text-ink">{p.premium_available ? p.premium_range : "此比較示例未列參考保費"}</dd>
                   </div>
                   {coverage.map(row => (
                     <div key={row.key}>

@@ -1,0 +1,197 @@
+{
+  "/docs/brochures/hsbc-hk-residencesurance-policy.pdf": {
+    "role": "policy",
+    "version": "SHN1023/J/E (J/A182a)",
+    "effective_date": null,
+    "note": "英文投保額表第23–25頁。第8頁借出或出租時盜竊除外，文字與中文有異；第10頁責任水損為樓齡超過40年。",
+    "sha256": "1b5acba0c5798cf1b08bd28082cf24c02bc7bb1f33f6c72bc7cf77813562a5fc"
+  },
+  "/docs/brochures/hsbc-residencesurance-declaration-tc.pdf": {
+    "role": "other",
+    "version": "SHN0923/F/CO P/A179b（網上申請聲明）",
+    "effective_date": null,
+    "note": "第1頁住宅、年齡及過往紀錄，第2頁網上信用卡扣款，與安盛申請頁同文。",
+    "sha256": "e9a2c53f79f0b55b83dd7693eef425da876c12e0f309c6d2c4ab186a27919d06"
+  },
+  "/docs/brochures/hsbc-residencesurance-factsheet-tc.pdf": {
+    "role": "brochure",
+    "version": "SHN0326/S/CO (J/A181b)",
+    "effective_date": null,
+    "note": "第4頁面積費表；8組面積，計劃1只列前3組，共43個組合、86個月繳及年繳費格。並非保單修訂。",
+    "sha256": "bbb222c2976b4d6305f58bf27d8b7dcfea11ead8d47ac87c563194eba9344ca7"
+  },
+  "/docs/brochures/hsbc-residencesurance-mortgage-tc.pdf": {
+    "role": "promotion",
+    "version": "2026 滙豐按揭專享條款（中）",
+    "effective_date": "2026-01-01",
+    "note": "分行及指定按揭的獨立條件，第1頁及第9頁客群及折扣不同，不能用作匿名網購試算。",
+    "sha256": "0668e54a59755fb5f206bb35ac1d09a7d676f9c88fdb153a1f87539ff40349be"
+  },
+  "/docs/brochures/hsbc-residencesurance-offer-en.pdf": {
+    "role": "promotion",
+    "version": "Winter welcome / flash / annual offers (EN)",
+    "effective_date": "2026-12-07",
+    "note": "第1–2頁限定禮券；第3–4頁冬季折扣；第5–6頁2026年度優惠。不可按CDN檔名推斷截止日。",
+    "sha256": "2d246c9ac84b0a01a013ae816463b44c09b3c20cf26c18230f212d515cc39eda"
+  },
+  "/docs/brochures/hsbc-residencesurance-offer-tc.pdf": {
+    "role": "promotion",
+    "version": "冬季禮券、快閃及年度優惠（中）",
+    "effective_date": "2026-12-07",
+    "note": "禮券第1–2頁只限合資格非出租2至4；快閃第3頁年繳2026-12-07至2027-02-15，年度第4頁八折不疊加。",
+    "sha256": "0fa01244819d19fa6c4c714a13a12eeda6e8e39a54e8443c9c6ec4e69869a744"
+  },
+  "/docs/brochures/hsbc-residencesurance-policy-tc.pdf": {
+    "role": "policy",
+    "version": "SHN1023/J/C (J/A182c)",
+    "effective_date": null,
+    "note": "中文額表第21–23頁。樓齡及出租限制須另核對聲明、英文及個別承保表，未明列統一生效日。",
+    "sha256": "095895f14c69c940960d2f707221e916b6d396bb5e1f15edbdeecc0b177e6c67"
+  },
+  "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/PeHFbEoc8c5rkZny_Home_Newstart_Evergreen-20261207-20261231-Chi.pdf": {
+    "role": "promotion",
+    "cross_check_for": "home-hsbc",
+    "version": "冬季及年度迎新（中）",
+    "sha256": "6652596f1bf456675cad746a54307f385461131b11591fc13227944e5be3eca1",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.axa.com.hk/zh/residencesurance",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "安盛網上報價頁文件與滙豐同語言檔雜湊不同，但逐頁比對正規化文字相同。",
+    "effective_date": "2026-12-07"
+  },
+  "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/QBHdVXXbgSkx_u79_Home_Newstart_Evergreen-20261207-20261231-Eng.pdf": {
+    "role": "promotion",
+    "cross_check_for": "home-hsbc",
+    "version": "Winter / annual offers (EN)",
+    "sha256": "59b857ab78c112c6b70a0dca09347d87cc68baf8cb9b56c01bf4bbe2e16e2ea9",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.axa.com.hk/zh/residencesurance",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "note": "安盛網上報價頁文件與滙豐同語言檔雜湊不同，但逐頁比對正規化文字相同。",
+    "effective_date": "2026-12-07"
+  },
+  "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbwQrpReVYa4d4a_A179aSHN-ResidenceSurance-Declaration-Eng--SHN0923-F-E-Declaration-P-A179a-.pdf": {
+    "role": "other",
+    "cross_check_for": "home-hsbc",
+    "version": "SHN0923/F/E P/A179a",
+    "sha256": "ff01012afeeed6a16ec3b73110b2ec01220dc74301a95b384e998874609c3a50",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.axa.com.hk/zh/residencesurance",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "安盛網上報價頁文件與滙豐同語言檔雜湊不同，但逐頁比對正規化文字相同。"
+  },
+  "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbwRLpReVYa4d4b_A179bSHN-ResidenceSurance-Declaration-Chi-online--SHN0923-F-CO-Declaration-P-A179b-.pdf": {
+    "role": "other",
+    "cross_check_for": "home-hsbc",
+    "version": "SHN0923/F/CO P/A179b",
+    "sha256": "8c6bd3a6f1a34f54a48938434d65b8cfc709337877f27c750402ad9b1940fc92",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.axa.com.hk/zh/residencesurance",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "安盛網上報價頁文件與滙豐同語言檔雜湊不同，但逐頁比對正規化文字相同。"
+  },
+  "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxj7pReVYa4d8I_A182aResidenceSuranceJacket1023E-208.02-002-.pdf": {
+    "role": "policy",
+    "cross_check_for": "home-hsbc",
+    "version": "SHN1023/J/E (J/A182a)",
+    "sha256": "32bfcb385d3925d0a07903dd55362f6e25d04f33285924d5838bfda0237d8bfb",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.axa.com.hk/zh/residencesurance",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "note": "安盛網上報價頁文件與滙豐同語言檔雜湊不同，但逐頁比對正規化文字相同。"
+  },
+  "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxkrpReVYa4d8L_A182cResidenceSuranceJacket1023C-208.02-002-.pdf": {
+    "role": "policy",
+    "cross_check_for": "home-hsbc",
+    "version": "SHN1023/J/C (J/A182c)",
+    "sha256": "856577ad183d55b61f2a165a2f24193cd57b44b38f168861c374eafca4bb4832",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.axa.com.hk/zh/residencesurance",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "note": "安盛網上報價頁文件與滙豐同語言檔雜湊不同，但逐頁比對正規化文字相同。"
+  },
+  "https://www.axa.com.hk/zh/residencesurance": {
+    "role": "calculator",
+    "version": "AXA ResidenceSurance（經滙豐）",
+    "effective_date": null,
+    "note": "2026-12-24生效，面積526–750平方呎，住用自住及租客、出租全部計劃年繳及月繳，另≤375自住年繳共24筆總額。計劃1雙語實報七折504元，連徵費504.50，安盛中文註腳540不符，勿抄。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.hsbc.com.hk/zh-hk/insurance/products/home/homesurance/": {
+    "role": "web",
+    "version": "香港滙豐家居超卓萬全保",
+    "effective_date": null,
+    "note": "小單位價格顯示舊八折參考，與冬季年繳七折實報不同；比較報價時須分開徵費。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  }
+}

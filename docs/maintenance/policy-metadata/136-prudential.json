@@ -1,0 +1,89 @@
+{
+  "/docs/brochures/prudential-hk-pruchoice-home-brochure.pdf": {
+    "role": "brochure",
+    "version": "GI3/BR0001B/P01 (11/23) + GI3/APP0001B/P01 (03/25)",
+    "effective_date": "2022-03-01",
+    "note": "官網及冊第2頁的適用日期為新申請，非簽發日。紙本面積及聲明見第9至11頁；勿誤用名家寶或業主寶。",
+    "sha256": "597e9fc9d3c9634c5ee6fc76002d29feffba665d3eb59a7f80c36b412b19c1da"
+  },
+  "/docs/brochures/prudential-hk-pruchoice-home-policy-0324.pdf": {
+    "role": "policy",
+    "version": "GI3/PO0003E/P01 (03/24)",
+    "effective_date": null,
+    "note": "官方獨立家居寶保單樣本，第1至11頁英文、第12至20頁中文，英文為準。版本日期非起保日，未見官網列所有新單適用期。較舊中介06/23、官網08/14不替代此本。第1頁裝修不超過30萬元，英文冊低於此額；第9頁網購損壞送達起24小時內通知賣方，不是等發現才起計。",
+    "sha256": "a83424278a9a0f318804308a25d58d77ee79a06bbff5a1496bcf1b8d3788630a"
+  },
+  "/docs/brochures/prudential-home-maid-bundle.pdf": {
+    "role": "promotion",
+    "version": "家居寶及僱傭寶同時投保優惠（至另行通知）",
+    "effective_date": null,
+    "note": "只供合資格同時申請的兩份新單；首年每人一次，徵費除外。",
+    "sha256": "8055c0e605e96f999f4ec3f025402b01573af08f3115424868a57dfa8ead838a"
+  },
+  "/docs/brochures/prudential-home-premium-0322.pdf": {
+    "role": "premium",
+    "version": "GI3/SR00273B/P01 (03/22) 13行雙面積年費",
+    "effective_date": "2022-03-01",
+    "note": "官方冊第4頁費率連結。與申請表第9頁逐行核對，非即時報價。不包括電器保養。",
+    "sha256": "c3aedf3e91891fd92dcfd2e38ef4808397eec82cdfe4fa23fd49d8ed885ea60a"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/promotion-home-and-maid-tnc.pdf": {
+    "role": "promotion",
+    "cross_check_for": "home-prudential",
+    "version": "Home and Maid 首年投保優惠",
+    "sha256": "8055c0e605e96f999f4ec3f025402b01573af08f3115424868a57dfa8ead838a",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-home-series/",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "英文頁與中文頁同一雙語檔。"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/pruchoice-home-product-brochure.pdf": {
+    "role": "brochure",
+    "cross_check_for": "home-prudential",
+    "version": "GI3/BR0001B/P01 (11/23) + GI3/APP0001B/P01 (03/25)",
+    "sha256": "597e9fc9d3c9634c5ee6fc76002d29feffba665d3eb59a7f80c36b412b19c1da",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-home-series/",
+    "pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "note": "英文頁連結與中文冊位元相同；英文 under HK$300,000，勿承諾邊界。",
+    "effective_date": "2022-03-01"
+  },
+  "https://www.prudential.com.hk/en/products/home-and-pet/pruchoice-home-series/": {
+    "role": "web",
+    "version": "PRUChoice Home / Home Deluxe",
+    "effective_date": "2022-03-01",
+    "note": "英文官網同頁列兩款不同產品，注意保額不可混用。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.prudential.com.hk/tc/products/home-and-pet/pruchoice-home-landlord/": {
+    "role": "web",
+    "version": "另售保誠業主寶",
+    "effective_date": null,
+    "note": "僅作出租情境分流，非本項計劃。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.prudential.com.hk/tc/products/home-and-pet/pruchoice-home-series/": {
+    "role": "web",
+    "version": "保誠香港家居寶／名家寶現行產品頁",
+    "effective_date": "2022-03-01",
+    "note": "目錄只取家居寶。頁面註釋確認新申請適用基準，重新下載兩語冊及年費表。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  }
+}

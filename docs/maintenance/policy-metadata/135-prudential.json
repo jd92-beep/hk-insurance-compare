@@ -1,0 +1,55 @@
+{
+  "/docs/brochures/prudential-accident-claim-1125.pdf": {
+    "role": "other",
+    "version": "LACL/ACC (11/25)",
+    "effective_date": null,
+    "note": "只用意外理賠表，意外起90天遞交，非一般傷殘理賠或主約批註。",
+    "sha256": "f73f52b74737432ac9847ef121a215629118aefbbe910ad4145490e4d062aef0"
+  },
+  "/docs/brochures/prudential-prucare-accident-cover-series-product-brochure.pdf": {
+    "role": "brochure",
+    "version": "MKTX/QB0311C (11/22)_PAE/PAA/PAP",
+    "effective_date": null,
+    "note": "香港三款意外附加保障。官網兩條連結及舊網址位元組相同。第9至12頁按傷勢表及註釋，不可一概當100%。",
+    "sha256": "25e8e84c77a6cd79d80d20a6c5bbd77de19a5df8adaa5664e39a83a4e038bc60"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/brochure/prucare-accident-cover-series-product-brochure.pdf": {
+    "role": "brochure",
+    "cross_check_for": "accident-prudential",
+    "version": "MKTX/QB0311E (11/22)_PAE/PAA/PAP",
+    "sha256": "fec748bd0c6a0a63f273d922fa6357286c13e23b79060823ffa416b6fb25a335",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/en/products/health/accident-disability/prucare-accident-cover-series/",
+    "pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "note": "香港英文冊，對照保障表、完全永久傷殘及註2的保單周年日。"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/form/life-insurance-claim/disability-claims-form.pdf": {
+    "role": "other",
+    "cross_check_for": "accident-prudential",
+    "version": "LACL/DIS (11/25)",
+    "sha256": "c857c6c7e0f0009bf05ed756439a220f57c38c3f2df2af6cd10c7d0d2d17af6e",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/tc/claims-and-services/claims/claims-made-easy/accident-disability/",
+    "pages": [
+      1
+    ],
+    "note": "與意外表格區分的一般傷殘申請書，不用此表或一般傷殘理賠頁代替意外申請期限。"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "/docs/brochures/critical-illness-fwd-hk.pdf": {
+    "role": "brochure",
+    "version": "PMH206AC2311",
+    "effective_date": null,
+    "note": "產品頁直接連結，p14五種供款年期及年齡、p15–17分項及限制、p20索償；英文名 Pro。非個別保單。",
+    "sha256": "0742cbe2f3dbae4efdb9ed382e5eabd511d24440a90655133b79c53a7ef05c9d"
+  },
+  "/docs/brochures/fwd-mycover-pmh158ac2308-tc.pdf": {
+    "role": "brochure",
+    "version": "PMH158AC2308",
+    "effective_date": null,
+    "note": "自主揀三種方案；p9–10投保及額外醫療，p13–16備註。復康時數以樣本及實發保單核對。",
+    "sha256": "dcd6b10df57a95afe674da122934cb58e8da21b4c861fd8998ed5466df7b29f3"
+  },
+  "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf": {
+    "role": "policy",
+    "version": "LBC MC / MC(CB) / MC(CBAMC) V092021H",
+    "effective_date": null,
+    "note": "自主揀標準p2–24、升級p25–63、二合一p64–108。三組不保事項p12/35/81及通知p13/36/82。二合一醫療門檻p76，復康p79連續至少6小時，冊及網頁寫超過6小時，按實發保單。",
+    "sha256": "ede14b8312ac647b8c56f18453a4e20374fad60da9334c423bd603b48bd1ba42"
+  },
+  "https://www.fwd.com.hk/-/media/Files/FWDHK/pdf/protect/health-accident/critical-illness/crisis-onemaster-en.pdf": {
+    "role": "brochure",
+    "cross_check_for": "critical-illness-fwd",
+    "version": "PMH206AE2311",
+    "sha256": "1e5c38be58e4744c8dc3162211b7b4826cd572b743c76875da654a35cc4a999f",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.fwd.com.hk/en/critical-illness/crisis-onemaster-series/",
+    "pages": [
+      6,
+      8,
+      14,
+      15,
+      16,
+      17,
+      23
+    ],
+    "note": "核對升級版英文名稱為 Crisis OneMaster Pro；非另外一款新產品。"
+  },
+  "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt1b86b167c28b2e1f/64d5d3ccfe2ccc83e0a2e631/MyCover_policy_brochure_EN_202308.pdf": {
+    "role": "brochure",
+    "cross_check_for": "critical-illness-fwd",
+    "version": "PMH158AE2308",
+    "sha256": "ce5f021c46042f0dadebde502991714f85bf5b57faca01993217054c9a860797",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.fwd.com.hk/online-insurance/term-critical-illness/en/",
+    "pages": [
+      9,
+      10,
+      13,
+      14,
+      16,
+      20
+    ],
+    "note": "自主揀英文產品冊，基本及自選保障對照。"
+  },
+  "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt3ec3c65f59c12234/63c6644427d0de75938fbe65/mycover-sio-policy-provision-tc.pdf": {
+    "role": "policy",
+    "cross_check_for": "critical-illness-fwd",
+    "version": "LBC MC / MC(CB) / MC(CBAMC) V092021H",
+    "sha256": "ede14b8312ac647b8c56f18453a4e20374fad60da9334c423bd603b48bd1ba42",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.fwd.com.hk/online-insurance/term-critical-illness/",
+    "pages": [
+      2,
+      25,
+      64,
+      87
+    ],
+    "note": "帶時間路徑的舊連結與現行中文樣本逐字節相同。"
+  },
+  "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt5f02bfd38c66c402/mycover-sio-policy-provision-en.pdf": {
+    "role": "policy",
+    "cross_check_for": "critical-illness-fwd",
+    "version": "LBE MC / MC(CB) / MC(CBAMC) V092021H",
+    "sha256": "4bbd4c99df67ceb8eed7e32e8ff32f39d9f1f24d7b01763c947b1ad234aa548d",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.fwd.com.hk/online-insurance/term-critical-illness/en/",
+    "pages": [
+      2,
+      27,
+      68,
+      93
+    ],
+    "note": "自主揀英文樣本，三款計劃的分節頁碼與中文版不同。"
+  },
+  "https://www.fwd.com.hk/online-insurance/term-critical-illness/": {
+    "role": "web",
+    "version": "自主揀 Core / Plus / 2-in-1",
+    "effective_date": null,
+    "note": "二合一僅每年續保；30／60歲網投試算未返回有效金額。只採18歲指定條件例。HIV排除及復康時數優先讀中英正式樣本。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.fwd.com.hk/zh/critical-illness/": {
+    "role": "web",
+    "version": "您智優先 · 保聯標準化定義（2026年版）",
+    "effective_date": "2026-10-12",
+    "note": "依危疾索償事發日而非保單日期。只比較相應受保疾病較有利定義；同病再索償的附加要求仍適用。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  },
+  "https://www.fwd.com.hk/zh/critical-illness/crisis-onemaster-series/": {
+    "role": "web",
+    "version": "危疾緻尚保及升級版保障概覽",
+    "effective_date": null,
+    "note": "頁面年齡按下次生日並按供款期細分；顧問查詢，非自主揀網投。",
+    "sha256": null,
+    "checked_at": "2026-12-24"
+  }
+}

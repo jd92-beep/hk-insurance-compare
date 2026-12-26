@@ -192,12 +192,19 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
     }
 
     // 房型提取（先從文字自身提取）
-    if (
+    const declaredRooms = Array.from(new Set(raw.match(/半私家房|標準私家房|私家房|普通房/g) ?? []));
+    if (declaredRooms.length > 1 && raw.includes("級別：")) {
+      roomType = declaredRooms.sort((a, b) =>
+        ["普通房", "半私家房", "標準私家房", "私家房"].indexOf(a) -
+        ["普通房", "半私家房", "標準私家房", "私家房"].indexOf(b)).join("／");
+    } else if (
       raw.includes("普通房／半私家房／標準私家房") ||
       raw.includes("普通房/半私家房/標準私家房") ||
       raw.includes("普通房/半私家/私家")
     ) {
       roomType = "普通房/半私家/私家";
+    } else if (/半私家房(?:間)?[／/]標準私家房/.test(raw)) {
+      roomType = "半私家房／標準私家房";
     } else if (raw.includes("半私家房")) {
       roomType = "半私家房";
     } else if (raw.includes("標準私家房") || raw.includes("私家房")) {
@@ -216,8 +223,6 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
           roomType = "標準私家房";
         } else if (raw.includes("睿選") && roomCoverage.limit.includes("睿選計劃半私家房")) {
           roomType = "半私家房";
-        } else if (raw.includes("標準計劃")) {
-          roomType = "普通房";
         }
       }
     }
@@ -241,7 +246,6 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
     } else if (cleanName.includes("守慧") && (cleanName.includes("標準") || raw.includes("標準"))) {
       cleanName = "守慧標準計劃";
       code = code || "S00014";
-      if (!roomType) roomType = "普通房";
     } else if (cleanName.includes("真智安心")) {
       cleanName = "真智安心靈活計劃";
       code = code || "F00017";
@@ -256,6 +260,10 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
       cleanName = "尊耀計劃";
     } else if (cleanName.includes("睿選")) {
       cleanName = "睿選計劃";
+    } else if (code === "F00032" || code === "F00070" ||
+        ((code === "F00015" || code === "F00045") && cleanName.includes("醫療計劃："))) {
+      // Keep each certified name, including the distinct vCare Supreme / vPrime Signature qualifiers.
+      cleanName = cleanName.split("：")[0];
     } else if (cleanName.includes("更衛您")) {
       cleanName = "更衛您計劃";
     } else if (cleanName.includes("尊衛您")) {
@@ -281,9 +289,6 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
     } else if (cleanName.includes("港稱心")) {
       cleanName = "港稱心靈活計劃";
       code = code || "F00066";
-    } else if (cleanName.includes("智選無憂")) {
-      cleanName = "智選無憂+靈活計劃";
-      code = code || "F00036";
     } else if (cleanName.includes("：")) {
       // 安全處理冒號：先剝離括號內說明性冒號，再進行外層切割，避免殘留半邊括號
       const noParenColon = cleanName.replace(/[（(][^）)]*：[^）)]*[）)]/g, "");
@@ -306,13 +311,9 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
     // 清理單獨失配的半截括號
     cleanName = cleanName.replace(/[（(][^）)]*$/, "").trim();
 
-    // 保誠及信諾標準計劃代碼補全
+    // Never infer another insurer's certification from generic words like 標準 or 附加.
     if (product.id === "medical-prudential" && cleanName.includes("標準")) {
       code = code || "S00026";
-    } else if (product.id === "medical-cigna") {
-      if (cleanName.includes("標準")) code = code || "S00020";
-      else if (cleanName.includes("優越")) code = code || "F00028";
-      else if (cleanName.includes("附加") || cleanName.includes("SMM")) code = code || "F00029";
     }
 
     // 標準化精簡名稱
@@ -330,7 +331,7 @@ export function parseProductPlanTiers(product: Product): PlanTierItem[] {
     if (cleanName.includes("睿選")) keywords.push("睿選", "睿選計劃");
     if (cleanName.includes("智尊守慧") || cleanName.includes("智尊")) {
       keywords.push("智尊守慧", "智尊", "智尊守慧靈活計劃");
-    } else if (cleanName.includes("守慧") || (cleanName.includes("標準") && isVhis)) {
+    } else if (cleanName.includes("守慧")) {
       keywords.push("守慧", "標準計劃", "標準");
     }
     if (cleanName.includes("真智安心")) keywords.push("真智安心", "靈活計劃");

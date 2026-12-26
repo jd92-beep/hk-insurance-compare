@@ -1,0 +1,65 @@
+{
+  "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf": {
+    "role": "brochure",
+    "version": "家傭全險 UWD.BDMH.V5.2502｜官網直接連結（9頁）",
+    "effective_date": null,
+    "note": "2025-02-12 修訂檔，並非生效日。第3–4頁英文優先，第9頁核版。18–70歲，整期全項或只選1、5兩組；癌心為附加。第4頁有兩個不同的450，須核行列。 另核中英文休息日意外對因工的描述，以及新增或換人批註是否適用等候期。不要用家傭保障其他渠道的保單代替本冊同名產品。",
+    "sha256": "593ac1696b21c69bff9a496445b9239763cd2bfe3ec9d49d89f9ea7acf696980"
+  },
+  "https://www.qbe.com/hk/en/personal-insurance/domestic-helper": {
+    "role": "web",
+    "version": "QBE HK Domestic Helper Protector Plan",
+    "effective_date": null,
+    "note": "比較中英文附加保障描述及所連版本；非即時網上報價。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper": {
+    "role": "web",
+    "version": "QBE 香港 家庭傭工｜家傭全險計劃",
+    "effective_date": null,
+    "note": "點家傭全險計劃詳情，不混用基本、綜合或鐘點家傭產品。另有舊版投保書；中斷服務津貼適用條件按批單。",
+    "sha256": null,
+    "checked_at": "2026-12-26"
+  },
+  "https://www.qbe.com/media/qbe/asia/hongkong/files/domestic-helper-protector-proposal-form.pdf?rev=01c88e75517645809a4651cd942eaefd": {
+    "role": "other",
+    "cross_check_for": "domestic-helper-qbe",
+    "version": "家傭全險投保書 UWD.BDMH.V4.1705",
+    "sha256": "282ab6425eaafd496966ffe63d1ce835c13f22de0844e545dfa067c8a8301a1b",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper",
+    "pages": [
+      1
+    ],
+    "note": "仍連結的較舊表格，不能用來覆蓋加強版費表。"
+  },
+  "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/2026/dmh/dmhddh-q-2026-0_dmh_policy_wording.pdf?rev=-1": {
+    "role": "policy",
+    "cross_check_for": "domestic-helper-qbe",
+    "version": "DMHDDH-Q-2026-0（另渠道）",
+    "sha256": "aa76926a5acaa0fc0e2b00b99f7078419800632ef69d8606e526033c38457f94",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/2026/dmh/dmhddh-q-2026-0_dmh_policy_wording.pdf?rev=-1",
+    "pages": [
+      2,
+      7,
+      15
+    ],
+    "note": "另渠道 Domestic Helper Insurance 條文，不用此檔日子替換 Protector。"
+  },
+  "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/2026/dmh/summary_of_benefit_dmhmosb012026.pdf?rev=-1": {
+    "role": "brochure",
+    "cross_check_for": "domestic-helper-qbe",
+    "version": "DMH-MSOB-012026I（另渠道）",
+    "sha256": "cb7ee85c9da7abb9f99d9070cf3a47c0fca016a4541a0ba7f55fafe26b4ce6b6",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/2026/dmh/summary_of_benefit_dmhmosb012026.pdf?rev=-1",
+    "pages": [
+      2,
+      3,
+      4
+    ],
+    "note": "另有三個計劃及家庭成員診療，非官網所連 Protector 兩組。 另核中英文休息日意外對因工的描述，以及新增或換人批註是否適用等候期。不要用家傭保障其他渠道的保單代替本冊同名產品。"
+  }
+}

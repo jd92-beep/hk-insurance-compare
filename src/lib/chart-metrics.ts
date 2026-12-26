@@ -2529,7 +2529,7 @@ export const CATEGORY_METRICS_MAP: Record<string, MetricDefinition[]> = {
     {
       "id": "free-look-period",
       "label": "冷靜期日數",
-      "description": "香港保監局規定之簽發保單後無條件全額退還保費思考期（法定劃一 21 天）",
+      "description": "可按適用規則取消保單嘅期限；起算日、通知方式同退款條件須核對保單及冷靜期通知。",
       "unitType": "terms",
       "unitSuffix": "",
       "category": "life",
@@ -2545,7 +2545,7 @@ export const CATEGORY_METRICS_MAP: Record<string, MetricDefinition[]> = {
     {
       "id": "third-party-property",
       "label": "第三者財產損毀責任",
-      "description": "駕駛時疏忽導致他人車輛、公物、護欄或店舖損毀之法律責任最高賠償額（普遍提供 HK$2,000,000 至 HK$5,000,000）",
+      "description": "駕駛時疏忽導致他人車輛、公物、護欄或店舖損毀之法律責任最高賠償額（按保單及承保表，與人身傷亡限額分開）",
       "unitType": "currency",
       "unitSuffix": "HKD",
       "category": "motor",
@@ -2561,8 +2561,8 @@ export const CATEGORY_METRICS_MAP: Record<string, MetricDefinition[]> = {
     },
     {
       "id": "third-party-injury",
-      "label": "第三者人身傷亡責任法定上限",
-      "description": "香港法例規定私家車第三者身體受傷或死亡之強制法定法律責任保障（全港劃一法定上限為 HK$100,000,000）",
+      "label": "第三者人身傷亡責任保單限額",
+      "description": "比較每宗事故的保單賠償限額。香港的強制保險金額是最低要求，不是所有保單的劃一上限。",
       "unitType": "currency",
       "unitSuffix": "HKD",
       "category": "motor",
@@ -2578,7 +2578,7 @@ export const CATEGORY_METRICS_MAP: Record<string, MetricDefinition[]> = {
     {
       "id": "own-damage-coverage",
       "label": "自身車輛全保損毀保障",
-      "description": "全保（Comprehensive）涵蓋自身車輛碰撞、翻側、撞石或意外墜崖之維修重置賠償（以車輛市價賠償）",
+      "description": "比較綜合保險受保車損、維修及重置條件，賠償計算基礎及墊底費視乎保單。",
       "unitType": "terms",
       "unitSuffix": "",
       "category": "motor",
@@ -2592,8 +2592,8 @@ export const CATEGORY_METRICS_MAP: Record<string, MetricDefinition[]> = {
     },
     {
       "id": "windscreen-cover",
-      "label": "擋風玻璃獨立免自負額",
-      "description": "車頭擋風玻璃或車窗碎裂更換賠償，不影響翌年無索償折扣(NCD)且免扣墊底費（HK$3,000 至 HK$8,000）",
+      "label": "擋風玻璃保障限額",
+      "description": "比較受保玻璃、維修或更換限額；墊底費及無索償折扣（NCD）按個別條款核對。",
       "unitType": "currency",
       "unitSuffix": "HKD",
       "category": "motor",

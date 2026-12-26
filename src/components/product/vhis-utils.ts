@@ -1,4 +1,5 @@
 import type { CoverageItem } from "@/types/insurance";
+import annualExamples from "../../lib/generated/vhis-price-examples.json" with { type: "json" };
 
 /**
  * 自願醫保（VHIS）產品頁專用嘅純函數 helpers：
@@ -69,9 +70,28 @@ export function extractCertEntries(product: {
 }
 
 /** Scope of the quoted column, not an attribute of every plan sold by that insurer. */
-export function standardPremiumBasis(certBase?: string): string | undefined {
-  if (certBase === "S00016") return "非吸煙者";
-  if (certBase === "S00039") return "基本計劃・約數";
+export function standardPremiumBasis(certBase?: string, age = 30): string | undefined {
+  if (certBase === "S00031") return age < 18 ? "不分性別，未滿18歲只列非吸煙價" : "不分性別，按非吸煙價排序";
+  if (certBase === "S00026") return "基本計劃，按下次生日年齡（實歲加一）";
+  if (certBase === "S00036") return "按下次生日年齡（實歲加一）";
+  if (certBase === "S00034" || certBase === "S00044") return "最接近生日年齡";
+  if (certBase === "S00022" && age >= 18) return "非吸煙者";
+  if (certBase === "S00013") return "基本計劃（非附加契約）";
+  if (["S00016", "S00019", "S00023", "S00043"].includes(certBase ?? "")) return "非吸煙者";
+  if (certBase === "S00039" || certBase === "S00028") return "基本計劃（非附加契約）";
+  return undefined;
+}
+
+/** The published age-zero row includes infants below the plan's minimum entry age. */
+export function standardPremiumAgeNote(certBase: string, age: number): string | undefined {
+  if (certBase === "S00040" && (age < 18 || (age > 60 && age <= 80))) {
+    return "公司產品頁列18至60歲，小冊及投保平台列出生後15日至80歲。網上投保人須年滿18歲；受保資格須按渠道確認，不作新單排序。";
+  }
+  if (age !== 0) return undefined;
+  if (certBase === "S00017" || certBase === "S00025") return "0歲費率不代表出生當日可投保，最低日齡須向公司確認";
+  if (certBase === "S00029") return "受保子女須出生滿15日；投保人須為年滿18歲的香港居民";
+  if (["S00014", "S00033", "S00038"].includes(certBase)) return "新單投保年齡由出生後14日起";
+  if (["S00012", "S00013", "S00016", "S00018", "S00019", "S00020", "S00021", "S00022", "S00023", "S00024", "S00026", "S00027", "S00028", "S00031", "S00032", "S00034", "S00035", "S00036", "S00037", "S00039", "S00042", "S00043", "S00044"].includes(certBase)) return "新單投保年齡由出生後15日起";
   return undefined;
 }
 
@@ -132,7 +152,7 @@ export function labelForSourceUrl(url: string): SourceLabel | null {
     return { label: "條款及保障 PDF", hint: "認可產品官方保單條款" };
   }
   if (path.includes("standardpremium")) {
-    return { label: "標準保費表 PDF", hint: "官方年繳標準保費（按年齡及性別）" };
+    return { label: "標準保費表 PDF", hint: "官方標準保費（按表列繳費方式）" };
   }
   if (path.includes("list-plans")) {
     return { label: "官方認可產品名單", hint: "vhis.gov.hk 自願醫保認可產品全覽" };
@@ -205,6 +225,7 @@ const GUARANTEE_RE = /保證續保|冷靜期|稅務扣減/;
  * 所有欄位按數據存在與否填充，caller 只渲染有值嘅 tiles。
  */
 export function deriveKeyFacts(product: {
+  plan_tiers?: string[];
   coverage?: CoverageItem[];
   premium_notes?: string;
   premium_range?: string;
@@ -222,7 +243,11 @@ export function deriveKeyFacts(product: {
 
   // 30 歲年繳保費：官方曲線優先，否則 fallback premium_range 原文
   const row30 = parsePremiumCurve(product.premium_notes)?.rows.find((r) => r.age === "30");
-  if (row30) {
+  const standard = extractCertEntries({ plan_tiers: product.plan_tiers }).find(c => c.kind === "standard" && !c.renewalOnly);
+  const verified = standard && product.premium_available ? annualExamples[standard.code as keyof typeof annualExamples] : undefined;
+  if (verified && "femaleAmount" in verified && typeof verified.femaleAmount === "number") {
+    facts.premium30 = { male: verified.amount.toLocaleString("en-HK"), female: verified.femaleAmount.toLocaleString("en-HK") };
+  } else if (row30) {
     facts.premium30 = { male: row30.male, female: row30.female };
   } else if (product.premium_available && product.premium_range) {
     facts.premiumFallback = product.premium_range;

@@ -36,7 +36,7 @@ test('malformed promo objects are rejected before components consume them', () =
   }
 });
 test('verified campaign uses Hong Kong end-of-day boundaries, without inventing a monetary quote', () => {
-  const product = p({ original_price: 160, discounted_price: 88, promo: { tag: '單次旅程 55 折', code: 'MSIG10', discount: '45% OFF', valid_from: '2026-09-01', valid_until: '2026-09-30', reviewed_at: '2026-09-18', source_url: 'https://insure.msig.hk/direct/en/promotion/tc_20260901', conditions: '網上單次旅程；不可與亞洲萬里通或會員折扣同時使用。' } });
+  const product = p({ record_status: 'active', original_price: 160, discounted_price: 88, promo: { tag: '單次旅程 55 折', code: 'MSIG10', discount: '45% OFF', valid_from: '2026-09-01', valid_until: '2026-09-30', reviewed_at: '2026-09-18', source_url: 'https://insure.msig.hk/direct/en/promotion/tc_20260901', conditions: '網上單次旅程；不可與亞洲萬里通或會員折扣同時使用。' } });
   assert.equal(promoDisplay(product, now).present, true);
   assert.equal(promoDisplay(product, new Date('2026-09-30T15:59:59Z')).present, true);
   assert.equal(promoDisplay(product, new Date('2026-09-30T16:00:00Z')).present, false);

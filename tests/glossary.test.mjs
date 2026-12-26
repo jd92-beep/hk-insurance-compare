@@ -136,8 +136,8 @@ test('claim resources cover before-buying, claim prep, official education links 
     assert.ok(claimBlob.includes(needle), `claim-prep missing ${needle}`);
   }
 
-  assert.ok(CLAIM_RESOURCES.notAdvisor.includes('唔係中介人'));
-  assert.ok(CLAIM_RESOURCES.notAdvisor.includes('唔提供投保建議'));
+  assert.ok(CLAIM_RESOURCES.notAdvisor.includes('唔提供個人投保建議'));
+  assert.ok(!CLAIM_RESOURCES.notAdvisor.includes('唔係中介人'));
   assert.ok(CLAIM_RESOURCES.disclaimer.includes('唔保證賠償'));
 
   const hrefs = CLAIM_RESOURCES.officialLinks.map((l) => l.href);

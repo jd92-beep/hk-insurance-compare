@@ -3,7 +3,27 @@ import type { QuoteSpan } from "./pdf-evidence.ts";
 
 type TextContent = Awaited<ReturnType<PDFPageProxy["getTextContent"]>>;
 type PositionedRun = { run: number; text: string; x: number; baseline: number; width: number; height: number };
-export type CoverageHeading = { label: string; reviewedText?: string };
+export type CoverageHeading = { label: string; reviewedText?: string; premiumAge?: string };
+
+/** Some schedules put age and prices in nonconsecutive PDF text columns.
+ * Use the reviewed price cells' baseline, not a page-wide search for a short age.
+ * Two text layers may repeat the identical label at the same position. */
+export function premiumAgeOnRow(content: TextContent, span: QuoteSpan, age: string): QuoteSpan | undefined {
+  if (!/^\d{1,3}$/.test(age)) return;
+  const items = content.items.filter(item => "str" in item);
+  const prices = items.slice(span.start.run, span.end.run + 1).filter(item => item.str.trim());
+  const first = prices[0];
+  if (!first || first.height <= 0 || prices.some(item =>
+    !/^[\d,.]+$/.test(item.str.trim()) || Math.abs(item.transform[5] - first.transform[5]) > first.height * 0.15)) return;
+  const edge = Math.min(...prices.map(item => item.transform[4]));
+  const hits = items.flatMap((item, run) =>
+    item.str.trim() === age && item.width > 0 && item.transform[4] + item.width < edge &&
+      Math.abs(item.transform[5] - first.transform[5]) <= first.height * 0.15 ? [run] : []);
+  const run = hits.at(-1);
+  if (run === undefined || hits.some(i => Math.abs(items[i].transform[4] - items[run].transform[4]) > 1)) return;
+  const offset = items[run].str.indexOf(age);
+  return { start: { run, offset }, end: { run, offset: offset + age.length } };
+}
 
 const literal = (text: string) => text.normalize("NFKC").toLowerCase().replace(/[\s\u00ad]/gu, "");
 const headingLabel = (text: string) => literal(text.normalize("NFKC").trim()
@@ -59,12 +79,36 @@ export function findCoverageHeading(
     runs.push({ run: index, text: item.str, x, baseline, width: item.width * scale, height: item.height * scale });
   }
 
-  const matches = visualCells(runs).filter(cell => {
+  const cells = visualCells(runs);
+  const matches = cells.filter(cell => {
     const text = cell.map(part => part.text).join(" ");
     if (expected) return literal(text) === expected;
     const normalized = headingLabel(text);
     return normalized.length >= 3 && labels.has(normalized);
   });
+  // A reviewer may explicitly mark the line breaks of a wrapped label.
+  // Only join the next left-aligned line, never the neighbouring amount,
+  // an intervening label, or just the first line of an unmatched heading.
+  if (!matches.length && reviewedText?.includes("\n")) {
+    const lines = reviewedText.split("\n").map(literal);
+    if (lines.length > 4 || lines.includes("")) return undefined;
+    const lineText = (line: PositionedRun[]) => literal(line.map(run => run.text).join(""));
+    for (const first of cells) {
+      if (lineText(first) !== lines[0]) continue;
+      const heading = [...first];
+      const { height, x } = first[0];
+      let previous = first[0];
+      for (const labelLine of lines.slice(1)) {
+        const next = cells.find(([start]) => start.baseline > previous.baseline + height * 0.5 &&
+          start.baseline <= previous.baseline + height * 1.9 &&
+          start.x >= x - 0.5 * height && start.x <= x + 2.6 * height);
+        if (!next || lineText(next) !== labelLine) break;
+        heading.push(...next);
+        previous = next[0];
+      }
+      if (lineText(heading) === expected) matches.push(heading);
+    }
+  }
   // Do not choose between matching labels on the same page, even if one is closer.
   if (matches.length !== 1) return undefined;
   const cell = matches[0];

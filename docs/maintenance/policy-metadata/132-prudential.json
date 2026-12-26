@@ -1,0 +1,42 @@
+{
+  "/docs/brochures/prudential-mediextra-claim-0425.pdf": {
+    "role": "other",
+    "version": "GI3/FR00068B/P01 (04/25)",
+    "effective_date": null,
+    "note": "官網下載中心現列的索償表；第1頁並列付款及出院兩個90日期限，非新契約條款。",
+    "sha256": "ad5720a3078272f38e2eb3850978122cccb24aca592d9e12592471924175f6a9"
+  },
+  "/docs/brochures/topup-prudential-mediextra-hk.pdf": {
+    "role": "brochure",
+    "version": "GI3/BR0217B/P01 (06/21)",
+    "effective_date": "2021-06-15",
+    "note": "香港雙語冊及申請表，舊費表只作核對。資格第2及5頁有分歧，不能據此當作現售。",
+    "sha256": "810c026f428ff9e8cdf31de263348d6549c3f3bfdd0453ff096a30916b01ae3a"
+  },
+  "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/form/general-insurance-policy-service/pruchoice-mediextra-variation-form.pdf": {
+    "role": "other",
+    "cross_check_for": "topup-prudential-mediextra",
+    "version": "GI3/FR00304B/P01 (04/25)",
+    "sha256": "40fd6fb0883716e36019d020b68927da722e398e11d5318bd4115583678f9b8c",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/tc/claims-and-services/tools/download-library/",
+    "pages": [
+      1
+    ],
+    "note": "更改表，非新保證明。"
+  },
+  "https://www.prudential.com.hk/scws/pages/download/download-center/tc/4-Product-Brochures-Forms-General-Insurance/4-1-Accident-Medical/PRUChoice-MediExtra-Table-Of-Premium/table-of-premium.pdf": {
+    "role": "premium",
+    "cross_check_for": "topup-prudential-mediextra",
+    "version": "完整表 2019年6月18日",
+    "sha256": "66f8f0a01b7bcbf10e9ff0506f41e5b6d304213e95e99ad0bc4a5838c1101264",
+    "checked_at": "2026-12-26",
+    "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruchoice-mediextra-product-brochure.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "第6頁二維碼；320個可比年、月費與冊中一致，非現價。",
+    "effective_date": "2019-06-18"
+  }
+}

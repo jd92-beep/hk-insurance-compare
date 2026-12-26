@@ -12,14 +12,13 @@ import {
 /** UI bullets only — honesty keywords stay; source of truth remains trust-methodology. */
 const SHORT_PROMISES = [
   { id: "no-account", title: "唔使開戶口", body: "瀏覽、搜尋、比較都唔使註冊。" },
-  { id: "no-phone", title: "唔收電話／電郵", body: "冇 lead form，唔會轉介 agent。" },
-  { id: "official-only", title: "只列官方連結", body: "唔代辦投保、唔代收投訴。" },
-  { id: "no-sell", title: "唔賣資料", body: "唔賣保險、唔收轉介費。" },
+  { id: "no-phone", title: "瀏覽毋須聯絡資料", body: "瀏覽、搜尋同比較時毋須輸入電話或電郵。" },
+  { id: "official-only", title: "教育連結直達官方", body: "連結會帶你到相關機構網站。" },
+  { id: "no-sell", title: "核對原文", body: "保障、保費同條款請對照適用文件。" },
 ];
 
 /**
- * Site trust boundary: no accounts, no phone capture, official links only.
- * Not a broker; never invents complaint or claim statistics.
+ * Site trust boundary: educational information and links to official sources.
  */
 export default function TrustPanel({ snapshotDate }: { snapshotDate?: string }) {
   return (
@@ -37,7 +36,7 @@ export default function TrustPanel({ snapshotDate }: { snapshotDate?: string }) 
         {TRUST_PANEL.title}
       </h2>
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-soft">
-        資料整理同比較工具，唔係中介人。自己研究、自己改排序、自己對官方文件。
+        資料整理同比較工具。自己研究、自己改排序、自己對官方文件。
       </p>
       {snapshotDate ? (
         <p className="mt-2 text-xs text-ink-faint">快照 {snapshotDate} · 非報價</p>
@@ -66,10 +65,7 @@ export default function TrustPanel({ snapshotDate }: { snapshotDate?: string }) 
       >
         <h3 className="text-base font-bold text-ink">{VHIS_FRAUD_WARNING.title}</h3>
         <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-          認可名單同稅務只信 www.vhis.gov.hk 同保監局官方域名；非官方連結要求填身份證／信用卡要提高警覺。
-        </p>
-        <p className="mt-2 text-sm font-semibold text-ink">
-          只信：www.vhis.gov.hk · 保監局官方域名
+          {VHIS_FRAUD_WARNING.body}
         </p>
         <div className="mt-2 flex flex-wrap gap-3">
           {VHIS_FRAUD_WARNING.trustedHrefs.map((href) => (
@@ -80,7 +76,7 @@ export default function TrustPanel({ snapshotDate }: { snapshotDate?: string }) 
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-jade underline"
             >
-              {href.replace("https://", "")}
+              {new URL(href).hostname}
               <ExternalLink size={14} aria-hidden="true" />
             </a>
           ))}
@@ -110,7 +106,7 @@ export default function TrustPanel({ snapshotDate }: { snapshotDate?: string }) 
 
       <div className="mt-6">
         <h3 className="text-base font-bold text-ink">官方入口</h3>
-        <p className="mt-1 text-sm text-ink-soft">只列官方公開網站；唔代辦投保、唔代收投訴。</p>
+        <p className="mt-1 text-sm text-ink-soft">連結指向相關機構嘅官方公開網站。</p>
         <ul className="mt-3 flex flex-col gap-2">
           {OFFICIAL_EDU_LINKS.filter((link) => isOfficialEduHref(link.href)).map((link) => (
             <li key={link.id}>
@@ -137,7 +133,7 @@ export default function TrustPanel({ snapshotDate }: { snapshotDate?: string }) 
       </div>
 
       <p className="mt-5 text-xs leading-relaxed text-ink-faint">
-        非持牌中介人 · 唔提供個人投保建議 · 唔保證賠償結果。
+        唔提供個人投保建議 · 唔保證賠償結果。
       </p>
     </motion.section>
   );

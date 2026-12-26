@@ -88,6 +88,7 @@ export const EVIDENCE_STATUS_LABEL: Record<CoverageEvidenceStatus, string> = {
  */
 export function evidenceChipLabel(summary: { complete: number; total: number }): string {
   if (summary.total <= 0) return "來源欄位：未提供 · 最新性未核實";
+  if (summary.complete === 0) return "來源欄位：0/" + summary.total + " · 未有完整來源";
   return `來源欄位：${summary.complete}/${summary.total} 較齊 · 最新性未核實`;
 }
 

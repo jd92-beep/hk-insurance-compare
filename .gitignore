@@ -4,7 +4,12 @@ dist
 scripts/.cache/
 
 /public/pdfjs/
+# Private verification copies: never ship these in the public source or site.
+/public/docs/brochures/
 artifacts/
 scratch/
 foldable-qa-evidence/
 .playwright-cli/
+# Browser QA captures can contain original policy pages.
+/browser-evidence/
+__pycache__/

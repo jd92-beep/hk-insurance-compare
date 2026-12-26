@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "insurer": "DirectAsia",
+  "insurer_zh": "豐亞保險",
+  "products": [
+    {
+      "id": "motor-directasia",
+      "name": "DirectAsia 私家車保險（香港舊品牌）",
+      "category": "motor",
+      "review_state": "reviewed-with-disclosures",
+      "checked_at": "2026-12-24",
+      "changes": "香港舊承保人改為豐亞保險（香港）有限公司。公司註冊處2013及2017原件以編號1381337連起，釐清2016-08-31香港公司出售及2017-06-01改名立橋，唔代表牌照撤銷。修正減少動態模式下橫向PDF文字層定位偏差。",
+      "limits": "封存香港舊品牌。已核對兩份公司名單，保監局名冊及年報另按官方索引查閱，並非香港歷史車保條款。未取回原保單、附表或費率，不採用新加坡同名計劃或立橋現售價。",
+      "status": "archived",
+      "version": "未取得香港舊私家車保單。公司名單日期只供識別歷史承保人。",
+      "canonical_product_id": null,
+      "official_urls": [
+        "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20121231.pdf",
+        "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20170529.pdf"
+      ],
+      "premium_examples": [],
+      "certifications": {},
+      "catalogue_sha256": "3151b7c44383341c54567da4a96696caa2385228c59855e767554ec63a3dcc77",
+      "field_hashes": {
+        "id": "bb78ce04e81caa962e0f42bbe6f2447b2e36a53f8bb1b0caa0459bfeb4c94521",
+        "category": "a2a729a161e62a2abe07c8706516055962d8a6b234e8d45c1f17657a76ef69b7",
+        "insurer": "8486d80f25e9adbc52286d1c78bffd0d7b17ae8481a490729586ee786118c42c",
+        "product_name": "6d5b85d7165392010fb5762e9159f1a2b1ae099805335cd7526365ca62776922",
+        "product_name_zh": "dfc0fcd9155212217b52a806b112625725b8576dc0d70bb3d98e2ec960dc23a6",
+        "plan_tiers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "premium_range": "c7cc37fb562ac873a5d05ec71fc4e918d40aaad4031378f1c6357457009d7b94",
+        "premium_notes": "54e92881654d9db3be37ff2c0affc783bc816aadf5fd64d509429ec57cae9461",
+        "key_terms": "22f89b0c7dfe43cd293545a01162431519a75fffccdc44801af4a5cb847f6093",
+        "exclusions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "documents_found": "a569f4256a1b66aca0c6b6a54c88424362216020344203bf680f6b2bab6c1b64",
+        "source_urls": "2aca896000cba2ac7c01ad48a9cf89c187770db9e70e75315b30b54c50d00fb3",
+        "insurer_zh": "c113c65d7a752b0647696de6d2909f9c44b1ca5f9f46a4fdaf074af415f5b7ed",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "record_status": "755fa0b108c82d33e224d3866283218cc2acb6d675e2111fe650ffa5f2c7ec58",
+        "review_notes": "933021970cef6a00e61c1b5aa1c028d18375dfe21be8166f8b1127993fd060a3",
+        "source_document_version": "e461cab30b670314c6c4853e3ee5afcff7d1e498339776be0ef3f28e060e379a",
+        "note": "b40bd2df25380bd8d514efd8fa6363ae83f3a91e94b3acf36e4e2ba2e4dc5dc7",
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+      },
+      "documents": [
+        {
+          "local_path": "/docs/brochures/hk-cr-20130107-direct-asia-name.pdf",
+          "official_url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20121231.pdf",
+          "source_url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20121231.pdf",
+          "sha256": "06bca20f345fbe2fdecfb90b50f8a0a20ec600ef7c2b6ebb89211b2f0437f428",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "公司註冊處週報 2013-01-07 · 634",
+          "role": "other",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "coverage[0]",
+            "source_urls[2]"
+          ],
+          "pages": [
+            57
+          ],
+          "note": "第57頁：香港豐亞保險（香港）有限公司，編號1381337。並非保單版本。",
+          "references": {
+            "coverage[0]": {
+              "page": 57,
+              "target": "香港歷史承保人",
+              "record_sha256": "5cdf18a1e59e8677c8f1aea9972f7605cc1e4ae00a1108eafd62665efee11a8d"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/hk-cr-20170605-well-link-name.pdf",
+          "official_url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20170529.pdf",
+          "source_url": "https://www.cr.gov.hk/docs/wrpt/wk_new%26changednamecoys_20170529.pdf",
+          "sha256": "94bfdc9260873288345e3e17091ba0b9dee0220d4bebbad62c02bff1bb90d300",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "公司註冊處週報 2017-06-05 · 2037",
+          "role": "other",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[2]",
+            "key_terms[2]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            183
+          ],
+          "note": "第183頁：同一公司於2017-06-01改名。不是保單變更日。",
+          "references": {
+            "citations[2]": {
+              "page": 183,
+              "target": "key_terms[2]",
+              "record_sha256": "6da0537b8633a66956416531a0b57cd0dae87a21e48a37ee230009ca021ed633"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.ia.org.hk/en/infocenter/files/AR2016.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "監理處2016年報",
+          "role": "other",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[1]",
+            "key_terms[1]",
+            "source_urls[5]"
+          ],
+          "pages": [
+            17
+          ],
+          "note": "第17頁收購記錄，對照 Hiscox 公告；官網索引，非產品條款。",
+          "references": {
+            "citations[1]": {
+              "page": 17,
+              "target": "key_terms[1]",
+              "record_sha256": "f4332c9bc55ab6c4a76f6602291838dd9ac10bf1db93ea305fce1cb010566d0a"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.ia.org.hk/en/infocenter/files/IA_Annual_Report_2017_18_English.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "2017–18年報",
+          "role": "other",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[3]",
+            "key_terms[3]",
+            "source_urls[6]"
+          ],
+          "pages": [
+            94
+          ],
+          "note": "索引第94頁核實名稱變更，非產品條款。",
+          "references": {
+            "citations[3]": {
+              "page": 94,
+              "target": "key_terms[3]",
+              "record_sha256": "61532629f0d1c0e331b504f061d9fa230ce910d79fb0bae1568b266f90d13dd5"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.ia.org.hk/tc/infocenter/files/AR2013.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "other",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[4]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/1381337.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "保監局名冊 · 1381337",
+          "role": "other",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[4]",
+            "key_terms[4]",
+            "source_urls[7]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "只取官方索引第1頁覆核法人名稱與獲授權業務。勿據此推定原產品仍在售。",
+          "references": {
+            "citations[4]": {
+              "page": 1,
+              "target": "key_terms[4]",
+              "record_sha256": "ed4fc8610b9b944e7c733658a24157e365cc14aa841b862a6699002efe1bcdca"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.hiscoxgroup.com/news/press-releases/2016/31-08-16",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[0]",
+            "key_terms[0]",
+            "source_urls[0]"
+          ],
+          "pages": [],
+          "note": null,
+          "references": {
+            "citations[0]": {
+              "page": null,
+              "target": "key_terms[0]",
+              "record_sha256": "2fd0a79c0b1faaa1444ff1e206e8fafa9267e618485ef2f97237322d3075292b"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.welllinkgroup.com/%E9%9B%86%E5%9C%98%E7%99%BC%E5%B1%95%E9%87%8C%E7%A8%8B%E7%A2%91",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[1]"
+          ],
+          "pages": [],
+          "note": null
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { metricChoices, limitRows, limitGroups, limitBarPercent } from '../src/lib/evidence-chart.ts';
-const product = (id, limit, other = {}) => ({ id, product_name: id, product_name_zh: id, insurer: 'example', insurer_zh: 'Example', coverage: [{ item: '醫療保障', limit }], ...other });
+const product = (id, limit, other = {}) => ({ id, product_name: id, product_name_zh: id, insurer: 'example', insurer_zh: 'Example', record_status: 'active', coverage: [{ item: '醫療保障', limit, source_url: 'https://example.org/benefit', quote: '公開保障摘要與限額' }], ...other });
 
 test('unlimited, absent and unspecified limits never become invented comparable numbers', () => {
   const rows = limitRows([product('a', '無上限'), product('b', 'HK$500'), product('c', '', { coverage: [] }), product('d', '待確認')], '醫療保障');

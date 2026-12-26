@@ -109,10 +109,10 @@ export function HomeRankingCard({ result, showBadge = false }: { result?: HomeRa
                   {evidence?.text || (result.referenceOnly ? "無現行可比資料。" : "未核到可比條款，唔代表不保。")}
                   {evidence && (
                     <a className="inline-flex min-h-8 items-center gap-1 font-bold text-jade underline underline-offset-2"
-                      href={evidence.page ? `${evidence.source}#page=${evidence.page}` : evidence.source}
-                      target="_blank" rel="noopener noreferrer">
-                      {evidence.page ? `官方文件 PDF 第 ${evidence.page} 頁` : "官方網頁"}
-                      <ExternalLink size={12} aria-hidden="true" />
+                      href={evidence.evidenceHref ?? publicSourceLink(evidence.source, evidence.page)?.url ?? `/documents?product=${encodeURIComponent(result.product.id)}`}
+                      target={evidence.evidenceHref ? undefined : "_blank"} rel="noopener noreferrer">
+                      {evidence.page ? `條款紀錄第 ${evidence.page} 頁` : "來源紀錄"}
+                      {!evidence.evidenceHref && <ExternalLink size={12} aria-hidden="true" />}
                     </a>
                   )}
                 </dd>
@@ -124,3 +124,4 @@ export function HomeRankingCard({ result, showBadge = false }: { result?: HomeRa
     </div>
   );
 }
+import { publicSourceLink } from "@/lib/public-source-link";

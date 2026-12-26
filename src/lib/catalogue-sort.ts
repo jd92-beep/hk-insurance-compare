@@ -1,5 +1,5 @@
 import type { Product } from "../types/insurance";
-import { isReferenceOnlyProduct } from "./product-availability.ts";
+import { hideUnavailablePremium, isReferenceOnlyProduct, pendingPremium } from "./product-availability.ts";
 import { evidenceEntries } from "./pdf-evidence.ts";
 import { deriveCardSellingPoints, pendingIdentity, sourcedCoverage } from "./product-card-data.ts";
 
@@ -21,14 +21,14 @@ export function nextOrder(current: ColumnOrder, key: ColumnKey): ColumnOrder {
 }
 
 export function premiumExamples(p: Product) {
-  if (p.premium_available || !p.premium_notes) return [];
+  if (hideUnavailablePremium(p) || isReferenceOnlyProduct(p) || p.premium_available || !p.premium_notes) return [];
   return evidenceEntries(p).filter(e => e.kind === "citation" && e.review &&
     p.citations?.[e.index]?.claim_field === "premium_notes" && /年費|保費/.test(e.item) && /HK\$/.test(e.item));
 }
 
 export function premiumLabel(p: Product) {
   if (isReferenceOnlyProduct(p)) return "歷史參考";
-  if (pendingIdentity(p) || !p.premium_available && /未核實/.test(p.premium_range)) return "保費待核";
+  if (pendingIdentity(p) || pendingPremium(p)) return "保費待核";
   if (premiumExamples(p).length) return "需個別報價（有例子）";
   return p.premium_available ? "有參考保費資料" : "需個別報價";
 }

@@ -1,0 +1,134 @@
+{
+  "/docs/brochures/msig-happytails-brochure-chi.pdf": {
+    "role": "brochure",
+    "version": "至寵愛中文單張（3頁）",
+    "effective_date": null,
+    "note": "MSIG 香港及網上投保下載一致；未見明示生效日。第1頁髖關節自選僅狗計劃；第2頁共同保險及折扣，手術上限按保單另核。",
+    "sha256": "ac5a6b4681c2a9f9a22e1295cc27f8c59a859ad2b7fd56d5934dd5fb1aa052fd"
+  },
+  "/docs/brochures/msig-happytails-brochure-eng.pdf": {
+    "role": "brochure",
+    "version": "Happy Tails® 英文冊（3頁）",
+    "effective_date": null,
+    "note": "與 MSIG 香港英文報價頁下載同檔。檔案2017-05-18非生效日，承保資格按保單。",
+    "sha256": "52b84acd01649c0648cd706db3f9fd72a23457087e07099d85b8f375f9b34e0a"
+  },
+  "/docs/brochures/msig-hk-happy-tails-policy-petbr0a.pdf": {
+    "role": "policy",
+    "version": "PETBR0A / PETBR0A_CHI；APPEND-PDP-08",
+    "effective_date": null,
+    "note": "怡安英文首頁 View Our Policy 現連16頁版；檔案日期2025-05-13，非生效日。保障表第6、12頁。仲裁印第609章，沒有報價版第17頁，勿推斷無批單。",
+    "sha256": "65974be66aa0c2a3993f31292b5ea3d289f52c2f2dfd0d7d26a213bfdcb755f3"
+  },
+  "/docs/brochures/msig-hk-petbr0a-aon-l132-20201230.pdf": {
+    "role": "policy",
+    "version": "報價頁 PETBR0A；APPEND-PDP-06；L132",
+    "effective_date": null,
+    "note": "報價四個級別均連同一17頁檔，檔名20201230非生效日；保單第6、12頁保障表同怡安16頁檔，第17頁另列傳染病不保。須核對簽發批單。",
+    "sha256": "cf3fafaff71c3a8fe32cbe2911a4788377a0eef4c6d5893029274ae7bfd49951"
+  },
+  "https://hk.aonhappytails.com/": {
+    "role": "web",
+    "version": "怡安香港 Happy Tails 主頁",
+    "effective_date": null,
+    "note": "英文 View Our Policy 新連結是 getContentAsset，舊 getmedia 回傳 HTTP 200 的錯誤頁。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://hk.aonhappytails.com/en-us/frequently-asked-questions": {
+    "role": "web",
+    "version": "Aon 英文常見問題",
+    "effective_date": null,
+    "note": "髖關節另加保費。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://hk.aonhappytails.com/en-us/our-coverage/cover-plans-premium": {
+    "role": "web",
+    "version": "Aon 保障計劃及費用",
+    "effective_date": null,
+    "note": "保障總額及共同保險，須結合 PETBR0A 第1至4節。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://hk.aonhappytails.com/zh-hk/frequently-asked-questions": {
+    "role": "web",
+    "version": "怡安中文常見問題",
+    "effective_date": null,
+    "note": "續保及索償；列舉手術不構成新增受保疾病。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://hk.aonhappytails.com/zh-hk/our-coverage/cover-plans-premium": {
+    "role": "web",
+    "version": "Aon 保障計劃及費用",
+    "effective_date": null,
+    "note": "保障總額及共同保險，須結合 PETBR0A 第1至4節。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/AON/upload/pdf/PETBR0A_20201230160351_20201230160351.PDF": {
+    "role": "policy",
+    "version": "PETBR0A + L132｜貓報價樣本",
+    "effective_date": null,
+    "note": "報價結果所連第17頁另附 L132。四個下載與鏡像 msig-hk-petbr0a-aon-l132-20201230.pdf 同檔。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/AON/upload/pdf/PETBR0A_20201230160446_20201230160446.PDF": {
+    "role": "policy",
+    "version": "PETBR0A + L132｜狗超卓報價樣本",
+    "effective_date": null,
+    "note": "報價結果所連第17頁另附 L132。四個下載與鏡像 msig-hk-petbr0a-aon-l132-20201230.pdf 同檔。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/AON/upload/pdf/PETBR0A_20201230160520_20201230160520.PDF": {
+    "role": "policy",
+    "version": "PETBR0A + L132｜狗優越報價樣本",
+    "effective_date": null,
+    "note": "報價結果所連第17頁另附 L132。四個下載與鏡像 msig-hk-petbr0a-aon-l132-20201230.pdf 同檔。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/AON/upload/pdf/PETBR0A_20201230160553_20201230160553.PDF": {
+    "role": "policy",
+    "version": "PETBR0A + L132｜狗基本報價樣本",
+    "effective_date": null,
+    "note": "報價結果所連第17頁另附 L132。四個下載與鏡像 msig-hk-petbr0a-aon-l132-20201230.pdf 同檔。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/AON/zh/pet-insurance": {
+    "role": "calculator",
+    "version": "MSIG 及怡安投保頁",
+    "effective_date": null,
+    "note": "2026-12-25，17組寵物資料、63個畫面金額；6個月及1／2／4／5／6／7／8歲，12月27日生效，不含核保保證。報價結果的「保單條款」四個 PDF 必須分別重查。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://insure.msig.hk/AON/zh/pet-insurance/questions": {
+    "role": "web",
+    "version": "MSIG 報價步驟1",
+    "effective_date": null,
+    "note": "先由產品頁填妥生日、品種和生效日期，核對晶片、絕育、手術歷史等問題，不可直接跳到結果。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/en/personal-insurance/happy-tailsr-pet-insurance": {
+    "role": "web",
+    "version": "MSIG 香港 Happy Tails 產品頁",
+    "effective_date": null,
+    "note": "手術上限註腳按保單第2頁及第6頁限定於第1節。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  },
+  "https://www.msig.com.hk/zh-hant/personal-insurance/happy-tailsr-pet-insurance": {
+    "role": "web",
+    "version": "MSIG 香港 Happy Tails 產品頁",
+    "effective_date": null,
+    "note": "手術上限註腳按保單第2頁及第6頁限定於第1節。",
+    "sha256": null,
+    "checked_at": "2026-12-25"
+  }
+}

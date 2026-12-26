@@ -5,26 +5,134 @@ import { promoDisplay } from '../src/lib/premium-display.ts';
 import { purchaseUrl } from '../src/lib/product-availability.ts';
 const data = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url)));
 const get = id => data.products.find(p => p.id === id);
-test('selected corrections do not refresh the full catalogue verification date', () => {
-  assert.equal(data.generated_at, '2026-09-02');
+test('catalogue snapshot is dated separately from each product and grounded in round two', () => {
+  const round = JSON.parse(readFileSync(new URL('../docs/review/2026-12-26-round-2.json', import.meta.url)));
+  const audits = JSON.parse(readFileSync(new URL('../docs/maintenance/policy-audits.json', import.meta.url))).products;
+  assert.equal(data.generated_at, round.snapshot_date);
+  assert.equal(data.products.length, 162);
+  assert.equal(new Set(data.products.map(p => p.insurer)).size, 40);
+  assert.equal(Object.keys(audits).length, data.products.length);
+  assert.deepEqual(Object.keys(round.decisions).sort(), data.products.map(p => p.id).sort());
+  for (const product of data.products) {
+    const decision = round.decisions[product.id];
+    const audit = audits[product.id];
+    assert.ok(decision.note?.trim() && decision.review_date <= round.snapshot_date, product.id);
+    assert.equal(audit.catalogue_sha256, decision.catalogue_sha256, product.id);
+    assert.ok(audit.changes && audit.limits && audit.checked_at <= round.snapshot_date, product.id);
+    assert.match(decision.review_date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.match(decision.catalogue_sha256, /^[a-f0-9]{64}$/);
+    if (product.identity_unconfirmed) {
+      assert.ok(!product.last_verified_at && !product.premium_available, product.id);
+    } else if (product.last_verified_at) {
+      assert.ok(product.last_verified_at <= round.snapshot_date, product.id);
+    }
+  }
   assert.equal(data.products.filter(p => p.last_verified_at === '2026-09-18').length, 0);
 });
-test('Supreme limit rows are linked to the reviewed Supreme leaflet, not ManuMaster', () => {
+test('Manulife annual and lifetime limits open each correct certified wording, not a general brochure', () => {
   const p = get('medical-manulife');
-  assert.match(p.coverage[0].limit, /5,000,000.*12,000,000.*30,000,000/);
-  assert.match(p.coverage[1].limit, /20,000,000.*60,000,000.*120,000,000/);
-  for (const row of p.coverage.slice(0, 2)) { assert.match(row.source_url, /vhis-supreme-leaflet.pdf#page=10$/); assert.equal(row.page, 10); }
+  for (const [cert, year, life] of [
+    ['F00041-06-000-03', '5,000,000', '20,000,000'],
+    ['F00041-01-000-06', '12,000,000', '60,000,000'],
+    ['F00041-10-000-01', '30,000,000', '120,000,000'],
+  ]) {
+    for (const [title, amount] of [['每年保障限額', year], ['終身保障限額', life]]) {
+      const row = p.coverage.find(c => c.item === title + '（' + cert + '）');
+      assert.ok(row.limit.includes('HK$' + amount) && row.quote.includes('$' + amount));
+      assert.equal(row.source_url, '/docs/brochures/vhis-' + cert.toLowerCase() + '-zh.pdf#page=54');
+      assert.equal(row.page, 54);
+    }
+  }
+  const annual = p.coverage.filter(c => c.item.startsWith('每年保障限額（'));
+  assert.equal(annual.length, 48);
+  assert.equal(annual.filter(c => c.item.includes('F00019') && c.limit.includes('不設每年總限額')).length, 9);
+  assert.equal(annual.filter(c => c.item.includes('F00071') && c.limit.includes('US$') && c.limit.includes('附加保障')).length, 12);
   assert.equal(p.coverage.some(row => row.source_url?.includes('manumaster')), false);
-  assert.ok(p.review_notes.some(note => note.includes('僅核對')));
+  assert.ok(p.key_terms.some(v => v.includes('F00041') && v.includes('香港及澳門') && v.includes('精神科')));
+  assert.ok(p.key_terms.some(v => v.includes('F00071') && v.includes('香港及澳門') && v.includes('精神科')));
+  assert.equal(p.key_terms.some(v => v.includes('F00071') && v.includes('健康折扣')), false);
+});
+test('Manulife private nursing windows and annual days agree with each room and currency schedule', () => {
+  const p = get('medical-manulife');
+  const nursing = p.coverage.filter(c => /^(?:出院後)?私家看護/.test(c.item) && /晉[悅逸]/.test(c.item));
+  assert.equal(nursing.length, 18);
+  for (const row of nursing) {
+    const deluxe = row.item.includes('優選');
+    const days = deluxe ? '90' : '30';
+    assert.ok([row.limit, row.quote].every(t => t.includes('每保單年度最多' + days + '日') && t.includes('每日最多2次')), row.item);
+    if (row.item.startsWith('出院後')) {
+      const window = deluxe ? '180日內' : '120日內';
+      assert.ok([row.limit, row.quote].every(t => t.includes(window)), row.item);
+    }
+  }
+  for (const row of p.coverage) {
+    assert.doesNotMatch(row.limit, /,，/);
+    for (const amount of row.limit.matchAll(/(?:HK|US)\$([\d,]+)/g)) {
+      assert.ok(row.quote.includes('$' + amount[1]), row.item + ' ' + amount[1]);
+    }
+  }
+  for (const b of ['S00034', 'F00019', 'F00041', 'F00071']) {
+    assert.ok(p.key_terms.some(v => v.includes(b) && v.includes('每月乘0.09')));
+    assert.ok(p.key_terms.some(v => v.includes(b) && v.includes('保費徵費')));
+  }
 });
 test('malformed travel record is preserved for investigation but cannot be purchased', () => {
   const p = get('travel-manulife');
   assert.equal(p.record_status, 'archived'); assert.equal(p.premium_available, false);
   assert.equal(purchaseUrl(p), undefined); assert.equal(p.promo, undefined);
+  assert.equal(p.identity_unconfirmed, true);
+  assert.match(p.note, /昆士蘭聯保承保/);
+  assert.match(p.note, /世聯承保/);
+  for (const k of ['coverage', 'plan_tiers', 'exclusions']) assert.deepEqual(p[k], [], k);
+  assert.equal(p.citations.length, 2);
+  for (const ref of p.citations) {
+    assert.equal(ref.claim_field, 'key_terms[0]');
+    assert.equal(ref.page, null);
+    assert.equal(ref.url, 'https://www.qbe.com/hk/en/qtouch/promotions/qnect-travel-july-2026');
+  }
+  assert.equal(p.citations[0].claim_summary, p.key_terms[0]);
+  assert.match(p.citations[0].quote, /underwritten by QBE/);
+  assert.match(p.citations[1].quote, /licensed insurance agents of Manulife/);
+  assert.ok(!p.source_urls.some(url => url.endsWith('travel-insurance-and-others.html')));
+  for (const k of ['trip_type', 'destination_scope', 'premium_sample', 'premium_trials', 'official_buy_url']) assert.equal(p[k], undefined, k);
+  assert.doesNotMatch(JSON.stringify(p), /HK\$|全項免自負額|宏利旅遊保障計劃小冊子/);
 });
 test('catalogue MSIG campaign has a verified window and stops at HK midnight', () => {
   const p = get('travel-msig');
-  assert.equal(promoDisplay(p, new Date('2026-09-18T04:00:00Z')).present, true);
-  assert.equal(promoDisplay(p, new Date('2026-09-30T16:00:00Z')).present, false);
+  assert.equal(promoDisplay(p, new Date('2026-11-30T15:59:59Z')).present, false);
+  assert.equal(p.promo.reviewed_at, '2026-12-26');
+  assert.equal(promoDisplay(p, new Date('2026-12-25T15:59:59Z')).present, false);
+  assert.equal(promoDisplay(p, new Date('2026-12-25T16:00:00Z')).present, true);
+  assert.equal(promoDisplay(p, new Date('2026-12-31T15:59:59Z')).present, true);
+  assert.equal(promoDisplay(p, new Date('2026-12-31T16:00:00Z')).present, false);
   assert.equal(p.original_price, undefined);
+});
+
+test('Manulife: all six SMM variants point to their own imaging exception, not the base wording', () => {
+  const product = get('medical-manulife');
+  const eligible = product.coverage.flatMap((item, index) =>
+    /vhis-f00019-0[123]-00[12]-07-zh/.test(item.source_url) && item.limit.includes('成像超額') ? [index] : []);
+  assert.equal(eligible.length, 6);
+  for (const index of eligible) {
+    const row = product.coverage[index];
+    assert.match(row.limit, /住院或接受訂明非手術癌症治療期間/);
+    const refs = product.citations.filter(c => c.claim_field === 'coverage[' + index + ']');
+    assert.ok(refs.some(c => c.page === 56 && c.quote.includes('(18)僅適用於住院期間') &&
+      c.url.split('#')[0] === row.source_url.split('#')[0]));
+  }
+});
+test('second opinion service: certification exclusion is not an exclusion from the contract', () => {
+  const product = get('medical-manulife');
+  const terms = product.key_terms.filter(t => t.includes('美國專科醫生網絡第二醫療意見'));
+  assert.equal(terms.length, 2);
+  for (const t of terms) {
+    assert.match(t, /不屬自願醫保認可計劃保障/);
+    assert.doesNotMatch(t, /非合約/);
+  }
+  const sample = product.key_terms.findIndex(t => t.includes('F00041-10-000-01') && t.includes('第二醫療意見補充文件'));
+  assert.ok(sample >= 0);
+  const refs = product.citations.filter(c => c.claim_field === 'key_terms[' + sample + ']');
+  assert.equal(refs.length, 4);
+  assert.ok(refs.every(c => c.url.includes('deluxe-0-ded-policy-provision-current.pdf') && c.page === 72));
+  assert.ok(refs.some(c => c.quote.includes('支付服務費用')));
 });

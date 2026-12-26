@@ -42,6 +42,10 @@ export default function GuideCard({ guide }: { guide: GuideEntry }) {
           <li key={tip.title}>
             <h3 className="font-bold leading-relaxed text-ink">{tip.title}</h3>
             <p className="mt-1.5 max-w-[36em] text-ink-soft">{tip.detail}</p>
+            {tip.source && <a href={tip.source.href} target="_blank" rel="noreferrer"
+              className="mt-1 inline-flex min-h-11 items-center text-sm font-semibold text-jade underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jade">
+              {tip.source.label} <span className="sr-only">（新分頁開啟）</span>
+            </a>}
           </li>
         ))}
       </ul>

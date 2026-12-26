@@ -1,7 +1,10 @@
+import { hideUnavailablePremium } from "@/lib/record-state-label";
 import { useMemo, type ReactNode } from "react";
+import PremiumExample from "@/components/premium/PremiumExample";
+import { premiumSample } from "@/lib/premium-sample";
 import type { Product } from "@/types/insurance";
-import { repeatsTravelSample } from "@/lib/travel-plan-rows";
-import { compareBenefits } from "./benefit-sources";
+import { repeatsTravelSample, travelPreview } from "@/lib/travel-plan-rows";
+import { compareEvidence } from "./benefit-sources";
 import { BenefitGroup } from "./BenefitCells";
 import { TravelPlanPrices } from "./TravelPlanPrices";
 import {
@@ -10,7 +13,7 @@ import {
 } from "./cells";
 
 export default function ComparisonGrid({ products, generatedAt }: { products: Product[]; generatedAt?: string }) {
-  const benefits = useMemo(() => compareBenefits(products), [products]);
+  const { benefits, clauses } = useMemo(() => compareEvidence(products), [products]);
   const travel = products.some(p => p.category === "travel");
   const group = (label: string) => <tr>
     <th colSpan={products.length + 1} className="bg-paper-3 px-5 py-3 text-left text-lg font-bold text-ink">{label}</th>
@@ -42,12 +45,15 @@ export default function ComparisonGrid({ products, generatedAt }: { products: Pr
         {benefits.map(benefit => <BenefitGroup key={benefit.key} benefit={benefit} products={products} />)}
         <tbody>
           {group("02 主要條款及不保事項")}
-          {row("主要條款及自付條件", p => <KeyTermsCell product={p} />)}
-          {row("咩情況唔保？", p => <ExclusionsCell product={p} />)}
+          {row("主要條款及自付條件", (p, i) => <KeyTermsCell product={p} sources={clauses[i].key_terms} />)}
+          {row("咩情況唔保？", (p, i) => <ExclusionsCell product={p} sources={clauses[i].exclusions} />)}
           {row("不保主題（字面檢索）", p => <ExclusionThemesCell product={p} />)}
         </tbody>
         <tbody>
           {group("03 保費條件及原文")}
+          {products.some(p => !hideUnavailablePremium(p) && premiumSample(p) && !travelPreview(p)) && row("同一計劃嘅保費例子", p =>
+            hideUnavailablePremium(p) ? "未有可核實嘅新投保費" : travelPreview(p) ? "見上方計劃級別及參考保費。" :
+              premiumSample(p) ? <PremiumExample product={p} /> : <span className="text-ink-soft">未有相同條件例子，請查下列保費資料。</span>)}
           {!products.every(repeatsTravelSample) && row("參考保費", p => <PremiumRangeCell product={p} />)}
           {row("保費有咩條件？", p => <PremiumNotesCell product={p} />)}
           {row("收錄文件", p => <DocumentsCell product={p} />)}

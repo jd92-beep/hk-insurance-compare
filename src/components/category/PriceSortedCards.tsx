@@ -1,10 +1,11 @@
+import { publicSourceLink } from "@/lib/public-source-link";
 import { PriorityCardRows } from "@/components/TravelPriorityResults";
 import type { Priorities } from "@/lib/travel-priorities";
-import { useMemo } from "react";
+import { lazy, Suspense, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Check, ExternalLink, Heart, Plus } from "lucide-react";
 import type { FlatProductItem } from "@/lib/price-sorting";
-import { purchaseUrl } from "@/lib/product-availability";
+import { isReferenceOnlyProduct, pendingIdentity, pendingPremium, purchaseUrl, withPlanDestination } from "@/lib/product-availability";
 import { useCompare } from "@/providers/CompareProvider";
 import { useFavorites } from "@/providers/FavoritesProvider";
 import { toastCompareToggle, toastFavoriteToggle } from "@/lib/ui-feedback";
@@ -12,12 +13,28 @@ import { getInsurerColor } from "@/lib/insurer-colors";
 import { handleCardClickNavigation } from "@/lib/card-navigation";
 import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
 import { deriveCardSellingPoints } from "@/lib/product-card-data";
+import { premiumExamples } from "@/lib/premium-sample";
 import Card3DGem from "@/components/fx/Card3DGem";
 import TiltCard from "@/components/fx/TiltCard";
 import { cn } from "@/lib/utils";
 
+const PricedVhisEvidence = lazy(() => import("./PricedVhisEvidence"));
+const PremiumExample = lazy(() => import("@/components/premium/PremiumExample"));
+
 /** Never present another tier’s amount as the benefit of the priced tier. */
 function PriceCardPoint({ item }: { item: FlatProductItem }) {
+  if (item.priceCertificate && item.priceSource) {
+    return (
+      <Suspense fallback={<p className="mt-2 text-sm text-ink-soft">載入此級別保障…</p>}>
+        <PricedVhisEvidence key={item.priceCertificate} cert={item.priceCertificate}
+          name={item.title} policy={item.pricePlanSource} tariff={item.priceSource} />
+      </Suspense>
+    );
+  }
+  return <ScopedCardPoint item={item} />;
+}
+
+function ScopedCardPoint({ item }: { item: FlatProductItem }) {
   const points = useMemo(() => deriveCardSellingPoints(item.product), [item.product]);
   const tiers = item.tier ? comparableTiers(item.product) : [];
   const tier = item.product.plan_tiers.length === 1 && tiers.length === 1 ? undefined : item.tier;
@@ -31,7 +48,7 @@ function PriceCardPoint({ item }: { item: FlatProductItem }) {
     <p className="mt-2 border-t border-dashed border-line pt-2 text-sm leading-relaxed text-ink-soft">
       {scoped.length === 0 && <span className="block font-semibold">系列例子 · 未確認適用於此級別</span>}
       <strong className="text-ink">{point.label}：</strong>{point.text}
-      {point.source && <a href={point.source} className="ml-1 inline-block text-jade underline" target="_blank" rel="noreferrer">原文 ↗</a>}
+      {point.source && <a href={point.evidenceLink ?? publicSourceLink(point.source)?.url ?? `/documents?product=${encodeURIComponent(item.product.id)}`} className="ml-1 inline-block text-jade underline" target="_blank" rel="noreferrer">原文 ↗</a>}
     </p>
   );
 }
@@ -42,7 +59,7 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
   const selected = compare.has(item.product.id);
   const { isFavorite, toggleFavorite } = useFavorites();
   const isFav = isFavorite(item.product.id);
-  const buyUrl = purchaseUrl(item.product);
+  const buyUrl = purchaseUrl(withPlanDestination(item.product, item.tier?.code ?? item.tier?.fullName));
   const detailHref = `/product/${item.product.id}${item.tier ? `?tier=${item.tier.id}` : ""}`;
   const highlightColor = getInsurerColor(item.product.insurer || item.insurerZh);
 
@@ -66,7 +83,12 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
           </p>
           <div className="flex items-center gap-1.5">
             <span className="rounded bg-amber-wash px-2 py-0.5 text-[11px] font-bold text-amber">
-              需往官網即時報價
+              {isReferenceOnlyProduct(item.product) ? "歷史參考" :
+                pendingIdentity(item.product) ? "產品身份待核" : pendingPremium(item.product) ? "保費待核" :
+                item.product.record_status !== "active" ? "內容未核實，不作保費排序" :
+                item.priceSource && item.priceDisplay.includes("/月") ? "月繳例子，不作年繳排序" :
+                item.product.premium_available ? "公開保費不可直接比較" :
+                item.product.quote_method === "adviser" ? "需個別報價" : "需向保險公司查詢"}
             </span>
             <button
               type="button"
@@ -97,8 +119,17 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
         </h4>
         <PriorityCardRows product={item.product} priorities={priorities} tier={item.tier} />
 
+        {!item.isQuoteOnly && (
+          <p className="mt-2 break-words text-sm text-ink-soft">{item.priceDisplay}
+            {item.priceSource && <> <a href={publicSourceLink(item.priceSource)?.url ?? `/documents?product=${encodeURIComponent(item.product.id)}`} className="font-bold text-jade underline" target="_blank" rel="noreferrer">官方保費表 ↗</a></>}
+          </p>
+        )}
+        {item.isQuoteOnly && !item.tier && item.product.premium_available &&
+          (item.product.quote_method === "adviser" || (item.product.record_status !== "active" && !isReferenceOnlyProduct(item.product) && !pendingIdentity(item.product) && !pendingPremium(item.product))) && (
+          <p className="mt-2 break-words text-sm text-ink-soft">{item.product.premium_range}</p>
+        )}
         <PriceCardPoint item={item} />
-        {item.tier?.roomType && (
+        {!item.priceCertificate && item.tier?.roomType && (
           <p className="mt-1 text-xs text-ink-faint">
             房型規格：{item.tier.roomType}
           </p>
@@ -122,14 +153,16 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
             {item.tier ? (selected ? "已加入整款產品" : "比較整款產品") : (selected ? "已加入比較" : "加入比較")}
           </button>
         )}
-        {buyUrl && (
+        {item.product.plan_official_urls && !item.tier ? (
+          <Link className="font-bold text-jade underline" to={detailHref + "#pd-tiers"}>分計劃睇官網</Link>
+        ) : buyUrl && (
           <a
             href={buyUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 font-bold text-red hover:underline"
           >
-            <span>官網報價</span>
+            <span>官網資料及查詢</span>
             <ExternalLink size={11} aria-hidden="true" />
           </a>
         )}
@@ -147,15 +180,22 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
   const { isFavorite, toggleFavorite } = useFavorites();
   const selected = compare.has(item.product.id);
   const isFav = isFavorite(item.product.id);
-  const buyUrl = purchaseUrl(item.product);
+  const buyUrl = purchaseUrl(withPlanDestination(item.product, item.tier?.code ?? item.tier?.fullName));
   const detailHref = `/product/${item.product.id}${item.tier ? `?tier=${item.tier.id}` : ""}`;
   const highlightColor = getInsurerColor(item.product.insurer || item.insurerZh);
+  const [showPremiumDetail, setShowPremiumDetail] = useState(false);
 
   const tiers = useMemo(() => item.tier ? comparableTiers(item.product) : [], [item.product, item.tier]);
   const scopedTier = item.product.plan_tiers.length === 1 && tiers.length === 1 ? undefined : item.tier;
-  const premiumDetail = scopedTier
+  const premiumDetail = item.priceCertificate ? undefined : scopedTier
     ? scopePlanText(item.product.premium_range, scopedTier, tiers, "premium")?.text
     : item.product.premium_range;
+  const premiumNote = item.priceCertificate ? undefined : scopedTier
+    ? scopePlanText(item.product.premium_notes, scopedTier, tiers, "premium-note")?.text
+    : item.product.premium_notes;
+  const exampleTier = item.tier?.name;
+  const hasSeparateExample = !item.priceCertificate && !item.priceObservation && Boolean(exampleTier || item.product.plan_tiers.length <= 1) &&
+    premiumExamples(item.product, exampleTier).length > 0;
 
   return (
     <TiltCard glare={false} className="h-full rounded-card">
@@ -211,17 +251,28 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
               <p className="mt-0.5 font-grotesk text-base font-bold text-ink">
                 {item.priceDisplay}
               </p>
-              {premiumDetail && (
-                <details>
+              {item.priceSortNote && <p className="mt-1 text-xs font-semibold text-ink-soft">{item.priceSortNote}</p>}
+              {!item.priceObservation && !item.priceSource && <p className="mt-1 text-xs text-ink-soft">此卡未綁定個別來源日期；請核對來源，並非個人報價。</p>}
+              {item.priceObservation && <p className="mt-1 text-xs leading-relaxed text-ink-soft">
+                試算日期：<time dateTime={item.priceObservation.checked}>{item.priceObservation.checked}</time>。{item.priceObservation.scenario} {item.priceObservation.conditions}
+              </p>}
+              {item.priceSource && <p className="mt-1 text-xs text-ink-soft">所列為已核對級別例子，未計徵費或個別核保調整；不是完整系列最低報價。 <a href={publicSourceLink(item.priceSource)?.url ?? `/documents?product=${encodeURIComponent(item.product.id)}`} target="_blank" rel="noreferrer" className="text-jade underline">官方保費表 ↗</a></p>}
+              {(premiumDetail || premiumNote || hasSeparateExample) && (
+                <details onToggle={event => setShowPremiumDetail(event.currentTarget.open)}>
                   <summary className="min-h-11 cursor-pointer py-2 text-sm text-ink">睇保費例子同適用條件</summary>
-                  <p className="text-sm text-ink-soft">{premiumDetail}</p>
+                  {premiumDetail && <p className="text-sm text-ink-soft">{premiumDetail}</p>}
+                  {premiumNote && <p className="mt-2 text-sm text-ink-soft">{premiumNote}</p>}
+                  {showPremiumDetail && hasSeparateExample && <div>
+                    <p className="mt-2 text-sm text-ink-soft">另列此計劃已記錄的保費例子；日期及條件只屬該例子，不代表與上方排序價格相同。</p>
+                    <Suspense fallback={<p className="text-sm">載入保費例子…</p>}><PremiumExample product={item.product} tier={exampleTier} /></Suspense>
+                  </div>}
                 </details>
               )}
             </div>
 
             <PriceCardPoint item={item} />
 
-            {item.tier?.roomType && (
+            {!item.priceCertificate && item.tier?.roomType && (
               <div className="mt-2 flex flex-wrap gap-1 text-[11px]">
                 <span className="rounded border bg-paper-2 px-1.5 py-0.5 font-medium text-ink-soft" style={{ borderColor: "var(--line)" }}>
                   房型：{item.tier.roomType}
@@ -266,14 +317,16 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
               <span>{item.tier ? (selected ? "已加入整款產品" : "比較整款產品") : (selected ? "已加入" : "加入比較")}</span>
             </button>
           </div>
-          {buyUrl && (
+          {item.product.plan_official_urls && !item.tier ? (
+            <Link className="font-bold text-jade underline" to={detailHref + "#pd-tiers"}>分計劃睇官網</Link>
+          ) : buyUrl && (
             <a
               href={buyUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-1 text-xs font-bold text-red hover:underline pt-1"
             >
-              <span>前往保險公司官網即時報價</span>
+              <span>官網資料及查詢</span>
               <ExternalLink size={11} />
             </a>
           )}
@@ -295,7 +348,7 @@ export default function PriceSortedCards({ items, priorities }: { items: FlatPro
   // a daily sample as cheaper than a five-day or annual premium.
   const groups = new Map<string, FlatProductItem[]>();
   for (const item of pricedItems) {
-    const basis = item.priceBasis ?? "換算年費";
+    const basis = item.priceBasis ?? "年繳或按年換算";
     const group = groups.get(basis);
     if (group) group.push(item);
     else groups.set(basis, [item]);
@@ -319,8 +372,8 @@ export default function PriceSortedCards({ items, priorities }: { items: FlatPro
       {quoteItems.length > 0 && (
         <div className="flex flex-col gap-3 pt-4 border-t border-line">
           <div className="flex items-center justify-between text-xs font-bold text-ink-soft">
-            <span>需向保險公司索取報價之計劃 ({quoteItems.length})</span>
-            <span className="text-ink-faint">快照無公開劃一定價</span>
+            <span>未列入價格排序嘅計劃 ({quoteItems.length})</span>
+            <span className="text-ink-faint">條件不同或未取得可比較保費</span>
           </div>
           <div className="grid grid-cols-1 items-stretch gap-4 fold:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {quoteItems.map((item) => (

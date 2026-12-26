@@ -1,12 +1,16 @@
+import { hideUnavailablePremium } from "@/lib/record-state-label";
+import ProductRecordState from "@/components/ProductRecordState";
 import { useMemo } from 'react';
+import PremiumExample from "@/components/premium/PremiumExample";
 import { Link } from 'react-router';
 import { getInsurerColor } from "@/lib/insurer-colors";
 import { X } from 'lucide-react';
 import type { Product } from '@/types/insurance';
-import { repeatsTravelSample } from "@/lib/travel-plan-rows";
-import { compareBenefits } from "./benefit-sources";
+import { repeatsTravelSample, travelPreview } from "@/lib/travel-plan-rows";
+import { compareEvidence } from "./benefit-sources";
 import { BenefitCell } from './BenefitCells';
-import { TravelPlanPrices } from './TravelPlanPrices';
+import { QuoteLink, TravelPlanPrices } from './TravelPlanPrices';
+import { purchaseUrl } from '@/lib/product-availability';
 import { ExclusionThemesCell, ExclusionsCell, KeyTermsCell, PremiumNotesCell, PremiumRangeCell } from '@/components/compare/cells';
 import EvidenceChip from '@/components/EvidenceChip';
 import { useInsuranceData } from '@/providers/InsuranceDataProvider';
@@ -22,7 +26,7 @@ function ProductHeading({ product }: { product: Product }) {
 
 /** On a phone, put every selected product under the same question; no memory-heavy A/B/C tab switching. */
 export default function MobileCompare({ products, onRemove }: { products: Product[]; onRemove?: (id: string) => void }) {
-  const benefits = useMemo(() => compareBenefits(products), [products]);
+  const { benefits, clauses } = useMemo(() => compareEvidence(products), [products]);
   const { generatedAt } = useInsuranceData();
   return <div className="space-y-5">
     <section aria-label="級別及參考保費" className="overflow-hidden rounded-xl border border-line bg-paper">
@@ -31,6 +35,7 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
         <div className="flex items-start justify-between gap-2">
           <Link to={`/product/${product.id}`} className="min-w-0 underline decoration-jade/50 underline-offset-4">
             <ProductHeading product={product} />
+            <ProductRecordState product={product} />
           </Link>
           {onRemove && <button type="button" onClick={() => onRemove(product.id)}
             aria-label={`移除 ${product.product_name_zh || product.product_name}`}
@@ -55,10 +60,10 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
     ))}
     <details className="rounded-xl border border-line bg-paper p-4">
       <summary className="min-h-11 cursor-pointer py-2 text-lg font-bold text-ink">主要條款及自付條件</summary>
-      {products.map(product => (
+      {products.map((product, i) => (
         <div key={product.id} className="space-y-3 border-t border-line py-4">
           <ProductHeading product={product} />
-          <KeyTermsCell product={product} />
+          <KeyTermsCell product={product} sources={clauses[i].key_terms} />
         </div>
       ))}
     </details>
@@ -73,10 +78,10 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
     </section>
     <section className="rounded-xl border border-line bg-paper" aria-label="不保事項比較">
       <h2 className="border-b border-line bg-paper-2 px-4 py-4 text-lg font-bold text-ink">咩情況唔保？</h2>
-      {products.map(product => (
+      {products.map((product, i) => (
         <div key={product.id} className="border-b border-line p-4 last:border-0">
           <ProductHeading product={product} />
-          <ExclusionsCell product={product} />
+          <ExclusionsCell product={product} sources={clauses[i].exclusions} />
         </div>
       ))}
     </section>
@@ -85,8 +90,11 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
       {products.map(product => (
         <div key={product.id} className="border-b border-line p-4 last:border-0">
           <ProductHeading product={product} />
+          {!hideUnavailablePremium(product) && !travelPreview(product) && <PremiumExample product={product} />}
           {!repeatsTravelSample(product) && <PremiumRangeCell product={product} />}
           <PremiumNotesCell product={product} />
+          {product.category !== "travel" && !product.plan_official_urls && purchaseUrl(product) &&
+            <div className="mt-2"><QuoteLink product={product} /></div>}
           <EvidenceChip product={product} generatedAt={generatedAt} className="mt-2" />
           <Link to={`/product/${product.id}`} className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-jade underline">
             核對完整條款及來源

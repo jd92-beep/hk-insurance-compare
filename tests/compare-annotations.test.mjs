@@ -1,3 +1,5 @@
+import { PDF_DOCUMENT_HASHES } from '../src/lib/generated/pdf-manifest.ts';
+import { publicPdfScope } from './helpers/pdf-test-scope.mjs';
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
@@ -7,7 +9,7 @@ import { assessFeature } from "../src/lib/feature-evidence.ts";
 import { featuredMatrix } from "../src/lib/featured-lines.ts";
 import { purchaseUrl } from "../src/lib/product-availability.ts";
 import { deriveCardSellingPoints } from "../src/lib/product-card-data.ts";
-import { repeatsTravelSample, travelPlanRows } from "../src/lib/travel-plan-rows.ts";
+import { additionalTravelQuote, repeatsTravelSample, travelPlanRows, travelPreview } from "../src/lib/travel-plan-rows.ts";
 
 const { products, categories } = JSON.parse(readFileSync("public/data/insurance-data.json"));
 const pick = id => products.find(p => p.id === "travel-" + id);
@@ -28,11 +30,20 @@ test("travel samples use the cited period and tier, not family rates, promo rate
   assert.match(examples[1].note,/直銷折前價/);
   assert.match(examples[0].note,/2024年/);
   assert.match(examples[2].basis,/亞洲/);
-  assert.equal(travelPlanRows(pick("prudential")).rows.length, 2);
-  assert.equal(travelPlanRows(pick("zurich")).rows.filter(r => r.price).length, 1);
+  // Two seven-day options and a separate annual contract. The extended
+  // schedule binds each cell to a different PDF column or page.
+  const pru = pick("prudential");
+  assert.deepEqual(travelPlanRows(pru).rows.map(r => r.name), ["亞洲及指定島嶼單次保障", "全球單次保障", "全年保障"]);
+  assert.deepEqual(travelPreview(pru).rows.filter(r => !r.tariffOnly).map(r => r.noAge), [260, 450, 2130]);
+  const zurich = pick("zurich");
+  assert.deepEqual(travelPlanRows(zurich).rows.map(r => r.name), ["簡易計劃", "綜合計劃", "優越計劃"]);
+  assert.deepEqual(travelPreview(zurich).rows.filter(r => !r.tariffOnly).map(r => r.noAge), [280, 470, 588, 2580, 3180]);
   assert.equal(travelPlanRows(pick("aig")), null);
   assert.deepEqual(travelPlanRows(pick("dah-sing")).rows.map(r => r.name), ["金計劃","鑽石計劃"]);
-  assert.equal(travelPlanRows(pick("chubb")).rows[1].name, "明智計劃 Smart");
+  assert.deepEqual(travelPlanRows(pick("chubb")).rows.map(r => r.name), [
+    "優越計劃", "明智計劃", "廣東及澳門計劃", "環球郵輪計劃", "亞洲郵輪計劃",
+    "環球全年計劃1", "環球全年計劃2", "環球全年計劃3",
+  ]);
   const changed = structuredClone(trio[0]);
   changed.citations[0].claim_summary = changed.citations[0].claim_summary.replace("462","999");
   assert.ok(!travelPlanRows(changed)?.rows.some(r => r.price));
@@ -52,19 +63,24 @@ test("homepage medical tiers stay on shared rows across all three providers and 
 
 test("each common cell has its own approved anchor; distinct services retain separate evidence", () => {
   const rows = compareBenefits(trio);
-  const common = rows.filter(r => !r.standalone);
+  const common = rows.filter(r => r.limits.every(Boolean));
+  for (const key of ["sports-equipment", "golf"]) {
+    const added = rows.find(row => row.key === key);
+    assert.ok(added.entries[2].some(e => e.review && e.page > 0), key);
+  }
   assert.equal(common.length,25);
   for (const row of common) for (const i of [0,1,2]) {
     assert.ok(row.limits[i] && row.entries[i].some(e => e.review && e.page > 0), row.key + " " + i);
   }
-  const extra = rows.find(r => r.standalone);
+  const extra = rows.find(r => r.key === "other-特色保障（單次）");
+  assert.equal(extra.standalone, true);
   for (const p of trio) {
     const data = extra.related[p.id];
     if (p !== trio[2]) assert.ok(data.note);
-    for (const [,link] of data.links) assert.ok(link.startsWith("https://") || existsSync("public"+link.split("#")[0]));
+    for (const [,link] of data.links) assert.ok(link.startsWith("https://") || (publicPdfScope ? PDF_DOCUMENT_HASHES[link.split("#")[0]] : existsSync("public"+link.split("#")[0])));
   }
-  assert.match(trio[2].coverage[24].limit, /70歲或以下/);
-  assert.match(trio[2].coverage[13].limit, /未滿18歲/);
+  assert.match(trio[2].coverage.find(c => c.item === "業餘危險運動及活動保障（單次）").limit, /70歲或以下/);
+  assert.match(trio[2].coverage.find(c => c.item === "手提電話及平板電腦保障（單次）").limit, /未滿18歲/);
 });
 
 test("a negative source check cannot earn a CFAR match or become a selling point", () => {
@@ -86,10 +102,23 @@ test("all eleven categories support topic ranking, tied products stay tied, arch
     const twins = rankCategoryMatches([result[0].product,result[0].product],id,[]);
     assert.ok(twins.every(r=>r.position === 1 && r.tied));
     for (const row of result) {
-      if (["travel-aig","travel-cntaiping","home-fwd","home-china-taiping"].includes(row.product.id))
+      if (["travel-aig","travel-cntaiping","home-china-taiping"].includes(row.product.id))
         assert.equal(row.position,null);
+      if (row.product.id === "home-fwd") assert.ok(row.position > 0);
     }
   }
+});
+
+test("MSIG: annual global and single-trip Asia rates retain distinct, checked sources", () => {
+  const p = structuredClone(trio[2]);
+  const sample = travelPreview(p);
+  assert.deepEqual(sample.rows.map(r => r.noAge), [411,308,237,2426,2092,1151,6065,5231,2877]);
+  assert.deepEqual(sample.rows.filter(r => r.tier === "計劃B").map(r => r.plan),
+    ["計劃B · 單次7日亞洲個人","計劃B · 全年全球個人","計劃B · 全年全球家庭"]);
+  const row = p.premium_sample.rows[3];
+  assert.notEqual(row.source, sample.source);
+  row.source = sample.source;
+  assert.equal(travelPreview(p), null);
 });
 
 test("separate levels keep all cited amounts, individual conditions and same-scope notes", () => {
@@ -107,7 +136,11 @@ test("separate levels keep all cited amounts, individual conditions and same-sco
   assert.match(find("medical")[1].rows[3].label,/香港寬頻/);
   assert.match(find("outbound-alert")[2].rows[1].detail,/12,250/);
   assert.equal(find("cancellation-cfar")[0],null);
-  assert.deepEqual(find("cancellation-cfar")[2].rows.map(r=>r.value),["HK$25,000","不適用","不適用"]);
+  const msig = find("cancellation-cfar")[2];
+  assert.deepEqual(msig.rows.map(r=>[r.label,r.value]), ["單次","全年"].flatMap(scope =>
+    [["計劃A","HK$25,000"],["計劃B","不適用"],["計劃C","不適用"]].map(([name, value]) => [scope+" · "+name, value])));
+  assert.match(msig.notes[0], /單次：.*50%.*保險期開始前/);
+  assert.match(msig.notes[1], /全年：.*50%.*保險期開始前/);
   const money = s => new Set([...s.matchAll(/HK\$([\d,]+(?:／[\d,]+)*)/g)].flatMap(m=>m[1].split("／")));
   let converted = 0;
   for (const row of rows) row.tiers.forEach((layout,i) => {
@@ -117,11 +150,52 @@ test("separate levels keep all cited amounts, individual conditions and same-sco
     assert.ok(layout.rows.every(r => r.label && r.value));
     assert.equal(layout.rows.length,new Set(layout.rows.map(r => r.label)).size);
   });
-  assert.equal(converted,66);
+  assert.deepEqual(find("cruise")[0].rows.map(r => r.value), ["不適用","不適用","取消或阻礙 HK$50,000"]);
+  // The two AXA channels now have separate, cited follow-up caps as well.
+  assert.equal(converted,103);
   const changed = structuredClone(trio);
   const entry = changed[0].coverage[14];
   entry.limit = entry.limit.replace("30,000","32,000");
   const rerendered = compareBenefits(changed).find(r => r.key==="curtailment");
   assert.doesNotMatch(JSON.stringify(rerendered.tiers[0]),/30,000/);
   assert.match(rerendered.limits[0],/32,000/);
+});
+
+test("AXA: one row per reviewed channel and tier; delay thresholds and caps stay on the right contract", () => {
+  const product = pick("axa");
+  const rows = compareBenefits([product]);
+  const row = key => rows.find(r => r.key === key);
+  const levels = key => row(key).tiers[0];
+  const values = key => levels(key).rows.map(r => r.value);
+  const labels = ["直銷 · 至尊", "直銷 · 至悠", "直銷 · 至樂", "香港寬頻 · 計劃1", "香港寬頻 · 計劃2"];
+  for (const key of ["medical","follow-up-medical","cancellation","baggage","trip-delay","trip-rearrangement"]) {
+    assert.deepEqual(levels(key).rows.map(r => r.label), labels);
+    const entries = row(key).entries[0];
+    assert.equal(entries.length, 2);
+    assert.match(entries[0].url, /n-h901-stv0324d-v1\.pdf#page=/);
+    assert.match(entries[1].url, /w-h936-stv1124-v1\.pdf#page=/);
+    assert.ok(entries.every(e => e.review));
+    assert.equal(levels(key).notes.length, 2);
+  }
+  assert.deepEqual(values("follow-up-medical"), ["醫療上限的10%","醫療上限的10%","醫療上限的10%","醫療上限的2%","醫療上限的2%"]);
+  assert.deepEqual(values("cancellation"), ["HK$50,000","HK$25,000","不保","HK$15,000","HK$30,000"]);
+  assert.deepEqual(values("baggage"), ["HK$15,000","HK$8,000","HK$3,000","HK$1,000","HK$3,000"]);
+  assert.match(levels("baggage").notes[0], /自負額20%/);
+  assert.match(levels("baggage").notes[1], /自負額25%/);
+  assert.ok(levels("trip-delay").notes.every(s => s.includes("至少6小時")));
+  assert.ok(levels("trip-rearrangement").notes.every(s => /超過6小時.*剛滿6小時須核實.*取消.*經濟客位.*每程一次/.test(s)));
+  assert.ok(row("trip-rearrangement").supplemental[0].some(r => r.page === 65 && r.item.startsWith("直銷")));
+  assert.ok(row("trip-rearrangement").supplemental[0].some(r => r.page === 21 && r.item.startsWith("香港寬頻")));
+  assert.equal(levels("hospital-cash").rows.length, 3);
+  assert.match(levels("hospital-cash").notes[0], /返抵香港.*超過24小時/);
+  assert.match(levels("cruise").notes[0], /超過6小時/);
+  assert.match(levels("compassionate-visit").notes[0], /一名親屬或朋友/);
+  assert.deepEqual(additionalTravelQuote(product), { channel: "香港寬頻", plans: ["計劃1", "計劃2"], url: "https://www.hkbn.net/personal/travelinsurance/tc" });
+  assert.equal(additionalTravelQuote({ ...product, source_urls: [] }), null);
+  assert.equal(additionalTravelQuote({ ...product, record_status: "archived" }), null);
+  assert.equal(additionalTravelQuote(pick("blue-cross")), null);
+  const changed = structuredClone(product);
+  changed.coverage[5].limit = changed.coverage[5].limit.replace("500,000", "777,777");
+  assert.equal(additionalTravelQuote(changed), null);
+  assert.equal(compareBenefits([changed]).find(r => r.key === "medical").tiers[0], null);
 });

@@ -5,10 +5,16 @@ import { inspectAttr } from 'plugin-inspect-react-code'
 
 import { onRequest as vhisPremium, VHIS_PREMIUM_ROUTE } from "./functions/api/vhis-premium/[cert].ts"
 
-const vhisPremiumMiddleware: Connect.NextHandleFunction = async (req, res, next) => {
-  if (!req.url?.startsWith(VHIS_PREMIUM_ROUTE)) return next();
+import { privatePreview } from './scripts/vhis_private_preview.ts'
+import { onRequest as legacyDocument } from './functions/docs/brochures/[file].ts'
+
+const documentMiddleware = (isPublic: boolean): Connect.NextHandleFunction => async (req, res, next) => {
+  if (!req.url) return next();
+  const premium = req.url.startsWith(VHIS_PREMIUM_ROUTE);
+  if (!premium && !(isPublic && req.url.startsWith('/docs/brochures/'))) return next();
+  const handler = premium ? (isPublic ? vhisPremium : privatePreview) : legacyDocument;
   try {
-    const response = await vhisPremium({
+    const response = await handler({
       request: new Request(new URL(req.url, "http://localhost"), { method: req.method }),
     });
     res.statusCode = response.status;
@@ -28,8 +34,10 @@ export default defineConfig({
     react(),
     {
       name: "vhis-official-premium-preview",
-      configureServer: server => { server.middlewares.use(vhisPremiumMiddleware); },
-      configurePreviewServer: server => { server.middlewares.use(vhisPremiumMiddleware); },
+      configureServer: server => {
+        server.middlewares.use(documentMiddleware(server.config.env.VITE_PDF_DELIVERY === "official"));
+      },
+      configurePreviewServer: server => { server.middlewares.use(documentMiddleware(true)); },
     },
   ],
   server: {
@@ -41,6 +49,8 @@ export default defineConfig({
     },
   },
   build: {
+    // Allowlisted assets only: a local checkout may contain private verification copies.
+    copyPublicDir: false,
     // Critical path is the shell entry + CSS; large route/pdf chunks stay lazy.
     chunkSizeWarningLimit: 550,
     rollupOptions: {

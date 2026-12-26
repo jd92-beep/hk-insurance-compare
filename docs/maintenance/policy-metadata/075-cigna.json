@@ -1,0 +1,352 @@
+{
+  "/docs/brochures/cigna-vhis-flexi-0726-tc.pdf": {
+    "sha256": "328f6e845f8acd6bb74bcfffca860cb918c24a73ebfe1ca33824a8b959f5840c",
+    "role": "brochure",
+    "version": "CA/Brochure/0033/0726_C_GI · 內附2026-07-01費表",
+    "effective_date": null,
+    "note": "p.3註9寫30日，優越中英文合約均為31日。p.17續費寬限期寫一個月，條款為30日。p.20–31費表與標準冊p.6–17逐頁文字一致。"
+  },
+  "/docs/brochures/cigna-vhis-standard-0725-tariff-0726-tc.pdf": {
+    "sha256": "42e98caff02b837b81b214406ceb34e82eaddde6d4d823c36f376ed053dbc0fe",
+    "role": "brochure",
+    "version": "CA/Brochure/0033/0725_C_Standard_Website · 內附2026-07-01費表",
+    "effective_date": null,
+    "note": "冊子版本碼0725不等於費表日期。p.8–17覆核全系列0–99歲年費及月費共3,640個可比金額。0–17吸煙欄為橫線，政府表複印另一價。p.3寬限期稱一個月，合約為30日。"
+  },
+  "/docs/brochures/cigna-vhis-superior-15k-02-000-06-en.pdf": {
+    "sha256": "0f8c506baa6c608d9be76f72f47bfcfa654e12e4d1cd6e12511149e55872bc26",
+    "role": "policy",
+    "version": "F00016-02-000-06 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/campaign/2026-q4-vhis-extra-premium-discount-tnc-tc.pdf": {
+    "role": "other",
+    "cross_check_for": "medical-cigna",
+    "version": "自願醫保推廣（2026年12月1日至31日，另有繕發限期）",
+    "sha256": "d545606bbd4a1b46cdf94124090b05f5ffc43b7f640cf7db8195953ad5b50f8a",
+    "checked_at": "2026-12-24",
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/",
+    "pages": [
+      1,
+      2
+    ],
+    "note": "僅合資格F00016非零自付額，限期、渠道及次年多人條件不同。並非合約保證或所有級別折扣；標準費率未扣除。",
+    "effective_date": "2026-12-01"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/en/product/vhis/Cigna-VHIS-FP(Superior)_E.pdf": {
+    "sha256": "81afa6ac305f92513b39c62173cc0e82f6b8f78f8aaeceb5ab600df8a296affe",
+    "role": "brochure",
+    "version": "信諾自願醫保靈活計劃英文冊 · 2026年7月費表",
+    "effective_date": null,
+    "note": "英文冊 p.4 註9同樣寫續保前30日；按正式中英文合同31日。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      4
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00012-01-000-03-PlanDoc-c.pdf": {
+    "sha256": "30f5569103fd70db2a1fbd3aa595e31f3b21692c3394f7858baeeca36e8458aa",
+    "role": "policy",
+    "version": "F00012-01-000-03 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.35，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。附加醫療年限額15萬，日症例外，勿沿用舊版20%共同保險。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00012",
+    "pages": [
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-01-000-06-PlanDoc-c.pdf": {
+    "sha256": "13a976d1f73c3be42405764c64ab7cb2887d0ce7ac0fce4d8400e98b63f5c9f0",
+    "role": "policy",
+    "version": "F00016-01-000-06 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-01-000-06-PlanDoc-e.pdf": {
+    "sha256": "9b02d364e560859c51409a3898332361096183bfde9f7fa7529c4bb7b389688d",
+    "role": "policy",
+    "version": "F00016-01-000-06 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-02-000-06-PlanDoc-c.pdf": {
+    "sha256": "5953a603c2fbd537fe9cb6083146054206a57cd8cfa818a5d772d0ff6cbb9974",
+    "role": "policy",
+    "version": "F00016-02-000-06 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-03-000-06-PlanDoc-c.pdf": {
+    "sha256": "b11b9884d573ece1f113239061bfbffc45a972e2f5d47c853bae2576d52e4fe5",
+    "role": "policy",
+    "version": "F00016-03-000-06 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-03-000-06-PlanDoc-e.pdf": {
+    "sha256": "5f3ac162941d562d9bebf6097d7069450e2b7937ed6cda67cf4bdcc4de582549",
+    "role": "policy",
+    "version": "F00016-03-000-06 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-04-000-06-PlanDoc-c.pdf": {
+    "sha256": "6b85b3fda3351fbb156f95b4f2c77ffafc66b2e446aafc7e6e9e23fc72c3e6a2",
+    "role": "policy",
+    "version": "F00016-04-000-06 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-04-000-06-PlanDoc-e.pdf": {
+    "sha256": "788d6c308e135a9e63a65bc2c57f6043d4c4d62a226eca2305f6855c92d66e77",
+    "role": "policy",
+    "version": "F00016-04-000-06 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-05-000-05-PlanDoc-c.pdf": {
+    "sha256": "6dc20fcbecbeedf49e23854a11538b6c0798e8f6930bfd73ce3c309a388954d9",
+    "role": "policy",
+    "version": "F00016-05-000-05 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-05-000-05-PlanDoc-e.pdf": {
+    "sha256": "f979f5cdeb632ce4690ebe876ca79b0109f9bbf8823540647de17f7c0fffb209",
+    "role": "policy",
+    "version": "F00016-05-000-05 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-06-000-04-PlanDoc-c.pdf": {
+    "sha256": "fff456ca886ed7d4640901ef4e312aaa4a6bd9f573ac11678ec01ed96b421484",
+    "role": "policy",
+    "version": "F00016-06-000-04 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-06-000-04-PlanDoc-e.pdf": {
+    "sha256": "b2d71f68abb596739559c6b04037f4444ee3849a672326d0a2fd9fd2766dd2a7",
+    "role": "policy",
+    "version": "F00016-06-000-04 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-07-000-04-PlanDoc-c.pdf": {
+    "sha256": "b4cbc10d2f79296963bc990485d7c09f5500c7b1817e87c8ed10f654cc3e15d7",
+    "role": "policy",
+    "version": "F00016-07-000-04 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-07-000-04-PlanDoc-e.pdf": {
+    "sha256": "d2d6050bde38ad13fe6e161165c78e3f41c41d18cedf11aa9e0ff6ca9b334fce",
+    "role": "policy",
+    "version": "F00016-07-000-04 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-08-000-04-PlanDoc-c.pdf": {
+    "sha256": "bff333fd599d1192eb221a3da4d11751adf81d139e83ac588cf810b1880f621a",
+    "role": "policy",
+    "version": "F00016-08-000-04 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.38，十份繁中官方文件與對應政府檔逐一同雜湊。另核2022-03-01增值稅及2023-04-01醫院定義補充。p.27減少或移除自付費31日，內地三級醫院，勿混用舊版。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      27,
+      30,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/F00016-08-000-04-PlanDoc-e.pdf": {
+    "sha256": "13976895a0a1d88a25bd7b7f309823d39c3930f45c05d1561b987a4f48d2fafa",
+    "role": "policy",
+    "version": "F00016-08-000-04 優越英文版（Flexi Plan Superior）",
+    "effective_date": "2026-07-01",
+    "note": "英文批注 p.33：60至85歲每隔五歲生日緊隨的續保日前不多於31日可申請免核保降低或移除自付費，一生一次。公司中英文冊寫30日，本欄按合約。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "F00016",
+    "pages": [
+      33
+    ],
+    "source_url": "https://www.cigna.com.hk/en/medical-insurance/vhis/flexi-superior",
+    "checked_at": "2026-12-24"
+  },
+  "https://www.cigna.com.hk/iwov-resources/docs/vhis/plan-list/S00031-01-000-02-PlanDoc-c.pdf": {
+    "sha256": "d51db3da6ad1a85ac63e539fcba4b6398ab0e664d597e721a820373d4ed0fd2d",
+    "role": "policy",
+    "version": "S00031-01-000-02 信諾環球中文版（現行新單）",
+    "effective_date": "2026-07-01",
+    "note": "年度限額 p.26，十份繁中官方文件與對應政府檔逐一同雜湊。",
+    "cross_check_for": "medical-cigna",
+    "compared_to": "S00031",
+    "pages": [
+      26,
+      27
+    ],
+    "source_url": "https://www.cigna.com.hk/zh-hant/medical-insurance/vhis/plan-list",
+    "checked_at": "2026-12-24"
+  }
+}

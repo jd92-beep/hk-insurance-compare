@@ -1,3 +1,4 @@
+import { requiresPrivatePdf } from './helpers/pdf-test-scope.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { evidenceEntries } from '../src/lib/pdf-evidence.ts';
@@ -21,7 +22,7 @@ test('unchanged bytes pass while replaced or non-PDF payloads fail closed',async
  await assert.rejects(verifyPdfBytes(new TextEncoder().encode('<html>fallback</html>'),digest(tiny)),/並非 PDF/);
  await assert.rejects(verifyPdfBytes(tiny,''),/指紋/);
 });
-test('manifest exactly covers the current checked-in mirror corpus',()=>{
+test('manifest exactly covers the current checked-in mirror corpus', { skip: requiresPrivatePdf }, ()=>{
  execFileSync(process.execPath,['scripts/build_pdf_manifest.mjs','--check']);
  const mirrors = readdirSync('public/docs/brochures', {withFileTypes:true})
    .filter(file => file.isFile() && /\.pdf$/i.test(file.name))
@@ -29,7 +30,7 @@ test('manifest exactly covers the current checked-in mirror corpus',()=>{
    .sort();
  assert.deepEqual(Object.keys(PDF_DOCUMENT_HASHES).sort(),mirrors);
 });
-test('network loading returns the exact verified bytes and forwards cancellation',async t=>{
+test('network loading returns the exact verified bytes and forwards cancellation', { skip: requiresPrivatePdf }, async t=>{
  const [url,hash]=Object.entries(PDF_DOCUMENT_HASHES)[0];
  const raw=readFileSync(`public${url}`); assert.equal(digest(raw),hash);
  const controller=new AbortController(); let received;
@@ -44,7 +45,7 @@ test('unlisted files and aborted requests do not contact a server',async t=>{
  const c=new AbortController();c.abort();await assert.rejects(loadVerifiedPdf(Object.keys(PDF_DOCUMENT_HASHES)[0],c.signal));
  assert.equal(called,0);
 });
-test('tampered real mirror is rejected before the PDF renderer receives it',async t=>{
+test('tampered real mirror is rejected before the PDF renderer receives it', { skip: requiresPrivatePdf }, async t=>{
  const url=Object.keys(PDF_DOCUMENT_HASHES)[0];const raw=readFileSync(`public${url}`);
  t.mock.method(globalThis,'fetch',async()=>new Response(Buffer.concat([raw,Buffer.from('changed')])));
  await assert.rejects(loadVerifiedPdf(url,new AbortController().signal),/版本不符/);

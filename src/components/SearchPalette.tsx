@@ -1,4 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import ProductRecordState from "@/components/ProductRecordState";
+import { recordStateLabel } from "@/lib/record-state-label";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Command } from "cmdk";
 import { BookOpen, Building2, FileText, GraduationCap, LayoutGrid, MapPin, Search, X } from "lucide-react";
@@ -7,7 +9,7 @@ import { useCategories, useInsuranceData, useInsurers, useProducts } from "@/pro
 import { useSearch } from "@/providers/SearchProvider";
 import { getLenis } from "@/lib/lenis";
 import { matchesSearchQuery } from "@/lib/search-query";
-import { isReferenceOnlyProduct } from "@/lib/product-availability";
+import { isReferenceOnlyProduct, pendingIdentity } from "@/lib/product-availability";
 import { insurerDetailPath } from "@/lib/insurer-catalogue";
 import {
   EDUCATION_GROUP_HEADING,
@@ -151,8 +153,11 @@ export default function SearchPalette() {
             </Command.Group>}
             {!!results.products.length && <Command.Group heading="保險產品" className={groupHeadingClass}>
               {results.products.slice(0, 12).map(p => <Command.Item key={p.id} value={`prod-${p.id}`} onSelect={() => go(`/product/${encodeURIComponent(p.id)}`)} className={rowStyle}>
-                <FileText size={16} className="shrink-0" aria-hidden="true" /><span className="min-w-0 flex-1"><span className="block leading-relaxed">{p.product_name_zh || p.product_name}</span><span className="text-xs text-ink-faint">{p.insurer_zh} · {categories.find(c => c.id === p.category)?.name_zh ?? p.category}</span></span>
-                {isReferenceOnlyProduct(p) && <span className="chip shrink-0 bg-paper-3 text-[10px] text-ink-faint">舊資料／暫不作新投保參考</span>}
+                <FileText size={16} className="shrink-0" aria-hidden="true" /><span className="min-w-0 flex-1"><span className="block leading-relaxed">{p.product_name_zh || p.product_name}</span><span className="block text-xs text-ink-faint">{p.insurer_zh} · {categories.find(c => c.id === p.category)?.name_zh ?? p.category}</span>
+                  {recordStateLabel(p) && <span className="mt-1 block"><ProductRecordState product={p} /></span>}
+                  {p.plan_tiers?.some(t => /只供(?:現有保單)?續保/.test(t) && !/歲[^；。]{0,12}只供(?:現有保單)?續保/.test(t)) && <span className="mt-1 block text-xs font-semibold text-ink-soft">有計劃或級別只供現有保單續保，請核對所選級別。</span>}
+                </span>
+                {isReferenceOnlyProduct(p) && !pendingIdentity(p) && <span className="chip shrink-0 bg-paper-3 text-[10px] text-ink-faint">舊資料／暫不作新投保參考</span>}
               </Command.Item>)}
             </Command.Group>}
             {!!education.length && (

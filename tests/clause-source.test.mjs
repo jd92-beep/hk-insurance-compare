@@ -1,10 +1,32 @@
 import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { clauseSourceLinks } from '../src/components/product/citation/clause-source.ts';
 import { resolveEvidence } from '../src/lib/pdf-evidence.ts';
 import { PDF_DOCUMENT_HASHES } from '../src/lib/generated/pdf-manifest.ts';
 
 const query = (link) => new URL(link.href, 'https://example.test').searchParams;
+
+test('cross-page benefit links open the condition, never a different certificate or an unreviewed quote', () => {
+  const data = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url), 'utf8'));
+  const product = data.products.find(p => p.id === 'medical-axa');
+  const { supplements } = clauseSourceLinks(product);
+  assert.ok(supplements.size >= 96);
+  const [index, [link]] = supplements.entries().next().value;
+  const row = product.coverage[index];
+  const { entry } = resolveEvidence(product, query(link));
+  assert.equal(entry.kind, 'citation');
+  assert.equal(entry.page, link.page);
+  assert.equal(entry.url.split('#')[0], row.source_url.split('#')[0]);
+  assert.notEqual(link.page, row.page);
+  assert.match(link.summary, /24小時|醫療疏忽|跟進門診/);
+  const wrong = structuredClone(product);
+  wrong.coverage[index].source_url = '/docs/different.pdf';
+  assert.equal(clauseSourceLinks(wrong).supplements.has(index), false);
+  const edited = structuredClone(product);
+  edited.citations[entry.index].quote += 'changed';
+  assert.equal(clauseSourceLinks(edited).supplements.has(index), false);
+});
 const citation = (claim_field, claim_summary, url = 'https://example.test/policy.pdf#page=7') => ({
   claim_field,
   claim_summary,
@@ -113,4 +135,92 @@ test('a PDF needs its explicit physical page while an HTML reference can have no
   }
   const web = { ...citation('key_terms', claim, 'https://example.test/terms#conditions'), page: null };
   assert.equal(clauseSourceLinks({ ...product, citations: [web] }).key_terms[0].exact, true);
+});
+
+test('separate tariff and policy with same page number require two exact approvals', () => {
+  const data = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url), 'utf8'));
+  const product = data.products.find(p => p.id === 'motor-aig');
+  for (const [index, amount, text] of [[6, 'HK$500', 'Rental Car'], [7, 'HK$4,000', 'Windscreen Protection']]) {
+    const links = clauseSourceLinks(product).supplements.get(index);
+    const link = links.find(s => s.summary.includes(amount));
+    const { entry } = resolveEvidence(product, query(link));
+    assert.ok(entry.quote.includes(text));
+    assert.match(entry.url, /auto-select-brochure/);
+    assert.match(product.coverage[index].source_url, /private-motor-policy/);
+    assert.equal(product.coverage[index].page, link.page);
+    assert.equal(link.page, 3);
+    const reject = fn => {
+      const mutated = structuredClone(product);
+      fn(mutated);
+      assert.ok(!clauseSourceLinks(mutated).supplements.get(index)?.some(s => s.summary.includes(amount)));
+    };
+    reject(p => { p.coverage[index].limit += ' changed'; });
+    reject(p => { p.coverage[index].quote += ' changed'; });
+    reject(p => { p.coverage[index].source_url = entry.url; });
+    reject(p => { p.citations[entry.index].quote += ' changed'; });
+    reject(p => { p.citations[entry.index].claim_field = 'coverage[8]'; });
+    reject(p => { p.plan_tiers = ['changed']; });
+  }
+});
+
+
+test('reviewed clause groups bind a unique location for every passage, including two on the same page', () => {
+  const { products } = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url)));
+  const pins = JSON.parse(readFileSync(new URL('../src/lib/generated/reviewed-clause-links.json', import.meta.url)));
+  assert.ok(pins['medical-aia']['key_terms[6]']);
+  let repeatedPage = false;
+  for (const [id, fields] of Object.entries(pins)) {
+    const p = products.find(p => p.id === id);
+    const rows = clauseSourceLinks(p);
+    for (const [field, stamps] of Object.entries(fields)) {
+      const [, name, index] = /^(key_terms|exclusions)\[(\d+)\]$/.exec(field);
+      const source = rows[name][index];
+      assert.ok(source.exact && source.related?.length, id + ':' + field);
+      const links = [source, ...source.related];
+      assert.equal(links.length, stamps.length);
+      assert.equal(new Set(links.map(l => l.href)).size, links.length);
+      const pages = new Set();
+      for (const link of links) {
+        const pos = Number(query(link).get('entry'));
+        const ref = p.citations[pos];
+        assert.equal(ref.claim_field, field);
+        if (link !== source) {
+          assert.equal(link.page, ref.page);
+          assert.equal(link.document, ref.document);
+          assert.equal(link.external, ref.url.startsWith('https:'));
+        }
+        if (ref.page && pages.has(ref.url)) repeatedPage = true;
+        pages.add(ref.url);
+      }
+    }
+  }
+  assert.ok(repeatedPage);
+});
+
+test('AIA: link the actual deductible, waiver, and both language versions; fail closed on an incomplete group', () => {
+  const { products } = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url)));
+  const p = products.find(p => p.id === 'medical-aia');
+  const find = product => clauseSourceLinks(product).key_terms[6];
+  const main = find(p);
+  const entries = [main, ...main.related].map(l => resolveEvidence(p, query(l)).entry);
+  assert.deepEqual(entries.map(e => e.page), [44, 20, 38, null, null]);
+  assert.match(entries[0].quote, /3,125.*75歲.*書面建議/);
+  assert.match(entries[1].quote, /首九十.*已察覺或理應察覺/);
+  assert.match(entries[2].quote, /惡性癌及原位癌/);
+  assert.match(entries[3].url, /zh-hk/);
+  assert.match(entries[3].quote, /3,150/);
+  assert.match(entries[4].url, /\/en\//);
+  assert.match(entries[4].quote, /3,125/);
+  for (const mutate of [
+    p => { p.citations[entries[1].index].quote += ' changed'; },
+    p => { p.citations[entries[3].index].url = entries[4].url; },
+    p => { p.citations[entries[4].index].claim_field = 'key_terms[7]'; },
+    p => { p.key_terms[6] = p.key_terms[7]; },
+    p => { p.citations.splice(entries[1].index, 1); },
+  ]) {
+    const changed = structuredClone(p);
+    mutate(changed);
+    assert.equal(find(changed).exact, false);
+    assert.equal(find(changed).related, undefined);
+  }
 });

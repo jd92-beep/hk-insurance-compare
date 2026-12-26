@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import {
   HOW_WE_RANK,
   HOW_WE_RANK_POINTS,
@@ -35,52 +35,46 @@ const ALLOWED_OFFICIAL_HOSTS = [
 
 const readSrc = (relative) => readFileSync(relative, 'utf8');
 
-test('how-we-rank defaults to summary-hit sort and bans sponsored / lead / suitability claims', () => {
+test('ranking methodology describes actual ordering without unsupported relationship claims', () => {
   assert.equal(HOW_WE_RANK.defaultSortId, 'default');
-  assert.equal(HOW_WE_RANK.defaultSortLabel, '摘要命中排序');
-  assert.ok(HOW_WE_RANK.defaultSortShort.includes('摘要命中'));
-  assert.ok(HOW_WE_RANK.defaultSortShort.includes('非贊助'));
-  assert.equal(HOW_WE_RANK.isSponsored, false);
-  assert.equal(HOW_WE_RANK.hasLeadForms, false);
-  assert.equal(HOW_WE_RANK.sellsData, false);
-  assert.equal(HOW_WE_RANK.hasSuitabilityScores, false);
-  assert.ok(HOW_WE_RANK.alwaysVisibleLead.includes('摘要命中排序'));
-  assert.ok(HOW_WE_RANK.alwaysVisibleLead.includes('唔係贊助'));
+  assert.equal(HOW_WE_RANK.defaultSortLabel, '預設排列');
+  assert.match(HOW_WE_RANK.alwaysVisibleLead, /目錄次序/);
+  assert.match(HOW_WE_RANK.alwaysVisibleLead, /命中數/);
+  assert.match(HOW_WE_RANK.alwaysVisibleLead, /唔係適合度/);
+  assert.match(SORT_METHODOLOGY.find(x => x.id === 'default').explanation, /同分.*公開保費/);
+  assert.match(SORT_METHODOLOGY.find(x => x.id === 'fit-score').explanation, /未揀項目.*全部項目/);
   for (const option of SORT_METHODOLOGY) {
-    assert.equal(option.sponsored, false);
     assert.ok(!/最適合|保證批核|保證必賠/.test(option.label + option.explanation));
   }
   assert.ok(HOW_WE_RANK_POINTS.length >= 4);
   const joined = HOW_WE_RANK_POINTS.map((p) => p.title + p.body).join('\n');
-  assert.ok(joined.includes('唔賣資料') || joined.includes('唔會將'));
-  assert.ok(joined.includes('適合度') || joined.includes('最適合'));
-  assert.ok(joined.includes('摘要命中'));
+  assert.match(joined, /摘要命中/);
+  assert.match(joined, /適合度/);
 });
 
-test('trust panel promises no accounts, no phone capture, official links only', () => {
+test('trust panel describes browsing and uses official education links', () => {
   const promiseText = TRUST_PANEL.promises.map((p) => p.title + p.body).join('\n');
-  assert.ok(promiseText.includes('唔使開戶口'));
-  assert.ok(/唔收電話|lead form|電話/.test(promiseText));
-  assert.ok(promiseText.includes('唔賣資料') || promiseText.includes('唔銷售'));
+  assert.match(promiseText, /唔使開戶口/);
+  assert.match(promiseText, /毋須輸入電話或電郵/);
+  assert.match(promiseText, /核對保障同限制/);
   for (const link of OFFICIAL_EDU_LINKS) {
     assert.ok(isOfficialEduHref(link.href), `${link.href} must be official`);
     const host = new URL(link.href).hostname;
-    assert.ok(
-      ALLOWED_OFFICIAL_HOSTS.some((allowed) => host === allowed || host.endsWith(allowed) || allowed.endsWith(host)),
-      `unexpected official host ${host}`,
-    );
+    assert.ok(ALLOWED_OFFICIAL_HOSTS.some((allowed) => host === allowed || host.endsWith(allowed) || allowed.endsWith(host)), `unexpected official host ${host}`);
     assert.ok(link.href.startsWith('https://'));
   }
-  const required = ['vhis.gov.hk', 'education.ia.org.hk', 'icb.org.hk', 'ifec.org.hk', 'consumer.org.hk'];
-  for (const needle of required) {
+  for (const needle of ['vhis.gov.hk', 'education.ia.org.hk', 'icb.org.hk', 'ifec.org.hk', 'consumer.org.hk'])
     assert.ok(OFFICIAL_EDU_LINKS.some((l) => l.href.includes(needle)), `missing official link ${needle}`);
-  }
 });
 
-test('VHIS fraud warning trusts only official vhis.gov.hk / IA domains', () => {
+test('VHIS fraud warning distinguishes scheme, insurance education and IRD tax guidance', () => {
   assert.ok(VHIS_FRAUD_WARNING.body.includes('www.vhis.gov.hk'));
   assert.ok(VHIS_FRAUD_WARNING.trustedHostLabels.some((label) => label.includes('vhis.gov.hk')));
   assert.ok(VHIS_FRAUD_WARNING.trustedHostLabels.some((label) => label.includes('ia.org.hk') || label.includes('保監局')));
+  assert.ok(VHIS_FRAUD_WARNING.trustedHrefs.includes('https://www.ird.gov.hk/chi/faq/vhis_qp.htm'));
+  assert.ok(isTrustedVhisHost('www.ird.gov.hk'));
+  assert.equal(isTrustedVhisHost('www.ird.gov.hk.example.com'), false);
+  for (const href of VHIS_FRAUD_WARNING.trustedHrefs) assert.ok(isOfficialEduHref(href));
   assert.ok(isTrustedVhisHost('www.vhis.gov.hk'));
   assert.ok(isTrustedVhisHost('education.ia.org.hk'));
   assert.equal(isTrustedVhisHost('vhis-gov.hk.example.com'), false);
@@ -208,6 +202,35 @@ test('source modules keep honesty language and education group label', () => {
   assert.ok(guides.includes('TrustPanel'));
   assert.ok(guides.includes('MedicalPathCompare'));
   assert.ok(intents.includes('旅遊不保事項'));
-  assert.ok(trust.includes('摘要命中排序'));
+  assert.ok(trust.includes('摘要命中'));
   assert.ok(!/get_quote|lead_form|phoneNumber|phone_capture/i.test(trust + trustPanel + howWeRank));
+});
+
+
+test('public trust copy does not assert unknown fees, relationships or operator licensing', () => {
+  const files = [
+    'src/pages/About.tsx', 'src/components/Footer.tsx', 'src/components/about/DisclaimerCard.tsx',
+    'src/components/trust/TrustPanel.tsx', 'src/components/trust/HowWeRankCard.tsx',
+    'src/components/guides/guides-data.ts', 'src/lib/trust-methodology.ts', 'index.html',
+  ];
+  const staticFiles = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const path = `${dir}/${entry.name}`;
+    if (entry.isDirectory()) return ['data', 'docs'].includes(entry.name) ? [] : staticFiles(path);
+    return /\.(?:html|jsonld|xml|webmanifest|txt)$/i.test(entry.name) ? [path] : [];
+  });
+  files.push(...staticFiles('public'));
+  const forbidden = [
+    /(?:唔|不|無|冇|沒有)(?:會|再|向[^，。]{0,12})?(?:收|做|有|收取)[^，。]{0,10}(?:轉介費|佣金|保費)/,
+    /(?:唔|不|無|冇|沒有)(?:係|屬|受)?(?:持牌|贊助|商業排序|付費置頂)/,
+    /(?:唔|不|無|冇|沒有)(?:賣|銷售)(?:保險|資料)/,
+    /(?:唔|不|無|冇|沒有)(?:會|做|提供|收集)?(?:轉介|留資表單|lead\s*form)/i,
+    /(?:no|not|never)\s+(?:paid|sponsored|commission|referrals?|affiliat)/i,
+    /(?:與保險公司無從屬關係|不受贊助|非贊助|唔係中介人|不持牌)/,
+  ];
+  for (const file of files) {
+    const text = readSrc(file);
+    for (const pattern of forbidden) assert.doesNotMatch(text, pattern, file);
+  }
+  assert.match(readSrc('src/components/Footer.tsx'), /唔提供個人投保建議/);
+  assert.match(readSrc('src/components/about/DisclaimerCard.tsx'), /唔提供個人投保建議/);
 });

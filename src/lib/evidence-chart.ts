@@ -1,3 +1,5 @@
+import { eligibleClaimIndices } from "./claim-source-eligibility.ts";
+import { eligibleForRanking } from "./product-availability.ts";
 import type { Product } from "../types/insurance";
 import { comparableAmount } from "./comparable-amount.ts";
 import type { ComparableAmount } from "./comparable-amount.ts";
@@ -38,6 +40,12 @@ export function limitRows(products: Product[], metric: string): LimitRow[] {
     const { row, index } = matching[0];
     const raw = row.limit?.trim() || "未提供限額";
     const common = { ...base, coverageIndex: index, raw };
+    // Raw summaries remain visible; unknown, historical or unreviewed evidence
+    // must not become a numeric bar or an asserted unlimited benefit.
+    if (!eligibleForRanking(product))
+      return { ...common, raw: `參考記錄，不作數值比較（網站摘要：${raw}）`, status: "unsupported", amount: null };
+    if (!eligibleClaimIndices(product).coverage.has(index))
+      return { ...common, raw: `來源待核（網站摘要：${raw}）`, status: "unsupported", amount: null };
     if (/^(?:(?:每年|每保單年度|終身|年度)\s*)?(?:無上限|不設上限|unlimited)(?:[\s（(;；]|$)/i.test(raw.normalize("NFKC").trim())) return { ...common, status: "unlimited", amount: null };
     const amount = comparableAmount(raw);
     if (!amount) return { ...common, status: "unsupported", amount: null };

@@ -8,11 +8,11 @@ import { sourceHref } from '../src/lib/pdf-evidence.ts';
 const products = JSON.parse(readFileSync('public/data/insurance-data.json', 'utf8')).products;
 
 test('a premium not marked available cannot become a sortable price', () => {
-  const home = { ...products.find(p => p.id === 'home-prudential'), premium_available: false, premium_range: '基本保障每年 HK$680–2,780', premium_notes: '' };
+  const home = { ...products.find(p => p.id === 'home-prudential'), premium_example_basis: undefined, premium_available: false, premium_range: '基本保障每年 HK$680–2,780', premium_notes: '' };
   assert.equal(extractItemPrice(home).numericPrice, null);
   assert.equal(flattenProductsForPriceSort([home])[0].numericPrice, null);
-  // Record-level freshness may be incomplete even when one example was reviewed.
-  assert.equal(extractItemPrice({ ...home, record_status: 'unverified', premium_available: true }).numericPrice, 680);
+  // Unverified record-level freshness cannot be used for a numeric ordering.
+  assert.equal(extractItemPrice({ ...home, record_status: 'unverified', premium_available: true }).numericPrice, null);
   const travel = { ...products.find(p => p.id === 'travel-blue-cross'), premium_available: false, premium_range: '單次7日旅程參考保費：尊尚 HK$502；全年：尊尚 HK$1,000' };
   assert.equal(extractTravelSinglePrice(travel).numericPrice, null);
   assert.equal(extractTravelAnnualPrice(travel).numericPrice, null);

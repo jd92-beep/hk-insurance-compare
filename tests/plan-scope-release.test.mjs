@@ -1,0 +1,328 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { comparableTiers, needsCrossTierOriginal, scopePlanText } from '../src/lib/plan-scope.ts';
+const data = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url)));
+const get = id => data.products.find(p => p.id === id);
+const scoped = (product, text, field = 'coverage') => {
+  const tiers = comparableTiers(product);
+  return tiers.map(tier => scopePlanText(text, tier, tiers, field)?.text ?? null);
+};
+
+test('Blue Cross travel rental limitation survives in every applicable tier', () => {
+  const p = get('travel-blue-cross');
+  const row = p.coverage.find(c => c.item === '租車自負額');
+  const values = scoped(p, row.limit);
+  assert.deepEqual(values.map(v => v.match(/HK\$[\d,]+/)[0]), ['HK$10,000', 'HK$5,000', 'HK$10,000']);
+  assert.ok(values.every(v => v.includes('只限合資格私家車或汽車屋') && v.includes('每程限一次')));
+});
+
+test('explicit all-plan conditions retain semicolon follow-up and exclusions', () => {
+  const p = get('topup-fwd-supplementary');
+  for (const [name, expected] of [
+    ['住院或日間手術前後門診', '出院或手術後45日內最多10次'],
+    ['緊急門診牙科治療', '不包括一般修復或假牙'],
+    ['日間手術現金保障', '同日只賠限額最高一宗'],
+  ]) {
+    const row = p.coverage.find(c => c.item === name);
+    const values = scoped(p, row.limit);
+    assert.equal(values.length, 3);
+    assert.ok(values.every(v => v?.includes(expected)), name);
+  }
+  const axa = get('topup-axa-smart-excess');
+  assert.ok(scoped(axa, axa.coverage.find(c => c.item === '手術費（基本保障）').limit)
+    .every(v => v?.includes('同一次住院因不同傷病接受多項手術合共最多HK$40,000')));
+});
+
+test('mixed per-plan and all-plan premium notes keep each scope distinct', () => {
+  const p = get('domestic-helper-boc-group-insurance');
+  const [local, select, full] = scoped(p, p.premium_notes, 'premium-note');
+  for (const value of [local, select, full]) {
+    assert.match(value, /未含保監局保費徵費/);
+    assert.match(value, /手機銀行2026年12月11日至2027年6月6日/);
+    assert.match(value, /青年卡75折/);
+  }
+  assert.match(local, /31天另付HK\$80/);
+  assert.doesNotMatch(local, /HK\$350|HK\$600/);
+  assert.match(select, /HK\$350/); assert.doesNotMatch(select, /HK\$600|31天另付/);
+  assert.match(full, /HK\$600/); assert.doesNotMatch(full, /HK\$350|31天另付/);
+});
+
+test('explicit other-plan restrictions and standalone amounts do not leak', () => {
+  const p = get('travel-msig');
+  const values = scoped(p, '所有計劃均適用：受保障地區限制；計劃B：只限香港；HK$500。', 'term');
+  assert.ok(values.every(v => v?.includes('受保障地區限制')));
+  assert.ok(!values[0].includes('只限香港') && values[1].includes('只限香港') && !values[2].includes('只限香港'));
+  assert.ok(values.every(v => !v.includes('HK$500')));
+  const optional = scoped(p, '所有計劃均適用：共同條件；另有自選保障每年HK$500。', 'term');
+  assert.ok(optional.every(v => !v?.includes('自選保障')));
+  const noLeak = scoped(p, '計劃A：HK$100。只限計劃B使用。');
+  assert.ok(!noLeak[0]?.includes('只限計劃B'));
+});
+
+
+test('AXA motor: shared waters remain visible, but the Guangdong extension is comprehensive-only', () => {
+  const p = get('motor-axa');
+  const original = p.key_terms[1], tiers = comparableTiers(p);
+  const values = scoped(p, original, 'term');
+  assert.deepEqual(tiers.map(t=>t.name), ['第三者責任保險', '綜合保險']);
+  for (const value of values) {
+    assert.match(value, /本地區指香港.*裝卸.*香港海域/);
+    assert.equal(needsCrossTierOriginal(original, value, tiers, 'term'), false);
+  }
+  assert.doesNotMatch(values[0], /廣東|大橋/);
+  assert.match(values[1], /廣東.*大橋.*附加保費.*第三方責任不延伸/);
+  assert.ok(p.citations.some(c => c.claim_field==='key_terms[1]' && c.page===25 && /只適用於「綜合保險」/.test(c.quote)));
+});
+
+test('Dah Sing: spouse threshold stays visible; only plan A gets the unresolved ageing caveat', () => {
+  const p = get('accident-dah-sing');
+  const original = p.coverage.find(c => c.item === '配偶身故及永久傷殘延伸').limit;
+  for (const value of scoped(p, original)) {
+    assert.match(value, /100,000.*承保表須列明.*1,000,000/);
+    assert.equal(needsCrossTierOriginal(original, value, comparableTiers(p), 'coverage'), false);
+  }
+  assert.deepEqual(scoped(p, original).map(value=>value.includes('年齡減半')), [true,false,false]);
+});
+
+test('incomplete summaries surface a separate cross-tier cue', () => {
+  const examples = [
+    ['domestic-helper-blue-cross', 'premium-note', p => p.premium_notes],
+    // Keep the mixed prose examples as parser regression fixtures.
+    ['accident-dah-sing', 'coverage', () => '所有計劃均適用：最高 HK$100,000。承保表須列明，主保障投保額須達 HK$1,000,000。計劃A遇年齡減半時，門檻按原額定減額未能確認，須向大新核實。'],
+    ['motor-axa', 'term', () => '所有計劃均適用：本地區指香港，包括水路運載的香港海域。綜合保險另購的廣東／港珠澳大橋延伸不包括第三者責任。'],
+  ];
+  for (const [id, field, pick] of examples) {
+    const p = get(id), tiers = comparableTiers(p), original = pick(p);
+    for (const tier of tiers) {
+      const scoped = scopePlanText(original, tier, tiers, field)?.text;
+      assert.equal(needsCrossTierOriginal(original, scoped, tiers, field), true, `${id} ${tier.name}`);
+    }
+  }
+});
+
+test('fully preserved shared clauses do not create disclosure noise', () => {
+  const p = get('topup-fwd-supplementary');
+  const tiers = comparableTiers(p);
+  const original = p.coverage.find(c => c.item === '住院或日間手術前後門診').limit;
+  for (const tier of tiers) assert.equal(needsCrossTierOriginal(original, scopePlanText(original, tier, tiers)?.text, tiers, 'coverage'), false);
+});
+
+test('explicit qualifying restrictions survive semicolons without leaking to another tier', () => {
+  const p = get('home-boc-group-insurance');
+  const tiers = comparableTiers(p);
+  const moving = p.coverage[5].limit;
+  for (const tier of tiers.filter(t => /^計劃[123]$/.test(t.name))) {
+    const value = scopePlanText(moving, tier, tiers)?.text;
+    assert.match(value, /不保易腐物品及金錢/);
+    assert.match(value, /自負HK\$1,000/);
+    assert.match(value, /出租業主不適用/);
+    assert.equal(needsCrossTierOriginal(moving, value, tiers, 'coverage'), false);
+  }
+  const msig = get('travel-msig');
+  const texts = scoped(msig, '計劃A：HK$100；計劃B：HK$200；適用條件：須符合要求；不保現金；計劃B：另有特別限制；自負HK$500。');
+  assert.match(texts[0], /不保現金/);
+  assert.doesNotMatch(texts[0], /特別限制|HK\$500/);
+});
+
+test('ambiguous continuation exposes original without treating it as a tier benefit', () => {
+  const p = get('travel-allianz');
+  const tiers = comparableTiers(p);
+  // Previously recorded mixed text remains a parser fixture after the separately cited section was split out.
+  const original = '銅計劃：不適用；銀計劃：HK$20,000；金計劃：HK$40,000；適用條件：只限列明事故及時限，扣除其他來源可收回金額。若保單生效至少1天後目的地突發紅色外遊警示，出發前1週內有效並導致須取消，最高賠相應保額50%。另有不可預見原因取消或更改條款。';
+  for (const tier of tiers.filter(t => /銀|金/.test(t.name))) {
+    const value = scopePlanText(original, tier, tiers)?.text;
+    assert.doesNotMatch(value, /另有不可預見原因/);
+    assert.equal(needsCrossTierOriginal(original, value, tiers, 'coverage'), true);
+  }
+  const excluded = scopePlanText(original, tiers.find(t => /銅/.test(t.name)), tiers)?.text;
+  assert.equal(needsCrossTierOriginal(original, excluded, tiers, 'coverage'), false);
+});
+
+test('P84 claim notification keeps both deadline and document forwarding', () => {
+  const p = get('pet-dah-sing');
+  const text = p.key_terms.find(t => t.includes('可能索償須盡快'));
+  const tiers = comparableTiers(p);
+  for (const tier of tiers) {
+    const value = scopePlanText(text, tier, tiers, 'term')?.text;
+    assert.match(value, /30日內書面通知/);
+    assert.match(value, /法律函件等須不作回覆即時轉交/);
+    assert.equal(needsCrossTierOriginal(text, value, tiers, 'term'), false);
+  }
+});
+
+test('AXA Smart Start: different no-claim conditions are visible for both purchasing forms', () => {
+  const p = get('topup-axa-smart-excess');
+  const terms = p.key_terms.filter(t => t.includes('無索償折扣'));
+  const zh = terms.find(t => t.includes('中文版另計'));
+  const en = terms.find(t => t.includes('英文版資格'));
+  const recovery = terms.find(t => t.includes('公司會'));
+  for (const [text, rule] of [
+    [zh, /15%.*真智安心.*英文版不同/],
+    [en, /Smart Medimoney.*真智住院現金保障.*不能據此假設可獲折扣/],
+    [recovery, /真智住院現金保障.*以往任何保單年度.*會從賠償中扣回/],
+  ]) {
+    const tiers = scoped(p, text, 'term');
+    assert.equal(tiers.length, 2);
+    for (const tier of tiers) assert.match(tier, rule);
+  }
+  for (const lang of ['tc', 'en']) {
+    const links = p.citations.filter(c => c.url.includes('with-smm-brochure-' + lang) &&
+      /無索償折扣|扣回/.test(c.claim_summary));
+    assert.deepEqual(links.map(c => c.page), [5, 11]);
+  }
+  assert.doesNotMatch(p.premium_range, /15%/);
+});
+
+test('Bolttech extra medical keeps room caps, factors and exclusions within the correct F00078 level', () => {
+  const p = get('medical-bolttech');
+  const extra = p.coverage.filter(r => r.item.startsWith('額外醫療保障（F00078'));
+  assert.equal(extra.length, 3);
+  for (const [j, row] of extra.entries()) {
+    const code = 'F00078-0' + (j + 1) + '-001-01';
+    const term = p.key_terms.find(t => t.includes(code) && t.includes('額外醫療20%'));
+    assert.ok(term);
+    for (const [value, field] of [[row.limit, 'coverage'], [term, 'term']]) {
+      const shown = scoped(p, value, field).filter(Boolean);
+      assert.equal(shown.length, 1);
+      const [text] = shown;
+      assert.ok(text.includes(code));
+      assert.match(text, [/限定普通病房/, /限定半私家病房/, /限定標準私家病房/][j]);
+      assert.match(text, /高於標準私家病房此項不賠/);
+      assert.deepEqual(text.match(/\d+%/g), [['20%', '50%', '25%'], ['20%', '50%'], ['20%']][j]);
+      if (j !== 2) assert.match(text, /不涉個人偏好情況不套用因子/);
+    }
+  }
+  const dialysis = p.coverage.filter(r => r.item.startsWith('門診洗腎（F00078'));
+  assert.equal(dialysis.length, 6);
+  for (const row of dialysis) assert.match(scoped(p, row.limit).find(Boolean), /住院洗腎另按基本\(b\)處理/);
+});
+
+
+test('Bowtie separates the starting dates and offsets of the three certificates', () => {
+  const product = get('medical-bowtie');
+  const allowances = product.coverage.filter(row => row.item.startsWith('第二索償津貼'));
+  assert.equal(allowances.length, 14);
+  for (const row of allowances) {
+    const levelText = scoped(product, row.limit).filter(Boolean);
+    assert.equal(levelText.length, 1);
+    assert.match(levelText[0], /每住院日或日間手術日/);
+    assert.match(levelText[0], /同日多項日間手術只算一日/);
+    const source = product.citations.find(c => c.claim_field === 'coverage[' + product.coverage.indexOf(row) + ']'
+      && c.quote.includes('多少個日間手術'));
+    assert.equal(source?.url.split('#')[0], row.source_url.split('#')[0]);
+  }
+  const income = product.coverage.filter(row => row.item.startsWith('完全及永久失去自理能力'));
+  assert.equal(income.length, 15);
+  for (const row of income) {
+    if (row.item.includes('F00060')) {
+      assert.match(row.limit, /住院首日起計過去36個月/);
+      assert.match(row.limit, /住院首日起8個月/);
+    } else assert.match(row.limit, /住院的原因發生起8個月/);
+  }
+  const cash = product.coverage.filter(row => row.item.includes('F00060') &&
+    /^(第二索償津貼|完全及永久失去自理能力|日間手術現金保障|醫療疏忽保障)/.test(row.item));
+  assert.equal(cash.length, 48);
+  for (const row of cash) {
+    const visible = scoped(product, row.limit).find(Boolean);
+    assert.match(visible, /不受年度及終身限額、自付費及調整因子規限/);
+    assert.match(visible, /地域限制另適用/);
+  }
+});
+
+
+test('Bowtie critical illness resolves the ambiguous death benefit with the matching English contract, not a sales page', () => {
+  const p = get('critical-illness-bowtie');
+  const death = p.coverage.filter(c => c.item.startsWith('恩恤身故保障'));
+  assert.equal(death.length, 3);
+  for (const [i, row] of death.entries()) {
+    const links = p.citations.filter(c => c.claim_field === 'coverage[' + p.coverage.indexOf(row) + ']');
+    const bilingual = links.filter(c => c.url.split('#')[0] === row.source_url.split('#')[0].replace('-zh.pdf', '-en.pdf'));
+    assert.equal(bilingual.length, 2);
+    assert.equal(bilingual[0].page, 7 + i);
+    assert.match(bilingual[0].quote.replace(/\s/g, ''), /MajorCriticalIllnessBenefithasneitherbecomepayablenorbeenpaid/);
+    assert.match(bilingual[1].quote.replace(/\s/g, ''), /Englishversionshallprevail/);
+    assert.ok(links.some(c => c.quote.includes('以英文版本作準')));
+    assert.match(row.limit, /5%.*從未成為應付及未曾賠付/);
+    assert.match(row.limit, /第7\.3\.5條採用英文版/);
+  }
+});
+
+test('an extra Bowtie life rider has its own issuance date and a residence rule for its term', () => {
+  const p = get('life-bowtie');
+  const rider = p.key_terms.filter(t => t.includes('圓夢保') && t.includes('附加保障簽發日'));
+  assert.equal(rider.length, 2);
+  const visible = rider.map(t => scoped(p, t, 'term'));
+  assert.deepEqual(visible.map(v => v.map(Boolean)), [[true,false,false,false],[false,true,true,true]]);
+  assert.ok(visible.flat().filter(Boolean).every(t => /簽發日起計21日/.test(t)));
+  const thresholds = p.key_terms.filter(t => /移居.*183天/.test(t));
+  assert.equal(thresholds.length, 3);
+  assert.ok(thresholds.every(t => !scoped(p, t, 'term')[0]));
+});
+
+
+test('Bupa check-up options, deductible exceptions and second claims stay in the correct schedules', () => {
+  const p = get('medical-bupa');
+  const options = p.coverage.filter(c => c.item.startsWith('每年自付費') && c.item.includes('F00040'));
+  assert.equal(options.length, 24);
+  for (const row of options) {
+    const text = scoped(p, row.limit).filter(Boolean);
+    assert.equal(text.length, 1);
+    assert.match(text[0], /第二索償現金津貼不扣自付費/);
+    assert.equal(text[0].includes('身體檢查'), row.item.includes('尊尚'), row.item);
+  }
+  const exams = p.coverage.filter(row => row.item.includes('身體檢查'));
+  assert.equal(exams.length, 10);
+  for (const row of exams) {
+    const visible = scoped(p, row.limit).find(Boolean);
+    assert.match(visible, /連續受保滿12個月.*相應續保日滿18歲.*不限年齡.*4,800/);
+    if (row.item.includes('F00040')) {
+      assert.match(visible, row.item.includes('倍尊尚') ? /不包括美國/ : /亞洲、澳洲及新西蘭/);
+    }
+    const links = p.citations.filter(c => c.claim_field === 'coverage[' + p.coverage.indexOf(row) + ']');
+    assert.ok(links.some(c => c.quote.replace(/\s/g, '').includes('不設任何受保人的年齡限制') ||
+      c.quote.replace(/\s/g, '').includes('不設任何受保人的年齡及地域範圍限制')));
+  }
+  const terms = p.key_terms.filter(t => t.includes('F00040') && t.includes('自選門診檢查'));
+  assert.equal(terms.length, 1);
+  assert.match(scoped(p, terms[0], 'term').find(Boolean), /自選門診檢查不設年齡限制/);
+  const second = p.coverage.filter(row => row.item.includes('第二索償'));
+  assert.equal(second.length, 12);
+  for (const row of second) assert.match(scoped(p, row.limit).find(Boolean), /實收病房及膳食或深切治療費的住院日/);
+});
+
+
+test('selecting a tier retains the end of the condition and only applies it to the named tiers', () => {
+  const fwd = get('critical-illness-fwd');
+  const care = scoped(fwd, fwd.coverage.find(c => c.item === '生活守護').limit);
+  assert.deepEqual(care.map(Boolean), [true, true, false, false, false]);
+  for (const text of care.slice(0, 2)) {
+    assert.match(text, /120日.*連續深切治療至少3天.*侵入性維生支持.*10天.*醫療需要.*50%.*100%.*最多4次/);
+    assert.match(text, /同病傷主要危疾已付或同時應付則不再賠此項.*重大醫療護理與此項同時應付則可並賠/);
+  }
+  const hsbc = get('critical-illness-hsbc-life');
+  const ages = scoped(hsbc, hsbc.coverage.find(c => c.item === '投保年齡及年期｜滙達保').limit);
+  assert.match(ages[0], /下次生日.*持有人須19歲或以上.*網上19至55歲.*電話出生後15日至55歲.*10年/);
+  assert.deepEqual(ages.slice(1), [null, null]);
+
+  const home = get('home-liberty');
+  const locks = scoped(home, home.coverage.find(c => c.item === '窗戶及門鎖更換').limit);
+  assert.equal(locks.length, 3);
+  for (const text of locks) assert.match(text, /爆竊或盜竊.*另述修理.*只列更換.*修理須先確認/);
+});
+
+
+
+test('rewritten BOC and Dah Sing shared conditions are fully visible without an extra cross-tier cue', () => {
+  for (const [id, field, pick, required] of [
+    ['motor-boc-group-insurance','coverage',p=>p.coverage.find(c=>c.item.startsWith('港粵通汽車險')).limit,/中銀香港渠道另購.*非香港主約自動包括.*100萬.*200萬.*300萬.*500萬.*每座人民幣10萬/],
+    ['motor-dah-sing','term',p=>p.key_terms[12],/40%.*50%.*60%.*20%.*30%.*非己方過失.*折扣保障/],
+  ]) {
+    const p=get(id), tiers=comparableTiers(p), original=pick(p);
+    for (const tier of tiers) {
+      const value=scopePlanText(original,tier,tiers,field)?.text;
+      assert.match(value,required,id+' '+tier.name);
+      assert.equal(needsCrossTierOriginal(original,value,tiers,field),false,id+' '+tier.name);
+    }
+  }
+});

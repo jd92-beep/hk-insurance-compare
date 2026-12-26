@@ -1,5 +1,12 @@
 {
-  "fetched_at": "2026-12-02",
+  "fetched_at": "2026-12-26",
+  "vhis_attribution": {
+    "credit": "自願醫保開放數據來自香港特別行政區政府醫務衞生局及「資料一線通」DATA.GOV.HK。原數據嘅知識產權屬香港特別行政區政府及有關機構所有。",
+    "plans": "https://data.gov.hk/tc-data/dataset/hk-hhb-hhbvhis-vhis-certified-plan",
+    "rates": "https://data.gov.hk/tc-data/dataset/hk-hhb-hhbvhis-vhis-standard-premium",
+    "terms": "https://data.gov.hk/tc/terms-and-conditions",
+    "notice": "https://www.vhis.gov.hk/tc/important-notices.html"
+  },
   "source_urls": {
     "standard-plans.csv": "https://www.vhis.gov.hk/public/data/standard-plans.csv",
     "flexi-plans.csv": "https://www.vhis.gov.hk/public/data/flexi-plans.csv",
@@ -118,7 +125,7 @@
       "name_en": "Bupa MyBasic VHIS Plan",
       "company_zh": "保柏（亞洲）有限公司",
       "company_en": "Bupa (Asia) Limited",
-      "effective_date_zh": "2026年3月2日",
+      "effective_date_zh": "2026年12月1日",
       "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00020/S00020-01-000-02-PlanDoc-c.pdf",
       "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00020/S00020-01-000-02-StandardPremium-Bilingual.pdf",
       "remarks_zh": "",
@@ -1737,21 +1744,21 @@
           "status": "active"
         },
         {
-          "cert_no": "F00027-08-001-03",
-          "level_zh": "私家及附加額外保障(美元)",
-          "level_en": "Private with Top-up benefit (USD)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年10月1日",
-          "remarks_zh": "",
-          "status": "active"
-        },
-        {
           "cert_no": "F00027-08-000-03",
           "level_zh": "私家(美元)",
           "level_en": "Private (USD)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00027/F00027-08-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00027/F00027-08-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年10月1日",
+          "remarks_zh": "",
+          "status": "active"
+        },
+        {
+          "cert_no": "F00027-08-001-03",
+          "level_zh": "私家及附加額外保障(美元)",
+          "level_en": "Private with Top-up benefit (USD)",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00027/F00027-08-001-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00027/F00027-08-001-03-StandardPremium-Bilingual.pdf",
           "effective_date_zh": "2026年10月1日",
           "remarks_zh": "",
           "status": "active"
@@ -1858,7 +1865,7 @@
       "name_en": "Bupa MyFlexi VHIS Plan",
       "company_zh": "保柏（亞洲）有限公司",
       "company_en": "Bupa (Asia) Limited",
-      "effective_date_zh": "2026年3月2日",
+      "effective_date_zh": "2026年12月1日",
       "levels": [
         {
           "cert_no": "F00029-01-000-06",
@@ -1866,7 +1873,7 @@
           "level_en": "Standard",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-01-000-06-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-01-000-06-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -1876,7 +1883,7 @@
           "level_en": "Standard Plus",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-01-001-06-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-01-001-06-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -1886,7 +1893,7 @@
           "level_en": "Advance",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-02-000-06-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-02-000-06-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -1896,7 +1903,7 @@
           "level_en": "Advance Plus",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-02-001-06-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-02-001-06-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -1906,7 +1913,7 @@
           "level_en": "Deluxe",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-03-000-06-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-03-000-06-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -1916,7 +1923,7 @@
           "level_en": "Deluxe Plus",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-03-001-06-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00029/F00029-03-001-06-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -2014,15 +2021,15 @@
       "name_en": "vCare Supreme Medical Plan",
       "company_zh": "富衛人壽保險（百慕達）有限公司",
       "company_en": "FWD Life Insurance Company (Bermuda) Limited",
-      "effective_date_zh": "2025年6月2日",
+      "effective_date_zh": "2026年12月16日",
       "levels": [
         {
-          "cert_no": "F00032-01-000-05",
+          "cert_no": "F00032-01-000-06",
           "level_zh": "更衛您（優越版）醫療計劃",
           "level_en": "vCare Supreme Medical Plan",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00032/F00032-01-000-05-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00032/F00032-01-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00032/F00032-01-000-06-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00032/F00032-01-000-06-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -2340,7 +2347,7 @@
       "name_en": "Global Prestige VHIS Plan",
       "company_zh": "保柏（亞洲）有限公司",
       "company_en": "Bupa (Asia) Limited",
-      "effective_date_zh": "2026年3月2日",
+      "effective_date_zh": "2026年12月1日",
       "levels": [
         {
           "cert_no": "F00035-01-000-05",
@@ -2348,7 +2355,7 @@
           "level_en": "Prime - HKD0 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-01-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-01-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "(只供現有保單續保)",
           "status": "renewal-only"
         },
@@ -2358,7 +2365,7 @@
           "level_en": "Prime - HKD12,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-02-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-02-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "(只供現有保單續保)",
           "status": "renewal-only"
         },
@@ -2368,7 +2375,7 @@
           "level_en": "Prime - HKD40,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-03-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-03-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "(只供現有保單續保)",
           "status": "renewal-only"
         },
@@ -2378,7 +2385,7 @@
           "level_en": "Prime - HKD80,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-04-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-04-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "(只供現有保單續保)",
           "status": "renewal-only"
         },
@@ -2388,7 +2395,7 @@
           "level_en": "Signature - HKD0 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-05-000-01-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-05-000-01-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2398,7 +2405,7 @@
           "level_en": "Signature - HKD12,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-06-000-01-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-06-000-01-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2408,7 +2415,7 @@
           "level_en": "Signature - HKD40,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-07-000-01-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-07-000-01-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2418,7 +2425,7 @@
           "level_en": "Signature - HKD80,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-08-000-01-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00035/F00035-08-000-01-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -2720,7 +2727,7 @@
       "name_en": "Bupa Hero VHIS Plan",
       "company_zh": "保柏（亞洲）有限公司",
       "company_en": "Bupa (Asia) Limited",
-      "effective_date_zh": "2026年3月2日",
+      "effective_date_zh": "2026年12月1日",
       "levels": [
         {
           "cert_no": "F00040-01-000-05",
@@ -2728,7 +2735,7 @@
           "level_en": "Advance (HKD0 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-01-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-01-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2738,7 +2745,7 @@
           "level_en": "Advance (HKD12,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-02-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-02-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2748,7 +2755,7 @@
           "level_en": "Advance (HKD40,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-03-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-03-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2758,7 +2765,7 @@
           "level_en": "Advance (HKD80,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-04-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-04-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2768,7 +2775,7 @@
           "level_en": "Deluxe (HKD0 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-05-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-05-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2778,7 +2785,7 @@
           "level_en": "Deluxe (HKD12,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-06-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-06-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2788,7 +2795,7 @@
           "level_en": "Deluxe (HKD40,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-07-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-07-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2798,7 +2805,7 @@
           "level_en": "Deluxe (HKD80,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-08-000-05-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-08-000-05-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2808,7 +2815,7 @@
           "level_en": "Advance Pro (HKD0 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-09-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-09-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2818,7 +2825,7 @@
           "level_en": "Advance Pro (HKD12,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-10-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-10-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2828,7 +2835,7 @@
           "level_en": "Advance Pro (HKD40,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-11-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-11-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2838,7 +2845,7 @@
           "level_en": "Advance Pro (HKD80,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-12-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-12-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2848,7 +2855,7 @@
           "level_en": "Deluxe Pro (HKD0 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-13-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-13-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2858,7 +2865,7 @@
           "level_en": "Deluxe Pro (HKD12,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-14-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-14-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2868,7 +2875,7 @@
           "level_en": "Deluxe Pro (HKD40,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-15-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-15-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2878,7 +2885,7 @@
           "level_en": "Deluxe Pro (HKD80,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-16-000-03-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-16-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2888,7 +2895,7 @@
           "level_en": "Core (HKD0 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-17-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-17-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2898,7 +2905,7 @@
           "level_en": "Core (HKD15,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-18-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-18-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2908,7 +2915,7 @@
           "level_en": "Core (HKD50,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-19-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-19-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2918,7 +2925,7 @@
           "level_en": "Core (HKD80,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-20-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-20-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2928,7 +2935,7 @@
           "level_en": "Core Pro (HKD0 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-21-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-21-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2938,7 +2945,7 @@
           "level_en": "Core Pro (HKD15,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-22-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-22-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2948,7 +2955,7 @@
           "level_en": "Core Pro (HKD50,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-23-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-23-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         },
@@ -2958,7 +2965,7 @@
           "level_en": "Core Pro (HKD80,000 Deductible)",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-24-000-02-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00040/F00040-24-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2026年3月2日",
+          "effective_date_zh": "2026年12月1日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -3872,25 +3879,25 @@
       "name_en": "vCANsurance Medical Plan",
       "company_zh": "富衛人壽保險（百慕達）有限公司",
       "company_en": "FWD Life Insurance Company (Bermuda) Limited",
-      "effective_date_zh": "2025年6月2日",
+      "effective_date_zh": "2026年12月16日",
       "levels": [
         {
-          "cert_no": "F00051-01-000-03",
+          "cert_no": "F00051-01-000-04",
           "level_zh": "標準",
           "level_en": "Standard",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-01-000-03-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-01-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-01-000-04-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-01-000-04-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00051-02-000-03",
+          "cert_no": "F00051-02-000-04",
           "level_zh": "特等",
           "level_en": "Superior",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-02-000-03-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-02-000-03-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-02-000-04-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-02-000-04-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -4842,245 +4849,245 @@
       "name_en": "vTheOne Medical Plan ",
       "company_zh": "富衛人壽保險（百慕達）有限公司",
       "company_en": "FWD Life Insurance Company (Bermuda) Limited",
-      "effective_date_zh": "2025年6月2日",
+      "effective_date_zh": "2026年12月16日",
       "levels": [
         {
-          "cert_no": "F00067-01-000-02",
+          "cert_no": "F00067-01-000-03",
           "level_zh": "標準（0 港元自付費）",
           "level_en": "Standard (HKD0 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-02-000-02",
+          "cert_no": "F00067-02-000-03",
           "level_zh": "標準（25,000 港元自付費）",
           "level_en": "Standard (HKD25,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-02-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-02-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-02-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-02-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-03-000-02",
+          "cert_no": "F00067-03-000-03",
           "level_zh": "標準（40,000 港元自付費）",
           "level_en": "Standard (HKD40,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-03-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-03-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-03-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-03-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-04-000-02",
+          "cert_no": "F00067-04-000-03",
           "level_zh": "標準（80,000 港元自付費）",
           "level_en": "Standard (HKD80,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-04-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-04-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-04-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-04-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-05-000-02",
+          "cert_no": "F00067-05-000-03",
           "level_zh": "標準（120,000 港元自付費）",
           "level_en": "Standard (HKD120,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-05-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-05-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-05-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-05-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-06-000-02",
+          "cert_no": "F00067-06-000-03",
           "level_zh": "標準（250,000 港元自付費）",
           "level_en": "Standard (HKD250,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-06-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-06-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-06-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-06-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-07-000-02",
+          "cert_no": "F00067-07-000-03",
           "level_zh": "標準優越版（0 港元自付費）",
           "level_en": "Standard Plus (HKD0 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-07-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-07-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-07-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-07-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-08-000-02",
+          "cert_no": "F00067-08-000-03",
           "level_zh": "標準優越版（25,000 港元自付費）",
           "level_en": "Standard Plus (HKD25,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-08-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-08-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-08-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-08-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-09-000-02",
+          "cert_no": "F00067-09-000-03",
           "level_zh": "標準優越版（40,000 港元自付費）",
           "level_en": "Standard Plus (HKD40,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-09-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-09-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-09-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-09-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-10-000-02",
+          "cert_no": "F00067-10-000-03",
           "level_zh": "標準優越版（80,000 港元自付費）",
           "level_en": "Standard Plus (HKD80,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-10-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-10-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-10-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-10-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-11-000-02",
+          "cert_no": "F00067-11-000-03",
           "level_zh": "標準優越版（120,000 港元自付費）",
           "level_en": "Standard Plus (HKD120,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-11-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-11-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-11-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-11-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-12-000-02",
+          "cert_no": "F00067-12-000-03",
           "level_zh": "標準優越版（250,000 港元自付費）",
           "level_en": "Standard Plus (HKD250,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-12-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-12-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-12-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-12-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-13-000-02",
+          "cert_no": "F00067-13-000-03",
           "level_zh": "特等（0 港元自付費）",
           "level_en": "Superior (HKD0 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-13-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-13-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-13-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-13-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-14-000-02",
+          "cert_no": "F00067-14-000-03",
           "level_zh": "特等（25,000 港元自付費）",
           "level_en": "Superior (HKD25,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-14-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-14-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-14-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-14-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-15-000-02",
+          "cert_no": "F00067-15-000-03",
           "level_zh": "特等（40,000 港元自付費）",
           "level_en": "Superior (HKD40,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-15-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-15-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-15-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-15-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-16-000-02",
+          "cert_no": "F00067-16-000-03",
           "level_zh": "特等（80,000 港元自付費）",
           "level_en": "Superior (HKD80,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-16-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-16-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-16-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-16-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-17-000-02",
+          "cert_no": "F00067-17-000-03",
           "level_zh": "特等（120,000 港元自付費）",
           "level_en": "Superior (HKD120,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-17-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-17-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-17-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-17-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-18-000-02",
+          "cert_no": "F00067-18-000-03",
           "level_zh": "特等（250,000 港元自付費）",
           "level_en": "Superior (HKD250,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-18-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-18-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-18-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-18-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-19-000-02",
+          "cert_no": "F00067-19-000-03",
           "level_zh": "優等（0 港元自付費）",
           "level_en": "Premier (HKD0 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-19-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-19-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-19-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-19-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-20-000-02",
+          "cert_no": "F00067-20-000-03",
           "level_zh": "優等（25,000 港元自付費）",
           "level_en": "Premier (HKD25,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-20-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-20-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-20-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-20-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-21-000-02",
+          "cert_no": "F00067-21-000-03",
           "level_zh": "優等（40,000 港元自付費）",
           "level_en": "Premier (HKD40,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-21-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-21-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-21-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-21-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-22-000-02",
+          "cert_no": "F00067-22-000-03",
           "level_zh": "優等（80,000 港元自付費）",
           "level_en": "Premier (HKD80,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-22-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-22-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-22-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-22-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-23-000-02",
+          "cert_no": "F00067-23-000-03",
           "level_zh": "優等（120,000 港元自付費）",
           "level_en": "Premier (HKD120,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-23-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-23-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-23-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-23-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         },
         {
-          "cert_no": "F00067-24-000-02",
+          "cert_no": "F00067-24-000-03",
           "level_zh": "優等（250,000 港元自付費）",
           "level_en": "Premier (HKD250,000 Deductible)",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-02-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-02-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2025年6月2日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-03-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-03-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -5622,15 +5629,15 @@
       "name_en": "vFamily Medical Plan ",
       "company_zh": "富衛人壽保險（百慕達）有限公司",
       "company_en": "FWD Life Insurance Company (Bermuda) Limited",
-      "effective_date_zh": "2024年3月4日",
+      "effective_date_zh": "2026年12月16日",
       "levels": [
         {
-          "cert_no": "F00072-01-000-01",
+          "cert_no": "F00072-01-000-02",
           "level_zh": "標準",
           "level_en": "Standard",
-          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00072/F00072-01-000-01-PlanDoc-c.pdf",
-          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00072/F00072-01-000-01-StandardPremium-Bilingual.pdf",
-          "effective_date_zh": "2024年3月4日",
+          "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00072/F00072-01-000-02-PlanDoc-c.pdf",
+          "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00072/F00072-01-000-02-StandardPremium-Bilingual.pdf",
+          "effective_date_zh": "2026年12月16日",
           "remarks_zh": "",
           "status": "active"
         }
@@ -6229,7 +6236,7 @@
     {
       "cert_base": "F00077",
       "name_zh": "「逸康保」醫療保障計劃",
-      "name_en": "\\ChampCare\\\" Medical Insurance Plan\"",
+      "name_en": "''ChampCare'' Medical Insurance Plan",
       "company_zh": "周大福人壽保險有限公司",
       "company_en": "Chow Tai Fook Life Insurance Co Ltd",
       "effective_date_zh": "2025年1月10日",
@@ -6594,7 +6601,7 @@
         },
         {
           "cert_no": "F00081-02-000-01",
-          "level_zh": "8,800 港元自付費",
+          "level_zh": "8,800港元自付費",
           "level_en": "HKD8,800 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00081/F00081-02-000-01-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00081/F00081-02-000-01-StandardPremium-Bilingual.pdf",
@@ -6604,7 +6611,7 @@
         },
         {
           "cert_no": "F00081-03-000-01",
-          "level_zh": "18,000 港元自付費",
+          "level_zh": "18,000港元自付費",
           "level_en": "HKD18,000 Deductible",
           "plan_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00081/F00081-03-000-01-PlanDoc-c.pdf",
           "premium_doc_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00081/F00081-03-000-01-StandardPremium-Bilingual.pdf",

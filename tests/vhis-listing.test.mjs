@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../public/data/vhis-plans.json" with { type: "json" };
 import premiumData from "../public/data/vhis-premiums.json" with { type: "json" };
+import { privatePreview } from "../scripts/vhis_private_preview.ts";
 import { onRequest } from "../functions/api/vhis-premium/[cert].ts";
 import { lowerFlexiPremium, lowerStandardPremium, nextSort, sortVhisRows } from "../src/components/vhis/vhis-listing-sort.ts";
 
@@ -29,7 +30,18 @@ test("sort controls cycle ascending, descending, then original order", () => {
   assert.equal(lowerFlexiPremium({ min: 350, max: 410, currency: "HKD", period: "monthly" }), null);
 });
 
-test("premium proxy maps every current certificate to its exact public source", async context => {
+test("public certificate endpoint returns only the exact official link, never a proxy", async context => {
+  const fetchOfficial = context.mock.method(globalThis, "fetch", () => assert.fail("no server-side request"));
+  for (const row of [...registry.standard_plans, ...registry.flexi_products.flatMap(p => p.levels)]) {
+    const response = await onRequest({ request: request(row.cert_no) });
+    assert.equal(response.status, 410);
+    assert.equal(response.headers.get("cache-control"), "no-store");
+    assert.deepEqual(await response.json(), { officialUrl: row.premium_doc_url });
+  }
+  assert.equal(fetchOfficial.mock.callCount(), 0);
+});
+
+test("private review proxy maps every current certificate to its exact public source", async context => {
   const sourceRows = [...registry.standard_plans, ...registry.flexi_products.flatMap(plan => plan.levels)];
   let lastSource;
   const fetchOfficial = context.mock.method(globalThis, "fetch", async (source, init) => {
@@ -39,7 +51,7 @@ test("premium proxy maps every current certificate to its exact public source", 
     return new Response("%PDF-preview", { headers: { "Content-Type": "application/pdf" } });
   });
   for (const row of sourceRows) {
-    const response = await onRequest({ request: request(row.cert_no) });
+    const response = await privatePreview({ request: request(row.cert_no) });
     assert.equal(response.status, 200, row.cert_no);
     assert.equal(lastSource, row.premium_doc_url);
     assert.equal(await response.text(), "%PDF-preview");
@@ -55,9 +67,9 @@ test("premium proxy maps every current certificate to its exact public source", 
   assert.equal(fetchOfficial.mock.callCount(), sourceRows.length);
 });
 
-test("premium proxy refuses HTML, false PDF headers and oversized responses", async context => {
+test("private review proxy refuses HTML, false PDF headers and oversized responses", async context => {
   const fetchOfficial = context.mock.method(globalThis, "fetch");
-  const read = () => onRequest({ request: request("S00013-01-000-02") });
+  const read = () => privatePreview({ request: request("S00013-01-000-02") });
   for (const [body, headers] of [
     ["<html>", { "Content-Type": "text/html" }],
     ["<html>", { "Content-Type": "application/pdf" }],

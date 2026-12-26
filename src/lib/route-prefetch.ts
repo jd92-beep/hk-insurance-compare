@@ -1,6 +1,6 @@
 /**
  * Idle/hover route module warmup.
- * Only warms JS page chunks — never re-fetches insurance-data.json.
+ * Only warms JS page chunks — never loads other policies.
  */
 type Loader = () => Promise<unknown>;
 

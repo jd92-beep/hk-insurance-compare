@@ -1,3 +1,4 @@
+import { FEATURED_TRAVEL_IDS } from "@/lib/catalogue-release";
 import { documentCount } from "@/lib/catalogue-sort";
 import { featuredMatrix } from "@/lib/featured-lines";
 import { QuoteLink } from "@/components/compare/TravelPlanPrices";
@@ -15,7 +16,7 @@ import type { Product } from "@/types/insurance";
 // Fixed examples with different trip and annual assumptions. FWD and bolttech share one schedule;
 // never select both merely because their catalogue rows are the longest.
 function pickFeatured(travel: Product[]): Product[] {
-  return ["travel-fwd", "travel-blue-cross", "travel-hang-seng"].flatMap(id => {
+  return FEATURED_TRAVEL_IDS.flatMap(id => {
     const product = travel.find(row => row.id === id);
     return product && eligibleForRanking(product) ? [product] : [];
   });

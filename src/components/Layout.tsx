@@ -1,5 +1,6 @@
 import { useReducedMotion } from "@/hooks/use-reduced-motion";
 import PageErrorBoundary from "@/components/PageErrorBoundary";
+import ReleaseNotice from "@/components/ReleaseNotice";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
 import { Suspense, lazy, useEffect, useLayoutEffect, useState } from "react";
 import { useLocation, useOutlet } from "react-router";
@@ -27,7 +28,7 @@ function cancelIdle(handle: IdleHandle): void {
 export default function Layout() {
   const location = useLocation();
   const reduced = useReducedMotion();
-  const { data, error, retry } = useInsuranceData();
+  const { directory: data, error, retry } = useInsuranceData();
   const outlet = useOutlet();
   const { items } = useCompare();
   const [paletteReady, setPaletteReady] = useState(false);
@@ -59,7 +60,8 @@ export default function Layout() {
   return <MotionConfig reducedMotion={reduced ? "always" : "never"}><div className="flex min-h-[100dvh] flex-col">
     <a href="#main-content" className="sr-only z-[100] rounded-full bg-paper p-4 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">跳到主要內容</a>
     <Navbar key={location.pathname} />
-    {error && <div role="alert" className="site-container relative z-10 mb-16 flex flex-wrap items-center gap-3 border-b border-amber py-3 text-sm"><span>{error}</span><button className="btn-ghost min-h-11" onClick={retry}>重新載入資料</button></div>}
+    <ReleaseNotice />
+    {error && <div role="alert" className="site-container relative z-10 mb-16 flex flex-wrap items-center gap-3 border-b border-amber py-3 text-sm"><span>{error}</span><button className="btn-ghost min-h-11" onClick={retry}>重試</button><button className="btn-ghost min-h-11" onClick={() => window.location.reload()}>重新整理網頁</button></div>}
     <main id="main-content" tabIndex={-1} className="relative min-w-0 flex-1 outline-none">
       <PageErrorBoundary key={location.pathname}>
         <Suspense fallback={<div role="status" className="site-container min-h-[50vh] py-20">正在載入頁面…</div>}>

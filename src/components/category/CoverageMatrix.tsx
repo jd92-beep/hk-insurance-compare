@@ -21,7 +21,7 @@ export default function CoverageMatrix({
 }: {
   insurers: Insurer[];
   categories: Category[];
-  products: Product[];
+  products: Pick<Product, "category" | "insurer">[];
 }) {
   const navigate = useNavigate();
   const [expanded, setExpanded] = useState(false);

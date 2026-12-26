@@ -14,9 +14,10 @@ export interface InsurerCardModel {
   premiumCount: number;
 }
 
-export interface InsurerProductSection {
+type Owned = Pick<Product, "category" | "insurer">;
+export interface InsurerProductSection<T extends Owned = Product> {
   categoryId: string;
-  products: Product[];
+  products: T[];
 }
 
 /** 預設排序：產品數／覆蓋；唔係質素、適合度或推薦排名 */
@@ -37,19 +38,19 @@ export function categoryPath(categoryId: string): string {
  * 將某保險公司喺快照入面嘅產品按保險類別分組。
  * 只會分組既有產品；空類別省略；未知類別排喺 CATEGORY_ORDER 之後。
  */
-export function groupInsurerProductsByCategory(
-  products: Product[],
+export function groupInsurerProductsByCategory<T extends Owned>(
+  products: T[],
   insurerKey: string,
-): InsurerProductSection[] {
+): InsurerProductSection<T>[] {
   const owned = products.filter((p) => p.insurer === insurerKey);
-  const byCat = new Map<string, Product[]>();
+  const byCat = new Map<string, T[]>();
   for (const p of owned) {
     const list = byCat.get(p.category);
     if (list) list.push(p);
     else byCat.set(p.category, [p]);
   }
   const known = new Set<string>(CATEGORY_ORDER);
-  const sections: InsurerProductSection[] = [];
+  const sections: InsurerProductSection<T>[] = [];
   for (const categoryId of CATEGORY_ORDER) {
     const list = byCat.get(categoryId);
     if (list && list.length > 0) sections.push({ categoryId, products: list });
@@ -64,7 +65,7 @@ export function groupInsurerProductsByCategory(
 
 /** 由快照衍生公司卡模型：類別 chips 計數、產品數、公開保費數 */
 export function buildInsurerCardModels(
-  products: Product[],
+  products: Pick<Product, "insurer" | "category" | "premium_available">[],
   insurers: Insurer[],
 ): InsurerCardModel[] {
   return insurers.map((insurer) => {

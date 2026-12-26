@@ -3,20 +3,19 @@ import { officialPdfSource } from "@/lib/pdf-sources";
 import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
 import HarbourBanner from "@/components/HarbourBanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { lazy, memo, Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Check, Copy, ExternalLink, FileText, HelpCircle, Layers, Search } from "lucide-react";
-import { useCategories, useInsuranceData, useProducts } from "@/providers/InsuranceDataProvider";
+import { useCategories, useInsuranceData, useProduct, useProductDirectory } from "@/providers/InsuranceDataProvider";
 import { categoryName, CATEGORY_ORDER } from "@/lib/categories";
 import { type EvidenceEntry, evidenceEntries, evidenceHref, resolveEvidenceFromEntries, reviewedFragments, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 
 import PdfCenterTour from "@/components/documents/PdfCenterTour";
 import ExternalPageCue from "@/components/documents/ExternalPageCue";
-
-const PdfEvidenceViewer = lazy(() => import("@/components/documents/PdfEvidenceViewer"));
+import PdfEvidenceViewer from "@/components/documents/PdfEvidenceViewer";
 
 export default function Documents() {
-  const products = useProducts();
+  const products = useProductDirectory();
   const categories = useCategories();
   const { loading, error } = useInsuranceData();
   const [params, setParams] = useSearchParams();
@@ -86,7 +85,7 @@ export default function Documents() {
   }, [products, selectedCategory, selectedInsurer]);
 
   // 5. 最終生效產品 (Effective Product)
-  const product = useMemo(() => {
+  const selectedProduct = useMemo(() => {
     if (requested) return currentProduct;
     if (categoryProductsForInsurer.length === 1) {
       return categoryProductsForInsurer[0];
@@ -94,6 +93,7 @@ export default function Documents() {
     if (categoryProductsForInsurer.length > 1) return categoryProductsForInsurer[0];
     return currentProduct ?? products[0];
   }, [categoryProductsForInsurer, requested, currentProduct, products]);
+  const product = useProduct(selectedProduct?.id);
 
   // 事件處理：切換類別
   const handleCategoryChange = (newCat: string) => {
@@ -435,7 +435,7 @@ export default function Documents() {
             </div>
           )}
 
-          {requested && !product && !loading && (
+          {requested && !product && !loading && !error && (
             <p role="alert" className="p-6 text-sm text-red">
               搵唔到連結指定嘅產品。請重新選擇，本站不會自動打開另一款產品代替。
             </p>
@@ -449,17 +449,13 @@ export default function Documents() {
           )}
           {target?.local ? (
             <div className="flex h-[75dvh] min-h-[440px] flex-col">
-              <Suspense
-                fallback={<p role="status" className="p-6 text-sm text-ink-faint">正在載入 PDF 閱讀器…</p>}
-              >
-                <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
-                  highlightVerified={!!selected?.review} highlightSegments={selected?.review?.premium_cells ?? selected?.review?.highlight_segments}
-                  coverageHeading={selected?.kind === "coverage" ? { label: selected.item, reviewedText: selected.review?.coverage_heading }
-                    : selected?.review?.premium_age ? { label: "", premiumAge: selected.review.premium_age } : undefined}
-                  scanRegions={selected?.review?.scan_regions} selectionKey={selected?.fingerprint}
-                  officialOnly={officialOnly} officialUrl={official?.url ?? reviewSource} sourcePageOnly={official?.sourcePageOnly ?? true}
-                  showOfficialLink={!(directHref || reviewSource)} />
-              </Suspense>
+              <PdfEvidenceViewer url={target.url} page={target.page} quote={selected?.quote}
+                highlightVerified={!!selected?.review} highlightSegments={selected?.review?.premium_cells ?? selected?.review?.highlight_segments}
+                coverageHeading={selected?.kind === "coverage" ? { label: selected.item, reviewedText: selected.review?.coverage_heading }
+                  : selected?.review?.premium_age ? { label: "", premiumAge: selected.review.premium_age } : undefined}
+                scanRegions={selected?.review?.scan_regions} selectionKey={selected?.fingerprint}
+                officialOnly={officialOnly} officialUrl={official?.url ?? reviewSource} sourcePageOnly={official?.sourcePageOnly ?? true}
+                showOfficialLink={!(directHref || reviewSource)} />
             </div>
           ) : (
             selected && (

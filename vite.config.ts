@@ -1,5 +1,7 @@
 import path from "path"
 import react from "@vitejs/plugin-react"
+import { cataloguePlugin } from "./scripts/catalogue_packets.ts"
+import { cataloguePreview } from "./scripts/catalogue_preview.mjs"
 import { defineConfig, type Connect } from "vite"
 import { inspectAttr } from 'plugin-inspect-react-code'
 
@@ -32,6 +34,8 @@ export default defineConfig({
   plugins: [
     { ...inspectAttr(), apply: "serve" },
     react(),
+    cataloguePlugin(),
+    cataloguePreview(),
     {
       name: "vhis-official-premium-preview",
       configureServer: server => {

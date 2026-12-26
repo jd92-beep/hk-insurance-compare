@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Popover from "@radix-ui/react-popover";
 import { ChevronDown, Heart, Menu, Scale, Search, X } from "lucide-react";
@@ -44,6 +44,7 @@ export default function Navbar() {
   const { count } = useFavorites();
   const { openSearch } = useSearch();
   const [drawer, setDrawer] = useState(false);
+  const menuNavigation = useRef(false);
   const [scrolled, setScrolled] = useState(() => window.scrollY > 8);
 
   useEffect(() => {
@@ -93,13 +94,30 @@ export default function Navbar() {
             <Dialog.Trigger className={iconLink + " min-[1060px]:hidden"} aria-label="開啟選單"><Menu size={22} /></Dialog.Trigger>
             <Dialog.Portal>
               <Dialog.Overlay className="fixed inset-0 z-[75] bg-ink/45" />
-              <Dialog.Content className="fixed inset-y-0 right-0 z-[76] w-full max-w-sm overflow-y-auto bg-paper px-6 pb-12" aria-describedby={undefined}>
+              <Dialog.Content className="fixed inset-y-0 right-0 z-[76] w-full max-w-sm overflow-y-auto bg-paper px-6 pb-12" aria-describedby={undefined}
+                onCloseAutoFocus={event => { if (menuNavigation.current) { event.preventDefault(); menuNavigation.current = false; } }}>
                 <div className="flex h-16 items-center justify-between">
                   <Dialog.Title className="text-xl font-extrabold">保險明選</Dialog.Title>
                   <Dialog.Close className={iconLink} aria-label="關閉選單"><X /></Dialog.Close>
                 </div>
-                <nav aria-label="流動導航" onClick={e => {
-                  if (e.target instanceof Element && e.target.closest("a")) setDrawer(false);
+                <nav aria-label="流動導航" onClick={event => {
+                  const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>("a[href]") : null;
+                  if (!link) return;
+                  const destination = new URL(link.href, window.location.href);
+                  const navigateHere = event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey &&
+                    !link.hasAttribute("download") && (!link.target || link.target === "_self") &&
+                    destination.origin === window.location.origin && destination.pathname !== pathname && !destination.hash;
+                  if (navigateHere) {
+                    menuNavigation.current = true;
+                    const menu = link.closest('[role="dialog"]');
+                    requestAnimationFrame(() => requestAnimationFrame(() => {
+                      if (window.location.pathname !== destination.pathname || document.querySelector('[role="dialog"][data-state="open"]')) return;
+                      const active = document.activeElement;
+                      if (active && active !== document.body && !menu?.contains(active)) return;
+                      document.querySelector<HTMLElement>('#main-content')?.focus({ preventScroll: true });
+                    }));
+                  }
+                  setDrawer(false);
                 }}>
                   {[["/", "首頁"], ...links, ["/compare", "比較工具"], ["/favorites", "我的最愛"], ["/data-quality", "資料核查"]].map(([to, name]) => (
                     <div key={to} className="border-b">

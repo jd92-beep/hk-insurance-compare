@@ -24,7 +24,7 @@ import {
 } from "@/components/ui/alert-dialog";
 import { useFavorites } from "@/providers/FavoritesProvider";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
-import { useInsuranceData } from "@/providers/InsuranceDataProvider";
+import { usePolicySet } from "@/hooks/use-policy-set";
 import { purchaseUrl } from "@/lib/product-availability";
 import { quotePathway } from "@/lib/quote-pathway";
 import { getInsurerColor } from "@/lib/insurer-colors";
@@ -43,7 +43,7 @@ import type { Product } from "@/types/insurance";
 export default function Favorites() {
   const navigate = useNavigate();
   const { favorites, removeFavorite, clearFavorites, count } = useFavorites();
-  const { data, loading, error } = useInsuranceData();
+  const { data, loading, error, retry } = usePolicySet(favorites);
   const compare = useCompare();
 
   const [activeCategory, setActiveCategory] = useState<string>("all");
@@ -167,7 +167,7 @@ export default function Favorites() {
         )}
 
         {loading || error ? (
-          <p role="status" className="py-12 text-ink-soft">{error ? "暫時未能顯示收藏。" : "載入收藏中…"}</p>
+          <div role="status" className="py-12 text-ink-soft">{error ? <>{error} <button type="button" className="btn-ghost min-h-11" onClick={retry}>重試</button></> : "載入收藏中…"}</div>
         ) : favoriteProducts.length === 0 ? (
           <div className="flex flex-col items-center py-12 text-center">
             <Heart size={36} className="fill-red-wash text-red" aria-hidden="true" />

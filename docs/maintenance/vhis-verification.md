@@ -2,14 +2,14 @@
 
 ## 執行
 
-在 checkout 根目錄執行（不用網絡、毋須取得目錄外審核檔案）：
+在持有已登記原檔的本機 checkout 根目錄執行（離線讀取 `public/docs/brochures/`，請勿提交或公開原件）：
 
 ```sh
 node scripts/check_vhis_baseline.mjs
 node --test tests/vhis-baseline.test.mjs
 ```
 
-成功會列出證書、文件、實體鏡像及費率資料行數；缺檔、錯誤映射、資料或 SHA 不符會以非零狀態退出。此命令已包含在 `npm run check:maintenance`，並由 CI 執行。
+成功會列出證書、文件、實體鏡像及費率資料行數；缺檔、錯誤映射、資料或 SHA 不符會以非零狀態退出。此命令已包含在私有核查的 `npm run check:maintenance`。公開 checkout／CI 使用 `npm run check:public`、`npm run test:public` 及建置前的 `npm run check:attestation`；僅核對目錄、對應資料及已記錄的輸入指紋，不會重讀保單原件。詳見[資料交付及檢查](catalogue-delivery.md)。
 
 ## 檢查內容
 

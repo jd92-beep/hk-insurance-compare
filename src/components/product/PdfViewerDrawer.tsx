@@ -1,6 +1,6 @@
 import { officialOnly } from "@/lib/pdf-delivery";
 import { officialPdfSource } from "@/lib/pdf-sources";
-import { lazy, Suspense, useEffect, useMemo } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { ExternalLink, FileText } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
@@ -10,6 +10,7 @@ import ExternalPageCue from "@/components/documents/ExternalPageCue";
 import { evidenceEntries, evidenceHref, pendingEvidenceHref, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 import { useProduct } from "@/providers/InsuranceDataProvider";
 import { getLenis } from "@/lib/lenis";
+import { captureDialogFocus, restoreDialogFocus, type DialogFocusOrigin } from "@/lib/dialog-focus";
 const PdfEvidenceViewer = lazy(() => import("@/components/documents/PdfEvidenceViewer"));
 
 export interface PdfViewerDrawerProps {
@@ -18,6 +19,7 @@ export interface PdfViewerDrawerProps {
   displayLimit?: string; scopeName?: string;
 }
 export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName, page, itemTitle, limitText, quote, productId, coverageIndex, displayLimit, scopeName }: PdfViewerDrawerProps) {
+  const focusOrigin = useRef<DialogFocusOrigin | null>(null);
   const product = useProduct(productId);
   const target = sourceTarget(pdfUrl, page);
   const official = target?.local ? officialPdfSource(page ? `${target.url}#page=${page}` : pdfUrl ?? target.url) : null;
@@ -51,8 +53,11 @@ export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName,
     {officialOnly && target?.local && reviewSource && !sameSource && <a className={actionClass} href={reviewSource} target="_blank" rel="noopener noreferrer">核對紀錄來源<ExternalLink size={13} aria-hidden="true" /></a>}
   </>;
   return <Sheet open={isOpen} onOpenChange={open => !open && onClose()}>
-    <SheetContent side="right" className="z-[90] flex h-full w-full flex-col gap-0 overflow-hidden bg-paper p-0 sm:max-w-3xl lg:max-w-5xl" data-lenis-prevent>
-      <SheetHeader className="max-h-[48dvh] shrink-0 gap-1 overflow-y-auto border-b px-3 py-2 pr-10 text-left sm:px-4 sm:pr-12">
+    <SheetContent side="right" closeLabel="關閉原文" closeClassName="right-1 top-1 inline-flex size-11 items-center justify-center"
+      onOpenAutoFocus={() => { focusOrigin.current = captureDialogFocus(); }}
+      onCloseAutoFocus={event => { event.preventDefault(); restoreDialogFocus(focusOrigin.current, event.target instanceof HTMLElement ? event.target : null); }}
+      className="z-[90] flex h-full w-full flex-col gap-0 overflow-hidden bg-paper p-0 sm:max-w-3xl lg:max-w-5xl" data-lenis-prevent>
+      <SheetHeader className="max-h-[48dvh] shrink-0 gap-1 overflow-y-auto border-b px-3 py-2 pr-14 text-left sm:px-4 sm:pr-14">
         <SheetTitle className="flex items-start gap-2 font-serif"><FileText size={18} className="mt-0.5 shrink-0" aria-hidden="true" />{documentName || "來源文件"}</SheetTitle>
         <SheetDescription className="text-sm leading-snug text-ink-soft">{summary || "查閱原文及適用保障。"}</SheetDescription>
         {entry?.review && <details className="text-xs text-ink-soft">

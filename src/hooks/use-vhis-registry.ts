@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import release from "virtual:catalogue-release";
+import { readPinnedJson } from "@/lib/catalogue-loader";
 import type { VhisRegistry } from "@/types/vhis";
 
 interface VhisRegistryState {
@@ -18,12 +20,7 @@ export function useVhisRegistry(): VhisRegistryState {
 
   useEffect(() => {
     let cancelled = false;
-    const url = `${import.meta.env.BASE_URL}data/vhis-plans.json`;
-    fetch(url)
-      .then((res) => {
-        if (!res.ok) throw new Error(`載入數據失敗（HTTP ${res.status}）`);
-        return res.json() as Promise<VhisRegistry>;
-      })
+    readPinnedJson<VhisRegistry>(release.files["vhis-plans"])
       .then((json) => {
         if (!cancelled) {
           setData(json);

@@ -10,7 +10,7 @@ import {
   useCategories,
   useInsuranceData,
   useInsurers,
-  useProducts,
+  useProductDirectory,
 } from "@/providers/InsuranceDataProvider";
 import { CATEGORY_ORDER, categoryColor } from "@/lib/categories";
 import {
@@ -55,7 +55,7 @@ function scrollToInsurer(name: string, toolbarHeight: number): void {
 export default function Insurers() {
   const { loading, error } = useInsuranceData();
   const insurers = useInsurers();
-  const products = useProducts();
+  const products = useProductDirectory();
   const categories = useCategories();
   const location = useLocation();
   const toolbarRef = useRef<HTMLDivElement>(null);

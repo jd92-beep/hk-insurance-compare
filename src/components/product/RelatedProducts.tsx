@@ -4,9 +4,12 @@ import { ArrowRight, Check, ExternalLink, FileText, Plus } from "lucide-react";
 import { Link, useNavigate } from "react-router";
 import type { Product } from "@/types/insurance";
 import { categoryColor } from "@/lib/categories";
-import { isReferenceOnlyProduct, pendingIdentity } from "@/lib/product-availability";
+import { peerProducts } from "@/lib/catalogue-release";
+import { useProductDirectory } from "@/providers/InsuranceDataProvider";
+import { usePolicySet } from "@/hooks/use-policy-set";
 import { useCompare } from "@/providers/CompareProvider";
 import PriceRangeBar from "@/components/PriceRangeBar";
+import ProductRecordState from "@/components/ProductRecordState";
 import StampBadge from "@/components/StampBadge";
 import { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 import { cn } from "@/lib/utils";
@@ -51,6 +54,7 @@ function CompactProductCard({ product }: { product: Product }) {
           <StampBadge variant={product.premium_available ? "jade" : "gray"} size={28} />
         </div>
 
+        <ProductRecordState product={product} />
         <PriceRangeBar product={product} />
 
         <div
@@ -103,6 +107,19 @@ function CompactProductCard({ product }: { product: Product }) {
  * S3 同類產品推薦：同類別其他產品，優先有公開保費，最多 6 張。
  * 只有 1 份其他產品 → 單卡（附錄 5）。
  */
+/** Other products must never delay the requested policy or hide it when an
+ * unrelated packet is unavailable. Listings still follow source order on ties. */
+export function RelatedPreview({ current, catName }: { current: Product; catName: string }) {
+  const peers = peerProducts(useProductDirectory(), current);
+  const { data, loading, error, retry } = usePolicySet(peers.map(p => p.id));
+  if (!peers.length) return null;
+  if (loading) return <p className="site-container py-8" role="status">載入同類產品…</p>;
+  if (!data || error) return <div className="site-container py-8" role="status">
+    未能載入同類產品。{error} <button className="btn-ghost min-h-11" onClick={retry}>重試</button>
+  </div>;
+  return <RelatedProducts current={current} catName={catName} categoryProducts={data.products} />;
+}
+
 export default function RelatedProducts({
   current,
   categoryProducts,
@@ -112,10 +129,7 @@ export default function RelatedProducts({
   categoryProducts: Product[];
   catName: string;
 }) {
-  const related = categoryProducts
-    .filter((p) => p.id !== current.id && !isReferenceOnlyProduct(p) && !pendingIdentity(p))
-    .sort((a, b) => Number(b.premium_available) - Number(a.premium_available))
-    .slice(0, 6);
+  const related = peerProducts(categoryProducts, current);
 
   if (related.length === 0) return null;
 

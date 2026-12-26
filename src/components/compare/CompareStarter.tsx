@@ -2,7 +2,8 @@ import { useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, FileText, Shuffle } from "lucide-react";
 import { Link } from "react-router";
 import type { Product } from "@/types/insurance";
-import { useCategories, useProducts } from "@/providers/InsuranceDataProvider";
+import { useCategories, useProductDirectory } from "@/providers/InsuranceDataProvider";
+import { usePolicySet } from "@/hooks/use-policy-set";
 import { CATEGORY_ORDER } from "@/lib/categories";
 import { presetsFor } from "@/lib/compare-presets";
 import { isReferenceOnlyProduct } from "@/lib/product-availability";
@@ -11,7 +12,7 @@ import { resolveCoverage } from "@/components/compare/canonical-benefits";
 /** Preview same-category sets before opening the full comparison. */
 export default function CompareStarter({ onStart }: { onStart: (ids: string[]) => void }) {
   const categories = useCategories();
-  const all = useProducts();
+  const directory = useProductDirectory();
   const ordered = useMemo(
     () =>
       [...categories].sort(
@@ -21,6 +22,8 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
   );
   const [catId, setCatId] = useState("travel");
   const [setIdx, setSetIdx] = useState(0);
+  const { data, error, loading, retry } = usePolicySet(directory.filter(p => p.category === catId).map(p => p.id));
+  const all = useMemo(() => data?.products ?? [], [data]);
   const sets = useMemo(() => presetsFor(catId, all), [catId, all]);
   const preset = sets[Math.min(setIdx, sets.length - 1)];
   const products = useMemo(
@@ -82,7 +85,9 @@ export default function CompareStarter({ onStart }: { onStart: (ids: string[]) =
         </div>
       </div>
 
-      {products.length === 0 ? (
+      {loading ? <p role="status" className="py-10 text-ink-soft">載入呢個類別嘅示例…</p>
+        : error ? <p role="alert" className="py-10 text-ink-soft">{error} <button type="button" className="btn-ghost min-h-11" onClick={retry}>重試</button></p>
+        : products.length === 0 ? (
         <p className="py-10 text-ink-soft">呢個類別暫時未有足夠附來源摘要作示例。你可以自己揀產品，或者轉另一個類別。</p>
       ) : (
         <>

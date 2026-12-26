@@ -1,7 +1,9 @@
 import { PDF_DOCUMENT_HASHES } from "./generated/pdf-manifest.ts";
 import { mirroredPdfHash } from "./pdf-integrity.ts";
 import type { Product } from "@/types/insurance";
-import reviewedExcerpts from "../../public/data/pdf-reviewed-excerpts.json" with { type: "json" };
+// Node audits use the complete index. The browser receives each reviewed set
+// in the same verified payload as the product it describes (see package imports).
+import reviewedExcerpts from "#recorded-reviews" with { type: "json" };
 
 export interface PdfPageRegion {
   x: number;
@@ -44,7 +46,9 @@ export interface ReviewedExcerpt {
 }
 // Imported JSON widens two-element arrays to string[]. The excerpt checker and
 // isBenefitRow validate the exact tuple lengths before any physical highlight.
-const reviews = reviewedExcerpts as unknown as Readonly<Record<string, Readonly<Record<string, ReviewedExcerpt>>>>;
+export type ProductReviews = Readonly<Record<string, ReviewedExcerpt>>;
+const reviews = reviewedExcerpts as unknown as Readonly<Record<string, ProductReviews>>;
+const deliveredReviews = new WeakMap<Product, ProductReviews>();
 
 /** Fractions of the rendered page, measured from its top-left corner. */
 export function isScanRegion(region: unknown): region is PdfPageRegion {
@@ -501,10 +505,19 @@ export function registerEvidenceSnapshot(product: Product): void {
   snapshotEntries.set(product, null);
 }
 
+// A review must never follow a different snapshot just because it has the
+// same product id. The fingerprint checks below still apply to every row.
+export function registerProductPacket(product: Product, index: ProductReviews): void {
+  if (snapshotEntries.has(product)) throw new Error("產品已註冊，唔可以更換原文核對紀錄。");
+  registerEvidenceSnapshot(product);
+  deliveredReviews.set(product, Object.freeze(index));
+}
+
 export function evidenceEntries(product: Product, versions: Readonly<Record<string, string>> = PDF_DOCUMENT_HASHES): EvidenceEntry[] {
   const reusable = versions === PDF_DOCUMENT_HASHES && snapshotEntries.has(product);
   const cached = reusable && snapshotEntries.get(product);
   if (cached) return cached.slice();
+  const productReviews = deliveredReviews.get(product) ?? reviews[product.id];
   const rows: EvidenceFields[] = [
     ...(product.coverage ?? []).map((row, index) => ({ kind: "coverage" as const, index, url: row.source_url ?? "", page: row.page ?? null, quote: row.quote ?? "", item: row.item, limit: row.limit, document: row.document_name ?? "來源文件" })),
     ...(product.citations ?? []).map((row, index) => ({
@@ -521,7 +534,7 @@ export function evidenceEntries(product: Product, versions: Readonly<Record<stri
     const field = row.kind === "citation" ? product.citations?.[row.index]?.claim_field : row.kind;
     const reviewKey = documentHash && explicitPage && row.quote.trim()
       ? evidenceHash(["pdf-reviewed-v1", ref, product.plan_tiers, product.source_document_version, field]) : undefined;
-    const review = reviewKey ? reviews[product.id]?.[reviewKey] : undefined;
+    const review = reviewKey ? productReviews?.[reviewKey] : undefined;
     return { ...row, fingerprint: ref, reviewKey, review };
   });
   if (reusable) snapshotEntries.set(product, entries.map(entry => Object.freeze(entry)));

@@ -15,7 +15,7 @@ export default function InsurerCard({
   flash = false,
 }: {
   insurer: Insurer;
-  products: Product[];
+  products: Pick<Product, "id" | "category" | "product_name_zh" | "product_name">[];
   categories: Category[];
   categoryCounts: InsurerCategoryCount[];
   flash?: boolean;

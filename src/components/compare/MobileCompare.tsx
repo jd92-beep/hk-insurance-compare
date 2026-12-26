@@ -25,7 +25,7 @@ function ProductHeading({ product }: { product: Product }) {
 }
 
 /** On a phone, put every selected product under the same question; no memory-heavy A/B/C tab switching. */
-export default function MobileCompare({ products, onRemove }: { products: Product[]; onRemove?: (id: string) => void }) {
+export default function MobileCompare({ products, onRemove }: { products: Product[]; onRemove?: (id: string, button: HTMLButtonElement) => void }) {
   const { benefits, clauses } = useMemo(() => compareEvidence(products), [products]);
   const { generatedAt } = useInsuranceData();
   return <div className="space-y-5">
@@ -37,7 +37,7 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
             <ProductHeading product={product} />
             <ProductRecordState product={product} />
           </Link>
-          {onRemove && <button type="button" onClick={() => onRemove(product.id)}
+          {onRemove && <button type="button" onClick={event => onRemove(product.id, event.currentTarget)} data-compare-remove={product.id}
             aria-label={`移除 ${product.product_name_zh || product.product_name}`}
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line text-ink">
             <X size={18} aria-hidden="true" />

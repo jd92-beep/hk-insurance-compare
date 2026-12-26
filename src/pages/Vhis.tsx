@@ -16,8 +16,11 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { useVhisRegistry } from "@/hooks/use-vhis-registry";
-import { useInsurers, useProducts } from "@/providers/InsuranceDataProvider";
-import type { Insurer, Product } from "@/types/insurance";
+import { useInsurers, useProductDirectory } from "@/providers/InsuranceDataProvider";
+import type { Insurer } from "@/types/insurance";
+import type { ProductSummary } from "@/lib/catalogue-release";
+import { readPinnedJson } from "@/lib/catalogue-loader";
+import release from "virtual:catalogue-release";
 import type { VhisFlexiLevel, VhisFlexiProduct, VhisStatus } from "@/types/vhis";
 import VhisPremiumDrawer, { type VhisPremiumSource } from "@/components/vhis/VhisPremiumDrawer";
 import {
@@ -52,7 +55,7 @@ function cleanCompanyName(name: string): string {
 
 function findProductForVhis(
   plan: { cert_base?: string; cert_no?: string; company_zh: string; company_en: string },
-  products: Product[],
+  products: ProductSummary[],
   isFlexi = false
 ): string {
   const cert = isFlexi
@@ -153,8 +156,7 @@ function useVhisPremiums(): VhisPremiumData | null | undefined {
   const [data, setData] = useState<VhisPremiumData | null>();
   useEffect(() => {
     let alive = true;
-    fetch(`${import.meta.env.BASE_URL}data/vhis-premiums.json`)
-      .then((r) => (r.ok ? r.json() : null))
+    readPinnedJson<VhisPremiumData>(release.files["vhis-premiums"])
       .then((j) => alive && setData(j))
       .catch(() => { if (alive) setData(null); });
     return () => { alive = false; };
@@ -514,7 +516,7 @@ function AgeInput({ age, onChange }: { age: number; onChange: (n: number) => voi
 export default function Vhis() {
   const { data, loading, error } = useVhisRegistry();
   const insurers = useInsurers();
-  const products = useProducts();
+  const products = useProductDirectory();
 
   const [planType, setPlanType] = useState<PlanTypeFilter>("all");
   const [company, setCompany] = useState<string>("all");
@@ -663,6 +665,10 @@ export default function Vhis() {
         ]} />
         <h1>自願醫保認可產品名單</h1>
       </HarbourBanner>
+      {premiums === null && <div role="alert" className="site-container flex flex-wrap items-center gap-3 py-3 text-sm">
+        未能核對保費表版本，暫時唔顯示保費。你仍可查閱官方文件。
+        <button type="button" className="btn-ghost min-h-11" onClick={() => window.location.reload()}>重新整理網頁</button>
+      </div>}
       <div className="site-container py-4">
         <details>
           <summary className="cursor-pointer py-2 font-bold text-jade">標準同靈活計劃點分？</summary>

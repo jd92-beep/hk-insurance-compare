@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { useCategories, useInsuranceData, useInsurers, useProducts } from "@/providers/InsuranceDataProvider";
+import { useCategories, useInsuranceData, useInsurers, useProductDirectory } from "@/providers/InsuranceDataProvider";
 import { FULL_VERSION_STRING } from "@/lib/version";
 import { PHOTO_CREDITS } from "@/lib/landing-photos";
 
@@ -11,9 +11,9 @@ const tools = [
 
 export default function Footer() {
   const categories = useCategories();
-  const { generatedAt, data } = useInsuranceData();
+  const { generatedAt, directory: data } = useInsuranceData();
   const insurers = useInsurers();
-  const products = useProducts();
+  const products = useProductDirectory();
   return (
     <footer className="bg-ink text-sm leading-relaxed text-slate-200">
       <div className="site-container">

@@ -6,7 +6,6 @@ import {
   useCategories,
   useInsuranceData,
   useProduct,
-  useProducts,
 } from "@/providers/InsuranceDataProvider";
 import { categoryColor } from "@/lib/categories";
 import { getInsurerColor } from "@/lib/insurer-colors";
@@ -35,7 +34,7 @@ import {
   buildCitationEntries,
   entriesForGroup,
 } from "@/components/product/citation/citation-utils";
-import RelatedProducts from "@/components/product/RelatedProducts";
+import { RelatedPreview } from "@/components/product/RelatedProducts";
 import CompareCTA from "@/components/product/CompareCTA";
 import SectionHeading, { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 
@@ -65,7 +64,6 @@ export default function ProductDetail() {
   const product = useProduct(productId);
   const { loading, error } = useInsuranceData();
   const categories = useCategories();
-  const categoryProducts = useProducts(product?.category);
 
   const category = categories.find((c) => c.id === product?.category);
   const catName = category?.name_zh ?? product?.category ?? "";
@@ -349,12 +347,7 @@ export default function ProductDetail() {
         </div>
       </section>
 
-      {/* S3 同類產品推薦 */}
-      <RelatedProducts
-        current={product}
-        categoryProducts={categoryProducts}
-        catName={catName}
-      />
+      <RelatedPreview current={product} catName={catName} />
 
       {/* S4 底部 CTA 帶 */}
       <section className="py-14 max-md:py-10">

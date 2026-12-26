@@ -24,8 +24,6 @@ function withoutMisleadingText(content: TextContent, hash?: string): TextContent
   }) };
 }
 
-import { OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
-
 /**
  * The canvas honours the PDF's optional-content switches. Plain getTextContent
  * does not: some rate tables retain an entire hidden, superseded price sheet.
@@ -39,6 +37,7 @@ export async function visiblePdfText(pdf: PDFDocumentProxy, page: PDFPageProxy, 
   if (!content.items.some(item => "tag" in item && item.tag === "OC")) {
     return withoutMisleadingText({ ...content, items: content.items.filter(item => "str" in item) }, hash);
   }
+  const { OPS } = await import("pdfjs-dist/legacy/build/pdf.mjs");
   const operators = await page.getOperatorList();
   const visibility: boolean[] = [];
   for (const [i, op] of operators.fnArray.entries()) {

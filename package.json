@@ -3,10 +3,16 @@
   "private": true,
   "version": "1.9.0",
   "type": "module",
+  "imports": {
+    "#recorded-reviews": {
+      "node": "./public/data/pdf-reviewed-excerpts.json",
+      "default": "./src/lib/pdf-reviews-on-demand.json"
+    }
+  },
   "scripts": {
     "dev": "vite",
     "dev:public": "VITE_PDF_DELIVERY=official vite",
-    "build": "tsc -b && vite build && node scripts/copy_public_assets.mjs && node scripts/compact_catalogue.mjs && node scripts/check_pages_files.mjs dist",
+    "build": "tsc -b && vite build && node scripts/copy_public_assets.mjs && node scripts/compact_catalogue.mjs && node --experimental-strip-types scripts/catalogue_packets.ts && node scripts/split_catalogue.mjs dist && node scripts/check_pages_files.mjs dist",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",

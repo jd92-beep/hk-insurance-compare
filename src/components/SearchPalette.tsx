@@ -5,7 +5,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { Command } from "cmdk";
 import { BookOpen, Building2, FileText, GraduationCap, LayoutGrid, MapPin, Search, X } from "lucide-react";
 import { useNavigate } from "react-router";
-import { useCategories, useInsuranceData, useInsurers, useProducts } from "@/providers/InsuranceDataProvider";
+import { useCategories, useInsuranceData, useInsurers, useProductDirectory } from "@/providers/InsuranceDataProvider";
 import { useSearch } from "@/providers/SearchProvider";
 import { getLenis } from "@/lib/lenis";
 import { matchesSearchQuery } from "@/lib/search-query";
@@ -35,8 +35,9 @@ export default function SearchPalette() {
   const returnFocus = useRef<HTMLElement | null>(null);
   const navigating = useRef(false);
   const navigate = useNavigate();
-  const categories = useCategories(), insurers = useInsurers(), products = useProducts();
-  const { loading, error } = useInsuranceData();
+  const categories = useCategories(), insurers = useInsurers(), products = useProductDirectory();
+  const { directory } = useInsuranceData();
+  const loading = !directory;
   const results = useMemo(() => {
     const matchedCategories = categories.filter(c => matchesSearchQuery(`${c.name_zh} ${c.id}`, deferred));
     const matchedInsurers = insurers.filter(i => matchesSearchQuery(`${i.name} ${i.name_zh}`, deferred));
@@ -89,7 +90,7 @@ export default function SearchPalette() {
             <Dialog.Close className="flex min-h-11 min-w-11 items-center justify-center rounded-lg hover:bg-paper-2 focus-visible:ring-2 focus-visible:ring-jade" aria-label="關閉搜尋"><X size={18} /></Dialog.Close>
           </div>
           <p className="border-b px-4 py-2 text-xs text-ink-soft" role="status" aria-live="polite">
-            {loading ? "正在載入產品資料…" : error ? "產品資料未能載入；你仍可前往類別頁。" : `${count} 項搜尋結果（目錄 ${catalogueCount}；教育／導航 ${education.length}）；產品最多顯示前 12 項。`}
+            {loading ? "正在載入產品資料…" : `${count} 項搜尋結果（目錄 ${catalogueCount}；教育／導航 ${education.length}）；產品最多顯示前 12 項。`}
           </p>
           <Command.List className="max-h-[55dvh] overflow-y-auto overscroll-contain p-2" data-lenis-prevent aria-busy={loading || query !== deferred}>
             {!loading && !catalogueCount && (

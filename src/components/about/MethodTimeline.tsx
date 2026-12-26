@@ -1,10 +1,10 @@
 import { BookOpenCheck, Files, TableProperties } from "lucide-react";
-import { useCategories, useInsuranceData, useInsurers, useProducts } from "@/providers/InsuranceDataProvider";
+import { useCategories, useInsuranceData, useInsurers, useProductDirectory } from "@/providers/InsuranceDataProvider";
 
 export default function MethodTimeline() {
   const { generatedAt } = useInsuranceData();
   const categories = useCategories();
-  const products = useProducts();
+  const products = useProductDirectory();
   const insurers = useInsurers();
 
   const steps = [

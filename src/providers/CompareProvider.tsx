@@ -18,7 +18,7 @@ interface CompareState {
 const CompareContext = createContext<CompareState | null>(null);
 
 export function CompareProvider({ children }: { children: ReactNode }) {
-  const { data } = useInsuranceData();
+  const { directory: data } = useInsuranceData();
   const [store] = useState(() => createSelectionStore({
     read: () => typeof window === "undefined" ? null : window.localStorage.getItem(STORAGE_KEY),
     write: raw => window.localStorage.setItem(STORAGE_KEY, raw),

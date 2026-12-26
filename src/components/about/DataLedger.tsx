@@ -31,7 +31,7 @@ const STATUS_CLASS: Record<StatusKind, string> = {
 };
 
 export default function DataLedger() {
-  const { data, generatedAt } = useInsuranceData();
+  const { directory: data, generatedAt } = useInsuranceData();
   const categories = useCategories();
 
   const rows = useMemo<LedgerRow[]>(() => {

@@ -9,7 +9,7 @@ import {
   useCategories,
   useInsuranceData,
   useInsurers,
-  useProducts,
+  useProductDirectory,
 } from "@/providers/InsuranceDataProvider";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
 import { useSearch } from "@/providers/SearchProvider";
@@ -18,7 +18,7 @@ import { POPULAR_COMBOS } from "@/lib/compare-presets";
 
 function ComparisonLinks() {
   const { items } = useCompare();
-  const products = useProducts();
+  const products = useProductDirectory();
   const basketProducts = items
     .map((id) => products.find((p) => p.id === id))
     .filter((p) => p !== undefined);
@@ -66,7 +66,7 @@ export default function Categories() {
   const { loading, generatedAt, error } = useInsuranceData();
   const categories = useCategories();
   const insurers = useInsurers();
-  const products = useProducts();
+  const products = useProductDirectory();
   const search = useSearch();
 
   const insurersByCategory = useMemo(() => {

@@ -22,7 +22,8 @@ function optionalLifecycle(value: unknown, path: string): string | undefined {
   return value;
 }
 /** Validate the public snapshot before any component consumes it; never invent coverage. */
-export function parseInsuranceData(value: unknown): InsuranceData {
+export function parseInsuranceData(value: unknown, directory?: ReadonlyArray<Pick<Product,
+  "id" | "insurer" | "canonical_product_id" | "record_status">>): InsuranceData {
   if(!record(value)||!Array.isArray(value.products)||!Array.isArray(value.categories))throw Error("資料格式不正確，未能顯示保險產品。");
   const ids=new Set<string>(), categories=new Set<string>();
   for(const c of value.categories){
@@ -95,7 +96,8 @@ export function parseInsuranceData(value: unknown): InsuranceData {
   });
   for (const p of products) {
     if (p.canonical_product_id === undefined) continue;
-    const dest = products.find(x => x.id === p.canonical_product_id);
+    // A corrected duplicate may link across categories (and therefore packs).
+    const dest = (directory ?? products).find(x => x.id === p.canonical_product_id);
     if (p.record_status !== "archived" || p.premium_available || !dest ||
         dest.insurer !== p.insurer || dest.canonical_product_id || dest.record_status === "archived") {
       throw Error("舊分類必須連至同一保險公司的正確產品。");

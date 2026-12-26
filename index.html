@@ -18,16 +18,25 @@
         color: #123650;
         margin: 0;
       }
+      .boot-notice { max-width: 34rem; margin: 15vh auto; padding: 1.5rem; line-height: 1.7;
+        visibility: hidden; animation: boot-timeout 0s 1.5s forwards; }
+      .boot-notice a { display:inline-block; padding: .75rem 0; color:#075f56; }
+      @keyframes boot-timeout { to { visibility: visible; } }
     </style>
-    <!-- Start insurance snapshot early; matches fetch() CORS preload rules. -->
-    <link rel="preload" href="/data/insurance-data.json" as="fetch" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet" media="print" onload="this.media='all'" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="boot-notice" role="status">
+        <strong>保險明選</strong>
+        <p>正在載入網頁。如果等咗一陣都未開到，請檢查網絡再重新載入。</p>
+        <noscript>比較工具需要啟用 JavaScript。</noscript>
+        <a href="">重新載入網頁</a>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

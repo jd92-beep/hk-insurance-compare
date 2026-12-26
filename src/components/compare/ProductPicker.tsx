@@ -1,7 +1,8 @@
 import ProductRecordState from "@/components/ProductRecordState";
-import { useMemo, useState } from "react";
+import { usePolicySet } from "@/hooks/use-policy-set";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, Search } from "lucide-react";
-import type { Product } from "@/types/insurance";
+import type { ProductSummary } from "@/lib/catalogue-release";
 import {
   Dialog,
   DialogContent,
@@ -9,10 +10,24 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import { useCategories, useProducts } from "@/providers/InsuranceDataProvider";
+import { useCategories, useProductDirectory } from "@/providers/InsuranceDataProvider";
 import { CATEGORY_META, CATEGORY_ORDER, categoryColor } from "@/lib/categories";
-import { isReferenceOnlyProduct, purchaseUrl } from "@/lib/product-availability";
+import { isReferenceOnlyProduct } from "@/lib/product-availability";
 import { cn } from "@/lib/utils";
+import { captureDialogFocus, restoreDialogFocus, type DialogFocusOrigin } from "@/lib/dialog-focus";
+
+// Commit a choice only after its entire, version-matched packet is available.
+// Cancelling/unmounting detaches the listener, not another route's shared fetch.
+function CheckChoice({ id, onReady }: { id: string; onReady: () => void }) {
+  const { data, error, retry } = usePolicySet([id]);
+  useEffect(() => {
+    if (data?.products.some(product => product.id === id)) onReady();
+  }, [data, id, onReady]);
+  return error ? <div role="alert" className="px-6 pt-2 text-small">
+    {error} 未加入產品。
+    <button className="btn-ghost ml-2 min-h-11" type="button" onClick={retry}>重試</button>
+  </div> : <p role="status" className="px-6 pt-2 text-small">正核對產品資料…</p>;
+}
 
 /**
  * 產品選擇器 modal（compare.md S2）：
@@ -31,18 +46,20 @@ export default function ProductPicker({
   onSelect: (id: string) => void;
 }) {
   const [query, setQuery] = useState("");
-  const products = useProducts();
+  const [pending, setPending] = useState<string | null>(null);
+  const focusOrigin = useRef<DialogFocusOrigin | null>(null);
+  const products = useProductDirectory();
   const categories = useCategories();
 
   const grouped = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const match = (p: Product) =>
+    const match = (p: ProductSummary) =>
       q === "" ||
       p.insurer.toLowerCase().includes(q) ||
       p.insurer_zh.toLowerCase().includes(q) ||
       p.product_name.toLowerCase().includes(q) ||
       p.product_name_zh.toLowerCase().includes(q);
-    const byCat = new Map<string, Product[]>();
+    const byCat = new Map<string, ProductSummary[]>();
     for (const p of products) {
       if (!match(p)) continue;
       const list = byCat.get(p.category) ?? [];
@@ -69,12 +86,22 @@ export default function ProductPicker({
   }, [products, categories, query]);
 
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
+    <Dialog open={open} onOpenChange={next => {
+      if (!next) setPending(null);
+      onOpenChange(next);
+    }}>
       <DialogContent
+        closeLabel="關閉比較選擇器"
+        closeClassName="right-1 top-1 inline-flex size-11 items-center justify-center"
+        onOpenAutoFocus={() => { focusOrigin.current = captureDialogFocus(); }}
+        onCloseAutoFocus={event => {
+          event.preventDefault();
+          restoreDialogFocus(focusOrigin.current, event.target instanceof HTMLElement ? event.target : null, () => document.querySelector<HTMLElement>('[data-compare-focus]'));
+        }}
         className="flex max-h-[85vh] w-[calc(100%-32px)] max-w-[640px] flex-col gap-0 overflow-hidden rounded-card border bg-paper p-0"
         style={{ borderColor: "var(--line)" }}
       >
-        <DialogHeader className="border-b px-6 pb-4 pt-6 text-left" style={{ borderColor: "var(--line)" }}>
+        <DialogHeader className="border-b px-6 pb-4 pt-6 pr-14 text-left" style={{ borderColor: "var(--line)" }}>
           <DialogTitle className="font-serif text-[22px] font-bold text-ink">
             加入產品並排對照
           </DialogTitle>
@@ -87,10 +114,9 @@ export default function ProductPicker({
           <label className="flex items-center gap-2.5 rounded-[10px] border bg-paper-2 px-3.5 py-2.5" style={{ borderColor: "var(--line)" }}>
             <Search size={16} className="shrink-0 text-ink-faint" />
             <input
-              autoFocus
               type="search"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => { setPending(null); setQuery(e.target.value); }}
               placeholder="搜尋產品或保險公司…"
               className="w-full bg-transparent text-[15px] text-ink outline-none placeholder:text-ink-faint"
               aria-label="搜尋產品"
@@ -98,6 +124,12 @@ export default function ProductPicker({
           </label>
         </div>
 
+        {open && pending && <CheckChoice id={pending} onReady={() => {
+          setPending(null);
+          setQuery("");
+          onOpenChange(false);
+          onSelect(pending);
+        }} />}
         <div className="flex-1 overflow-y-auto px-3 py-3">
           {grouped.length === 0 && (
             <p className="px-3 py-10 text-center text-small text-ink-faint">
@@ -133,11 +165,7 @@ export default function ProductPicker({
                         <button
                           type="button"
                           disabled={selected}
-                          onClick={() => {
-                            onSelect(p.id);
-                            onOpenChange(false);
-                            setQuery("");
-                          }}
+                          onClick={() => setPending(p.id)}
                           className={cn(
                             "flex w-full items-center justify-between gap-3 rounded-[10px] px-3 py-2.5 text-left transition-colors",
                             selected ? "cursor-default opacity-45" : "hover:bg-paper-2",
@@ -159,7 +187,7 @@ export default function ProductPicker({
                               已加入
                             </span>
                           ) : (
-                            !p.premium_available && purchaseUrl(p) && (
+                            !p.premium_available && p.hasQuoteLink && (
                               <span className="chip shrink-0 bg-amber-wash text-amber">往官網核對保費</span>
                             )
                           )}

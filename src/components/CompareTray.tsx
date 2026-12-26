@@ -12,7 +12,7 @@ import { categoryColor } from "@/lib/categories";
  */
 export default function CompareTray() {
   const { items, remove, clear } = useCompare();
-  const { data } = useInsuranceData();
+  const { directory: data } = useInsuranceData();
   const navigate = useNavigate();
   const location = useLocation();
 

@@ -3,7 +3,7 @@ import { prefetchRoute, warmLikelyRoutes } from "@/lib/route-prefetch";
 
 /**
  * Idle + hover module warmup for likely next routes.
- * Intentionally does not touch insurance-data.json (already preloaded/cached).
+ * Only route code. Hovering a link must not request another policy's data.
  */
 export default function RoutePrefetch() {
   useEffect(() => {

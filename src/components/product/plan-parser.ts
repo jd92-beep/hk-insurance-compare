@@ -53,7 +53,7 @@ export function isSummaryTierLine(line: string): boolean {
  * 從產品標題解析出認可編號與具體計劃名稱的對照表
  * 例如 "AIA自願醫保標準計劃（S00013）／AIA自願醫保靈活計劃（F00022）／AIA自願醫保尊耀計劃（F00074）／AIA自願醫保睿選計劃（F00081）"
  */
-function deriveTitleCodeMap(product: Product): Map<string, string> {
+function deriveTitleCodeMap(product: Pick<Product, "product_name" | "product_name_zh">): Map<string, string> {
   const map = new Map<string, string>();
   const title = `${product.product_name_zh || ""} ${product.product_name || ""}`;
   const parts = title.split(/[／/]/);
@@ -120,7 +120,9 @@ function deriveTitleCodeMap(product: Product): Map<string, string> {
  * - 提取房型（普通房/半私家房/私家房）與亮點標籤
  * - 生成匹配條款限額的 keywords
  */
-export function parseProductPlanTiers(product: Product): PlanTierItem[] {
+export type PlanHeadings = Pick<Product, "category" | "id" | "insurer" | "product_name_zh" | "product_name" | "plan_tiers">
+  & Partial<Pick<Product, "coverage">>;
+export function parseProductPlanTiers(product: PlanHeadings): PlanTierItem[] {
   const rawTiers = product.plan_tiers ?? [];
   if (rawTiers.length === 0) return [];
 

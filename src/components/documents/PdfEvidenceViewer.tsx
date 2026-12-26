@@ -5,10 +5,8 @@ import { highlightRegion } from "@/lib/pdf-highlight-region";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Minus, Plus } from "lucide-react";
-import { getDocument, GlobalWorkerOptions, TextLayer } from "pdfjs-dist/legacy/build/pdf.mjs";
+import type { getDocument, TextLayer } from "./pdfjs-runtime";
 import type { PDFDocumentProxy, RenderTask } from "pdfjs-dist";
-import workerUrl from "pdfjs-dist/legacy/build/pdf.worker.min.mjs?url";
-import "pdfjs-dist/web/pdf_viewer.css";
 import { findQuoteHighlights, isScanRegion, reviewedFragments } from "@/lib/pdf-evidence";
 import type { PdfPageRegion, PdfQuoteSegments, PdfTableSelection, QuoteResult, QuoteSpan, ReviewedExcerpt } from "@/lib/pdf-evidence";
 import { findCoverageHeading, premiumAgeOnRow } from "@/lib/pdf-coverage-heading";
@@ -17,8 +15,9 @@ import PdfToolbar from "@/components/documents/PdfToolbar";
 import LocalPdfOpen from "@/components/documents/LocalPdfOpen";
 import { officialPdfHref } from "@/lib/local-pdf-source";
 import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
+import { accessibleMeasuredSelection, accessibleScanExcerpt } from "./pdf-highlight-a11y";
+import type { AccessiblePdfSelection } from "./pdf-highlight-a11y";
 
-GlobalWorkerOptions.workerSrc = workerUrl;
 const STATUS: Record<QuoteResult["status"], string> = {
   matched: "已定位核對摘錄",
   ambiguous: "此頁有多處相同原文，請核對上下文。暫未高亮。",
@@ -69,7 +68,9 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, hig
       documentMode && loadPdfBytes ? loadPdfBytes(controller.signal) : loadVerifiedPdf(url, controller.signal);
     bytesPromise.then(async bytes => {
       const hash = !localFile && documentMode && loadPdfBytes ? await pdfTextHash(bytes) : mirroredPdfHash(url)!;
-      if (!active) return;
+      if (!active || controller.signal.aborted) return;
+      const { getDocument } = await import("./pdfjs-runtime");
+      if (!active || controller.signal.aborted) return;
       loading = getDocument({ data: bytes, cMapUrl: "/pdfjs/cmaps/", cMapPacked: true, standardFontDataUrl: "/pdfjs/standard_fonts/", wasmUrl: "/pdfjs/wasm/" });
       const doc = await loading.promise;
       if (active && !controller.signal.aborted) setPdf({ doc, hash });
@@ -168,7 +169,7 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
   const host = useRef<HTMLDivElement>(null), surface = useRef<HTMLDivElement>(null), layer = useRef<HTMLDivElement>(null), canvas = useRef<HTMLCanvasElement>(null);
   const locatedPaint = useRef<string | null>(null);
   const [width, setWidth] = useState(0);
-  const [paint, setPaint] = useState<{ key: string; status: string; rects: PdfPageRegion[] }>();
+  const [paint, setPaint] = useState<{ key: string; status: string; rects: PdfPageRegion[]; accessible?: AccessiblePdfSelection }>();
   const [retryKey, setRetryKey] = useState<string>();
   const coverageLabel = coverageHeading?.label;
   const reviewedHeadingText = coverageHeading?.reviewedText;
@@ -231,6 +232,8 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
       // Observe cancellation immediately, before awaiting text extraction.
       const rendered = render.promise.then(() => ({ ok: true as const }), error => ({ ok: false as const, error }));
       const content = await visiblePdfText(pdf, pdfPage, hash); if (!active) return;
+      const { TextLayer } = await import("./pdfjs-runtime");
+      if (!active) return;
       textLayer = new TextLayer({ textContentSource: content, container: text, viewport });
       await Promise.all([rendered, textLayer.render()]).then(([outcome]) => { if (active && !outcome.ok) throw outcome.error; });
       // Zoom changes canvas size and nested scrollbar geometry. Measure after the new text layer has painted.
@@ -248,7 +251,8 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
           scanRegions?.length && scanRegions.every(isScanRegion)) {
         setPaint({
           key: paintKey,
-          status: "已定位人手核對嘅原文位置。請按保單條文核對適用範圍。",
+          status: "已標示人手核對嘅掃描位置；未能自動逐字辨認。",
+          accessible: accessibleScanExcerpt(quote),
           rects: scanRegions.map(region => ({
             x: region.x * viewport.width,
             y: region.y * viewport.height,
@@ -306,9 +310,12 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
       const boxes = premiumAge && !ageCell ? undefined
         : headingBoxes ?? measure(ageCell ? [ageCell, ...found.spans] : found.spans);
       if (!active) return;
+      const painted = Boolean(boxes?.length);
+      const headingPainted = painted && Boolean(headingBoxes?.length);
       setPaint({ key: paintKey,
-        status: headingBoxes ? "已定位保障項目標題" : boxes ? STATUS.matched : "文字吻合，暫未能定位畫面。請用原檔核對。",
+        status: headingPainted ? "已定位保障項目標題" : painted ? STATUS.matched : "文字吻合，暫未能定位畫面。請用原檔核對。",
         rects: boxes ?? [],
+        accessible: painted ? accessibleMeasuredSelection(runs, headingPainted ? heading! : ageCell ? [ageCell, ...found.spans] : found.spans, headingPainted ? "heading" : "text") : undefined,
       });
     };
     work().catch(failed);
@@ -324,6 +331,16 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
       <p role="status" data-pdf-match-status className="sticky left-0 border-b bg-paper px-3 py-1.5 text-xs text-ink-soft">
         {currentPaint?.status ?? (documentMode ? "正在繪製 PDF…" : "正在繪製及核對原文…")}
       </p>
+    )}
+    {Boolean(currentPaint?.rects.length) && currentPaint?.accessible && (
+      <details className="border-b bg-paper px-3 py-2 text-sm" data-pdf-a11y-selection>
+        <summary className="min-h-10 cursor-pointer py-2 font-semibold text-jade">
+          第 {page} 頁{currentPaint.accessible.kind === "heading" ? "已標示標題" : currentPaint.accessible.kind === "scan" ? "掃描位置及收錄摘錄" : "已標示文字"}
+        </summary>
+        {currentPaint.accessible.kind === "scan" && <p>以下係收錄摘錄；掃描位置經人手核對，未能自動逐字對照。</p>}
+        <blockquote className="mt-1 whitespace-pre-wrap break-words border-l-2 border-jade pl-3">{currentPaint.accessible.text}{currentPaint.accessible.truncated && " …"}</blockquote>
+        {currentPaint.accessible.truncated && <p className="mt-1 text-ink-soft">文字較長，只顯示前 600 字；請參閱原頁。</p>}
+      </details>
     )}
     <div ref={surface} className="relative mx-3 my-3 w-fit bg-white shadow-md [--scale-round-x:1px] [--scale-round-y:1px]">
       <canvas key={retry ? "retry" : "first"} ref={canvas} className="h-full w-full" aria-label={`PDF 第 ${page} 頁`} />

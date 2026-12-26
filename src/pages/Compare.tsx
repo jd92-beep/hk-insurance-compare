@@ -14,7 +14,7 @@ import {
 import ComparisonExportButton from "@/components/compare/ComparisonExportButton";
 import SavedComparisons from "@/components/compare/SavedComparisons";
 import CompareStarter from "@/components/compare/CompareStarter";
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, ExternalLink, Plus, RotateCcw, X } from "lucide-react";
 import { Link, useSearchParams } from "react-router";
@@ -28,6 +28,7 @@ import ProductPicker from "@/components/compare/ProductPicker";
 import CompareShareButton from "@/components/compare/CompareShareButton";
 import { PremiumStatusCell } from "@/components/compare/cells";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
+import { usePolicySet } from "@/hooks/use-policy-set";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { getInsurerColor } from "@/lib/insurer-colors";
@@ -36,14 +37,15 @@ import { cn } from "@/lib/utils";
 
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
 
-function ComparisonHeader({ count }: { count: number }) {
+function ComparisonHeader({ count, notice }: { count: number; notice: string }) {
   return (
     <HarbourBanner scene="compare" compact>
       <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "比較工具" }]} />
-      <h1 id={count ? undefined : "starter-title"}>並排比較保障</h1>
+      <h1 id={count ? undefined : "starter-title"} data-compare-focus tabIndex={-1}>並排比較保障</h1>
       <p>{count
         ? `已揀 ${count} 款產品。`
         : `自己揀最多 ${COMPARE_LIMIT} 款產品，或者由同類保險嘅示例組合開始。`}</p>
+      {notice && <p role="status" className="text-small">{notice}</p>}
     </HarbourBanner>
   );
 }
@@ -56,7 +58,7 @@ function FilledSlot({
 }: {
   product: Product;
   generatedAt?: string;
-  onRemove: () => void;
+  onRemove: (button: HTMLButtonElement) => void;
 }) {
   const color = getInsurerColor(product.insurer);
   const icon = CATEGORY_META[product.category]?.icon;
@@ -93,7 +95,8 @@ function FilledSlot({
           </p>
           <button
             type="button"
-            onClick={onRemove}
+            onClick={event => onRemove(event.currentTarget)}
+            data-compare-remove={product.id}
             className="inline-flex h-11 w-11 items-center justify-center shrink-0 rounded-full p-1 text-ink-faint transition-colors hover:bg-red-wash hover:text-red"
             aria-label={`移除 ${product.product_name_zh || product.product_name}`}
           >
@@ -134,19 +137,37 @@ function FilledSlot({
 
 /** 比較工具 `/compare`（design/compare.md S0–S5） */
 export default function Compare() {
-  const { data, loading, error, generatedAt } = useInsuranceData();
+  const { directory, generatedAt } = useInsuranceData();
   const compare = useCompare();
   const isMobile = useIsMobile();
   const [searchParams, setSearchParams] = useSearchParams();
   const [pickerOpen, setPickerOpen] = useState(false);
-  const initialized = useRef(false);
-  const pendingRestore = useRef<string | null>(null);
+  const [pickerStatus, setPickerStatus] = useState("");
+  const raw = searchParams.get("ids");
+  const [applied, setApplied] = useState<string | null>(null);
+  const incoming = useMemo(() => {
+    if (raw === null || !directory) return null;
+    const requested = [...new Set(raw.split(",", 1001).map(s => s.trim()).filter(Boolean))];
+    const valid = requested.filter(id => directory.products.some(p => p.id === id));
+    const ids = valid.slice(0, COMPARE_LIMIT);
+    const notice = [
+      valid.length < requested.length ? "連結內有產品唔喺現時目錄，已略過，冇用其他產品代替。" : "",
+      valid.length > COMPARE_LIMIT ? `一次最多比較 ${COMPARE_LIMIT} 款，只顯示首 ${COMPARE_LIMIT} 款可用產品。` : "",
+    ].filter(Boolean).join(" ");
+    return { ids, notice };
+  }, [directory, raw]);
+  // Do not mount the starter or fetch a previous user's tray under a shared URL,
+  // even on the first frame while the storage-backed selection catches up.
+  const restoring = applied !== raw && incoming && incoming.ids.join(",") !== compare.items.join(",");
+  const selected = restoring ? incoming.ids : compare.items;
+  const notice = incoming?.notice ?? "";
+  const { data, loading, error, retry } = usePolicySet(selected);
   const [initialPriorities] = useState(lastPriorities);
   const priorities = searchParams.has("ids") || searchParams.has("focus")
     ? readPriorities(searchParams) : initialPriorities;
-  // URL ids 替換次數：作為產品欄 AnimatePresence 嘅 key，
-  // 令舊 tray 產品即時消失（skip exit 動畫），唔會新舊 6 卡同屏
-  const [urlSwapCount, setUrlSwapCount] = useState(0);
+  // Only acknowledge an incoming link after the tray actually agrees. Until
+  // then the loading branch unmounts the old columns (including exit motion).
+  if (directory && applied !== raw && !restoring) setApplied(raw);
 
   const products = useMemo(
     () =>
@@ -156,38 +177,20 @@ export default function Compare() {
     [data, compare.items],
   );
 
-  // 網址 ?ids= 載入分享連結（資料 ready 後執行一次；hash 變更時再對照）
   useEffect(() => {
-    if (!data) return;
-    const raw = searchParams.get("ids");
-    if (raw !== null) {
-      const ids = [...new Set(raw.split(",").map((s) => s.trim()).filter(Boolean))]
-        .filter((id) => data.products.some((p) => p.id === id))
-        .slice(0, COMPARE_LIMIT);
-      if (ids.join(",") !== compare.items.join(",")) {
-        pendingRestore.current = ids.join(",");
-        compare.replace(ids);
-        setUrlSwapCount((n) => n + 1);
-      }
+    if (!directory) return;
+    if (restoring) {
+      compare.replace(incoming.ids);
+      return;
     }
-    initialized.current = true;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, searchParams]);
-
-  // 產品欄變動 → 同步網址 ids 參數（保持可分享）
-  useEffect(() => {
-    if (!initialized.current) return;
-    const current = searchParams.get("ids") ?? "";
     const next = compare.items.join(",");
-    if (pendingRestore.current !== null && pendingRestore.current !== next) return;
-    pendingRestore.current = null;
-    if (current !== next) {
-      const nextParams = writePriorities(new URLSearchParams(), products.some(p => p.category === "travel") ? priorities : emptyPriorities);
-      if (next) nextParams.set("ids", next);
-      setSearchParams(nextParams, { replace: true });
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [compare.items, data]);
+    // Keep an incomplete link explicit until the reader changes the selection.
+    if ((raw ?? "") === next || (incoming?.notice && incoming.ids.join(",") === next)) return;
+    const hasTravel = directory.products.some(p => compare.items.includes(p.id) && p.category === "travel");
+    const nextParams = writePriorities(new URLSearchParams(), hasTravel ? priorities : emptyPriorities);
+    if (next) nextParams.set("ids", next);
+    setSearchParams(nextParams, { replace: true });
+  }, [compare, directory, incoming, priorities, raw, restoring, setSearchParams]);
 
   const startPreset = (ids: string[]) => {
     compare.replace(ids);
@@ -199,33 +202,69 @@ export default function Compare() {
     setSearchParams({ ids: ids.join(",") });
   };
 
-  if (loading) {
-    return (
-      <div className="site-container flex min-h-[60vh] items-center justify-center">
-        <p className="text-small text-ink-faint">載入產品檔案中…</p>
+  const addFromPicker = (id: string) => {
+    if (compare.items.includes(id) || compare.items.length >= COMPARE_LIMIT) return;
+    const chosen = directory?.products.find(product => product.id === id);
+    compare.add(id);
+    setPickerStatus(`已加入${chosen?.product_name_zh || chosen?.product_name || "產品"}，現有 ${compare.items.length + 1} 份產品。`);
+  };
+
+  const focusAfterRemoval = (button: HTMLButtonElement, nextId?: string) => {
+    const pathname = window.location.pathname;
+    requestAnimationFrame(() => {
+      if (window.location.pathname !== pathname || document.querySelector('[role="dialog"][data-state="open"]')) return;
+      const active = document.activeElement;
+      if (active && active !== document.body && active !== button) return;
+      const next = [...document.querySelectorAll<HTMLButtonElement>('[data-compare-remove]')]
+        .find(element => element.dataset.compareRemove === nextId && !element.disabled && element.getClientRects().length > 0);
+      (next ?? document.querySelector<HTMLElement>('[data-compare-focus]'))?.focus();
+    });
+  };
+
+  const removeProduct = (id: string, button: HTMLButtonElement) => {
+    const index = products.findIndex(product => product.id === id);
+    if (index < 0) return;
+    const removed = products[index];
+    const next = products[index + 1] ?? products[index - 1];
+    compare.remove(id);
+    setPickerStatus(`已移除${removed.product_name_zh || removed.product_name}，現有 ${products.length - 1} 份產品。`);
+    focusAfterRemoval(button, next?.id);
+  };
+
+  const clearProducts = (button: HTMLButtonElement) => {
+    compare.clear();
+    setPickerStatus("已清空比較，現有 0 份產品。");
+    focusAfterRemoval(button);
+  };
+
+  if (restoring || loading || error) {
+    return <>
+      <p role="status" aria-live="polite" className="sr-only">{pickerStatus}</p>
+      <ComparisonHeader count={selected.length} notice={notice} />
+      <div className="site-container min-h-[45vh] py-8">
+        {restoring || loading ? <p role="status" className="text-small text-ink-soft">載入產品檔案中…</p>
+          : <div role="alert" className="flex flex-wrap items-center gap-3 text-sm">
+            <span>{error}</span>
+            <button type="button" className="btn-ghost min-h-11" onClick={retry}>重試</button>
+            <button type="button" className="btn-ghost min-h-11" onClick={() => window.location.reload()}>重新整理網頁</button>
+            <button type="button" className="btn-ghost min-h-11" onClick={e => clearProducts(e.currentTarget)}>清空比較</button>
+          </div>}
       </div>
-    );
-  }
-  if (error) {
-    return (
-      <div className="site-container flex min-h-[60vh] items-center justify-center">
-        <p className="text-small text-red">{error}</p>
-      </div>
-    );
+    </>;
   }
 
   // S0 空狀態
   if (products.length === 0) {
     return (
       <>
-        <ComparisonHeader count={0} />
+        <p role="status" aria-live="polite" className="sr-only">{pickerStatus}</p>
+        <ComparisonHeader count={0} notice={notice} />
         <div className="site-container pt-6">
           <button type="button" className="btn-primary mb-5" onClick={() => setPickerOpen(true)}>
             <Plus size={18} aria-hidden="true" />自己揀產品
           </button>
           <SavedComparisons
             selected={products}
-            catalog={data?.products ?? []}
             snapshotDate={generatedAt}
             onRestore={restoreSaved}
           />
@@ -235,7 +274,7 @@ export default function Compare() {
           open={pickerOpen}
           onOpenChange={setPickerOpen}
           selectedIds={compare.items}
-          onSelect={compare.add}
+          onSelect={addFromPicker}
         />
       </>
     );
@@ -250,7 +289,8 @@ export default function Compare() {
 
   return (
     <>
-      <ComparisonHeader count={products.length} />
+      <p role="status" aria-live="polite" className="sr-only">{pickerStatus}</p>
+      <ComparisonHeader count={products.length} notice={notice} />
       <div className="site-container-wide pb-24">
         <div className="flex flex-wrap items-center gap-2 py-5">
           <CompareShareButton priorities={products.some(p => p.category === "travel") ? priorities : emptyPriorities} ids={products.map(product => product.id)} className="inline-flex min-h-11 items-center gap-2 rounded-[10px] border px-4 text-sm font-bold text-ink transition-colors hover:bg-paper-3" />
@@ -261,7 +301,7 @@ export default function Compare() {
           />
           <button
             type="button"
-            onClick={compare.clear}
+            onClick={event => clearProducts(event.currentTarget)}
             className="inline-flex min-h-11 items-center gap-2 rounded-[10px] px-3 text-sm font-bold text-red transition-colors hover:bg-red-wash sm:ml-auto"
           >
             <RotateCcw size={14} aria-hidden="true" />
@@ -270,7 +310,6 @@ export default function Compare() {
         </div>
         <SavedComparisons
           selected={products}
-          catalog={data?.products ?? []}
           snapshotDate={generatedAt}
           onRestore={restoreSaved}
         />
@@ -278,7 +317,7 @@ export default function Compare() {
         <SharedCertificationNotice products={products} />
         <PriorityComparison key={priorities.selected.join(",")} products={products} priorities={priorities} />
         {isMobile ? (
-          <MobileCompare products={products} onRemove={compare.remove} />
+          <MobileCompare products={products} onRemove={removeProduct} />
         ) : (
           <>
             {/* S2 產品欄頭（sticky） */}
@@ -302,13 +341,13 @@ export default function Compare() {
                     <Plus size={16} aria-hidden="true" />加入產品
                   </button>}
                 </div>
-                <AnimatePresence mode="popLayout" key={urlSwapCount}>
+                <AnimatePresence mode="popLayout">
                   {products.map((p) => (
                     <FilledSlot
                       key={p.id}
                       product={p}
                       generatedAt={generatedAt}
-                      onRemove={() => compare.remove(p.id)}
+                      onRemove={button => removeProduct(p.id, button)}
                     />
                   ))}
                 </AnimatePresence>
@@ -369,7 +408,7 @@ export default function Compare() {
           open={pickerOpen}
           onOpenChange={setPickerOpen}
           selectedIds={compare.items}
-          onSelect={compare.add}
+          onSelect={addFromPicker}
         />
       </div>
     </>

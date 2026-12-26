@@ -27,7 +27,7 @@ function normalizeStatus(value: unknown): ProductRecordStatus {
  * Lifecycle metadata is optional in the snapshot. Absent fields stay unknown —
  * never invent verification dates or claim a product is currently on sale.
  */
-export function productLifecycle(product: Product, generatedAt?: string, now: Date = new Date()): ProductLifecycle {
+export function productLifecycle(product: Pick<Product, "record_status" | "id" | "last_verified_at" | "source_document_version">, generatedAt?: string, now: Date = new Date()): ProductLifecycle {
   const status = normalizeStatus(product.record_status);
   return {
     status,

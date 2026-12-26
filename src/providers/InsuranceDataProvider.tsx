@@ -1,65 +1,57 @@
-import { registerEvidenceSnapshot } from "@/lib/pdf-evidence";
-import { parseInsuranceData } from "@/lib/data-integrity";
-import { createContext, useContext, useEffect, useMemo, useState, useCallback } from "react";
+import release from "virtual:catalogue-release";
+import { createContext, useContext, useMemo } from "react";
+import { useLocation } from "react-router";
 import type { ReactNode } from "react";
 import type { Category, InsuranceData, Insurer, Product } from "@/types/insurance";
 import { DEFAULT_CATEGORIES, deriveInsurers } from "@/lib/categories";
-interface InsuranceDataState { data: InsuranceData | null; loading: boolean; error: string | null; generatedAt: string; retry: () => void }
-const InsuranceDataContext = createContext<InsuranceDataState>({ data: null, loading: true, error: null, generatedAt: "未提供", retry: () => undefined });
-const EMPTY: InsuranceData = { generated_at: "未提供", categories: DEFAULT_CATEGORIES, products: [] };
+import { idsForRoute, type Directory, type ProductSummary } from "@/lib/catalogue-release";
+import { usePolicySet } from "@/hooks/use-policy-set";
 
-/** Module-level single-flight fetch: remounts reuse the same JSON parse cost once. */
-let sharedJsonPromise: Promise<unknown> | null = null;
-function loadInsuranceJson(): Promise<unknown> {
-  if (!sharedJsonPromise) {
-    sharedJsonPromise = fetch(`${import.meta.env.BASE_URL}data/insurance-data.json`).then(res => {
-      if (!res.ok) throw new Error(`載入數據失敗（HTTP ${res.status}）`);
-      return res.json() as Promise<unknown>;
-    }).catch((err: unknown) => {
-      sharedJsonPromise = null;
-      throw err;
-    });
-  }
-  return sharedJsonPromise;
+interface InsuranceDataState {
+  directory: Directory | null;
+  data: InsuranceData | null;
+  loading: boolean;
+  error: string | null;
+  generatedAt: string;
+  retry: () => void;
 }
+const InsuranceDataContext = createContext<InsuranceDataState>({
+  directory: null, data: null, loading: true, error: null, generatedAt: "未提供", retry: () => undefined,
+});
+const EMPTY: Product[] = [];
+
 export function InsuranceDataProvider({ children }: { children: ReactNode }) {
-  const [data, setData] = useState<InsuranceData | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const [attempt, setAttempt] = useState(0);
-  const retry = useCallback(() => { sharedJsonPromise = null; setLoading(true); setError(null); setAttempt(n => n + 1); }, []);
-  useEffect(() => {
-    let cancelled = false;
-    loadInsuranceJson()
-      .then(json => {
-        if (cancelled) return;
-        const snapshot = parseInsuranceData(json);
-        for (const product of snapshot.products) registerEvidenceSnapshot(product);
-        setData(snapshot);
-        setLoading(false);
-      })
-      .catch((err: unknown) => {
-        if (cancelled) return;
-        setError(err instanceof Error ? err.message : "載入數據失敗");
-        setLoading(false);
-      });
-    return () => { cancelled = true; };
-  }, [attempt]);
-  const value = useMemo<InsuranceDataState>(() => ({ data, loading, error, generatedAt: data?.generated_at ?? "未提供", retry }), [data, loading, error, retry]);
+  const { pathname, search } = useLocation();
+  const requested = new URLSearchParams(search).get("product");
+  const directory = release?.directory ?? null;
+  const policySet = usePolicySet(directory ? idsForRoute(directory, pathname, requested) : []);
+  const value = useMemo<InsuranceDataState>(() => ({
+    ...policySet, directory, generatedAt: directory?.generated_at ?? "未提供",
+  }), [directory, policySet]);
   return <InsuranceDataContext.Provider value={value}>{children}</InsuranceDataContext.Provider>;
 }
+
 export function useInsuranceData(): InsuranceDataState { return useContext(InsuranceDataContext); }
+/** Complete navigation/search index. It deliberately has no policy/price fields. */
+export function useProductDirectory(): ProductSummary[] {
+  return useInsuranceData().directory?.products ?? EMPTY;
+}
+/** Only full products required by the current route, never directory placeholders. */
 export function useProducts(categoryId?: string): Product[] {
   const { data } = useInsuranceData();
-  return useMemo(() => { const products = data?.products ?? EMPTY.products; return categoryId ? products.filter(p => p.category === categoryId) : products; }, [data, categoryId]);
+  return useMemo(() => {
+    const products = data?.products ?? EMPTY;
+    return categoryId ? products.filter(p => p.category === categoryId) : products;
+  }, [data, categoryId]);
 }
 export function useProduct(id: string | undefined): Product | undefined {
   const { data } = useInsuranceData();
   return useMemo(() => id ? data?.products.find(p => p.id === id) : undefined, [data, id]);
 }
 export function useInsurers(): Insurer[] {
-  const { data } = useInsuranceData(); return useMemo(() => deriveInsurers(data?.products ?? []), [data]);
+  const products = useProductDirectory();
+  return useMemo(() => deriveInsurers(products), [products]);
 }
 export function useCategories(): Category[] {
-  const { data } = useInsuranceData(); return useMemo(() => data?.categories ?? EMPTY.categories, [data]);
+  return useInsuranceData().directory?.categories ?? DEFAULT_CATEGORIES;
 }

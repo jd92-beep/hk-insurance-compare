@@ -116,7 +116,7 @@ export function categoryName(categories: Category[], id: string): string {
 }
 
 /** 由產品列表衍生保險公司名錄（按產品數降序） */
-export function deriveInsurers(products: Product[]): Insurer[] {
+export function deriveInsurers(products: Pick<Product, "insurer" | "insurer_zh" | "premium_available" | "category">[]): Insurer[] {
   const map = new Map<string, Insurer>();
   for (const p of products) {
     const key = p.insurer;

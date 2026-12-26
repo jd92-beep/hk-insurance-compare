@@ -7,7 +7,7 @@ export const AIG_TRAVEL_NOTICE = {
 export function isReferenceOnlyProduct(product: Pick<Product, "id" | "record_status">): boolean {
   return product.id === "travel-aig" || product.record_status === "archived" || product.record_status === "discontinued";
 }
-export function pendingIdentity(product: Product): boolean {
+export function pendingIdentity(product: Pick<Product, "identity_unconfirmed" | "product_name_zh">): boolean {
   return product.identity_unconfirmed === true || Boolean(product.product_name_zh?.includes("原產品名稱待核"));
 }
 /** Keep service documents discoverable without presenting them as sale or tariff evidence. */

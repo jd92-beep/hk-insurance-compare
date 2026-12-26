@@ -1,11 +1,12 @@
 import { useId, useRef, useState, useSyncExternalStore } from "react";
 import { Bookmark, ArrowUpRight, Trash2, ChevronDown } from "lucide-react";
 import type { Product } from "@/types/insurance";
+import { usePolicySet } from "@/hooks/use-policy-set";
 import { createSavedStore, makeSavedSet, reviewSavedSet, SAVED_COMPARISONS_KEY, SAVED_COMPARISONS_LIMIT } from "@/lib/saved-comparisons";
 
 /** Optional workspace tool, not another mandatory category questionnaire. */
-export default function SavedComparisons({selected,catalog,snapshotDate,onRestore}: {
-  selected:Product[];catalog:Product[];snapshotDate:string;onRestore:(ids:string[])=>void;
+export default function SavedComparisons({selected,snapshotDate,onRestore}: {
+  selected:Product[];snapshotDate:string;onRestore:(ids:string[])=>void;
 }) {
   const inputId=useId();const inputRef=useRef<HTMLInputElement>(null);
   const [name,setName]=useState("");const [notice,setNotice]=useState("");const [deleting,setDeleting]=useState<string|null>(null);
@@ -23,6 +24,8 @@ export default function SavedComparisons({selected,catalog,snapshotDate,onRestor
     },
   }));
   const state=useSyncExternalStore(store.subscribe,store.getSnapshot,store.getServerSnapshot);
+  const [open,setOpen]=useState(false);
+  const current = usePolicySet(open ? state.sets.flatMap(set => set.products.map(p => p.id)) : []);
   const save=()=>{
     setNotice("");
     try {
@@ -30,7 +33,7 @@ export default function SavedComparisons({selected,catalog,snapshotDate,onRestor
       if(store.save(set)){setName("");setNotice(`已收藏「${set.name}」；只保存在此瀏覽器。`);}
     } catch {setNotice("未能建立收藏；請輸入1–60字名稱，並選擇1–3款不同產品。");}
   };
-  return <details className="group mb-8 min-w-0 rounded-2xl border border-jade/30 bg-paper shadow-card" data-saved-comparisons>
+  return <details onToggle={event => setOpen(event.currentTarget.open)} className="group mb-8 min-w-0 rounded-2xl border border-jade/30 bg-paper shadow-card" data-saved-comparisons>
     <summary className="flex min-h-16 cursor-pointer flex-wrap items-center justify-between gap-3 rounded-2xl p-5 focus-visible:outline-2 focus-visible:outline-jade transition-colors hover:bg-jade/5">
       <span className="inline-flex items-center gap-2 text-[15px] font-bold text-ink"><Bookmark size={20} className="text-jade" aria-hidden="true" />收藏比較組合</span>
       <span className="inline-flex items-center gap-2 text-xs text-ink-soft">{state.sets.length} / {SAVED_COMPARISONS_LIMIT} 組 · 此瀏覽器專用<ChevronDown size={16} className="group-open:rotate-180" aria-hidden="true" /></span>
@@ -45,9 +48,12 @@ export default function SavedComparisons({selected,catalog,snapshotDate,onRestor
       {state.issue&&<div role="alert" className="mt-4 rounded-xl bg-amber/10 p-3 text-sm">{state.issue}<button type="button" className="ml-2 min-h-11 text-jade underline" onClick={()=>{setNotice("");store.refresh();}}>重新讀取收藏</button></div>}
       <p role="status" aria-live="polite" className="mt-3 text-sm text-jade">{notice}</p>
       {!state.sets.length&&!state.issue&&<p className="py-4 text-sm text-ink-soft">未有收藏。只存喺呢部瀏覽器；清除瀏覽器資料會移除。</p>}
+      {open && current.loading && <p role="status">核對收藏產品資料…</p>}
+      {open && current.error && <p role="alert">{current.error} <button type="button" className="btn-ghost min-h-11" onClick={current.retry}>重試</button></p>}
       <ul className="mt-4 grid grid-cols-1 gap-4 fold:grid-cols-2">
         {state.sets.map(set=>{
-          const review=reviewSavedSet(set,catalog);
+          if (!open || !current.data) return null;
+          const review=reviewSavedSet(set,current.data.products);
           return <li key={set.id} className="min-w-0 rounded-xl border border-line bg-paper-2/40 p-4" data-saved-set>
             <h3 className="break-words font-semibold text-ink">{set.name}</h3>
             <p className="mt-1 text-xs leading-relaxed text-ink-faint">收藏於 {new Date(set.createdAt).toLocaleString("zh-HK")} · 當時資料快照：{set.snapshotDate}</p>

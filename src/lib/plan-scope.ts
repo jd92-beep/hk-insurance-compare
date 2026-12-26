@@ -1,5 +1,4 @@
-import type { Product } from "../types/insurance";
-import { parseProductPlanTiers, type PlanTierItem } from "../components/product/plan-parser.ts";
+import { parseProductPlanTiers, type PlanHeadings, type PlanTierItem } from "../components/product/plan-parser.ts";
 
 export type ScopedPlanText = { kind: "tier" | "shared"; text: string };
 type Field = "coverage" | "premium" | "premium-note" | "term";
@@ -7,7 +6,7 @@ type Field = "coverage" | "premium" | "premium-note" | "term";
 const contextOnly = /^(?:自選|另設|同系列另有|同系列其他|其他(?:相關|危疾)|附加保障|官方名單|職業類別\d+[:：]|計劃\s*[A-Z\d]+(?:及|或)\s*[A-Z\d]+可加購)/i;
 
 /** Entries representing a plan rather than channel, route, optional add-on or registry context. */
-export function comparableTiers(product: Product): PlanTierItem[] {
+export function comparableTiers(product: PlanHeadings): PlanTierItem[] {
   return parseProductPlanTiers(product).filter(tier => {
     const main = tier.fullName.split(/[（(]/, 1)[0].trim();
     return !!main && !contextOnly.test(main) && !/[\uFF0F/、；;]/.test(main);

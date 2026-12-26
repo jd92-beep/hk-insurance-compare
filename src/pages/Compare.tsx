@@ -1,5 +1,7 @@
 import ProductRecordState from "@/components/ProductRecordState";
 import SharedCertificationNotice from "@/components/compare/SharedCertificationNotice";
+import { AIA_RENEWAL_CONFLICT } from "@/lib/vhis-aia-conflicts";
+import RenewalSourceNote from "@/components/vhis/RenewalSourceNote";
 import { PriorityComparison } from "@/components/TravelPriorityResults";
 import { emptyPriorities, lastPriorities, readPriorities, writePriorities } from "@/lib/travel-priorities";
 import { priceDisplay } from "@/lib/premium-display";
@@ -116,7 +118,12 @@ function FilledSlot({
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
             <PremiumStatusCell product={product} />
-            {buyUrl && (
+            {product.plan_official_urls && buyUrl ? (
+              <Link to={`/product/${encodeURIComponent(product.id)}#pd-tiers`}
+                className="inline-flex min-h-11 items-center gap-1 rounded-[8px] bg-jade-wash px-3 py-1 text-sm font-bold text-jade hover:bg-jade hover:text-paper">
+                分計劃睇官網
+              </Link>
+            ) : buyUrl && (
               <a
                 href={buyUrl}
                 target="_blank"
@@ -315,6 +322,12 @@ export default function Compare() {
         />
 
         <SharedCertificationNotice products={products} />
+        {products.some(product => product.id === "medical-aia") && (
+          <div className="mb-4 rounded-xl border border-line bg-paper px-4 py-3">
+            <p className="text-sm font-bold text-ink">友邦自願醫保舊款新單資格待確認</p>
+            <RenewalSourceNote certs={AIA_RENEWAL_CONFLICT.sources.map(s => s.code)} />
+          </div>
+        )}
         <PriorityComparison key={priorities.selected.join(",")} products={products} priorities={priorities} />
         {isMobile ? (
           <MobileCompare products={products} onRemove={removeProduct} />

@@ -31,6 +31,16 @@ export default function ProductSideRail({
   const claims = (selectedTier ? scopedCoverage : product.coverage) ?? [];
   const annualCount = claims.filter(claim => claim.item.includes("每年保障限額")).length;
   const lifetimeCount = claims.filter(claim => claim.item.includes("終身保障限額")).length;
+  const certificateExample = selectedTier?.code && claims.some(claim =>
+    claim.item.includes("每年保障限額") &&
+    claim.source_url?.toUpperCase().includes(`VHIS-${selectedTier.code}-`));
+  // Only point to an existing, explicitly scoped source discrepancy; do not
+  // infer one from a numerical difference between unrelated plan levels.
+  const discrepancyCert = selectedTier?.code && product.key_terms?.flatMap(term => {
+    const cert = term.match(/\b([FS]\d{5}-\d{2}-\d{3}-\d{2})\b/i)?.[1];
+    return cert?.toUpperCase().startsWith(`${selectedTier.code}-`) &&
+      /產品頁.*(?:不同|不一致|差異)/.test(term) ? [cert.toUpperCase()] : [];
+  })[0];
 
   const annualText = selectedTier
     ? scopedCoverage?.find(claim => claim.item.includes("每年保障限額"))?.limit
@@ -64,7 +74,7 @@ export default function ProductSideRail({
           <div className="flex items-center gap-1.5">
             <span className="inline-block h-2 w-2 rounded-full bg-jade" />
             <span className="text-sm font-bold text-jade">
-              重點一覽 · 專屬規格
+              重點一覽 · 計劃摘要
             </span>
           </div>
           {onSelectTier && (
@@ -133,7 +143,8 @@ export default function ProductSideRail({
               {selectedTier
                 ? `${selectedTier.name} 每年保障限額`
                 : "每年保障限額"}
-              {annualCount > 1 && "（其中一級示例，其他級別見保障表）"}
+              {certificateExample ? "（已列認可級別示例；其他級別請核對官方保障表）" :
+                annualCount > 1 && "（其中一級示例，其他級別請核對官方保障表）"}
             </dt>
             <dd className="font-grotesk text-lg font-bold leading-snug text-ink">
               {annualLimit}
@@ -150,6 +161,11 @@ export default function ProductSideRail({
             </dd>
           </div>
         )}
+        {discrepancyCert && <div className="border-t border-line pt-2 text-sm leading-relaxed text-ink-soft">
+          <a href="#pd-terms" className="font-semibold text-jade underline">
+            {discrepancyCert} 來源數字有差異，查看主要條款
+          </a>
+        </div>}
         {standardPremium30 && (
           <div>
             <dt className="text-small text-ink-faint">標準計劃 30 歲年繳保費（{premiumBasis ? premiumBasis + "・" : ""}資料快照）</dt>

@@ -1,3 +1,4 @@
+import { AIA_DEDUCTIBLE_CONFLICT } from "@/lib/vhis-aia-conflicts";
 import { hideUnavailablePremium } from "@/lib/record-state-label";
 import ProductRecordState from "@/components/ProductRecordState";
 import { useMemo } from 'react';
@@ -49,7 +50,12 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
     <h2 className="text-lg font-bold text-ink">重點保障</h2>
     {benefits.map((benefit, i) => (
       <details key={benefit.key} open={i === 0} className="rounded-xl border border-line bg-paper px-4 py-2">
-        <summary className="min-h-11 cursor-pointer py-2 text-base font-bold text-ink">{benefit.label}</summary>
+        <summary className="min-h-11 cursor-pointer py-2 text-base font-bold text-ink">
+          {benefit.label}
+          {benefit.key === "deductible" && benefit.entries.some(group =>
+            group.some(e => e.review && e.item.includes(AIA_DEDUCTIBLE_CONFLICT.cert))
+          ) && <span className="ml-2 rounded-md bg-amber-wash px-1.5 py-1 text-xs text-ink">有官方資料差異</span>}
+        </summary>
         {products.map((product, index) => (
           <div key={product.id} className="border-t border-line py-4">
             <ProductHeading product={product} />
@@ -95,6 +101,10 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
           <PremiumNotesCell product={product} />
           {product.category !== "travel" && !product.plan_official_urls && purchaseUrl(product) &&
             <div className="mt-2"><QuoteLink product={product} /></div>}
+          {product.category !== "travel" && product.plan_official_urls && purchaseUrl(product) &&
+            <Link to={`/product/${encodeURIComponent(product.id)}#pd-tiers`} className="mt-2 inline-flex min-h-11 items-center text-base font-semibold text-jade underline">
+              分計劃睇官網
+            </Link>}
           <EvidenceChip product={product} generatedAt={generatedAt} className="mt-2" />
           <Link to={`/product/${product.id}`} className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-jade underline">
             核對完整條款及來源

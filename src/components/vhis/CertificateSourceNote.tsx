@@ -1,3 +1,4 @@
+import { AIA_DEDUCTIBLE_CONFLICT as aia } from "@/lib/vhis-aia-conflicts";
 import { Link } from "react-router";
 import { useProduct } from "@/providers/InsuranceDataProvider";
 import { chubbPolicyReferences } from "@/lib/chubb-policy-notes";
@@ -62,19 +63,19 @@ export default function CertificateSourceNote({ cert }: { cert: string }) {
       href="https://bank.za.group/agreement/html/zh_HK/1002538"
       target="_blank" rel="noopener noreferrer">ZA 停售及續保通知</a>
   );
-  if (cert !== "F00074-15-000-01") return null;
+  if (cert !== aia.cert) return null;
   return (
     <span role="note" className="mt-1 block max-w-72 whitespace-normal text-xs font-normal leading-relaxed text-ink-soft">
       自付費按
-      <a href="https://www.vhis.gov.hk/doc/certifiedplan/fp/F00074/F00074-15-000-01-PlanDoc-c.pdf#page=44"
+      <a href={aia.approved}
         className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer">認可條款第 44 頁</a>
       列 US$3,125。
-      <a href="https://www.aia.com.hk/zh-hk/products/health/vhis-privilege-ultra"
+      <a href={aia.zh}
         className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer">AIA 中文網頁</a>
       另列 US$3,150，
-      <a href="https://www.aia.com.hk/en/products/health/vhis-privilege-ultra"
+      <a href={aia.en}
         className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer">AIA 英文網頁</a>
-      列 US$3,125（2026-12-26 查閱），投保前請向 AIA 確認。
+      列 US$3,125（{aia.checked} 查閱），投保前請向 AIA 確認。
     </span>
   );
 }

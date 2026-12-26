@@ -17,6 +17,7 @@ export const INPUT_SCOPE = Object.freeze({
     'package.json','package-lock.json','docs/review/pdf-version-evidence.json','docs/maintenance/vhis-baseline.json',
     'scripts/audit_evidence.py','scripts/build_pdf_manifest.mjs','scripts/build_pdf_sources.mjs',
     'scripts/build_policy_register.py','scripts/policy_register_markdown.py','docs/maintenance/policy-audits.json',
+    'docs/review/2026-12-26-round-2.json','docs/review/catalogue-updates.json',
     'scripts/build_pdf_display_spacing.mjs','src/lib/reviewed-quote-display.ts',
     'scripts/catalogue_packets.ts','scripts/split_catalogue.mjs','functions/data/insurance-data.json.js',
     'src/lib/data-integrity.ts','src/lib/catalogue-release.ts','src/lib/catalogue-loader.ts',

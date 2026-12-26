@@ -159,12 +159,17 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
         (allPlans.test(sentence) || sentence.startsWith("適用條件:") || !!named?.id);
       // A count of covered diseases is a qualifier, not a price or a bare benefit.
       const diseaseCount = /^\d{1,3}種(?:兒童)?疾病/.test(sentence);
+      // In a VHIS restriction, “按標準計劃處理” names the basis of payment,
+      // not a new plan. Mask only that phrase for the alias test, never in
+      // the rendered clause. Any other named tier still breaks continuation.
+      const labelText = field === "coverage" && sentence.startsWith("地域外非急症")
+        ? sentence.replace("按標準計劃處理", "按此處理") : sentence;
       if (paragraph && !heading && !named &&
           (diseaseCount || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
           !(/^只(?:限|適用)/.test(sentence) && [...labels.keys()].some(label =>
             label.length > 1 && sentence.toLowerCase().includes(label))) &&
           !sentence.includes(":") && !legendAtStart(sentence, labels, field) &&
-          ![...labels.keys()].some(label => label.length > 1 && sentence.toLowerCase().includes(label))) {
+          ![...labels.keys()].some(label => label.length > 1 && labelText.toLowerCase().includes(label))) {
         chunks[chunks.length - 1] += "。" + sentence;
       } else {
         chunks.push(sentence);

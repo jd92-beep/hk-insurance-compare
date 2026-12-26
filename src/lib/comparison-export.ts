@@ -1,3 +1,4 @@
+import { AIA_RENEWAL_CONFLICT as renewal, AIA_DEDUCTIBLE_CONFLICT as deductible } from "./vhis-aia-conflicts.ts";
 import type { Product } from "../types/insurance";
 import { premiumExamples, sampleAmount, sampleColumns, sampleTitle } from "./premium-sample.ts";
 import { evidenceHref, sourceTarget } from "./pdf-evidence.ts";
@@ -56,6 +57,11 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
       `[產品頁](${new URL(`/product/${encodeURIComponent(p.id)}`,base).href}) · [產品PDF中心](${new URL(`/documents?product=${encodeURIComponent(p.id)}`,base).href})`,"",
       ...(status ? ["資料狀態：" + briefText(status), ""] : []),
       ...(p.source_document_version ? ["文件版本：" + briefText(p.source_document_version), ""] : []),
+      ...(p.id === "medical-aia" ? [
+        `**友邦自願醫保舊款新單資格待確認：** [政府名冊](${renewal.registry})及保費表第 3 頁列 ${renewal.sources.map(s => s.code).join("、")} 只供續保；AIA 契約下載頁分別標示適用於新申請（${renewal.checked} 查閱）。新單資格須向 AIA 確認，以上並非新單報價。`,
+        renewal.sources.map(s => `[${s.code} AIA 契約下載頁](${s.url})`).join(" · "), "",
+        `**${deductible.cert} 自付費差異：** [認可條款第 44 頁](${deductible.approved})及[AIA 英文頁](${deductible.en})列指定項目每保單年度 US$3,125，[AIA 中文頁](${deductible.zh})列 US$3,150（${deductible.checked} 查閱）。這是自付費，不是保費，請向 AIA 確認。`, "",
+      ] : []),
       ...(hidePrice ? ["未有可核實嘅新投保費。"] : [
         `網站保費參考文字（非即時同條件報價）：${briefText(p.premium_range)}`, `保費備註：${briefText(p.premium_notes)}`,
       ]), "",

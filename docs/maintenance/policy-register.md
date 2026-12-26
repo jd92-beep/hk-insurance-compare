@@ -67,6 +67,12 @@ python3 -B scripts/diff_policy_register.py pdf docs/maintenance/policies/bolttec
 - `home-dah-sing`：核對樓齡分檔、建築／實用面積、物業類別及保安。保留 `premium_sample` 的未折表價及 PDF 格位；將有日期的直購試算放在 `premium_trials`。實收有否包括徵費、折扣是否自動套用要分清。不要再扣一次銀行渠道優惠。
 - 勿把即時例子、最低不退款額或廣告當作一般起價。歷史補資料腳本會略過已有覆核紀錄的產品；更新已覆核保單請改有來源的欄位及相應例子，不要重播舊優惠碼。
 
+## 第二輪之後如何保留版本差異
+
+- 以 [第二輪快照](../review/2026-12-26-round-2.json) 為歷史基準。產品內容真有改變才在 [catalogue-updates.json](../review/catalogue-updates.json) 的 `updates` 末尾加一筆，記 `snapshot_date`、`scope`，及 `decisions[產品 ID]` 的 `previous_sha256`、`catalogue_sha256`、`review_date`、`note`。前值取該產品最後一次已核對指紋，若未改過才取基準。保留舊紀錄，不把未覆核產品一併改日期。
+- 指紋按 [build_policy_register.py](../../scripts/build_policy_register.py) 的有序 JSON 計算：`hashlib.sha256(json.dumps(row, ensure_ascii=False, sort_keys=True).encode()).hexdigest()`。核對差異及來源後才同步更新 `policy-audits.json`；日誌日期須與 `insurance-data.json` 的 `generated_at` 對得上。只得原件重新下載記錄，不等於所有資料另核一次。
+- 參考 [友邦逐級對照](aia-vhis-levels.md)。有兩份官方來源指向不同數字的話，保存版本、語言、渠道及實體頁碼，勿把衝突寫成已解決。帳本須先更新再重建原件清單。執行順序見[專案說明](../../README.md)。
+
 ## 更新及驗收
 
 - 手動核實的版號、角色、真正生效日、適用限制及雜湊寫到 [policy-metadata](policy-metadata/) 的 JSON，鍵為本機路徑或完整官方 URL。維護同一鍵請直接修正舊項，不能有兩個衝突版本。認可編號及逐級保費優先從名冊和對應的已驗證標記取得。

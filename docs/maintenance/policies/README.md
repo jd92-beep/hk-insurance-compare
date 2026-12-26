@@ -8,7 +8,7 @@
 
 | 公司 | 主目錄已覆核／總數 | 獨立名冊已覆核／總數 | 最近覆核 | 文件 |
 | --- | ---: | ---: | --- | --- |
-| [友邦保險](aia.md) | 6 / 6 | — | 2026-12-26 | [JSON](aia.json) |
+| [友邦保險](aia.md) | 6 / 6 | — | 2026-12-27 | [JSON](aia.json) |
 | [美亞保險](aig.md) | 2 / 2 | — | 2026-12-26 | [JSON](aig.json) |
 | [安聯保險](allianz.md) | 2 / 2 | 2 / 2 | 2026-12-26 | [JSON](allianz.json) |
 | [亞洲保險](asia-insurance.md) | 2 / 2 | — | 2026-12-26 | [JSON](asia-insurance.json) |

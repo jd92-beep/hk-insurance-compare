@@ -9,6 +9,8 @@ import { evidenceHref, sourceHref } from "@/lib/pdf-evidence";
 import { externalPageCue } from "@/lib/external-page-cue";
 import { supplementScope, type Benefit } from "./benefit-sources";
 import { CoverageLimitCell } from "./cells";
+import { certificateBenefits } from "./certificate-benefits";
+import CertificateBenefitRows from "./CertificateBenefitRows";
 
 type CellProps = { benefit: Benefit; product: Product; index: number };
 
@@ -48,6 +50,8 @@ function BenefitBody({ benefit, product, index }: CellProps) {
     {benefit.standalone ? "未核到同類項目" : "未核到對應條款"}
     <Link className="mt-1 block w-fit font-semibold text-jade hover:underline" to={`/documents?product=${product.id}`}>查產品文件</Link>
   </div>;
+  const levels = certificateBenefits(product, benefit, index);
+  if (levels) return <CertificateBenefitRows {...{ product, benefit, index, levels }} />;
   const itemNames = benefit.items[index] ?? [];
   const originalItem = itemNames.length === 1 && itemNames[0] !== benefit.label ? itemNames[0] : null;
   return <>

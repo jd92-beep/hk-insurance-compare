@@ -266,12 +266,12 @@ const CoverageList = React.memo(function CoverageList({
 
       {canFilter && (
         <label className="mb-4 flex flex-wrap items-center gap-3 text-sm font-medium text-ink">
-          按認可級別睇保障
+          按已有摘要嘅認可級別睇保障
           <select value={selected} onChange={event => { setLevel(event.target.value); setShowAll(false); }}
             className="min-h-11 min-w-0 max-w-full rounded-lg border border-line bg-paper px-3">
-            <option value="">全部級別（{levels.size}）</option>
+            <option value="">全部已列摘要嘅級別（{levels.size}）</option>
             {[...levels].map(cert => {
-              const annual = applicable.find(c => c.item.startsWith("每年保障限額") && levelOf(c) === cert);
+              const annual = applicable.find(c => c.item.includes("每年保障限額") && levelOf(c) === cert);
               const title = annual?.limit.split("：")[0].replace(/ [FS]\d{5}$/, "");
               const name = cert?.startsWith("F") ? annual?.limit.split("，")[1] : "";
               return <option value={cert} key={cert}>{[cert, title, name].filter(Boolean).join(" · ")}</option>;
@@ -280,6 +280,9 @@ const CoverageList = React.memo(function CoverageList({
           <span role="status" className="text-ink-soft">{visibleCoverage.length} 項保障</span>
         </label>
       )}
+      {canFilter && <p className="-mt-2 mb-4 text-sm text-ink-soft">
+        呢個篩選只包括本頁已有保障摘要嘅認可級別，並非認可級別完整名單；其他級別請核對官方保障表。
+      </p>}
 
       {searchable && (
         <label className="mb-4 flex flex-wrap items-center gap-3 text-sm text-ink">

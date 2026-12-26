@@ -5,26 +5,48 @@ import { promoDisplay } from '../src/lib/premium-display.ts';
 import { purchaseUrl } from '../src/lib/product-availability.ts';
 const data = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url)));
 const get = id => data.products.find(p => p.id === id);
-test('catalogue snapshot is dated separately from each product and grounded in round two', () => {
+test('every changed product traces back to the frozen round-two snapshot without redating other records', () => {
   const round = JSON.parse(readFileSync(new URL('../docs/review/2026-12-26-round-2.json', import.meta.url)));
+  const history = JSON.parse(readFileSync(new URL('../docs/review/catalogue-updates.json', import.meta.url)));
   const audits = JSON.parse(readFileSync(new URL('../docs/maintenance/policy-audits.json', import.meta.url))).products;
-  assert.equal(data.generated_at, round.snapshot_date);
+  assert.equal(history.baseline, '2026-12-26-round-2.json');
+  const decisions = { ...round.decisions };
+  let cutoff = round.snapshot_date;
+  const valid = (entry, date, id) => {
+    assert.ok(entry.note?.trim() && entry.review_date <= date, id);
+    assert.match(entry.review_date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.match(entry.catalogue_sha256, /^[a-f0-9]{64}$/);
+  };
+  for (const [id, entry] of Object.entries(decisions)) valid(entry, cutoff, id);
+  for (const update of history.updates) {
+    const date = update.snapshot_date;
+    assert.ok(update.scope?.trim() && Object.keys(update.decisions).length);
+    assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(date >= cutoff);
+    for (const [id, entry] of Object.entries(update.decisions)) {
+      assert.ok(Object.hasOwn(decisions, id), id);
+      assert.equal(entry.previous_sha256, decisions[id].catalogue_sha256, id + ' previous version');
+      assert.notEqual(entry.previous_sha256, entry.catalogue_sha256, id + ' no change');
+      assert.ok(entry.review_date >= decisions[id].review_date, id);
+      valid(entry, date, id);
+      decisions[id] = entry;
+    }
+    cutoff = date;
+  }
+  assert.equal(data.generated_at, cutoff);
   assert.equal(data.products.length, 162);
   assert.equal(new Set(data.products.map(p => p.insurer)).size, 40);
   assert.equal(Object.keys(audits).length, data.products.length);
-  assert.deepEqual(Object.keys(round.decisions).sort(), data.products.map(p => p.id).sort());
+  assert.deepEqual(Object.keys(decisions).sort(), data.products.map(p => p.id).sort());
   for (const product of data.products) {
-    const decision = round.decisions[product.id];
+    const decision = decisions[product.id];
     const audit = audits[product.id];
-    assert.ok(decision.note?.trim() && decision.review_date <= round.snapshot_date, product.id);
     assert.equal(audit.catalogue_sha256, decision.catalogue_sha256, product.id);
-    assert.ok(audit.changes && audit.limits && audit.checked_at <= round.snapshot_date, product.id);
-    assert.match(decision.review_date, /^\d{4}-\d{2}-\d{2}$/);
-    assert.match(decision.catalogue_sha256, /^[a-f0-9]{64}$/);
+    assert.ok(audit.changes && audit.limits && audit.checked_at <= cutoff, product.id);
     if (product.identity_unconfirmed) {
       assert.ok(!product.last_verified_at && !product.premium_available, product.id);
     } else if (product.last_verified_at) {
-      assert.ok(product.last_verified_at <= round.snapshot_date, product.id);
+      assert.ok(product.last_verified_at <= cutoff, product.id);
     }
   }
   assert.equal(data.products.filter(p => p.last_verified_at === '2026-09-18').length, 0);

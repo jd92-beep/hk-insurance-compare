@@ -30,7 +30,7 @@
     },
     "medical-aia": {
       "status": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "changes": [
         "S00013 restored 15 benefits and scoped terms, exclusions and annual examples to their actual plan.",
         "F00022 repaired 285 min/max intervals, including previously omitted rider column. Added network and non-network limits and conditions, including supplementary medical expense scope.",
@@ -39,14 +39,15 @@
         "Individual plan destinations replace series-wide standard-plan shortcut.",
         "2026-12-24 名冊複查：51 個認可級別共 102 份 PDF 與上次完全相同；新增逐級年度保障原文預覽，桌面及手機共檢查 10,200 個年齡行、466 次價表或條款點擊。",
         "保留外科醫生費左欄標題，另標出複雜至小型手術四級限額。",
-        "尊耀F00074-15-000-01按認可條款US$3,125，保留官網中文US$3,150及英文US$3,125異文，另列專科書面建議、指定癌症定義、75歲及首90日已知限制，逐一連結。"
+        "尊耀F00074-15-000-01按認可條款US$3,125，保留官網中文US$3,150及英文US$3,125異文，另列專科書面建議、指定癌症定義、75歲及首90日已知限制，逐一連結。",
+        "2026-12-27：逐級補齊尊耀 F00074（16 級）、睿選 F00081（10 級）的每年及終身上限、自付費和地域，分清各項適用範圍。補充地域外非急症限制、睿選香港病房例外及指定條件的原文。"
       ],
       "limits": [
         "F00074-15-000-01 contractual deductible USD 3125 differs from AIA Chinese website USD 3150; both displayed, no insurer clarification claimed.",
         "F00025/F00053/F00054 official contract selectors say new applications; regulator and all 18 price schedules say renewal only. Only renewal pricing displayed. Eligibility needs confirmation.",
         "Visually tested age samples plus all-age PDF.js mapping checks are not browser clicks on every possible age and device. No personalized quote or legal signoff."
       ],
-      "catalogue_sha256": "cf2a80d5201293fee2eeb6f550a94d690dd97ff0d687faef0d415dc60e7a08d3"
+      "catalogue_sha256": "1e022f54f9d5d210c1b01bb188b6c5b639da84c7e7ea3739b73837abb040c9d6"
     },
     "topup-aia-extra-medic": {
       "status": "reviewed-with-disclosures",
@@ -1151,50 +1152,50 @@
   "registry": {
     "F00022": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 39 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 39 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，12 份 PDF 指紋相同。",
       "limits": "基本計劃與附加契約、網絡與非網絡各有適用條件；主額不設上限並非分項無上限。保費區間包括附約，不含所需主約。",
       "registry_sha256": "0fda87d1251ad308837ff22eedf46a5429d868198430f2d0efcfd7941b2ad23c"
     },
     "F00025": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 40 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 40 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，12 份 PDF 指紋相同。",
       "limits": "政府名冊和價表只供續保，AIA 契約下載頁卻顯示適用新申請。不可當作新單報價，須向 AIA 確認資格。",
       "registry_sha256": "cc842245168c74a8fa704e289584e7265cea182810a20367619ad4f615d57ac0"
     },
     "F00053": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 41 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 41 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，12 份 PDF 指紋相同。",
       "limits": "政府名冊和價表只供續保，AIA 契約下載頁卻顯示適用新申請。不可當作新單報價，須向 AIA 確認資格。",
       "registry_sha256": "b9a143fde33d330dd7067e536c1289a29c153e62bbd596400548585825e49656"
     },
     "F00054": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 42 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 6 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 42 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，12 份 PDF 指紋相同。",
       "limits": "政府名冊和價表只供續保，AIA 契約下載頁卻顯示適用新申請。不可當作新單報價，須向 AIA 確認資格。",
       "registry_sha256": "20f2a3a38ed786c034d6993e527dd1e3b2582a085854bd9a0d7846f97ee66731"
     },
     "F00074": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 16 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 44 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 16 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 44 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，32 份 PDF 指紋相同。 按第44頁分列16級年限額、終身限額、自付費和地域，第40頁列地域外非急症限制。",
       "limits": "F00074-15 的政府認可自付費和英文官頁為 US$3,125，AIA 中文官頁為 US$3,150，兩者未一致。應先查獲發版本與批單。",
       "registry_sha256": "d858c9178d7502556790f4d0a17ec3f6e5d594909ab3fa30b25473b02d8b838e"
     },
     "F00081": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 10 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 56 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 10 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 56 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，20 份 PDF 指紋相同。 按第56頁分列10級年限額、終身限額、自付費和地域；另核第51頁地域限制及第47頁香港病房條件。",
       "limits": "費表標準費率不含核保附加費、徵費等；須核對幣別、保障區域、自付費及實際保單版本。",
       "registry_sha256": "079aaed47b5ce4e5a3de60a0fc71197ce02a8e2ed0b230247b5b10b826e1b7db"
     },
     "S00013": {
       "status": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "按政府現行連結重新下載 1 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 29 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。",
+      "checked_at": "2026-12-27",
+      "changes": "按政府現行連結重新下載 1 份認可條款及同數價表，檔案雜湊相符；按完整編號定位條款實體第 29 頁，另核對桌面及手機 0–99 歲各年齡的顯示數字與抽查標記。 2026-12-27 再取政府認可名單及全系列條款和保費表，2 份 PDF 指紋相同。",
       "limits": "舊搜尋快取的 2025 年價表並非現行 2026-07-15 價表。每年上限受個別保障分項限額約束。",
       "registry_sha256": "1783571133d094ca8d6cbcbd8a9805c36e311007d44f5082637719358ff02277"
     },

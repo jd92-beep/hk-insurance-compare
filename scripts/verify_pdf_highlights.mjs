@@ -55,8 +55,8 @@ for (const [path, references] of files) {
             assert.ok(premiumAgeOnRow(content, match.spans[0], entry.review.premium_age), label + " age is not beside the quoted amount");
           }
           const physicalRows = segments?.length && segments.every(s => s && typeof s === "object" && "row" in s);
-          // One label and two physical benefit cells, not the order PDF text was painted.
-          const spanCount = physicalRows ? segments.length * 3 : entry.review.premium_cells?.cellCount ?? segments?.length ?? 1;
+          // One label and each physical benefit cell, not the order PDF text was painted.
+          const spanCount = physicalRows ? segments.length * (1 + segments[0].columns.length) : entry.review.premium_cells?.cellCount ?? segments?.length ?? 1;
           assert.equal(match.spans.length, spanCount, label);
           text++;
           if (reviewedText !== undefined) {

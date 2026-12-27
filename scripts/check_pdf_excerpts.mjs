@@ -6,8 +6,8 @@ import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { visiblePdfText } from '../src/lib/pdf-visible-text.ts';
 import { mirroredPdfHash } from '../src/lib/pdf-integrity.ts';
 import { premiumAnchor } from '../src/lib/vhis-premium-anchors.ts';
-import { evidenceEntries, findQuote, findQuoteHighlights, isScanRegion, sourceTarget } from '../src/lib/pdf-evidence.ts';
-import { validatePublicPhysicalRows } from './check_public_physical.mjs';
+import { evidenceEntries, findQuote, findQuoteHighlights, isScanRegion, isTierRow, sourceTarget } from '../src/lib/pdf-evidence.ts';
+import { validatePublicPhysicalRows, validateTravelWiseRows } from './check_public_physical.mjs';
 
 const metadataOnly = process.argv[2] === '--metadata-only';
 if ((metadataOnly && process.argv.length !== 3) || (process.argv.length > 2 && !metadataOnly && process.argv[2] !== '--ref')) {
@@ -815,11 +815,15 @@ if (process.argv[2] === '--ref') {
           const layout = await physicalPage(entry);
           match = findQuoteHighlights(layout.map(item => item.str), entry.quote, parts, layout);
         } else if (physical) {
-          assert.equal(id, 'motor-liberty');
-          assert.equal(entry.url, '/docs/brochures/liberty-hk-privilege-motor-brochure.pdf#page=3');
-          assert.ok(review.highlight_segments.every(part => typeof part === 'object' && part !== null && 'row' in part));
-          if (metadataOnly) {
+          if (id === 'travel-aig') {
+            assert.ok(review.highlight_segments.every(isTierRow));
+            validateTravelWiseRows(entry, products.find(p => p.id === id), review.highlight_segments);
+          } else {
+            assert.equal(id, 'motor-liberty');
+            assert.equal(entry.url, '/docs/brochures/liberty-hk-privilege-motor-brochure.pdf#page=3');
             validatePublicPhysicalRows(review.highlight_segments);
+          }
+          if (metadataOnly) {
             physicalUnverified++;
             total++;
             continue;
@@ -830,7 +834,7 @@ if (process.argv[2] === '--ref') {
           match = findQuoteHighlights([entry.quote], entry.quote, review.highlight_segments);
         }
         assert.equal(match.status, 'matched', `${id} 嘅高亮片段要喺已核對摘錄及實體欄位內唯一出現`);
-        assert.equal(match.spans.length, review.highlight_segments.length * (physical ? 3 : 1));
+        assert.equal(match.spans.length, review.highlight_segments.length * (physical ? 1 + review.highlight_segments[0].columns.length : 1));
       }
       total++;
     }

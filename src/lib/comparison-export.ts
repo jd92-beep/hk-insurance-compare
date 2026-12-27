@@ -30,7 +30,7 @@ function portableSource(value: unknown, page?: number | null) {
   if (!source || !sourceTarget(source.url) || source.url.startsWith("/")) return null;
   const href = new URL(source.url).href.replace(/[()<>"'`|]/g, ch =>
     "%" + ch.charCodeAt(0).toString(16).toUpperCase());
-  return { href, pageOnly: source.sourcePageOnly };
+  return { href, pageOnly: source.sourcePageOnly, historical: source.historical };
 }
 
 function referencePremium(p: Product, value: string | undefined, base: string) {
@@ -112,7 +112,7 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
       const entry = entries.get(i);
       const source = portableSource(row.source_url, row.page);
       const reference = source
-        ? `[${source.pageOnly ? "來源頁（版本另核）" : "原來源"}](${source.href})`
+        ? `[${source.historical ? "官方歷史原檔" : source.pageOnly ? "來源頁（版本另核）" : "原來源"}](${source.href})`
         : "未有可直接核對的公開原檔";
       const link = entry
         ? `[PDF中心／來源核對](${new URL(evidenceHref(p.id, entry), base).href}) · ${reference}`
@@ -124,13 +124,16 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
     lines.push("","### 不保事項（網站摘要，非完整保單）","");
     lines.push(...(p.exclusions?.length?p.exclusions.map((t,i)=>clauseLine(t, clauses.exclusions[i])):["未提供；不代表全部受保。"]));
     lines.push("","### 其他來源入口","");
-    const sources = new Map<string, boolean>();
+    const sources = new Map<string, string>();
     for (const value of p.source_urls ?? []) {
       const source = portableSource(value);
-      if (source) sources.set(source.href, source.pageOnly || !!sources.get(source.href));
+      if (!source) continue;
+      if (source.historical) sources.set(source.href, "（官方歷史原檔）");
+      else if (source.pageOnly) sources.set(source.href, "（來源頁，非原檔）");
+      else if (!sources.has(source.href)) sources.set(source.href, "（權威及適用版本待核對）");
     }
-    lines.push(...(sources.size ? [...sources].map(([url, pageOnly], i) =>
-      `- [來源 ${i + 1}${pageOnly ? "（來源頁，非原檔）" : "（權威及適用版本待核對）"}](${url})`) :
+    lines.push(...(sources.size ? [...sources].map(([url, label], i) =>
+      `- [來源 ${i + 1}${label}](${url})`) :
       ["未提供安全可用來源。"]), "");
   }
   lines.push("## 投保前仍需覆核","","- 核對同一產品、計劃級別及適用地區；不要把不同來源文件的限額拼成一份保障。","- 打開來源頁及相關不保事項；缺頁碼或前後不一致時不可當成已定位。","- 向保險公司取得適用條件及當前報價；此檔案不更新、沒有報價有效期承諾。","");

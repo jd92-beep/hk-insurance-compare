@@ -411,7 +411,7 @@ export default function Documents() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <span>{target.local ? (officialOnly ? (official?.sourcePageOnly ? "官方來源頁" : "官方原檔") : "鏡像原檔") : "來源網站"}</span>
+                    <span>{target.local ? (officialOnly ? (official?.historical ? "官方歷史原檔" : official?.sourcePageOnly ? "官方來源頁" : "官方原檔") : "鏡像原檔") : "來源網站"}</span>
                     <ExternalLink size={12} />
                   </a>
                 )}

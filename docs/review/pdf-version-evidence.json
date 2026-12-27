@@ -44,8 +44,14 @@
     "status": "historical-product-withdrawn",
     "source_url": "https://www.aig.com.hk/zh/personal/travel-insurance",
     "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_tc-v8.pdf",
-    "scope": "香港旅遊智易保已停止銷售及續保。官方仍列出的 20250604 繁體中文 v8 歷史單張，非現售保險，保單須核對各自簽發條款。",
-    "checked_at": "2026-12-19"
+    "scope": "美亞旅遊智易保已停售及停續。官方歷史單張繁中 v8；單張非完整契約，舊單須看簽發條款及批註。",
+    "checked_at": "2026-12-27",
+    "archive_link": {
+      "url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_tc-v8.pdf",
+      "sha256": "b6638a3d62d297e616bd6d7c0d3b55249202017e4f1ba03be7f5d1801f4692e3",
+      "checked_at": "2026-12-27",
+      "source": "https://www.aig.com.hk/zh/personal/travel-insurance"
+    }
   },
   "/docs/brochures/ap-maidsafe_insurance_leaflet.pdf": {
     "sha256": "b07908008a3ed93fd266a4268fd249ab34872c5cfd2a953b50a5794defd33823",
@@ -975,7 +981,7 @@
     "source_url": "https://www.aig.com.hk/zh/personal/auto",
     "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20240813_auto_direct_comprehensive_brochure_v3.pdf",
     "scope": "AIG 香港 Auto Select 汽車全保官方小冊子；第三者保險只適用表列欄位，完整保單及批註另查。",
-    "checked_at": "2026-12-19"
+    "checked_at": "2026-12-27"
   },
   "/docs/brochures/liberty-hk-privilege-motor-brochure.pdf": {
     "sha256": "46e42c884e44f42dec3e36737aaecded3beb8f8232429d2e903b62685cf98310",
@@ -2203,7 +2209,7 @@
     "source_url": "https://www.aig.com.hk/zh/personal/auto",
     "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/private-motor-car_may2017_nov2019_dec2024_nov2025-88-no-markup.pdf",
     "scope": "AIG 香港汽車全保頁所列私家車保單，更新至2025年11月；附加條款限保單表指明者，不是每位車主均適用。",
-    "checked_at": "2026-12-19"
+    "checked_at": "2026-12-27"
   },
   "/docs/brochures/aig-hk-auto-glass-service.pdf": {
     "sha256": "7add1e6696cb320aef4a62e1a5cd37c14a775d09b085fa20a01f4f4ee18ee343",
@@ -2211,7 +2217,7 @@
     "source_url": "https://www.aig.com.hk/zh/personal/auto",
     "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/auto_windscreen-service_flyer_final_002.pdf",
     "scope": "AIG 授權合作車房的玻璃免找數維修服務說明，不取代保單或保單註明的限額。",
-    "checked_at": "2026-12-19"
+    "checked_at": "2026-12-27"
   },
   "/docs/brochures/allianz-hk-travel-b2c-brochure-20251216.pdf": {
     "sha256": "580656d57488b5bafec92ef419f5e94d34933aa6f143d7af6977be7f4bf47ec9",
@@ -14268,5 +14274,33 @@
     "document_url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_en_hk.pdf",
     "scope": "AIA Hong Kong StepUp Medical Protection Plan 2，英文產品簡介（PTA001274.1223）。用於核對投保及既有疾病的時間範圍；非完整契約。",
     "checked_at": "2026-12-27"
+  },
+  "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf": {
+    "sha256": "8295f4a35f9c7ccc438d67e3732148be6680fd7c441595a12fcf2a386f585cfd",
+    "status": "historical-product-withdrawn",
+    "source_url": "https://www.aig.com.hk/personal/travel-insurance",
+    "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_en_v12.pdf",
+    "scope": "美亞旅遊智易保已停售及停續。官方歷史英文單張 v12，費表只供版本核對；投保年齡另查保單及批註。",
+    "checked_at": "2026-12-27",
+    "archive_link": {
+      "url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_en_v12.pdf",
+      "sha256": "8295f4a35f9c7ccc438d67e3732148be6680fd7c441595a12fcf2a386f585cfd",
+      "checked_at": "2026-12-27",
+      "source": "https://www.aig.com.hk/personal/travel-insurance"
+    }
+  },
+  "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf": {
+    "sha256": "3fab6be14d45f2e0cadde744c0b90ac8b5ee5e31ce757f547710f26ff5aa1627",
+    "status": "historical-product-withdrawn",
+    "source_url": "https://www.aig.com.hk/zh/personal/travel-insurance",
+    "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/travelwise_pw_all_combined_20240805.pdf",
+    "scope": "美亞旅遊智易保歷史單次及全年合併本，JUL/2024 英文條款及另附批註。非現售保單；須確認個別簽發版本、保障表及批註是否適用。",
+    "checked_at": "2026-12-27",
+    "archive_link": {
+      "url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/travelwise_pw_all_combined_20240805.pdf",
+      "sha256": "3fab6be14d45f2e0cadde744c0b90ac8b5ee5e31ce757f547710f26ff5aa1627",
+      "checked_at": "2026-12-27",
+      "source": "https://www.aig.com.hk/zh/personal/travel-insurance"
+    }
   }
 }

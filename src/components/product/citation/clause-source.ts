@@ -1,4 +1,4 @@
-import { evidenceEntries, evidenceHref, pendingEvidenceHref, sourceTarget, type EvidenceEntry } from "../../../lib/pdf-evidence.ts";
+import { evidenceEntries, evidenceHref, isTierRow, pendingEvidenceHref, sourceTarget, type EvidenceEntry } from "../../../lib/pdf-evidence.ts";
 import { externalCoverageReferences } from "../../../lib/external-coverage.ts";
 import type { Product } from "../../../types/insurance.ts";
 
@@ -70,8 +70,13 @@ export function coverageSupplementLinks(product: Product, entries = evidenceEntr
     const sameFile = source.url.split("#")[0] === row.source_url.split("#")[0];
     const explicit = source.item.startsWith("條款對照：");
     if (sameFile) {
+      // The same printed row can have two verified destinations: the
+      // primary heading at left, and a review of its exact per-tier cells.
+      const parts = source.review.highlight_segments;
+      const separateTierCells = primary.get(pos)?.review?.coverage_heading &&
+        parts?.length && parts.every(isTierRow);
       if (source.review.related_coverage !== undefined ||
-          (source.page === row.page && (!explicit || source.quote === row.quote))) continue;
+          (source.page === row.page && (!explicit || (source.quote === row.quote && !separateTierCells)))) continue;
     } else {
       // A schedule and the endorsement referring to it can share a page
       // number in *different* files. Never infer a pair from that number,

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { buildIndex, renderIndex } from '../scripts/build_pdf_sources.mjs';
-import { officialPdfSource } from '../src/lib/pdf-sources.ts';
+import { officialPdfSource, decodePdfSource } from '../src/lib/pdf-sources.ts';
 
 const a = 'a'.repeat(64), b = 'b'.repeat(64);
 const path = '/docs/brochures/example.pdf';
@@ -49,4 +49,53 @@ test('ZA 223030: resolve only the confirmed brochure on the shared distributor p
   for (const url of [brochure + '?copy=1',brochure.replace('2895','2894'),brochure.replace('20210120','20210119')]) {
     assert.deepEqual(buildIndex({[path]:a},{[path]:make({document_url:url})}),{});
   }
+});
+
+const archiveUrl = 'https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/travelwise.pdf';
+const archivePage = 'https://www.aig.com.hk/zh/personal/travel-insurance';
+const archive = (extra = {}) => ({sha256:a,status:'historical-product-withdrawn',document_url:archiveUrl,source_url:archivePage,checked_at:'2026-12-27',archive_link:{url:archiveUrl,sha256:a,checked_at:'2026-12-27',source:archivePage},...extra});
+
+test('historical AIG link requires explicit four-way matched evidence and carries an h marker', () => {
+  const result=buildIndex({[path]:a},{[path]:archive()});
+  assert.deepEqual(result[path],{url:archiveUrl,sourcePageOnly:false,historical:true});
+  const ts=renderIndex(result);
+  assert.match(ts,/0h:travelwise\.pdf/);
+  const prefix=archiveUrl.slice(0,archiveUrl.lastIndexOf('/')+1);
+  const out=decodePdfSource(path+'#page=3',{[path]:'0h:travelwise.pdf'},[prefix]);
+  assert.deepEqual(out,{url:archiveUrl+'#page=3',sourcePageOnly:false,historical:true});
+  assert.deepEqual(decodePdfSource(path,{[path]:'0d:travelwise.pdf'},[prefix]),{url:archiveUrl,sourcePageOnly:false});
+  assert.deepEqual(decodePdfSource(path+'#page=3',{[path]:'0p:travelwise.pdf'},[prefix]),{url:archiveUrl,sourcePageOnly:true});
+  assert.equal(decodePdfSource(path,{[path]:'0x:travelwise.pdf'},[prefix]),null);
+});
+
+test('historical links fail closed on mismatches, unsafe publisher, paths, queries, and superseded status', () => {
+  const valid=archive();
+  for (const patch of [{url:archiveUrl+'?v=1'},{sha256:b},{checked_at:'2026-12-26'},{source:archivePage+'/other'}, {url:undefined}]) {
+    assert.deepEqual(buildIndex({[path]:a},{[path]:archive({archive_link:{...valid.archive_link,...patch}})}),{});
+  }
+  for (const [url,source] of [
+    [archiveUrl.replace('www.aig.com.hk','evil.example'),archivePage],
+    [archiveUrl,archivePage.replace('www.aig.com.hk','evil.example')],
+    [archiveUrl+'?v=1',archivePage], [archiveUrl,archivePage+'?v=1'],
+    [archiveUrl.replace('/documents/','/other/'),archivePage],
+    [archiveUrl.replace('travelwise.pdf','%2Ftravelwise.pdf'),archivePage],
+    [archiveUrl,archiveUrl],
+  ]) {
+    const v=archive({document_url:url,source_url:source,archive_link:{url,sha256:a,checked_at:'2026-12-27',source}});
+    assert.deepEqual(buildIndex({[path]:a},{[path]:v}),{});
+  }
+  assert.deepEqual(buildIndex({[path]:a},{[path]:archive({archive_link:null})}),{});
+  assert.deepEqual(buildIndex({[path]:a},{[path]:archive({status:'superseded-edition'})}),{});
+});
+
+test('historical links never propagate to aliases or accept current hash fallback and reject URL conflicts', () => {
+  const alias='/docs/brochures/alias.pdf',old='/docs/brochures/old.pdf';
+  assert.deepEqual(buildIndex({[path]:a,[alias]:a},{[path]:archive()}),{[path]:{url:archiveUrl,sourcePageOnly:false,historical:true}});
+  const current=make();
+  const mixed=buildIndex({[path]:a,[old]:a,[alias]:a},{[path]:current,[old]:archive()});
+  assert.equal(mixed[alias],undefined);
+  assert.equal(mixed[old].historical,true);
+  assert.equal(buildIndex({[path]:a,[old]:a},{[path]:current,[old]:archive({archive_link:null})})[old],undefined);
+  assert.throws(()=>buildIndex({[path]:a,[old]:b},{[path]:archive(),[old]:make({sha256:b,document_url:archiveUrl})}),/Conflicting/);
+  assert.throws(()=>buildIndex({[path]:a,[old]:a},{[path]:archive(),[old]:make({document_url:archiveUrl})}),/Conflicting/);
 });

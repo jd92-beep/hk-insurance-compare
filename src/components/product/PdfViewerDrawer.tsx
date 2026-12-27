@@ -48,7 +48,7 @@ export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName,
   const actions = <>
     <Link className={actionClass} to={center} onClick={onClose}>PDF 中心</Link>
     {target && href && <a className={actionClass} href={href} target="_blank" rel="noopener noreferrer">
-      {target.local ? (officialOnly ? (official?.sourcePageOnly ? "開啟官方來源頁" : "開啟官方原檔") : "開啟鏡像原檔") : "開啟來源網站"}<ExternalLink size={13} aria-hidden="true" />
+      {target.local ? (officialOnly ? (official?.historical ? "開啟官方歷史原檔" : official?.sourcePageOnly ? "開啟官方來源頁" : "開啟官方原檔") : "開啟鏡像原檔") : "開啟來源網站"}<ExternalLink size={13} aria-hidden="true" />
     </a>}
     {officialOnly && target?.local && reviewSource && !sameSource && <a className={actionClass} href={reviewSource} target="_blank" rel="noopener noreferrer">核對紀錄來源<ExternalLink size={13} aria-hidden="true" /></a>}
   </>;

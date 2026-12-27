@@ -16,6 +16,9 @@ export interface PdfPageRegion {
  * label. The viewer also verifies that both cells share a physical baseline. */
 type ReviewedAmount = { amount: string; occurrence: number; total: number };
 export type ReviewedBenefitRow = { row: string; columns: [string, string]; values: [string, string] };
+/** A three-tier schedule with entire single-run values, sometimes painted
+ * column-first and separated from the labels. Never match by price alone. */
+export type ReviewedTierRow = { row: string; columns: ["基本", "優悠", "超卓"]; values: [string, string, string] };
 /** A multiline benefit that repeats in a schedule. Its literal PDF paint-order
  * prefix locates the block, but only the block and its physical row label
  * are painted. The prefix itself can belong to an unrelated row. */
@@ -24,7 +27,7 @@ type ReviewedBlock = { after: string; text: string };
  * signed excerpt and occupy a whole run beside the selected description. */
 type LeadingAmount = { leadingAmount: string };
 type TextSegment = string | ReviewedAmount | ReviewedBlock | LeadingAmount;
-export type PdfQuoteSegments = readonly TextSegment[] | readonly ReviewedBenefitRow[];
+export type PdfQuoteSegments = readonly TextSegment[] | readonly ReviewedBenefitRow[] | readonly ReviewedTierRow[];
 
 export interface ReviewedExcerpt {
   source: string;
@@ -44,8 +47,8 @@ export interface ReviewedExcerpt {
   /** Use only when the published row is explicitly age next birthday. */
   premium_age_basis?: string;
 }
-// Imported JSON widens two-element arrays to string[]. The excerpt checker and
-// isBenefitRow validate the exact tuple lengths before any physical highlight.
+// Imported JSON widens tuples to string[]. The excerpt checker and viewer
+// both validate the exact tuple lengths before any physical highlight.
 export type ProductReviews = Readonly<Record<string, ReviewedExcerpt>>;
 const reviews = reviewedExcerpts as unknown as Readonly<Record<string, ProductReviews>>;
 const deliveredReviews = new WeakMap<Product, ProductReviews>();
@@ -136,6 +139,8 @@ export function reviewedFragments(quote: string, review?: ReviewedExcerpt): read
   const parts = review?.highlight_segments;
   if (!parts?.length) return [quote];
   if (parts.some(part => typeof part === "object" && part !== null && "row" in part)) {
+    if (parts.every(isTierRow))
+      return (parts as readonly ReviewedTierRow[]).flatMap(part => [part.row, ...part.values]);
     if (!parts.every(isBenefitRow)) return [];
     return (parts as readonly ReviewedBenefitRow[]).flatMap(part => [part.row, part.columns[0], part.values[0], part.columns[1], part.values[1]]);
   }
@@ -167,9 +172,21 @@ function isBenefitRow(value: unknown): value is ReviewedBenefitRow {
     Array.isArray(part.values) && part.values.length === 2 && [...part.columns, ...part.values].every(v => typeof v === "string" && !!v.trim());
 }
 
-/** Physical two-column benefit rows. Unlike text-only segments, these may
+export function isTierRow(value: unknown): value is ReviewedTierRow {
+  if (!value || typeof value !== "object" || Object.keys(value).sort().join(",") !== "columns,row,values") return false;
+  const part = value as ReviewedTierRow;
+  return typeof part.row === "string" && /^\p{Script=Han}+$/u.test(part.row) &&
+    Array.isArray(part.columns) && part.columns.length === 3 &&
+    ["基本", "優悠", "超卓"].every((label, i) => part.columns[i] === label) &&
+    Array.isArray(part.values) && part.values.length === 3 &&
+    [0, 1, 2].every(i => typeof part.values[i] === "string" &&
+      /^(?:不適用|不設限額|\$[1-9]\d{0,2}(?:,\d{3})*)$/.test(part.values[i])) &&
+    part.values.some(value => value !== "不適用");
+}
+
+/** Physical benefit rows. Unlike text-only segments, these may
  * only be verified against positioned PDF.js runs on the signed page. */
-function physicalBenefitRows(runs: string[], quote: string, parts: readonly ReviewedBenefitRow[],
+function physicalBenefitRows(runs: string[], quote: string, parts: readonly ReviewedBenefitRow[] | readonly ReviewedTierRow[],
   layout: readonly TextCell[] | undefined, quoteStart: QuotePosition, quoteEnd: QuotePosition):
   { status: "matched"; spans: QuoteSpan[] } | QuoteFailure {
   if (!layout?.length || layout.length !== runs.length || !parts.length) return { status: "not-found" };
@@ -189,6 +206,39 @@ function physicalBenefitRows(runs: string[], quote: string, parts: readonly Revi
   const adjacent = (a: Cell, b: Cell) => b.x >= a.x + a.width - 0.5 && b.x - (a.x + a.width) <= Math.min(a.height, b.height) * 0.4;
   const insideQuote = (c: Cell) => (c.run > quoteStart.run || (c.run === quoteStart.run && quoteStart.offset === 0)) &&
     (c.run < quoteEnd.run || (c.run === quoteEnd.run && quoteEnd.offset === runs[c.run].length));
+  if (parts.every(isTierRow)) {
+    // AIG TravelWise: the text stream may group amounts by column, with
+    // labels and N/A cells well outside the unique monetary excerpt.
+    // Bind each active amount to that excerpt AND the exact printed row.
+    const tiers = parts as readonly ReviewedTierRow[];
+    const headers = tiers[0].columns.map(name => cells.filter(c => c.text === name));
+    if (headers.some(h => h.length !== 1)) return { status: headers.some(h => h.length > 1) ? "ambiguous" : "not-found" };
+    const heads = headers.map(([cell]) => cell);
+    const mid = (c: Cell) => c.x + c.width / 2;
+    const pitch = (mid(heads[2]) - mid(heads[0])) / 2;
+    if (pitch < 4 * heads[0].height || Math.abs(mid(heads[1]) - mid(heads[0]) - pitch) > heads[1].height / 4 ||
+        heads.some(h => Math.abs(h.y - heads[0].y) > 1)) return { status: "not-found" };
+    const spans: QuoteSpan[] = [];
+    let above = Math.min(...heads.map(h => h.y));
+    for (const part of tiers) {
+      const labels = cells.filter(c => c.text === part.row && c.x + c.width < mid(heads[0]) - pitch / 2);
+      if (labels.length !== 1) return { status: labels.length ? "ambiguous" : "not-found" };
+      const [label] = labels;
+      if (label.y >= above) return { status: "not-found" };
+      const row = cells.filter(c => onLine(label, c)).sort((a, b) => a.x - b.x);
+      if (/^(?:\d+|[a-z])\.$/.test(row[0]?.text)) row.shift();
+      if (row.length !== 4 || row[0] !== label) return { status: "not-found" };
+      for (const [i, cell] of row.slice(1).entries()) {
+        const offset = Math.abs(mid(cell) - mid(heads[i]));
+        if (offset > Math.min(cell.height, heads[i].height) || offset + cell.width / 2 >= pitch / 2 ||
+            cell.text !== part.values[i] || (cell.text !== "不適用" && !insideQuote(cell)))
+          return { status: "not-found" };
+      }
+      above = label.y;
+      for (const { run } of row) spans.push({ start: { run, offset: 0 }, end: { run, offset: runs[run].length } });
+    }
+    return { status: "matched", spans };
+  }
   const quoteText = literal(quote);
   const headerPaths = (heading: string): Cell[][] => {
     const wanted = literal(heading), out: Cell[][] = [];
@@ -323,7 +373,7 @@ export function findQuoteHighlights(runs: string[], quote: string, segments?: Pd
   if (physicalRows && Array.isArray(segments)) {
     if (!segments.every(part => typeof part === "object" && part !== null && "row" in part)) return { status: "no-quote" };
     const first = offsets[start], last = offsets[start + target.length - 1];
-    return physicalBenefitRows(runs, quote, segments as readonly ReviewedBenefitRow[], layout,
+    return physicalBenefitRows(runs, quote, segments as readonly ReviewedBenefitRow[] | readonly ReviewedTierRow[], layout,
       {run:first.run,offset:first.offset},{run:last.run,offset:last.end});
   }
   const spans: QuoteSpan[] = [];

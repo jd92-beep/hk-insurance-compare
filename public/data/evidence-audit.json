@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "7a7e7b65444f73957c53bb82bae8214af789b8a5b2aa27b2aef051627cd44cf4",
+  "source_dataset_sha256": "6840dab42749713b48eb316b41310608ee06c739ab7e58996377b78854bf8543",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 1816,
+    "pdfs": 1818,
     "coverage_rows": 15487,
     "entry_statuses": {
-      "literal-match": 36479,
-      "external-only": 953,
-      "no-text": 278,
+      "literal-match": 36549,
+      "no-text": 364,
+      "external-only": 961,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
@@ -275,8 +275,8 @@
       "version_evidence": {
         "source_url": "https://www.aig.com.hk/zh/personal/travel-insurance",
         "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_tc-v8.pdf",
-        "scope": "香港旅遊智易保已停止銷售及續保。官方仍列出的 20250604 繁體中文 v8 歷史單張，非現售保險，保單須核對各自簽發條款。",
-        "checked_at": "2026-12-19"
+        "scope": "美亞旅遊智易保已停售及停續。官方歷史單張繁中 v8；單張非完整契約，舊單須看簽發條款及批註。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -291,7 +291,7 @@
         "source_url": "https://www.aig.com.hk/zh/personal/auto",
         "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/auto_windscreen-service_flyer_final_002.pdf",
         "scope": "AIG 授權合作車房的玻璃免找數維修服務說明，不取代保單或保單註明的限額。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -306,7 +306,7 @@
         "source_url": "https://www.aig.com.hk/zh/personal/auto",
         "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20240813_auto_direct_comprehensive_brochure_v3.pdf",
         "scope": "AIG 香港 Auto Select 汽車全保官方小冊子；第三者保險只適用表列欄位，完整保單及批註另查。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -321,7 +321,37 @@
         "source_url": "https://www.aig.com.hk/zh/personal/auto",
         "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/private-motor-car_may2017_nov2019_dec2024_nov2025-88-no-markup.pdf",
         "scope": "AIG 香港汽車全保頁所列私家車保單，更新至2025年11月；附加條款限保單表指明者，不是每位車主均適用。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf",
+      "sha256": "8295f4a35f9c7ccc438d67e3732148be6680fd7c441595a12fcf2a386f585cfd",
+      "bytes": 3359631,
+      "latest_version_status": "historical-product-withdrawn",
+      "pages": 19,
+      "pdf_metadata_date": "D:20250604092548Z",
+      "text_pages": 19,
+      "version_evidence": {
+        "source_url": "https://www.aig.com.hk/personal/travel-insurance",
+        "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_en_v12.pdf",
+        "scope": "美亞旅遊智易保已停售及停續。官方歷史英文單張 v12，費表只供版本核對；投保年齡另查保單及批註。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf",
+      "sha256": "3fab6be14d45f2e0cadde744c0b90ac8b5ee5e31ce757f547710f26ff5aa1627",
+      "bytes": 30481608,
+      "latest_version_status": "historical-product-withdrawn",
+      "pages": 58,
+      "pdf_metadata_date": "D:20240807152755+08'00'",
+      "text_pages": 3,
+      "version_evidence": {
+        "source_url": "https://www.aig.com.hk/zh/personal/travel-insurance",
+        "document_url": "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/travelwise_pw_all_combined_20240805.pdf",
+        "scope": "美亞旅遊智易保歷史單次及全年合併本，JUL/2024 英文條款及另附批註。非現售保單；須確認個別簽發版本、保障表及批註是否適用。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -27109,7 +27139,8 @@
         "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/20250604_travelwise_brochure_co-price_en_v12.pdf"
       ],
       "counts": {
-        "literal-match": 57
+        "literal-match": 71,
+        "no-text": 86
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -27333,7 +27364,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "所有計劃均適用：單次個人列70歲或以下（未滿17歲亦可獨立申請），全年個人17至70歲，家庭限17至70歲合法夫婦及未滿17歲子女，英文單張 FAQ 寫未滿70歲，與中文單張及官方合併條款第12頁不一致，須按簽發保單核對。",
+          "item": "所有計劃均適用：單次個人方面，合併保單及單張表列70歲或以下，英文單張第18頁常見問題卻寫未滿70歲。全年個人單張列17至70歲；家庭為17至70歲合法夫婦及未滿17歲子女。以簽發保障表為準，不能憑價表推斷資格。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=18",
           "page": 18,
           "status": "literal-match",
@@ -27342,7 +27373,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "所有計劃均適用：旅遊目的須為常規假期或文職商務，與商業或職業有關的體力勞動工作引致的意外不保。",
+          "item": "所有計劃均適用：一般度假或文職商務旅遊；不適用於探險、長途跋涉或類似行程。體力勞動工作、以導遊或領隊身份旅遊等另列一般不保。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=18",
           "page": 18,
           "status": "literal-match",
@@ -27360,7 +27391,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "歷史版本：醫療項目主要不保包括未能提供合資格醫生醫療報告及收據正本，個別舊保單以正式條款為準。",
+          "item": "所有計劃均適用：歷史版本中，醫療項目主要不保包括未能提供合資格醫生醫療報告及收據正本，個別舊保單以正式條款為準。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -27369,7 +27400,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "歷史版本：一般不保包括投保前已存在疾病或損傷、戰爭及指定軍事行動、賽車或職業及有報酬運動、自傷、懷孕分娩、精神疾病、酗酒及濫藥，完整條件以所持保單為準。",
+          "item": "所有計劃均適用：歷史版本中，一般不保包括投保前已存在疾病或損傷、戰爭及指定軍事行動、賽車或職業及有報酬運動、自傷、懷孕分娩、精神疾病、酗酒及濫藥，完整條件以所持保單為準。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -27378,7 +27409,7 @@
         {
           "kind": "citation",
           "index": 7,
-          "item": "歷史版本：持中國護照往返或身在中國大陸人士不保，但同時為其他國家合法居民者除外，按正式契約適用版本為準。",
+          "item": "所有計劃均適用：歷史版本中，持中國護照前往或身處中國內地者一般不保。豁免須有符合條款的其他國家政府正式文件證明當地合法居民身份；香港、台灣、澳門不屬該項例外的海外國家。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -27387,7 +27418,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "歷史版本：恐怖襲擊損失一般不保，但緊急醫療及援助、人身意外、緊急入息及信用卡保障為列明例外，並仍須符合相關條件。",
+          "item": "所有計劃均適用：歷史版本中，恐怖襲擊損失一般不保，但緊急醫療及援助、人身意外、緊急入息及信用卡保障為列明例外，並仍須符合相關條件。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -27396,7 +27427,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "歷史版本：行李保障不保珠寶、手提電話及易碎物品等，遺失後24小時內未向當地警方報失亦屬列明不保；部分同因重複索償不保。",
+          "item": "共同條款（優悠、超卓）：行李保障不保珠寶、手提電話及易碎物品等，遺失後24小時內未向當地警方報失亦屬列明不保，部分同因重複索償不保。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -27405,7 +27436,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "歷史版本：政府相關傳染病強制隔離、旅遊限制、警告及防疫措施引起損失列一般不保，COVID專項及個別批註須按所持保單一併核對，不能概稱所有新冠情況均不保或均受保。",
+          "item": "所有計劃均適用：歷史版本中，政府相關傳染病強制隔離、旅遊限制、警告及防疫措施引起損失列一般不保，COVID專項及個別批註須按所持保單一併核對，不能概稱所有新冠情況均不保或均受保。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -27414,7 +27445,7 @@
         {
           "kind": "citation",
           "index": 11,
-          "item": "保單生效日未滿17歲者，人身意外最高 HK$250,000，按損失種類及比例賠償。",
+          "item": "所有計劃均適用：保單生效日未滿17歲者，人身意外最高 HK$250,000，按損失種類及比例賠償。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -27423,7 +27454,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "一般取消旅程：指定重病、身故、傳票或強制隔離等限出發前90日內；指定交通罷工、民亂或主要住所嚴重損毀等限出發前1星期內。",
+          "item": "超卓：一般取消僅此級別適用。合併本列出發前90日內指定身故、重傷、重病、傳票作證或陪審等。指定罷工、暴動、民亂或嚴重住所災損限出發前1星期內。單張另提政府隔離及目的地傳染病爆發，合併本一般取消未列。須查簽發條款及批註。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -27432,7 +27463,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "一般旅程延誤須符合指定原因，按首5小時及其後每10小時計算，上限視乎計劃。",
+          "item": "共同條款（優悠、超卓）：一般旅程延誤須符合指定原因，按首5小時及其後每10小時計算，上限視乎計劃。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -27441,7 +27472,7 @@
         {
           "kind": "citation",
           "index": 14,
-          "item": "新冠專項：確診導致合資格取消或旅程中斷才適用，須符合相應原因及批註。",
+          "item": "所有計劃均適用：新冠批註如附於所持保單，與主保單條款不符時以批註為先。取消或提早結束須符合指定確診等條件，只有政府命令或隔離並不足夠。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=7",
           "page": 7,
           "status": "literal-match",
@@ -27450,7 +27481,7 @@
         {
           "kind": "citation",
           "index": 15,
-          "item": "一般取消／更改與延誤各有條件，不得以同一原因重複申領提早結束、更改旅程及旅程延誤。",
+          "item": "超卓：一般取消／更改與延誤各有條件，不得以同一原因重複申領提早結束、更改旅程及旅程延誤。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -27459,7 +27490,7 @@
         {
           "kind": "citation",
           "index": 16,
-          "item": "單次自選附加保障只供優悠及超卓計劃另選。",
+          "item": "共同條款（優悠、超卓）：單次計劃的自選附加保障須另選，並非自動包括。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -27468,7 +27499,7 @@
         {
           "kind": "citation",
           "index": 17,
-          "item": "歷史本地單張第1頁曾載 HK$17 起；只供查閱舊資料，並非現行報價。",
+          "item": "舊單張的 HK$17 起並非成人通用價或現價；對應 0–17 歲費表、亞洲個人基本、1–4 日。此產品已停售及停續。",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -27486,7 +27517,7 @@
         {
           "kind": "citation",
           "index": 19,
-          "item": "條款對照：舊版基本／優悠／超卓 · 三個級別各自的海外醫療上限",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：醫療費用",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27495,7 +27526,7 @@
         {
           "kind": "citation",
           "index": 20,
-          "item": "條款對照：舊版基本／優悠／超卓 · 醫療費用及援助每級完整欄（運送、運返均不設限額）",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：緊急醫療運送、運返費用",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27504,7 +27535,7 @@
         {
           "kind": "citation",
           "index": 21,
-          "item": "條款對照：舊版基本／優悠／超卓 · 醫療及援助每級完整欄（啟程、護送見每欄末兩行）",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：緊急啟程、子女護送",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27513,7 +27544,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "條款對照：舊版基本／優悠／超卓 · 交通工具及其他意外兩組金額",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：乘搭交通工具之意外、其他意外",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27531,7 +27562,7 @@
         {
           "kind": "citation",
           "index": 24,
-          "item": "條款對照：舊版基本／優悠／超卓 · 超卓入息援助、取消及中斷旅程三行金額",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：取消旅程",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27540,7 +27571,7 @@
         {
           "kind": "citation",
           "index": 25,
-          "item": "條款對照：舊版基本／優悠／超卓 · 超卓入息援助、取消及中斷旅程三行金額",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：緊急入息援助",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27549,7 +27580,7 @@
         {
           "kind": "citation",
           "index": 26,
-          "item": "條款對照：舊版基本／優悠／超卓 · 超卓入息援助、取消及中斷旅程三行金額",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：旅程中斷",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27558,7 +27589,7 @@
         {
           "kind": "citation",
           "index": 27,
-          "item": "條款對照：舊版基本／優悠／超卓 · 個人財物三行（每欄首行行李：優悠8,000、超卓10,000）",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：行李及個人物品",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27567,7 +27598,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "條款對照：舊版基本／優悠／超卓 · 優悠及超卓金錢和證件分項上限",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：個人金錢、旅遊證件",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27576,7 +27607,7 @@
         {
           "kind": "citation",
           "index": 29,
-          "item": "條款對照：舊版基本／優悠／超卓 · 旅程及行李延誤兩項（優悠1,500／600、超卓2,000／800）",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：旅程延誤",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27585,7 +27616,7 @@
         {
           "kind": "citation",
           "index": 30,
-          "item": "條款對照：舊版基本／優悠／超卓 · 旅程及行李延誤兩項（優悠1,500／600、超卓2,000／800）",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：行李延誤",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -27594,7 +27625,7 @@
         {
           "kind": "citation",
           "index": 31,
-          "item": "條款對照：舊版基本／優悠／超卓 · 新冠取消及提早結束旅程兩行",
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：取消旅程、提早結束旅程",
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -27625,6 +27656,906 @@
           "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=3",
           "page": 3,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：海外住院現金津貼",
+          "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：個人責任",
+          "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：信用卡保障",
+          "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "條款對照：歷史單張 · 基本／優悠／超卓：家居物品保障",
+          "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "停售前歷史費表核對：0–17 歲、亞洲個人、1–4 日（基本／優悠／超卓）；非現時報價，年齡資格另核。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "停售前歷史費表核對：18–69 歲、亞洲個人、1–4 日（基本／優悠／超卓）；非現時報價，年齡資格另核。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "條款對照：歷史英文單張用「3個月」；合併保單用90日。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：歷史英文單張按18–69歲、未滿17歲或70歲分列，無17歲一欄。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "所有計劃均適用：單次個人方面，合併保單及單張表列70歲或以下，英文單張第18頁常見問題卻寫未滿70歲。全年個人單張列17至70歲；家庭為17至70歲合法夫婦及未滿17歲子女。以簽發保障表為準，不能憑價表推斷資格。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "所有計劃均適用：全年計劃要求受保人為持香港身份證的香港居民，單次計劃則無此限制，實際以保單為準。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "所有計劃均適用：一般度假或文職商務旅遊；不適用於探險、長途跋涉或類似行程。體力勞動工作、以導遊或領隊身份旅遊等另列一般不保。",
+          "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "超卓：一般取消僅此級別適用。合併本列出發前90日內指定身故、重傷、重病、傳票作證或陪審等。指定罷工、暴動、民亂或嚴重住所災損限出發前1星期內。單張另提政府隔離及目的地傳染病爆發，合併本一般取消未列。須查簽發條款及批註。",
+          "source": "/docs/brochures/aig-20250604_travelwise_brochure_co-price_tc-v8.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "所有計劃均適用：單次旅程最長182日，全年計劃每次最長90日，保障以香港出發的旅行及適用條件為限。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=11",
+          "page": 11,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "所有計劃均適用：單次旅程最長182日，全年計劃每次最長90日，保障以香港出發的旅行及適用條件為限。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=24",
+          "page": 24,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "所有計劃均適用：單次個人方面，合併保單及單張表列70歲或以下，英文單張第18頁常見問題卻寫未滿70歲。全年個人單張列17至70歲；家庭為17至70歲合法夫婦及未滿17歲子女。以簽發保障表為準，不能憑價表推斷資格。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=12",
+          "page": 12,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "所有計劃均適用：單次個人方面，合併保單及單張表列70歲或以下，英文單張第18頁常見問題卻寫未滿70歲。全年個人單張列17至70歲；家庭為17至70歲合法夫婦及未滿17歲子女。以簽發保障表為準，不能憑價表推斷資格。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=24",
+          "page": 24,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "所有計劃均適用：保單生效日未滿17歲者，人身意外最高 HK$250,000，按損失種類及比例賠償。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=3",
+          "page": 3,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "所有計劃均適用：保單生效日未滿17歲者，人身意外最高 HK$250,000，按損失種類及比例賠償。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=16",
+          "page": 16,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "所有計劃均適用：一般度假或文職商務旅遊；不適用於探險、長途跋涉或類似行程。體力勞動工作、以導遊或領隊身份旅遊等另列一般不保。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=11",
+          "page": 11,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "所有計劃均適用：一般度假或文職商務旅遊；不適用於探險、長途跋涉或類似行程。體力勞動工作、以導遊或領隊身份旅遊等另列一般不保。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=9",
+          "page": 9,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "所有計劃均適用：一般度假或文職商務旅遊；不適用於探險、長途跋涉或類似行程。體力勞動工作、以導遊或領隊身份旅遊等另列一般不保。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=22",
+          "page": 22,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "所有計劃均適用：緊急醫療運送及遺體運返須聯絡支援中心安排，電話或按保單購買日期改變，應參照美亞最新通知及個人保單。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "超卓：一般取消僅此級別適用。合併本列出發前90日內指定身故、重傷、重病、傳票作證或陪審等。指定罷工、暴動、民亂或嚴重住所災損限出發前1星期內。單張另提政府隔離及目的地傳染病爆發，合併本一般取消未列。須查簽發條款及批註。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=3",
+          "page": 3,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "超卓：一般取消僅此級別適用。合併本列出發前90日內指定身故、重傷、重病、傳票作證或陪審等。指定罷工、暴動、民亂或嚴重住所災損限出發前1星期內。單張另提政府隔離及目的地傳染病爆發，合併本一般取消未列。須查簽發條款及批註。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "超卓：一般取消僅此級別適用。合併本列出發前90日內指定身故、重傷、重病、傳票作證或陪審等。指定罷工、暴動、民亂或嚴重住所災損限出發前1星期內。單張另提政府隔離及目的地傳染病爆發，合併本一般取消未列。須查簽發條款及批註。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=16",
+          "page": 16,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "超卓：一般取消僅此級別適用。合併本列出發前90日內指定身故、重傷、重病、傳票作證或陪審等。指定罷工、暴動、民亂或嚴重住所災損限出發前1星期內。單張另提政府隔離及目的地傳染病爆發，合併本一般取消未列。須查簽發條款及批註。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=17",
+          "page": 17,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "共同條款（優悠、超卓）：一般旅程延誤須符合指定原因，按首5小時及其後每10小時計算，上限視乎計劃。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=5",
+          "page": 5,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "共同條款（優悠、超卓）：一般旅程延誤須符合指定原因，按首5小時及其後每10小時計算，上限視乎計劃。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "所有計劃均適用：新冠批註如附於所持保單，與主保單條款不符時以批註為先。取消或提早結束須符合指定確診等條件，只有政府命令或隔離並不足夠。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "所有計劃均適用：新冠批註如附於所持保單，與主保單條款不符時以批註為先。取消或提早結束須符合指定確診等條件，只有政府命令或隔離並不足夠。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "超卓：一般取消／更改與延誤各有條件，不得以同一原因重複申領提早結束、更改旅程及旅程延誤。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：歷史版本中，持中國護照前往或身處中國內地者一般不保。豁免須有符合條款的其他國家政府正式文件證明當地合法居民身份；香港、台灣、澳門不屬該項例外的海外國家。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=9",
+          "page": 9,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：歷史版本中，持中國護照前往或身處中國內地者一般不保。豁免須有符合條款的其他國家政府正式文件證明當地合法居民身份；香港、台灣、澳門不屬該項例外的海外國家。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=10",
+          "page": 10,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "所有計劃均適用：歷史版本中，恐怖襲擊損失一般不保，但緊急醫療及援助、人身意外、緊急入息及信用卡保障為列明例外，並仍須符合相關條件。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=9",
+          "page": 9,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "所有計劃均適用：歷史版本中，政府相關傳染病強制隔離、旅遊限制、警告及防疫措施引起損失列一般不保，COVID專項及個別批註須按所持保單一併核對，不能概稱所有新冠情況均不保或均受保。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=9",
+          "page": 9,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "所有計劃均適用：歷史版本中，政府相關傳染病強制隔離、旅遊限制、警告及防疫措施引起損失列一般不保，COVID專項及個別批註須按所持保單一併核對，不能概稱所有新冠情況均不保或均受保。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：延長期有版本差異，英文合併本的單次及全年一般條件都列明，因不可控情況超出保險期，可視完成旅程所需免費自動延長最多連續10日。單張第17頁的全年欄卻列不適用，須以個別簽發條款及批註核實。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=11",
+          "page": 11,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：延長期有版本差異，英文合併本的單次及全年一般條件都列明，因不可控情況超出保險期，可視完成旅程所需免費自動延長最多連續10日。單張第17頁的全年欄卻列不適用，須以個別簽發條款及批註核實。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=24",
+          "page": 24,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：延長期有版本差異，英文合併本的單次及全年一般條件都列明，因不可控情況超出保險期，可視完成旅程所需免費自動延長最多連續10日。單張第17頁的全年欄卻列不適用，須以個別簽發條款及批註核實。",
+          "source": "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：單次及全年，一般須在事故後30日內書面通知，意外身故須即時通知。有合理理由無法依時通知者，須在合理可行時盡快通知。個別保障另有即時聯絡、報警及證明要求。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=12",
+          "page": 12,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "所有計劃均適用：單次及全年，一般須在事故後30日內書面通知，意外身故須即時通知。有合理理由無法依時通知者，須在合理可行時盡快通知。個別保障另有即時聯絡、報警及證明要求。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=12",
+          "page": 12,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "所有計劃均適用：單次及全年，一般須在事故後30日內書面通知，意外身故須即時通知。有合理理由無法依時通知者，須在合理可行時盡快通知。個別保障另有即時聯絡、報警及證明要求。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=24",
+          "page": 24,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "所有計劃均適用：單次及全年，一般須在事故後30日內書面通知，意外身故須即時通知。有合理理由無法依時通知者，須在合理可行時盡快通知。個別保障另有即時聯絡、報警及證明要求。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=25",
+          "page": 25,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "所有計劃均適用：單次及全年，一般須在事故後30日內書面通知，意外身故須即時通知。有合理理由無法依時通知者，須在合理可行時盡快通知。個別保障另有即時聯絡、報警及證明要求。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=25",
+          "page": 25,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "所有計劃均適用：損失證明與事故通知不同。合併本一般須於保險公司須負責的期間結束後60日內提交損失證明；如能證明無法合理依期提交，須盡快且在損失日起一年內提交。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=12",
+          "page": 12,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "所有計劃均適用：損失證明與事故通知不同。合併本一般須於保險公司須負責的期間結束後60日內提交損失證明；如能證明無法合理依期提交，須盡快且在損失日起一年內提交。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=25",
+          "page": 25,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "超卓：合併本第30頁的外遊警示擴展條款，限2022年3月1日至2025年8月31日出發，並非所有版本或所有新冠批註的適用期。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "所有計劃均適用：此合併本的單次與全年中文譯本均註明，中英如有差異，以英文為準。須一併查閱個人保障表和適用批註。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=42",
+          "page": 42,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "所有計劃均適用：此合併本的單次與全年中文譯本均註明，中英如有差異，以英文為準。須一併查閱個人保障表和適用批註。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=53",
+          "page": 53,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "所有計劃均適用：同一旅程如有多份由美亞承保的綜合自願旅遊保單，只按賠償額最高的一份處理，不能直接把各份上限相加。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=11",
+          "page": 11,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "所有計劃均適用：同一旅程如有多份由美亞承保的綜合自願旅遊保單，只按賠償額最高的一份處理，不能直接把各份上限相加。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=24",
+          "page": 24,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "所有計劃均適用：歷史版本中，合併本另列指定地區的行程、過境或居住者等限制，亦有制裁條款；包括古巴、伊朗、敘利亞、北韓及指定地區，詳見所持版本。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=9",
+          "page": 9,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：歷史版本中，合併本另列指定地區的行程、過境或居住者等限制，亦有制裁條款；包括古巴、伊朗、敘利亞、北韓及指定地區，詳見所持版本。",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=22",
+          "page": 22,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "條款對照：合併本 · 回港前醫療費用及365日條件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "條款對照：合併本 · 90日、覆診及中醫分項上限，計入醫療總額",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "條款對照：合併本 · 回港前醫療費用及365日條件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=14",
+          "page": 14,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "條款對照：合併本 · 90日、覆診及中醫分項上限，計入醫療總額",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=14",
+          "page": 14,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "條款對照：一般醫療運送由美亞或指定支援機構評估及安排",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "條款對照：海外住院津貼每日 HK$500，須因旅程中傷病而留院",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=1",
+          "page": 1,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "條款對照：新冠批註 · 因新冠住院不獲一般海外住院津貼",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "條款對照：單次合併本 · 指定往返香港出入境櫃位的直接行程另設3小時條件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=3",
+          "page": 3,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "條款對照：第4a節 · 預繳不可退還團費或住宿費，及90日內的指定原因",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=3",
+          "page": 3,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "條款對照：第4a節 · 出發前一星期的指定交通、暴動及住所災損條件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "條款對照：政府管制、投保前已發生的情況、未即時通知旅遊服務供應商等限制",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "條款對照：合併本 · 每件、每對或每套 HK$3,000 上限及折舊",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "條款對照：合併本 · 每件、每對或每套 HK$3,000 上限及折舊",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=17",
+          "page": 17,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "條款對照：遺失後限24小時內向警方報告並取得文件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=5",
+          "page": 5,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "條款對照：合併本 · 首5小時／其後每10小時及指定原因",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=5",
+          "page": 5,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "條款對照：出發與抵達擇一、事故公布前投保及承運人書面證明",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "條款對照：第三者意外傷亡或財物損失；認責及訴訟限制",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "條款對照：家人、僱傭關係、合約責任、車輛等除外條款",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "條款對照：緊急啟程 · 指定一名親屬或同行旅伴，每程一次",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=2",
+          "page": 2,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "條款對照：子女護送 · 未滿15歲，須符合海外住院等條件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=2",
+          "page": 2,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "條款對照：合併本 · 原定復工日起至少7日、每完整星期及24星期上限",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=3",
+          "page": 3,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "條款對照：僱主發出證明及醫生書面報告",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=3",
+          "page": 3,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "條款對照：提早返回香港的指定原因及開支",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "條款對照：更改行程限繼續前往原定目的地",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=4",
+          "page": 4,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "條款對照：承運人誤送超過10小時，每旅程一次及所需證明",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "條款對照：同因索償限制",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "條款對照：個人金錢遺失：當地報警24小時及書面報告",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=5",
+          "page": 5,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "條款對照：旅遊證件或旅遊票的補領及額外開支",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=5",
+          "page": 5,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "條款對照：合併本 · 第2項身故保障成立、旅途中購物欠款及除外項目",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=6",
+          "page": 6,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "條款對照：香港主要住所或部分空置超過30日等限制",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=7",
+          "page": 7,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "條款對照：返港後24小時內報警並取得報告",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=7",
+          "page": 7,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "條款對照：新冠批註 · 只列分級醫療額，未逐年齡細分",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "條款對照：新冠運送及運返計入醫療額、即時聯絡支援部門",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "條款對照：取消旅程須符合指定確診時限，單因政府命令或隔離等不保",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=27",
+          "page": 27,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "條款對照：供應商已提供代用券、貸項或改期等限制",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=28",
+          "page": 28,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "條款對照：提早結束旅程的確診情況及合資格費用",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=28",
+          "page": 28,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "條款對照：新冠隔離 · 意外遭強制隔離、最多連續14日及每日上限",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=28",
+          "page": 28,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "條款對照：只計合理必要實際開支，普遍隔離措施等除外",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=28",
+          "page": 28,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "條款對照：同事故取消、提早結束及旅程中斷的賠償須抵銷",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=28",
+          "page": 28,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "條款對照：須明列附加保障，球具盜竊或損壞與租用條件不同",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=7",
+          "page": 7,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "條款對照：因重傷或重病無法使用，按天數比例計算已預繳而不獲退還的合資格費用",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=7",
+          "page": 7,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "條款對照：額外取消或中斷保障亦受第4節除外條款約束",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "條款對照：指定交通延誤至少8小時直接導致無法登船，按缺席天數比例計算損失",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "條款對照：船方主辦的岸上團因本人傷病或目的地惡劣天氣取消",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "條款對照：衛星電話費 · 須符合因傷病直接返港等條件，並有收據及醫療報告",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "條款對照：潛水旅程 · 醫生證明及18米指導／認證深度條件",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "條款對照：器材租用 · 運送中暫失須超過12小時",
+          "source": "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf#page=9",
+          "page": 9,
+          "status": "no-text",
           "flags": []
         }
       ]
@@ -353390,10 +354321,12 @@
         "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/private-motor-car_may2017_nov2019_dec2024_nov2025-88-no-markup.pdf",
         "https://www.aig.com.hk/content/dam/aig/apac/hong-kong/documents/brochure/auto_windscreen-service_flyer_final_002.pdf",
         "https://www.aig.com.hk/zh/campaign-pages/tips-to-get-a-car-insurance-quote",
-        "https://buy.aig.com.hk/aigb2c/app/b2c-auto/View/AutoInfo.html?lang=tc"
+        "https://buy.aig.com.hk/aigb2c/app/b2c-auto/View/AutoInfo.html?lang=tc",
+        "https://www.aig.com.hk/zh/levy"
       ],
       "counts": {
-        "literal-match": 53
+        "literal-match": 109,
+        "external-only": 8
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -353500,7 +354433,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "所有計劃均適用：適用地域為香港及保單定義的水域運載，駕駛者須符合受保司機及牌照定義。",
+          "item": "所有計劃均適用：地域限香港，包括由專用船隻在香港領水運送汽車及附帶裝卸。駕駛者須符合受保司機及牌照定義。香港直購頁現稱暫無港車北上或港珠澳大橋保障。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -353509,7 +354442,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "所有計劃均適用：意外如可能索償，須於14日內通知公司並提供詳情，盜竊等罪案須即時通知警方，按保單條款辦理。",
+          "item": "所有計劃均適用：有可能索償的意外須在14日內通知公司及提供詳情；盜竊或其他罪案須立即通知警方。收到索償信或法律文件須立即通知或轉交公司，未經公司事先書面同意不得認責、承諾或付款。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -353590,7 +354523,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "所有計劃均適用：無索償續保折扣按連續1、2、3、4、5年或以上依次為20%、30%、40%、50%、60%。索償後減幅按第16條及批註。",
+          "item": "所有計劃均適用：連續1、2、3、4、5年或以上無索償，續保折扣依次20%、30%、40%、50%、60%。按第16條，一般有索償且原折扣不多於40%即取消；原50%或60%而一次索償，分別降至20%或30%，多於一次即取消。單稱不涉過失不免減扣，另看適用批註。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -353617,7 +354550,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "汽車全保：按適用保障，指定授權合作車房提供擋風玻璃免找數維修及索償服務，並非所有車房或超出限額的費用均可免付。",
+          "item": "汽車全保：指定合作車房的擋風玻璃免找數服務限適用保障。一年免費保修由滿意紙所列完成日期起計，限漏水、滲水、維修或工藝缺陷等。不是任何車房或超額開支都免付。",
           "source": "/docs/brochures/aig-hk-auto-glass-service.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -353626,7 +354559,7 @@
         {
           "kind": "citation",
           "index": 14,
-          "item": "汽車全保：EB005（1）補領車匙每宗須自付經調整損失的20%。",
+          "item": "汽車全保：EB005在補領車匙分項下列明，此批註每宗索償須自付經調整損失的20%。其他分項如何計算亦須按所持批註確認，不能當作免自付。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -353653,7 +354586,7 @@
         {
           "kind": "citation",
           "index": 17,
-          "item": "所有計劃均適用：取消保單須預早7日通知。保單持有人要求退款須本期沒有索償及按期交還保險證書，再按短期費率扣減保費；另須核對行政費。",
+          "item": "所有計劃均適用：公司取消須以掛號信預早7日通知，按生效日數比例扣費。受保人取消須預早7日通知，本期無索償且不遲於取消日交還證書，才按短期費率扣減後退費；行政費另核。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -353671,7 +354604,7 @@
         {
           "kind": "citation",
           "index": 19,
-          "item": "所有計劃均適用：若保單另列 EB007，受保記名司機須於駕駛時因事故受傷，並在3個曆月內有列明損失。不能當成網站另行宣傳的附加交通意外方案。",
+          "item": "所有計劃均適用：保單另列 EB007 時，須記名司機於駕駛受保車輛時因事故受傷並在3個曆月內有列明損失。官網另售交通意外升級方案每年 HK$255 起，並非車保基本保費，亦不能視作 EB007。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -353680,7 +354613,7 @@
         {
           "kind": "citation",
           "index": 20,
-          "item": "所有計劃均適用：只在保單另列 EB007 時，18至65歲記名司機之指定身故及傷殘按表為 HK$100,000 或 HK$200,000，每次事故只賠一項，每人每保險期合計最多 HK$200,000。",
+          "item": "所有計劃均適用：如另列EB007，事故時18至65歲記名司機身故、雙目永久完全失明或指定嚴重傷殘可賠 HK$200,000；單眼永久完全失明或指定單肢截斷可賠 HK$100,000。每次事故只賠一項，每人每保險期合計最多 HK$200,000。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -353689,7 +354622,7 @@
         {
           "kind": "citation",
           "index": 21,
-          "item": "所有計劃均適用：保單樣本列社交、家庭、消閒及受保人的業務或專業用途，非出租取酬、賽車或汽車業相關用途。申請資格和實際核保用途須以美亞確認及保單為準。",
+          "item": "所有計劃均適用：私家車用途限社交、家庭、消閒及受保人的業務或專業用途，不包括出租取酬、競賽或汽車業相關用途。這不等於接受商用車投保；官網全保頁稱暫不接受，報價頁則叫用戶致電查詢。",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -353752,7 +354685,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "條款對照：汽車全保 · EB005補領車匙自負額",
+          "item": "條款對照：汽車全保 · EB005每宗索償的20%自付額原文（列於換匙分項之下）",
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -353873,6 +354806,582 @@
           "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
           "page": 3,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：第10條 · 每宗事件的第三者傷亡責任限額已計相關開支",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "條款對照：第10條 · 第三者財物責任限額已計相關開支",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "條款對照：同一原因的連串事件及多人合計限額",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "條款對照：同一原因的連串事件及多人合計限額",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "條款對照：同一原因的連串事件及多人合計限額",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：同一原因的連串事件及多人合計限額",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "條款對照：第5條 · 不能行駛車輛送修、保護及送還的20%上限",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "條款對照：一般按市值及表列估值較低者計",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "條款對照：第III節 · 合理醫療費用及每宗事件上限",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "條款對照：EB002 · 首次登記年期、全損、公司選擇及100%購車價",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "條款對照：EB002 · 投保額、購車價定義及適用墊底費",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "條款對照：EB002 · 部分損毀及首次登記三年條件",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "條款對照：EB001 · 租車使用所致的損失及責任不屬此租金保障",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "條款對照：EB003 · 不影響折扣、每保險期合計限額及免墊底費",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "條款對照：指定車房 · 一年保修起點及範圍",
+          "source": "/docs/brochures/aig-hk-auto-glass-service.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "條款對照：EB005 · 爆竊換鎖和車匙、被鎖車外的支援及香港拖車",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "條款對照：EB008 · 全保與第三者的支援有別，第三者轉介費用自付",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "所有計劃均適用：地域限香港，包括由專用船隻在香港領水運送汽車及附帶裝卸。駕駛者須符合受保司機及牌照定義。香港直購頁現稱暫無港車北上或港珠澳大橋保障。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：地域限香港，包括由專用船隻在香港領水運送汽車及附帶裝卸。駕駛者須符合受保司機及牌照定義。香港直購頁現稱暫無港車北上或港珠澳大橋保障。",
+          "source": "https://www.aig.com.hk/zh/personal/auto",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "所有計劃均適用：有可能索償的意外須在14日內通知公司及提供詳情；盜竊或其他罪案須立即通知警方。收到索償信或法律文件須立即通知或轉交公司，未經公司事先書面同意不得認責、承諾或付款。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "所有計劃均適用：有可能索償的意外須在14日內通知公司及提供詳情；盜竊或其他罪案須立即通知警方。收到索償信或法律文件須立即通知或轉交公司，未經公司事先書面同意不得認責、承諾或付款。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "汽車全保：車損墊底費按保單表，非記名、年輕、經驗不足、停泊損毀及非指定車房等可能附加，適用條件和可累加情況依保單，記名司機有特別例外。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "汽車全保：車損墊底費按保單表，非記名、年輕、經驗不足、停泊損毀及非指定車房等可能附加，適用條件和可累加情況依保單，記名司機有特別例外。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "汽車全保：車損墊底費按保單表，非記名、年輕、經驗不足、停泊損毀及非指定車房等可能附加，適用條件和可累加情況依保單，記名司機有特別例外。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：連續1、2、3、4、5年或以上無索償，續保折扣依次20%、30%、40%、50%、60%。按第16條，一般有索償且原折扣不多於40%即取消；原50%或60%而一次索償，分別降至20%或30%，多於一次即取消。單稱不涉過失不免減扣，另看適用批註。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：連續1、2、3、4、5年或以上無索償，續保折扣依次20%、30%、40%、50%、60%。按第16條，一般有索償且原折扣不多於40%即取消；原50%或60%而一次索償，分別降至20%或30%，多於一次即取消。單稱不涉過失不免減扣，另看適用批註。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "汽車全保：指定合作車房的擋風玻璃免找數服務限適用保障。一年免費保修由滿意紙所列完成日期起計，限漏水、滲水、維修或工藝缺陷等。不是任何車房或超額開支都免付。",
+          "source": "/docs/brochures/aig-hk-auto-glass-service.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "汽車全保：指定合作車房的擋風玻璃免找數服務限適用保障。一年免費保修由滿意紙所列完成日期起計，限漏水、滲水、維修或工藝缺陷等。不是任何車房或超額開支都免付。",
+          "source": "/docs/brochures/aig-hk-auto-glass-service.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "汽車全保：EB005在補領車匙分項下列明，此批註每宗索償須自付經調整損失的20%。其他分項如何計算亦須按所持批註確認，不能當作免自付。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：公司取消須以掛號信預早7日通知，按生效日數比例扣費。受保人取消須預早7日通知，本期無索償且不遲於取消日交還證書，才按短期費率扣減後退費；行政費另核。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：如另列EB007，事故時18至65歲記名司機身故、雙目永久完全失明或指定嚴重傷殘可賠 HK$200,000；單眼永久完全失明或指定單肢截斷可賠 HK$100,000。每次事故只賠一項，每人每保險期合計最多 HK$200,000。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：保單另列 EB007 時，須記名司機於駕駛受保車輛時因事故受傷並在3個曆月內有列明損失。官網另售交通意外升級方案每年 HK$255 起，並非車保基本保費，亦不能視作 EB007。",
+          "source": "https://www.aig.com.hk/zh/personal/auto",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：私家車用途限社交、家庭、消閒及受保人的業務或專業用途，不包括出租取酬、競賽或汽車業相關用途。這不等於接受商用車投保；官網全保頁稱暫不接受，報價頁則叫用戶致電查詢。",
+          "source": "https://www.aig.com.hk/zh/personal/auto",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "所有計劃均適用：私家車用途限社交、家庭、消閒及受保人的業務或專業用途，不包括出租取酬、競賽或汽車業相關用途。這不等於接受商用車投保；官網全保頁稱暫不接受，報價頁則叫用戶致電查詢。",
+          "source": "https://www.aig.com.hk/zh/personal/car-insurance-quote",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "汽車全保：盜竊或企圖盜竊另按保單表的失竊墊底費處理，不再套用第8(a)、(b)款。獨立發生、並非源自先前車禍的火災、自燃、雷擊或爆炸亦另有例外。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "汽車全保：盜竊或企圖盜竊另按保單表的失竊墊底費處理，不再套用第8(a)、(b)款。獨立發生、並非源自先前車禍的火災、自燃、雷擊或爆炸亦另有例外。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "汽車全保：自行批准維修須符合保單表授權維修上限、立即交詳細估價及提供協助等條件。第I節索償的維修地點或公司，美亞有否決權。非指定車房或另有墊底費。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "汽車全保：自行批准維修須符合保單表授權維修上限、立即交詳細估價及提供協助等條件。第I節索償的維修地點或公司，美亞有否決權。非指定車房或另有墊底費。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "汽車全保：自行批准維修須符合保單表授權維修上限、立即交詳細估價及提供協助等條件。第I節索償的維修地點或公司，美亞有否決權。非指定車房或另有墊底費。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "所有計劃均適用：EB009如列明，指定車房福利可更改；車房為獨立服務供應商。選擇車房不等於豁免其他條款、維修限制或額外墊底費。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "所有計劃均適用：EB009如列明，指定車房福利可更改；車房為獨立服務供應商。選擇車房不等於豁免其他條款、維修限制或額外墊底費。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "所有計劃均適用：EB009如列明，指定車房福利可更改；車房為獨立服務供應商。選擇車房不等於豁免其他條款、維修限制或額外墊底費。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "所有計劃均適用：如另列EB006，因盜竊、搶劫、爆竊或涉及受保車輛的交通事故造成的合資格個人物品損失，每保險期受表列上限限制，每宗自付經調整損失的20%。現金、文件、支付卡及珠寶等不包括在內。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "所有計劃均適用：如另列EB006，因盜竊、搶劫、爆竊或涉及受保車輛的交通事故造成的合資格個人物品損失，每保險期受表列上限限制，每宗自付經調整損失的20%。現金、文件、支付卡及珠寶等不包括在內。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "所有計劃均適用：短期費率按不超過1、2、3、4、5、6、7或8個月分級，依次按全年保費20%、30%、40%、50%、60%、70%、80%、80%計；超過8個月按全年計。這是適用時扣除的保費比例，不是退款比例。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：短期費率按不超過1、2、3、4、5、6、7或8個月分級，依次按全年保費20%、30%、40%、50%、60%、70%、80%、80%計；超過8個月按全年計。這是適用時扣除的保費比例，不是退款比例。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "所有計劃均適用：短期費率按不超過1、2、3、4、5、6、7或8個月分級，依次按全年保費20%、30%、40%、50%、60%、70%、80%、80%計；超過8個月按全年計。這是適用時扣除的保費比例，不是退款比例。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "所有計劃均適用：取消另須查行政費。報價頁列生效前至少 HK$300；全保頁列發單後至少 HK$500。已發單但未生效的期間有重疊，不能自行相加或揀較低者，須向美亞確認。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "所有計劃均適用：取消另須查行政費。報價頁列生效前至少 HK$300；全保頁列發單後至少 HK$500。已發單但未生效的期間有重疊，不能自行相加或揀較低者，須向美亞確認。",
+          "source": "https://www.aig.com.hk/zh/personal/car-insurance-quote",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "所有計劃均適用：取消另須查行政費。報價頁列生效前至少 HK$300；全保頁列發單後至少 HK$500。已發單但未生效的期間有重疊，不能自行相加或揀較低者，須向美亞確認。",
+          "source": "https://www.aig.com.hk/zh/personal/auto",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "所有計劃均適用：第14條列明，如法例或與 Motor Insurers’ Bureau of Hong Kong 的協議令公司須支付本不屬保單責任的款額，受保人及相關人士須按條款立即償還。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "所有計劃均適用：第19(g)條列有仲裁及提出時限，載明拒賠後12個曆月內未交仲裁可視為放棄索償。此處只摘述合約字面，不代表對個別案件或條文效力的法律判斷。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "所有計劃均適用：第19(g)條列有仲裁及提出時限，載明拒賠後12個曆月內未交仲裁可視為放棄索償。此處只摘述合約字面，不代表對個別案件或條文效力的法律判斷。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "所有計劃均適用：第三者責任對指定僱傭期間及因工傷亡、索償彌償人或其同住家人擁有、受託保管或控制的財物等設有限制。須按第12、14條及適用法例核對。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "所有計劃均適用：第三者責任對指定僱傭期間及因工傷亡、索償彌償人或其同住家人擁有、受託保管或控制的財物等設有限制。須按第12、14條及適用法例核對。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "所有計劃均適用：第三者責任對指定僱傭期間及因工傷亡、索償彌償人或其同住家人擁有、受託保管或控制的財物等設有限制。須按第12、14條及適用法例核對。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：如列明EB006，個人物品若未按條款存放、留在公眾可見位置或無故失蹤而欠缺指定事故證據等，不受保障。同一事故已按EB005申索車匙者，不得於EB006重複申領。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：如列明EB006，個人物品若未按條款存放、留在公眾可見位置或無故失蹤而欠缺指定事故證據等，不受保障。同一事故已按EB005申索車匙者，不得於EB006重複申領。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：如列明EB007，故意自傷、自殺或企圖自殺、身體缺陷或虛弱、受酒精或藥物影響下發生事故等引致的指定人身傷害不賠。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：第21條列明，如承保或付款會違反制裁法規並令公司、母公司或最終控權實體面臨處罰，則不提供相關保障或付款。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：第22條另列戰爭、恐怖行為及相關損失除外，範圍及定義見該條。不能直接將其他條款的例外套用於本條。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "所有計劃均適用：第22條另列戰爭、恐怖行為及相關損失除外，範圍及定義見該條。不能直接將其他條款的例外套用於本條。",
+          "source": "/docs/brochures/aig-hk-private-motor-policy-202511.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "所有計劃均適用：美亞現行說明指汽車保險的保監局徵費由美亞承擔（車隊除外），並保留更改安排的權利，須再查保單通知。",
+          "source": "https://www.aig.com.hk/zh/levy",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：美亞現行說明指汽車保險的保監局徵費由美亞承擔（車隊除外），並保留更改安排的權利，須再查保單通知。",
+          "source": "https://www.aig.com.hk/zh/levy",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]

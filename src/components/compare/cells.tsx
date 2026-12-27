@@ -251,7 +251,7 @@ export function SourceLinksCell({ product }: { product: Product }) {
           >
             <span className="chip shrink-0 bg-jade-wash font-bold text-jade">來源</span>
             <span className="truncate font-grotesk text-[12.5px] text-ink-soft transition-colors group-hover:text-jade group-hover:underline">
-              {source.sourcePageOnly ? "官方來源頁 · " : ""}{domainOf(source.url)}
+              {source.historical ? "官方歷史原檔 · " : source.sourcePageOnly ? "官方來源頁 · " : ""}{domainOf(source.url)}
             </span>
             <ExternalLink size={12} className="shrink-0 text-ink-faint transition-colors group-hover:text-jade" />
           </a>

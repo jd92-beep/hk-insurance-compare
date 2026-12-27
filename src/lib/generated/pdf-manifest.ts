@@ -19,6 +19,8 @@ export const PDF_DOCUMENT_HASHES: Readonly<Record<string, string>> = {
   "/docs/brochures/aig-hk-auto-glass-service.pdf": "7add1e6696cb320aef4a62e1a5cd37c14a775d09b085fa20a01f4f4ee18ee343",
   "/docs/brochures/aig-hk-auto-select-brochure-v3.pdf": "80786d8329d4c970920b6a6bd9caf1544b9284b8cd2357d62ebd61eab75148f1",
   "/docs/brochures/aig-hk-private-motor-policy-202511.pdf": "ed6f19c4069da4b33aac9ded1831ec8dc964cf5a9068ec56f5ce5ac2c19d9f7d",
+  "/docs/brochures/aig-hk-travelwise-20250604-en-v12.pdf": "8295f4a35f9c7ccc438d67e3732148be6680fd7c441595a12fcf2a386f585cfd",
+  "/docs/brochures/aig-hk-travelwise-combined-20240805.pdf": "3fab6be14d45f2e0cadde744c0b90ac8b5ee5e31ce757f547710f26ff5aa1627",
   "/docs/brochures/allianz-hk-travel-b2c-brochure-20251216.pdf": "580656d57488b5bafec92ef419f5e94d34933aa6f143d7af6977be7f4bf47ec9",
   "/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44",
   "/docs/brochures/ap-homesafe_protection_insurance_direct_leaflet.pdf": "24db48278a50d195f86bc6b009c59dbae301aba44bd8e277b665c01d92f13bd2",

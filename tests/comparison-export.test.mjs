@@ -91,7 +91,8 @@ test("portable briefs use reviewed public sources, retain centre links, and supp
         assert.doesNotMatch(row, /\[原來源\]/);
       } else {
         checked.mapped++;
-        assert.ok(row.includes("[原來源](" + url + ")"), p.id + ":" + i);
+        const label = origin.historical ? "官方歷史原檔" : "原來源";
+        assert.ok(row.includes(`[${label}](${url})`), p.id + ":" + i);
       }
     }
   }

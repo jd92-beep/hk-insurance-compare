@@ -107,7 +107,7 @@ function TableCoverageItem({
               rel="noreferrer"
               onClick={(e) => e.stopPropagation()}
               className="text-ink-faint transition-colors duration-200 hover:text-jade"
-              aria-label={item.item + (official?.sourcePageOnly ? "：在新分頁開啟官方來源頁" : "：在新分頁開啟來源")}
+              aria-label={item.item + (official?.historical ? "：在新分頁開啟官方歷史原檔" : official?.sourcePageOnly ? "：在新分頁開啟官方來源頁" : "：在新分頁開啟來源")}
             >
               <ExternalLink size={11} className="shrink-0" />
             </a>}
@@ -200,7 +200,7 @@ function ExpandedRow({
                     rel="noopener noreferrer"
                     className="inline-flex min-h-11 items-center gap-1 text-base font-medium text-jade hover:underline"
                   >
-                    {detailSource.sourcePageOnly ? "官方來源頁" : "資料來源"}
+                    {detailSource.historical ? "官方歷史原檔" : detailSource.sourcePageOnly ? "官方來源頁" : "資料來源"}
                     <ExternalLink size={12} />
                   </a>
                 )}

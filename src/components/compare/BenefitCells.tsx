@@ -35,7 +35,7 @@ function BenefitBody({ benefit, product, index }: CellProps) {
     const display = publicSourceLink(url);
     if (display) return <a key={url} href={display.url} target="_blank" rel="noopener noreferrer"
       className="inline-flex min-h-8 items-center text-sm font-semibold text-jade hover:underline">
-      {label}{display.sourcePageOnly ? "（記錄頁碼；官方來源頁）" : ""} ↗</a>;
+      {label}{display.historical ? "（官方歷史原檔）" : display.sourcePageOnly ? "（記錄頁碼；官方來源頁）" : ""} ↗</a>;
     const target = sourceTarget(url);
     const entry = target?.local ? evidenceEntries(product).find(e => e.review && sourceTarget(e.url, e.page)?.url === target.url && e.page === target.page) : undefined;
     return <Link key={url} to={entry ? evidenceHref(product.id, entry) : `/documents?product=${encodeURIComponent(product.id)}`}

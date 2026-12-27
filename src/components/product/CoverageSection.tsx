@@ -88,8 +88,8 @@ function CoverageItemTitle({
             target={`doc_viewer_${(productId ?? "insurance").replace(/[^a-zA-Z0-9_-]/g, "_")}`}
             rel="noreferrer"
             className="inline-flex min-h-11 min-w-11 items-center justify-center text-ink-soft transition-colors hover:text-jade"
-            title="在新分頁獨立開啟"
-            aria-label={`${item}：在新分頁開啟${official?.sourcePageOnly ? "官方來源頁" : "來源"}`}
+            title={official?.historical ? "在新分頁開啟官方歷史原檔" : "在新分頁獨立開啟"}
+            aria-label={`${item}：在新分頁開啟${official?.historical ? "官方歷史原檔" : official?.sourcePageOnly ? "官方來源頁" : "來源"}`}
           >
             <ExternalLink size={12} className="shrink-0" />
           </a>}

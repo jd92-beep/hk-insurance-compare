@@ -1,4 +1,5 @@
 import { officialOnly } from "@/lib/pdf-delivery";
+import { isHistoricalOriginal } from "@/lib/pdf-sources";
 import { publicSourceLink } from "@/lib/public-source-link";
 import { useInsuranceData } from "@/providers/InsuranceDataProvider";
 import { productLifecycle } from "@/lib/product-lifecycle";
@@ -71,7 +72,7 @@ export default function SourcesSection({ product }: { product: Product }) {
             const mapped = publicSourceLink(url);
             return <motion.li key={url} className="hairline-b py-4 text-sm">
               {mapped ? <a href={mapped.url} target="_blank" rel="noopener noreferrer" className="font-bold text-jade underline">
-                {mapped.sourcePageOnly ? "來源頁（文件版本請另核對）" : "已核對的文件來源"} ↗</a>
+                {mapped.historical ? "官方歷史原檔（非現售版本）" : mapped.sourcePageOnly ? "來源頁（文件版本請另核對）" : "已核對的文件來源"} ↗</a>
                 : <Link to={`/documents?product=${encodeURIComponent(product.id)}`} className="font-bold text-jade underline">已收錄文件：查產品文件記錄</Link>}
             </motion.li>;
           }
@@ -129,7 +130,7 @@ export default function SourcesSection({ product }: { product: Product }) {
                     >
                       {url}
                     </a>
-                    <p className="mt-1 text-small text-ink-faint">{domainOf(url)}</p>
+                    <p className="mt-1 text-small text-ink-faint">{isHistoricalOriginal(url) ? "官方歷史原檔（非現售版本） · " : ""}{domainOf(url)}</p>
                   </>
                 )}
               </div>

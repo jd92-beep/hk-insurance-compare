@@ -161,8 +161,13 @@ export default function Documents() {
   useEffect(() => {
     if (!directSelection || !window.matchMedia("(max-width: 767px)").matches) return;
     const frame = requestAnimationFrame(() => {
-      viewerRef.current?.scrollIntoView({ block: "start" });
-      viewerRef.current?.focus({ preventScroll: true });
+      const viewer = viewerRef.current;
+      if (!viewer) return;
+      // A tall, clipped panel can align flush with the viewport even with
+      // scroll-margin set. Keep the product and clause above the fold, below the sticky nav.
+      const inset = Number.parseFloat(getComputedStyle(viewer).scrollMarginTop) || 0;
+      window.scrollTo({ top: window.scrollY + viewer.getBoundingClientRect().top - inset, behavior: "instant" });
+      viewer.focus({ preventScroll: true });
     });
     return () => cancelAnimationFrame(frame);
   }, [directSelection]);

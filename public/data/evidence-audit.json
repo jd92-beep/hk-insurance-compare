@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "ec14624fc0c77b5b04eef9b9f11c518af73bf7245879a45a12ffe3b931f6d177",
+  "source_dataset_sha256": "ac417e4c51501152e67c23fe6d8df2d597c872ebeddf8a2a70d88c40e2ff5955",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
@@ -11,7 +11,7 @@
     "entry_statuses": {
       "literal-match": 39920,
       "no-text": 364,
-      "external-only": 1106,
+      "external-only": 1111,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
@@ -406582,7 +406582,7 @@
         "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf"
       ],
       "counts": {
-        "external-only": 120
+        "external-only": 125
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -406698,7 +406698,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "所有計劃均適用：通常主要保障只付一項，傳染病保障可獨立賠，意外身故或雙倍身故可與恩恤身故一併支付；各項應付後的保單終止按主約。",
+          "item": "所有計劃均適用：傳染病保障可獨立賠，普通或雙倍意外身故可與恩恤身故一併支付。其餘主要賠償不得重複領取。按英文第6.1(d)條，傳染病以外的保障已付或應付，可引致保單終止，不應假定收到款項前仍可另行索償。",
           "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=3",
           "page": 3,
           "status": "external-only",
@@ -406779,7 +406779,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "所有計劃均適用：航空活動一般不保，但合資格持牌固定翼多引擎、定期商業航班的付費乘客有例外；專業或半專業運動的參與、練習或訓練不保，恩恤身故例外及條款適用。",
+          "item": "所有計劃均適用：航空活動一般不保，合資格持牌固定翼多引擎、定期商業航班的付費乘客有例外。英文第3.1(h)條排除職業或半職業運動員參與、練習及訓練；中文文字擷取列職業或兼職運動員，適用範圍請按簽發保單核對。恩恤身故不受第3.1條限制。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
           "page": 4,
           "status": "external-only",
@@ -406995,7 +406995,7 @@
         {
           "kind": "citation",
           "index": 36,
-          "item": "中文第2.7(c)用詞不同，並非額外的一種受保疾病。",
+          "item": "中文第3頁第2.7條標題；第(c)項的兩種文字讀法有差異，未能據此確認中文原頁用字。",
           "source": "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf#page=3",
           "page": 3,
           "status": "external-only",
@@ -407013,7 +407013,7 @@
         {
           "kind": "citation",
           "index": 38,
-          "item": "中英文歧異時請核對英文版本。",
+          "item": "中文產品頁的說明以英文版為準；不代替個別簽發條款。",
           "source": "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html",
           "page": null,
           "status": "external-only",
@@ -407663,6 +407663,51 @@
           "index": 110,
           "item": "第3.1條排除既有狀況。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "第2.7(h)項英文為 Plague，不泛指所有疫症。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "第2.7條第(i)至(m)項，補足英文病名查核位置。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "中文文件第3頁：加保後的賠償上限按上一期保額釐定。",
+          "source": "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "中文文件第2頁：海外旅程的30日期限按意外發生時點計。",
+          "source": "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "中文文件第4頁運動員條文，須以簽發版本核對。",
+          "source": "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf#page=4",
           "page": 4,
           "status": "external-only",
           "flags": []

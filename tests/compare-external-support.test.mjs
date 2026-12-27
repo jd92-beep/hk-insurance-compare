@@ -35,7 +35,7 @@ test('Reviewed Blue associations resolve within their own group without PDF revi
   }), [
     ['life-blue', 4, 8],
     ['critical-illness-blue', 7, 79],
-    ['accident-blue', 8, 42],
+    ['accident-blue', 8, 46],
   ]);
   for (const { p, index, related } of grouped) {
     const emitted = productEvidence(p).clauses.supplements.get(index);

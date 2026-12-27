@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { evidenceEntries } from "../src/lib/pdf-evidence.ts";
+import { evidenceEntries, resolveEvidence } from "../src/lib/pdf-evidence.ts";
 import { externalPageCue } from "../src/lib/external-page-cue.ts";
 
 const {products} = JSON.parse(readFileSync("public/data/insurance-data.json"));
@@ -87,13 +87,25 @@ test("PA1 distinguishes the two summary clauses and the contract's diagnosis dat
   assert.equal(p.premium_available, false);
   assert.equal(p.record_status, "unverified");
   assert.match(p.coverage[5].limit, /加保生效起30日內確診.*之前保障期保額2%.*第2頁.*等候期.*第5頁.*提出索償時間/);
-  assert.match(p.coverage[8].limit, /Mumps.*腦膜炎.*勿當兩者同獲保障/);
+  assert.match(p.coverage[8].limit, /流行性腮腺炎（Mumps）.*鼠疫（Plague）.*文字擷取結果不一致.*不能據此推斷腦膜炎也受保/);
+  assert.ok(!p.citations.some(c => c.quote.includes("流行性腦膜炎")));
+  const cn = evidenceEntries(p).find(e => e.kind === "citation" && e.index === 36);
+  assert.match(cn.url, /PersonalAccident-PolicyProvision-SC\.pdf#page=3$/);
+  assert.equal(externalPageCue(cn)?.phrase, "2.7 傳染疾病賠償");
+  assert.equal(externalPageCue(cn)?.asOf, "2026-12-27");
+  assert.equal(cn.review, undefined);
+  const before = new URLSearchParams({ product: p.id, kind: "citation", entry: "36", ref: "4978029f90bc2634" });
+  assert.deepEqual(resolveEvidence(p, before), { status: "changed" });
+  before.set("ref", cn.fingerprint);
+  assert.equal(resolveEvidence(p, before).entry?.quote, "2.7 傳染疾病賠償");
+  assert.ok(p.citations.some(c => c.claim_field === "coverage[8]" && c.quote.includes("c) Mumps")));
+  assert.ok(p.citations.some(c => c.claim_field === "coverage[8]" && c.quote.includes("h) Plague")));
   assert.match(p.key_terms[7], /30個工作天.*下次保費到期日或續保日/);
   assert.match(p.key_terms[10], /送出保單.*送達/);
   assert.match(p.exclusions[3], /無酬.*無保障應付/);
   assert.match(p.exclusions[4], /簽發.*復效.*增加保額.*最遲/);
   const entries = evidenceEntries(p).filter(e => e.kind !== "source" && e.page);
-  assert.equal(entries.length, 116);
+  assert.equal(entries.length, 121);
   assert.ok(entries.every(e => !e.review && externalPageCue(e)));
   for (const [part, page] of [["reinstatement date or an increase", 2],
     ["the diagnosis of the covered infectious disease", 4], ["submits a claim for the Infectious", 5]]) {

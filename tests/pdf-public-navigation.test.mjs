@@ -33,6 +33,14 @@ test('public document centre: desktop/mobile excerpts, tour focus and stale link
         const viewer=page.locator('[data-tour="viewer"]');
         await viewer.getByRole('heading',{name:'回港後覆診',exact:true}).waitFor();
         await viewer.locator('[data-local-pdf-excerpt]').waitFor();
+        if (viewport.width < 768) {
+          await page.waitForFunction(()=>document.activeElement?.matches('[data-tour="viewer"]'));
+          const {top,nav}=await viewer.evaluate(el=>({
+            top:el.getBoundingClientRect().top,
+            nav:document.querySelector('header').getBoundingClientRect().bottom
+          }));
+          assert.ok(top >= nav && top < viewport.height / 2, `Viewer at ${top}, navigation ends at ${nav}`);
+        }
         assert.match(await viewer.locator('[data-local-pdf-excerpt]').innerText(),/並非 PDF 畫面高亮/);
         assert.equal(await viewer.locator('[data-pdf-highlight], canvas[aria-label^="PDF 第"]').count(),0);
         assert.ok(await viewer.getByText('選擇本機 PDF',{exact:true}).isVisible());

@@ -1,6 +1,6 @@
 import type { Product } from "../types/insurance";
 export const AIG_TRAVEL_NOTICE = {
-  checkedAt: "2026-12-19",
+  checkedAt: "2026-12-27",
   source: "https://www.aig.com.hk/zh/personal/travel-insurance",
   text: "美亞確認「旅遊智易保」已停止提供，亦不可續保。2026年1月1日起，香港直銷、旅行社及航空公司渠道停止銷售個人旅保；其他代理或中介渠道仍有其他旅保。舊保單繼續按其條款及批註受保。",
 } as const;

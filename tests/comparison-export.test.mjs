@@ -37,9 +37,12 @@ test('actual selected products retain all coverage rows and input bytes are unto
  assert.ok(out.includes('未核實官方最新適用版本'));
 });
 
+// Use the actual snapshot for sample exports. The older generic fixture would predate those observations.
+const catalogueDay = JSON.parse(readFileSync("public/data/insurance-data.json")).generated_at;
+const catalogueOptions = { ...options, snapshotDate: catalogueDay, exportedAt: catalogueDay + "T04:00:00.000Z" };
 test('the downloaded comparison uses actual sample ages, not the renewal-only age', () => {
  const product = parseInsuranceData(JSON.parse(readFileSync('public/data/insurance-data.json'))).products.find(p=>p.id==='accident-bowtie');
- const out=comparisonBrief([product],options).content;
+ const out=comparisonBrief([product],catalogueOptions).content;
  assert.match(out,/30歲 HK\$62／55歲 HK\$92/);
  assert.match(out,/30歲 HK\$48／55歲 HK\$63/);
  assert.doesNotMatch(out,/60歲 HK\$/);
@@ -123,7 +126,7 @@ test("a local file with no mapping stays in the centre only; never invent a page
 test("downloaded AIA examples retain each reviewed price reference, not links for live calculator amounts", () => {
   const { products } = JSON.parse(readFileSync("public/data/insurance-data.json"));
   for (const [id, n] of [["high-end-aia-ceo", 16], ["life-aia", 8], ["critical-illness-aia", 5], ["accident-aia", 2]]) {
-    const out = comparisonBrief([products.find(p => p.id === id)], options).content.split("### 保障資料")[0];
+    const out = comparisonBrief([products.find(p => p.id === id)], catalogueOptions).content.split("### 保障資料")[0];
     const links = [...out.matchAll(/\[核對(?:示例 |\d+歲|第)[^\]]+\]\(([^)]+)\)/g)].map(m => m[1]);
     assert.equal(links.length, n);
     assert.equal(new Set(links).size, n);

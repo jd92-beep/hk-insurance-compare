@@ -1,3 +1,4 @@
+import { comparisonPdfCopy } from "@/lib/pdf-sources";
 import { loadVerifiedLocalPdf, loadVerifiedPdf, mirroredPdfHash } from "@/lib/pdf-integrity";
 import { pdfViewerError, type PdfViewerError } from "@/lib/pdf-viewer-error";
 import { pdfTextHash, visiblePdfText } from "@/lib/pdf-visible-text";
@@ -88,6 +89,7 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, hig
   const fragments = (quote ? reviewedFragments(quote, excerptReview) : []).filter(Boolean)
     .map(fragment => reviewedQuoteDisplay(fragment, url, page, quote));
   const localOption = <LocalPdfOpen page={page} fragments={fragments} verified={highlightVerified} heading={coverageHeading?.label} reviewedHeading={coverageHeading?.reviewedText} officialUrl={officialUrl}
+    comparisonCopy={officialOnly && sourcePageOnly && highlightVerified ? comparisonPdfCopy(url, page, mirroredPdfHash(url)) : null}
     sourcePageOnly={sourcePageOnly} showOfficialLink={showOfficialLink} canVerify={!!mirroredPdfHash(url)} onSelect={file => {
       setError(null); setPdf(null); setLocalFile(file);
     }} />;

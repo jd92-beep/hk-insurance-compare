@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { buildIndex, renderIndex } from '../scripts/build_pdf_sources.mjs';
-import { officialPdfSource, decodePdfSource } from '../src/lib/pdf-sources.ts';
+import { buildComparisonCopies, buildIndex, renderIndex } from '../scripts/build_pdf_sources.mjs';
+import { comparisonPdfCopy, officialPdfSource, decodePdfSource } from '../src/lib/pdf-sources.ts';
 
 const a = 'a'.repeat(64), b = 'b'.repeat(64);
 const path = '/docs/brochures/example.pdf';
@@ -98,4 +98,34 @@ test('historical links never propagate to aliases or accept current hash fallbac
   assert.equal(buildIndex({[path]:a,[old]:a},{[path]:current,[old]:archive({archive_link:null})})[old],undefined);
   assert.throws(()=>buildIndex({[path]:a,[old]:b},{[path]:archive(),[old]:make({sha256:b,document_url:archiveUrl})}),/Conflicting/);
   assert.throws(()=>buildIndex({[path]:a,[old]:a},{[path]:archive(),[old]:make({document_url:archiveUrl})}),/Conflicting/);
+});
+
+test('Allianz schedule: distributor file is opt-in, separate from the issuer and bound to the reviewed edition', () => {
+  const key = '/docs/brochures/allianz-hk-travel-b2c-brochure-20251216.pdf';
+  const sha = '580656d57488b5bafec92ef419f5e94d34933aa6f143d7af6977be7f4bf47ec9';
+  const source = 'https://www.allianz-travel.com.hk/zh_HK/products/single-trip.html';
+  const url = 'https://mhgprod.blob.core.windows.net/moneyhero/strapi-uploads/20251023_R2_AZTI_2_1_A_B2_C_Travel_Brochure_6a7bc53dde.pdf';
+  assert.deepEqual(officialPdfSource(key + '#page=4'), {url:source, sourcePageOnly:true});
+  const target = {url:url + '#page=4', checked:'2026-12-27'};
+  assert.deepEqual(comparisonPdfCopy(key + '#page=4', 4, sha), target);
+  assert.deepEqual(comparisonPdfCopy(key, 4, sha), target);
+  for (const args of [[key, 0, sha], [key, 4, a], [key, 4], [key+'#page=3', 4, sha],
+    [key+'#page=4#page=3', 4, sha], ['/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf', 4, sha]]) {
+    assert.equal(comparisonPdfCopy(...args), null);
+  }
+  const link = {sha256:a, source, url, checked_at:'2026-12-27'};
+  const record = make({status:'distributor-copy-checked-against-issuer', source_url:source, document_url:url,
+    checked_at:link.checked_at, comparison_link:link});
+  const build = r => {
+    const lookup = {[path]:r};
+    return buildComparisonCopies(buildIndex({[path]:a, '/docs/brochures/copy.pdf':a}, lookup), lookup);
+  };
+  assert.deepEqual(Object.keys(build(record)), [path]);
+  for (const field of ['sha256', 'source', 'url', 'checked_at']) {
+    assert.deepEqual(build({...record, comparison_link:{...link, [field]:'changed'}}), {});
+  }
+  assert.deepEqual(build({...record, comparison_link:undefined}), {});
+  for (const other of ['https://example.test/copy.pdf', url.replace('/moneyhero/', '/other/'), url+'?key=1']) {
+    assert.deepEqual(build({...record, document_url:other, comparison_link:{...link, url:other}}), {});
+  }
 });

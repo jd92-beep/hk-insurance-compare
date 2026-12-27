@@ -87,7 +87,7 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
         `網站保費參考文字（非即時同條件報價）：${referencePremium(p, p.premium_range, base)}`, `保費備註：${referencePremium(p, p.premium_notes, base)}`,
       ]), "",
     );
-    for (const sample of hidePrice ? [] : premiumExamples(p)) {
+    for (const sample of hidePrice ? [] : premiumExamples(p, undefined, new Date(options.exportedAt))) {
       lines.push(sampleTitle(sample) + "（" + sample.checked + "，非即時報價）：" + briefText(sample.scenario), "");
       const columns = sampleColumns(sample);
       const sourceFor = premiumSourceLinks(p, sample);

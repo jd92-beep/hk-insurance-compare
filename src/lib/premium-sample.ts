@@ -1,5 +1,5 @@
 import type { PremiumSample, Product } from "../types/insurance";
-import { calendarDate, pastOrToday } from "./calendar-date.ts";
+import { calendarDate, hongKongDate, pastOrToday } from "./calendar-date.ts";
 import { hideUnavailablePremium, isReferenceOnlyProduct } from "./product-availability.ts";
 
 const AGE_COLUMNS = ["age30", "age55", "age59", "age60"] as const;
@@ -37,6 +37,9 @@ export function validPremiumSample(value: unknown, sources: string[]): value is 
     !["official-calculator", "published-table", "form-default", "official-display"].includes(s.method) ||
     !["HKD", "USD"].includes(s.currency) || !officialSource(s.source, sources) ||
     !Array.isArray(s.rows) || !s.rows.length) return false;
+  if (s.groupOfferUntil !== undefined &&
+      (s.method !== "official-display" || !calendarDate(s.groupOfferUntil) || s.groupOfferUntil < s.checked ||
+       !s.rows.every(r => r && nonempty(r.tier)))) return false;
   return s.rows.every(r => r && nonempty(r.plan) && (r.tier === undefined || nonempty(r.tier)) &&
     (r.source === undefined || officialSource(r.source, sources)) &&
     (r.tariffOnly === undefined || (r.tariffOnly === true && s.method === "published-table" && nonempty(r.tier) && r.noAge !== undefined && !!r.evidence?.noAge)) &&
@@ -55,8 +58,9 @@ export function validPremiumSample(value: unknown, sources: string[]): value is 
     s.rows.every(r => (r.noAge === undefined) === (s.rows[0].noAge === undefined));
 }
 
-function selectSample(product: Product, sample?: PremiumSample, tier?: string): PremiumSample | null {
-  if (!sample || product.record_status !== "active" || hideUnavailablePremium(product) || isReferenceOnlyProduct(product) || !pastOrToday(sample.checked) ||
+function selectSample(product: Product, sample?: PremiumSample, tier?: string, now = new Date()): PremiumSample | null {
+  if (!sample || product.record_status !== "active" || hideUnavailablePremium(product) || isReferenceOnlyProduct(product) || !pastOrToday(sample.checked, now) ||
+    (sample.groupOfferUntil !== undefined && hongKongDate(now) > sample.groupOfferUntil) ||
     !validPremiumSample(sample, product.source_urls)) return null;
   const rows = sample.rows.filter(r => !tier || (r.tier ?? r.plan) === tier);
   if (!rows.length) return null;
@@ -64,19 +68,20 @@ function selectSample(product: Product, sample?: PremiumSample, tier?: string): 
   return { ...sample, source, rows };
 }
 
-export function premiumSample(product: Product, tier?: string): PremiumSample | null {
-  return selectSample(product, product.premium_sample, tier);
+export function premiumSample(product: Product, tier?: string, now?: Date): PremiumSample | null {
+  return selectSample(product, product.premium_sample, tier, now);
 }
 
 // Never fold quotes from another channel into the base tariff or its sorting keys.
-export function premiumExamples(product: Product, tier?: string): PremiumSample[] {
+export function premiumExamples(product: Product, tier?: string, now?: Date): PremiumSample[] {
   const trials = Array.isArray(product.premium_trials) ? product.premium_trials : [];
-  return [premiumSample(product, tier), ...trials.map(t =>
-    t?.method === "official-calculator" ? selectSample(product, t, tier) : null
+  return [premiumSample(product, tier, now), ...trials.map(t =>
+    t?.method === "official-calculator" ? selectSample(product, t, tier, now) : null
   )].filter((s): s is PremiumSample => s !== null);
 }
 
 export function sampleTitle(s: PremiumSample) {
+  if (s.groupOfferUntil) return "官網多人優惠例子（全單總額）";
   if (s.illustration) return "官方小冊子保費個案";
   if (s.method === "official-display") return "官網標示保費";
   if (s.method === "form-default") return "官網預設保費";
@@ -85,6 +90,7 @@ export function sampleTitle(s: PremiumSample) {
 
 /** Presentation only: the observation date is not a coverage or tariff date. */
 export function sampleTimeContext(s: PremiumSample) {
+  if (s.groupOfferUntil) return `優惠至 ${s.groupOfferUntil}（香港時間）。金額按所列組合計，並非每人保費或即時報價。`;
   if (s.illustration) return "香港時間查核日唔等於個案投保日期；請核對小冊子個案條件。";
   if (s.method === "published-table") return "香港時間查核日唔等於費表生效日期；請核對適用版本。";
   if (s.method === "official-display") return "金額為香港時間查核日官網顯示例子，現時金額及條件可能不同。";

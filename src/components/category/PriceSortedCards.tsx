@@ -13,6 +13,7 @@ import { getInsurerColor } from "@/lib/insurer-colors";
 import { handleCardClickNavigation } from "@/lib/card-navigation";
 import { comparableTiers, scopePlanText } from "@/lib/plan-scope";
 import { deriveCardSellingPoints } from "@/lib/product-card-data";
+import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { premiumExamples } from "@/lib/premium-sample";
 import Card3DGem from "@/components/fx/Card3DGem";
 import TiltCard from "@/components/fx/TiltCard";
@@ -193,9 +194,10 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
   const premiumNote = item.priceCertificate ? undefined : scopedTier
     ? scopePlanText(item.product.premium_notes, scopedTier, tiers, "premium-note")?.text
     : item.product.premium_notes;
+  const today = usePolicyDate();
   const exampleTier = item.tier?.name;
   const hasSeparateExample = !item.priceCertificate && !item.priceObservation && Boolean(exampleTier || item.product.plan_tiers.length <= 1) &&
-    premiumExamples(item.product, exampleTier).length > 0;
+    premiumExamples(item.product, exampleTier, today).length > 0;
 
   return (
     <TiltCard glare={false} className="h-full rounded-card">

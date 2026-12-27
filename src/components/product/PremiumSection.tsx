@@ -12,6 +12,7 @@ import QuotePathwayCard from "@/components/premium/QuotePathwayCard";
 import AdditionalTravelQuote from "@/components/premium/AdditionalTravelQuote";
 import PremiumExample from "@/components/premium/PremiumExample";
 import { premiumExamples } from "@/lib/premium-sample";
+import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { repeatsTravelTariff } from "@/lib/travel-plan-rows";
 import PremiumText from "@/components/premium/PremiumText";
 import PlanOfficialLinks from "@/components/product/PlanOfficialLinks";
@@ -46,7 +47,8 @@ export default function PremiumSection({
   const curve = parsePremiumCurve(product.premium_notes);
   const premiumRange = product.premium_range?.trim();
   const premiumNotes = product.premium_notes?.trim();
-  const hasScopedPremium = Boolean(premiumRange || premiumNotes || (scopeName && premiumExamples(exampleSource, scopeName).length));
+  const now = usePolicyDate();
+  const hasScopedPremium = Boolean(premiumRange || premiumNotes || (scopeName && premiumExamples(exampleSource, scopeName, now).length));
   const repeatedTariff = repeatsTravelTariff(product, scopeName);
   if (pendingIdentity(product)) return (
     <div>

@@ -1,13 +1,15 @@
 import { publicSourceLink } from "@/lib/public-source-link";
 import type { PremiumSample, Product } from "@/types/insurance";
 import { useState } from "react";
+import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { Link } from "react-router";
 import { premiumSourceLinks } from "@/lib/premium-source-links";
 import { matchesTravelPeriod, travelTariffPeriods } from "@/lib/travel-plan-rows";
 import { premiumExamples, sampleAmount, sampleColumns, sampleTimeContext, sampleTitle } from "@/lib/premium-sample";
 
 export default function PremiumExample({ product, tier }: { product: Product; tier?: string }) {
-  return <>{premiumExamples(product, tier).map((sample, i) =>
+  const now = usePolicyDate();
+  return <>{premiumExamples(product, tier, now).map((sample, i) =>
     <ExampleTable key={[product.id, tier, i].join(":")} product={product} sample={sample} tier={tier} />
   )}</>;
 }
@@ -65,7 +67,7 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
         <caption className="sr-only">{tier || product.product_name_zh} · {sampleTitle(sample)} · {sample.currency}</caption>
         <thead className="sticky top-0 bg-paper text-ink-soft"><tr>
           <th className="text-left" scope="col">{sample.rows.every(row => /^(男|女)$/.test(row.plan)) ? "性別" : "級別／條件"}</th>
-          {columns.map(key => <th key={key} scope="col">{byAge ? key.slice(3) + " 歲" : "參考保費"}</th>)}
+          {columns.map(key => <th key={key} scope="col">{byAge ? key.slice(3) + " 歲" : sample.groupOfferUntil ? "全單總額" : "參考保費"}</th>)}
         </tr></thead>
         <tbody>{rows.map(r => (
           <tr className="border-t border-line" key={r.plan}>

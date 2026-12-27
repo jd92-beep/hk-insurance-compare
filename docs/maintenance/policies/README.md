@@ -10,7 +10,7 @@
 | --- | ---: | ---: | --- | --- |
 | [友邦保險](aia.md) | 6 / 6 | — | 2026-12-27 | [JSON](aia.json) |
 | [美亞保險](aig.md) | 2 / 2 | — | 2026-12-27 | [JSON](aig.json) |
-| [安聯保險](allianz.md) | 2 / 2 | 2 / 2 | 2026-12-26 | [JSON](allianz.json) |
+| [安聯保險](allianz.md) | 2 / 2 | 2 / 2 | 2026-12-27 | [JSON](allianz.json) |
 | [亞洲保險](asia-insurance.md) | 2 / 2 | — | 2026-12-26 | [JSON](asia-insurance.json) |
 | [Avo 保險](avo.md) | 4 / 4 | — | 2026-12-26 | [JSON](avo.json) |
 | [安盛](axa.md) | 10 / 10 | — | 2026-12-26 | [JSON](axa.json) |

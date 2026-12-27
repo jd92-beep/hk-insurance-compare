@@ -28,6 +28,8 @@ export interface Citation {
 
 /** A dated, reproducible observation, not a tariff for price sorting. No personal data. */
 export interface PremiumSample {
+  /** Inclusive HK end date for a displayed group offer. Not a per-person price. */
+  groupOfferUntil?: string;
   /** A worked example in a brochure, not a general premium schedule. */
   illustration?: true;
   method: "official-calculator" | "published-table" | "form-default" | "official-display";

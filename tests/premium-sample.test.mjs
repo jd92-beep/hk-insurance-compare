@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { premiumExamples, premiumSample, sampleAmount, sampleColumns, sampleTitle, validPremiumSample } from "../src/lib/premium-sample.ts";
+import { comparisonBrief } from "../src/lib/comparison-export.ts";
 import { parseInsuranceData } from "../src/lib/data-integrity.ts";
 import { productRevision } from "../src/lib/saved-comparisons.ts";
 import { travelPreview, repeatsTravelSample } from "../src/lib/travel-plan-rows.ts";
@@ -207,4 +208,38 @@ test("Touch Wood: age 55 must not be rendered or linked as a 60-year-old new app
   for (const row of [{age55:-1}, {age55:2, noAge:4}, {age30:4, age75:9}, {age55:1.239}]) {
     assert.equal(validPremiumSample({...standard, rows:[{plan:"test", ...row}]}, p.source_urls), false);
   }
+});
+
+test("Allianz direct offer: totals are not individual quotes, expire on Hong Kong midnight and never set the sort key", () => {
+  const p = parseInsuranceData(raw).products.find(p => p.id === "travel-allianz");
+  const [bronze, silver, gold] = p.plan_tiers;
+  const last = new Date("2027-01-06T15:59:59.999Z");
+  const ended = new Date("2027-01-06T16:00:00.000Z");
+  const s = premiumSample(p, undefined, last);
+  assert.equal(s.source, "https://www.allianz-travel.com.hk/zh_HK/promotions.html");
+  assert.equal(s.method, "official-display");
+  assert.equal(s.groupOfferUntil, "2027-01-06");
+  assert.match(sampleTitle(s), /全單總額/);
+  assert.deepEqual(sampleColumns(s), ["noAge"]);
+  assert.deepEqual(premiumSample(p, bronze, last).rows.map(r => r.noAge), [149, 99, 74]);
+  assert.deepEqual(premiumSample(p, silver, last).rows.map(r => r.noAge), [1878]);
+  assert.deepEqual(premiumExamples(p, gold, last), []);
+  assert.deepEqual(premiumExamples(p, undefined, ended), []);
+  assert.equal(premiumSample(p, bronze, new Date("2026-12-26T15:59:59.000Z")), null);
+  assert.equal(travelPreview(p), null);
+  for (const t of comparableTiers(p)) {
+    assert.equal(extractTravelSinglePrice(p, t).numericPrice, null);
+    assert.equal(extractTravelAnnualPrice(p, t).numericPrice, null);
+  }
+  for (const alt of [
+    { method: "official-calculator" }, { groupOfferUntil: "2027-02-29" },
+    { groupOfferUntil: "2026-12-26" }, { rows: [{ plan: "同單", noAge: 100 }] },
+    { rows: [{ plan: "同單", tier: bronze, age60: 100 }] },
+  ]) assert.equal(validPremiumSample({ ...s, ...alt }, p.source_urls), false);
+  const exported = moment => comparisonBrief([p], {
+    origin: "https://example.test", snapshotDate: "2026-12-27", exportedAt: moment.toISOString(), version: "test",
+  }).content;
+  assert.match(exported(last), /全單總額/);
+  assert.match(exported(last), /WINTER45/);
+  assert.doesNotMatch(exported(ended), /全單總額|WINTER45/);
 });

@@ -1,5 +1,6 @@
 import { hideUnavailablePremium } from "@/lib/record-state-label";
 import { useMemo, type ReactNode } from "react";
+import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import PremiumExample from "@/components/premium/PremiumExample";
 import { premiumSample } from "@/lib/premium-sample";
 import type { Product } from "@/types/insurance";
@@ -13,6 +14,7 @@ import {
 } from "./cells";
 
 export default function ComparisonGrid({ products, generatedAt }: { products: Product[]; generatedAt?: string }) {
+  const today = usePolicyDate();
   const { benefits, clauses } = useMemo(() => compareEvidence(products), [products]);
   const travel = products.some(p => p.category === "travel");
   const group = (label: string) => <tr>
@@ -51,9 +53,9 @@ export default function ComparisonGrid({ products, generatedAt }: { products: Pr
         </tbody>
         <tbody>
           {group("03 保費條件及原文")}
-          {products.some(p => !hideUnavailablePremium(p) && premiumSample(p) && !travelPreview(p)) && row("同一計劃嘅保費例子", p =>
+          {products.some(p => !hideUnavailablePremium(p) && premiumSample(p, undefined, today) && !travelPreview(p)) && row("不同投保組合嘅保費例子", p =>
             hideUnavailablePremium(p) ? "未有可核實嘅新投保費" : travelPreview(p) ? "見上方計劃級別及參考保費。" :
-              premiumSample(p) ? <PremiumExample product={p} /> : <span className="text-ink-soft">未有相同條件例子，請查下列保費資料。</span>)}
+              premiumSample(p, undefined, today) ? <PremiumExample product={p} /> : <span className="text-ink-soft">未有相同條件例子，請查下列保費資料。</span>)}
           {!products.every(repeatsTravelSample) && row("參考保費", p => <PremiumRangeCell product={p} />)}
           {row("保費有咩條件？", p => <PremiumNotesCell product={p} />)}
           {row("收錄文件", p => <DocumentsCell product={p} />)}

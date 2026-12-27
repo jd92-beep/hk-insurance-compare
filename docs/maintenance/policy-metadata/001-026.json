@@ -85,14 +85,14 @@
   },
   "/docs/brochures/allianz-hk-travel-b2c-brochure-20251216.pdf": {
     "effective_date": "2025-12-16",
-    "note": "第1頁明示 Effective December 16, 2025；為小冊子適用日，不等於每份個人保單生效日。",
+    "note": "第1頁為小冊子適用日，非個人保單生效日。第4頁為直銷保障表，逐欄核對安聯單次及全年中英文網頁；MoneyHero 只託管此副本，其他中介版不通用。",
     "role": "brochure",
     "sha256": "580656d57488b5bafec92ef419f5e94d34933aa6f143d7af6977be7f4bf47ec9",
-    "version": null
+    "version": "B2C-AZTI2.1A"
   },
   "/docs/brochures/allianz-hk-travel-policy-azti21a-20250919.pdf": {
     "effective_date": null,
-    "note": "第3頁文件代碼 AZTI2.1A；代碼不等於生效日期。 個人保單及批註可能不同。",
+    "note": "第3頁 AZTI2.1A，非生效日。安聯現連 /media/hagm2lhe/，同檔名 /media/45nckkr1/ 英文第5頁不同，不可替換。個別保單及批註另核。",
     "role": "policy",
     "sha256": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44",
     "version": "AZTI2.1A"
@@ -435,10 +435,11 @@
   },
   "https://allianzprd-2025-wd-h4h7ckehdxgfe8e5.southeastasia-01.azurewebsites.net/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf": {
     "effective_date": null,
-    "note": "第3頁文件代碼 AZTI2.1A；代碼不等於生效日期。 個人保單及批註可能不同。 已存來源快照與本地鏡像雜湊相同。",
+    "note": "第3頁 AZTI2.1A，非生效日。安聯現連 /media/hagm2lhe/，同檔名 /media/45nckkr1/ 英文第5頁不同，不可替換。個別保單及批註另核。",
     "role": "policy",
-    "sha256": null,
-    "version": "AZTI2.1A"
+    "sha256": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44",
+    "version": "AZTI2.1A",
+    "checked_at": "2026-12-27"
   },
   "https://buy.aig.com.hk/aigb2c/app/b2c-auto/View/AutoInfo.html?lang=tc": {
     "effective_date": null,
@@ -834,24 +835,27 @@
   },
   "https://www.allianz-travel.com.hk/zh_HK/policy-wording.html": {
     "effective_date": null,
-    "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+    "note": "按官方條款頁連結查核，歷史保單仍須按確認電郵辨認。",
     "role": "web",
     "sha256": null,
-    "version": null
+    "version": null,
+    "checked_at": "2026-12-27"
   },
   "https://www.allianz-travel.com.hk/zh_HK/products/annual-trip.html": {
     "effective_date": null,
-    "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+    "note": "全年銀金保障表及常見問題。CFUR 例子4月1日至6日與保單第12.3.3節六天門檻有落差。",
     "role": "web",
     "sha256": null,
-    "version": null
+    "version": null,
+    "checked_at": "2026-12-27"
   },
   "https://www.allianz-travel.com.hk/zh_HK/products/single-trip.html": {
     "effective_date": null,
-    "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+    "note": "單次銅銀金保障表、投保人年齡、行程日數及活動條件。",
     "role": "web",
     "sha256": null,
-    "version": null
+    "version": null,
+    "checked_at": "2026-12-27"
   },
   "https://www.asiainsurance.hk/_files/ugd/41a1da_83a05c91c66b425f89d9b915ff1e096b.pdf": {
     "effective_date": null,
@@ -1289,17 +1293,19 @@
   },
   "https://www.personal.allianz.com.hk/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf": {
     "effective_date": null,
-    "note": "第3頁文件代碼 AZTI2.1A；代碼不等於生效日期。 個人保單及批註可能不同。 已存來源快照與本地鏡像雜湊相同。",
+    "note": "第3頁 AZTI2.1A，非生效日。安聯現連 /media/hagm2lhe/，同檔名 /media/45nckkr1/ 英文第5頁不同，不可替換。個別保單及批註另核。",
     "role": "policy",
-    "sha256": null,
-    "version": "AZTI2.1A"
+    "sha256": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44",
+    "version": "AZTI2.1A",
+    "checked_at": "2026-12-27"
   },
   "https://www.personal.allianz.com.hk/tc/travel-insurance-quote": {
     "effective_date": null,
-    "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+    "note": "單次及全年，30及60歲各試一次未出價，沒有個人金額。",
     "role": "web",
     "sha256": null,
-    "version": null
+    "version": null,
+    "checked_at": "2026-12-27"
   },
   "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html": {
     "effective_date": null,

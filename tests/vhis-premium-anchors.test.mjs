@@ -727,3 +727,88 @@ test('Allianz Ultra: the optional medical cap is per illness/injury, not an incr
     assert.deepEqual(premiumAnchor(proofs, cert, premium_doc_url, 30).rates, age30[cert.slice(7, 13)]);
   }
 });
+
+test('Allianz Ultra historic schedules: monthly amounts come from the monthly PDF rows, not the annual table', () => {
+  const samples = {
+    '01-000': [[406,549], [1399,1408]], '01-001': [[528,714], [1819,1831]],
+    '02-000': [[577,787], [2031,2044]], '02-001': [[751,1024], [2641,2658]],
+  };
+  const levels = registry.flexi_products.find(p => p.cert_base === 'F00033').levels;
+  for (const { cert_no: cert, premium_doc_url: url, plan_doc_url } of levels) {
+    const entry = proofs[cert];
+    const monthly = age => premiumAnchor(proofs, cert, url, age, undefined, false, true);
+    for (const [i, age] of [30,60].entries()) {
+      const anchor = monthly(age);
+      assert.equal(anchor.period, 'monthly');
+      assert.equal(anchor.page, i + 4);
+      assert.deepEqual(anchor.rates, samples[cert.slice(7,13)][i].map(v => 'HK$' + v.toLocaleString('en-US')));
+    }
+    for (let age = 0; age < 100; age++) {
+      const anchor = monthly(age);
+      assert.equal(anchor.ageLabel, String(age));
+      assert.match(anchor.scope, /歷史.*並非現行續保費/);
+      assert.equal(anchor.sha256, entry.sha256);
+      assert.equal(anchor.officialUrl, url);
+      assert.ok(anchor.page >= 4 && anchor.page <= 6);
+    }
+    assert.equal(monthly(100), null);
+    assert.equal(premiumAnchor(proofs, cert, plan_doc_url, 30, undefined, false, true), null);
+    const clauses = wordingClauses(cert, plan_doc_url);
+    const added = cert.includes('-001-');
+    assert.equal(clauses.length, added ? 20 : 14);
+    assert.match(clauses.find(c => c.label === '病房級別').quote, /不設醫院病房級別選擇的限制/);
+    assert.match(clauses.find(c => c.label === '亞洲以外').quote, /根據標準計劃條款及保障/);
+    assert.match(clauses.find(c => c.label === '成像檢測及癌症').quote,
+      cert.startsWith('F00033-01') ? /20,000設20%共同保險/ : /25,000設10%共同保險/);
+    const overseas = clauses.find(c => c.label === '附加醫療境外限制');
+    if (added) assert.match(overseas.quote, /意外或急症直接引致且經註冊醫生證明/);
+    else assert.equal(overseas, undefined);
+  }
+});
+
+test('A seven-digit child tariff needs a verified adjacent row, but only the target age is marked', () => {
+  const cert = 'F00033-01-000-02';
+  const entry = proofs[cert];
+  const get = value => premiumAnchor({[cert]:value}, cert, entry.officialUrl, 0, undefined, false, true);
+  const marker = get(entry);
+  assert.deepEqual(marker.rates, ['HK$838', 'HK$737']);
+  const cells = marker.quote.split(' ');
+  assert.equal(cells.length, 6);
+  assert.deepEqual(cells.slice(0,3), ['0','838','737']);
+  assert.deepEqual(marker.selection, { firstCell: 0, cellCount: 3 });
+  const hit = findQuoteHighlights(cells, marker.quote, marker.selection);
+  assert.equal(hit.status, 'matched');
+  assert.deepEqual(hit.spans.map(s => s.start.run), [0,1,2]);
+  assert.equal(findQuoteHighlights(cells, '0 838 737').status, 'no-quote');
+  assert.notEqual(findQuoteHighlights([...cells, ...cells], marker.quote, marker.selection).status, 'matched');
+  for (const row of [[5, '1 729 637'], [4, '2 729 637'], [4, '1 729'], null]) {
+    const stale = structuredClone(entry);
+    stale.monthly.rows[1] = row;
+    assert.equal(get(stale), null);
+  }
+});
+
+test('Allianz S00030 retains the archived tariff and its actual limits, not a current quote', () => {
+  const cert = 'S00030-01-000-02';
+  const { premium_doc_url: tariff, plan_doc_url: policy } = registry.standard_plans.find(p => p.cert_no === cert);
+  const marker = wordingAnchor(cert, policy);
+  assert.equal(marker.page, 18);
+  assert.match(marker.quote, /\(a\).\(l\)的每年保障限額每保單年度\$420,000/);
+  const clauses = wordingClauses(cert, policy);
+  const row = key => clauses.find(r => r.label === key).quote;
+  assert.equal(clauses.length, 25);
+  assert.match(row('成像及癌症治療'), /20,000設30%共同保險.*80,000/);
+  assert.match(row('精神科適用條件'), /香港境内住院/);
+  assert.match(row('停止註冊後續保'), /仍獲.*授權.*產品提供者時.*自動續保/);
+  assert.match(row('牙科例外'), /意外.*住院期間.*不屬此項/);
+  for (const [age, annual, monthly] of [[30,['2,292','2,976'],['191','248']],[60,['7,440','7,620'],['620','635']]]) {
+    for (const monthlyView of [false,true]) {
+      const anchor = premiumAnchor(proofs, cert, tariff, age, undefined, false, monthlyView);
+      assert.equal(anchor.page, (age === 30 ? 1 : 2) + (monthlyView ? 3 : 0));
+      assert.deepEqual(anchor.rates, (monthlyView ? monthly : annual).map(x => 'HK$' + x));
+      assert.match(anchor.scope, /歷史/);
+      assert.equal(anchor.period, monthlyView ? 'monthly' : 'annual');
+    }
+  }
+  assert.equal(premiumAnchor(proofs, cert, policy, 30, undefined, false, true), null);
+});

@@ -1,4 +1,4 @@
-import { PDF_SOURCE_ENTRIES, PDF_SOURCE_PREFIXES } from './generated/pdf-sources.ts';
+import { PDF_COMPARISON_COPIES, PDF_SOURCE_ENTRIES, PDF_SOURCE_PREFIXES } from './generated/pdf-sources.ts';
 
 /**
  * Recorded official/publisher source at the review date, not a freshness check,
@@ -46,4 +46,14 @@ export function isHistoricalOriginal(url: string): boolean {
 
 export function officialPdfSource(input: string): OfficialPdfSource | null {
   return decodePdfSource(input, PDF_SOURCE_ENTRIES, PDF_SOURCE_PREFIXES);
+}
+
+/** A separately labelled external schedule, never a fallback for an issuer contract. */
+export function comparisonPdfCopy(input: string, page: number, digest: string | undefined) {
+  if (!digest || !Number.isSafeInteger(page) || page <= 0 || !officialPdfSource(input)?.sourcePageOnly) return null;
+  const [path, fragment] = input.split("#");
+  if (fragment && fragment !== "page=" + page) return null;
+  const copy = PDF_COMPARISON_COPIES[path];
+  if (!copy || copy.sha256 !== digest) return null;
+  return { url: copy.url + "#page=" + page, checked: copy.checked };
 }

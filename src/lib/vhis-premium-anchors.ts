@@ -560,9 +560,21 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
     const values = columns;
     if (!/^\d+\+?\*?$/.test(label) || parseInt(label, 10) !== age || values.length !== 2 ||
         !values.every(s => /^(?:\d{1,3}(?:,\d{3})*|\d+)(?:\.\d{1,2})?$/.test(s))) return null;
-    return { ...entry, page, quote, ageLabel: label.replace("*", ""), selection: undefined, bySex: true,
+    // Short child rows such as “0 838 737” cannot safely anchor a page by
+    // themselves. Bind the immediately following printed row on that page
+    // as context only. Never quote its rates or weaken the matcher threshold.
+    const rate = { ...entry, page, quote, ageLabel: label.replace("*", ""), bySex: true,
       renewalOnly: entry.renewalOnly || (entry.lastApplicationAge != null && age > entry.lastApplicationAge),
       rates: values.map(s => symbol + s) };
+    if (monthly && entry.format === "age-male-female" && quote.replace(/\s+/g, "").length < 8) {
+      const next = cohort?.rows[age + 1 - cohort.start];
+      if (!next || next[0] !== page || !next[1]) return null;
+      const context = next[1].trim().split(/\s+/);
+      if (context.length !== 3 || context[0] !== String(age + 1) ||
+          !context.slice(1).every(n => /^\d{1,3}(?:,\d{3})*$/.test(n))) return null;
+      return { ...rate, quote: quote + " " + next[1], selection: { firstCell: 0, cellCount: 3 } };
+    }
+    return { ...rate, selection: undefined };
   }
   if (entry.format === "age-annual-semiannual-quarterly-monthly") {
     const [label, annual] = columns;

@@ -23,3 +23,9 @@ function subscribe(listener: () => void) {
 const getSnapshot = () => hongKongDate();
 const getServerSnapshot = () => "";
 export function usePolicyCalendar() { return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot); }
+
+/** A stable calendar day across the pricing table and its child components. */
+export function usePolicyDate() {
+  const today = usePolicyCalendar();
+  return today ? new Date(`${today}T12:00:00+08:00`) : undefined;
+}

@@ -141,6 +141,12 @@ test("separate levels keep all cited amounts, individual conditions and same-sco
     [["計劃A","HK$25,000"],["計劃B","不適用"],["計劃C","不適用"]].map(([name, value]) => [scope+" · "+name, value])));
   assert.match(msig.notes[0], /單次：.*50%.*保險期開始前/);
   assert.match(msig.notes[1], /全年：.*50%.*保險期開始前/);
+  const luggage = find("baggage")[2];
+  assert.deepEqual(luggage.rows.map(r => r.label), ["單次", "全年"].flatMap(scope =>
+    ["計劃A", "計劃B", "計劃C"].map(plan => scope + " · " + plan)));
+  assert.deepEqual(luggage.rows.map(r => r.value), Array(2).fill(["HK$20,000","HK$15,000","HK$5,000"]).flat());
+  assert.ok(luggage.rows.every(r => /每件、套或組.*行李尋回與行政轉介：服務包括在內/.test(r.detail)));
+  assert.equal(luggage.notes.filter(note => note.includes("運送費自付")).length, 2);
   const money = s => new Set([...s.matchAll(/HK\$([\d,]+(?:／[\d,]+)*)/g)].flatMap(m=>m[1].split("／")));
   let converted = 0;
   for (const row of rows) row.tiers.forEach((layout,i) => {

@@ -13109,11 +13109,11 @@
       "name": "「智在遊」旅遊保險",
       "category": "travel",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "27項保障核對三欄及保單定義，分清5／6／10小時、取消期限、90日、指定活動、地區及支持文件。原標註連結實測左欄『10. 行李保障』；七日官網單人牌價與保費表相符。 英文年齡及活動條件；補旅程取消後其他保障、文件、醫療排除、未滿10歲錢財、家居暴力痕跡及9座租車限制，將38項跨單張與保單對照連至原文。 保留第10項行李保障舊連結，手機與平板／電腦改為指定分項。業餘運動補齊中英文運動限制、除外及語言優先條件。",
-      "limits": "試算未問歲數或目的地，不當日本或30／60歲報價，是否包括徵費及優惠資格另核。2022舊單張限額、未列CFAR及未列盜用保障不作現行受保結論。",
+      "checked_at": "2026-12-27",
+      "changes": "27項保障核對三欄及保單定義，分清5／6／10小時、取消期限、90日、指定活動、地區及支持文件。原標註連結實測左欄『10. 行李保障』；七日官網單人牌價與保費表相符。 英文年齡及活動條件；補旅程取消後其他保障、文件、醫療排除、未滿10歲錢財、家居暴力痕跡及9座租車限制，將38項跨單張與保單對照連至原文。 保留第10項行李保障舊連結，手機與平板／電腦改為指定分項。業餘運動補齊中英文運動限制、除外及語言優先條件。 2026-12-27：重新核對官網三級七日牌價、單張、保單連批註及不承保地區名單，另核對 COVID-19 保障安排。分開級別及保障期，補足郵輪行李、收據及折舊、投保人年齡、高爾夫限制、旅程阻礙各分項及互斥條件。",
+      "limits": "試算未問歲數或目的地，不當日本或30／60歲報價，是否包括徵費及優惠資格另核。2022舊單張限額、未列CFAR及未列盜用保障不作現行受保結論。 2026-12-27：官網匿名試算無年齡或目的地輸入，不是個別30歲或60歲報價；未確認是否含徵費。官網仍連結的 COVID-19 安排早於主約，不假定取代簽發條款。比較網站舊表不作保額依據。",
       "status": "active",
-      "version": "智在遊單張 11/2024，保單 11/2025 及 MC222/11.2024 批註；不承保地區名單 11/2025",
+      "version": "智在遊單張 11/2024，保單 11/2025 及 MC222/11.2024 批註；不承保地區名單 11/2025；官網 COVID-19 保障安排 2023-02-01",
       "canonical_product_id": null,
       "official_urls": [
         "https://www.bluecross.com.hk/ch/Travel-Smart/Application"
@@ -13122,16 +13122,16 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "scenario": "單次7日（2027-01-11至17），1名旅客、無附加保障，官網顯示標準牌價。",
           "conditions": "官網未問年齡或目的地。畫面另列至醒會會員8折，並非人人適用。牌價是否已包括徵費未確認。",
           "source": "https://www.bluecross.com.hk/en/Travel-Smart/Application",
           "rows": 3,
-          "sha256": "27972c5bbd647f3b7e36fd169ad62332eb9e54e7028b3bb49ffa54e4f6226438"
+          "sha256": "cbbb7277ddfa66d3f9150eefb8e69a5817686ff424f0ca84ce2592a0bff8c398"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "90ff576b5aa0ad5e2bfdf90e0f415dcccecf1b24d46a8fcc81953b54a2df8b22",
+      "catalogue_sha256": "845da5af160e8e18463b9cb474212a01486a511b3f9d41a132bebb109633bd5a",
       "field_hashes": {
         "id": "411b7c80c51d5000210a82eb60d135602b53fa70b5f370fec566817e77828f4d",
         "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
@@ -13139,23 +13139,23 @@
         "insurer_zh": "ea3a8d191ae01832d0806863c4c393eab337c5f6df858b530c2dcc8fc2287f5f",
         "product_name": "401ba25ff517a5e8c7f9e35ad1a2c5cd89104281de75808502f82c4c83ca1ed1",
         "product_name_zh": "ebf005efa5b5b25df32ff7c56b1bdb56dd5e2e0022e9ad4666f045729ae8b82b",
-        "plan_tiers": "d30f2dd1c2b3b2fb5d7f8076347d672fedd6852a87259b0d2c76bcc6313dbdc3",
-        "premium_range": "114e340403173bf3f59be28b6525509de9625398239eb04b07f0d7f84c10549c",
+        "plan_tiers": "850b068cebb918dbaa4b408f033d06bf3ef3e875f0ef361f691c9cc64845874b",
+        "premium_range": "217c72e09bf859ded3607f0cf1bd7209a2f9c11d9f0e8f271f2159616e7c15c1",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "premium_notes": "0d233d83a6d909e7e5f295ce31390a2ea7caff7e67cf2f59e411c344ca9997ec",
-        "key_terms": "42df2b0a61cccd767c4ea8747c4c397702cdd4fbf0c355cea708289b8d8cdae3",
-        "exclusions": "4c8ac8b83ca55192de4cc73c676ac848ebd4d4652937bfa8c5af4e7bf0146676",
-        "source_urls": "6b3ab109c5886cfbe34451e750be62317e16e567711ee9fed370747e71dee7c9",
-        "documents_found": "fd30836befd5d104b2460340661e34ecdb987434508a7db2cd41bce9a7c8f913",
+        "key_terms": "2a7dceb5d29f07eb6176f2ee0d400312b7acd4a730be3506a87f8f7ac8276be5",
+        "exclusions": "0d69407e53fd257f700c31488a2b3fb22bcbbd63d0dd450a61a655edcad35107",
+        "source_urls": "a803a0cd9f8aae46a34d1d5e745e4ee86db42defeb0df80a7969ee1f2d6c6c41",
+        "documents_found": "d70cc406d56bf3e38604d32f244b76f6ce3a6e786bce3571564cda807626cf91",
         "trip_type": "6a4adbca11192a326f61110cda055762eb10de529ff037da568d56e23724242d",
         "destination_scope": "2a5766e4e36a9f5b79db4eb2beb09d6d7c58691c6be02fa9ff2cdae70915562f",
-        "review_notes": "dff47420649659246667bd36007f30f4fb15e315481dd89547d7c544fae13a07",
+        "review_notes": "3599133d1b98c0e92011f02978cc327f880d9daba370c618d948bceb697a7e11",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "official_buy_url": "4e807ae2202f48e235a722cba8c6227e82c45a5c712cbdc91d44d5e61f0b0a9e",
         "note": "6dc78b8ead91379cdcf141f7958285e5fe07c3dcdce7764c3e07b31b4755f9ac",
-        "source_document_version": "1e5696a72891de7ae0a69aae950b2e4be337037421150cbac484f9a7ba0e28b1",
+        "source_document_version": "9adc3488138b66c65980cae89ebd6991ee880d9a141a8d3bae03fc217d161f54",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
       },
       "documents": [
         {
@@ -13168,10 +13168,20 @@
           "plan_effective_date": null,
           "version": "Travel Smart (11/2025)",
           "role": "policy",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
+            "citations[100]",
+            "citations[101]",
+            "citations[105]",
+            "citations[106]",
+            "citations[107]",
+            "citations[108]",
+            "citations[109]",
             "citations[10]",
+            "citations[110]",
+            "citations[111]",
+            "citations[112]",
             "citations[11]",
             "citations[12]",
             "citations[13]",
@@ -13226,7 +13236,24 @@
             "citations[78]",
             "citations[79]",
             "citations[7]",
+            "citations[83]",
+            "citations[84]",
+            "citations[85]",
+            "citations[86]",
+            "citations[87]",
+            "citations[88]",
+            "citations[89]",
             "citations[8]",
+            "citations[90]",
+            "citations[91]",
+            "citations[92]",
+            "citations[93]",
+            "citations[94]",
+            "citations[95]",
+            "citations[96]",
+            "citations[97]",
+            "citations[98]",
+            "citations[99]",
             "coverage[0]",
             "coverage[10]",
             "coverage[11]",
@@ -13238,6 +13265,7 @@
             "coverage[17]",
             "coverage[18]",
             "coverage[19]",
+            "coverage[1]",
             "coverage[20]",
             "coverage[21]",
             "coverage[22]",
@@ -13257,10 +13285,17 @@
             "exclusions[2]",
             "key_terms[10]",
             "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[17]",
             "key_terms[1]",
             "key_terms[3]",
             "key_terms[5]",
             "key_terms[6]",
+            "key_terms[7]",
             "source_urls[4]"
           ],
           "pages": [
@@ -13268,7 +13303,9 @@
             6,
             8,
             9,
+            13,
             15,
+            16,
             18,
             20,
             28,
@@ -13297,7 +13334,7 @@
             "citations[2]": {
               "page": 38,
               "target": "key_terms[1]",
-              "record_sha256": "cf153e17d89a576c8bcd240f54121991486461705b01e2ffae07fa2a4ca5db62"
+              "record_sha256": "cc21fae8e13fb012d739b0318bce5341d60c1e9496f15ddd5615778a118200dc"
             },
             "citations[4]": {
               "page": 40,
@@ -13573,6 +13610,141 @@
               "page": 31,
               "target": "coverage[26]",
               "record_sha256": "60f495a27732c9b8e3b4060313cd9b113d92854acebc16efc49be5decb865b76"
+            },
+            "citations[83]": {
+              "page": 34,
+              "target": "coverage[1]",
+              "record_sha256": "3eadb0cc935d286317fc304f4dafa6dc545701e00e724c4c04a774f2c353bbbc"
+            },
+            "citations[84]": {
+              "page": 34,
+              "target": "coverage[11]",
+              "record_sha256": "8ef8f4cf13ff3fc08b0228dcf0bd8275dc2b822bbaeb68660417d556a3046d4e"
+            },
+            "citations[85]": {
+              "page": 34,
+              "target": "coverage[11]",
+              "record_sha256": "17b40345e469f48b4d2f288070d86452644b861d5a20e6f2077ffede584c2dc9"
+            },
+            "citations[86]": {
+              "page": 13,
+              "target": "coverage[12]",
+              "record_sha256": "75ea2303e0b2beb64bd993553bbdde5d950d2f6ddac19cec1cabfd768cf02696"
+            },
+            "citations[87]": {
+              "page": 34,
+              "target": "key_terms[12]",
+              "record_sha256": "4449a275c51c294459295823cb7fe02b6c08fb88c2454dbf5ad6d146502b6a5f"
+            },
+            "citations[88]": {
+              "page": 33,
+              "target": "coverage[4]",
+              "record_sha256": "b021a5d6e64c6f129504f3f3a6435c3ac87652a34817888b08215b1a6fde2920"
+            },
+            "citations[89]": {
+              "page": 13,
+              "target": "key_terms[12]",
+              "record_sha256": "d994ea49f7d37b8c69f55089c88ab6c09dfe833e99dbffc016215ceb6a71c3c4"
+            },
+            "citations[90]": {
+              "page": 13,
+              "target": "coverage[4]",
+              "record_sha256": "58c17a252034906bbbd0ceaed0ccf0c4e079f9f88e37b9b25a9123178e92c60a"
+            },
+            "citations[91]": {
+              "page": 34,
+              "target": "coverage[1]",
+              "record_sha256": "cbef4e5206a9d66f09a6ec5f7eca91e4ab1e6f166580f404b788edb7ead5b54f"
+            },
+            "citations[92]": {
+              "page": 34,
+              "target": "coverage[11]",
+              "record_sha256": "c5d0c69f23d60577a6f85c9d882bb3a71bedb1885533f1391e7277476adb8a09"
+            },
+            "citations[93]": {
+              "page": 34,
+              "target": "key_terms[13]",
+              "record_sha256": "792bc8b4ebaca7987836efbc19502c42b9ee5a33d7843b1181b9ec2885358639"
+            },
+            "citations[94]": {
+              "page": 34,
+              "target": "key_terms[13]",
+              "record_sha256": "ebeb0cc68f9bf5db99a7c6b42302367287bb5c1236d9829e58467a0d390d87f3"
+            },
+            "citations[95]": {
+              "page": 34,
+              "target": "key_terms[13]",
+              "record_sha256": "dc299b4cfbd09fd76cd4673ade42afbf92e56a80670106cdc05e2e93cade8abb"
+            },
+            "citations[96]": {
+              "page": 34,
+              "target": "key_terms[13]",
+              "record_sha256": "054b81a92103f4ca579c020dbc128cabc093000daa936de7c472659639f77c3a"
+            },
+            "citations[97]": {
+              "page": 36,
+              "target": "key_terms[7]",
+              "record_sha256": "5571158bb14abb0e6ceacb1d557a070150d4f33589e5997d7c050c0c3d18bd4e"
+            },
+            "citations[98]": {
+              "page": 16,
+              "target": "key_terms[7]",
+              "record_sha256": "ec6bffb8300f70026c3d3a813ec4098c936166966b6fee1e4bdc93c03ffc59ce"
+            },
+            "citations[99]": {
+              "page": 35,
+              "target": "key_terms[14]",
+              "record_sha256": "36c3cb59d68828cef064a1d0f159c748b77e50b0e52b30b21daef9b447f48ed4"
+            },
+            "citations[100]": {
+              "page": 36,
+              "target": "key_terms[14]",
+              "record_sha256": "b68d16c8b2cadcb117945f47b0c60d360b5aefd1fdbd078f51efaefa2e27b665"
+            },
+            "citations[101]": {
+              "page": 36,
+              "target": "key_terms[14]",
+              "record_sha256": "9b403d3ab576936932c692ee8e4bdd4691cbb26735ece4ffd5c38e2ea6941540"
+            },
+            "citations[105]": {
+              "page": 32,
+              "target": "coverage[3]",
+              "record_sha256": "c2ab61311e92a738e1e2e815e4e5d6c47ba6181139d6a7b9d77e5fc35d81a966"
+            },
+            "citations[106]": {
+              "page": 32,
+              "target": "key_terms[15]",
+              "record_sha256": "17b32d77c9375ad35f6e88f3446725facd3325dcd1981640c8c3ca70d8ec89b2"
+            },
+            "citations[107]": {
+              "page": 32,
+              "target": "key_terms[15]",
+              "record_sha256": "b497fec23de739186fdbab1e01d1610bf4994f85d3d9b9234c3733c8adac06fa"
+            },
+            "citations[108]": {
+              "page": 32,
+              "target": "key_terms[16]",
+              "record_sha256": "dfda8c1b9ff0c4610b0968052d8817addb59409e340e1934f9dc51580942151d"
+            },
+            "citations[109]": {
+              "page": 32,
+              "target": "key_terms[17]",
+              "record_sha256": "e617b6cabf49d1cc3cc9322a255b90a673b4df46746c05bc22c782c4157117d1"
+            },
+            "citations[110]": {
+              "page": 33,
+              "target": "coverage[17]",
+              "record_sha256": "2c9d4383ea460d87cee88f602d450692b78c37b6dfa51475021562103dc9fd8e"
+            },
+            "citations[111]": {
+              "page": 32,
+              "target": "coverage[14]",
+              "record_sha256": "051fb2714fc340da5cb9acdc62a29246fe3f001259769f91ec1a85db7c0723c7"
+            },
+            "citations[112]": {
+              "page": 33,
+              "target": "coverage[14]",
+              "record_sha256": "8fcd08d65097d594e9cc4edeea6ee87f1cd3245ab0c1614bb5d3628095d2aa9c"
             }
           }
         },
@@ -13586,10 +13758,13 @@
           "plan_effective_date": null,
           "version": "MD156_DAP/11.2024",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
+            "citations[102]",
+            "citations[103]",
+            "citations[104]",
             "citations[14]",
             "citations[15]",
             "citations[19]",
@@ -13609,6 +13784,8 @@
             "citations[52]",
             "citations[53]",
             "citations[54]",
+            "citations[80]",
+            "citations[81]",
             "citations[9]",
             "coverage[0]",
             "coverage[10]",
@@ -13668,7 +13845,7 @@
             "coverage[1]": {
               "page": 8,
               "target": "行李保障（包括手提電話、平板電腦、手提電腦）",
-              "record_sha256": "f68b0b9d69c02b1d65b8a6256e686c919dccfbfefc43b5ed3a3a64b8465dc42a"
+              "record_sha256": "ab924c3b9f7451ac23c0f0fcc02c0f4e7299ead7c2199330c5aa89c5eaec50f2"
             },
             "coverage[2]": {
               "page": 6,
@@ -13678,12 +13855,12 @@
             "coverage[3]": {
               "page": 7,
               "target": "行程改道及其他旅程阻礙",
-              "record_sha256": "5bb01843b445a33bd65586e66235b0df09e61ec04685a21bd7b2c4d2ea69a5ab"
+              "record_sha256": "7ddbbb90ac8e6d5eee6d8470d089ddba672dd6a04dfaf93f9455973cca1e3101"
             },
             "coverage[4]": {
               "page": 8,
               "target": "行李延誤",
-              "record_sha256": "11ec471ab971df4db104d2a7395e78e8c3650f395456931ed15d83ac4b7de5a8"
+              "record_sha256": "93409ec5f230c3ead055c842338fd51e1f5245ebd83ee0fb73beacf44a864f73"
             },
             "coverage[5]": {
               "page": 9,
@@ -13718,22 +13895,22 @@
             "coverage[11]": {
               "page": 8,
               "target": "行李及個人物品",
-              "record_sha256": "c15564b670563a09c0c319ecaf02850f457db29081179bf282810c2bf5cefa8b"
+              "record_sha256": "87c6a3a9ff5452fbb8727789527dd8082e35443140a480edd0138bb437912172"
             },
             "coverage[12]": {
               "page": 8,
               "target": "手提電話及電腦",
-              "record_sha256": "d6de420308bfa5aa8c53aa937f5ceb9fed7d74ace079cce0149e29e789d76e71"
+              "record_sha256": "4e315b2159c79c8a9fd4b0b53faf9605c960c5f03ec5961d164555ed867eaf49"
             },
             "coverage[13]": {
               "page": 6,
               "target": "取消旅程",
-              "record_sha256": "4e6cd430579a1c367f6dbde91a9d1bcbfac2f993d83e7cac027f06b15064642b"
+              "record_sha256": "1c6d97e1c4471fa41019e692ee7baeac8f5b674bb2bde558399cb91485e3fda0"
             },
             "coverage[14]": {
               "page": 7,
               "target": "縮短旅程 / 旅程阻礙",
-              "record_sha256": "838508c7186a8bef2b7e5fea26ad0838fcc86f80909e296969e435a501f2f13d"
+              "record_sha256": "10e54bd94129e0e95437feb39a0b1dca13037338b69a20d366fc7e14c6185710"
             },
             "coverage[15]": {
               "page": 5,
@@ -13748,7 +13925,7 @@
             "coverage[17]": {
               "page": 8,
               "target": "旅程延誤",
-              "record_sha256": "b387e7b666c12aed6e3a499d8786da5f4ab2bd9a148be506df15c6d715285fd5"
+              "record_sha256": "916e1958e840726ac7cba8787f5b8986f32eea0ef95531c8eb66c0312f6d0c2a"
             },
             "coverage[18]": {
               "page": 9,
@@ -13793,12 +13970,12 @@
             "citations[0]": {
               "page": 13,
               "target": "premium_range",
-              "record_sha256": "f6bb7f6bb8a3380b425bc3d39755f4e7a02b33610ea3da12258ac64d4d222ad2"
+              "record_sha256": "1e64ef387411959e53665651398b166e1bf23d96aaacfd166804099231133d3c"
             },
             "citations[1]": {
               "page": 3,
               "target": "key_terms[0]",
-              "record_sha256": "9f55b5d0bf8d6a8bd09eed15d4d4d683931ce8a8b5121e6591d17e0342452a92"
+              "record_sha256": "18df46183c33e3e00788f0ba43d4bf74c3a812e08e19c05becd6ef0835d38b87"
             },
             "citations[3]": {
               "page": 10,
@@ -13858,7 +14035,7 @@
             "citations[45]": {
               "page": 5,
               "target": "key_terms[5]",
-              "record_sha256": "985678ad0b1a837eafe150c6a361aff0b6d98826eaec2fb105e4d0504dcbdf08"
+              "record_sha256": "c7711a49e9bce73adfb611cbf1163b50e3e4c1d85762e34bf4378f4bbfde0ddd"
             },
             "citations[47]": {
               "page": 6,
@@ -13868,7 +14045,7 @@
             "citations[49]": {
               "page": 9,
               "target": "key_terms[7]",
-              "record_sha256": "8ae49c94510184d36739e01b93d8bd30f4fccc0a3d44d359a797cc29ea3f111f"
+              "record_sha256": "0ec82cf046825493ace2956a6e1cba59d5b7f62a4f0c440a4d26c556bd559523"
             },
             "citations[50]": {
               "page": 6,
@@ -13894,6 +14071,31 @@
               "page": 3,
               "target": "key_terms[0]",
               "record_sha256": "7fb7c362c4c5a9fd1b1786caf9709c05a054ddb4c40bf9bc2caf37af6329786d"
+            },
+            "citations[80]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "072e4fce85604d4da648bcdb319c5cb4830f85e5eb383bcff3b444477d72b14a"
+            },
+            "citations[81]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "42cc2909b84287cd5b1ae0ca5f351fc47211df5f0d9643a0dc891ef4a7d683dd"
+            },
+            "citations[102]": {
+              "page": 7,
+              "target": "coverage[3]",
+              "record_sha256": "0fd3f1be3e70f3151394431a414218d0423320f18de31aa975f81796e06c27c8"
+            },
+            "citations[103]": {
+              "page": 8,
+              "target": "coverage[3]",
+              "record_sha256": "6b19df05755713cb332d83d8f956c2d5fc394d17bcebf298de5980d218428223"
+            },
+            "citations[104]": {
+              "page": 8,
+              "target": "coverage[3]",
+              "record_sha256": "aa2ffe82d9db94a5e5177967bfa76261c8fd0981d2f7c40043f5821e5fb84d79"
             }
           }
         },
@@ -13907,7 +14109,7 @@
           "plan_effective_date": null,
           "version": null,
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[43]",
@@ -13927,6 +14129,109 @@
           }
         },
         {
+          "local_path": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf",
+          "official_url": "https://ap.bluecross.com.hk/shared/general/COVID19_Travel_202302_TC.pdf",
+          "source_url": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
+          "sha256": "bca3f0894860088547ec660c34334f1dbcf59b2834f983f7f17438be86c20bb6",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "2023-02-01",
+          "role": "other",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[113]",
+            "citations[114]",
+            "citations[115]",
+            "citations[116]",
+            "citations[117]",
+            "citations[118]",
+            "citations[119]",
+            "citations[120]",
+            "citations[121]",
+            "citations[122]",
+            "citations[123]",
+            "citations[124]",
+            "coverage[0]",
+            "coverage[13]",
+            "coverage[14]",
+            "coverage[17]",
+            "coverage[3]",
+            "coverage[9]",
+            "exclusions[4]",
+            "key_terms[18]",
+            "key_terms[5]",
+            "source_urls[6]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "官網產品頁仍連結，頁末為文件日期而非保單生效日。與一般傳染病條款分開核對，不推定優先於新簽主約。",
+          "references": {
+            "citations[113]": {
+              "page": 1,
+              "target": "key_terms[5]",
+              "record_sha256": "eaf9ad24ba631bd0d7c5abfa66e58213a592ef16a283b147146f17432afbb1f6"
+            },
+            "citations[114]": {
+              "page": 1,
+              "target": "coverage[0]",
+              "record_sha256": "402d39d2830f44fbf3422e86a761ca45b97d785f4f2af1b4765c2fc10131cea9"
+            },
+            "citations[115]": {
+              "page": 1,
+              "target": "coverage[9]",
+              "record_sha256": "f6e929e2df43f7ea6e9c43bef9278a523df6aa85e78df27df334e04d64dd1aba"
+            },
+            "citations[116]": {
+              "page": 1,
+              "target": "coverage[13]",
+              "record_sha256": "f7179c560743696811d6815a42b6f3b13d00ad91dbc713b231b0780d28e590d7"
+            },
+            "citations[117]": {
+              "page": 1,
+              "target": "coverage[14]",
+              "record_sha256": "1fd69ed5c3c3f445e70105855cb9cfc52bdd9a985ad4089ea0d5adfab1605030"
+            },
+            "citations[118]": {
+              "page": 1,
+              "target": "coverage[3]",
+              "record_sha256": "5e3e35503e32d7810a9f01786c812fd939aa408572a898dd8814e7777deeed23"
+            },
+            "citations[119]": {
+              "page": 1,
+              "target": "coverage[17]",
+              "record_sha256": "29e6ecf892a18a27ad91b90ba8657ffebf6c6585c0b6afe746321560282de4ed"
+            },
+            "citations[120]": {
+              "page": 1,
+              "target": "key_terms[18]",
+              "record_sha256": "01c8583ada607539625c2437eeff8fe5d333727f8322ab9e1a76ce7d011fbe96"
+            },
+            "citations[121]": {
+              "page": 1,
+              "target": "key_terms[18]",
+              "record_sha256": "ace86949ce426396a4067f4ad6d85b855468a5f2fabd5ca0dde397edcbff8a2d"
+            },
+            "citations[122]": {
+              "page": 1,
+              "target": "key_terms[18]",
+              "record_sha256": "72f750fad84bab11599eafb4cded1b1009baa84f65b27b1669d30e0c6658a0fb"
+            },
+            "citations[123]": {
+              "page": 1,
+              "target": "exclusions[4]",
+              "record_sha256": "01e2d6d4e6b46b04cb1ce9434f60c1b4838b7e8050b653d346d03a5447391003"
+            },
+            "citations[124]": {
+              "page": 1,
+              "target": "exclusions[4]",
+              "record_sha256": "f99bda328cc97a52eb330ec1c4c469e041a1da8ae025f4df1ab278fd8f3f9033"
+            }
+          }
+        },
+        {
           "local_path": null,
           "official_url": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
           "source_url": null,
@@ -13941,7 +14246,9 @@
           "fields": [
             "citations[40]",
             "citations[41]",
+            "citations[82]",
             "coverage[22]",
+            "key_terms[1]",
             "key_terms[2]",
             "official_buy_url",
             "source_urls[0]"
@@ -13958,6 +14265,11 @@
               "page": null,
               "target": "coverage[22]",
               "record_sha256": "5ec32ea88355945620778bb7dc898cbc672e8bc5a64cc4838b9ca7e4b90bb7b0"
+            },
+            "citations[82]": {
+              "page": null,
+              "target": "key_terms[1]",
+              "record_sha256": "3078c2944a009d79991e7a52a893ef82345de0b19d2d04231e15dc82e357efa5"
             }
           }
         },

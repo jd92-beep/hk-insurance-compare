@@ -335,8 +335,8 @@ export function resolveCoverage(products: Product[]): ResolvedCoverage {
 
   products.forEach((p, pi) => {
     const coverage = p.coverage ?? [];
-    // Keep the original Blue Cross evidence link, but prefer the complete
-    // three-tier baggage summary when both extracts from the same page exist.
+    // Both reviewed extracts refer to the same three-tier section. Display
+    // the claims requirements once and retain both links in benefit-sources.
     const hasCompleteBlueCrossBaggage = p.id === "travel-blue-cross"
       && coverage.some(row => row.item === "行李及個人物品" && row.limit.trim());
     const eligible = eligibleClaimIndices(p).coverage;

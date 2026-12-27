@@ -1,5 +1,5 @@
 import type { Product } from "../../types/insurance";
-import type { EvidenceEntry } from "../../lib/pdf-evidence.ts";
+import { currentBaggageReference, type EvidenceEntry } from "../../lib/pdf-evidence.ts";
 import { explicitBenefitTiers } from "../../lib/explicit-benefit-tiers.ts";
 import { travelBenefitTiers, type TierBreakdown } from "../../lib/travel-benefit-rows.ts";
 import { coverageKey, resolveCoverage } from "./canonical-benefits.ts";
@@ -103,8 +103,7 @@ export function compareEvidence(products: Product[]) {
     const entries = sources.map((s, i) => {
       const distinct = new Map<string, EvidenceEntry>();
       for (const entry of s.get(row.key) ?? []) {
-        const sameBaggageRow = row.key === "baggage" && products[i].id === "travel-blue-cross"
-          && entry.fingerprint === "7afe119038eb0bd5" && !!entry.review
+        const sameBaggageRow = row.key === "baggage" && currentBaggageReference(products[i].id, entry)
           && s.get(row.key)?.some(e => e.review && e.url === entry.url && e.item === "行李及個人物品"
             && row.limits[i]?.includes(e.limit.trim()));
         if (!entry.quote || !entry.limit.trim() || (!sameBaggageRow && !row.limits[i]?.includes(entry.limit.trim()))) continue;

@@ -114,6 +114,7 @@ export const PDF_DOCUMENT_HASHES: Readonly<Record<string, string>> = {
   "/docs/brochures/blue-cross-love-yourself-supplement-8f2529.pdf": "2025c0bc233cb44a7e3fff9dfb36e97943188cb62bd2afa9c4a95625823c9c2f",
   "/docs/brochures/blue-cross-s00032-a77666.pdf": "2948110422226d2fb681ead5692dae73b8b5c3a2ab1c022b5a7260f10e767734",
   "/docs/brochures/blue-cross-travel-excluded-destinations-202511.pdf": "cc2ef043eff0ac98e6c33a74ffb2f8b65af20c2605b9106aafab3cfd12f38010",
+  "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf": "bca3f0894860088547ec660c34334f1dbcf59b2834f983f7f17438be86c20bb6",
   "/docs/brochures/boc-life-hk-bestcare-pro-202607-tc.pdf": "9509a54b257cf5b9896437b6c74b12b13a6545b6ca3fd96fe3f3dd19b50f5fea",
   "/docs/brochures/boc-life-hk-ci188-bochk-en-202607.pdf": "c32dba80b3156bfbe05f980c15f256f8af4854217ab648220cd9be486c0c3a22",
   "/docs/brochures/boc-life-hk-ci188-brochure-tc.pdf": "f24b238da6c289c056a60d8b3de8d22b871aaf97cf8f29ee99cec31bc49855b9",

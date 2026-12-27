@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "ac417e4c51501152e67c23fe6d8df2d597c872ebeddf8a2a70d88c40e2ff5955",
+  "source_dataset_sha256": "323117e3a7fee24171de43b3f73ce61a65e728d3a2f3603276e37512bd4e8267",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 1838,
+    "pdfs": 1839,
     "coverage_rows": 15499,
     "entry_statuses": {
-      "literal-match": 39920,
+      "literal-match": 39964,
       "no-text": 364,
-      "external-only": 1111,
+      "external-only": 1112,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
@@ -465,7 +465,7 @@
         "source_url": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
         "document_url": "https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf",
         "scope": "香港智在遊單張（2024年11月版），單次、多次及全年保障表及保費表。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1667,7 +1667,7 @@
         "source_url": "https://www.bluecross.com.hk/en/Travel-Smart/Application",
         "document_url": "https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf",
         "scope": "Travel Smart 11/2025，含 MC222/11.2024 外遊警示批註。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1712,7 +1712,22 @@
         "source_url": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
         "document_url": "https://ap.bluecross.com.hk/Routing/document/general/ExcludedSanctionCountryList/ch",
         "scope": "藍十字旅遊保險全部計劃：不承保國家及地區，名單標示截至2025年11月，可隨時更新。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf",
+      "sha256": "bca3f0894860088547ec660c34334f1dbcf59b2834f983f7f17438be86c20bb6",
+      "bytes": 204665,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 1,
+      "pdf_metadata_date": "D:20240123165234+08'00'",
+      "text_pages": 1,
+      "version_evidence": {
+        "source_url": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
+        "document_url": "https://ap.bluecross.com.hk/shared/general/COVID19_Travel_202302_TC.pdf",
+        "scope": "官網智在遊產品頁所連結的 COVID-19 特別安排。日期早於主約，非另一套保額；須核對簽發時適用條款。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -37935,11 +37950,12 @@
         "https://www.bluecross.com.hk/ch/Travel-Smart/Information",
         "https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf",
         "https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf",
-        "https://ap.bluecross.com.hk/Routing/document/general/ExcludedSanctionCountryList/ch"
+        "https://ap.bluecross.com.hk/Routing/document/general/ExcludedSanctionCountryList/ch",
+        "https://ap.bluecross.com.hk/shared/general/COVID19_Travel_202302_TC.pdf"
       ],
       "counts": {
-        "literal-match": 105,
-        "external-only": 2
+        "literal-match": 149,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -38190,7 +38206,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "單次7日個人參考保費：尊尚 HK$462、智選 HK$248、郵輪 HK$580；2024年11月單張第13頁，與2026-12-20官網試算牌價相符。未計會員優惠，是否已含徵費未確認。",
+          "item": "單次7日個人參考保費：尊尚 HK$462、智選 HK$248、郵輪 HK$580；2024年11月單張第13頁，與2026-12-27官網試算牌價相符。未計會員優惠，是否已含徵費未確認。",
           "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -38199,7 +38215,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "尊尚計劃：單次最長180天，全年不限次數、每程最長90天。多次保障經至醒會投保，一年3次每程5或7天，出發前須預先登記；智選計劃：單次最長180天，全年不限次數、每程最長90天。多次保障經至醒會投保，一年3次每程5或7天，出發前須預先登記；郵輪計劃（單次及全年）：只設單次（最長180天）及全年（不限次數、每程最長90天），不設多次保障",
+          "item": "尊尚計劃：單次最長180天，全年不限次數、每程最長90天。多次只限個人經至醒會投保，共3程、每程5或7天，各程出發前須網上登記，須於投保日起一年內完成。；智選計劃：單次最長180天，全年不限次數、每程最長90天。多次只限個人經至醒會投保，共3程、每程5或7天，各程出發前須網上登記，須於投保日起一年內完成。；郵輪計劃（單次及全年）：只設單次（最長180天）及全年（不限次數、每程最長90天），不設多次保障。",
           "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -38208,7 +38224,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "所有計劃均適用：單次與多次旅程投保6星期或以上。全年投保6星期至75歲，獲批准及繳清相關保費可續保至80歲，超過80歲續保由藍十字全權酌情決定。未滿18歲須家長或合法監護人同意，賠償年齡按受保期起始日計。",
+          "item": "所有計劃均適用：投保人須年滿18歲。單次及多次受保人須滿6星期；全年受保年齡為6星期至75歲，獲批准及繳清相關保費可續保至80歲，超過80歲續保由藍十字全權酌情決定。未滿18歲單獨受保須家長或合法監護人同意，賠償年齡按受保期起始日計。",
           "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=38",
           "page": 38,
           "status": "literal-match",
@@ -38595,7 +38611,7 @@
         {
           "kind": "citation",
           "index": 45,
-          "item": "所有計劃均適用：疑似或確診傳染病而在旅程期間或回港後7天內被強制隔離，須連續至少24小時，每整日 HK$500，上限 HK$10,000，家居隔離不保，同一原因只可選一項住院或隔離津貼，目的地已列傳染病區域等另有不保。",
+          "item": "所有計劃均適用：疑似或確診傳染病而在旅程期間或回港後7天內被強制隔離，須連續至少24小時，每整日 HK$500，上限 HK$10,000，家居隔離不保，同一原因只可選一項住院或隔離津貼，目的地已列傳染病區域等另有不保。官網 COVID-19 特別安排列明，因該病引致的強制隔離津貼不賠。",
           "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -38631,7 +38647,7 @@
         {
           "kind": "citation",
           "index": 49,
-          "item": "尊尚計劃：高爾夫球保障上限 HK$5,000。指定一桿入洞祝捷費用另有分項限額，預繳費須因嚴重傷病未能使用及不可退款；智選計劃：高爾夫球保障上限 HK$3,000。指定一桿入洞祝捷費用另有分項限額，預繳費須因嚴重傷病未能使用及不可退款；郵輪計劃（單次及全年）：高爾夫球保障上限 HK$5,000。指定一桿入洞祝捷費用另有分項限額，預繳費須因嚴重傷病未能使用及不可退款",
+          "item": "尊尚計劃：高爾夫球上限HK$5,000，一桿入洞祝捷費分項HK$3,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。；智選計劃：高爾夫球上限HK$3,000，一桿入洞祝捷費分項HK$1,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。；郵輪計劃（單次及全年）：高爾夫球上限HK$5,000，一桿入洞祝捷費分項HK$3,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。",
           "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -38904,6 +38920,411 @@
           "item": "條款對照：指定原因與時限，不能當作可因任何原因取消。",
           "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=31",
           "page": 31,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "尊尚計劃：單次最長180天，全年不限次數、每程最長90天。多次只限個人經至醒會投保，共3程、每程5或7天，各程出發前須網上登記，須於投保日起一年內完成。；智選計劃：單次最長180天，全年不限次數、每程最長90天。多次只限個人經至醒會投保，共3程、每程5或7天，各程出發前須網上登記，須於投保日起一年內完成。；郵輪計劃（單次及全年）：只設單次（最長180天）及全年（不限次數、每程最長90天），不設多次保障。",
+          "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "尊尚計劃：單次最長180天，全年不限次數、每程最長90天。多次只限個人經至醒會投保，共3程、每程5或7天，各程出發前須網上登記，須於投保日起一年內完成。；智選計劃：單次最長180天，全年不限次數、每程最長90天。多次只限個人經至醒會投保，共3程、每程5或7天，各程出發前須網上登記，須於投保日起一年內完成。；郵輪計劃（單次及全年）：只設單次（最長180天）及全年（不限次數、每程最長90天），不設多次保障。",
+          "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "所有計劃均適用：投保人須年滿18歲。單次及多次受保人須滿6星期；全年受保年齡為6星期至75歲，獲批准及繳清相關保費可續保至80歲，超過80歲續保由藍十字全權酌情決定。未滿18歲單獨受保須家長或合法監護人同意，賠償年齡按受保期起始日計。",
+          "source": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "條款對照：行李及個人財物遺失或破損，須交列有購買日期及價值的收據正本，否則不賠。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "條款對照：第10項：購買日期及價值的收據正本。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "條款對照：第10項：運送時書面通知、航空公司事故報告及當地報警時限。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "條款對照：英文第10部分：購買逾60個月的手機，兩者取低。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：第10項按購入時間計折舊：全新至12個月扣10%，13至24個月扣20%，25至60個月扣40%，超過60個月扣70%（以英文為準）。並非一律按上限賠償。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "條款對照：第9部分除外，包括最終目的地及獨立寄運等限制。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=33",
+          "page": 33,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "所有計劃均適用：第10項按購入時間計折舊：全新至12個月扣10%，13至24個月扣20%，25至60個月扣40%，超過60個月扣70%（以英文為準）。並非一律按上限賠償。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "條款對照：英文第9部分：到達起保地點外目的地後6小時內未送回。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "條款對照：同一旅程一部手機、一部平板或手提電腦。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "條款對照：電話限1部，手提或平板電腦另合計限1部。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "所有計劃均適用：第10項：行李及個人財物遺失或破損，須交列有購買日期及價值的收據正本，否則不賠。須妥善保管，使用中的運動器材及無法解釋的損失等不保。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "所有計劃均適用：第10項：行李及個人財物遺失或破損，須交列有購買日期及價值的收據正本，否則不賠。須妥善保管，使用中的運動器材及無法解釋的損失等不保。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "所有計劃均適用：第10項：行李及個人財物遺失或破損，須交列有購買日期及價值的收據正本，否則不賠。須妥善保管，使用中的運動器材及無法解釋的損失等不保。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "所有計劃均適用：第10項：行李及個人財物遺失或破損，須交列有購買日期及價值的收據正本，否則不賠。須妥善保管，使用中的運動器材及無法解釋的損失等不保。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "尊尚計劃：高爾夫球上限HK$5,000，一桿入洞祝捷費分項HK$3,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。；智選計劃：高爾夫球上限HK$3,000，一桿入洞祝捷費分項HK$1,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。；郵輪計劃（單次及全年）：高爾夫球上限HK$5,000，一桿入洞祝捷費分項HK$3,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=36",
+          "page": 36,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "尊尚計劃：高爾夫球上限HK$5,000，一桿入洞祝捷費分項HK$3,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。；智選計劃：高爾夫球上限HK$3,000，一桿入洞祝捷費分項HK$1,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。；郵輪計劃（單次及全年）：高爾夫球上限HK$5,000，一桿入洞祝捷費分項HK$3,000。未滿18歲、職業球員、高爾夫球教練、指導員或訓練員不保。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：第16項只計起保地點外認可球場比賽或友誼賽的一桿入洞；須有見證及球場認證，祝捷限同日同場酒吧一次。嚴重傷病致未能使用的預繳球場或課程費，只按合資格消閒活動未用整日比例計，須不可退回。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=35",
+          "page": 35,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：第16項只計起保地點外認可球場比賽或友誼賽的一桿入洞；須有見證及球場認證，祝捷限同日同場酒吧一次。嚴重傷病致未能使用的預繳球場或課程費，只按合資格消閒活動未用整日比例計，須不可退回。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=36",
+          "page": 36,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：第16項只計起保地點外認可球場比賽或友誼賽的一桿入洞；須有見證及球場認證，祝捷限同日同場酒吧一次。嚴重傷病致未能使用的預繳球場或課程費，只按合資格消閒活動未用整日比例計，須不可退回。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=36",
+          "page": 36,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "條款對照：第7.3項：當地旅遊團取消的三級上限。",
+          "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "條款對照：第7.4項：超額訂票的三級上限。",
+          "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "條款對照：第7.5項：指定服務提供者倒閉。",
+          "source": "/docs/brochures/ap-travelsmart_leaflet_chi.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "條款對照：第7.1至7.5項的賠償合計不能超過第7項最高賠償額。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "所有計劃均適用：第7.3項只計出團前因承辦商破產或清盤，或行程表所列景點遭不可預測嚴重破壞而關閉。事故須發生於支付當地團費最少24小時後，且費用已預付、被沒收及不可退回。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "所有計劃均適用：第7.3項只計出團前因承辦商破產或清盤，或行程表所列景點遭不可預測嚴重破壞而關閉。事故須發生於支付當地團費最少24小時後，且費用已預付、被沒收及不可退回。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "所有計劃均適用：第7.4項須持已確認預訂及供應商書面證明。只計超額訂票致未能登車、船或機，在起保地點以外合理招致且未獲供應商或其他來源提供、補償或補貼的額外住宿及／或膳食費。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "所有計劃均適用：第7.5項：預付起保地點外住宿、私家車或汽車屋租用費後，指定供應商破產或清盤而倒閉，僅按條款補替代同類服務的合資格額外費用，亦不逾原來已付金額。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "條款對照：已知、已公布等延誤原因；第7與8項同一原因取高。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=33",
+          "page": 33,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "條款對照：縮短或改道須擇一。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "條款對照：旅程阻礙與延誤同一原因只賠較高一項。",
+          "source": "/docs/brochures/blue-cross-hk-travelsmart-policy-202511.pdf#page=33",
+          "page": 33,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "所有計劃均適用：疑似或確診傳染病而在旅程期間或回港後7天內被強制隔離，須連續至少24小時，每整日 HK$500，上限 HK$10,000，家居隔離不保，同一原因只可選一項住院或隔離津貼，目的地已列傳染病區域等另有不保。官網 COVID-19 特別安排列明，因該病引致的強制隔離津貼不賠。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "條款對照：官網 COVID-19 保障安排（2023年2月1日）：合資格旅程醫療開支。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "條款對照：官網 COVID-19 保障安排（2023年2月1日）：智在遊海外住院現金津貼按整天計。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "條款對照：官網 COVID-19 保障安排（2023年2月1日）：確診致身故或嚴重疾病引致取消。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "條款對照：官網 COVID-19 保障安排（2023年2月1日）：確診致身故或嚴重疾病引致縮短。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "條款對照：官網 COVID-19 保障安排（2023年2月1日）：行程改道損失不賠。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "條款對照：官網 COVID-19 保障安排（2023年2月1日）：旅程延誤損失不賠。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "所有計劃均適用：官網仍連結2023年2月1日 COVID-19 保障安排。按條款，旅程期間確診的合資格醫療費、海外住院津貼，以及確診致身故或嚴重疾病的合資格取消或縮短可受保。因確診而無法避免的延誤可自動延長保障最多10天，不等於賠償延誤損失。適用版本須核對簽發條款。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "所有計劃均適用：官網仍連結2023年2月1日 COVID-19 保障安排。按條款，旅程期間確診的合資格醫療費、海外住院津貼，以及確診致身故或嚴重疾病的合資格取消或縮短可受保。因確診而無法避免的延誤可自動延長保障最多10天，不等於賠償延誤損失。適用版本須核對簽發條款。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "所有計劃均適用：官網仍連結2023年2月1日 COVID-19 保障安排。按條款，旅程期間確診的合資格醫療費、海外住院津貼，以及確診致身故或嚴重疾病的合資格取消或縮短可受保。因確診而無法避免的延誤可自動延長保障最多10天，不等於賠償延誤損失。適用版本須核對簽發條款。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "所有計劃均適用：官網 COVID-19 特別安排把相關損失列為已存在情況，另有指定例外；由此引致的強制隔離現金津貼、行程改道及旅程延誤損失不賠。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "所有計劃均適用：官網 COVID-19 特別安排把相關損失列為已存在情況，另有指定例外；由此引致的強制隔離現金津貼、行程改道及旅程延誤損失不賠。",
+          "source": "/docs/brochures/blue-cross-travelsmart-covid-202302-tc.pdf#page=1",
+          "page": 1,
           "status": "literal-match",
           "flags": []
         }

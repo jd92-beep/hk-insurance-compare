@@ -35,7 +35,7 @@ test('rendered trial and table preserve example dates, amounts, sources and limi
     assert.ok(fwd.includes(`href="${get('travel-fwd').premium_sample.source}"`));
     for(const component of [TravelPlanPrices,FeaturedPremium]) {
       const blueCross=render(component,get('travel-blue-cross'));
-      for(const value of ['公開費表例子','2024年11月','2026-12-20','HK$462']) assert.ok(blueCross.includes(value),value);
+      for(const value of ['公開費表例子','2024年11月','2026-12-27','HK$462','HK$248','HK$580','未計會員優惠','是否已含徵費未確認']) assert.ok(blueCross.includes(value),value);
     }
   } finally {await vite.close();}
 });

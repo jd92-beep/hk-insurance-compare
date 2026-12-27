@@ -70,7 +70,8 @@ for (const [path, references] of files) {
               reviewedHeadings++;
             }
             if (heading) coverageHeadings++;
-            if (entry.id === "travel-blue-cross" && entry.fingerprint === "7afe119038eb0bd5") {
+            if (entry.id === "travel-blue-cross" && entry.index === 1) {
+              assert.equal(entry.fingerprint, "679c8df12f12d7f7", label);
               assert.equal(number, 8, label);
               assert.equal(heading?.map(({ start, end }) => runs[start.run].slice(start.offset, end.offset)).join(" "), "10. 行李保障");
               assert.equal(entry.quote, "賠償在旅程中 (i) 受保人一般會穿戴或攜帶及屬於");

@@ -8,7 +8,7 @@ import { Link, useSearchParams } from "react-router";
 import { Check, Copy, ExternalLink, FileText, HelpCircle, Layers, Search } from "lucide-react";
 import { useCategories, useInsuranceData, useProduct, useProductDirectory } from "@/providers/InsuranceDataProvider";
 import { categoryName, CATEGORY_ORDER } from "@/lib/categories";
-import { type EvidenceEntry, evidenceEntries, evidenceHref, resolveEvidenceFromEntries, reviewedFragments, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
+import { type EvidenceEntry, evidenceEntries, evidenceHref, resolveEvidenceFromEntries, reviewedBaggageUpdate, reviewedFragments, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 
 import PdfCenterTour from "@/components/documents/PdfCenterTour";
 import ExternalPageCue from "@/components/documents/ExternalPageCue";
@@ -154,7 +154,9 @@ export default function Documents() {
     topic === "key_terms" ? product.key_terms.includes(claim) :
     topic === "exclusions" && product.exclusions.includes(claim)
   );
-  const selected = pending ? undefined : params.has("entry") ? resolved.entry :
+  const updatedBaggage = !pending && product && resolved.status === "changed"
+    ? reviewedBaggageUpdate(product.id, entries, params) : undefined;
+  const selected = pending ? undefined : params.has("entry") ? resolved.entry ?? updatedBaggage :
     entries.find((entry) => entry.review) ?? entries.find((entry) => sourceTarget(entry.url)?.local) ?? entries[0];
   const directEntry = (params.has("entry") || pending) && !!product;
   const directSelection = directEntry ? params.toString() : null;
@@ -382,6 +384,9 @@ export default function Documents() {
               </Link>
               {selected && (
                 <>
+                  {updatedBaggage && <p role="status" className="mt-1 text-xs font-semibold text-jade">
+                    舊連結嘅摘要已補回郵輪計劃，原文仍為第 8 頁第 10 項。
+                  </p>}
                   <h2 className="mt-1 break-words font-serif text-base font-bold leading-snug text-ink sm:text-lg">{selected.item}</h2>
                   {selected.limit && <p className="mt-0.5 text-sm leading-snug text-ink-soft">{selected.limit}</p>}
                 </>

@@ -604,6 +604,20 @@ export function evidenceHref(productId: string, entry: EvidenceEntry): string {
   return `/documents?${new URLSearchParams({ product: productId, kind: entry.kind, entry: String(entry.index), ref: entry.fingerprint })}`;
 }
 
+/** This saved link and the revised baggage row point to the same heading
+ * and excerpt in the same file. Do not redirect by row number alone. */
+export function currentBaggageReference(productId: string, entry: EvidenceEntry): boolean {
+  return productId === "travel-blue-cross" && entry.kind === "coverage" && entry.index === 1
+    && entry.fingerprint === "679c8df12f12d7f7" && entry.reviewKey === "b7094e13d73740d2"
+    && entry.page === 8 && entry.review?.coverage_heading === "10. 行李保障";
+}
+
+export function reviewedBaggageUpdate(productId: string, entries: EvidenceEntry[], params: URLSearchParams): EvidenceEntry | undefined {
+  if (params.get("product") !== productId || params.get("kind") !== "coverage" ||
+      params.get("entry") !== "1" || params.get("ref") !== "7afe119038eb0bd5") return;
+  return entries.find(entry => currentBaggageReference(productId, entry));
+}
+
 export function pendingEvidenceHref(productId: string, topic: "coverage" | "key_terms" | "exclusions", claim: string): string {
   return `/documents?${new URLSearchParams({ product: productId, topic, claim })}`;
 }

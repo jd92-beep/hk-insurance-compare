@@ -20,7 +20,7 @@
 | [S00032 · 「只衛您」標準自願醫保計劃](#policy-medical-blue-cross) | 2026-01-01 | 2026-01-01 | 2026-12-20 | 名冊在列<br>名冊已覆核，見限制 |
 | [藍十字「智駕樂」汽車保險](#policy-motor-blue-cross)<br>條款版本：VAP2510A、VAP2510B<br>小冊子版本：MD220_DAP/10.2025 | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
 | [「愛・寵物」保險計劃](#policy-pet-blue-cross)<br>條款版本：PCP/05/2024<br>小冊子版本：MD195_DAP/11.2025 | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
-| [「智在遊」旅遊保險](#policy-travel-blue-cross)<br>條款版本：Travel Smart (11/2025)<br>小冊子版本：MD156_DAP/11.2024 | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
+| [「智在遊」旅遊保險](#policy-travel-blue-cross)<br>條款版本：Travel Smart (11/2025)<br>小冊子版本：MD156_DAP/11.2024 | 未列明 | — | 2026-12-27 | 已覆核，見限制 |
 
 <a id="policy-accident-blue-cross"></a>
 
@@ -282,27 +282,28 @@
 ## 「智在遊」旅遊保險
 
 - 產品 ID：`travel-blue-cross` · 類別：travel
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-26
-- 產品版本：智在遊單張 11/2024，保單 11/2025 及 MC222/11.2024 批註；不承保地區名單 11/2025
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-27
+- 產品版本：智在遊單張 11/2024，保單 11/2025 及 MC222/11.2024 批註；不承保地區名單 11/2025；官網 COVID-19 保障安排 2023-02-01
 - 官方產品頁：[來源 1](https://www.bluecross.com.hk/ch/Travel-Smart/Application)
-- [premium_sample](https://www.bluecross.com.hk/en/Travel-Smart/Application) · 2026-12-20 · 單次7日（2027-01-11至17），1名旅客、無附加保障，官網顯示標準牌價。（3 行；假設詳見 JSON）
+- [premium_sample](https://www.bluecross.com.hk/en/Travel-Smart/Application) · 2026-12-27 · 單次7日（2027-01-11至17），1名旅客、無附加保障，官網顯示標準牌價。（3 行；假設詳見 JSON）
 
 **本次變更**
 
-- 27項保障核對三欄及保單定義，分清5／6／10小時、取消期限、90日、指定活動、地區及支持文件。原標註連結實測左欄『10. 行李保障』；七日官網單人牌價與保費表相符。 英文年齡及活動條件；補旅程取消後其他保障、文件、醫療排除、未滿10歲錢財、家居暴力痕跡及9座租車限制，將38項跨單張與保單對照連至原文。 保留第10項行李保障舊連結，手機與平板／電腦改為指定分項。業餘運動補齊中英文運動限制、除外及語言優先條件。
+- 27項保障核對三欄及保單定義，分清5／6／10小時、取消期限、90日、指定活動、地區及支持文件。原標註連結實測左欄『10. 行李保障』；七日官網單人牌價與保費表相符。 英文年齡及活動條件；補旅程取消後其他保障、文件、醫療排除、未滿10歲錢財、家居暴力痕跡及9座租車限制，將38項跨單張與保單對照連至原文。 保留第10項行李保障舊連結，手機與平板／電腦改為指定分項。業餘運動補齊中英文運動限制、除外及語言優先條件。 2026-12-27：重新核對官網三級七日牌價、單張、保單連批註及不承保地區名單，另核對 COVID-19 保障安排。分開級別及保障期，補足郵輪行李、收據及折舊、投保人年齡、高爾夫限制、旅程阻礙各分項及互斥條件。
 
 **限制及待確認**
 
-- 試算未問歲數或目的地，不當日本或30／60歲報價，是否包括徵費及優惠資格另核。2022舊單張限額、未列CFAR及未列盜用保障不作現行受保結論。
+- 試算未問歲數或目的地，不當日本或30／60歲報價，是否包括徵費及優惠資格另核。2022舊單張限額、未列CFAR及未列盜用保障不作現行受保結論。 2026-12-27：官網匿名試算無年齡或目的地輸入，不是個別30歲或60歲報價；未確認是否含徵費。官網仍連結的 COVID-19 安排早於主約，不假定取代簽發條款。比較網站舊表不作保額依據。
 
 **文件及來源**
 
 | 類型／認可編號 | 官方文件／來源 | 版本及生效日期 | 查閱／來源狀態 | 涉及欄位及頁數 |
 | --- | --- | --- | --- | --- |
-| 條款<br>— | [官方文件](https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf)<br>[來源頁](https://www.bluecross.com.hk/en/Travel-Smart/Application) | 文件版本：Travel Smart (11/2025)<br>文件生效：未列明<br>內文頁腳標示11/2025；包括另有代碼MC222/11.2024的附加條款，未列生效日。 | 查閱：2026-12-20<br>核對時與官網相符 | 欄位：citations[10]、citations[11]、citations[12]、citations[13] 等 91 項，詳見 JSON<br>頁：2、6、8、9 等 22 項，詳見 JSON |
-| 小冊子<br>— | [官方文件](https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf)<br>[來源頁](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：MD156_DAP/11.2024<br>文件生效：未列明<br>第1頁標2024年11月生效，只有月份，日子未列；以保單條款為準。 | 查閱：2026-12-20<br>核對時與官網相符 | 欄位：citations[0]、citations[14]、citations[15]、citations[19] 等 57 項，詳見 JSON<br>頁：3、5、6、7 等 9 項，詳見 JSON |
-| 其他文件<br>— | [官方文件](https://ap.bluecross.com.hk/Routing/document/general/ExcludedSanctionCountryList/ch)<br>[來源頁](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：未列明<br>文件生效：未列明<br>第1頁列不受保國家地區；清單可能變更，未列版本及生效日。 | 查閱：2026-12-20<br>核對時與官網相符 | 欄位：citations[43]、exclusions[3]、source_urls[5]<br>頁：1 |
-| 網頁<br>— | [外部來源](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[40]、citations[41]、coverage[22]、key_terms[2] 等 6 項，詳見 JSON<br>頁：— |
+| 條款<br>— | [官方文件](https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf)<br>[來源頁](https://www.bluecross.com.hk/en/Travel-Smart/Application) | 文件版本：Travel Smart (11/2025)<br>文件生效：未列明<br>內文頁腳標示11/2025；包括另有代碼MC222/11.2024的附加條款，未列生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[100]、citations[101]、citations[105]、citations[106] 等 126 項，詳見 JSON<br>頁：2、6、8、9 等 24 項，詳見 JSON |
+| 小冊子<br>— | [官方文件](https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf)<br>[來源頁](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：MD156_DAP/11.2024<br>文件生效：未列明<br>第1頁標2024年11月生效，只有月份，日子未列；以保單條款為準。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[0]、citations[102]、citations[103]、citations[104] 等 62 項，詳見 JSON<br>頁：3、5、6、7 等 9 項，詳見 JSON |
+| 其他文件<br>— | [官方文件](https://ap.bluecross.com.hk/Routing/document/general/ExcludedSanctionCountryList/ch)<br>[來源頁](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：未列明<br>文件生效：未列明<br>第1頁列不受保國家地區；清單可能變更，未列版本及生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[43]、exclusions[3]、source_urls[5]<br>頁：1 |
+| 其他文件<br>— | [官方文件](https://ap.bluecross.com.hk/shared/general/COVID19_Travel_202302_TC.pdf)<br>[來源頁](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：2023-02-01<br>文件生效：未列明<br>官網產品頁仍連結，頁末為文件日期而非保單生效日。與一般傳染病條款分開核對，不推定優先於新簽主約。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[113]、citations[114]、citations[115]、citations[116] 等 22 項，詳見 JSON<br>頁：1 |
+| 網頁<br>— | [外部來源](https://www.bluecross.com.hk/ch/Travel-Smart/Application) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[40]、citations[41]、citations[82]、coverage[22] 等 8 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bluecross.com.hk/ch/Travel-Smart/Information) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[2]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bluecross.com.hk/en/Travel-Smart/Application) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_sample、source_urls[1]<br>頁：— |
 

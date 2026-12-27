@@ -384,3 +384,80 @@ test('SmartHome Plus direct separates cash from cards and keeps section-specific
     assert.match(v, /空置逾30日.*批註.*立即書面通知.*30日內/);
   assert.ok(p.key_terms.some(v => /一般索償.*31日/.test(v)));
 });
+
+test('Blue Cross family prices follow the accompanying adult, not the child tier', () => {
+  const p = get('accident-blue-cross');
+  const child = scoped(p, p.key_terms[1], 'term');
+  assert.ok(child.every(t => /子女只可投保計劃1.*成人只可選計劃2至4/.test(t)));
+  const notes = scoped(p, p.premium_notes, 'premium-note');
+  assert.match(notes[0], /不能與配偶或子女同保/);
+  assert.doesNotMatch(notes[0], /1,896|1,536|4,596/);
+  assert.deepEqual(notes.slice(1).map(t => t.match(/個人加2名子女HK\$([\d,]+)/)[1]), ['1,536', '2,016', '2,496']);
+  assert.deepEqual(notes.slice(1).map(t => t.match(/夫婦加3名子女HK\$([\d,]+)/)[1]), ['2,856', '3,720', '4,596']);
+  assert.ok(scoped(p, p.coverage[8].limit).every(t => /單耳15%.*雙耳.*確認/.test(t)));
+});
+
+test('MaidSafe: separate bundled prices, disability window and missing-document deadline', () => {
+  const p = get('domestic-helper-blue-cross');
+  const [a, b, c] = scoped(p, p.premium_notes, 'premium-note');
+  assert.doesNotMatch(a, /千足金|藍鑽石/);
+  assert.match(b, /千足金.*1,530.*藍鑽石.*1,746.*合計原價/);
+  assert.match(c, /千足金.*1,800.*藍鑽石.*2,034.*合計原價/);
+  const costs = scoped(p, p.coverage[3].limit);
+  assert.equal(costs[0], '不適用');
+  assert.ok(costs.slice(1).every(t => /每宗傷病.*365天.*不是每次手術/.test(t)));
+  const followUp = p.key_terms.find(t => t.includes('補交資料另計時'));
+  assert.ok(scoped(p, followUp, 'term').every(t => /發信日起計30天.*放棄/.test(t)));
+});
+
+
+test('LovePet: show the English behavioural-treatment carveout only with the eligible tier', () => {
+  const p = get('pet-blue-cross');
+  const [a, b, c] = scoped(p, p.coverage[5].limit);
+  assert.match(a, /1,500.*不保。.*例外.*受傷直接導致.*獸醫診斷.*培訓費/);
+  for (const excluded of [b, c]) {
+    assert.match(excluded, /^不適用/);
+    assert.doesNotMatch(excluded, /例外|1,500/);
+  }
+  assert.ok(p.citations.some(e => e.claim_field === 'coverage[5]' && e.page === 3 && /notwithstanding\s*exclusion \(f\)/i.test(e.quote)));
+  assert.match(p.exclusions[1], /20公斤或以上/);
+  assert.match(p.key_terms[8], /90天.*疫苗除外.*5年/);
+});
+
+test('BOCG home: isolation definition and card channel stay scoped to basic tiers', () => {
+  const p = get('home-boc-group-insurance');
+  const quarantine = scoped(p, p.coverage.find(c => c.item === '傳染病隔離現金津貼').limit);
+  const notes = scoped(p, p.premium_notes, 'premium-note');
+  for (const i of [0, 1, 2]) {
+    assert.match(quarantine[i], /大流行警戒.+政府.+24小時/);
+    assert.match(notes[i], /青年卡.+75折.+2026年12月31日/);
+  }
+  assert.doesNotMatch(notes[3], /青年卡/);
+  assert.ok(!quarantine[3]);
+});
+
+test('BOCG accident: unlimited evacuation is not a flight home after treatment', () => {
+  const p = get('accident-boc-group-insurance');
+  const evacuation = p.coverage.find(c => c.item === '緊急護送');
+  const returns = p.coverage.find(c => c.item === '治療後護送');
+  assert.equal(scoped(p, evacuation.limit).length, 5);
+  for (const value of scoped(p, evacuation.limit)) assert.match(value, /不設限額.+醫院/);
+  for (const value of scoped(p, returns.limit)) {
+    assert.match(value, /單程固定班次經濟客位機票一張.+原居地/);
+    assert.doesNotMatch(value, /返港|不設限額/);
+  }
+});
+
+test('BOCG motor: HK example stays with comprehensive; mainland limits are add-ons', () => {
+  const p = get('motor-boc-group-insurance');
+  const [tpl, full] = scoped(p, p.premium_notes, 'premium-note');
+  for (const note of [tpl, full]) assert.match(note, /未取得30或60歲價格.+不適用於港粵通/);
+  assert.doesNotMatch(tpl, /FREED|3,513/);
+  assert.match(full, /FREED.+60%.+3,513.60.+不是個人報價/);
+  assert.equal(p.premium_available, false);
+  for (const check of [/交強險.+180,000.+18,000.+100/, /48小時.+立即通知/, /30天.+168.+269.+全座/, /全年.+1,818.+3,019.+全座/]) {
+    const row = p.key_terms.find(s => s.includes('另購港粵通') && check.test(s));
+    assert.ok(row, String(check));
+    for (const value of scoped(p, row, 'term')) assert.match(value, check);
+  }
+});

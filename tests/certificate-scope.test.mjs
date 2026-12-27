@@ -22,10 +22,21 @@ test('independent non-VHIS policies keep distinct claims, application routes and
     assert.equal(summary.includes('120小時'), ci188);
     assert.equal(summary.includes('複雜手術'), ci188);
     assert.equal(summary.includes('180日'), !ci188);
+    assert.equal(summary.includes('M6.w'), ci188);
+    const terms = p.key_terms.map(t => scopePlanText(t, tier, choices, 'term')?.text).join(' ');
+    assert.equal(terms.includes('提前30日書面通知'), ci188);
+    assert.equal(terms.includes('終止摯危疾多重附加利益保障'), !ci188);
+    assert.ok(terms.includes('退保日起6個月'));
+    const deadline = /當日起(\d+)日內提出索償/.exec(terms);
+    assert.equal(deadline?.[1], ci188 ? '30' : '90');
+    assert.ok(terms.includes('接獲通知後6個月'));
+    assert.equal(summary.includes('未支付的持續支援餘額'), ci188);
     const price = scopePlanText(p.premium_notes, tier, choices, 'premium-note')?.text ?? '';
     assert.equal(price.includes('80,000'), ci188);
     assert.equal(price.includes('78,000'), !ci188);
     assert.equal(price.includes('50歲'), ci188);
+    assert.match(price, /不保證不變/);
+    assert.match(price, /保費徵費另收/);
   }
   assert.equal(purchaseUrl(withPlanDestination(p, 'unknown')), undefined);
 });

@@ -136,6 +136,54 @@ test('Bowtie monthly-only: never rank as annual, and keep the four columns in th
   assert.equal(premiumAnchor({[cert]:{...proofs[cert],period:'annual'}}, cert, urls.get(cert), 30), null);
   assert.equal(standardPremiumBasis('S00023'), '非吸煙者');
 });
+test('bolttech: annual limit links select the combined benefit, not a general limits heading', () => {
+  const standard = registry.standard_plans.find(p => p.cert_base === 'S00012');
+  const s = wordingAnchor(standard.cert_no, standard.plan_doc_url);
+  assert.equal(s.page, 31);
+  assert.equal(s.quote.replace(/\s/g, ''), '保障項目(a)–(l)的每年保障限額每保單年度$420,000');
+  const levels = registry.flexi_products.find(p => p.cert_base === 'F00078').levels;
+  const limits = new Map([
+    ['F00078-01-000-01', '450,000'], ['F00078-01-001-01', '510,000'],
+    ['F00078-02-000-01', '530,000'], ['F00078-02-001-01', '650,000'],
+    ['F00078-03-000-01', '670,000'], ['F00078-03-001-01', '870,000'],
+  ]);
+  assert.equal(levels.length, limits.size);
+  for (const {cert_no: cert, plan_doc_url: url} of levels) {
+    const cap = limits.get(cert);
+    assert.ok(cap, cert);
+    const end = cert.includes('-001-') ? 5 : 4;
+    const expected = '1.基本保障(a)–(l)項及2.升級保障(1)–(' + end +
+      ')項合計的每年保障限額•75歲以下：無•75歲或以上：每保單年度$' + cap;
+    for (const age of [74, 75]) {
+      const marker = wordingAnchor(cert, url, undefined, age);
+      assert.equal(marker.page, 41);
+      assert.equal(marker.quote.replace(/\s/g, ''), expected);
+    }
+    assert.equal(wordingAnchor(cert, standard.plan_doc_url), null);
+  }
+});
+
+test('bolttech: all seven schedules require the exact renewal mark from age 81', () => {
+  const levels = [
+    registry.standard_plans.find(p => p.cert_base === 'S00012'),
+    ...registry.flexi_products.find(p => p.cert_base === 'F00078').levels,
+  ];
+  assert.equal(levels.length, 7);
+  for (const {cert_no: cert, premium_doc_url: url} of levels) {
+    const source = read(folder + cert.slice(0,6) + '.json');
+    for (let age = 0; age < 100; age++) {
+      const row = premiumAnchor(source, cert, url, age);
+      assert.ok(row, cert + ' age ' + age);
+      assert.equal(!!row.renewalOnly, age > 80);
+    }
+    for (const age of [80, 81]) {
+      const copy = structuredClone(source[cert]);
+      copy.rows[age][1] = copy.rows[age][1].replace(/^8[01]\*?/, age === 81 ? '81' : '80*');
+      assert.equal(premiumAnchor({[cert]: copy}, cert, url, age), null);
+    }
+  }
+});
+
 test('S00012: annual/monthly pairs and 8 company guide discrepancies never cross sex, age or period', () => {
   const proofs = read(folder + 'S00012.json');
   const cert = 'S00012-01-000-03';
@@ -181,6 +229,9 @@ test('BOC Life: match disjoint child prices by visual row only; adult rates dist
   assert.equal('smokerRates' in at(17), false);
   assert.deepEqual(at(30).smokerRates, ['HK$2,978.00', 'HK$3,586.00']);
   assert.deepEqual(at(60).rates, ['HK$8,830.00', 'HK$8,663.00']);
+  for (const age of [18, 80, 81, 99]) assert.equal(at(age).renewalOnly, age > 80);
+  const stale = { ...proofs[cert], lastApplicationAge: 81 };
+  assert.equal(premiumAnchor({[cert]: stale}, cert, urls.get(cert), 81), null);
   const { quote, selection } = at(11);
   const labels = quote.split(' ');
   const make = (str, x, y) => ({str, width: 8, height: 8, transform: [8,0,0,8,x,y]});
@@ -214,6 +265,32 @@ test('BOC: both infant ages share the first row; bilingual duplicates are not se
     [30, '30 2,323 2,928 30 2,323 2,929']]) {
     const altered = { [cert]: { ...entry, start: age, rows: [[1, bad]] } };
     assert.equal(premiumAnchor(altered, cert, entry.officialUrl, age), null);
+  }
+});
+
+test('BOCGI: only printed starred ages 81–99 are renewals; all levels include both addenda', () => {
+  const levels = [
+    registry.standard_plans.find(p => p.cert_base === 'S00035'),
+    ...registry.flexi_products.find(p => p.cert_base === 'F00028').levels,
+  ];
+  assert.equal(levels.length, 9);
+  for (const {cert_no: cert, plan_doc_url: policy, premium_doc_url: price} of levels) {
+    for (let age = 0; age < 100; age++) {
+      const anchor = premiumAnchor(proofs, cert, price, age);
+      assert.ok(anchor);
+      assert.equal(!!anchor.renewalOnly, age > 80, cert + ' age ' + age);
+    }
+    for (const age of [80, 81]) {
+      const copy = structuredClone(proofs[cert]);
+      copy.rows[age][1] = copy.rows[age][1].replace(/^8[01]\*?/, age === 81 ? '81' : '80*');
+      assert.equal(premiumAnchor({[cert]: copy}, cert, price, age), null);
+    }
+    const notes = wordingSupplements(cert, policy);
+    assert.deepEqual(notes.map(n => n.effectiveDate), ['2022-03-01', '2023-04-01']);
+    for (const note of notes) {
+      assert.equal(note.page, 1);
+      assert.ok(note.officialUrl.includes('/' + cert.slice(0, 6) + '/'));
+    }
   }
 });
 
@@ -378,6 +455,25 @@ test('different entry ages have separate Blue Cross pages and 99/100 conflicts a
     assert.deepEqual([rate.min, rate.max], [236625, 331273]);
     assert.equal(lowerFlexiPremium(rate), null);
     assert.ok(!flexiAt(schedules, 'F00043-01-000-02', age).disputed);
+  }
+});
+
+test('BOC Life: issuer supplements stay with the current full certificate and the physical PDF page', () => {
+  const levels = [
+    registry.standard_plans.find(p => p.cert_base === 'S00022'),
+    ...registry.flexi_products.find(p => p.cert_base === 'F00057').levels,
+  ];
+  assert.equal(levels.length, 5);
+  for (const {cert_no: cert, plan_doc_url: policy} of levels) {
+    const notes = wordingSupplements(cert, policy);
+    assert.deepEqual(notes.map(n => [n.page, n.effectiveDate]), cert.startsWith('S')
+      ? [[3, '2021-09-27'], [4, '2023-03-26']] : [[13, '2023-03-26']]);
+    for (const note of notes) {
+      assert.equal(new URL(note.officialUrl).hostname, 'www.boclife.com.hk');
+      assert.ok(note.localUrl.includes(cert.slice(0,6).toLowerCase()));
+      assert.match(note.quote, /增值稅|醫院/);
+    }
+    assert.deepEqual(wordingSupplements(cert, levels.find(l => l.cert_no !== cert).plan_doc_url), []);
   }
 });
 

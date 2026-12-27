@@ -7,6 +7,8 @@ import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
 import { vhisLevelRows, levelOf } from "../src/lib/vhis-levels.ts";
 import { premiumAnchor } from "../src/lib/vhis-premium-anchors.ts";
 import { standardAt, flexiAt } from "../src/lib/vhis-premium.ts";
+import { promoDisplay } from "../src/lib/premium-display.ts";
+import { premiumExamples } from "../src/lib/premium-sample.ts";
 import { premiumSourceLinks } from "../src/lib/premium-source-links.ts";
 
 const read = path => JSON.parse(readFileSync(path, "utf8"));
@@ -44,6 +46,24 @@ test("FWD conflicting cancellation carve-outs link the actual contract clauses a
   assert.ok(p.exclusions.some(s => /1\.18至1\.30.*1\.1至1\.17.*確認/.test(s)));
   assert.ok(p.key_terms.some(s => /1\.8.*1\.7.*核實/.test(s)));
   assert.ok(p.citations.some(c => c.quote.includes("1.1-1.17") && c.url === p.official_buy_url));
+});
+
+test("MyTravel issuer: deadlines and permanent disablement are not the same clock, nor is the group offer a solo rate", () => {
+  const p = get("travel-bolttech"), tiers = comparableTiers(p);
+  assert.deepEqual(p.premium_sample.rows.map(r => r.noAge), [207,292,440,1403,2063,3713]);
+  assert.ok(p.premium_sample.rows.every(row => premiumSourceLinks(p,p.premium_sample)(row,"noAge")));
+  for (const tier of tiers) {
+    const terms = p.key_terms.map(t => scopePlanText(t, tier, tiers, "term")?.text).join(" ");
+    assert.match(terms, /須負責的期間終結後60日.*損失日起一年/);
+    assert.match(terms, /15日內仍未發出索償表格/);
+    assert.match(terms, /連續維持12個月/);
+    assert.equal(terms.includes("起算點未明"), !tier.name.startsWith("經濟"));
+    assert.match(scopePlanText(p.premium_notes, tier, tiers, "premium-note").text, /未連保費徵費.*並無套用於示例/);
+  }
+  const offer = promoDisplay(p, new Date("2026-12-31T15:59:59Z"));
+  assert.equal(offer.present, true);
+  assert.match(offer.note, /多名受保人.*單人表價未套用/);
+  assert.equal(promoDisplay(p, new Date("2026-12-31T16:00:00Z")).present, false);
 });
 
 test("FWD brochure tariffs are not live quotes, promotional prices or inclusive of the levy", () => {
@@ -393,6 +413,35 @@ test("FWD Pet Care matches its carrier, with selected-tier costs, restrictions a
       assert.match(text("緊急寄養費用"), /最多5日.*50%.*超過4日/);
       assert.match(text("自選附加醫療費用"), /保險期內獸醫診所手術或住院.*須相關第1D項應付額耗盡後方可賠付.*20%共同保險/);
     }
+  }
+});
+
+test("Pet Care: claims, replacement and promotional clawback stay attached to both listings", () => {
+  for (const id of ["pet-bolttech", "pet-fwd"]) {
+    const p = get(id);
+    assert.equal(p.premium_sample.checked, p.premium_trials[0].checked);
+    const at = time => premiumExamples(p, undefined, new Date(time));
+    const before = at("2026-12-31T15:59:59Z");
+    const after = at("2026-12-31T16:00:00Z");
+    assert.equal(before.length, 3);
+    assert.match(before[1].scenario, /20PET/);
+    assert.match(before[1].trialOffer.source, /tnc_petcare_20pet\.pdf$/);
+    assert.deepEqual(after, [before[0], before[2]]);
+    assert.match(after[1].scenario, /松鼠狗/);
+    assert.deepEqual(after[1].rows.map(row => row.noAge), [1411.41, 3697.69, 6857.85]);
+    assert.ok(p.key_terms.some(t => /主診獸醫均須填妥並簽署/.test(t)));
+    assert.ok(p.key_terms.some(t => /索償信、傳票.*立即轉交.*切勿自行回覆/.test(t)));
+    assert.ok(p.key_terms.some(t => /12個曆月.*仲裁/.test(t)));
+    const replacement = p.key_terms.findIndex(t => t.includes("更換同一物種一次"));
+    assert.match(p.key_terms[replacement], /書面確認.*等候期.*兩隻合計不可超過/);
+    const pages = i => p.citations.filter(c => c.claim_field === "key_terms[" + i + "]");
+    assert.deepEqual(pages(replacement).map(c => c.page), [9, 10]);
+    const promo = p.key_terms.findIndex(t => t.includes("20PET優惠"));
+    assert.match(p.key_terms[promo], /簽發日起9個月.*扣回保費折扣.*折前/);
+    assert.ok(pages(promo).some(c => c.page === 3 && /within9monthsfromthepolicyissuedate/i.test(c.quote.replace(/\s/g, ''))));
+    const links = clauseSourceLinks(p).key_terms;
+    assert.ok(links[replacement].exact && links[replacement].related?.length);
+    assert.ok(links[promo].exact);
   }
 });
 

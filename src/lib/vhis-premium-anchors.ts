@@ -126,6 +126,23 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
         index !== 0 || entry.start !== 0 || entry.rows.length !== 100 || age > 99 ||
         columns[ageCell] !== String(age) + (age > entry.lastApplicationAge ? "*" : "")) return null;
   }
+  // Bolttech's Flexi schedules repeat the 81–99 renewal stars on both
+  // annual and monthly pages. Check the printed age in the correct half.
+  if (/^F00078-0[123]-00[01]-01$/.test(cert) &&
+      (entry.format !== "male-age-female-left" || entry.lastApplicationAge !== 80 ||
+       entry.start !== 0 || entry.rows.length !== 100 || age > 99 || index !== 0 ||
+       columns[age < 50 ? 1 : 0] !== String(age) + (age > 80 ? "*" : ""))) return null;
+  // BOCGI prints the renewal-only asterisk on both halves of its
+  // bilingual Standard table, and once in each Flexi row. The infant
+  // band (15 days to age 1) is a shared, unstarred line.
+  if (/^(?:S00035-01-000|F00028-01-00[0-7])-02$/.test(cert)) {
+    const standard = cert.startsWith("S");
+    if (entry.format !== (standard ? "bilingual-age-male-female" : "age-male-female") ||
+        entry.period !== "annual" || entry.lastApplicationAge !== 80 || entry.renewalOnly ||
+        index !== 0 || entry.start !== 0 || entry.rows.length !== 100 || age > 99) return null;
+    const label = String(age) + (age > entry.lastApplicationAge ? "*" : "");
+    if (age > 1 && (columns[0] !== label || (standard && columns[3] !== label))) return null;
+  }
   if (entry.format === "entry-sex-annual-monthly") {
     // Zurich -02: table I and II have the same ages, not the same
     // application cohort. Several levels start table II mid-page.
@@ -470,14 +487,14 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
     // S00012 prints male annual/monthly, THEN female annual/monthly.
     // The infant footnote is a separate PDF text object.
     const label = columns.splice(0, age === 0 ? 2 : 1).join("");
-    if (entry.period !== "annual" || label !== (age === 0 ? "0#" : String(age) + (age > 80 ? "*" : "")) ||
+    if (cert !== "S00012-01-000-03" || entry.lastApplicationAge !== 80 || entry.period !== "annual" || label !== (age === 0 ? "0#" : String(age) + (age > 80 ? "*" : "")) ||
         columns.length !== 4 || !columns.every(s => /^\d{1,3}(?:,\d{3})*$/.test(s))) return null;
     // Age 4 is also a suffix of 14 with identical amounts. Match the adjacent
     // half-row on the same baseline, selecting only the intended five cells.
     const right = age > 0 && age < 50 ? cohort?.rows[age + 50 - cohort.start] : undefined;
     if (age > 0 && age < 50 && (!right || right[0] !== page || parseInt(right[1], 10) !== age + 50)) return null;
     return { ...entry, page, quote: right ? quote + " " + right[1] : quote, ageLabel: String(age),
-      selection: right ? { firstCell: 0, cellCount: 5 } : undefined, bySex: true,
+      selection: right ? { firstCell: 0, cellCount: 5 } : undefined, bySex: true, renewalOnly: age > 80,
       rates: [symbol + columns[0], symbol + columns[2]], monthlyRates: [symbol + columns[1], symbol + columns[3]] };
   }
   if (entry.format === "attained-annual-monthly") {
@@ -523,8 +540,11 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
       !columns.slice(0, 3).every((value, i) => value === columns[i + 3]) ||
       ![male, female].every(value => new RegExp("^" + amount + "$").test(value))) return null;
     return { ...entry, page, quote, ageLabel: String(age), selection: { firstCell: 3, cellCount: 3 },
+      renewalOnly: entry.renewalOnly || (entry.lastApplicationAge != null && age > entry.lastApplicationAge),
       bySex: true, rates: [symbol + male, symbol + female] };
   }
+  if (cert === "S00022-01-000-02" && (entry.format !== "age-smoking-by-period" ||
+      entry.lastApplicationAge !== 80 || entry.renewalOnly || age > 99)) return null;
   if (entry.format === "age-smoking-by-period" && age < 18) {
     const [label, male, female] = columns;
     if (entry.period !== "annual" || columns.length !== 9 ||

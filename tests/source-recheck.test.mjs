@@ -411,6 +411,14 @@ test("SmartPro Drive: distinct fee caps, EV owner conditions and signed A/B endo
   const tiers = comparableTiers(p);
   const [comprehensive, thirdParty] = tiers.map(t => scopePlanText(p.coverage[10].limit, t, tiers).text);
   assert.match(comprehensive, /不包零件.*停車場.*無法即場修理/);
+  const details = index => scopePlanText(p.coverage[index].limit, tiers[0], tiers).text;
+  assert.match(details(7), /玻璃、充電器本身及車匙.*不計入.*不適用網約車/);
+  assert.match(details(9), /車窗玻璃/);
+  assert.match(details(11), /事故發生後超過48小時.*發現被盜後48小時/);
+  for (const tier of tiers) {
+    assert.match(scopePlanText(p.key_terms[16], tier, tiers, 'term').text, /25至69歲.*視聽要求/);
+  }
+  for (const page of [2, 32, 34]) assert.ok(supp.get(7).some(x => x.page === page));
   assert.match(thirdParty, /熱線服務.*不含維修及拖車費用保障/);
   assert.doesNotMatch(thirdParty, /不包零件|停車場|無法即場修理/);
   assert.match(p.coverage[13].limit, /公共或私人/);
@@ -428,6 +436,18 @@ test("BOCHK travel: V06 cancellation and delay clocks do not leak into each othe
   const c = p.coverage;
   const links = coverageSupplementLinks(p);
   assert.equal(c.length, 39);
+  const tiers = comparableTiers(p);
+  assert.match(c[12].limit, /額外費用不包括補領駕駛執照及公共交通票據/);
+  assert.ok(links.get(12).some(x => x.page === 58 && /駕駛執照/.test(x.summary)));
+  assert.match(c[13].limit, /冬季運動、水上運動/);
+  const child = p.key_terms.find(t => t.includes("非全家免費"));
+  for (const [index, tier] of tiers.entries()) {
+    assert.equal(!!scopePlanText(child, tier, tiers, "term"), index < 2);
+    assert.match(scopePlanText(p.premium_notes, tier, tiers, "premium-note").text, /25%.*50%.*登入後/);
+  }
+  assert.doesNotMatch(p.premium_notes, /MERRY|6折/);
+  assert.equal(promoDisplay(p, new Date("2026-12-31T15:59:59Z")).code, "MERRY");
+  assert.equal(promoDisplay(p, new Date("2026-12-31T16:00:00Z")).present, false);
   assert.match(c[0].limit, /至少佔全身表面積10%.*並非一律賠100%/);
   assert.match(c[3].limit, /12個月.*超過80歲.*6星期至17歲.*全程由成人/);
   assert.ok(links.get(3).some(x => x.page === 13 && /獨立投保/.test(x.summary)));
@@ -510,7 +530,17 @@ test('BOCGI helper: employer liability, fidelity discovery, termination and CI u
   const p = product('domestic-helper-boc-group-insurance');
   const links = coverageSupplementLinks(p);
   assert.match(p.coverage[12].limit, /發現.*24小時內報警.*終止合約後7天內/);
-  assert.match(p.coverage[14].limit, /扣除第2項已賠款.*復效較後者首90日/);
+  assert.match(p.coverage[14].limit, /扣除第2項已賠款.*受保人生效日期或保單最後復效日期較後者首90日/);
+  for (const i of [1, 2, 3]) {
+    assert.match(p.coverage[i].limit, /保單生效日（首個保險期起始日）起等候15天.+意外/);
+    assert.ok(links.get(i)?.some(x => x.page === 50));
+  }
+  assert.match(p.coverage[13].limit, /75歲或以上.+75歲以上/);
+  assert.match(p.coverage[7].limit, /連續超過30天無人居住/);
+  assert.ok(links.get(7)?.some(v => v.page === 11));
+  assert.ok(links.get(13)?.some(v => v.page === 78));
+  assert.equal(p.exclusions[6].match(/駕駛/g)?.length, 2);
+  assert.doesNotMatch(p.coverage[0].limit, /駕駛/);
   assert.match(p.coverage[15].limit, /同一保單年度內.*兩次後.*入境處.*60天/);
   for (const [i,n] of [[0,55],[1,52],[5,10],[8,54],[12,58],[13,16],[15,24]]) {
     assert.ok(links.get(i)?.some(v => v.page === n), i+' -> p'+n);

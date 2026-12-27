@@ -15,10 +15,10 @@
 | [Avo 保險](avo.md) | 4 / 4 | — | 2026-12-27 | [JSON](avo.json) |
 | [安盛](axa.md) | 10 / 10 | — | 2026-12-27 | [JSON](axa.json) |
 | [Blue 保險](blue.md) | 3 / 3 | — | 2026-12-27 | [JSON](blue.json) |
-| [藍十字](blue-cross.md) | 7 / 7 | — | 2026-12-27 | [JSON](blue-cross.json) |
-| [中銀集團保險](boc-group-insurance.md) | 6 / 6 | — | 2026-12-26 | [JSON](boc-group-insurance.json) |
-| [中銀人壽](boc-life.md) | 3 / 3 | — | 2026-12-26 | [JSON](boc-life.json) |
-| [保特保險](bolttech.md) | 3 / 3 | — | 2026-12-26 | [JSON](bolttech.json) |
+| [藍十字](blue-cross.md) | 7 / 7 | — | 2026-12-28 | [JSON](blue-cross.json) |
+| [中銀集團保險](boc-group-insurance.md) | 6 / 6 | — | 2026-12-28 | [JSON](boc-group-insurance.json) |
+| [中銀人壽](boc-life.md) | 3 / 3 | — | 2026-12-28 | [JSON](boc-life.json) |
+| [保特保險](bolttech.md) | 3 / 3 | — | 2026-12-28 | [JSON](bolttech.json) |
 | [保泰人壽](bowtie.md) | 8 / 8 | — | 2026-12-26 | [JSON](bowtie.json) |
 | [保柏](bupa.md) | 3 / 3 | — | 2026-12-26 | [JSON](bupa.json) |
 | [中國人壽（海外）](china-life-overseas.md) | 2 / 2 | — | 2026-12-26 | [JSON](china-life-overseas.json) |
@@ -30,7 +30,7 @@
 | [信諾](cigna.md) | 3 / 3 | — | 2026-12-26 | [JSON](cigna.json) |
 | [大新保險](dah-sing.md) | 7 / 7 | — | 2026-12-26 | [JSON](dah-sing.json) |
 | [豐亞保險](directasia.md) | 1 / 1 | — | 2026-12-24 | [JSON](directasia.json) |
-| [富衛保險](fwd.md) | 11 / 11 | — | 2026-12-26 | [JSON](fwd.json) |
+| [富衛保險](fwd.md) | 11 / 11 | — | 2026-12-28 | [JSON](fwd.json) |
 | [忠意保險](generali.md) | 5 / 5 | — | 2026-12-26 | [JSON](generali.json) |
 | [恒生銀行](hang-seng.md) | 1 / 1 | — | 2026-12-26 | [JSON](hang-seng.json) |
 | [香港人壽](hong-kong-life.md) | 1 / 1 | — | 2026-12-26 | [JSON](hong-kong-life.json) |

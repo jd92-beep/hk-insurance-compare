@@ -13,6 +13,9 @@ function officialHost(u) {
   // This campaign endpoint returns a PDF directly (not a general www page).
   // The offer and its reviewed local file remain date- and digest-bound.
   if (u.href === 'https://www.bluecross.com.hk/ch/ePromotion/IMPromotionTnC/Latest/') return true;
+  // Exact leaflet offered by the insurer's BOCHK application. Its repeated
+  // path separators are part of the public link. No other endpoint is implied.
+  if (u.href === 'https://www5.bocgins.com/FileStatic//Product_Leaflet/_Banking_Agency//HongKong-GuangdongCrossBorderMotorInsuranceUnilateralRecognitionExtendedCoverageLeafletTC.pdf') return true;
   return (u.hostname === 'edge.sitecorecloud.io' && u.pathname.startsWith('/zurichinsurf8c0-zwpshared-prod-d824/')) ||
     (u.hostname === 'hk-axa-web-2024.cdn.prismic.io' && u.pathname.startsWith('/hk-axa-web-2024/')) ||
     (u.hostname === 'odhk.blob.core.windows.net' && u.pathname.startsWith('/')) ||

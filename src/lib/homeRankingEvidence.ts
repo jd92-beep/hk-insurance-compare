@@ -133,7 +133,10 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
       pdf("pet-damage", "家居物品不保動物造成嘅損毀。", bluePolicy, 33, 0),
     ] },
     helper: { plan: "家居至專寶+ · 計劃1（住戶）", rows: [
-      pdf("helper-property", "火災、搶劫或爆竊引致屋內家傭個人物品損失，最高 HK$5,000，每件／組 HK$1,000。", blue, 6, 5_000),
+      { ...pdf("helper-property", "火災、搶劫或爆竊引致屋內全職同住家傭個人物品損失，最高 HK$5,000，每件／組 HK$1,000。發現後24小時內須報警。", blue, 6, 5_000),
+        requires: ["同住僱員條件", "家傭物品報案"] },
+      pdf("同住僱員條件", "家傭須有僱傭合約、全職同住並喺居所內處理家務。", bluePolicy, 23),
+      pdf("家傭物品報案", "須於發現損失後24小時內向警方報案。", bluePolicy, 26),
       pdf("helper-comp", "家傭履職時引致第三者損害嘅僱主責任，並非家傭受傷嘅僱員補償，唔將兩者當成同一項。", bluePolicy, 30),
     ] },
     landlord: { plan: "家居至專寶+ · 計劃5（出租業主，未加購）", rows: [
@@ -196,7 +199,11 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
   },
   "home-boc-group-insurance": {
     tenant: { plan: "周全家居綜合險 · 計劃3（住客）", rows: [
-      ...bocHome,
+      ...bocHome.map(row => row.id === "contents" ? {
+        ...row, text: row.text + " 出租住所嘅盜竊或爆竊另有除外。",
+        requires: ["出租住所盜竊除外"],
+      } : row),
+      pdf("出租住所盜竊除外", "第1章排除住所或其任何部分出租或分租時嘅家財盜竊或爆竊損失。租客請先確認適用範圍，唔好當家財上限係失竊賠額。", `${docs}bochk-premier-home-comprehensive-policy-en.pdf`, 7),
       pdf("租客適用性", "包括住客責任，但由受保人保管或控制嘅財物一般除外，部分租用另有例外；唔可當成獨立租客財物額。", `${docs}bochk-premier-home-comprehensive-policy-en.pdf`, 10),
     ] },
     owner: { plan: "周全家居綜合險 · 計劃3（自住）", rows: bocHome },

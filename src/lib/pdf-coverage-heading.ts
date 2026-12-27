@@ -99,8 +99,26 @@ export function findCoverageHeading(
     const lines = reviewedText.split("\n").map(literal);
     if (lines.length > 4 || lines.includes("")) return undefined;
     const lineText = (line: PositionedRun[]) => literal(line.map(run => run.text).join(""));
-    for (const first of cells) {
-      if (lineText(first) !== lines[0]) continue;
+    for (const row of cells) {
+      let first = row;
+      if (lineText(row) !== lines[0]) {
+        // A long wrapped label can nearly touch its price (e.g. S00035
+        // on p.24). Split only at a visibly separate currency column
+        // independently aligned with cells immediately above AND below.
+        const boundary = row.findIndex((part, i) => {
+          if (!i || lineText(row.slice(0, i)) !== lines[0] ||
+              !/^(?:每次|每天|每保單年度)?(?:hk)?\$\d/iu.test(lineText(row.slice(i)))) return false;
+          const prev = row[i - 1];
+          const em = Math.min(prev.height, part.height);
+          if (part.x - prev.x - prev.width < 1.25 * em) return false;
+          return [-1, 1].every(direction => cells.some(([other]) => {
+            const distance = (other.baseline - part.baseline) * direction;
+            return Math.abs(other.x - part.x) <= 0.15 * em && distance >= em * 0.6 && distance <= em * 1.9;
+          }));
+        });
+        if (boundary < 1) continue;
+        first = row.slice(0, boundary);
+      }
       const heading = [...first];
       // S00043 sets the "(k)" marker smaller and slightly above the text.
       // Measure line spacing from the body, keeping the left and next-line

@@ -49519,9 +49519,9 @@
       "name": "毛孩寵物保（富衛金融代理／保特保險承保）",
       "category": "pet",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "核實富衛金融代理、保特承保，同版保單PET.2023.06、費表PET.B.2024.05及20PET。逐級保留共保、限額、索償時限與除外。兩入口同列12月24日實測無碼24格及折扣9格。 保特承保、富衛代理：重取同一冊子、保單及優惠條款，核對三份雜湊及兩入口。逐項對齊第1E項、計劃3共用額、每宗共保、多寵物折扣，修正錯連下一列號碼的選區。",
-      "limits": "英文條款以6個月至未滿9歲為新保條件，2018年11、12月出生美短於2026-12-24仍無網上報價，不把8歲冊價當可買。30日等候期與意外例外、晶片及大型犬、1D額度用盡的個別適用情況須向保特確認。",
+      "checked_at": "2026-12-28",
+      "changes": "核實富衛金融代理、保特承保，同版保單PET.2023.06、費表PET.B.2024.05及20PET。逐級保留共保、限額、索償時限與除外。兩入口同列12月24日實測無碼24格及折扣9格。 保特承保、富衛代理：重取同一冊子、保單及優惠條款，核對三份雜湊及兩入口。逐項對齊第1E項、計劃3共用額、每宗共保、多寵物折扣，修正錯連下一列號碼的選區。 2026-12-28：同一份保特毛孩寵物保，富衛代理入口同步同渠道條款、證據及33格試算，非另一份保障或另一次公司覆核。 2026-12-28：因外站松鼠狗限額與手冊不同，另實試1歲松鼠狗三個級別，確認計劃3醫療表額與手冊相同。 2026-12-28：按富衛網頁及20PET細則為優惠試算獨立設限，香港時間2026年12月31日後隱藏優惠試算，不隱藏無碼例子。",
+      "limits": "英文條款以6個月至未滿9歲為新保條件，2018年11、12月出生美短於2026-12-24仍無網上報價，不把8歲冊價當可買。30日等候期與意外例外、晶片及大型犬、1D額度用盡的個別適用情況須向保特確認。 2026-12-28：承保及報價限制同保特入口，富衛公司輪次仍獨立覆核。 2026-12-28：無法確認第三方差異是否源於另一批單或渠道，僅列同渠道實測的指定犬種例子。 2026-12-28：優惠名額及接納條件以保特確認為準。",
       "status": "active",
       "version": "保單 PET.2023.06；手冊 PET.B.2024.05（版本代碼不等於生效日）",
       "canonical_product_id": null,
@@ -49532,26 +49532,36 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "scenario": "美國短毛貓一隻 · 年繳 · 不加購 · 清空預填優惠碼",
-          "conditions": "2026年12月24日起保，6個月例為同年6月出生，其餘於相應年份11月出生。網上金額未逐項分拆徵費，並非保證成交或獲保。8歲樣本未能報價。",
+          "conditions": "2026年12月28日起保，6個月例為同年6月出生，其餘於相應年份11月出生。網上金額未逐項分拆徵費，並非保證成交或獲保。8歲樣本未能報價。",
           "source": "https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET",
           "rows": 24,
-          "sha256": "a6bf2891280a89915e536baf7570d45239a3a1174827ad97005e604762755d86"
+          "sha256": "278ab73a86265e95a15b8f917bd18d346e0bfb1999c3cee3432c1b7166d07a54"
         },
         {
           "field": "premium_trials[0]",
           "method": "official-calculator",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "scenario": "美國短毛貓一隻 · 年繳 · 不加購 · 試算當日預填20PET",
-          "conditions": "2026年12月24日起保，2／5／7歲分別於2024／2021／2019年11月出生。網頁顯示金額未逐項分拆徵費，不代表實收或已獲承保。當時推廣頁列至2026年12月31日，名額有限，過去12個月持有同款保單等情況不適用；首1或2年視乎投保年期，非續保，徵費按折前保費計。",
+          "conditions": "2026年12月28日起保，2／5／7歲分別於2024／2021／2019年11月出生。網頁顯示金額未逐項分拆徵費，不代表實收或已獲承保。當時推廣頁列至2026年12月31日，名額有限，過去12個月持有同款保單等情況不適用；首1或2年視乎投保年期，非續保，徵費按折前保費計。 保單簽發起9個月內取消，退款可扣除保費折扣。",
           "source": "https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET",
           "rows": 9,
-          "sha256": "31037478c9c4a7df689bb8cf63549c64daeea2a378aa5a2f70531e9dccebc3be"
+          "sha256": "58d936e6876e3c75efef11a271d311add025acfd2cd453a489fa75c72ab646e8"
+        },
+        {
+          "field": "premium_trials[1]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "博馬韻尼犬（松鼠狗）一隻 · 年繳 · 不加購 · 已清空優惠碼",
+          "conditions": "2025年11月出生，2026年12月28日起保。計劃3醫療1A–1D共用年額HK$60,000，並非每項各有6萬。網頁未逐項分拆徵費，非核保結果；其他犬種可能有附加保費或不受保。",
+          "source": "https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET",
+          "rows": 3,
+          "sha256": "75357551f2d879b1d48b65146456096b080540beb598849ea1236b376145d521"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "3969850e2a81b92d3d218630a65ccbfa33ddf635ebb2bfca28682cc37c084f11",
+      "catalogue_sha256": "15ffc71525e818e815e27c138bfc65dd32d1785a8ab0d89f4c3d196f1e73e842",
       "field_hashes": {
         "id": "55f6dcd7bc2340db2b14f6dc0d4efef46698404092178cafbf7fa1a03c9eefc4",
         "category": "c01eb6fecad8a8ed59816a2998bb8054816172183445210988dcac60db857f43",
@@ -49560,8 +49570,8 @@
         "product_name_zh": "8c946849728a4a2b583f8db25afdd97a5c38272c3fa0062a1fbb7fa4365eaf82",
         "plan_tiers": "3139a0c51d3d9180848aed269d2fadc32510673b4f3d7fb1d58840940611ab76",
         "premium_range": "1405f499e0b211b711b7b6b7d5d6b7471e5c60d2aad9cbf7ec389a82ca87ca43",
-        "premium_notes": "4e026f398de0eb484ae5c63aaeda708d9c294f3ff29a6cae9b634d78fd1d2cfc",
-        "key_terms": "6e595c55c1a6af248bfe8688422649c0bcb95c8d5f5d53d60186d1238ce5f109",
+        "premium_notes": "1cf98988d825486ee10241299472222cdc55bb638e607e8fb538b81fc0e74d0f",
+        "key_terms": "5760a912b050d96b52c5bed9fda4f85d926e35d0d0bfe1429b9446195db6755d",
         "exclusions": "d36b5a0adeed53e0f10cf37b83a1503c22013fd26143088bb78159c4d94a4784",
         "documents_found": "1dd54b063c3cafdc3bab30aa0cf11f2f0cecd8a8ca8497231ef8a5101e278416",
         "source_urls": "8b58b929ecf2f877a62d636854ee3eda11deac383b16ffd0d1d330bb267f6285",
@@ -49570,12 +49580,12 @@
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "source_document_version": "00894db022749dabbc04a510286d8b15df2d1dcca6cfb1b4052e2c29d22dbb95",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "3675d3a64e4493caf2661bdf9968fc4533c0c167e29b5a74913cef75fd55be07",
+        "review_notes": "ed7ccea0a9168d24aec555e713d706dc1a6ac0011d5b0ce4876e6d1d85a5734e",
         "document_name": "61c8f96a819c391760f43caad1412d0eefd0a9fd3d8fa0506e8997c10fcdcf52",
         "pdf_file": "be01f57d321eead5086af9f1f761b727b327f74f0f78cea455498de1f3c8159f",
         "note": "b526d2fe5990add0a44165b9be70b0954214e697b15fcde8f54ce0c27d7f465e",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -49588,7 +49598,7 @@
           "plan_effective_date": null,
           "version": "PET.2023.06",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -49636,7 +49646,16 @@
             "citations[6]",
             "citations[7]",
             "citations[84]",
+            "citations[85]",
+            "citations[86]",
+            "citations[87]",
+            "citations[88]",
+            "citations[89]",
             "citations[8]",
+            "citations[90]",
+            "citations[92]",
+            "citations[93]",
+            "citations[94]",
             "citations[9]",
             "coverage[0]",
             "coverage[10]",
@@ -49667,6 +49686,12 @@
             "key_terms[10]",
             "key_terms[11]",
             "key_terms[12]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[18]",
+            "key_terms[19]",
+            "key_terms[20]",
             "key_terms[2]",
             "key_terms[3]",
             "key_terms[4]",
@@ -49729,12 +49754,12 @@
             "citations[7]": {
               "page": 20,
               "target": "key_terms[7]",
-              "record_sha256": "d46d7b11dc4f621e82a845a2513e4b051f363ff5900fd28141c89fe34cef6e3b"
+              "record_sha256": "3c2cce88499727421da4479c6d1b239e42d1c3c4b0f6c3a686263801dc3cdb3e"
             },
             "citations[8]": {
               "page": 22,
               "target": "key_terms[8]",
-              "record_sha256": "19932146f089fed393b6fe566b4a625a6927f2f219f8b1856c0c53dabce20edf"
+              "record_sha256": "6e40dc458e2c2069cacc4e4fe285ae6b0b5d35a4e25fe822423f41a914aced69"
             },
             "citations[9]": {
               "page": 14,
@@ -49930,6 +49955,51 @@
               "page": 19,
               "target": "key_terms[6]",
               "record_sha256": "e5a60b28975364ad2f90fe299af1a4e348b7de80a12688cda39469cebd643565"
+            },
+            "citations[85]": {
+              "page": 10,
+              "target": "key_terms[7]",
+              "record_sha256": "5db3418aa6bb7dcfa968f55f784965a2d5d54cd1bef8c6e3df26b9fa7ec2a769"
+            },
+            "citations[86]": {
+              "page": 11,
+              "target": "key_terms[8]",
+              "record_sha256": "907a4b2333fe45d66923c134994caa88271c00ae0c7af5d39f2bc01dffebe9ef"
+            },
+            "citations[87]": {
+              "page": 12,
+              "target": "key_terms[14]",
+              "record_sha256": "e60e8066a76263b243c0456ef9ea08e21b9b03111037d979df0bce841b25863b"
+            },
+            "citations[88]": {
+              "page": 9,
+              "target": "key_terms[15]",
+              "record_sha256": "691db72d35e306833f306f8b035fb7854891b9ae70c0a16dea49555d7e995859"
+            },
+            "citations[89]": {
+              "page": 10,
+              "target": "key_terms[15]",
+              "record_sha256": "88355586bd0bf8152733d7b07194d6d5dd1ca917c245a2125a3690523b6840e9"
+            },
+            "citations[90]": {
+              "page": 10,
+              "target": "key_terms[16]",
+              "record_sha256": "da0f8d100d670c393c75394e1acfd5aa6e3a91cb7d6b474385b67ee7aaace178"
+            },
+            "citations[92]": {
+              "page": 11,
+              "target": "key_terms[18]",
+              "record_sha256": "ffb7e122a680cd381d28da2f0e9dbe462af8d8ff380145a13c7af5ce8fdab85e"
+            },
+            "citations[93]": {
+              "page": 11,
+              "target": "key_terms[19]",
+              "record_sha256": "4946d232548bd3e6f494ec274db9f002654a50f2d5c30803d298ccf17b1520a0"
+            },
+            "citations[94]": {
+              "page": 11,
+              "target": "key_terms[20]",
+              "record_sha256": "09e4fd84d8beac196765b0944fc3883909f1075a267bdf5d98d6f92835611b11"
             }
           }
         },
@@ -49943,7 +50013,7 @@
           "plan_effective_date": null,
           "version": "PET.B.2024.05",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[1]",
@@ -50228,13 +50298,15 @@
           "plan_effective_date": null,
           "version": "20PET",
           "role": "promotion",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[33]",
             "citations[34]",
             "citations[35]",
             "citations[67]",
+            "citations[91]",
+            "key_terms[17]",
             "premium_notes",
             "source_urls[4]"
           ],
@@ -50262,6 +50334,11 @@
               "page": 3,
               "target": "premium_notes",
               "record_sha256": "7e6e9f1e1aac68d9e536d0d5eea8d8a0d98f626c2da6d1a7e21e0ff38d4046bf"
+            },
+            "citations[91]": {
+              "page": 3,
+              "target": "key_terms[17]",
+              "record_sha256": "79e52e51a88b922c55c74143dc5797db4d5bc6ae8db8c0a5a5b5816e4d116e34"
             }
           }
         },
@@ -50280,6 +50357,7 @@
           "fields": [
             "premium_sample",
             "premium_trials[0]",
+            "premium_trials[1]",
             "source_urls[1]"
           ],
           "pages": [],
@@ -51489,7 +51567,7 @@
           "plan_effective_date": null,
           "version": "TMT.2026.003",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[100]",
@@ -52190,7 +52268,7 @@
           "plan_effective_date": null,
           "version": "TMT(C).2026.003",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[146]",
@@ -52219,7 +52297,7 @@
           "plan_effective_date": null,
           "version": "TMT(C).2026.003 · 2026年10月檔",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[140]",
@@ -52430,7 +52508,7 @@
           "plan_effective_date": null,
           "version": "TMT.B.2026.003",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -52734,7 +52812,7 @@
           "plan_effective_date": null,
           "version": "2026-07-01 – 2026-12-31",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[67]",

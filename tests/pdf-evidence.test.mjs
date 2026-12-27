@@ -123,6 +123,27 @@ test('explicit wrapping follows only the next lines of one reviewed heading', ()
   assert.equal(get(), undefined);
 });
 
+test('a wrapped S00035 heading stops at the independently aligned price column', () => {
+  const first = '(k) 入院前或出院後 / 日間手術前後的門';
+  const items = [
+    textRun('每保單年度$80,000', 232, 88),
+    textRun(first, 40, 100, 180),
+    textRun('診護理', 53, 112),
+    textRun('每次', 232, 100),
+    textRun('$580', 250, 100),
+    textRun('住院前最多1次', 232, 112),
+  ];
+  const heading = () => findCoverageHeading({ items }, viewport,
+    { start: { run: 1, offset: 0 }, end: { run: 5, offset: 7 } },
+    { label: '住院或日間手術前後門診', reviewedText: first + '\n診護理' });
+  assert.deepEqual(heading().map(s => s.start.run), [1, 2]);
+  items[3] = textRun('其他', 232, 100);
+  assert.equal(heading(), undefined);
+  items[3] = textRun('每次', 232, 100);
+  items[0] = textRun('每保單年度$80,000', 243, 88);
+  assert.equal(heading(), undefined);
+});
+
 test('an otherwise exact label elsewhere on a page is not a coverage anchor', () => {
   const quote = '賠償在旅程中受保人攜帶及屬於受保人的物品';
   const items = [textRun('行李保障', 50, 200), textRun(quote, 339, 594)];

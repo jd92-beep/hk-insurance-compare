@@ -358,3 +358,33 @@ test("AXA household scores require both the limit and the qualifying clauses", (
     assert.equal(score().points, null);
   }
 });
+
+test("Blue Cross: helper property points need both the live-in contract and police report evidence", () => {
+  const helper = product => rankHomeProducts([product], "helper")[0].rows;
+  const rows = helper(blue);
+  const property = entries => entries.find(r => r.evidence?.id === "helper-property");
+  assert.equal(property(rows).evidence.value, 5_000);
+  assert.match(property(rows).evidence.text, /全職同住.+24小時/);
+  for (const [label, page] of [["同住僱員條件", 23], ["家傭物品報案", 26]]) {
+    const anchor = rows.find(row => row.label === label).evidence;
+    assert.equal(anchor.page, page);
+    assert.match(anchor.evidenceHref, /ref=/);
+    const modified = { ...blue, citations: blue.citations.filter(c =>
+      !(c.claim_field === "coverage[16]" && c.page === page)) };
+    assert.equal(property(helper(modified)).points, null);
+  }
+});
+
+test("BOCG: rank tenant contents only alongside the let or sub-let theft exception", () => {
+  const boc = home.find(product => product.id === "home-boc-group-insurance");
+  const contents = (product, scenario) => rankHomeProducts([product], scenario)[0].rows
+    .find(row => row.evidence?.id === "contents");
+  const note = rankHomeProducts([boc], "tenant")[0].rows.find(r => r.label === "出租住所盜竊除外");
+  assert.equal(note.evidence.page, 7);
+  assert.match(note.evidence.evidenceHref, /kind=citation.*ref=/);
+  assert.equal(contents(boc, "tenant").evidence.value, 1_200_000);
+  const modified = { ...boc, citations: boc.citations.filter(c =>
+    !(c.claim_field === "exclusions[8]" && c.page === 7)) };
+  assert.equal(contents(modified, "tenant").points, null);
+  assert.equal(contents(modified, "owner").evidence.value, 1_200_000);
+});

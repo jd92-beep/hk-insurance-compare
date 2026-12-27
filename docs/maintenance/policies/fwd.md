@@ -26,7 +26,7 @@
 | [F00072 · 醫家保醫療計劃](#policy-medical-fwd) | 2026-12-16 | 2026-12-16 | 2026-12-24 | 名冊在列<br>名冊已覆核，見限制 |
 | [S00036 · 確衛您醫療計劃](#policy-medical-fwd) | 2026-02-02 | 2026-02-02 | 2026-12-24 | 名冊在列<br>名冊已覆核，見限制 |
 | [智駕保Plus汽車保險（FWD 分銷）](#policy-motor-fwd)<br>條款版本：Additional Electric Vehicle Benefits（未印版日）、VPBP.2023.04<br>小冊子版本：VPFP.B.2024.07、MOT.HZMB.B.2024.001 | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
-| [毛孩寵物保（富衛金融代理／保特保險承保）](#policy-pet-fwd)<br>條款版本：PET.2023.06<br>小冊子版本：PET.B.2024.05 | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
+| [毛孩寵物保（富衛金融代理／保特保險承保）](#policy-pet-fwd)<br>條款版本：PET.2023.06<br>小冊子版本：PET.B.2024.05 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
 | [富衛「智員善」智．升補充醫療計劃](#policy-topup-fwd-supplementary)<br>條款版本：LBC EBMS V072026H<br>小冊子版本：EBeyond_EN (2026_0924) | 未列明 | 2026-07-06 | 2026-12-26 | 已覆核，見限制 |
 | [自寫意旅遊保（富衛金融代理／保特保險承保）](#policy-travel-fwd)<br>條款版本：TMT.2026.003、TMT(C).2026.003 等 3 項，詳見 JSON<br>小冊子版本：TMT.B.2026.003、TMT.B.2026.003 · 6頁 | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
 
@@ -569,28 +569,29 @@
 ## 毛孩寵物保（富衛金融代理／保特保險承保）
 
 - 產品 ID：`pet-fwd` · 類別：pet
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-26
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-28
 - 產品版本：保單 PET.2023.06；手冊 PET.B.2024.05（版本代碼不等於生效日）
 - 官方產品頁：[來源 1](https://www.fwd.com.hk/online-insurance/pets-insurance/)
-- [premium_sample](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) · 2026-12-24 · 美國短毛貓一隻 · 年繳 · 不加購 · 清空預填優惠碼（24 行；假設詳見 JSON）
-- [premium_trials[0]](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) · 2026-12-24 · 美國短毛貓一隻 · 年繳 · 不加購 · 試算當日預填20PET（9 行；假設詳見 JSON）
+- [premium_sample](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) · 2026-12-28 · 美國短毛貓一隻 · 年繳 · 不加購 · 清空預填優惠碼（24 行；假設詳見 JSON）
+- [premium_trials[0]](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) · 2026-12-28 · 美國短毛貓一隻 · 年繳 · 不加購 · 試算當日預填20PET（9 行；假設詳見 JSON）
+- [premium_trials[1]](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) · 2026-12-28 · 博馬韻尼犬（松鼠狗）一隻 · 年繳 · 不加購 · 已清空優惠碼（3 行；假設詳見 JSON）
 
 **本次變更**
 
-- 核實富衛金融代理、保特承保，同版保單PET.2023.06、費表PET.B.2024.05及20PET。逐級保留共保、限額、索償時限與除外。兩入口同列12月24日實測無碼24格及折扣9格。 保特承保、富衛代理：重取同一冊子、保單及優惠條款，核對三份雜湊及兩入口。逐項對齊第1E項、計劃3共用額、每宗共保、多寵物折扣，修正錯連下一列號碼的選區。
+- 核實富衛金融代理、保特承保，同版保單PET.2023.06、費表PET.B.2024.05及20PET。逐級保留共保、限額、索償時限與除外。兩入口同列12月24日實測無碼24格及折扣9格。 保特承保、富衛代理：重取同一冊子、保單及優惠條款，核對三份雜湊及兩入口。逐項對齊第1E項、計劃3共用額、每宗共保、多寵物折扣，修正錯連下一列號碼的選區。 2026-12-28：同一份保特毛孩寵物保，富衛代理入口同步同渠道條款、證據及33格試算，非另一份保障或另一次公司覆核。 2026-12-28：因外站松鼠狗限額與手冊不同，另實試1歲松鼠狗三個級別，確認計劃3醫療表額與手冊相同。 2026-12-28：按富衛網頁及20PET細則為優惠試算獨立設限，香港時間2026年12月31日後隱藏優惠試算，不隱藏無碼例子。
 
 **限制及待確認**
 
-- 英文條款以6個月至未滿9歲為新保條件，2018年11、12月出生美短於2026-12-24仍無網上報價，不把8歲冊價當可買。30日等候期與意外例外、晶片及大型犬、1D額度用盡的個別適用情況須向保特確認。
+- 英文條款以6個月至未滿9歲為新保條件，2018年11、12月出生美短於2026-12-24仍無網上報價，不把8歲冊價當可買。30日等候期與意外例外、晶片及大型犬、1D額度用盡的個別適用情況須向保特確認。 2026-12-28：承保及報價限制同保特入口，富衛公司輪次仍獨立覆核。 2026-12-28：無法確認第三方差異是否源於另一批單或渠道，僅列同渠道實測的指定犬種例子。 2026-12-28：優惠名額及接納條件以保特確認為準。
 
 **文件及來源**
 
 | 類型／認可編號 | 官方文件／來源 | 版本及生效日期 | 查閱／來源狀態 | 涉及欄位及頁數 |
 | --- | --- | --- | --- | --- |
-| 條款<br>— | [官方文件](https://bolttechinsurance.hk/policyprovisions/PetInsurancePlan/PET.2023.06.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：PET.2023.06<br>文件生效：未列明<br>英文優先；以首個保險期間開始日為個別生效日。 | 查閱：2026-12-24<br>核對時與官網相符 | 欄位：citations[0]、citations[10]、citations[11]、citations[12] 等 85 項，詳見 JSON<br>頁：2、3、4、5 等 15 項，詳見 JSON |
-| 小冊子<br>— | [官方文件](https://bolttechinsurance.hk/brochure/PetInsurance.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：PET.B.2024.05<br>文件生效：未列明<br>富衛金融分銷。第3頁年繳表未列費率生效日。 | 查閱：2026-12-24<br>核對時與官網相符 | 欄位：citations[1]、citations[23]、citations[24]、citations[25] 等 48 項，詳見 JSON<br>頁：3、4 |
-| 優惠條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blta5a6898949266ceb/64cb889670c326b1df78768f/tnc_petcare_20pet.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：20PET<br>文件生效：未列明<br>推廣期另核對富衛網頁，2026-12-24再核列至2026-12-31；不是保單版本。 | 查閱：2026-12-24<br>核對時與官網相符 | 欄位：citations[33]、citations[34]、citations[35]、citations[67] 等 6 項，詳見 JSON<br>頁：3 |
-| 即時試算<br>— | [外部來源](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) | 文件版本：保特網上試算（富衛分銷入口）<br>文件生效：未列明<br>2026-12-24 生效，單一美國短毛貓，不加購。8歲雖有手冊表價，2018-11和2018-12無網上報價；不能推斷所有渠道均拒保。重新試算時分開預填碼及清空兩組。 | 查閱：2026-12-24<br>外部來源 | 欄位：premium_sample、premium_trials[0]、source_urls[1]<br>頁：— |
+| 條款<br>— | [官方文件](https://bolttechinsurance.hk/policyprovisions/PetInsurancePlan/PET.2023.06.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：PET.2023.06<br>文件生效：未列明<br>英文優先；以首個保險期間開始日為個別生效日。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[0]、citations[10]、citations[11]、citations[12] 等 100 項，詳見 JSON<br>頁：2、3、4、5 等 15 項，詳見 JSON |
+| 小冊子<br>— | [官方文件](https://bolttechinsurance.hk/brochure/PetInsurance.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：PET.B.2024.05<br>文件生效：未列明<br>富衛金融分銷。第3頁年繳表未列費率生效日。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[1]、citations[23]、citations[24]、citations[25] 等 48 項，詳見 JSON<br>頁：3、4 |
+| 優惠條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blta5a6898949266ceb/64cb889670c326b1df78768f/tnc_petcare_20pet.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：20PET<br>文件生效：未列明<br>推廣期另核對富衛網頁，2026-12-24再核列至2026-12-31；不是保單版本。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[33]、citations[34]、citations[35]、citations[67] 等 8 項，詳見 JSON<br>頁：3 |
+| 即時試算<br>— | [外部來源](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) | 文件版本：保特網上試算（富衛分銷入口）<br>文件生效：未列明<br>2026-12-24 生效，單一美國短毛貓，不加購。8歲雖有手冊表價，2018-11和2018-12無網上報價；不能推斷所有渠道均拒保。重新試算時分開預填碼及清空兩組。 | 查閱：2026-12-24<br>外部來源 | 欄位：premium_sample、premium_trials[0]、premium_trials[1]、source_urls[1]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：毛孩寵物保富衛分銷頁／20PET<br>文件生效：未列明<br>保特香港承保。12月24日兩入口再核，20PET 網頁列優惠至2026-12-31，另查同頁最新推廣條款。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[37]、citations[64]、key_terms[13]、official_buy_url 等 6 項，詳見 JSON<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](fwd.json) · [返回一覽](#一眼查版本)
@@ -649,12 +650,12 @@
 
 | 類型／認可編號 | 官方文件／來源 | 版本及生效日期 | 查閱／來源狀態 | 涉及欄位及頁數 |
 | --- | --- | --- | --- | --- |
-| 條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt1ca261fd9bc8c0f7/MyTravel_Insurance_Term&Condition_EN.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/en/) | 文件版本：TMT.2026.003<br>文件生效：未列明<br>第1頁文件代碼；英文正式保單，生效日未列。 | 查閱：2026-12-24<br>核對時與官網相符 | 欄位：citations[100]、citations[101]、citations[102]、citations[103] 等 164 項，詳見 JSON<br>頁：4、5、8、9 等 22 項，詳見 JSON |
-| 條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltd4ab5cb7fb241a24/6a41ecc8575978e0f0ff6c6f/TMT%28C%29.2026.003.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT(C).2026.003<br>文件生效：未列明<br>富衛官方固定版本，與無版本網址的中文字碼不同，英中差異按英文及適用批註。任何原因取消及改期見第18頁。 | 查閱：2026-12-26<br>核對時與官網相符 | 欄位：citations[146]、key_terms[42]、source_urls[6]<br>頁：24 |
-| 條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltd4ab5cb7fb241a24/MyTravel_Insurance_Term%26Condition_TC.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT(C).2026.003 · 2026年10月檔<br>文件生效：未列明<br>2026年10月檔：中文保單 TMT(C).2026.003 第17條已刪舊址。原檔文字層失真，位置按可見頁面覆核；如中英文有歧異，以英文為準。 | 查閱：2026-12-26<br>核對時與官網相符 | 欄位：citations[140]、citations[141]、citations[142]、citations[143] 等 49 項，詳見 JSON<br>頁：8、10、15、16 等 12 項，詳見 JSON |
-| 小冊子<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltade5ad140f8deca1/6a41ec3e84cd7f03b433f905/MyTravel_Insurance_TMT.B.2026.003.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT.B.2026.003<br>文件生效：未列明<br>第10頁文件代碼；第9頁為保費表，生效日未列。 | 查閱：2026-12-24<br>核對時與官網相符 | 欄位：citations[0]、citations[128]、citations[131]、citations[19] 等 51 項，詳見 JSON<br>頁：2、3、4、9 |
+| 條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt1ca261fd9bc8c0f7/MyTravel_Insurance_Term&Condition_EN.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/en/) | 文件版本：TMT.2026.003<br>文件生效：未列明<br>第1頁文件代碼；英文正式保單，生效日未列。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[100]、citations[101]、citations[102]、citations[103] 等 164 項，詳見 JSON<br>頁：4、5、8、9 等 22 項，詳見 JSON |
+| 條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltd4ab5cb7fb241a24/6a41ecc8575978e0f0ff6c6f/TMT%28C%29.2026.003.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT(C).2026.003<br>文件生效：未列明<br>富衛官方固定版本，與無版本網址的中文字碼不同，英中差異按英文及適用批註。任何原因取消及改期見第18頁。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[146]、key_terms[42]、source_urls[6]<br>頁：24 |
+| 條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltd4ab5cb7fb241a24/MyTravel_Insurance_Term%26Condition_TC.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT(C).2026.003 · 2026年10月檔<br>文件生效：未列明<br>2026年10月檔：中文保單 TMT(C).2026.003 第17條已刪舊址。原檔文字層失真，位置按可見頁面覆核；如中英文有歧異，以英文為準。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[140]、citations[141]、citations[142]、citations[143] 等 49 項，詳見 JSON<br>頁：8、10、15、16 等 12 項，詳見 JSON |
+| 小冊子<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltade5ad140f8deca1/6a41ec3e84cd7f03b433f905/MyTravel_Insurance_TMT.B.2026.003.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT.B.2026.003<br>文件生效：未列明<br>第10頁文件代碼；第9頁為保費表，生效日未列。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[0]、citations[128]、citations[131]、citations[19] 等 51 項，詳見 JSON<br>頁：2、3、4、9 |
 | 小冊子<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltade5ad140f8deca1/MyTravel_Insurance_brochure.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：TMT.B.2026.003 · 6頁<br>文件生效：未列明<br>富衛官網現連6頁產品冊，與保單 TMT(C).2026.003 分開核對。 | 查閱：2026-12-24<br>核對時與官網相符 | 欄位：citations[66]、premium_notes、source_urls[3]<br>頁：5 |
-| 其他文件<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt6d8b503a6e2e865f/6a4387571d88ff76ed08cf38/tnc_mytravel_groupdiscount.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：2026-07-01 – 2026-12-31<br>文件生效：2026-07-01<br>同單多於一人，申請並獲接納，折後計徵費，不可疊加；非保單起保日。 | 查閱：2026-12-26<br>核對時與官網相符 | 欄位：citations[67]、citations[68]、citations[69]、citations[70] 等 6 項，詳見 JSON<br>頁：3 |
+| 其他文件<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt6d8b503a6e2e865f/6a4387571d88ff76ed08cf38/tnc_mytravel_groupdiscount.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：2026-07-01 – 2026-12-31<br>文件生效：2026-07-01<br>同單多於一人，申請並獲接納，折後計徵費，不可疊加；非保單起保日。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[67]、citations[68]、citations[69]、citations[70] 等 6 項，詳見 JSON<br>頁：3 |
 | 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/mytravel-insurance/) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[32]、citations[33]、citations[65]、exclusions[14] 等 7 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/mytravel-insurance/en/) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[1]<br>頁：— |
 

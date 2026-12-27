@@ -7,6 +7,26 @@
 - **日期不同時**：先比對產品、渠道、計劃、地區、幣別及適用投保／續保時段，再查新版、補充文件、保費表與報價條件。控制號、上載日或本站更新日期不等同保單生效日。做法見 [保單維護](policy-register.md) 及 [離線比較](policy-diff.md)。
 - **發佈**：更正、核對原文及頁碼，檢查產品頁、比較表和標示，再跑乾淨公開版本測試。逐輪提交、推送、檢查 CI 和正式站；網站版本不等於條款版本。已發佈的提交與測試證據記在下一輪報告開首，最新部署另查 [GitHub Actions](https://github.com/jd92-beep/hk-insurance-compare/actions) 及正式站。未確認可公開轉載的原件不入庫。
 
+## 餘下發布安排（總共 25 輪）
+
+前 16 輪計入總數。第 17–24 輪只合併**發布**批次；每間公司仍按目錄次序逐項核對，確認修正、測試及證據限制後才轉下一間。每批獨立測試、提交、推送及核實正式站。下列是計劃範圍，不是完成紀錄；實際進度看下表。
+
+| 輪次 | 目錄序號 | 產品入口 | 公司範圍（順序） |
+|---:|---|---:|---|
+| 17 | 32–48 | 17 | Blue Cross（餘下）、BOC Group Insurance、BOC Life、bolttech |
+| 18 | 49–66 | 18 | Bowtie、Bupa、China Life (Overseas)、China Taiping |
+| 19 | 67–85 | 19 | China Taiping Life、Chow Tai Fook Life、Chubb、Chubb Life、Cigna、Dah Sing、DirectAsia |
+| 20 | 86–96 | 11 | FWD |
+| 21 | 97–119 | 23 | Generali、Hang Seng、Hong Kong Life、HSBC、HSBC Life、Liberty、Manulife |
+| 22 | 120–137 | 18 | MSIG、OneDegree、Prudential |
+| 23 | 138–152 | 15 | QBE、Starr、Sun Life、Well Link Life、YF Life、ZA Insure |
+| 24 | 153–162 | 10 | Zurich |
+| 25 | 全站 | 162 | 重驗公開顯示、報價效期、名冊、PDF 來源及定位、未解分歧和部署；不重複計數 |
+
+如未能確認同版原件、保費條件或產品身份，保留來源及差異，但不將其標作已核實或可直接投保。批次完成不代表未決事項自動消失。
+
+## 覆核紀錄
+
 | 輪次 | 工作（點擊看差異、來源及限制） | 公司深入覆核累計 | 產品入口累計 |
 | --- | --- | ---: | ---: |
 | 1 | [按公司逐項建立目錄與證據基線](../review/2026-12-19-sequential-audit.md) | — | — |
@@ -25,3 +45,4 @@
 | 14 | [Blue：中文條款讀法及定位更正](../review/2026-12-27-round-14.md) | 7 | 29 |
 | 15 | [藍十字：智在遊、行李及試算](../review/2026-12-27-round-15.md) | 7（藍十字進行中） | 30 |
 | 16 | [藍十字：自願醫保](../review/2026-12-27-round-16.md) | 7（藍十字進行中） | 31 |
+| 17 | [藍十字其餘產品、中銀集團保險、中銀人壽及 bolttech](../review/2026-12-28-round-17.md) | 11 | 48 |

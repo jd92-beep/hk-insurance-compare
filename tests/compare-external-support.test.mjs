@@ -26,9 +26,17 @@ const failClosed = (p, index, label) => {
   assert.equal(productEvidence(p).clauses.supplements.has(index), false, `${p.id}: ${label}`);
 };
 
-test('104 reviewed Blue associations resolve within their own group without PDF review/highlight', () => {
-  assert.equal(grouped.length, 18);
-  assert.equal(grouped.reduce((n, group) => n + group.related.length, 0), 104);
+test('Reviewed Blue associations resolve within their own group without PDF review/highlight', () => {
+  // Keep a per-product control: a new reference for one policy must not
+  // mask a lost reference (or an entire missing group) for another.
+  assert.deepEqual(selected.map(product => {
+    const groups = grouped.filter(g => g.p === product);
+    return [product.id, groups.length, groups.reduce((n, g) => n + g.related.length, 0)];
+  }), [
+    ['life-blue', 4, 8],
+    ['critical-illness-blue', 7, 79],
+    ['accident-blue', 8, 42],
+  ]);
   for (const { p, index, related } of grouped) {
     const emitted = productEvidence(p).clauses.supplements.get(index);
     assert.equal(emitted.length, related.length, `${p.id}:${index}`);

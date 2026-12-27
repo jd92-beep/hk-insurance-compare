@@ -9,6 +9,9 @@ import { lowerFlexiPremium, lowerStandardPremium, nextSort, sortVhisRows } from 
 // attributes are not understood by the deployed Pages Functions compiler.
 const vite = await createServer({
   configFile: false, publicDir: false, appType: "custom", logLevel: "error",
+  // These are SSR-only imports. A client scan here would invalidate the
+  // React app's different dependency cache while other tests are using it.
+  optimizeDeps: { noDiscovery: true, include: [] },
   server: { middlewareMode: true, hmr: false, ws: false },
 });
 const [{ privatePreview }, { onRequest }] = await Promise.all([

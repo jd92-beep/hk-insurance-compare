@@ -2,9 +2,22 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { evidenceEntries } from '../src/lib/pdf-evidence.ts';
-import { externalCoverageGroup, externalCoverageReferencesWithRecord } from '../src/lib/external-coverage.ts';
+import { htmlPage, externalCoverageGroup, externalCoverageReferencesWithRecord } from '../src/lib/external-coverage.ts';
 
 const catalogue = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url))).products;
+test('TL3 website extracts have a reachable source without inventing a PDF page', () => {
+  const entries = evidenceEntries(catalogue.find(p => p.id === 'life-blue'));
+  const rows = entries.filter(e => e.kind === 'coverage' && htmlPage(e));
+  assert.deepEqual(rows.map(e => e.index), [5, 6]);
+  for (const row of rows) {
+    assert.equal(htmlPage(row), 'https://www.blue.com.hk/en/wecare-term-life-protection-plan-3');
+    assert.equal(htmlPage({ ...row, quote: '  ' }), undefined);
+    assert.equal(htmlPage({ ...row, url: row.url + '.pdf' }), undefined);
+    assert.equal(htmlPage({ ...row, url: row.url + '#page=3' }), undefined);
+    assert.equal(htmlPage({ ...row, page: 1 }), undefined);
+  }
+});
+
 function fixture() {
   const p = structuredClone(catalogue.find(x => x.id === 'motor-boc-group-insurance'));
   p.id = 'test-html'; p.source_document_version = 'v1'; p.plan_tiers = ['A', 'B'];

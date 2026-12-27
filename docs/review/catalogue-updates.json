@@ -360,6 +360,42 @@
           "note": "在綜合保險級別保留第19.10段拖車、優先維修、洗車、送車、零件保養及盜竊限制，不套到第三者責任保險。"
         }
       }
+    },
+    {
+      "snapshot_date": "2026-12-27",
+      "scope": "第十三輪 · Blue TL3",
+      "decisions": {
+        "life-blue": {
+          "previous_sha256": "d5d1dd1303583e612865f17794dcbf99335f35f4863d86d0bbcc0372b4631cfb",
+          "catalogue_sha256": "bf3b39b94a07ecfde6fe92a3019645dc8c02135611045140b6da5c5d4ac5d3fb",
+          "review_date": "2026-12-27",
+          "note": "覆核260519主約、概要及產品頁存檔。分明毋須再交可保證明的續保與須批核的復效，補保費因素、受益人、索償、欺詐及終止條件，區分兩年爭議期與36個月自殺條款。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-27",
+      "scope": "第十三輪 · Blue WeCare 109%",
+      "decisions": {
+        "critical-illness-blue": {
+          "previous_sha256": "cb4ba4bfd94d248977fdc7c93f4f377db349728d9dd7aa9d9af0d000cb0f67fd",
+          "catalogue_sha256": "9bc7345ef888b48ba2d3ff83fe1c085f9c3c1838deded27a39f7cb4afae9c8da",
+          "review_date": "2026-12-27",
+          "note": "按260707主約樣本、20261112概要及官網文字補齊8歲前先天狀況定義、原位癌與早期腫瘤、回贈及欠供、復效、盡職審查、索償證明與受益人條件。保留中英文繳費方式起始時間差異。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-27",
+      "scope": "第十三輪 · Blue PA1",
+      "decisions": {
+        "accident-blue": {
+          "previous_sha256": "44a14a790968daeb2604c25f1f1871314c77267098c0fc7f8e43e9d5c9bac3c4",
+          "catalogue_sha256": "dac350fa1e53b1abc9aef30db860bf48c38fd275c351936585eeb81975ff31c8",
+          "review_date": "2026-12-27",
+          "note": "補加保30日內傳染病上限與概要等候期差異、冷靜期起算點、轉職生效及無酬工作、既有狀況、寬限、復效、受益人及索償成本。保留海外事故時點和中英文病名差異。"
+        }
+      }
     }
   ]
 }

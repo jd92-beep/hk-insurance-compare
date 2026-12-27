@@ -6,6 +6,7 @@ import { useState } from "react";
 import type { TierBreakdown } from "@/lib/travel-benefit-rows";
 import type { Product } from "@/types/insurance";
 import { evidenceHref, sourceHref } from "@/lib/pdf-evidence";
+import { htmlPage } from "@/lib/external-coverage";
 import { externalPageCue } from "@/lib/external-page-cue";
 import { supplementScope, type Benefit } from "./benefit-sources";
 import { CoverageLimitCell } from "./cells";
@@ -62,12 +63,14 @@ function BenefitBody({ benefit, product, index }: CellProps) {
     <div className="flex flex-wrap gap-x-3 text-sm font-semibold text-jade">
       {benefit.entries[index].map(entry => {
         const cue = externalPageCue(entry);
-        const page = entry.page ? (cue ? "原文位置 p." : "原文 p.") + entry.page : "來源";
+        const html = htmlPage(entry);
+        const page = entry.page ? (cue ? "原文位置 p." : "原文 p.") + entry.page : html ? "網頁摘錄" : "來源";
         const label = benefit.entries[index].length > 1 ? entry.item + " · " + page : page;
         const href = sourceHref(entry.url, entry.page);
         const title = product.insurer_zh + " · " + entry.item + " · " + page;
         const classes = "inline-flex min-h-8 items-center hover:underline";
-        return entry.review || cue || (officialOnly && sourceTarget(entry.url)?.local)
+        // Keep the saved text reachable when the live site changes or blocks access.
+        return entry.review || cue || html || (officialOnly && sourceTarget(entry.url)?.local)
           ? <Link key={entry.index} to={evidenceHref(product.id, entry)} className={classes} aria-label={title}>{label}</Link>
           : href && <a key={entry.index} href={href} className={classes} target="_blank" rel="noopener noreferrer" aria-label={title}>{label} ↗</a>;
       })}

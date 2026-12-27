@@ -12,7 +12,7 @@ const register: Readonly<Record<string, ExternalRecord>> = reviewed;
 
 // A page-less HTTPS HTML reference is not a PDF and has no page/highlight.
 // Anchors are allowed for the same page, but fabricated PDF page fragments are not.
-function htmlPage(entry?: EvidenceEntry): string | undefined {
+export function htmlPage(entry?: EvidenceEntry): string | undefined {
   if (!entry || entry.page !== null || entry.review || !entry.quote.trim()) return;
   try {
     const url = new URL(entry.url);

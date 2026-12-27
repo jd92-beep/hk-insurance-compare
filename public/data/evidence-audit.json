@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "e5bbba648b99ce5379291f9244d1a653354f69d90f4ed08969bc1c5d7e667001",
+  "source_dataset_sha256": "ec14624fc0c77b5b04eef9b9f11c518af73bf7245879a45a12ffe3b931f6d177",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
@@ -11,7 +11,7 @@
     "entry_statuses": {
       "literal-match": 39920,
       "no-text": 364,
-      "external-only": 1007,
+      "external-only": 1106,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
@@ -352013,7 +352013,7 @@
         "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf"
       ],
       "counts": {
-        "external-only": 38
+        "external-only": 53
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -352129,7 +352129,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "所有計劃均適用：因欠繳終止後24個月內可申請復效，須符合最高繕發年齡、提供可保證明及清繳欠費連利息，並由Blue批核，終止至復效期間無保障。",
+          "item": "所有計劃均適用：因欠繳終止後24個月內可申請復效，須符合最高繕發年齡、自費提交指定可保證明及清繳欠費連利息，並由Blue批核，終止至復效期間無保障。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=4",
           "page": 4,
           "status": "external-only",
@@ -352138,7 +352138,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "所有計劃均適用：保單持有人可提名或更改受益人，變更須經Blue記錄，沒有效受益人時按條款付予保單持有人或遺產。",
+          "item": "所有計劃均適用：保單持有人可於受保人在生及保單有效時按規定通知 Blue 更改受益人，經 Blue 記錄方生效。多名在生受益人除另有指定外均分身故賠償。如未指定或均已身故，按條款付予保單持有人或遺產。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=1",
           "page": 1,
           "status": "external-only",
@@ -352165,7 +352165,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "所有計劃均適用：受保人於簽發日或復效日較後者起36個月內自殺，主約限退保單生效日或復效日較後者起已繳總保費扣欠款，不付身故賠償；概要另以現行保障期已繳保費描述退款範圍，需核對實際保單。",
+          "item": "所有計劃均適用：受保人於簽發日或復效日較後者起36個月內自殺，不論神志是否清醒均不付身故賠償。主約限退保單生效日或復效日較後者起的已繳總保費扣欠款，待付期間不計利息。概要另以現行保障期已繳保費描述退款範圍，需核對實際簽發版本。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
           "page": 2,
           "status": "external-only",
@@ -352327,7 +352327,7 @@
         {
           "kind": "citation",
           "index": 27,
-          "item": "所有計劃均適用：身故後受益人應在合理可行範圍內盡快遞交索償及證明，額外文件及檢查費用或由索償人負擔。",
+          "item": "所有計劃均適用：身故後受益人須在合理可行範圍內盡快遞交索償及證明。醫療、診斷報告和醫療證明須由註冊醫生發出，費用由索償人負擔。額外文件及檢查亦可由索償人自費。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
           "page": 2,
           "status": "external-only",
@@ -352336,7 +352336,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "所有計劃均適用：簽發或最後復效較後者起兩年內，Blue 可質疑保單有效性。兩年後索償爭議仍有欺詐例外及修訂權。",
+          "item": "所有計劃均適用：簽發或最後復效較後者起兩年內，Blue 可質疑保單有效性。兩年後索償仍有欺詐例外，Blue 亦保留按香港法例、監管或法定要求修訂條款並通知的權利。此兩年期並非自殺條款的36個月。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=4",
           "page": 4,
           "status": "external-only",
@@ -352357,6 +352357,141 @@
           "item": "身故須發生在保單有效期間，受第3.1條限制及須提供證明、獲批。",
           "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=1",
           "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "概要列新投保費率考慮健康狀況、身高、體重等。",
+          "source": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "續保時按保額、繳費及保障年期、屆時年齡及適用費率調整。",
+          "source": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "續保重新定價，有別於同一繳費期間。",
+          "source": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "按條款續保毋須再提供可保證明。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "按第2.1條，身故賠償待付期間不付利息。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "復效時提交可保證明的費用由投保人承擔。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "須由保單持有人按程序通知，經記錄才生效。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "在生受益人除另有指定外均分。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "醫療證明須由註冊醫生發出並由索償人自費。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "第8.1條修訂依據。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "所有計劃均適用：對簽發或批准其後申請有重大影響的資料如有錯漏，Blue 可拒絕、修改或調整保單及保障。申請或索償欺詐或欺詐陳述，可令保單自生效日起無效。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "第8.8條的欺詐後果。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "所有計劃均適用：身故、到達最高保障年齡的保單週年日、獲接納的終止要求、欠費、不履行保單責任等均可觸發終止，詳見第6.1條。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "第3.1條不論神志是否清醒均適用。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "第3.1條的待付期間利息。",
+          "source": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf#page=2",
+          "page": 2,
           "status": "external-only",
           "flags": []
         }
@@ -361202,10 +361337,11 @@
       "source_candidates": [
         "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan",
         "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
-        "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf"
+        "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf",
+        "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-protector"
       ],
       "counts": {
-        "external-only": 102
+        "external-only": 151
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -361330,7 +361466,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "所有計劃均適用：失業延繳須在終止受僱後30個曆日內提交有效證明，之前合法連續有償受僱最少6個月，不適用自僱、自願裁減或紀律處分離職。",
+          "item": "所有計劃均適用：失業延繳須在終止受僱後30個曆日內提交有效證明，之前合法連續有償受僱最少6個月，不適用自僱、自願裁減或紀律處分離職。延長寬限期間可通知 Blue 並繳清全部欠繳保費以恢復供款；即使用不滿一年，亦不會再有第二次延繳。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
           "page": 4,
           "status": "external-only",
@@ -361339,7 +361475,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "所有計劃均適用：首期外保費有30個曆日寬限期，失業延長寬限另有條件，逾期保費可於寬限期內索償賠款中扣除。",
+          "item": "所有計劃均適用：首期保費及延長寬限期除外，保費到期日起有30個曆日寬限期。期內索償會扣逾期保費。屆滿未收款，Blue 有權追溯至首次欠繳到期日終止保單。危疾確診或身故後到期並已繳的保費，退予持有人或其遺產。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=6",
           "page": 6,
           "status": "external-only",
@@ -361357,7 +361493,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "所有計劃均適用：恩恤身故、危疾或特別疾病索償證明須在身故或相關確診日期起90個曆日內提交，索償人應盡快申報。",
+          "item": "所有計劃均適用：恩恤身故、危疾或特別疾病索償證明須在身故或相關確診日期起90個曆日內提交，索償人應盡快申報。醫療報告、醫學證據或診斷報告須由註冊醫生發出，索償人自費，另索文件或檢查亦可由索償人負擔。賠償待付期間不計利息。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
           "page": 5,
           "status": "external-only",
@@ -361366,7 +361502,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "所有計劃均適用：繳費期內符合最低保額等條件可申請減額，保費相應調整但不退已繳保費，增額不允許，延長寬限期間不能行使減額。",
+          "item": "所有計劃均適用：繳費期內除延長寬限期外，可申請在下一保費到期日減額，須符合最低保額要求，以批註生效日為準。保費隨新保額調整但不退已繳保費，不可增額。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
           "page": 7,
           "status": "external-only",
@@ -361375,7 +361511,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "所有計劃均適用：因欠繳或延長寬限期屆滿而終止後24個月內可申請復效，須核保、繳清欠款連息，並按條款退回已付保費回贈及利息，終止至復效之間不付保障。",
+          "item": "所有計劃均適用：根據第2.5或5.2條因欠繳終止，24個月內可申請復效，須獲批、符合申請時最高投保年齡、自費提供可保證明、繳清欠款連息，並退還曾獲的保費回贈連息。終止至復效之間不付保障。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
           "page": 7,
           "status": "external-only",
@@ -361393,7 +361529,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "所有計劃均適用：簽發日或復效日較後者起12個月內自殺，恩恤身故責任限退自生效日或復效日較後者起已繳總保費，扣除已付或應付特別疾病賠償，不支付利息。",
+          "item": "所有計劃均適用：簽發日或復效日較後者起12個月內自殺，不論神志是否清醒，恩恤身故責任限退自生效日或復效日較後者起已繳總保費，扣除已付或應付特別疾病賠償，不支付利息。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
           "page": 4,
           "status": "external-only",
@@ -361402,7 +361538,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "所有計劃均適用：危疾或特別疾病由既有或先天狀況、酒精或非註冊醫生處方藥物影響、HIV相關疾病等導致或促成不賠，輸血或職業感染HIV有列明例外，恩恤身故不受第3.3項此項除外約束。",
+          "item": "所有計劃均適用：若危疾或特別疾病由既有狀況、滿8歲前已顯現或確診的先天狀況、受酒精、麻醉品或藥物影響（註冊醫生處方例外）、HIV 或相關疾病等直接或間接、全部或部分引起或促成，不獲賠償。因輸血或職業感染 HIV 有指定例外。此項除外不適用於恩恤身故。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
           "page": 5,
           "status": "external-only",
@@ -362050,7 +362186,7 @@
         {
           "kind": "citation",
           "index": 85,
-          "item": "所有計劃均適用：簽發後30個工作天或延長期限內未完成客戶盡職審查可致保單終止，限期內完成前身故可依第2.1條申索，並非保證獲批。",
+          "item": "所有計劃均適用：未在簽發起30個工作天內完成客戶盡職審查可致保單終止。延長審查由 Blue 逐案決定，最長為簽發日起120個工作天，並非額外120天。限期內完成前身故可依第2.1條申索，並非保證獲批。",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=6",
           "page": 6,
           "status": "external-only",
@@ -362125,6 +362261,447 @@
           "item": "危疾 29 · 第30項標題前，感染前已有條款所指療法的限制，非第30項條件",
           "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=31",
           "page": 31,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "第2.2條限保單有效期內確診。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "特別疾病應付時該分項即終止。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "完整器官清單見附錄二第1項。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=34",
+          "page": 34,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "影像或活檢已確定良性或低惡性潛力的排除。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=34",
+          "page": 34,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "排除項目包括脂肪瘤、單純囊腫等。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=34",
+          "page": 34,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "部分切除與活檢的限制。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=34",
+          "page": 34,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "深切治療部按住院醫護用途界定。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=17",
+          "page": 17,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "與其他特別疾病直接或間接關聯的規定。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=35",
+          "page": 35,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "第2.4條限定適用的終止原因。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "第6.1條(b)至(d)：期滿、獲接納的終止要求及欠供終止。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=6",
+          "page": 6,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "已繳總保費只計已到期並已繳部分。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=20",
+          "page": 20,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "恩恤身故保障應付後不另付其他第2條保障。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "延長寬限期用過一次，即使不足一年亦不可再用。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "以港元作保單貨幣。",
+          "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "保費繳付頻率。",
+          "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "投保地點須在香港。",
+          "source": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "第2.5條恢復供款手續。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "第5.2條追溯生效日。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=6",
+          "page": 6,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "第5.1條的保費退回情況。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=6",
+          "page": 6,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "第4.1條醫療證明的要求。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "額外文件和檢查。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "待付賠償不計利息。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "第7.2條減額時點。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "以批註日期為準。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "復效時的投保年齡限制。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "第7.4條可保證明。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "復效時退還回贈。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "終止至復效期間不付保障。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=8",
+          "page": 8,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "第9條延長審查期限的起點及上限。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=16",
+          "page": 16,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "所有計劃均適用：原位癌須經固定組織顯微檢查及活檢證實，單靠臨床診斷不足。皮膚原位癌及部分癌前病變等不包括在內。符合條款才按特別疾病而非危疾癌症賠償。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=35",
+          "page": 35,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "皮膚原位癌除外。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=35",
+          "page": 35,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "危疾癌症的非入侵性病變除外。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=22",
+          "page": 22,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "所有計劃均適用：早期惡性腫瘤須按組織病理特徵由病理專科醫生確認。特別疾病所列為惡性黑色素瘤以外的皮膚癌、T1N0M0 甲狀腺腫瘤、T1a／T1b／T1c 前列腺癌或 RAI 第3期以下的慢性淋巴細胞白血病，詳見附錄二。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=35",
+          "page": 35,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "病理專科醫生確認。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=35",
+          "page": 35,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "所有計劃均適用：多名仍在生的指定受益人一般均分恩恤身故保障，另有指定比例則從其指定。沒指定受益人或所有受益人均已離世，款項付予持有人或其遺產。更改受益人須在保單有效且受保人在生時通知，經 Blue 記錄才生效。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "第7.1條受益人更改。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "所有計劃均適用：除非收到境外旅遊或工作限制通知，在外地旅遊或工作期間保單仍然有效。確診地點、醫院資格、制裁及其他不保條款仍適用。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=8",
+          "page": 8,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "第8.7條列明會引致制裁或違禁的賠付限制。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=12",
+          "page": 12,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "所有計劃均適用：影響簽發或批准其後申請的重要資料如有錯漏，Blue 可拒絕、修改或調整保單及保障。申請或索償欺詐或欺詐陳述，可令保單自生效日起無效。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=12",
+          "page": 12,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "第8.8條的欺詐後果。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=12",
+          "page": 12,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "所有計劃均適用：投保時用信用卡繳費的持有人須留意改用銀行自動轉帳。英文常見問題寫首個保單週年起，另一路徑的繁中索引寫第2個週年起，兩者可能不是同一版本。請在首個週年前向 Blue 確認適用安排，勿假設信用卡可一直續繳。",
+          "source": "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 135,
+          "item": "繁中產品頁搜尋索引的起始時間，未確定與英文頁同版。",
+          "source": "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-protector",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 136,
+          "item": "自殺條款不論神志是否清醒。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 137,
+          "item": "第3.3條列明酒精、麻醉品、藥物及處方例外。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 138,
+          "item": "須符合附錄的輸血或職業感染定義才屬例外。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 139,
+          "item": "所有計劃均適用：第3.3條的先天狀況限於受保人滿8歲前已顯現或確診的先天缺陷或疾病，並非指所有先天疾病一概不賠。其他除外及疾病定義仍適用。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=15",
+          "page": 15,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 140,
+          "item": "所有計劃均適用：既有狀況按簽發或最後復效較後者之前的情況判斷，包括曾存在、已有徵狀（即使未求診）、曾受治療、用藥、接受檢查或檢測顯示已存在病變等，並非只計已確診疾病。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=19",
+          "page": 19,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 141,
+          "item": "既有狀況以簽發及最後復效較後者為準。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=19",
+          "page": 19,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 142,
+          "item": "醫院須有大型手術設施等，並不包括主要屬診所或康復中心等機構。",
+          "source": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf#page=16",
+          "page": 16,
           "status": "external-only",
           "flags": []
         }
@@ -406005,7 +406582,7 @@
         "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf"
       ],
       "counts": {
-        "external-only": 85
+        "external-only": 120
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -406103,7 +406680,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "所有計劃均適用：保障及繳費期各1年、年繳，75歲生日前按時繳費可按條款自動續保，保單於受保人75歲的保單週年日終止，續保仍受終止及保險公司30日通知終止權限制。",
+          "item": "所有計劃均適用：保障及繳費期各1年、年繳。75歲生日前按時繳交新一期保費可按條款自動續保，保單於受保人75歲的保單週年日終止。Blue 可提前不少於30日通知取消，並退還未滿期保費。另受其他終止條件限制。",
           "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=3",
           "page": 3,
           "status": "external-only",
@@ -406130,7 +406707,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "所有計劃均適用：保費到期後除首期外設30日寬限期，未在期限內支付保單可終止，寬限期內索償可扣逾期保費。",
+          "item": "所有計劃均適用：首期外，保費到期日起設30日寬限期。期內索償會扣除逾期保費，屆滿未收款可即時終止。傳染病索償除外，索償事故後到期且已繳保費會退回持有人。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=5",
           "page": 5,
           "status": "external-only",
@@ -406139,7 +406716,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "所有計劃均適用：欠繳而終止後24個月內可申請復效，須符合可保證明、年齡及清繳欠款連息等條件並經Blue批核，終止至復效間不付保障。",
+          "item": "所有計劃均適用：因寬限期內未繳費而終止，24個月內可申請復效。須不超過申請復效時的最高投保年齡、自費提交可保證明及清繳欠款連息等，並經 Blue 批核；終止至復效期間不付保障。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=7",
           "page": 7,
           "status": "external-only",
@@ -406157,7 +406734,7 @@
         {
           "kind": "citation",
           "index": 7,
-          "item": "所有計劃均適用：職務、工作狀況或職業更改，或新增兼職，須在變更後30個工作日內通知Blue，可保職業可能調整保費或條款，如已通知且新職業不可保則終止保單並退未滿期保費。",
+          "item": "所有計劃均適用：職務、工作狀況或職業更改，或新增兼職，須在變更後30個工作天內通知 Blue。新職業可保，保費或條款可調整；據概要，新保費於下次保費到期日或續保日起生效。若已通知而新職業不可保，保單終止並退未滿期保費。職業評級以 Blue 確認為準。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
           "page": 8,
           "status": "external-only",
@@ -406175,7 +406752,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "所有計劃均適用：受保事故或身故後應盡快索償並提交證明，保單要求索償事故起90日內交證明。",
+          "item": "所有計劃均適用：受保事故或身故後應盡快索償並提交證明，保單要求索償事故起90日內交證明。醫療或診斷證明須由註冊醫生發出，費用由索償人負擔。賠償待付期間不計利息。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
           "page": 4,
           "status": "external-only",
@@ -406184,7 +406761,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "所有計劃均適用：冷靜期為Blue 寄發保單或相關通知發出較早者後21日，按保單提交通知可退已繳保費及徵費，期限可按保單所列變更。",
+          "item": "所有計劃均適用：主約第1.4條列明 Blue 送出保單或發出保單可領取及冷靜期屆滿日通知的較早者後21日內，可按條款提交通知取消並退已繳保費及徵費。概要第4頁以送達或發出通知表述，起算日未必相同。請以實際保單及通知書核對期限。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=1",
           "page": 1,
           "status": "external-only",
@@ -406211,7 +406788,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "所有計劃均適用：保單生效後永久遷居香港以外，或連續在港外逗留至少180日而沒有通知，保險公司按條款不承擔任何索償並終止保單，退回未滿期保費。",
+          "item": "所有計劃均適用：保單簽發後永久遷居香港以外，或連續在港外逗留至少180日而沒有通知，保險公司按條款不承擔任何索償並終止保單，退回未滿期保費。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=9",
           "page": 9,
           "status": "external-only",
@@ -406571,7 +407148,7 @@
         {
           "kind": "citation",
           "index": 53,
-          "item": "所有計劃均適用：未通知轉職，如出事時新職業不可保，直接或間接與該職業相關的傷害不獲賠償（恩恤身故除外），保單終止；如屬可保職業，保費調整可反映在賠償中。",
+          "item": "所有計劃均適用：轉職未通知 Blue，而新職業在意外時不可保，直接或間接涉及當時從事該職業的傷害不賠（恩恤身故除外）。超時、無酬或臨時執行該職業的工作亦可包括在內。此情況下保單終止，如無保障應付則退未滿期保費。可保職業的適用保費調整會反映在應付賠償中。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
           "page": 8,
           "status": "external-only",
@@ -406751,7 +407328,7 @@
         {
           "kind": "citation",
           "index": 73,
-          "item": "所有計劃均適用：簽發後30個工作天或延長期限內未完成客戶盡職審查可致終止。在相關期限內完成前身故或受傷，仍可按第2.1至2.6條提出相關索償，傳染病另受等候期限制。",
+          "item": "所有計劃均適用：簽發後30個工作天內未完成客戶盡職審查可致終止。延長期限由 Blue 逐案決定，最長為簽發日起120個工作天。期限內完成前身故或受傷，仍可按第2.1至2.6條提出索償；傳染病另受等候期限制。終止生效後發生的事故不受保。",
           "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=6",
           "page": 6,
           "status": "external-only",
@@ -406772,6 +407349,321 @@
           "item": "中文官網另列加保申請窗口，並非主約第7.2條明列的時限。",
           "source": "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html",
           "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "概要第2頁另將增加保額列作等候期起點之一。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "第2.7條加保後按確診日期判斷。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "概要第5頁風險段以提交索償敘述30日。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "不扣減其他保障保額。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "第9.2條已繳總保費定義。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=11",
+          "page": 11,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "兩肢、兩眼或一眼一肢的組合。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=2",
+          "page": 2,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "註冊醫生證明要求。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=12",
+          "page": 12,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "雙倍身故應付後不另付第2.2至2.5項。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=3",
+          "page": 3,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "公共交通工具須為機動運輸工具。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=11",
+          "page": 11,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "概要列明續保調整保費時可考慮的因素。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "第6.2條由保險公司取消的退款規則。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=6",
+          "page": 6,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "第5.1條退還事故後的部分保費，傳染病索償例外。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "第5.2條寬限期索償。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "申請復效時的年齡限制。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "須自費提交可保證明。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "補繳欠款連息。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "終止至復效期間無保障。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "概要第5頁列出新保費起算時點。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "已通知而轉入不可保職業的處理。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
+          "page": 8,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "永久遷居或連續在港外停留的申報責任。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
+          "page": 8,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "第4.1條醫療證明及費用。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "第4.2條待付保障金額不付利息。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=5",
+          "page": 5,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "概要第4頁寫送達而非送出，列明無息退回。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "概要列明冷靜期取消退還保費及徵費。",
+          "source": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf#page=4",
+          "page": 4,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "延長審查期限由保單簽發日起計。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=10",
+          "page": 10,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "終止生效後發生的索償事故。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=6",
+          "page": 6,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：多名仍在生的指定受益人一般均分應付的身故賠償，另有指定比例除外。無指定受益人或無人在生時，主約列明付予保單持有人。保單有效且受保人在生時可通知更改受益人，經 Blue 記錄才生效。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "沒有在生受益人的條款原文。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=1",
+          "page": 1,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "變更受益人須經記錄。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=6",
+          "page": 6,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：如申請、聲明或文件資料錯漏對簽發或批准其後要求有重大影響，Blue 可拒絕、修訂或調整保單及保障。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=7",
+          "page": 7,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "第8.5條超時、無酬或臨時工作。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
+          "page": 8,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "第8.5條在無保障應付時的退款限制。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=8",
+          "page": 8,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "所有計劃均適用：第3.1條排除的既有狀況可包括在保單簽發、最近復效或增加保額三者最遲日期前，已有的狀況或傷害及其成因、徵狀或病徵。恩恤身故除外。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=10",
+          "page": 10,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "既有狀況包括已出現的徵狀。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=10",
+          "page": 10,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "第3.1條排除既有狀況。",
+          "source": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf#page=4",
+          "page": 4,
           "status": "external-only",
           "flags": []
         }

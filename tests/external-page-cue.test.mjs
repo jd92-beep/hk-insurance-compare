@@ -50,6 +50,27 @@ test("Blue 109 keeps the two public texts distinct; neither is a PDF highlight",
 });
 
 
+test("Blue 109 retains age limits, early termination and both versions of the payment FAQ", () => {
+  const p = products.find(x => x.id === "critical-illness-blue");
+  assert.equal(p.premium_available, false);
+  assert.match(p.coverage[4].limit, /期滿日為109%.*第十年95%/);
+  assert.match(p.coverage[2].limit, /腎上腺.*睪丸.*完整切除.*脂肪瘤.*非另設限額/);
+  assert.match(p.key_terms[11], /30個工作天.*簽發日起120個工作天/);
+  assert.match(p.exclusions[2], /滿8歲前已顯現或確診.*先天/);
+  assert.match(p.exclusions[6], /最後復效較後者.*未求診/);
+  assert.match(p.key_terms[18], /首個保單週年.*第2個週年.*可能不是同一版本/);
+  const entries = evidenceEntries(p).filter(e => e.kind !== "source");
+  const faqs = entries.filter(e => e.kind === "citation" && p.citations[e.index].claim_field === "key_terms[18]");
+  assert.equal(faqs.length, 2);
+  assert.match(faqs[0].quote, /first policy anniversary/);
+  assert.match(faqs[1].quote, /第2個周年起/);
+  assert.ok(faqs.every(e => e.page === null && !e.review && !externalPageCue(e)));
+  const rows = entries.filter(e => e.page);
+  assert.equal(rows.length, 146);
+  assert.ok(rows.every(e => !e.review && externalPageCue(e)?.asOf === "2026-11-12"));
+  assert.ok(rows.some(e => e.page === 15 && e.quote.includes("Age of eight")));
+});
+
 test("PA1 double indemnity qualifies the accident date in the policy, not an automatic deadline for death", () => {
   const p = products.find(p => p.id === "accident-blue");
   assert.match(p.coverage[4].limit, /180日.*30日內發生意外.*概要則以身故情況/);
@@ -61,6 +82,26 @@ test("PA1 double indemnity qualifies the accident date in the policy, not an aut
 });
 
 
+test("PA1 distinguishes the two summary clauses and the contract's diagnosis date", () => {
+  const p = products.find(row => row.id === "accident-blue");
+  assert.equal(p.premium_available, false);
+  assert.equal(p.record_status, "unverified");
+  assert.match(p.coverage[5].limit, /加保生效起30日內確診.*之前保障期保額2%.*第2頁.*等候期.*第5頁.*提出索償時間/);
+  assert.match(p.coverage[8].limit, /Mumps.*腦膜炎.*勿當兩者同獲保障/);
+  assert.match(p.key_terms[7], /30個工作天.*下次保費到期日或續保日/);
+  assert.match(p.key_terms[10], /送出保單.*送達/);
+  assert.match(p.exclusions[3], /無酬.*無保障應付/);
+  assert.match(p.exclusions[4], /簽發.*復效.*增加保額.*最遲/);
+  const entries = evidenceEntries(p).filter(e => e.kind !== "source" && e.page);
+  assert.equal(entries.length, 116);
+  assert.ok(entries.every(e => !e.review && externalPageCue(e)));
+  for (const [part, page] of [["reinstatement date or an increase", 2],
+    ["the diagnosis of the covered infectious disease", 4], ["submits a claim for the Infectious", 5]]) {
+    assert.ok(entries.some(e => e.page === page && e.quote.includes(part) &&
+      e.kind === "citation" && p.citations[e.index].claim_field === "coverage[5]"));
+  }
+});
+
 test("GL29: delivery, calendar days and conversion are page-specific external cues", () => {
   const p = products.find(x => x.id === "life-generali");
   const refs = evidenceEntries(p).filter(e => e.kind === "citation" &&
@@ -71,4 +112,24 @@ test("GL29: delivery, calendar days and conversion are page-specific external cu
     assert.equal(entry.review,undefined);
     assert.ok(entry.url.endsWith("#page=" + page));
   }
+});
+
+test("TL3 separates the 260519 renewal, reinstatement, claim and suicide conditions", () => {
+  const p = products.find(row => row.id === "life-blue");
+  assert.equal(p.record_status, "unverified");
+  assert.equal(p.premium_available, false);
+  assert.match(p.premium_range, /健康.*身高.*體重/);
+  assert.match(p.coverage[3].limit, /96歲生日前.*毋須再交.*100歲.*並非保證原價/);
+  assert.match(p.premium_notes, /保額.*年期.*年齡.*重訂.*毋須再交/);
+  assert.doesNotMatch(p.premium_notes, /承保條件調整/);
+  assert.match(p.key_terms[5], /24個月.*自費.*可保證明.*復效期間無保障/);
+  assert.match(p.key_terms[6], /在生.*記錄.*均分/);
+  assert.match(p.key_terms[9], /註冊醫生.*索償人負擔/);
+  assert.match(p.key_terms[10], /兩年.*並非.*36個月/);
+  assert.match(p.exclusions[0], /36個月.*神志.*扣欠款.*不計利息.*現行保障期/);
+  const rows = evidenceEntries(p).filter(e => e.kind !== "source" && e.page);
+  assert.equal(rows.length, 50);
+  assert.ok(rows.every(e => !e.review && externalPageCue(e)?.asOf === "2026-11-07"));
+  assert.ok(rows.some(e => e.page === 4 && e.quote.includes("attained Age and applicable premium rates")));
+  assert.ok(rows.some(e => e.page === 2 && e.quote.includes("whether sane or insane")));
 });

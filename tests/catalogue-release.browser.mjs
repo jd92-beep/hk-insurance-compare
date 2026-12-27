@@ -132,6 +132,23 @@ try {
     assert.equal(await p.locator('[data-compare-remove]').count(),0);
   });
 
+  await check('AXA separates two direct preview schedules and both HKBN quote links', async (p, open) => {
+    await open('/compare?ids=travel-axa');
+    for (const width of [1366, 390]) {
+      await p.setViewportSize({width, height:880});
+      const schedule = p.locator('[data-plan-schedule="travel-axa"]:visible');
+      await schedule.waitFor();
+      const examples = schedule.locator('[data-premium-example]');
+      assert.equal(await examples.count(), 2);
+      assert.match(await examples.first().innerText(), /直銷單次[\s\S]*HK\$456[\s\S]*HK\$292[\s\S]*HK\$180/);
+      assert.match(await examples.last().innerText(), /直銷全年[\s\S]*HK\$2,936[\s\S]*HK\$2,180[\s\S]*HK\$1,386/);
+      const other = schedule.locator('[data-quote-channel="香港寬頻"]');
+      assert.doesNotMatch(await other.innerText(), /HK\$/);
+      const links = await other.getByRole('link').evaluateAll(els => els.map(a => [a.getAttribute('aria-label'),a.href]));
+      assert.deepEqual(links, ['計劃1','計劃2'].map(t=>['香港寬頻 '+t+'：查詢渠道報價','https://www.hkbn.net/personal/travelinsurance/tc']));
+    }
+  });
+
   await check('picker cancel and a bad packet leave the existing comparison intact', async (p, open) => {
     await open('/compare?ids=travel-axa');
     const pick = p.getByRole('button',{name:'揀多份產品'});

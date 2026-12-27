@@ -151,8 +151,8 @@ test("separate levels keep all cited amounts, individual conditions and same-sco
     assert.equal(layout.rows.length,new Set(layout.rows.map(r => r.label)).size);
   });
   assert.deepEqual(find("cruise")[0].rows.map(r => r.value), ["不適用","不適用","取消或阻礙 HK$50,000"]);
-  // The two AXA channels now have separate, cited follow-up caps as well.
-  assert.equal(converted,103);
+  // Also split child escort, interpreting, rejoining and the direct hospital fare.
+  assert.equal(converted,107);
   const changed = structuredClone(trio);
   const entry = changed[0].coverage[14];
   entry.limit = entry.limit.replace("30,000","32,000");
@@ -168,7 +168,7 @@ test("AXA: one row per reviewed channel and tier; delay thresholds and caps stay
   const levels = key => row(key).tiers[0];
   const values = key => levels(key).rows.map(r => r.value);
   const labels = ["直銷 · 至尊", "直銷 · 至悠", "直銷 · 至樂", "香港寬頻 · 計劃1", "香港寬頻 · 計劃2"];
-  for (const key of ["medical","follow-up-medical","cancellation","baggage","trip-delay","trip-rearrangement"]) {
+  for (const key of ["medical","follow-up-medical","cancellation","baggage","trip-delay","trip-rearrangement","child-escort","hospital-interpreter","resume-journey"]) {
     assert.deepEqual(levels(key).rows.map(r => r.label), labels);
     const entries = row(key).entries[0];
     assert.equal(entries.length, 2);
@@ -177,6 +177,12 @@ test("AXA: one row per reviewed channel and tier; delay thresholds and caps stay
     assert.ok(entries.every(e => e.review));
     assert.equal(levels(key).notes.length, 2);
   }
+  assert.deepEqual(values("child-escort"), ["HK$40,000", ...Array(4).fill("HK$20,000")]);
+  assert.deepEqual(values("hospital-interpreter"), Array(5).fill("HK$5,000"));
+  assert.ok(levels("hospital-interpreter").notes.every(t => /每日 HK\$500.*超過24小時/.test(t)));
+  assert.deepEqual(values("resume-journey"), ["HK$5,000", ...Array(4).fill("HK$3,000")]);
+  assert.deepEqual(values("medical-transport-fare"), Array(3).fill("HK$500"));
+  assert.match(levels("medical-transport-fare").notes[0], /收據/);
   assert.deepEqual(values("follow-up-medical"), ["醫療上限的10%","醫療上限的10%","醫療上限的10%","醫療上限的2%","醫療上限的2%"]);
   assert.deepEqual(values("cancellation"), ["HK$50,000","HK$25,000","不保","HK$15,000","HK$30,000"]);
   assert.deepEqual(values("baggage"), ["HK$15,000","HK$8,000","HK$3,000","HK$1,000","HK$3,000"]);

@@ -44,6 +44,22 @@ test('catalogue-backed mixed headings regain matches only with specific context 
   }
 });
 
+test('unexplained loss does not suppress a separately cited card sublimit, but direct exclusions do', async () => {
+  const {readFileSync} = await import('node:fs');
+  const product = JSON.parse(readFileSync('public/data/insurance-data.json','utf8')).products.find(p=>p.id==='travel-axa');
+  const check = p => checkProductMatch(p, ['credit-card-theft'], 'travel').matchedCount;
+  assert.equal(check(product), 1);
+  const mixed = product.coverage.find(c=>c.item==='直銷｜個人金錢及旅遊證件');
+  assert.match(mixed.limit, /原因不明的損失不保/);
+  const card = product.coverage.find(c=>c.item==='直銷｜信用卡盜用保障');
+  const only = coverage => ({...product, coverage});
+  assert.equal(check(only([mixed])), 0);
+  assert.equal(check(only([mixed, {...card, source_url:'https://another.invalid/other.pdf'}])), 0);
+  assert.equal(check(only([mixed, {...card, limit:'信用卡盜用不保'}])), 0);
+  assert.equal(check({...product,exclusions:[...product.exclusions,'信用卡盜用不保']}), 0);
+  assert.match(mixed.limit, /原因不明的損失不保/);
+});
+
 test('mixed headings need same-row context and exclusions remain blocking', () => {
   const positive=[['pet-care-cover','寵物保障','延遲回港後寵物酒店住宿'],['overbooked-flight','超額預訂','未能登上公共交通'],['home-burglary-while-away','家居物品保障','香港住所遭爆竊']];
   for(const [tag,item,limit] of positive){assert.equal(match(tag,item,limit),1,tag);const product=p('travel',item,limit); product.exclusions=[tag==='pet-care-cover'?'不保障寵物寄養':tag==='overbooked-flight'?'不保障超額預訂':'家居爆竊不受保'];assert.equal(checkProductMatch(product,[tag],'travel').matchedCount,0,tag);}

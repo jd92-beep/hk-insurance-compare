@@ -32,6 +32,7 @@ export function TravelPlanPrices({ product }: { product: Product }) {
       <QuoteLink product={product} />
       <Link to={`/product/${product.id}#pd-tiers`} className="font-semibold text-jade hover:underline">計劃詳情</Link>
     </div>
+    <AdditionalTravelQuote product={product} />
   </div>;
   const source = preview?.source ?? sample.source;
   const rows = preview ? preview.rows.map(r => ({ name: r.plan, price: sampleAmount(preview, r.noAge) })) : sample.rows;

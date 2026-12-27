@@ -31,7 +31,7 @@ const headingLabel = (text: string) => literal(text.normalize("NFKC").trim()
   .replace(/[:：]$/u, ""));
 
 /** Reconstruct a visual line within a cell, not a consecutive range in PDF text order. */
-function visualCells(runs: PositionedRun[]): PositionedRun[][] {
+function visualCells(runs: PositionedRun[], reviewed: boolean): PositionedRun[][] {
   const lines: PositionedRun[][] = [];
   for (const run of [...runs].sort((a, b) => a.baseline - b.baseline)) {
     const line = lines.at(-1);
@@ -46,7 +46,13 @@ function visualCells(runs: PositionedRun[]): PositionedRun[][] {
   const cells: PositionedRun[][] = [];
   for (const line of lines) {
     let previous: PositionedRun | undefined;
-    for (const run of line.sort((a, b) => a.x - b.x)) {
+    // A full-width opening quote can overlap the slash before it. In
+    // reviewed labels, sort by the centre of the first glyph, not the
+    // left edge of its box. Still require an exact match of the whole cell.
+    const startX = (r: PositionedRun) => reviewed
+      ? r.x + Math.min(r.height, r.width / Array.from(r.text).length) / 2
+      : r.x;
+    for (const run of line.sort((a, b) => startX(a) - startX(b))) {
       if (previous && run.x - (previous.x + previous.width) <= Math.min(run.height, previous.height) * 1.6) {
         cells.at(-1)!.push(run);
       } else {
@@ -79,7 +85,7 @@ export function findCoverageHeading(
     runs.push({ run: index, text: item.str, x, baseline, width: item.width * scale, height: item.height * scale });
   }
 
-  const cells = visualCells(runs);
+  const cells = visualCells(runs, !!expected);
   const matches = cells.filter(cell => {
     const text = cell.map(part => part.text).join(" ");
     if (expected) return literal(text) === expected;
@@ -115,9 +121,16 @@ export function findCoverageHeading(
       if (lineText(heading) === expected) matches.push(heading);
     }
   }
-  // Do not choose between matching labels on the same page, even if one is closer.
-  if (matches.length !== 1) return undefined;
-  const cell = matches[0];
+  // AXA repeats the exact same travel alert heading for cancellation and
+  // curtailment. A signed label may be disambiguated only if every glyph
+  // lies inside the single verified quotation. Never pick by proximity.
+  const candidates = expected && matches.length > 1
+    ? matches.filter(parts => parts.every(({ run, text }) =>
+        (run > quote.start.run || (run === quote.start.run && text.length - text.trimStart().length >= quote.start.offset)) &&
+        (run < quote.end.run || (run === quote.end.run && text.trimEnd().length <= quote.end.offset))))
+    : matches;
+  if (candidates.length !== 1) return undefined;
+  const cell = candidates[0];
   if (!expected) {
     const cursor = runs.find(part => part.run === quote.start.run);
     const first = cell[0], last = cell.at(-1)!;

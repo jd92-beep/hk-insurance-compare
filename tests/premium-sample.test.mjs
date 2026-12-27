@@ -147,6 +147,15 @@ test("a travel calculator replaces only an exact tier-for-tier schedule in the s
   assert.deepEqual(travelPreview(axa).rows.map(r => [r.plan, r.noAge]), [
     ["至尊",456], ["至悠",292], ["至樂",180],
   ]);
+  const examples = premiumExamples(axa);
+  assert.equal(examples.length, 2);
+  assert.match(examples[0].scenario, /直銷單次.*7日折前/);
+  assert.match(examples[1].scenario, /直銷全年.*預設折前/);
+  assert.match(examples[1].conditions, /未填生效日.*年齡.*並非單次旅程或香港寬頻/);
+  assert.deepEqual(examples[1].rows.map(r => [r.plan, r.noAge]), [
+    ["至尊",2936], ["至悠",2180], ["至樂",1386],
+  ]);
+  assert.ok(examples.every(s => s.source === "https://www.axa.com.hk/en/travel-insurance-protection"));
   assert.equal(travelPreview(asia), null);
   const changed = structuredClone(axa);
   changed.premium_sample.rows[0].noAge = 123;

@@ -66,6 +66,28 @@ test('coverage labels follow the visible numbered cell without selecting interle
   assert.equal(findCoverageHeading({ items }, viewport, anchor, { label: '行李保障', reviewedText: '10. 行李保障' }), undefined);
 });
 
+test('an exact reviewed alert label must be wholly inside a unique quote when it repeats', () => {
+  const items = [
+    textRun('取消', 48, 56), textRun('「黑色」', 48, 70), textRun('/', 83, 70, 4), textRun('「紅色」外遊警示', 82, 70),
+    textRun('100%/50%', 322, 70), textRun('提早結束', 48, 102),
+    textRun('「黑色」/「紅色」外遊警示', 48, 116), textRun('100%/50%', 322, 116),
+  ];
+  const reviewedText = '「黑色」/「紅色」外遊警示';
+  const read = (quote, signed = true) => {
+    const match = findQuote(items.map(item => item.str), quote);
+    assert.equal(match.status, 'matched');
+    return findCoverageHeading({items}, viewport, match, {label:reviewedText, reviewedText:signed ? reviewedText : undefined});
+  };
+  const first = '取消' + reviewedText + '100%/50%';
+  const second = '提早結束' + reviewedText + '100%/50%';
+  assert.deepEqual(read(first).map(x => x.start.run), [1, 2, 3]);
+  assert.deepEqual(read(second).map(x => x.start.run), [6]);
+  assert.equal(read(first, false), undefined);
+  assert.equal(read(first + second), undefined);
+  assert.equal(read('提早結束「黑色」/「紅色」外遊'), undefined);
+  assert.equal(read('取消「黑色」/「紅色」'), undefined);
+});
+
 test('a smaller numbered marker does not truncate the reviewed S00043 outpatient label', () => {
   const items = [
     { ...textRun('(k)', 43.44, 497, 12), height: 8.04 },

@@ -245,3 +245,20 @@ test('Avo TRS01: keep the English refund boundary, assistance, deadlines and opt
   assert.equal(p.premium_sample.checked, '2026-12-20');
   assert.deepEqual(p.premium_sample.rows, [{plan:'Lite', noAge:177},{plan:'Plus', noAge:259}]);
 });
+
+test('AXA Premier burns: the schedule does not settle inconsistent Chinese and English amounts', () => {
+  const p = get('travel-axa');
+  const i = p.key_terms.findIndex(t=>t.includes('至悠三級燒傷有版本內差異'));
+  assert.ok(i >= 0);
+  assert.match(p.key_terms[i], /100,000.*27%.*19頁.*120,000.*59頁.*60,000.*未能確定實賠/);
+  const proof = evidenceEntries(p).filter(e=>e.kind === 'citation' && p.citations[e.index].claim_field === 'key_terms['+i+']');
+  assert.ok(proof.length >= 6 && proof.every(e=>e.review && e.url.includes('n-h901-stv0324d-v1.pdf')));
+  for (const [page, value] of [
+    [10,/Third degree burn.*200,000.*100,000.*100,000/],
+    [19,/27%.*120,000.*120,000.*60,000/],
+    [59,/27%.*120,000.*60,000.*60,000/],
+  ]) assert.ok(proof.some(e=>e.page === page && value.test(e.quote)), 'page '+page);
+  const {row} = paired(p, '直銷｜人身意外', /至悠三級燒傷/);
+  assert.match(row.limit, /燒傷.*不一.*核實/);
+  assert.match(p.key_terms[4], /意外受傷或患病/);
+});

@@ -24,7 +24,7 @@
 | [S00038 · AXA安盛保險守慧醫療保障](#policy-medical-axa) | 2021-03-22 | 2021-03-22 | 2026-12-20 | 名冊在列<br>名冊已覆核，見限制 |
 | [AXA 安盛 iMotor 保險](#policy-motor-axa)<br>條款版本：VC11122-B_V1 (N-H424) | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
 | [安盛「智輕鬆醫療保障」自選額外醫療](#policy-topup-axa-smart-excess)<br>小冊子版本：HPPM 803-RDE、HPPM 803-RDC | — | 未列明 | 2026-12-26 | 已覆核，見限制 |
-| [「卓越」豐盛優遊樂旅遊保險](#policy-travel-axa)<br>條款版本：STV0324D_V1 (N-H901)、STV1124_V1 (W-H936)<br>小冊子版本：STV1124-B-HKBN-E (C-H938a)、STV0524D-C (C-H904c) | 未列明 | — | 2026-12-26 | 已覆核，見限制 |
+| [「卓越」豐盛優遊樂旅遊保險](#policy-travel-axa)<br>條款版本：STV0324D_V1 (N-H901)、STV1124_V1 (W-H936)<br>小冊子版本：STV1124-B-HKBN-E (C-H938a)、STV0524D-C (C-H904c) | 未列明 | — | 2026-12-27 | 已覆核，見限制 |
 
 <a id="policy-accident-axa"></a>
 
@@ -417,31 +417,32 @@
 ## 「卓越」豐盛優遊樂旅遊保險
 
 - 產品 ID：`travel-axa` · 類別：travel
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-26
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-27
 - 產品版本：安盛直銷 STV0324D_V1 (N-H901)；香港寬頻 STV1124_V1 (W-H936)。兩份均以英文為準；渠道小冊子只作對照。
 - 官方產品頁：[來源 1](https://www.axa.com.hk/en/travel-insurance-protection)
-- [premium_sample](https://www.axa.com.hk/en/travel-insurance-protection) · 2026-12-20 · 直銷單次來回，2027年1月11至17日，1位成人，7日折前價。（3 行；假設詳見 JSON）
+- [premium_sample](https://www.axa.com.hk/en/travel-insurance-protection) · 2026-12-27 · 直銷單次來回，2027年1月11至17日，1位成人，7日折前價。（3 行；假設詳見 JSON）
+- [premium_trials[0]](https://www.axa.com.hk/en/travel-insurance-protection) · 2026-12-27 · 直銷全年保障，1位成人，預設折前價。（3 行；假設詳見 JSON）
 
 **本次變更**
 
-- 重新核對直銷 N-H901 及循香港寬頻現行網頁取得的正式合約 W-H936；47個保障列、兩渠道獨立分級和條款。區分延誤現金至少6小時、改道須超過6小時再取消，及住宿、郵輪摘要與內文差異；核對回港覆診10%／2%、行李自負20%／25%、兒童及同行、住院、申報及取消條件。直銷1成人7日折前預覽456/292/180，渠道另列報價入口。 直銷STV0324D_V1第50頁疾病身故列依次20,000、10,000、10,000；標齊第三個至樂欄，並非只標前兩級。
+- 重新核對直銷 N-H901 及循香港寬頻現行網頁取得的正式合約 W-H936；47個保障列、兩渠道獨立分級和條款。區分延誤現金至少6小時、改道須超過6小時再取消，及住宿、郵輪摘要與內文差異；核對回港覆診10%／2%、行李自負20%／25%、兒童及同行、住院、申報及取消條件。直銷1成人7日折前預覽456/292/180，渠道另列報價入口。 直銷STV0324D_V1第50頁疾病身故列依次20,000、10,000、10,000；標齊第三個至樂欄，並非只標前兩級。 2026-12-27：逐行核對兩渠道47項、47個條款及6個不保摘要，補護送兒童、傳譯、重返行程及求診交通7項。分開兩次試算；按控制版原表標出至悠燒傷歧異、單程和延誤門檻、外遊警示、投保資格、行李、責任及其他限制。
 
 **限制及待確認**
 
-- 2026-12-20預覽未要求年齡或目的地，優惠期限及最終徵費未確認。香港寬頻網頁列單次及全年；未取得該渠道即時保費，不能套用直銷價格。表與合約正文界線不一及付成人費率兒童升級須核對證書、批單及保險人確認。
+- 2026-12-20預覽未要求年齡或目的地，優惠期限及最終徵費未確認。香港寬頻網頁列單次及全年；未取得該渠道即時保費，不能套用直銷價格。表與合約正文界線不一及付成人費率兒童升級須核對證書、批單及保險人確認。 2026-12-27：H901及W936保單與兩份小冊子重新取得並比對。至悠三級燒傷第19／59頁及摘要不合，不能確定實賠；個人保險證書與批單未取得。香港寬頻投保頁本次403，無即時計劃報價。直銷不問實歲或目的地，全年未指定生效日。未確認徵費是否已含或折扣資格。
 
 **文件及來源**
 
 | 類型／認可編號 | 官方文件／來源 | 版本及生效日期 | 查閱／來源狀態 | 涉及欄位及頁數 |
 | --- | --- | --- | --- | --- |
-| 條款<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf)<br>[來源頁](https://www.axa.com.hk/en/travel-insurance-protection) | 文件版本：STV0324D_V1 (N-H901)<br>文件生效：未列明<br>第2頁文件代碼 STV0324D_V1 (N-H901)；代碼不等於生效日期。 個人保單及批註可能不同。 | 查閱：2026-12-26<br>核對時與官網相符 | 欄位：citations[0]、citations[100]、citations[101]、citations[102] 等 155 項，詳見 JSON<br>頁：8、20、22、25 等 38 項，詳見 JSON |
+| 條款<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf)<br>[來源頁](https://www.axa.com.hk/en/travel-insurance-protection) | 文件版本：STV0324D_V1 (N-H901)<br>文件生效：未列明<br>第2頁文件代碼 STV0324D_V1 (N-H901)；代碼不等於生效日期。 個人保單及批註可能不同。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[0]、citations[100]、citations[101]、citations[102] 等 276 項，詳見 JSON<br>頁：5、6、7、8 等 56 項，詳見 JSON |
 | 條款<br>— | [外部來源](https://www.axa.com.hk/en/pdf?smart-travel-plus-policy-wording-direct-202403) | 文件版本：STV0324D_V1 (N-H901)<br>文件生效：未列明<br>第2頁文件代碼 STV0324D_V1 (N-H901)；代碼不等於生效日期。 個人保單及批註可能不同。 已存來源快照與本地鏡像雜湊相同。 | 查閱：未列明<br>外部來源 | 欄位：source_urls[6]<br>頁：— |
-| 條款<br>— | [官方文件](https://www.axa.com.hk/hkbn-smarttraveller-plus-policy-wording)<br>[來源頁](https://www.hkbn.net/personal/travelinsurance/tc) | 文件版本：STV1124_V1 (W-H936)<br>文件生效：未列明<br>香港寬頻渠道保單，實體第2、32頁版本碼，不推定生效日。第40頁與第50–51頁的六小時門檻有別；第38–39、46、56頁及英文第8頁核對未成年升級，見第61頁英文優先。官網入口 https://www.axa.com.hk/hkbn-smarttraveller-plus-policy-wording 。 | 查閱：2026-12-26<br>核對時與官網相符 | 欄位：citations[114]、citations[115]、citations[116]、citations[117] 等 115 項，詳見 JSON<br>頁：8、10、11、16 等 36 項，詳見 JSON |
-| 小冊子<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRcBMbpReVYa4eg7_AXA_HKBNSmartTravellerPlusPB_Eng_20241127.pdf)<br>[來源頁](https://www.hkbn.net/personal/travelinsurance/en) | 文件版本：STV1124-B-HKBN-E (C-H938a)<br>文件生效：未列明<br>第10頁文件代碼 STV1124-B-HKBN-E (C-H938a)；代碼不等於生效日期。 產品簡介並非完整保單。 香港寬頻渠道產品簡介，對照同渠道正式保單 STV1124_V1 (W-H936)，不可套用安盛直銷合約。已核對渠道網站有單次及全年選項，未模擬完成出單。 第10頁印有 November 2024，屬印製月份，非保單生效日。 | 查閱：2026-12-26<br>核對時與官網相符 | 欄位：citations[12]、citations[13]、citations[14]、citations[15] 等 31 項，詳見 JSON<br>頁：4、5、6、7 等 5 項，詳見 JSON |
-| 小冊子<br>— | [官方文件](https://www.axa.com.hk/en/pdf?smart-travel-plus-brochure-direct-zh-202403)<br>[來源頁](https://www.axa.com.hk/zh/travel-insurance-protection) | 文件版本：STV0524D-C (C-H904c)<br>文件生效：未列明<br>第10頁文件代碼 STV0524D-C (C-H904c)；代碼不等於生效日期。 產品簡介並非完整保單。 第10頁印有2024年5月，屬印製月份，非保單生效日。 | 查閱：2026-12-20<br>核對時與官網相符 | 欄位：citations[29]、citations[31]、key_terms[25]、premium_notes 等 5 項，詳見 JSON<br>頁：2、9 |
-| 網頁<br>— | [外部來源](https://www.axa.com.hk/en/travel-insurance-protection) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：citations[28]、official_buy_url、premium_range、premium_sample 等 5 項，詳見 JSON<br>頁：— |
+| 條款<br>— | [官方文件](https://www.axa.com.hk/hkbn-smarttraveller-plus-policy-wording)<br>[來源頁](https://www.hkbn.net/personal/travelinsurance/tc) | 文件版本：STV1124_V1 (W-H936)<br>文件生效：未列明<br>香港寬頻渠道保單，實體第2、32頁版本碼，不推定生效日。第40頁與第50–51頁的六小時門檻有別；第38–39、46、56頁及英文第8頁核對未成年升級，見第61頁英文優先。官網入口 https://www.axa.com.hk/hkbn-smarttraveller-plus-policy-wording 。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[114]、citations[115]、citations[116]、citations[117] 等 211 項，詳見 JSON<br>頁：7、8、10、11 等 47 項，詳見 JSON |
+| 小冊子<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRcBMbpReVYa4eg7_AXA_HKBNSmartTravellerPlusPB_Eng_20241127.pdf)<br>[來源頁](https://www.hkbn.net/personal/travelinsurance/en) | 文件版本：STV1124-B-HKBN-E (C-H938a)<br>文件生效：未列明<br>第10頁文件代碼 STV1124-B-HKBN-E (C-H938a)；代碼不等於生效日期。 產品簡介並非完整保單。 香港寬頻渠道產品簡介，對照同渠道正式保單 STV1124_V1 (W-H936)，不可套用安盛直銷合約。已核對渠道網站有單次及全年選項，未模擬完成出單。 第10頁印有 November 2024，屬印製月份，非保單生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[12]、citations[13]、citations[14]、citations[15] 等 31 項，詳見 JSON<br>頁：4、5、6、7 等 5 項，詳見 JSON |
+| 小冊子<br>— | [官方文件](https://www.axa.com.hk/en/pdf?smart-travel-plus-brochure-direct-zh-202403)<br>[來源頁](https://www.axa.com.hk/zh/travel-insurance-protection) | 文件版本：STV0524D-C (C-H904c)<br>文件生效：未列明<br>第10頁文件代碼 STV0524D-C (C-H904c)；代碼不等於生效日期。 產品簡介並非完整保單。 第10頁印有2024年5月，屬印製月份，非保單生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[29]、citations[31]、key_terms[25]、premium_notes 等 5 項，詳見 JSON<br>頁：2、9 |
+| 網頁<br>— | [外部來源](https://www.axa.com.hk/en/travel-insurance-protection) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：citations[201]、citations[202]、citations[203]、citations[28] 等 10 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.axa.com.hk/hkbn-smarttraveller-plus-product-brochure-en) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[9]<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/travel-insurance-protection) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：source_urls[0]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/travel-insurance-protection) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：citations[204]、citations[205]、citations[206]、citations[210] 等 10 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.hkbn.net/personal/travelinsurance/en) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：source_urls[2]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.hkbn.net/personal/travelinsurance/tc) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[8]<br>頁：— |
 

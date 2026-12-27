@@ -1905,6 +1905,21 @@ export function getCategoryScenarioPresets(categoryId: string): ScenarioPreset[]
 
 /** 檢測單一產品是否命中指定特點標籤 */
 export function matchSingleFeature(product: Product, tag: FeatureFilterTag): { matched: boolean; matchedKeyword?: string } {
+  if (product.category === "travel" && tag.id === "credit-card-theft") {
+    // Unknown-cause losses are excluded, not card misuse as a whole.
+    // Keep the full displayed condition. Only scope that exact sentence
+    // out of the mixed heading when a separate, same-contract sublimit
+    // supports the card benefit. Other exclusions must still block it.
+    const coverage = product.coverage?.map(row => {
+      if (!row.item.endsWith("｜個人金錢及旅遊證件") || !row.source_url) return row;
+      const card = row.item.replace(/個人金錢及旅遊證件$/u, "信用卡盜用保障");
+      const sub = product.coverage?.find(c => c.item === card && c.quote &&
+        c.source_url?.split("#")[0] === row.source_url?.split("#")[0]);
+      if (!sub || !/HK\$[1-9]/.test(sub.limit)) return row;
+      return { ...row, limit: row.limit.replace(/。原因不明的損失不保。$/u, "。") };
+    });
+    return assessFeature({ ...product, coverage }, tag.keywords);
+  }
   if (product.category === "travel" && (tag.id === "overbooked-flight" || tag.id === "home-burglary-while-away" || tag.id === "pet-care-cover")) {
     // Match broad/mixed headings only when the *same* summary establishes the
     // relevant subject. Keep all original exclusions and negative/unknown checks.

@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "2dd61892626c63b3b98ee85b89ce79a985de17dd5bb27c7cb9378874b92151f0",
+  "source_dataset_sha256": "7eb05df061964340bce9827e619201ad56ef9d6479361038e0cf0af65573d80d",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
     "pdfs": 1832,
-    "coverage_rows": 15491,
+    "coverage_rows": 15498,
     "entry_statuses": {
-      "literal-match": 37712,
+      "literal-match": 37891,
       "no-text": 364,
-      "external-only": 972,
+      "external-only": 980,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
     },
-    "reused_quote_claims": 11274
+    "reused_quote_claims": 11276
   },
   "category_counts": {
     "travel": 20,
@@ -1092,7 +1092,7 @@
         "source_url": "https://www.hkbn.net/personal/travelinsurance/en",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRcBMbpReVYa4eg7_AXA_HKBNSmartTravellerPlusPB_Eng_20241127.pdf",
         "scope": "香港寬頻 SmartTraveller Plus 2024年11月英文小冊子，限計劃1及2；非直銷條款。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1107,7 +1107,7 @@
         "source_url": "https://www.hkbn.net/personal/travelinsurance/tc",
         "document_url": "https://www.axa.com.hk/hkbn-smarttraveller-plus-policy-wording",
         "scope": "香港寬頻渠道香港網站「保單內文」連至安盛現行 STV1124_V1 (W-H936)，僅限計劃1及2，非安盛直銷N-H901。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1296,7 +1296,7 @@
         "source_url": "https://www.axa.com.hk/zh/travel-insurance-protection",
         "document_url": "https://www.axa.com.hk/en/pdf?smart-travel-plus-brochure-direct-zh-202403",
         "scope": "AXA 香港「卓越」豐盛優遊樂直銷中文產品小冊子，僅作直銷保障及徵費參考。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1311,7 +1311,7 @@
         "source_url": "https://www.axa.com.hk/en/travel-insurance-protection",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxubpReVYa4d8y_H901STV-SmartTravellerPlus-Policy-Direct--STV0324D_V1-N-H901-.pdf",
         "scope": "AXA 香港直銷 STV0324D_V1（N-H901），至尊／至悠／至樂；分銷及代理版本另查。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -28789,10 +28789,10 @@
         "https://www.axa.com.hk/hkbn-smarttraveller-plus-product-brochure-en"
       ],
       "counts": {
-        "literal-match": 247,
-        "external-only": 1
+        "literal-match": 426,
+        "external-only": 9
       },
-      "reused_quote_claims": 4,
+      "reused_quote_claims": 6,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
       "entries": [
         {
@@ -29227,9 +29227,76 @@
           "flags": []
         },
         {
+          "kind": "coverage",
+          "index": 47,
+          "item": "直銷｜護送無人照顧的受保兒童返港",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=48",
+          "page": 48,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 48,
+          "item": "直銷｜醫院翻譯及傳譯",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=48",
+          "page": 48,
+          "status": "literal-match",
+          "flags": [
+            "quote-reused-for-different-benefits"
+          ]
+        },
+        {
+          "kind": "coverage",
+          "index": 49,
+          "item": "直銷｜病傷後重返行程或會合旅伴",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=49",
+          "page": 49,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 50,
+          "item": "直銷｜海外醫院求診交通費",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=49",
+          "page": 49,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 51,
+          "item": "香港寬頻渠道｜護送無人照顧的受保兒童返港",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 52,
+          "item": "香港寬頻渠道｜醫院翻譯及傳譯",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": [
+            "quote-reused-for-different-benefits"
+          ]
+        },
+        {
+          "kind": "coverage",
+          "index": 53,
+          "item": "香港寬頻渠道｜病傷後重返行程或會合旅伴",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=39",
+          "page": 39,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
           "kind": "citation",
           "index": 0,
-          "item": "直銷：單次旅程生效時須年滿30日，全年保障首次投保年齡上限75歲，可續保至80歲。",
+          "item": "直銷：單次旅程生效時須年滿30日，全年保障首次投保年齡上限75歲，可續保至80歲。各項保障按保險期開始日的年齡計算。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=77",
           "page": 77,
           "status": "literal-match",
@@ -29238,7 +29305,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "直銷：單程旅程保障於原定抵達最終目的地國家後7日或保險期屆滿較早者終止。",
+          "item": "直銷｜不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=48",
           "page": 48,
           "status": "literal-match",
@@ -29265,7 +29332,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "直銷｜海外醫療分項：至尊計劃：親屬探訪及護送兒童各HK$40,000；至悠計劃：各HK$20,000；至樂計劃：各HK$20,000；適用條件：跌打、針灸、物理治療及脊椎治療合共HK$3,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500。",
+          "item": "直銷｜海外醫療分項：至尊計劃：親屬探訪及護送兒童各HK$40,000；至悠計劃：各HK$20,000；至樂計劃：各HK$20,000；適用條件：跌打、針灸、物理治療及脊椎治療合共HK$3,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=48",
           "page": 48,
           "status": "literal-match",
@@ -29283,7 +29350,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "直銷｜意外燒傷與身故附加：至尊計劃：三級燒傷HK$200,000，意外身故恩恤HK$50,000，疾病身故HK$20,000；至悠計劃：HK$100,000、25,000、10,000；至樂計劃：同至悠；適用條件：均受相關條款限制。",
+          "item": "直銷｜三級燒傷須按受傷面積及醫生診斷。至尊摘要 HK$200,000，至樂摘要 HK$100,000。至悠摘要 HK$100,000，身體表面27%或以上一行英文列 HK$120,000、中文列 HK$60,000，實賠待安盛確認。意外身故恩恤：至尊 HK$50,000、至悠及至樂各 HK$25,000。疾病身故：至尊 HK$20,000、至悠及至樂各 HK$10,000。限旅程中於香港以外因意外受傷或患病引致身故。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=50",
           "page": 50,
           "status": "literal-match",
@@ -29310,7 +29377,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "直銷｜全年保障可經 MyDoc 使用海外遙距視像診症，每個保險期兩次。",
+          "item": "直銷｜全年保障的 MyDoc 視像診症只限日本、新加坡、泰國、越南及菲律賓的指定地點。啟用後至保單屆滿，每保險期合共兩次。處方藥及配送費須先自付，合資格費用可按第一節限額申請發還。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=49",
           "page": 49,
           "status": "literal-match",
@@ -29319,7 +29386,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "直銷｜在境外感染傳染病，返港後七日內確診，即使未有海外醫療費用亦可按條件索償香港覆診費，上限為相關醫療限額的10%。",
+          "item": "直銷｜傳染病須政府公開宣布並要求隔離。須有醫生診斷證明旅程中在境外感染，並於返港後7日內確診；即使未有海外醫療費，亦可按條款索償在港連續3個月內醫療所需的合資格治療費。與覆診共用醫療限額10%的分項。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=49",
           "page": 49,
           "status": "literal-match",
@@ -29337,7 +29404,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "香港寬頻｜海外醫療分項及回港覆診：計劃1：親屬探訪及護送兒童各HK$20,000；計劃2：同計劃1；適用條件：跌打、針灸、物理或脊椎治療HK$1,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500，回港三個月內覆診不超過醫療最高額2%。",
+          "item": "香港寬頻｜海外醫療分項及回港覆診：計劃1：親屬探訪及護送兒童各HK$20,000；計劃2：同計劃1；適用條件：跌打、針灸、物理或脊椎治療HK$1,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500，回港三個月內覆診不超過醫療最高額2%。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。一般覆診須曾在境外作醫療諮詢。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-20241127.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -29346,7 +29413,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "香港寬頻｜緊急援助：計劃1：全面保障；計劃2：全面保障；適用條件：24小時援助熱線、緊急醫療運送／遣送回港及遺體運返，依保單條款。",
+          "item": "香港寬頻｜緊急援助：計劃1：全面保障；計劃2：全面保障；適用條件：24小時援助熱線、緊急醫療運送／遣送回港及遺體運返，須有醫療緊急需要，並經指定援助機構協調及事先批准。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-20241127.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -29355,7 +29422,7 @@
         {
           "kind": "citation",
           "index": 14,
-          "item": "香港寬頻｜人身意外：計劃1：HK$500,000；計劃2：HK$1,000,000；適用條件：18至70歲意外死亡或永久完全傷殘，70歲以上減半，18歲以下死亡均HK$100,000，與父母或合法監護人同保單並付成人保費的兒童，按證書或承保表列明的A2可升級身故保障至成人限額一半，永久完全傷殘依所選計劃。",
+          "item": "香港寬頻｜人身意外：計劃1：HK$500,000；計劃2：HK$1,000,000；適用條件：18至70歲意外死亡或永久完全傷殘，70歲以上減半，18歲以下死亡均HK$100,000，與父母或合法監護人同保單並付成人保費的兒童，按證書或承保表列明的A2可升級身故保障至成人限額一半，永久完全傷殘依所選計劃。同單要求見A2，第8頁另列未滿18歲付成人保費的升級，非同單個案須按證書或批單核實。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-20241127.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -29427,7 +29494,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "香港寬頻｜自選兒童升級：計劃1：適用；計劃2：適用；適用條件：與父母或合法監護人同保單的18歲以下受保人付成人保費且保險證書或承保表列明，醫療升至成人額，意外死亡升至成人額50%。",
+          "item": "香港寬頻｜自選兒童升級：計劃1：適用；計劃2：適用；適用條件：與父母或合法監護人同保單的18歲以下受保人付成人保費且保險證書或承保表列明，醫療升至成人額，意外死亡升至成人額50%。同單要求見A2，第8頁另列未滿18歲付成人保費的升級，非同單個案須按證書或批單核實。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-20241127.pdf#page=7",
           "page": 7,
           "status": "literal-match",
@@ -29454,7 +29521,7 @@
         {
           "kind": "citation",
           "index": 25,
-          "item": "香港寬頻｜提早結束旅程：指定事故下按比例不能取回的費用或額外經濟艙交通及住宿費，計劃1 HK$15,000、計劃2 HK$30,000。",
+          "item": "香港寬頻｜提早結束旅程：因指定事故放棄行程返港，按損失的完整日數比例計算不可退還預付費，或合理額外經濟客位交通及住宿費，同一事故只可選一。計劃1 HK$15,000；計劃2 HK$30,000。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-20241127.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -29562,7 +29629,7 @@
         {
           "kind": "citation",
           "index": 37,
-          "item": "直銷｜強制隔離條件：每滿24小時計，須符合第(9)項的世衞分級條件；出發當日或之前已宣布為疫區的目的地不適用。",
+          "item": "直銷｜每滿24小時強制隔離計一次。須於隔離首日或之前已達保單所列世衞第5級或以上等條件。出發當日或之前已宣布為疫區的目的地不適用，不能由現時疫症名稱假定已達條件。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=54",
           "page": 54,
           "status": "literal-match",
@@ -30831,7 +30898,7 @@
         {
           "kind": "citation",
           "index": 178,
-          "item": "香港寬頻｜單次旅程生效時須年滿30日，全年初保年齡上限75歲，可續保至80歲。",
+          "item": "香港寬頻｜單次旅程生效時須年滿30日，全年初保年齡上限75歲，可續保至80歲。各項保障按保險期開始日的年齡計算。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=59",
           "page": 59,
           "status": "literal-match",
@@ -30975,7 +31042,7 @@
         {
           "kind": "citation",
           "index": 194,
-          "item": "直銷｜受保旅程須從香港出發；單程以相應終止條件為準。",
+          "item": "直銷｜一般須從香港出發，承保表或保險證書另有列明除外。直銷官網投保資格另要求香港出發。",
           "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=45",
           "page": 45,
           "status": "literal-match",
@@ -31020,7 +31087,7 @@
         {
           "kind": "citation",
           "index": 199,
-          "item": "香港寬頻｜受保旅程須從香港出發；單程以相應終止條件為準。受保人須為香港居民。",
+          "item": "香港寬頻｜受保人須為香港居民。一般須從香港出發，承保表或保險證書另有列明除外。不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -31029,9 +31096,1629 @@
         {
           "kind": "citation",
           "index": 200,
-          "item": "香港寬頻｜投保需符合保單持有人為香港居民的定義。",
+          "item": "香港寬頻｜保單持有人須為香港居民，具體資格及所需證明須向安盛核實。",
           "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=36",
           "page": 36,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 201,
+          "item": "直銷全年1位成人，未指定生效日：Standard 折前 HK$1,386.00，不是單次價。",
+          "source": "https://www.axa.com.hk/en/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 202,
+          "item": "直銷全年1位成人，未指定生效日：Premier 折前 HK$2,180.00，不是單次價。",
+          "source": "https://www.axa.com.hk/en/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 203,
+          "item": "直銷全年1位成人，未指定生效日：Privilege 折前 HK$2,936.00，不是單次價。",
+          "source": "https://www.axa.com.hk/en/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 204,
+          "item": "直銷｜網上申請人須年滿18歲，申請人及所有受保人須持有效香港身份證。嬰幼兒即使符合年齡，也須核實所需證件及適用投保渠道。",
+          "source": "https://www.axa.com.hk/zh/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 205,
+          "item": "直銷｜網上申請人須年滿18歲，申請人及所有受保人須持有效香港身份證。嬰幼兒即使符合年齡，也須核實所需證件及適用投保渠道。",
+          "source": "https://www.axa.com.hk/zh/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 206,
+          "item": "直銷｜官網單次旅程說明：父母或法定監護人不在同一保單受保，兒童收全費。保單另訂不同行時的成人費率。只符合同單或同行其中一項，不能假設免費或自動升級。",
+          "source": "https://www.axa.com.hk/zh/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 207,
+          "item": "直銷｜不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 208,
+          "item": "直銷｜不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 209,
+          "item": "直銷｜一般須從香港出發，承保表或保險證書另有列明除外。直銷官網投保資格另要求香港出發。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 210,
+          "item": "直銷｜官網列單次出發時年滿30日、不設最高年齡，惟保單第77頁規定在保險期生效日已滿30日。兩日不同時不可只按出發日判斷。官網列全年生效日30日至75歲，另按保單續保。",
+          "source": "https://www.axa.com.hk/zh/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 211,
+          "item": "直銷｜官網列單次出發時年滿30日、不設最高年齡，惟保單第77頁規定在保險期生效日已滿30日。兩日不同時不可只按出發日判斷。官網列全年生效日30日至75歲，另按保單續保。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=77",
+          "page": 77,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 212,
+          "item": "直銷｜一般須從香港出發，承保表或保險證書另有列明除外。直銷官網投保資格另要求香港出發。",
+          "source": "https://www.axa.com.hk/zh/travel-insurance-protection",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 213,
+          "item": "香港寬頻｜受保人須為香港居民。一般須從香港出發，承保表或保險證書另有列明除外。不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 214,
+          "item": "香港寬頻｜受保人須為香港居民。一般須從香港出發，承保表或保險證書另有列明除外。不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 215,
+          "item": "香港寬頻｜受保人須為香港居民。一般須從香港出發，承保表或保險證書另有列明除外。不返港的單程保障最遲於原定抵達最終目的地國家後7日或原申報保險期屆滿（較早者）終止。第7頁一般運作另有24小時限制，第8頁單程條款不等於保證額外承保7日，須按證書或承保表向安盛確認。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 216,
+          "item": "直銷｜全年保障的 MyDoc 視像診症只限日本、新加坡、泰國、越南及菲律賓的指定地點。啟用後至保單屆滿，每保險期合共兩次。處方藥及配送費須先自付，合資格費用可按第一節限額申請發還。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 217,
+          "item": "直銷｜全年保障的 MyDoc 視像診症只限日本、新加坡、泰國、越南及菲律賓的指定地點。啟用後至保單屆滿，每保險期合共兩次。處方藥及配送費須先自付，合資格費用可按第一節限額申請發還。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 218,
+          "item": "直銷｜全年保障的 MyDoc 視像診症只限日本、新加坡、泰國、越南及菲律賓的指定地點。啟用後至保單屆滿，每保險期合共兩次。處方藥及配送費須先自付，合資格費用可按第一節限額申請發還。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 219,
+          "item": "直銷｜全年保障的 MyDoc 視像診症只限日本、新加坡、泰國、越南及菲律賓的指定地點。啟用後至保單屆滿，每保險期合共兩次。處方藥及配送費須先自付，合資格費用可按第一節限額申請發還。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 220,
+          "item": "直銷｜傳染病須政府公開宣布並要求隔離。須有醫生診斷證明旅程中在境外感染，並於返港後7日內確診；即使未有海外醫療費，亦可按條款索償在港連續3個月內醫療所需的合資格治療費。與覆診共用醫療限額10%的分項。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 221,
+          "item": "直銷｜傳染病須政府公開宣布並要求隔離。須有醫生診斷證明旅程中在境外感染，並於返港後7日內確診；即使未有海外醫療費，亦可按條款索償在港連續3個月內醫療所需的合資格治療費。與覆診共用醫療限額10%的分項。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 222,
+          "item": "直銷｜傳染病須政府公開宣布並要求隔離。須有醫生診斷證明旅程中在境外感染，並於返港後7日內確診；即使未有海外醫療費，亦可按條款索償在港連續3個月內醫療所需的合資格治療費。與覆診共用醫療限額10%的分項。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 223,
+          "item": "條款對照：傳染病須正式公布並由政府要求隔離。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 224,
+          "item": "條款對照：上述傳染病確診時限、醫生診斷及共用覆診限額。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 225,
+          "item": "香港寬頻｜緊急援助：計劃1：全面保障；計劃2：全面保障；適用條件：24小時援助熱線、緊急醫療運送／遣送回港及遺體運返，須有醫療緊急需要，並經指定援助機構協調及事先批准。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 226,
+          "item": "香港寬頻｜提早結束旅程：因指定事故放棄行程返港，按損失的完整日數比例計算不可退還預付費，或合理額外經濟客位交通及住宿費，同一事故只可選一。計劃1 HK$15,000；計劃2 HK$30,000。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 227,
+          "item": "香港寬頻｜提早結束旅程：因指定事故放棄行程返港，按損失的完整日數比例計算不可退還預付費，或合理額外經濟客位交通及住宿費，同一事故只可選一。計劃1 HK$15,000；計劃2 HK$30,000。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 228,
+          "item": "香港寬頻｜人身意外：計劃1：HK$500,000；計劃2：HK$1,000,000；適用條件：18至70歲意外死亡或永久完全傷殘，70歲以上減半，18歲以下死亡均HK$100,000，與父母或合法監護人同保單並付成人保費的兒童，按證書或承保表列明的A2可升級身故保障至成人限額一半，永久完全傷殘依所選計劃。同單要求見A2，第8頁另列未滿18歲付成人保費的升級，非同單個案須按證書或批單核實。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 229,
+          "item": "香港寬頻｜人身意外：計劃1：HK$500,000；計劃2：HK$1,000,000；適用條件：18至70歲意外死亡或永久完全傷殘，70歲以上減半，18歲以下死亡均HK$100,000，與父母或合法監護人同保單並付成人保費的兒童，按證書或承保表列明的A2可升級身故保障至成人限額一半，永久完全傷殘依所選計劃。同單要求見A2，第8頁另列未滿18歲付成人保費的升級，非同單個案須按證書或批單核實。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 230,
+          "item": "香港寬頻｜自選兒童升級：計劃1：適用；計劃2：適用；適用條件：與父母或合法監護人同保單的18歲以下受保人付成人保費且保險證書或承保表列明，醫療升至成人額，意外死亡升至成人額50%。同單要求見A2，第8頁另列未滿18歲付成人保費的升級，非同單個案須按證書或批單核實。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 231,
+          "item": "香港寬頻｜自選兒童升級：計劃1：適用；計劃2：適用；適用條件：與父母或合法監護人同保單的18歲以下受保人付成人保費且保險證書或承保表列明，醫療升至成人額，意外死亡升至成人額50%。同單要求見A2，第8頁另列未滿18歲付成人保費的升級，非同單個案須按證書或批單核實。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 232,
+          "item": "直銷｜每滿24小時強制隔離計一次。須於隔離首日或之前已達保單所列世衞第5級或以上等條件。出發當日或之前已宣布為疫區的目的地不適用，不能由現時疫症名稱假定已達條件。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 233,
+          "item": "直銷｜三級燒傷須按受傷面積及醫生診斷。至尊摘要 HK$200,000，至樂摘要 HK$100,000。至悠摘要 HK$100,000，身體表面27%或以上一行英文列 HK$120,000、中文列 HK$60,000，實賠待安盛確認。意外身故恩恤：至尊 HK$50,000、至悠及至樂各 HK$25,000。疾病身故：至尊 HK$20,000、至悠及至樂各 HK$10,000。限旅程中於香港以外因意外受傷或患病引致身故。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 234,
+          "item": "直銷｜三級燒傷須按受傷面積及醫生診斷。至尊摘要 HK$200,000，至樂摘要 HK$100,000。至悠摘要 HK$100,000，身體表面27%或以上一行英文列 HK$120,000、中文列 HK$60,000，實賠待安盛確認。意外身故恩恤：至尊 HK$50,000、至悠及至樂各 HK$25,000。疾病身故：至尊 HK$20,000、至悠及至樂各 HK$10,000。限旅程中於香港以外因意外受傷或患病引致身故。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=59",
+          "page": 59,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 235,
+          "item": "直銷｜三級燒傷須按受傷面積及醫生診斷。至尊摘要 HK$200,000，至樂摘要 HK$100,000。至悠摘要 HK$100,000，身體表面27%或以上一行英文列 HK$120,000、中文列 HK$60,000，實賠待安盛確認。意外身故恩恤：至尊 HK$50,000、至悠及至樂各 HK$25,000。疾病身故：至尊 HK$20,000、至悠及至樂各 HK$10,000。限旅程中於香港以外因意外受傷或患病引致身故。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 236,
+          "item": "直銷｜三級燒傷須按受傷面積及醫生診斷。至尊摘要 HK$200,000，至樂摘要 HK$100,000。至悠摘要 HK$100,000，身體表面27%或以上一行英文列 HK$120,000、中文列 HK$60,000，實賠待安盛確認。意外身故恩恤：至尊 HK$50,000、至悠及至樂各 HK$25,000。疾病身故：至尊 HK$20,000、至悠及至樂各 HK$10,000。限旅程中於香港以外因意外受傷或患病引致身故。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 237,
+          "item": "直銷｜三級燒傷須按受傷面積及醫生診斷。至尊摘要 HK$200,000，至樂摘要 HK$100,000。至悠摘要 HK$100,000，身體表面27%或以上一行英文列 HK$120,000、中文列 HK$60,000，實賠待安盛確認。意外身故恩恤：至尊 HK$50,000、至悠及至樂各 HK$25,000。疾病身故：至尊 HK$20,000、至悠及至樂各 HK$10,000。限旅程中於香港以外因意外受傷或患病引致身故。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 238,
+          "item": "直銷｜至悠三級燒傷有版本內差異：保障摘要列 HK$100,000。身體表面27%或以上一行，英文第19頁列 HK$120,000，中文第59頁列 HK$60,000；18%、9%、4.5%各檔亦有差異。雖以英文為準，英文詳表亦與摘要不一致，未能確定實賠，須向安盛書面確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 239,
+          "item": "直銷｜至悠三級燒傷有版本內差異：保障摘要列 HK$100,000。身體表面27%或以上一行，英文第19頁列 HK$120,000，中文第59頁列 HK$60,000；18%、9%、4.5%各檔亦有差異。雖以英文為準，英文詳表亦與摘要不一致，未能確定實賠，須向安盛書面確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 240,
+          "item": "直銷｜至悠三級燒傷有版本內差異：保障摘要列 HK$100,000。身體表面27%或以上一行，英文第19頁列 HK$120,000，中文第59頁列 HK$60,000；18%、9%、4.5%各檔亦有差異。雖以英文為準，英文詳表亦與摘要不一致，未能確定實賠，須向安盛書面確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=59",
+          "page": 59,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 241,
+          "item": "直銷｜至悠三級燒傷有版本內差異：保障摘要列 HK$100,000。身體表面27%或以上一行，英文第19頁列 HK$120,000，中文第59頁列 HK$60,000；18%、9%、4.5%各檔亦有差異。雖以英文為準，英文詳表亦與摘要不一致，未能確定實賠，須向安盛書面確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 242,
+          "item": "直銷｜至悠三級燒傷有版本內差異：保障摘要列 HK$100,000。身體表面27%或以上一行，英文第19頁列 HK$120,000，中文第59頁列 HK$60,000；18%、9%、4.5%各檔亦有差異。雖以英文為準，英文詳表亦與摘要不一致，未能確定實賠，須向安盛書面確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=59",
+          "page": 59,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 243,
+          "item": "直銷｜至悠三級燒傷有版本內差異：保障摘要列 HK$100,000。身體表面27%或以上一行，英文第19頁列 HK$120,000，中文第59頁列 HK$60,000；18%、9%、4.5%各檔亦有差異。雖以英文為準，英文詳表亦與摘要不一致，未能確定實賠，須向安盛書面確認。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 244,
+          "item": "直銷｜同一意外造成多項燒傷事故只取最高一項，曬傷不保。每程人身意外第(1)–(10)項連同燒傷合共不超過至尊 HK$1,000,000、至悠 HK$500,000、至樂 HK$250,000。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 245,
+          "item": "直銷｜同一意外造成多項燒傷事故只取最高一項，曬傷不保。每程人身意外第(1)–(10)項連同燒傷合共不超過至尊 HK$1,000,000、至悠 HK$500,000、至樂 HK$250,000。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 246,
+          "item": "直銷｜全年保障：投保人可提前30日書面通知取消，期內沒有索償才退回未屆滿部分，最低保費為已付全年保費50%。續保前須申報上個保險期內知悉的受保人疾病、身體缺陷或殘疾。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=36",
+          "page": 36,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 247,
+          "item": "直銷｜全年保障：投保人可提前30日書面通知取消，期內沒有索償才退回未屆滿部分，最低保費為已付全年保費50%。續保前須申報上個保險期內知悉的受保人疾病、身體缺陷或殘疾。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=36",
+          "page": 36,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 248,
+          "item": "直銷｜海外醫療分項：至尊計劃：親屬探訪及護送兒童各HK$40,000；至悠計劃：各HK$20,000；至樂計劃：各HK$20,000；適用條件：跌打、針灸、物理治療及脊椎治療合共HK$3,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 249,
+          "item": "直銷｜海外醫療分項：至尊計劃：親屬探訪及護送兒童各HK$40,000；至悠計劃：各HK$20,000；至樂計劃：各HK$20,000；適用條件：跌打、針灸、物理治療及脊椎治療合共HK$3,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 250,
+          "item": "直銷：單次旅程生效時須年滿30日，全年保障首次投保年齡上限75歲，可續保至80歲。各項保障按保險期開始日的年齡計算。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 251,
+          "item": "直銷｜單次旅程：出發前已定行程因不可預見、完全非受保人控制的獨立原因而無可避免受延誤，保障自動延長最多10日，不另收費。這不是延誤現金津貼。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 252,
+          "item": "直銷｜一般保障有出發前24小時限制；第九節取消旅程則自承保表或保險證書簽發後立即生效。全年保障最後一程如在保險期內開始，按保險期最後一日或該旅程結束較遲者終止，仍有每程90日限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 253,
+          "item": "直銷｜一般保障有出發前24小時限制；第九節取消旅程則自承保表或保險證書簽發後立即生效。全年保障最後一程如在保險期內開始，按保險期最後一日或該旅程結束較遲者終止，仍有每程90日限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 254,
+          "item": "直銷｜一般保障有出發前24小時限制；第九節取消旅程則自承保表或保險證書簽發後立即生效。全年保障最後一程如在保險期內開始，按保險期最後一日或該旅程結束較遲者終止，仍有每程90日限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 255,
+          "item": "直銷｜重複保障：同程有多份安盛旅遊保險，只按保障最高的保單限額賠償，公司、團體或協會實際付款投保的團體旅保除外。每節有獨立總限額，分項不能逐個相加。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 256,
+          "item": "直銷｜重複保障：同程有多份安盛旅遊保險，只按保障最高的保單限額賠償，公司、團體或協會實際付款投保的團體旅保除外。每節有獨立總限額，分項不能逐個相加。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 257,
+          "item": "條款對照：同程兒童、住院原因及經濟客位限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 258,
+          "item": "條款對照：境外住院必須超過24小時。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 259,
+          "item": "條款對照：中斷原因、旅伴及合資格費用。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 260,
+          "item": "條款對照：須有收據、意外受傷或疾病及到海外醫院求診。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 261,
+          "item": "直銷｜失蹤本身不推定意外身故。受保人當時乘搭的船舶或飛機沉沒或失事而全損，收款人須簽署承諾，如其後發現受保人仍生還並無因事故身故，會退還賠款。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 262,
+          "item": "直銷｜失蹤本身不推定意外身故。受保人當時乘搭的船舶或飛機沉沒或失事而全損，收款人須簽署承諾，如其後發現受保人仍生還並無因事故身故，會退還賠款。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 263,
+          "item": "直銷｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 264,
+          "item": "直銷｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 265,
+          "item": "直銷｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 266,
+          "item": "直銷｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 267,
+          "item": "條款對照：身故及傷殘期限、索償證明和合計上限。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 268,
+          "item": "條款對照：身故及傷殘期限、索償證明和合計上限。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 269,
+          "item": "條款對照：至悠三級燒傷以保障摘要對照中英詳表。27%一行及其他面積門檻的金額有出入，不能單憑摘要計算。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 270,
+          "item": "條款對照：至悠三級燒傷以保障摘要對照中英詳表。27%一行及其他面積門檻的金額有出入，不能單憑摘要計算。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 271,
+          "item": "條款對照：至悠三級燒傷以保障摘要對照中英詳表。27%一行及其他面積門檻的金額有出入，不能單憑摘要計算。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=59",
+          "page": 59,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 272,
+          "item": "條款對照：同一信用卡欠款已有其他來源可賠時除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 273,
+          "item": "條款對照：法律費用、認責及和解的書面同意限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 274,
+          "item": "條款對照：法律費用、認責及和解的書面同意限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 275,
+          "item": "直銷｜一般不保：目的地已有黑色外遊警示，單次看承保表或證書簽發前，全年看預訂旅程日期前。另排除全年訂程當日或以前、單次保險期前已存在、已公布或公眾知悉的相關情況。不要與投保後新發警示的取消保障混淆。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 276,
+          "item": "直銷｜一般不保：目的地已有黑色外遊警示，單次看承保表或證書簽發前，全年看預訂旅程日期前。另排除全年訂程當日或以前、單次保險期前已存在、已公布或公眾知悉的相關情況。不要與投保後新發警示的取消保障混淆。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 277,
+          "item": "直銷｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 278,
+          "item": "直銷｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 279,
+          "item": "直銷｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 280,
+          "item": "直銷｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 281,
+          "item": "直銷｜與勞動或體力工作、列明離岸活動、處理爆炸品、演員或工地工作、漁民、廚師或廚房工作、導遊或領隊等有關的索償列為一般除外。與休閒或業餘運動保障不同。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 282,
+          "item": "直銷｜第一節醫療：醫生認為可合理延至回港或抵達單程目的地的手術及治療不保；單人或私家房額外費用須由主診醫生認定有需要。受保人自己、親屬或直系親屬提供的治療亦列明除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 283,
+          "item": "直銷｜第一節醫療：醫生認為可合理延至回港或抵達單程目的地的手術及治療不保；單人或私家房額外費用須由主診醫生認定有需要。受保人自己、親屬或直系親屬提供的治療亦列明除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 284,
+          "item": "直銷｜第一節醫療：醫生認為可合理延至回港或抵達單程目的地的手術及治療不保；單人或私家房額外費用須由主診醫生認定有需要。受保人自己、親屬或直系親屬提供的治療亦列明除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 285,
+          "item": "直銷｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 286,
+          "item": "直銷｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 287,
+          "item": "直銷｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 288,
+          "item": "直銷｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 289,
+          "item": "直銷｜海外緊急援助限有醫療緊急需要，須由指定援助機構協調和事先批准。未經批准或安排的費用一般不賠，豁免由公司酌情決定。在香港安葬費不保。即使沒有申索醫療，第一節除外條款仍適用。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 290,
+          "item": "直銷｜海外緊急援助限有醫療緊急需要，須由指定援助機構協調和事先批准。未經批准或安排的費用一般不賠，豁免由公司酌情決定。在香港安葬費不保。即使沒有申索醫療，第一節除外條款仍適用。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 291,
+          "item": "直銷｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 292,
+          "item": "直銷｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 293,
+          "item": "直銷｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 294,
+          "item": "直銷｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 295,
+          "item": "直銷｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 296,
+          "item": "直銷｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 297,
+          "item": "直銷｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 298,
+          "item": "直銷｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 299,
+          "item": "條款對照：成對成套、年期、折舊及替換物件限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 300,
+          "item": "條款對照：成對成套、年期、折舊及替換物件限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 301,
+          "item": "條款對照：報失、行李事故報告及同因索償限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 302,
+          "item": "條款對照：報失、行李事故報告及同因索償限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 303,
+          "item": "條款對照：報失、行李事故報告及同因索償限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 304,
+          "item": "條款對照：書面證明的時數和原因、同因二選一及另寄物件限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 305,
+          "item": "條款對照：書面證明的時數和原因、同因二選一及另寄物件限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 306,
+          "item": "條款對照：個人金錢與證件的報案限制及除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 307,
+          "item": "條款對照：個人金錢與證件的報案限制及除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 308,
+          "item": "條款對照：盜用人關係及發卡機構的報失要求。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 309,
+          "item": "條款對照：盜用人關係及發卡機構的報失要求。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 310,
+          "item": "條款對照：延誤、住宿及改道的指定直接原因，包括惡劣天氣、交通工具故障及機場關閉。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 311,
+          "item": "條款對照：登記、書面確認和已知情況限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 312,
+          "item": "直銷｜取消及提早結束旅程：單次申請日或全年預訂旅程日當日或以前已存在或公布的相關情況、已知病況，以及可由其他保險、政府、承運人、旅行社或交通住宿供應商補償或退款的損失，均有除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 313,
+          "item": "直銷｜取消及提早結束旅程：單次申請日或全年預訂旅程日當日或以前已存在或公布的相關情況、已知病況，以及可由其他保險、政府、承運人、旅行社或交通住宿供應商補償或退款的損失，均有除外。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 314,
+          "item": "條款對照：同一事故索償的限制。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=28",
+          "page": 28,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 315,
+          "item": "香港寬頻｜海外醫療分項及回港覆診：計劃1：親屬探訪及護送兒童各HK$20,000；計劃2：同計劃1；適用條件：跌打、針灸、物理或脊椎治療HK$1,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500，回港三個月內覆診不超過醫療最高額2%。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。一般覆診須曾在境外作醫療諮詢。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 316,
+          "item": "香港寬頻｜海外醫療分項及回港覆診：計劃1：親屬探訪及護送兒童各HK$20,000；計劃2：同計劃1；適用條件：跌打、針灸、物理或脊椎治療HK$1,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500，回港三個月內覆診不超過醫療最高額2%。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。一般覆診須曾在境外作醫療諮詢。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 317,
+          "item": "香港寬頻｜單次旅程生效時須年滿30日，全年初保年齡上限75歲，可續保至80歲。各項保障按保險期開始日的年齡計算。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 318,
+          "item": "香港寬頻｜單次旅程：出發前已定行程因不可預見、完全非受保人控制的獨立原因而無可避免受延誤，保障自動延長最多10日，不另收費。這不是延誤現金津貼。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 319,
+          "item": "香港寬頻｜一般保障有出發前24小時限制；第九節取消旅程則自承保表或保險證書簽發後立即生效。全年保障最後一程如在保險期內開始，按保險期最後一日或該旅程結束較遲者終止，仍有每程90日限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 320,
+          "item": "香港寬頻｜一般保障有出發前24小時限制；第九節取消旅程則自承保表或保險證書簽發後立即生效。全年保障最後一程如在保險期內開始，按保險期最後一日或該旅程結束較遲者終止，仍有每程90日限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 321,
+          "item": "香港寬頻｜一般保障有出發前24小時限制；第九節取消旅程則自承保表或保險證書簽發後立即生效。全年保障最後一程如在保險期內開始，按保險期最後一日或該旅程結束較遲者終止，仍有每程90日限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 322,
+          "item": "香港寬頻｜重複保障：同程有多份安盛旅遊保險，只按保障最高的保單限額賠償，公司、團體或協會實際付款投保的團體旅保除外。每節有獨立總限額，分項不能逐個相加。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 323,
+          "item": "香港寬頻｜重複保障：同程有多份安盛旅遊保險，只按保障最高的保單限額賠償，公司、團體或協會實際付款投保的團體旅保除外。每節有獨立總限額，分項不能逐個相加。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=30",
+          "page": 30,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 324,
+          "item": "條款對照：同程兒童、住院原因及經濟客位限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 325,
+          "item": "條款對照：境外住院必須超過24小時。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 326,
+          "item": "條款對照：中斷原因、旅伴及合資格費用。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 327,
+          "item": "香港寬頻｜失蹤本身不推定意外身故。受保人當時乘搭的船舶或飛機沉沒或失事而全損，收款人須簽署承諾，如其後發現受保人仍生還並無因事故身故，會退還賠款。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 328,
+          "item": "香港寬頻｜失蹤本身不推定意外身故。受保人當時乘搭的船舶或飛機沉沒或失事而全損，收款人須簽署承諾，如其後發現受保人仍生還並無因事故身故，會退還賠款。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 329,
+          "item": "香港寬頻｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 330,
+          "item": "香港寬頻｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 331,
+          "item": "香港寬頻｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 332,
+          "item": "香港寬頻｜人身意外按表列百分比：永久完全失去雙耳聽力75%，單耳20%，永久喪失說話能力50%，永久同時喪失說話和聽覺100%。死亡或永久完全傷殘須於意外後12個月內發生，第(3)至(10)項須證明傷殘持續12個月且極可能終身持續，另受年齡及合計上限約束。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 333,
+          "item": "條款對照：身故及傷殘期限、索償證明和合計上限。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 334,
+          "item": "條款對照：身故及傷殘期限、索償證明和合計上限。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 335,
+          "item": "條款對照：同一信用卡欠款已有其他來源可賠時除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 336,
+          "item": "條款對照：法律費用、認責及和解的書面同意限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 337,
+          "item": "條款對照：法律費用、認責及和解的書面同意限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 338,
+          "item": "香港寬頻｜一般不保：目的地已有黑色外遊警示，單次看承保表或證書簽發前，全年看預訂旅程日期前。另排除全年訂程當日或以前、單次保險期前已存在、已公布或公眾知悉的相關情況。不要與投保後新發警示的取消保障混淆。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 339,
+          "item": "香港寬頻｜一般不保：目的地已有黑色外遊警示，單次看承保表或證書簽發前，全年看預訂旅程日期前。另排除全年訂程當日或以前、單次保險期前已存在、已公布或公眾知悉的相關情況。不要與投保後新發警示的取消保障混淆。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 340,
+          "item": "香港寬頻｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 341,
+          "item": "香港寬頻｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 342,
+          "item": "香港寬頻｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 343,
+          "item": "香港寬頻｜醫療及海外緊急援助另設紅、黑外遊警示限制。若違反警示前往，有關申索受限，條文明列新冠病毒病索償例外。獲特別准許、警示發出前已開始旅程，或事故與警示所述性質不同，這個除外不適用；仍須符合其餘條款。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 344,
+          "item": "香港寬頻｜與勞動或體力工作、列明離岸活動、處理爆炸品、演員或工地工作、漁民、廚師或廚房工作、導遊或領隊等有關的索償列為一般除外。與休閒或業餘運動保障不同。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 345,
+          "item": "香港寬頻｜第一節醫療：醫生認為可合理延至回港或抵達單程目的地的手術及治療不保；單人或私家房額外費用須由主診醫生認定有需要。受保人自己、親屬或直系親屬提供的治療亦列明除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 346,
+          "item": "香港寬頻｜第一節醫療：醫生認為可合理延至回港或抵達單程目的地的手術及治療不保；單人或私家房額外費用須由主診醫生認定有需要。受保人自己、親屬或直系親屬提供的治療亦列明除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 347,
+          "item": "香港寬頻｜第一節醫療：醫生認為可合理延至回港或抵達單程目的地的手術及治療不保；單人或私家房額外費用須由主診醫生認定有需要。受保人自己、親屬或直系親屬提供的治療亦列明除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 348,
+          "item": "香港寬頻｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 349,
+          "item": "香港寬頻｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 350,
+          "item": "香港寬頻｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 351,
+          "item": "香港寬頻｜醫療及海外緊急援助：出發前未按目的地或香港當局強制要求接種疫苗或用藥，由可用疫苗預防的疾病引致的有關申索不保。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 352,
+          "item": "香港寬頻｜海外緊急援助限有醫療緊急需要，須由指定援助機構協調和事先批准。未經批准或安排的費用一般不賠，豁免由公司酌情決定。在香港安葬費不保。即使沒有申索醫療，第一節除外條款仍適用。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 353,
+          "item": "香港寬頻｜海外緊急援助限有醫療緊急需要，須由指定援助機構協調和事先批准。未經批准或安排的費用一般不賠，豁免由公司酌情決定。在香港安葬費不保。即使沒有申索醫療，第一節除外條款仍適用。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 354,
+          "item": "香港寬頻｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 355,
+          "item": "香港寬頻｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 356,
+          "item": "香港寬頻｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 357,
+          "item": "香港寬頻｜行李遺失：替換物件須與原物相若。遺失物逾兩年、不能證明年期或沒有替換時，按扣折舊後估計市值或維修費較低者評估。衣物鞋履扣損耗；新款功能更佳會調低估價。成對成套只按損失部分比例計，不按全套特殊價值計。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 358,
+          "item": "香港寬頻｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 359,
+          "item": "香港寬頻｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 360,
+          "item": "香港寬頻｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 361,
+          "item": "香港寬頻｜行李不保例子：無人看管而遺失、商業貨品或樣本、正常損耗、機電故障、使用中的運動或潛水設備損毀。承運人保管時出事須於發現即報，航空公司須出具行李事故報告，先向承運人索償。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 362,
+          "item": "條款對照：成對成套、年期、折舊及替換物件限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 363,
+          "item": "條款對照：成對成套、年期、折舊及替換物件限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 364,
+          "item": "條款對照：報失、行李事故報告及同因索償限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 365,
+          "item": "條款對照：報失、行李事故報告及同因索償限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 366,
+          "item": "條款對照：報失、行李事故報告及同因索償限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 367,
+          "item": "條款對照：書面證明的時數和原因、同因二選一及另寄物件限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 368,
+          "item": "條款對照：書面證明的時數和原因、同因二選一及另寄物件限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 369,
+          "item": "條款對照：個人金錢與證件的報案限制及除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 370,
+          "item": "條款對照：個人金錢與證件的報案限制及除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 371,
+          "item": "條款對照：盜用人關係及發卡機構的報失要求。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 372,
+          "item": "條款對照：盜用人關係及發卡機構的報失要求。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 373,
+          "item": "條款對照：延誤、住宿及改道的指定直接原因，包括惡劣天氣、交通工具故障及機場關閉。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 374,
+          "item": "條款對照：登記、書面確認和已知情況限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 375,
+          "item": "香港寬頻｜取消及提早結束旅程：單次申請日或全年預訂旅程日當日或以前已存在或公布的相關情況、已知病況，以及可由其他保險、政府、承運人、旅行社或交通住宿供應商補償或退款的損失，均有除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 376,
+          "item": "香港寬頻｜取消及提早結束旅程：單次申請日或全年預訂旅程日當日或以前已存在或公布的相關情況、已知病況，以及可由其他保險、政府、承運人、旅行社或交通住宿供應商補償或退款的損失，均有除外。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 377,
+          "item": "條款對照：同一事故索償的限制。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 378,
+          "item": "香港寬頻｜海外醫療分項及回港覆診：計劃1：親屬探訪及護送兒童各HK$20,000；計劃2：同計劃1；適用條件：跌打、針灸、物理或脊椎治療HK$1,000每日HK$200，入院保證金HK$40,000，醫院傳譯HK$5,000每日HK$500，回港三個月內覆診不超過醫療最高額2%。均受第一節總限額約束。醫院傳譯限旅程中於境外意外受傷或患病而住院超過24小時的合理當地傳譯費。一般覆診須曾在境外作醫療諮詢。",
+          "source": "/docs/brochures/axa-hkbn-smarttraveller-plus-w-h936-stv1124-v1.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 379,
+          "item": "直銷｜人身意外第(1)至(10)項並非疾病保障。第三節另列疾病身故恩恤金，但第20頁亦有疾病及感染除外；疾病身故個案須同讀第19及20頁，核實適用範圍。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 380,
+          "item": "直銷｜人身意外第(1)至(10)項並非疾病保障。第三節另列疾病身故恩恤金，但第20頁亦有疾病及感染除外；疾病身故個案須同讀第19及20頁，核實適用範圍。",
+          "source": "/docs/brochures/axa-smarttraveller-plus-direct-n-h901-stv0324d-v1.pdf#page=20",
+          "page": 20,
           "status": "literal-match",
           "flags": []
         }

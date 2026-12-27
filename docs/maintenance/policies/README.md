@@ -13,7 +13,7 @@
 | [安聯保險](allianz.md) | 2 / 2 | 2 / 2 | 2026-12-27 | [JSON](allianz.json) |
 | [亞洲保險](asia-insurance.md) | 2 / 2 | — | 2026-12-27 | [JSON](asia-insurance.json) |
 | [Avo 保險](avo.md) | 4 / 4 | — | 2026-12-27 | [JSON](avo.json) |
-| [安盛](axa.md) | 10 / 10 | — | 2026-12-26 | [JSON](axa.json) |
+| [安盛](axa.md) | 10 / 10 | — | 2026-12-27 | [JSON](axa.json) |
 | [Blue 保險](blue.md) | 3 / 3 | — | 2026-12-26 | [JSON](blue.json) |
 | [藍十字](blue-cross.md) | 7 / 7 | — | 2026-12-26 | [JSON](blue-cross.json) |
 | [中銀集團保險](boc-group-insurance.md) | 6 / 6 | — | 2026-12-26 | [JSON](boc-group-insurance.json) |

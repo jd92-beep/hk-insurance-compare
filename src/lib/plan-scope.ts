@@ -213,6 +213,25 @@ export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly 
     return scopePlanText(text, tier, tiers, "premium");
   }
   const labels = new Map([...labelMap(tiers)].sort(([a], [b]) => b.length - a.length));
+  // A role named in the body can be the *other party* to a lease. In a
+  // single explicitly labelled household paragraph, e.g. "租客按金" must
+  // not cut the landlord's conditions off or create a tenant benefit.
+  if (field !== "premium" && tiers.length === 3 &&
+      tiers.every(t => ["自住計劃", "租客計劃", "出租業主計劃"].includes(t.name)) &&
+      ["自住計劃", "租客計劃", "出租業主計劃"].every(name => labels.get(name))) {
+    const paragraph = text.match(/^(自住計劃|租客計劃|出租業主計劃|所有計劃均適用)[：:]([^：:\n]+)$/u);
+    if (paragraph) {
+      const [, role, body] = paragraph;
+      const withoutParties = body.replace(/租客(?=責任|按金|一般不適用|身故|謀殺|欠租|一般不保|均死於|逾期利息|執行警察)|業主(?=直接收款)/gu, "");
+      const mixed = /計劃|級別|自住|租客|業主|出租|租戶|方案/iu.test(withoutParties);
+      const standalone = splitOutsideParentheses(normalize(body), "。;").slice(1)
+        .some(part => valueLead.test(part.trim()) || /^(?:HKD?|USD?|[$\d]|港[幣元])/iu.test(part.trim()));
+      if (!mixed && !standalone && !unknown.test(body)) {
+        if (role === "所有計劃均適用") return { kind: "shared", text };
+        return labels.get(role) === tier.id ? { kind: "tier", text: body } : null;
+      }
+    }
+  }
   // In the featured single-trip row the trip type prefixes both named
   // amounts; the sentence after them is a condition, not a third amount.
   if (field === "coverage" && text.startsWith("單次旅程：")) {

@@ -213,3 +213,35 @@ test('Chow Tai Fook Life: renewal cohort, disputed SMM start and linked tier con
     if (!child) assert.match(paired(p, row.item, /受診年齡/).entry.quote, /重度抑鬱症/);
   }
 });
+
+test('Avo TRS01: keep the English refund boundary, assistance, deadlines and optional limits with their evidence', () => {
+  const p = get('travel-avo');
+  const match = (claim, pattern, page, file) => {
+    const term = p.key_terms.find(x => claim.test(x));
+    assert.ok(term, String(claim));
+    const i = p.key_terms.indexOf(term);
+    const j = p.citations.findIndex(c => c.claim_field === 'key_terms[' + i + ']' && c.page === page &&
+      c.claim_summary === term && pattern.test(c.quote) && c.url.includes(file));
+    assert.ok(evidenceEntries(p).some(e => e.kind === 'citation' && e.index === j && e.review), String(pattern));
+  };
+  match(/剛好6個月不合條件/, /more than six \(6\) months/, 14, 'policy-202608-en');
+  match(/延誤原因消失或10日/, /maximum period of ten \(10\)/, 14, 'policy-202608-en');
+  match(/30日內.*立即書面.*60日/, /within sixty \(60\)/, 13, 'policy-202608-en');
+  match(/全程海拔不超過2,000米/, /2,000m/, 1, 'competition');
+  const plans = comparableTiers(p);
+  assert.deepEqual(plans.map(t => t.name), ['Lite','Plus']);
+  const scope = (name, k) => scopePlanText(p.coverage.find(c => c.item === name).limit, plans[k], plans)?.text;
+  assert.equal(scope('海外租車自負額', 0), '不承保');
+  assert.match(scope('海外租車自負額', 1), /停駛費.*10座及以上/);
+  assert.match(scope('護送子女返港', 0), /受養子女.*出發地點.*身故/);
+  assert.match(scope('親友恩恤探訪', 1), /身故或連續住院超過3日/);
+  assert.match(scope('手提電話及電子產品', 1), /7吋.*IMEI.*授權維修/);
+  assert.match(scope('旅程中斷', 0), /黑色外遊警示.*完整日數/);
+  for (const title of ['冬季運動附加保障','水上運動附加保障','婚紗攝影及婚禮附加保障']) {
+    for (const k of [0,1]) assert.equal(scope(title, k), undefined);
+  }
+  assert.match(p.note, /全球暢行.*TRS01.*並非.*全球安心/);
+  assert.equal(p.premium_sample.method, 'official-calculator');
+  assert.equal(p.premium_sample.checked, '2026-12-20');
+  assert.deepEqual(p.premium_sample.rows, [{plan:'Lite', noAge:177},{plan:'Plus', noAge:259}]);
+});

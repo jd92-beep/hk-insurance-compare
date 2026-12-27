@@ -306,8 +306,9 @@ const CORRUPT_PATTERNS = [
   { regex: /undefined/, name: 'undefined (變數洩漏)' },
   { regex: /\bNaN\b/, name: 'NaN (計算錯誤)' },
   { regex: /\[object Object\]/, name: '[object Object] (物件字串化錯誤)' },
-  // PDF excerpts can contain “null and void”, including normalized text without spaces.
-  { regex: /null(?![":,\]\}]|\s*and\s*void)/, name: '孤立 null 殘留' },
+  // Policies use “null and void” (also without spaces) and “nullifying”.
+  // Keep catching leaked null values next to amounts and Chinese text.
+  { regex: /null(?![":,\]\}]|\s*and\s*void|ifying\b)/, name: '孤立 null 殘留' },
   { regex: /\$\$/, name: '雙重貨幣符號 $$' },
 ];
 

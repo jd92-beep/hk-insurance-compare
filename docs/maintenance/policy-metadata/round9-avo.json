@@ -1,0 +1,46 @@
+{
+  "/docs/brochures/avo-home-hom-o-policy-en.pdf": {
+    "role": "policy",
+    "version": "POL-PES-01082026-HOE-E",
+    "sha256": "bad0de49114f326613af63a846f1f2141cc9d6e3e3b876f65d5057534057d9b1",
+    "effective_date": null,
+    "note": "Avo 家居保障官方英文保單，三種用途須對照適用保障概要及個別保單列表。有中英文歧義以英文為準；公司控制號不是個別保單生效日。"
+  },
+  "/docs/brochures/avo-s00043-benefit-07112024.pdf": {
+    "role": "brochure",
+    "version": "BEN-PES-07112024-VHC-E",
+    "sha256": "e23d700552e974f08f1c2ceb1f03c9e687a8f149f1832640ad253e6a229196db",
+    "effective_date": null,
+    "note": "Avo 自願醫保（標準）S00043-01-000-01，公司保障表第1頁列限額，手術表第2–14頁對應政府合訂本第23–34頁。控制號不是個別保單生效日。"
+  },
+  "/docs/brochures/avo-s00043-hospital.pdf": {
+    "role": "policy",
+    "version": "醫院定義補充",
+    "sha256": "410b210fc110ad6732488084c27654fd0a4bf7239415aa38729d979eb344e560",
+    "effective_date": "2023-03-01",
+    "note": "政府 S00043 香港醫院釋義補充，對應公司中文條款第27頁。",
+    "supplement_for": "S00043-01-000-01"
+  },
+  "/docs/brochures/avo-s00043-policy-01082026.pdf": {
+    "role": "policy",
+    "version": "POL-PES-01082026-VHC-E",
+    "sha256": "7ba0e582504f648c19f313a872a7226894de473782747c0bc69b6eed23483ef9",
+    "effective_date": null,
+    "note": "Avo 自願醫保（標準）S00043-01-000-01，公司中文條款第26、27頁載增值稅及商品服務稅、醫院定義兩份補充。與政府合訂本頁序不同，補充按政府獨立文件標示。控制號不是個別保單生效日。"
+  },
+  "/docs/brochures/avo-s00043-premium-01082026.pdf": {
+    "role": "premium",
+    "version": "PRE-00S-01082026-VHI-E",
+    "sha256": "3850c76629c060649a98b2928a0ec30443c0024481a041b5d208914907b091cf",
+    "effective_date": null,
+    "note": "Avo 自願醫保（標準）S00043-01-000-01，公司標準年費表，實際年齡0–99歲按性別及吸煙區分，81歲起只限續保，未包括徵費。控制號不是個別保單生效日。"
+  },
+  "/docs/brochures/avo-s00043-vatgst.pdf": {
+    "role": "policy",
+    "version": "稅項補充",
+    "sha256": "70d0184fd1ddb0281f24aad6b3efdd442c2b37cce1854d04f9af609798698aaa",
+    "effective_date": "2021-11-01",
+    "note": "政府 S00043 增值稅及商品服務稅補充，對應公司中文條款第26頁。",
+    "supplement_for": "S00043-01-000-01"
+  }
+}

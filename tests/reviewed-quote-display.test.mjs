@@ -7,6 +7,24 @@ import { reviewedQuoteDisplay } from '../src/lib/reviewed-quote-display.ts';
 import { PDF_DOCUMENT_HASHES } from '../src/lib/generated/pdf-manifest.ts';
 
 const products = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url))).products;
+test('Avo home glyphs follow the specific printed character, without altering evidence matching', () => {
+  const home = products.find(p => p.id === 'home-avo');
+  const affected = home.citations.filter(c => c.quote.includes('閱') && c.url.includes('hom-o-policy-zh.pdf'));
+  assert.equal(affected.length, 10);
+  for (const { quote, url, page } of affected) {
+    const value = reviewedQuoteDisplay(quote, url, page, quote);
+    const glyph = quote.includes('閱漬') ? '污' : quote.includes('閱或以上') ? '歲' : '內';
+    assert.equal(value, quote.replace('閱', glyph));
+    assert.equal(quote.includes('閱'), true);
+    assert.equal(reviewedQuoteDisplay(quote, url, page + 1, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url + '0', page, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url, page, quote + '其他'), quote);
+    const i = quote.indexOf('閱');
+    const fragment = quote.slice(i - 3, i + 3);
+    assert.equal(reviewedQuoteDisplay(fragment, url, page, quote), fragment.replace('閱', glyph));
+  }
+});
+
 const product = products.find(p => p.id === 'home-blue-cross');
 const citation = product.citations[27];
 const pdf = citation.url.split('#')[0];

@@ -18,6 +18,7 @@ const avo = `${docs}avo-home-hom-o-benefits-zh.pdf`;
 const avoTenant = `${docs}avo-home-hom-t-benefits-zh.pdf`;
 const avoLandlord = `${docs}avo-home-hom-l-benefits-zh.pdf`;
 const avoTerms = `${docs}avo-home-hom-o-policy-zh.pdf`;
+const avoEnglish = `${docs}avo-home-hom-o-policy-en.pdf`;
 const qbe = `${docs}qbe-hk-home-plus-brochure-202609.pdf`;
 const fwd = `${docs}home-fwd-published-hk.pdf`;
 const fwdTerms = `${docs}bolttech-fwd-easy-homecare-ahep-2023-08.pdf`;
@@ -269,17 +270,21 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
       pdf("contents", "租客版家居財物保額可選 HK$600,000 至 HK$1,500,000；以最高可選基本保額示範，另有每件限額。", avoTenant, 1, 1_500_000),
       pdf("lodging", "租客版基本臨時居所每保單年度 HK$45,000、每日 HK$1,000。", avoTenant, 1, 1_000),
       pdf("liability", "租客版基本法律責任可選 HK$5,000,000 至 HK$10,000,000；以最高可選基本保額示範，唔計自選全球責任。", avoTenant, 2, 10_000_000),
+      pdf("責任限額", "同一事故或同一來源的一系列事故合計受第2節上限限制。", avoEnglish, 5),
       { ...pdf("tenant", "租客責任屬基本項目，保障租住樓宇受損引致嘅法律責任，唔係額外保額。", avoTenant, 2, 1),
         requires: ["租約責任限制"] },
       pdf("租約責任限制", "單靠租約先產生、原本唔需要承擔嘅責任不保。", avoTerms, 7),
     ] },
     owner: { plan: "HOM-O 自住 · 自選財物 HK$1,500,000／法律責任 HK$10,000,000", rows: [
       pdf("contents", "以自住可選保額中 HK$1,500,000 示範；每件上限按所選額度。", avo, 1, 1_500_000),
-      pdf("liability", "以自住可選保額中 HK$10,000,000 示範；自選全球性法律責任另計。", avo, 2, 10_000_000),
+      pdf("liability", "以自住可選基本保額 HK$10,000,000 示範；自選全球責任屬分項，唔直接加落基本上限。", avo, 2, 10_000_000),
+      pdf("責任限額", "同一事故或同一來源的一系列事故合計受第2節上限限制。", avoEnglish, 5),
       pdf("lodging", "自住基本臨時居所每年 HK$45,000、每日 HK$1,000。", avo, 1, 1_000),
     ] },
     pet: { plan: "自住或租客＋「毛孩保障」", rows: [
-      pdf("pet-liability", "指定寵物喺香港引致嘅主人法律責任分項 HK$500,000。", avo, 2, 1, true),
+      { ...pdf("pet-liability", "指定寵物喺香港引致嘅主人法律責任分項 HK$500,000。", avo, 2, 1, true),
+        requires: ["責任限額"] },
+      pdf("責任限額", "同源事故受第2節總上限限制，分項唔係額外保額。", avoEnglish, 5, undefined, true),
       { ...pdf("pet-death-theft", "指定意外直接引致寵物身故，每隻 HK$5,000、每保單年度 HK$10,000。唔係單憑失蹤或被偷就賠。", avo, 2, 1, true),
         requires: ["寵物身故條件"] },
       pdf("寵物身故條件", "限居所火災或盜竊、街頭襲擊、在香港乘搭公共交通工具、持械搶劫等列明事故。", avoTerms, 9, undefined, true),
@@ -288,22 +293,29 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
     ] },
     helper: { plan: "自住或租客＋「家傭＋」", rows: [
       pdf("helper-comp", "法律責任條款排除《僱員補償條例》下僱員因工傷亡責任。", avoTerms, 8, 0),
-      pdf("helper-property", "「家傭＋」保個人物件每年 HK$4,000，每件／組／套 HK$1,000。呢個唔係僱員補償。", avo, 2, 4_000, true),
+      { ...pdf("helper-property", "「家傭＋」保住所內個人物件每年 HK$4,000，每件／組／套 HK$1,000。呢個唔係僱員補償。", avo, 2, 4_000, true),
+        requires: ["家傭身份", "個人物件限制"] },
+      pdf("家傭身份", "限從海外聘用、合約有效嘅全職同住家傭。", avoEnglish, 2, undefined, true),
+      pdf("個人物件限制", "電子器材、貴重物品同金錢唔計。", avoEnglish, 3, undefined, true),
+      pdf("責任限額", "同源事故受第2節總上限限制，家傭責任分項唔係額外保額。", avoEnglish, 5, undefined, true),
       pdf("家傭全球性個人法律責任", "自選分項上限 HK$500,000，唔等於家傭工傷嘅僱員補償。", avo, 2, undefined, true),
       pdf("租客版家傭＋", "租客亦可加購同額家傭個人物件及指定個人責任保障。", avoTenant, 2, undefined, true),
     ] },
     landlord: { plan: "HOM-L 出租業主（單一租客）· 法律責任 HK$10,000,000＋自選樓宇保障", rows: [
       pdf("liability", "出租版業主及公用地方責任共用 HK$5,000,000 至 HK$10,000,000 每保單年度基本限額；以最高可選額示範。", avoLandlord, 1, 10_000_000),
-      { ...pdf("rent-loss", "須加購樓宇保障；受保家居財物事故令單位無法居住，租金損失上限 HK$60,000 或3個月租金，以較低者為準。以最高額比較，唔係保證賠償。", avoLandlord, 1, 60_000, true),
-        requires: ["財物損毀觸發", "租金扣減", "多人租約限制"] },
+      { ...pdf("rent-loss", "須加購樓宇保障；受保家居財物事故令單位無法居住，租金損失上限 HK$60,000 或3個月租金，以較低者為準。按第6節餘額足夠嘅上限比較，唔係保證賠償。", avoLandlord, 1, 60_000, true),
+        requires: ["財物損毀觸發", "租金扣減", "多人租約限制", "樓宇共用上限", "承按人收款"] },
       { ...pdf("default", "須採取法律行動，法院就欠租頒令裁決後一個月內仍未能取回。屬同一租金損失保障，唔係另加一筆保額。", avoTerms, 10, 1, true),
-        requires: ["租金扣減", "多人租約限制"] },
+        requires: ["租金扣減", "多人租約限制", "樓宇共用上限", "承按人收款"] },
+      pdf("樓宇共用上限", "租金損失同樓宇共用第6節總上限：HK$5,000,000 或保單列表列明嘅借貸餘額，以較低者為準。", avoEnglish, 8, undefined, true),
+      pdf("承按人收款", "物業有按揭，第6節賠款付予承按人，唔係直接付業主。", avoEnglish, 12, undefined, true),
       pdf("財物損毀觸發", "保單第6.3.1(1)項列明第1.1節受保家居財物意外損失或損毀，導致住所唔住得。", avoTerms, 10, undefined, true),
       pdf("租金扣減", "要扣除租客按金；少於一個月租金嘅損失不保。", avoTerms, 11, undefined, true),
       pdf("多人租約限制", "租約列多過一名租客一般不保，除非全部租客均死於警方確認嘅謀殺或自殺。", avoTerms, 11, undefined, true),
     ] },
     leaks: { plan: "自住 · 水損自負額按投保資料而定", rows: [
-      web("excess", "官網「自負額列表」：家居財物水損取 HK$1,500–20,000 或評定損失 10–15% 較高者。未能確定例子適用嘅單一自負額，唔用最低值計分。", "https://www.heyavo.com/zh-hk/products/home"),
+      pdf("滲漏責任除外", "第2節排除滲漏引致嘅指定法律責任。列有水損自負額，唔等於所有漏水事故都有保障。", avoEnglish, 7),
+      web("excess", "官網「自負額列表」（2026年12月20日）：家居財物水損取 HK$1,500–20,000 或評定損失 10–15% 較高者。未能確定例子適用嘅單一自負額，唔用最低值計分。", "https://www.heyavo.com/zh-hk/products/home"),
     ] },
   },
   "home-prudential": {

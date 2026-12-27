@@ -536,6 +536,12 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
     const [label, male, maleSmoker, female, femaleSmoker] = columns;
     const amount = (s: string) => /^(?:\d{1,3}(?:,\d{3})*|\d+)(?:\.\d{1,2})?$/.test(s);
     // S00016 labels the 15-day infant band with a caret and marks only renewals with an asterisk.
+    // The asterisk on Avo's third page also controls renewal-only eligibility.
+    // An earlier snapshot had the explanatory scope but no machine-readable age.
+    if (cert === "S00043-01-000-01" && (entry.format !== "age-male-ns-s-female-ns-s" ||
+        entry.period !== "annual" || entry.currency !== "HKD" || entry.lastApplicationAge !== 80 ||
+        label !== String(age) + (age > 80 ? "*" : "") ||
+        (maleSmoker === "-") !== (age < 18) || (femaleSmoker === "-") !== (age < 18))) return null;
     const markedSchedule = cert === "S00016-01-000-02";
     const ageMatches = markedSchedule
       ? label === (age === 0 ? "0^" : String(age) + (age >= 81 ? "*" : ""))

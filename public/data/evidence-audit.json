@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "5fcf2d310e5041f9069b3e18f0d1d969a295ddf72064fd911385469ba5f5ff1c",
+  "source_dataset_sha256": "2dd61892626c63b3b98ee85b89ce79a985de17dd5bb27c7cb9378874b92151f0",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 1826,
+    "pdfs": 1832,
     "coverage_rows": 15491,
     "entry_statuses": {
-      "literal-match": 37365,
+      "literal-match": 37712,
       "no-text": 364,
-      "external-only": 967,
+      "external-only": 972,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
@@ -654,7 +654,7 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/home/landlord",
         "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-L",
         "scope": "Avo 家居保障 HOM-L 出租業主保障概要，須連同共用保單條款及保單列表閱讀。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -669,7 +669,22 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/home",
         "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-O",
         "scope": "香港安我自住家居保障 HOM-O，按官網所連保障列表。出租同租客方案另查。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-home-hom-o-policy-en.pdf",
+      "sha256": "bad0de49114f326613af63a846f1f2141cc9d6e3e3b876f65d5057534057d9b1",
+      "bytes": 672711,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 14,
+      "pdf_metadata_date": "D:20260720105616+08'00'",
+      "text_pages": 14,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/en/products/home",
+        "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_en&plan=HOM-O",
+        "scope": "Avo 家居保障官方英文保單，三種用途須對照適用保障概要及個別保單列表。有中英文歧義以英文為準；公司控制號不是個別保單生效日。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -684,7 +699,7 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/home",
         "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_zh&plan=HOM-O",
         "scope": "Avo 家居保障共用保單條款，按自住、租客、出租業主及實際選購項目適用。自住及租客連到 HOM-O，出租 HOM-L 條款為相同檔案。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -699,7 +714,82 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/home",
         "document_url": "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-T",
         "scope": "Avo 家居保障 HOM-T 租客保障概要，須連同共用保單條款及保單列表閱讀。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-s00043-benefit-07112024.pdf",
+      "sha256": "e23d700552e974f08f1c2ceb1f03c9e687a8f149f1832640ad253e6a229196db",
+      "bytes": 488001,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 14,
+      "pdf_metadata_date": "D:20241107152400+08'00'",
+      "text_pages": 14,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/vhis",
+        "document_url": "https://www.heyavo.com/v0/products/VHS/document?name=benefit_schedule_zh",
+        "scope": "Avo 自願醫保（標準）S00043-01-000-01，公司保障表第1頁列限額，手術表第2–14頁對應政府合訂本第23–34頁。控制號不是個別保單生效日。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-s00043-hospital.pdf",
+      "sha256": "410b210fc110ad6732488084c27654fd0a4bf7239415aa38729d979eb344e560",
+      "bytes": 151335,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 1,
+      "pdf_metadata_date": "D:20221220154815+08'00'",
+      "text_pages": 1,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-Hospital-Definition-c.pdf",
+        "scope": "政府 S00043 香港醫院釋義補充，對應公司中文條款第27頁。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-s00043-policy-01082026.pdf",
+      "sha256": "7ba0e582504f648c19f313a872a7226894de473782747c0bc69b6eed23483ef9",
+      "bytes": 6835911,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 27,
+      "pdf_metadata_date": "D:20260702143108+08'00'",
+      "text_pages": 27,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/vhis",
+        "document_url": "https://www.heyavo.com/v0/products/VHS/document?name=policy_wording_zh",
+        "scope": "Avo 自願醫保（標準）S00043-01-000-01，公司中文條款第26、27頁載增值稅及商品服務稅、醫院定義兩份補充。與政府合訂本頁序不同，補充按政府獨立文件標示。控制號不是個別保單生效日。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-s00043-premium-01082026.pdf",
+      "sha256": "3850c76629c060649a98b2928a0ec30443c0024481a041b5d208914907b091cf",
+      "bytes": 207926,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 3,
+      "pdf_metadata_date": "D:20260722121811+08'00'",
+      "text_pages": 3,
+      "version_evidence": {
+        "source_url": "https://www.heyavo.com/zh-hk/products/vhis",
+        "document_url": "https://www.heyavo.com/v0/products/VHS/document?name=premium_schedule",
+        "scope": "Avo 自願醫保（標準）S00043-01-000-01，公司標準年費表，實際年齡0–99歲按性別及吸煙區分，81歲起只限續保，未包括徵費。控制號不是個別保單生效日。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/avo-s00043-vatgst.pdf",
+      "sha256": "70d0184fd1ddb0281f24aad6b3efdd442c2b37cce1854d04f9af609798698aaa",
+      "bytes": 148064,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 1,
+      "pdf_metadata_date": "D:20211021144739+08'00'",
+      "text_pages": 1,
+      "version_evidence": {
+        "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
+        "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-VATGST-c.pdf",
+        "scope": "政府 S00043 增值稅及商品服務稅補充，對應公司中文條款第26頁。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -753,7 +843,7 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/travel",
         "document_url": "https://www.heyavo.com/v0/products/TRS/document?name=covid_extension&plan=TRS01",
         "scope": "Avo 全球暢行 TRS01 2019冠狀病毒病免費延伸保障，須按保單列表、適用範圍及附加限制。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -828,7 +918,7 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/travel",
         "document_url": "https://www.heyavo.com/v0/products/TRS/document?name=benefit_schedule_zh&plan=TRS01",
         "scope": "安我香港官網 TRS01，單次旅遊 Lite／Plus 保障列表 BEN-PES-01082026-TRC-E。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -843,7 +933,7 @@
         "source_url": "https://www.heyavo.com/zh-hk/products/travel",
         "document_url": "https://www.heyavo.com/v0/products/TRS/document?name=policy_wording_zh&plan=TRS01",
         "scope": "安我香港官網 TRS01 全球暢行旅遊保單一般不保；適用附加保障條文須另外核對。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -26427,7 +26517,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 Avo自願醫保（標準）計劃 S00043-01-000-01 ，認可版本於2021年12月1日生效；標準保費表：費率表於2021-12-01生效；只適用於此級別。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -26442,7 +26532,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf",
         "scope": "香港 Avo自願醫保（標準）計劃 S00043-01-000-01 ，2021年12月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -32829,7 +32919,8 @@
         "https://www.heyavo.com/en/products/travel"
       ],
       "counts": {
-        "literal-match": 76
+        "literal-match": 191,
+        "external-only": 4
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -33143,7 +33234,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "所有計劃均適用：單次旅程最長180日，全年每次最長90日，保障起止以條款及保單列表為準。",
+          "item": "所有計劃均適用：單次旅程最多180日，全年每次最多90日。一般旅程須在受保期開始日或之後、並於簽發保單後，於出發地辦妥離境手續才開始，至受保期最後一日、返抵出發地辦妥入境或全年計劃的90日屆滿，以最早者為準。出發前取消及自動延期另有規定。",
           "source": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -33152,7 +33243,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "所有計劃均適用：最高受保年齡80歲，未滿18歲須父母或法定監護人同意，全年可續保至80歲。",
+          "item": "所有計劃均適用：按受保期開始日上次生日的年齡計算，最高80歲，全年可續保至80歲。未滿18歲須父母或法定監護人同意。",
           "source": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -33188,7 +33279,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "所有計劃均適用：一般不保指定已存在病症，定義及例外以保單及批註為準。",
+          "item": "所有計劃均適用：一般不保已有病症，包括先天或遺傳狀況。按已經或理應察覺的徵狀界定，單次看投保申請前，全年則看簽發保單或確認旅遊安排兩者較遲之前，另看適用批註。",
           "source": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -33197,7 +33288,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "所有計劃均適用：一般不保海拔5,000米以上高山遠足或水深超過30米潛水，附加保障有否修改須看實際批註。",
+          "item": "所有計劃均適用：一般不保海拔超過5,000米的高山遠足或深度超過30米的潛水，另看適用附加保障。",
           "source": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf#page=12",
           "page": 12,
           "status": "literal-match",
@@ -33242,7 +33333,7 @@
         {
           "kind": "citation",
           "index": 11,
-          "item": "所有計劃均適用：主動取消須提前書面通知，單次保單簽發後不退保費，全年未索償且餘下受保期為6個月以上才可退實繳保費30%，否則不退。",
+          "item": "所有計劃均適用：主動退保須提前書面通知，單次簽發後不退款。全年須從未索償且沒有賠付，並且餘下受保期超過6個月，才退實繳保費30%。中文寫「6個月以上」，英文列明須超過6個月，剛好6個月不合條件。",
           "source": "/docs/brochures/avo-worldwide-travel-trs01-policy-202608.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -33296,7 +33387,7 @@
         {
           "kind": "citation",
           "index": 17,
-          "item": "業餘比賽附加保障限香港境外受保運動，不保專項運動員參賽、違規所致損失及可能賺取收入或報酬的活動或比賽。",
+          "item": "業餘比賽附加保障限香港境外表列運動，須公開或由指定機構舉辦或贊助、有指定路線或賽區、全程海拔不超過2,000米及有現場急救。跑步比賽不超過50公里、游泳不超過10公里。不保專項運動員參賽、違規所致損失或可賺取收入或報酬的比賽。",
           "source": "/docs/brochures/avo-trs01-competition-202608.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -33515,6 +33606,1077 @@
           "item": "所有計劃均適用：取消旅程以外遊警示索償，須屬未能預料，於保單簽發或旅行安排繳款收據日期較遲者至少24小時後發出，持續至出發前7日內並直接導致取消。",
           "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
           "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "所有計劃均適用：單次旅程最多180日，全年每次最多90日。一般旅程須在受保期開始日或之後、並於簽發保單後，於出發地辦妥離境手續才開始，至受保期最後一日、返抵出發地辦妥入境或全年計劃的90日屆滿，以最早者為準。出發前取消及自動延期另有規定。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "所有計劃均適用：按受保期開始日上次生日的年齡計算，最高80歲，全年可續保至80歲。未滿18歲須父母或法定監護人同意。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "所有計劃均適用：按受保期開始日上次生日的年齡計算，最高80歲，全年可續保至80歲。未滿18歲須父母或法定監護人同意。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "所有計劃均適用：主動退保須提前書面通知，單次簽發後不退款。全年須從未索償且沒有賠付，並且餘下受保期超過6個月，才退實繳保費30%。中文寫「6個月以上」，英文列明須超過6個月，剛好6個月不合條件。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "所有計劃均適用：一般不保已有病症，包括先天或遺傳狀況。按已經或理應察覺的徵狀界定，單次看投保申請前，全年則看簽發保單或確認旅遊安排兩者較遲之前，另看適用批註。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "所有計劃均適用：一般不保海拔超過5,000米的高山遠足或深度超過30米的潛水，另看適用附加保障。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "所有計劃均適用：官網要求申請人年滿18歲及持有效香港身份證，並獲其他受保人同意提交投保資料。所有受保人均須有有效香港身份證。",
+          "source": "https://www.heyavo.com/zh-hk/products/travel",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "所有計劃均適用：官網要求申請人年滿18歲及持有效香港身份證，並獲其他受保人同意提交投保資料。所有受保人均須有有效香港身份證。",
+          "source": "https://www.heyavo.com/zh-hk/products/travel",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "所有計劃均適用：官網列明一般消閒或商務旅程，商務只限文職及行政工作。",
+          "source": "https://www.heyavo.com/zh-hk/products/travel",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "所有計劃均適用：官網列明全年保單生效後不能增減或更換受保人。",
+          "source": "https://www.heyavo.com/zh-hk/products/travel",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "所有計劃均適用：若原訂旅程因完全無法控制且獨立於其他原因的突發情況無可避免地延誤，未能在受保期或全年每次90日內返回出發地，可自動延期至延誤原因消失或10日屆滿，以較早者為準。此項與新冠批註的截止點不同。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "所有計劃均適用：可向政府計劃、旅行社、航空或郵輪公司、其他承運人、住宿或交通供應商及其他保險追討的款項，須先追討並提交證明，只就未能追回的餘額索償。第1節人身意外及2.3海外住院津貼除外。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "所有計劃均適用：一般須在事故後30日內以書面或經官網通知安我，個人責任要立即書面通知。書面要求補資料發出後60日內須讓公司收到所需資料，否則視為放棄索償。報警、承運人報告等有更短期限。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "所有計劃均適用：一般須在事故後30日內以書面或經官網通知安我，個人責任要立即書面通知。書面要求補資料發出後60日內須讓公司收到所需資料，否則視為放棄索償。報警、承運人報告等有更短期限。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "所有計劃均適用：一般須在事故後30日內以書面或經官網通知安我，個人責任要立即書面通知。書面要求補資料發出後60日內須讓公司收到所需資料，否則視為放棄索償。報警、承運人報告等有更短期限。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "所有計劃均適用：除非索償已獲承認，或相關法律訴訟或仲裁仍在進行，事故後滿12個月保險人不再就該索償負責。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "所有計劃均適用：必須在知道可能引致索償的情況前購買。出發時須適合旅行，且不知悉足以導致取消或中斷旅程的情況。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "所有計劃均適用：必須在知道可能引致索償的情況前購買。出發時須適合旅行，且不知悉足以導致取消或中斷旅程的情況。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "條款對照：第1節事故時限及合計上限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "條款對照：第1節事故時限及合計上限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "條款對照：第1節事故時限及合計上限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "條款對照：第1節事故時限及合計上限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "所有計劃均適用：公共交通須為持牌機動公共客運工具。承辦、包租或私人運載、主要用於觀光遊樂的交通，以及多引擎定翼飛機以外的航空器不屬此定義。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "所有計劃均適用：意外身故、永久完全傷殘、四肢永久及無法治癒的癱瘓、雙目永久完全失明、失去兩肢或永久完全喪失其功能，均按人身意外上限100%計。永久完全傷殘須連續至少52星期不能從事原有職業，並獲安我接納的醫生認證永久完全不能從事有收入職業且無望改善。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：意外身故、永久完全傷殘、四肢永久及無法治癒的癱瘓、雙目永久完全失明、失去兩肢或永久完全喪失其功能，均按人身意外上限100%計。永久完全傷殘須連續至少52星期不能從事原有職業，並獲安我接納的醫生認證永久完全不能從事有收入職業且無望改善。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：意外身故、永久完全傷殘、四肢永久及無法治癒的癱瘓、雙目永久完全失明、失去兩肢或永久完全喪失其功能，均按人身意外上限100%計。永久完全傷殘須連續至少52星期不能從事原有職業，並獲安我接納的醫生認證永久完全不能從事有收入職業且無望改善。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "所有計劃均適用：永久完全失去單眼視力、單耳聽力、失去一肢或永久完全喪失其功能、永久失去說話能力各為50%。永久失去說話及聽力、或雙耳永久完全失聰各為100%。同一肢體或部位的多處損傷受該整體上限限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "所有計劃均適用：永久完全失去單眼視力、單耳聽力、失去一肢或永久完全喪失其功能、永久失去說話能力各為50%。永久失去說話及聽力、或雙耳永久完全失聰各為100%。同一肢體或部位的多處損傷受該整體上限限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "所有計劃均適用：永久完全失去單眼視力、單耳聽力、失去一肢或永久完全喪失其功能、永久失去說話能力各為50%。永久失去說話及聽力、或雙耳永久完全失聰各為100%。同一肢體或部位的多處損傷受該整體上限限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：永久完全失去單眼視力、單耳聽力、失去一肢或永久完全喪失其功能、永久失去說話能力各為50%。永久失去說話及聽力、或雙耳永久完全失聰各為100%。同一肢體或部位的多處損傷受該整體上限限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：三度燒傷按面積分級：頭部5%至8%或身體10%至15%賠50%，頭部超過8%至12%或身體超過15%至20%賠75%，頭部超過12%或身體超過20%賠100%。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "條款對照：2.1.1乘客身分及2.1.2其他傷病的境外醫療條件",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "條款對照：2.1.1乘客身分及2.1.2其他傷病的境外醫療條件",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "條款對照：住院房膳費定義",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "所有計劃均適用：醫療費用一般不包傷病發生180日後的開支、不屬醫療所需的服務、違反醫囑出發或預先安排接受醫療或手術的旅程。緊急支援也另有180日限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "所有計劃均適用：醫療費用一般不包傷病發生180日後的開支、不屬醫療所需的服務、違反醫囑出發或預先安排接受醫療或手術的旅程。緊急支援也另有180日限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "所有計劃均適用：醫療費用一般不包傷病發生180日後的開支、不屬醫療所需的服務、違反醫囑出發或預先安排接受醫療或手術的旅程。緊急支援也另有180日限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "所有計劃均適用：醫療費用一般不包傷病發生180日後的開支、不屬醫療所需的服務、違反醫囑出發或預先安排接受醫療或手術的旅程。緊急支援也另有180日限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "條款對照：指定事件、專業人士和治療地點",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "條款對照：緊急運送決定權",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "條款對照：遺體或骨灰運回出發地點",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "條款對照：恩恤探訪條件與親屬年齡",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "條款對照：返回出發地點，身故情形見英文條款下頁",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "條款對照：返回出發地點，身故情形見英文條款下頁",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "條款對照：返回出發地點，身故情形見英文條款下頁",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：緊急支援及入院按金保證須事先獲書面批核，按金另受扣賠及償還條件。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "條款對照：個人行李受保事故及折舊",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "條款對照：個人行李受保事故及折舊",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "條款對照：每段受保期一件，收據及授權維修要求",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "條款對照：每段受保期一件，收據及授權維修要求",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "條款對照：每段受保期一件，收據及授權維修要求",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "條款對照：隨身攜帶、年齡及旅行支票報失",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "條款對照：隨身攜帶、年齡及旅行支票報失",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "條款對照：隨身攜帶、年齡及旅行支票報失",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "條款對照：補發費只賠較高一項，注意返抵或保單屆滿的較早時限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "條款對照：補發費只賠較高一項，注意返抵或保單屆滿的較早時限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "條款對照：補發費只賠較高一項，注意返抵或保單屆滿的較早時限",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "條款對照：必需品只限實際合理費用",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：第4節遺失須在發現後24小時內向當地警方報失並取得報告。交由公共交通承運人保管時遺失或損毀，抵達後24小時內要書面通知並取得收訖確認，航班另須取得行李事故報告（PIR）。收到行李時要檢查損壞。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：第4節遺失須在發現後24小時內向當地警方報失並取得報告。交由公共交通承運人保管時遺失或損毀，抵達後24小時內要書面通知並取得收訖確認，航班另須取得行李事故報告（PIR）。收到行李時要檢查損壞。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：第4節遺失須在發現後24小時內向當地警方報失並取得報告。交由公共交通承運人保管時遺失或損毀，抵達後24小時內要書面通知並取得收訖確認，航班另須取得行李事故報告（PIR）。收到行李時要檢查損壞。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "所有計劃均適用：同一原因引起的行李損失、必需品緊急費用、行李延誤津貼、水上、冬季或婚紗及婚禮附加保障，第4節列明只可索償其中一項。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "所有計劃均適用：行李、金錢或旅遊證件遺下、無人看管或未有盡合理保管責任可被拒賠。物件損毀時須能交給安我檢查。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：行李、金錢或旅遊證件遺下、無人看管或未有盡合理保管責任可被拒賠。物件損毀時須能交給安我檢查。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "條款對照：缺席活動種類及交回原票",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "條款對照：缺席活動種類及交回原票",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "所有計劃均適用：第5.1節取消另包括在港作證或任陪審員，須在出發前30日內並於簽發保單至少24小時後接獲通知。香港主要住所因出發前7日內火災或水浸嚴重損毀，則另按住所條件。取消或縮短行程後須立即通知旅行社或相關服務商。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "所有計劃均適用：第5.1節取消另包括在港作證或任陪審員，須在出發前30日內並於簽發保單至少24小時後接獲通知。香港主要住所因出發前7日內火災或水浸嚴重損毀，則另按住所條件。取消或縮短行程後須立即通知旅行社或相關服務商。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "所有計劃均適用：第5.1節取消另包括在港作證或任陪審員，須在出發前30日內並於簽發保單至少24小時後接獲通知。香港主要住所因出發前7日內火災或水浸嚴重損毀，則另按住所條件。取消或縮短行程後須立即通知旅行社或相關服務商。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "條款對照：指定人士與事故、黑色警示時點及按整天比例賠償",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "條款對照：指定人士與事故、黑色警示時點及按整天比例賠償",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "條款對照：指定人士與事故、黑色警示時點及按整天比例賠償",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "條款對照：指定人士與事故、黑色警示時點及按整天比例賠償",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "條款對照：改道方向、可取回費用及預訂要求",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "條款對照：改道方向、可取回費用及預訂要求",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "所有計劃均適用：第6.1、6.2節受保延誤原因包括惡劣天氣、天災、涉及所訂公共交通的突發工業行動、暴亂、民亂、恐襲、劫持或該交通工具機件故障。出發延誤由原訂開出時間計至實際開出或承運人提供的首個可用替代交通開出。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "所有計劃均適用：第6.1、6.2節受保延誤原因包括惡劣天氣、天災、涉及所訂公共交通的突發工業行動、暴亂、民亂、恐襲、劫持或該交通工具機件故障。出發延誤由原訂開出時間計至實際開出或承運人提供的首個可用替代交通開出。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "所有計劃均適用：第6節不保因自己遲到等疏忽、未事先確認訂位、拒絕或未乘搭承運人提供的首班可用替代交通等所致延誤。簽發前已存在、已知或已公布的延誤原因，以及前段交通晚到令之後延誤或錯失接駁的間接損失，亦有不保限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "所有計劃均適用：第6節不保因自己遲到等疏忽、未事先確認訂位、拒絕或未乘搭承運人提供的首班可用替代交通等所致延誤。簽發前已存在、已知或已公布的延誤原因，以及前段交通晚到令之後延誤或錯失接駁的間接損失，亦有不保限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "所有計劃均適用：第6節不保因自己遲到等疏忽、未事先確認訂位、拒絕或未乘搭承運人提供的首班可用替代交通等所致延誤。簽發前已存在、已知或已公布的延誤原因，以及前段交通晚到令之後延誤或錯失接駁的間接損失，亦有不保限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "所有計劃均適用：第6節不保因自己遲到等疏忽、未事先確認訂位、拒絕或未乘搭承運人提供的首班可用替代交通等所致延誤。簽發前已存在、已知或已公布的延誤原因，以及前段交通晚到令之後延誤或錯失接駁的間接損失，亦有不保限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "所有計劃均適用：第6節不保因自己遲到等疏忽、未事先確認訂位、拒絕或未乘搭承運人提供的首班可用替代交通等所致延誤。簽發前已存在、已知或已公布的延誤原因，以及前段交通晚到令之後延誤或錯失接駁的間接損失，亦有不保限制。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "條款對照：車種、司機及事故限制",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "條款對照：車種、司機及事故限制",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "條款對照：車種、司機及事故限制",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "條款對照：車種、司機及事故限制",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "條款對照：車種、司機及事故限制",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "條款對照：車種、司機及事故限制",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "條款對照：須即時書面通知，不可擅自承認責任或和解",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "條款對照：須即時書面通知，不可擅自承認責任或和解",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "所有計劃均適用：個人責任不包括由本人擁有、保管或控制的財物，以及僱主、合約責任及對指定親友、同行者或同事等的責任。另排除持有、租用或操作車輛、單車、電動滑板、電動輪椅、動物、無人機、航拍器材、船隻等的責任。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "所有計劃均適用：個人責任不包括由本人擁有、保管或控制的財物，以及僱主、合約責任及對指定親友、同行者或同事等的責任。另排除持有、租用或操作車輛、單車、電動滑板、電動輪椅、動物、無人機、航拍器材、船隻等的責任。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "所有計劃均適用：個人責任不包括由本人擁有、保管或控制的財物，以及僱主、合約責任及對指定親友、同行者或同事等的責任。另排除持有、租用或操作車輛、單車、電動滑板、電動輪椅、動物、無人機、航拍器材、船隻等的責任。",
+          "source": "/docs/brochures/avo-trs01-policy-202608-en.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 135,
+          "item": "業餘比賽附加保障限香港境外表列運動，須公開或由指定機構舉辦或贊助、有指定路線或賽區、全程海拔不超過2,000米及有現場急救。跑步比賽不超過50公里、游泳不超過10公里。不保專項運動員參賽、違規所致損失或可賺取收入或報酬的比賽。",
+          "source": "/docs/brochures/avo-trs01-competition-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 136,
+          "item": "業餘比賽附加保障限香港境外表列運動，須公開或由指定機構舉辦或贊助、有指定路線或賽區、全程海拔不超過2,000米及有現場急救。跑步比賽不超過50公里、游泳不超過10公里。不保專項運動員參賽、違規所致損失或可賺取收入或報酬的比賽。",
+          "source": "/docs/brochures/avo-trs01-competition-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 137,
+          "item": "業餘比賽附加保障限香港境外表列運動，須公開或由指定機構舉辦或贊助、有指定路線或賽區、全程海拔不超過2,000米及有現場急救。跑步比賽不超過50公里、游泳不超過10公里。不保專項運動員參賽、違規所致損失或可賺取收入或報酬的比賽。",
+          "source": "/docs/brochures/avo-trs01-competition-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 138,
+          "item": "業餘比賽附加保障限香港境外表列運動，須公開或由指定機構舉辦或贊助、有指定路線或賽區、全程海拔不超過2,000米及有現場急救。跑步比賽不超過50公里、游泳不超過10公里。不保專項運動員參賽、違規所致損失或可賺取收入或報酬的比賽。",
+          "source": "/docs/brochures/avo-trs01-competition-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 139,
+          "item": "條款對照：冬季額外醫療排除及滑雪場關閉條件",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 140,
+          "item": "條款對照：冬季額外醫療排除及滑雪場關閉條件",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 141,
+          "item": "條款對照：冬季額外醫療排除及滑雪場關閉條件",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 142,
+          "item": "條款對照：冬季額外醫療排除及滑雪場關閉條件",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 143,
+          "item": "冬季附加保障：滑雪通行證或吊車證須預付、未用而不能退費，並有醫生書面證明旅途中傷病令本人不適合參加指定運動，按未用日數計。另租裝備須自有裝備有合資格損失，或託運裝備非因本人而連續延誤超過12小時。",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 144,
+          "item": "冬季附加保障：滑雪通行證或吊車證須預付、未用而不能退費，並有醫生書面證明旅途中傷病令本人不適合參加指定運動，按未用日數計。另租裝備須自有裝備有合資格損失，或託運裝備非因本人而連續延誤超過12小時。",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 145,
+          "item": "冬季附加保障：滑雪通行證或吊車證須預付、未用而不能退費，並有醫生書面證明旅途中傷病令本人不適合參加指定運動，按未用日數計。另租裝備須自有裝備有合資格損失，或託運裝備非因本人而連續延誤超過12小時。",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 146,
+          "item": "冬季附加保障：滑雪通行證或吊車證須預付、未用而不能退費，並有醫生書面證明旅途中傷病令本人不適合參加指定運動，按未用日數計。另租裝備須自有裝備有合資格損失，或託運裝備非因本人而連續延誤超過12小時。",
+          "source": "/docs/brochures/avo-trs01-winter-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 147,
+          "item": "條款對照：活動定義、額外醫療不保及取消條件",
+          "source": "/docs/brochures/avo-trs01-water-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 148,
+          "item": "條款對照：活動定義、額外醫療不保及取消條件",
+          "source": "/docs/brochures/avo-trs01-water-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 149,
+          "item": "條款對照：活動定義、額外醫療不保及取消條件",
+          "source": "/docs/brochures/avo-trs01-water-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 150,
+          "item": "條款對照：活動定義、額外醫療不保及取消條件",
+          "source": "/docs/brochures/avo-trs01-water-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 151,
+          "item": "水上附加保障限水肺潛水、浮潛、平靜水域獨木舟或皮划艇、直立板、滑浪、滑浪風帆、滑水或尾波活動等列明項目。另租裝備須自有裝備有合資格損失，或託運裝備非因本人而連續延誤超過12小時。",
+          "source": "/docs/brochures/avo-trs01-water-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 152,
+          "item": "水上附加保障限水肺潛水、浮潛、平靜水域獨木舟或皮划艇、直立板、滑浪、滑浪風帆、滑水或尾波活動等列明項目。另租裝備須自有裝備有合資格損失，或託運裝備非因本人而連續延誤超過12小時。",
+          "source": "/docs/brochures/avo-trs01-water-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 153,
+          "item": "條款對照：出發前取消或延期及同程限制",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 154,
+          "item": "條款對照：出發前取消或延期及同程限制",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 155,
+          "item": "條款對照：出發前取消或延期及同程限制",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 156,
+          "item": "條款對照：出發前取消或延期及同程限制",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 157,
+          "item": "婚紗及婚禮批註：供應商須在保單簽發後無力償債而不能提供服務，限有書面合約且未用及不能退回的付款。受保來賓責任限因來賓出席婚禮或婚宴時疏忽造成本人對第三者的指定法律責任，不能自行承認責任或和解。",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 158,
+          "item": "婚紗及婚禮批註：供應商須在保單簽發後無力償債而不能提供服務，限有書面合約且未用及不能退回的付款。受保來賓責任限因來賓出席婚禮或婚宴時疏忽造成本人對第三者的指定法律責任，不能自行承認責任或和解。",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 159,
+          "item": "婚紗及婚禮批註：供應商須在保單簽發後無力償債而不能提供服務，限有書面合約且未用及不能退回的付款。受保來賓責任限因來賓出席婚禮或婚宴時疏忽造成本人對第三者的指定法律責任，不能自行承認責任或和解。",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 160,
+          "item": "婚紗及婚禮批註：供應商須在保單簽發後無力償債而不能提供服務，限有書面合約且未用及不能退回的付款。受保來賓責任限因來賓出席婚禮或婚宴時疏忽造成本人對第三者的指定法律責任，不能自行承認責任或和解。",
+          "source": "/docs/brochures/avo-trs01-prewedding-202608.pdf#page=2",
+          "page": 2,
           "status": "literal-match",
           "flags": []
         }
@@ -88120,11 +89282,13 @@
         "https://www.heyavo.com/v0/products/VHS/document?name=premium_schedule",
         "https://www.vhis.gov.hk/tc/consumer_corner/tax-deduction.html",
         "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-PlanDoc-c.pdf",
-        "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-StandardPremium-Bilingual.pdf"
+        "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-01-000-01-StandardPremium-Bilingual.pdf",
+        "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-VATGST-c.pdf",
+        "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00043/S00043-Hospital-Definition-c.pdf"
       ],
       "counts": {
-        "literal-match": 29,
-        "external-only": 2
+        "literal-match": 94,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -88285,7 +89449,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "Avo自願醫保（標準）計劃 S00043：冷靜期一般由保單與資料頁或通知書交付較早者翌日起計21日，取消須按條款提交簽署要求，已獲或將獲賠償不得退費，此權利不適用續保。",
+          "item": "Avo自願醫保（標準）計劃 S00043：冷靜期由保單條款及保障連資料頁或冷靜期通知書較早交付的翌日起計21日；末日非工作天則延至隨後一個工作天。公司須在期內直接收到持有人簽署的取消要求，曾獲或將獲賠償不退費，不適用續保。",
           "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -88375,7 +89539,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "Avo自願醫保（標準）計劃 S00043：保單生效前HIV感染及相關傷病一般不保，條款有感染時間推定及性侵犯、醫療援助、器官移植、輸血、捐血或出生感染等例外。",
+          "item": "Avo自願醫保（標準）計劃 S00043：保單生效前感染 HIV 或已有相關傷病一般不保。如無法證明時間，生效起5年內發病推定生效前已有，5年後發病推定生效後才有。性侵犯、醫療援助、器官移植、輸血、捐血、出生時感染等有例外。",
           "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -88404,6 +89568,600 @@
           "index": 16,
           "item": "Avo自願醫保（標準）計劃 S00043：按實際年齡，表內81至99歲只適用於續保，保費未計保監局徵費。",
           "source": "/docs/brochures/vhis-s00043-01-000-01-standard-premium.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 17,
+          "item": "條款對照：公司保障表 · 每年保障限額。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 18,
+          "item": "條款對照：公司保障表 · 終身保障限額。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 19,
+          "item": "條款對照：公司保障表 · 病房及膳食。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 20,
+          "item": "條款對照：公司保障表 · 雜項開支。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 21,
+          "item": "條款對照：公司保障表 · 主診醫生巡房費。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 22,
+          "item": "條款對照：公司保障表 · 專科醫生費。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 23,
+          "item": "條款對照：公司保障表 · 深切治療。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 24,
+          "item": "條款對照：公司保障表 · 外科醫生費。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 25,
+          "item": "條款對照：公司保障表 · 麻醉科醫生費。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 26,
+          "item": "條款對照：公司保障表 · 手術室費。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 27,
+          "item": "條款對照：公司保障表 · 訂明診斷成像檢測。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 28,
+          "item": "條款對照：公司保障表 · 訂明非手術癌症治療。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 29,
+          "item": "條款對照：公司保障表 · 入院前後／日間手術前後門診護理。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "條款對照：公司保障表 · 精神科治療。",
+          "source": "/docs/brochures/avo-s00043-benefit-07112024.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "條款對照：雜項開支期間及處方藥期限。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "條款對照：雜項開支期間及處方藥期限。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "條款對照：主診書面建議及專科醫生身份。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "條款對照：深切治療部及不可與病房膳食重複賠償。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "條款對照：深切治療部及不可與病房膳食重複賠償。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "條款對照：手術表未列手術的分類。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "條款對照：外科醫生費可獲賠償及35%計算基數。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "條款對照：外科醫生費可獲賠償及35%計算基數。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "條款對照：外科醫生費可獲賠償及35%計算基數。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "條款對照：外科醫生費可獲賠償及35%計算基數。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "條款對照：主診書面建議、檢測類別及共同保險。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：主診書面建議、檢測類別及共同保險。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "條款對照：主診書面建議、檢測類別及共同保險。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "條款對照：訂明治療類別、專科門診及成像另計。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "條款對照：訂明治療類別、專科門診及成像另計。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "條款對照：跟進門診須由主診註冊醫生提供或書面建議。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：限香港住院、專科醫生建議及與非精神科費用的分攤。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "條款對照：限香港住院、專科醫生建議及與非精神科費用的分攤。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "Avo自願醫保（標準）計劃 S00043：除精神科治療限香港外，其他保障全球適用，不限醫療服務提供者及病房級別，但須屬合理及慣常的合資格費用並受限額限制。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "Avo自願醫保（標準）計劃 S00043：除精神科治療限香港外，其他保障全球適用，不限醫療服務提供者及病房級別，但須屬合理及慣常的合資格費用並受限額限制。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "Avo自願醫保（標準）計劃 S00043：已披露投保前已有病症受個別不保項目規限，投保時不察覺且理應不察覺者首年不保、第二年按限額25%、第三年50%、第四年起按限額全數賠償。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "Avo自願醫保（標準）計劃 S00043：已披露投保前已有病症受個別不保項目規限，投保時不察覺且理應不察覺者首年不保、第二年按限額25%、第三年50%、第四年起按限額全數賠償。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "Avo自願醫保（標準）計劃 S00043：已披露投保前已有病症受個別不保項目規限，投保時不察覺且理應不察覺者首年不保、第二年按限額25%、第三年50%、第四年起按限額全數賠償。",
+          "source": "/docs/brochures/avo-s00043-policy-01082026.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "Avo自願醫保（標準）計劃 S00043：冷靜期由保單條款及保障連資料頁或冷靜期通知書較早交付的翌日起計21日；末日非工作天則延至隨後一個工作天。公司須在期內直接收到持有人簽署的取消要求，曾獲或將獲賠償不退費，不適用續保。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "Avo自願醫保（標準）計劃 S00043：精神科住院限香港境內及須專科醫生建議，與非精神科費用無法明確分攤時按最初住院原因處理。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "Avo自願醫保（標準）計劃 S00043：Avo 官網申請：保單持有人須年滿18歲並持有效香港身份證，與受保人的年齡要求不同。",
+          "source": "https://www.heyavo.com/zh-hk/products/vhis",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "Avo自願醫保（標準）計劃 S00043：每期保費由到期日起有30日寬限期，期間保障仍然生效，繳清才支付賠償。期滿仍未繳清，保單由原到期日終止。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "Avo自願醫保（標準）計劃 S00043：出院或完成非住院醫療服務當日起90日內申索，須收據及／或分項賬單正本、相關醫療證明及合理要求的資料。無法如期提交須通知公司，否則公司有權拒絕逾期申請。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "Avo自願醫保（標準）計劃 S00043：出院或完成非住院醫療服務當日起90日內申索，須收據及／或分項賬單正本、相關醫療證明及合理要求的資料。無法如期提交須通知公司，否則公司有權拒絕逾期申請。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "Avo自願醫保（標準）計劃 S00043：出院或完成非住院醫療服務當日起90日內申索，須收據及／或分項賬單正本、相關醫療證明及合理要求的資料。無法如期提交須通知公司，否則公司有權拒絕逾期申請。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "Avo自願醫保（標準）計劃 S00043：同一筆合資格費用只可按一個保障項目賠償。若已從其他保障索償，只賠未獲其他保障賠償的合資格費用。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "Avo自願醫保（標準）計劃 S00043：同一筆合資格費用只可按一個保障項目賠償。若已從其他保障索償，只賠未獲其他保障賠償的合資格費用。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "Avo自願醫保（標準）計劃 S00043：未列入手術表的手術，公司可參考政府刊物、手術所在地認可收費表等合理決定分類。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "Avo自願醫保（標準）計劃 S00043：2021年11月1日起招致的合資格費用包括有關醫療服務的增值稅及商品服務稅，已退還的稅款不保。",
+          "source": "/docs/brochures/avo-s00043-vatgst.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "Avo自願醫保（標準）計劃 S00043：2021年11月1日起招致的合資格費用包括有關醫療服務的增值稅及商品服務稅，已退還的稅款不保。",
+          "source": "/docs/brochures/avo-s00043-vatgst.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "Avo自願醫保（標準）計劃 S00043：2021年11月1日起招致的合資格費用包括有關醫療服務的增值稅及商品服務稅，已退還的稅款不保。",
+          "source": "/docs/brochures/avo-s00043-policy-01082026.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "Avo自願醫保（標準）計劃 S00043：2023年3月1日起，香港法定公營醫院或持牌私營醫院可符合醫院定義 (a) 項；仍須符合其餘全日護理、註冊醫生駐診及機構性質等條件。",
+          "source": "/docs/brochures/avo-s00043-hospital.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "Avo自願醫保（標準）計劃 S00043：2023年3月1日起，香港法定公營醫院或持牌私營醫院可符合醫院定義 (a) 項；仍須符合其餘全日護理、註冊醫生駐診及機構性質等條件。",
+          "source": "/docs/brochures/avo-s00043-hospital.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "Avo自願醫保（標準）計劃 S00043：2023年3月1日起，香港法定公營醫院或持牌私營醫院可符合醫院定義 (a) 項；仍須符合其餘全日護理、註冊醫生駐診及機構性質等條件。",
+          "source": "/docs/brochures/avo-s00043-policy-01082026.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "Avo自願醫保（標準）計劃 S00043：純為診斷或專職醫療服務而住院，所涉住院費用可全部或部分不保。註冊醫生建議下作醫療所需診斷，或無法有效以日症方式進行的傷病治療除外。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "Avo自願醫保（標準）計劃 S00043：因依賴或過量服用藥物、酒精、毒品等或受其影響、故意自殘、企圖自殺、非法活動、性病等引致的醫療服務費不保；HIV 另按第七部分第3節。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "Avo自願醫保（標準）計劃 S00043：可用眼鏡或隱形眼鏡矯正的視力或屈光問題，矯視服務及相關檢測等不保，包括 LASIK。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "Avo自願醫保（標準）計劃 S00043：產科狀況及併發症、節育或恢復生育、結紮、變性、不育及性機能失常等相關醫療及輔導服務費不保。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "Avo自願醫保（標準）計劃 S00043：購買耐用醫療設備及儀器的費用不保；住院期間或日間手術當日租用的設備不屬此項。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "Avo自願醫保（標準）計劃 S00043：按當地普遍標準屬實驗性、未經證實療效或未獲當地認可機構批准的醫療技術或治療程序費不保。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "Avo自願醫保（標準）計劃 S00043：8歲前發病或確診的先天性疾病，相關醫療服務費不保。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "Avo自願醫保（標準）計劃 S00043：因戰爭、內戰、侵略、叛亂、軍事政變等所致治療費不保。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "Avo自願醫保（標準）計劃 S00043：保單生效前感染 HIV 或已有相關傷病一般不保。如無法證明時間，生效起5年內發病推定生效前已有，5年後發病推定生效後才有。性侵犯、醫療援助、器官移植、輸血、捐血、出生時感染等有例外。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "Avo自願醫保（標準）計劃 S00043：保單生效前感染 HIV 或已有相關傷病一般不保。如無法證明時間，生效起5年內發病推定生效前已有，5年後發病推定生效後才有。性侵犯、醫療援助、器官移植、輸血、捐血、出生時感染等有例外。",
+          "source": "/docs/brochures/vhis-s00043-01-000-01-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "Avo自願醫保（標準）計劃 S00043：30歲年繳標準保費，非吸煙者男 HK$1,620／女 HK$2,079，吸煙者男 HK$1,944／女 HK$2,703。",
+          "source": "/docs/brochures/avo-s00043-premium-01082026.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "Avo自願醫保（標準）計劃 S00043：60歲年繳標準保費，非吸煙者男 HK$5,785／女 HK$7,154，吸煙者男 HK$7,521／女 HK$9,300。",
+          "source": "/docs/brochures/avo-s00043-premium-01082026.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "Avo自願醫保（標準）計劃 S00043：按實際年齡，表內81至99歲只適用於續保，保費未計保監局徵費。",
+          "source": "/docs/brochures/avo-s00043-premium-01082026.pdf#page=3",
           "page": 3,
           "status": "literal-match",
           "flags": []
@@ -315000,10 +316758,13 @@
         "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-O",
         "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_zh&plan=HOM-O",
         "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-T",
-        "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-L"
+        "https://www.heyavo.com/v0/products/HOM/document?name=benefit_schedule_zh&plan=HOM-L",
+        "https://www.heyavo.com/en/products/home",
+        "https://www.heyavo.com/en/products/home/landlord",
+        "https://www.heyavo.com/v0/products/HOM/document?name=policy_wording_en&plan=HOM-O"
       ],
       "counts": {
-        "literal-match": 125,
+        "literal-match": 292,
         "external-only": 4
       },
       "reused_quote_claims": 66,
@@ -315945,7 +317706,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "所有計劃均適用：家居財物水損自負額為 HK$1,500–20,000 或評定損失10–15%，以較高者為準，實際檔次須按投保資料確認。",
+          "item": "所有計劃均適用：官網自負額列表（2026年12月20日）顯示，家居財物水損自負額為 HK$1,500–20,000 或評定損失10–15%，以較高者為準，實際檔次須按投保資料確認。",
           "source": "https://www.heyavo.com/zh-hk/products/home",
           "page": null,
           "status": "external-only",
@@ -315954,7 +317715,7 @@
         {
           "kind": "citation",
           "index": 23,
-          "item": "所有計劃均適用：家居財物因颱風、風暴、山泥傾瀉或地陷受損，自負額為 HK$10,000–20,000 或評定損失10–15%，以較高者為準。",
+          "item": "所有計劃均適用：官網自負額列表（2026年12月20日）顯示，家居財物因颱風、風暴、山泥傾瀉或地陷受損，自負額為 HK$10,000–20,000 或評定損失10–15%，以較高者為準。",
           "source": "https://www.heyavo.com/zh-hk/products/home",
           "page": null,
           "status": "external-only",
@@ -315963,7 +317724,7 @@
         {
           "kind": "citation",
           "index": 24,
-          "item": "所有計劃均適用：水損導致第三者財物損失，自負額為 HK$5,000–15,000 或評定損失10–15%，以較高者為準。",
+          "item": "所有計劃均適用：官網自負額列表（2026年12月20日）顯示，水損導致第三者財物損失，自負額為 HK$5,000–15,000 或評定損失10–15%，以較高者為準。自負額表並非承保承諾，法律責任的滲漏除外條款仍適用。",
           "source": "https://www.heyavo.com/zh-hk/products/home",
           "page": null,
           "status": "external-only",
@@ -316299,6 +318060,1509 @@
           "item": "出租業主租金損失 · 保留收據、通知及及時追討",
           "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=11",
           "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "條款對照：第1節限額及基本保障。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "條款對照：第1節限額及基本保障。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "條款對照：清理費須事前書面同意。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "條款對照：臨時居所條件。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "條款對照：持牌住宿及實付費用。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "條款對照：鎖匠實付及自負額。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "條款對照：鎖匠實付及自負額。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "條款對照：英文條款須超過8小時，非剛好8小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "條款對照：英文條款須超過8小時，非剛好8小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "條款對照：英文條款須超過8小時，非剛好8小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "條款對照：食物重置費與逾5年機器故障；中文措辭不同。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "條款對照：食物重置費與逾5年機器故障；中文措辭不同。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "條款對照：食物重置費與逾5年機器故障；中文措辭不同。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "條款對照：英文列 wine，不推定所有酒精飲品均受保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "條款對照：英文列 wine，不推定所有酒精飲品均受保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "條款對照：僱主提供設備，不包括電子數據。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "條款對照：僱主提供設備，不包括電子數據。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "條款對照：海外全職同住家傭及個人物件定義。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "條款對照：海外全職同住家傭及個人物件定義。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "條款對照：海外全職同住家傭及個人物件定義。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "條款對照：戶外擺設範圍及鞋類除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "條款對照：第1節限額及基本保障。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "條款對照：第1節限額及基本保障。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "條款對照：清理費須事前書面同意。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "條款對照：臨時居所條件。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "條款對照：持牌住宿及實付費用。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "條款對照：保障範圍及發現後24小時報警。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "條款對照：鎖匠實付及自負額。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "條款對照：鎖匠實付及自負額。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "條款對照：英文條款須超過8小時，非剛好8小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "條款對照：英文條款須超過8小時，非剛好8小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "條款對照：英文條款須超過8小時，非剛好8小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "條款對照：食物重置費與逾5年機器故障；中文措辭不同。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "條款對照：食物重置費與逾5年機器故障；中文措辭不同。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "條款對照：食物重置費與逾5年機器故障；中文措辭不同。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "條款對照：英文列 wine，不推定所有酒精飲品均受保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "條款對照：英文列 wine，不推定所有酒精飲品均受保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "條款對照：設備清單、申報及非商用限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "條款對照：個人物件定義、報案及不可重複。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "條款對照：僱主提供設備，不包括電子數據。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "條款對照：僱主提供設備，不包括電子數據。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "條款對照：海外全職同住家傭及個人物件定義。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "條款對照：海外全職同住家傭及個人物件定義。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "條款對照：海外全職同住家傭及個人物件定義。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "條款對照：戶外擺設範圍及鞋類除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "條款對照：第1節限額及基本保障。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "條款對照：第1節限額及基本保障。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "條款對照：清理費須事前書面同意。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 135,
+          "item": "條款對照：戶外擺設範圍及鞋類除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 136,
+          "item": "條款對照：公用地方按比例承擔，非共同法律責任。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 137,
+          "item": "條款對照：公用地方按比例承擔，非共同法律責任。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 138,
+          "item": "條款對照：佔用人法律責任限住所內或住所發生的意外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 139,
+          "item": "條款對照：同一事故或同源一系列事故受保單列表第2節上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 140,
+          "item": "條款對照：佔用人法律責任限住所內或住所發生的意外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 141,
+          "item": "條款對照：同一事故或同源一系列事故受保單列表第2節上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 142,
+          "item": "條款對照：公用地方按比例承擔，非共同法律責任。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 143,
+          "item": "條款對照：公用地方按比例承擔，非共同法律責任。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 144,
+          "item": "條款對照：同一事故或同源一系列事故受保單列表第2節上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 145,
+          "item": "條款對照：境內住所外及境外逗留限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 146,
+          "item": "條款對照：境內住所外及境外逗留限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 147,
+          "item": "條款對照：寵物定義及在港事故。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 148,
+          "item": "條款對照：寵物定義及在港事故。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 149,
+          "item": "條款對照：人體工學受傷只賠合資格手術費。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 150,
+          "item": "條款對照：指定在家工作、確診及服務者，留意一般精神疾病除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 151,
+          "item": "條款對照：指定在家工作、確診及服務者，留意一般精神疾病除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 152,
+          "item": "條款對照：意外須完全及直接引致身故。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 153,
+          "item": "條款對照：英文列明指定身故成因。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 154,
+          "item": "條款對照：學校連續停課及未用服務，不能從其他來源追回。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 155,
+          "item": "條款對照：校內意外後住院須超過24小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 156,
+          "item": "條款對照：境內住所外及境外逗留限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 157,
+          "item": "條款對照：境內住所外及境外逗留限制。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 158,
+          "item": "條款對照：寵物定義及在港事故。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 159,
+          "item": "條款對照：寵物定義及在港事故。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 160,
+          "item": "條款對照：人體工學受傷只賠合資格手術費。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 161,
+          "item": "條款對照：指定在家工作、確診及服務者，留意一般精神疾病除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 162,
+          "item": "條款對照：指定在家工作、確診及服務者，留意一般精神疾病除外。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 163,
+          "item": "條款對照：意外須完全及直接引致身故。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 164,
+          "item": "條款對照：英文列明指定身故成因。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 165,
+          "item": "條款對照：學校連續停課及未用服務，不能從其他來源追回。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 166,
+          "item": "條款對照：校內意外後住院須超過24小時。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 167,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 168,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 169,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 170,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 171,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 172,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 173,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 174,
+          "item": "條款對照：第6節總上限、山泥傾瀉及地陷、比例分攤、承按人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 175,
+          "item": "條款對照：第6節總上限包括租金損失。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 176,
+          "item": "條款對照：按揭物業第6節賠償收款人。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 177,
+          "item": "條款對照：英文條款要求鄰近損毀令出入受阻。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 178,
+          "item": "自住計劃：旅行家、家傭＋及毛孩自選法律責任是第2節分項，上限不能直接加到基本責任保額。同源事故合共受保單列表的上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 179,
+          "item": "租客計劃：旅行家、家傭＋及毛孩自選法律責任是第2節分項，上限不能直接加到基本責任保額。同源事故合共受保單列表的上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 180,
+          "item": "自住計劃：若選樓宇，投保額低於損失時全面重建成本80%，按投保額佔當時全面重建成本比例分攤，並非一律賠八成。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 181,
+          "item": "出租業主計劃：租金損失與樓宇共用第6節最高賠償額，為 HK$5,000,000 與保單列表借貸餘額較低者。已按揭的第6節賠款付予承按人，不能假設業主直接收款。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 182,
+          "item": "出租業主計劃：租金損失與樓宇共用第6節最高賠償額，為 HK$5,000,000 與保單列表借貸餘額較低者。已按揭的第6節賠款付予承按人，不能假設業主直接收款。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 183,
+          "item": "出租業主計劃：租客逾期利息、任一方取消或終止租約所致損失不保。租客執行警察或軍隊等職務時死於謀殺或自殺亦不屬該項。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 184,
+          "item": "出租業主計劃：租客逾期利息、任一方取消或終止租約所致損失不保。租客執行警察或軍隊等職務時死於謀殺或自殺亦不屬該項。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 185,
+          "item": "出租業主計劃：租客逾期利息、任一方取消或終止租約所致損失不保。租客執行警察或軍隊等職務時死於謀殺或自殺亦不屬該項。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 186,
+          "item": "出租業主計劃：租客逾期利息、任一方取消或終止租約所致損失不保。租客執行警察或軍隊等職務時死於謀殺或自殺亦不屬該項。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 187,
+          "item": "所有計劃均適用：中英文版有歧義時以英文保單為準。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 188,
+          "item": "所有計劃均適用：中英文版有歧義時以英文保單為準。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 189,
+          "item": "所有計劃均適用：第1節只賠保單列表所列的合資格意外損失；結構、喉管和排水管不等於家居財物。僱主的辦公室設備及戶外財物等須另查自選項目。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 190,
+          "item": "所有計劃均適用：第1節只賠保單列表所列的合資格意外損失；結構、喉管和排水管不等於家居財物。僱主的辦公室設備及戶外財物等須另查自選項目。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 191,
+          "item": "所有計劃均適用：第1節只賠保單列表所列的合資格意外損失；結構、喉管和排水管不等於家居財物。僱主的辦公室設備及戶外財物等須另查自選項目。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 192,
+          "item": "所有計劃均適用：第1節只賠保單列表所列的合資格意外損失；結構、喉管和排水管不等於家居財物。僱主的辦公室設備及戶外財物等須另查自選項目。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 193,
+          "item": "所有計劃均適用：同一風險有其他公司保單保障時，除第4節意外死亡外，只就其他保險不能賠償的部分按條款處理。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 194,
+          "item": "所有計劃均適用：可能導致索償的事故須在30日內或其後合理可行下盡快書面通知，公司另要求30日內交詳細事故說明。身故須由遺產代表立即通知。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 195,
+          "item": "所有計劃均適用：可能導致索償的事故須在30日內或其後合理可行下盡快書面通知，公司另要求30日內交詳細事故說明。身故須由遺產代表立即通知。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 196,
+          "item": "所有計劃均適用：公司發書面要求起60日內未收到所需補充資料，索償會被視為放棄。月繳須先繳清該保單年度未收保費才結算賠償。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 197,
+          "item": "所有計劃均適用：公司發書面要求起60日內未收到所需補充資料，索償會被視為放棄。月繳須先繳清該保單年度未收保費才結算賠償。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 198,
+          "item": "所有計劃均適用：由公司發出索償表收據日起30日內提交書面損失證明。合理不可行須盡快補交，最遲不超過原規定期限後180日。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 199,
+          "item": "所有計劃均適用：由公司發出索償表收據日起30日內提交書面損失證明。合理不可行須盡快補交，最遲不超過原規定期限後180日。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 200,
+          "item": "所有計劃均適用：責任索償未經公司事先書面同意不得承認、否認或和解；收到有關訴訟文件須立即書面通知並轉交。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 201,
+          "item": "所有計劃均適用：責任索償未經公司事先書面同意不得承認、否認或和解；收到有關訴訟文件須立即書面通知並轉交。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 202,
+          "item": "所有計劃均適用：英文第31條列事故後12個月的索償責任期限，待決訴訟或仲裁除外。中譯另提已接納索償，勿因此延遲申報或忽略較早的30日通知要求。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 203,
+          "item": "所有計劃均適用：英文第31條列事故後12個月的索償責任期限，待決訴訟或仲裁除外。中譯另提已接納索償，勿因此延遲申報或忽略較早的30日通知要求。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-zh.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 204,
+          "item": "所有計劃均適用：英文第31條列事故後12個月的索償責任期限，待決訴訟或仲裁除外。中譯另提已接納索償，勿因此延遲申報或忽略較早的30日通知要求。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 205,
+          "item": "所有計劃均適用：每期繳費寬限10日，逾期未繳由原到期日起失效。成功繳交續保保費後自動續保，公司可調整續保保費及條款或不邀請續保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 206,
+          "item": "所有計劃均適用：每期繳費寬限10日，逾期未繳由原到期日起失效。成功繳交續保保費後自動續保，公司可調整續保保費及條款或不邀請續保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 207,
+          "item": "所有計劃均適用：每期繳費寬限10日，逾期未繳由原到期日起失效。成功繳交續保保費後自動續保，公司可調整續保保費及條款或不邀請續保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 208,
+          "item": "所有計劃均適用：公司可提前14日發書面通知取消，未到期保費按比例退還。持有人取消另有30日通知及未索償等要求。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 209,
+          "item": "所有計劃均適用：公司可提前14日發書面通知取消，未到期保費按比例退還。持有人取消另有30日通知及未索償等要求。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 210,
+          "item": "所有計劃均適用：第2節法律責任排除直接或間接由滲漏、污染或沾污引致的人身傷害、財物損毀及不能使用財物等責任。自負額表列有水損不等於所有漏水事故受保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 211,
+          "item": "所有計劃均適用：第2節法律責任排除直接或間接由滲漏、污染或沾污引致的人身傷害、財物損毀及不能使用財物等責任。自負額表列有水損不等於所有漏水事故受保。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 212,
+          "item": "所有計劃均適用：第1節一般不包括機械、電機或電子故障，公共事業故障及冷藏食物自選項目另有規定。另有保障的個人物件也不包括電子器材、貴重物品或金錢。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 213,
+          "item": "所有計劃均適用：第1節一般不包括機械、電機或電子故障，公共事業故障及冷藏食物自選項目另有規定。另有保障的個人物件也不包括電子器材、貴重物品或金錢。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 214,
+          "item": "所有計劃均適用：一般排除香港以外事故。第1.3.10、2.2.1及2.2.2節的全球個人物品及全球個人責任有例外，但仍須另核該用途有否提供及是否選購。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 215,
+          "item": "所有計劃均適用：家居財物因火災、雷擊、爆竊或企圖爆竊而損失，須於發現後24小時內報警。英文保單的爆竊要求有使用武力進出住所及可見進入痕跡，不同於一般盜竊。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 216,
+          "item": "所有計劃均適用：家居財物因火災、雷擊、爆竊或企圖爆竊而損失，須於發現後24小時內報警。英文保單的爆竊要求有使用武力進出住所及可見進入痕跡，不同於一般盜竊。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 217,
+          "item": "所有計劃均適用：家居財物因火災、雷擊、爆竊或企圖爆竊而損失，須於發現後24小時內報警。英文保單的爆竊要求有使用武力進出住所及可見進入痕跡，不同於一般盜竊。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 218,
+          "item": "所有計劃均適用：第1節家居財物一般不保無人看管、不明或神秘失蹤、刮痕及凹痕，亦不保清潔、染色、維修、復修或裝修過程所致損失。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 219,
+          "item": "所有計劃均適用：第1節家居財物一般不保無人看管、不明或神秘失蹤、刮痕及凹痕，亦不保清潔、染色、維修、復修或裝修過程所致損失。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 220,
+          "item": "所有計劃均適用：第1節家居財物一般不保無人看管、不明或神秘失蹤、刮痕及凹痕，亦不保清潔、染色、維修、復修或裝修過程所致損失。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 221,
+          "item": "條款對照：不修復的賠償基礎。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 222,
+          "item": "條款對照：不修復的賠償基礎。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 223,
+          "item": "條款對照：自選責任分項仍受同一來源事故的總上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 224,
+          "item": "條款對照：自選責任分項仍受同一來源事故的總上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 225,
+          "item": "條款對照：自選責任分項仍受同一來源事故的總上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 226,
+          "item": "條款對照：自選責任分項仍受同一來源事故的總上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 227,
+          "item": "條款對照：自選責任分項仍受同一來源事故的總上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 228,
+          "item": "條款對照：自選責任分項仍受同一來源事故的總上限約束。",
+          "source": "/docs/brochures/avo-home-hom-o-policy-en.pdf#page=5",
+          "page": 5,
           "status": "literal-match",
           "flags": []
         }

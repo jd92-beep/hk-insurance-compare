@@ -161,6 +161,31 @@ test("landlord plans distinguish eligible rental loss, default, contents damage 
   assert.equal(arrears.evidence.page, 10);
 });
 
+test("Avo: ranking depends on the shared building cap, mortgagee and applicable helper conditions", () => {
+  const original = home.find(p => p.id === "home-avo");
+  const ranked = (role, p = original) => rankHomeProducts([p], role)[0];
+  const find = (role, id, p) => ranked(role, p).rows.find(r => r.evidence?.id === id);
+  for (const [role, id, page] of [
+    ["tenant", "責任限額", 5], ["owner", "責任限額", 5], ["pet", "責任限額", 5],
+    ["helper", "家傭身份", 2], ["helper", "個人物件限制", 3],
+    ["landlord", "樓宇共用上限", 8], ["landlord", "承按人收款", 12],
+    ["leaks", "滲漏責任除外", 7],
+  ]) {
+    const evidence = find(role, id).evidence;
+    assert.match(evidence.source, /hom-o-policy-en\.pdf$/);
+    assert.equal(evidence.page, page);
+    assert.match(evidence.evidenceHref, /ref=/);
+  }
+  assert.match(find("landlord", "樓宇共用上限").evidence.text, /5,000,000.*借貸餘額.*較低/);
+  assert.match(find("helper", "個人物件限制").evidence.text, /電子器材.*貴重物品.*金錢/);
+  const changed = structuredClone(original);
+  const cap = changed.citations.find(c => c.claim_field === "coverage[66]" && c.page === 8);
+  assert.match(cap.quote, /outstanding loan amount.*whichever is lower/);
+  cap.quote += " revised";
+  for (const id of ["default", "rent-loss"]) assert.equal(find("landlord", id, changed).points, null);
+  assert.equal(find("landlord", "rent-loss").points, 10);
+});
+
 test("Avo: preserve shared add-ons, explicit exclusions and unresolved water excess", () => {
   const ranked = scenario => rankHomeProducts(home, scenario).find(r => r.product.id === "home-avo");
   for (const scenario of ["pet", "helper"]) {

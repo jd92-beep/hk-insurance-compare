@@ -66,6 +66,25 @@ test('coverage labels follow the visible numbered cell without selecting interle
   assert.equal(findCoverageHeading({ items }, viewport, anchor, { label: '行李保障', reviewedText: '10. 行李保障' }), undefined);
 });
 
+test('a smaller numbered marker does not truncate the reviewed S00043 outpatient label', () => {
+  const items = [
+    { ...textRun('(k)', 43.44, 497, 12), height: 8.04 },
+    { ...textRun('入院前或出院後 / 日間手術前後的', 64.68, 498.44, 142), height: 9.48 },
+    textRun('每次 $580', 335, 491),
+    { ...textRun('門診護理', 64.68, 514.88, 38), height: 9.48 },
+    textRun('跟進門診', 299, 523),
+  ];
+  const anchor = findQuote(items.map(item => item.str), items[2].str);
+  const review = {label:'門診護理', reviewedText:'(k)入院前或出院後/日間手術前後的\n門診護理'};
+  const get = () => findCoverageHeading({items}, viewport, anchor, review);
+  assert.deepEqual(get().map(x => x.start.run), [0, 1, 3]);
+  items.push(textRun('另一項', 64.68, 509));
+  assert.equal(get(), undefined);
+  items.pop();
+  items[3] = textRun('門診護理', 299, 514.88);
+  assert.equal(get(), undefined);
+});
+
 test('explicit wrapping follows only the next lines of one reviewed heading', () => {
   const items = [textRun('(d) 出院後門診輔', 78, 100), textRun('每保單年度 HK$6,000', 235, 100),
     textRun('助保障', 96, 111)];

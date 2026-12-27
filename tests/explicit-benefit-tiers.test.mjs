@@ -81,7 +81,7 @@ test("unknown secondary vectors and mixed restrictions remain as literal notes",
   assert.deepEqual(rows.notes, ["公共交通意外限額相同，但其他意外或疾病分項限額為 HK$250,000／550,000"]);
   const current = explicitBenefitTiers(product, product.coverage[0].limit);
   assert.deepEqual(current.rows.map(row => row.value), ["成人 HK$300,000、兒童 HK$100,000", "成人 HK$750,000、兒童 HK$250,000"]);
-  assert.match(current.notes.join(""), /成人18至80歲，兒童18歲以下/);
+  assert.match(current.notes.join(""), /成人18至80歲，兒童未滿18歲/);
 });
 
 test("only authorised plan aliases are matched, and share marks cannot invent a price in a range", () => {

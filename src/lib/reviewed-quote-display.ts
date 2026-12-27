@@ -2,6 +2,21 @@ import { PDF_DOCUMENT_HASHES } from "./generated/pdf-manifest.ts";
 import spacing from "./generated/pdf-display-spacing.json" with { type: "json" };
 import { pdfDisplayFingerprint } from "./pdf-fingerprint.ts";
 
+const AVO_HOME = "/docs/brochures/avo-home-hom-o-policy-zh.pdf";
+const AVO_HOME_SHA = "d61d46f7a73d0cf1f8b6054a9940ee020ea644b924885f99b465f86124b8c194";
+// The same extracted glyph 閱 means three different things on these pages.
+// Bind each visual reading to the source, full quotation, position and context.
+// Never change the raw excerpt used to find the highlight in the text layer.
+const AVO_GLYPHS: Readonly<Record<string, readonly [number, number, string, string]>> = {
+  "7bf3186a9e75ec93": [4, 6, "的居所閱的家居", "內"],
+  "3ded7982b3bfcbc5": [4, 28, "18)閱或以上", "歲"],
+  "ad8b89498975b52d": [6, 31, "壞、 閱漬、昆", "污"],
+  "55ba18448c2e1480": [9, 34, "的居所閱發生的", "內"],
+  "635d477ed8a10cde": [10, 84, ")個月閱仍未能", "內"],
+  "d1e062f2ab9fed1c": [11, 7, "賃協議閱多於一", "內"],
+  "98290f8485c9a4eb": [15, 6, "單期限閱未有就", "內"],
+};
+
 const BLUE_HOME = "/docs/brochures/blue-cross-hk-homesafe-plus-brochure-20251204.pdf";
 const BLUE_HOME_SHA = "8cb8c33d830c655977ba03fa956f794482c2864f655698d5e2aca790f272002c";
 // PDF.js extracts the 38 visible ticks in this exact table as literal P.
@@ -52,6 +67,18 @@ export function reviewedQuoteDisplay(text: string, source: string | undefined, p
     // P.9: six distinct plan columns, followed by eight numbered rows.
     return text.replace(/(?:20|10),000,000/g, " $&")
       .replace(/[1-8]\./g, "\n$&").replaceAll("P", " ✓ ").replaceAll("--", "- -");
+  }
+  if (text && page && (source === AVO_HOME || source === AVO_HOME + "#page=" + page) &&
+      PDF_DOCUMENT_HASHES[AVO_HOME] === AVO_HOME_SHA && rawQuote.includes("閱")) {
+    const fix = AVO_GLYPHS[pdfDisplayFingerprint(AVO_HOME, AVO_HOME_SHA, page, rawQuote)];
+    if (fix && fix[0] === page) {
+      const [, at, context, glyph] = fix;
+      const start = rawQuote.indexOf(text);
+      if (start >= 0 && rawQuote.lastIndexOf(text) === start && start <= at && at < start + text.length &&
+          rawQuote.slice(at - 3, at + 4) === context) {
+        return text.slice(0, at - start) + glyph + text.slice(at - start + 1);
+      }
+    }
   }
   if (!HAS_SPACING) return text;
   return displayWithReviewedSpacing(text, source, page, rawQuote, SPACING, PDF_DOCUMENT_HASHES);

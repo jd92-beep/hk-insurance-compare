@@ -362,36 +362,47 @@
   "home-avo": {
     "tenant": {
       "contents": "70df94e5270dcd48",
-      "lodging": "d442e66776157792",
-      "liability": "2b72dd614488772a",
+      "lodging": "b73782e7f449b177",
+      "liability": "a003529a8ee38e0d",
       "tenant": "f863eae7d6b7f8e2",
-      "租約責任限制": "2db0df289bfb0551"
+      "租約責任限制": "2db0df289bfb0551",
+      "責任限額": "a8da465b117deb5c"
     },
     "owner": {
       "contents": "49aa9a977a465510",
-      "lodging": "8bf7e328e2ca484b",
-      "liability": "8b09409d45902e4"
+      "lodging": "80fb6faa392611b6",
+      "liability": "86ed27e9758637a2",
+      "責任限額": "17e5022d2bcba2e3"
     },
     "pet": {
-      "pet-liability": "a7e0ca675e996f66",
-      "pet-boarding": "92b513a9a415648b",
-      "pet-death-theft": "14ff62e5ee0dac77",
+      "pet-liability": "eb66533106d0347b",
+      "pet-boarding": "386fdd4fac7ab8fe",
+      "pet-death-theft": "38c1a1497e3371f4",
       "寵物身故條件": "c396fe57603e3afc",
-      "租客版毛孩保障": "a86e25d81859def9"
+      "租客版毛孩保障": "2ca4ad9e1b296186",
+      "責任限額": "17e5022d2bcba2e3"
     },
     "helper": {
       "helper-comp": "ecc841c48f2470b0",
-      "helper-property": "fa01aea93d737443",
-      "家傭全球性個人法律責任": "24d96be005a8c358",
-      "租客版家傭＋": "23c30dc62d3c4e64"
+      "helper-property": "88c726ff28333dd2",
+      "家傭全球性個人法律責任": "8938a43ea0e44dcf",
+      "租客版家傭＋": "379407af3148e5d2",
+      "家傭身份": "3c658365d1d6ed3c",
+      "個人物件限制": "cea77184df133768",
+      "責任限額": "17e5022d2bcba2e3"
     },
     "landlord": {
-      "liability": "f909071a53a71d91",
+      "liability": "fc4a1a027cb3e946",
       "default": "be558e006e047ae0",
-      "rent-loss": "34066c00aa43c0ed",
+      "rent-loss": "5316ce656938c1cf",
       "財物損毀觸發": "66a5522292785296",
       "租金扣減": "a271dca415565ac6",
-      "多人租約限制": "6f18d9d764e8fcfe"
+      "多人租約限制": "6f18d9d764e8fcfe",
+      "樓宇共用上限": "c8287118d86a5152",
+      "承按人收款": "29dd652a565f4bf7"
+    },
+    "leaks": {
+      "滲漏責任除外": "c239337108913918"
     }
   },
   "home-hsbc": {

@@ -34,8 +34,34 @@ function gapBetween(a, b) {
   if ((superscriptA || superscriptB) && gap >= -high * .3 && gap <= high * .5 && dy <= high * .75) return true;
   return dy > high * 1.2 || gap > Math.max(12, high * 1.5) || xback > Math.max(12, high * 1.5) || dy > high * .8;
 }
+// These reviewed bilingual schedules contain English words run together
+// in older transcriptions. Only reinsert whitespace supported by the PDF
+// text or a real line wrap. Never feed a display offset to the locator.
+const proseSources = new Set([
+  '/docs/brochures/avo-trs01-benefits-202608-en.pdf',
+  '/docs/brochures/avo-trs01-winter-202608.pdf',
+  '/docs/brochures/avo-trs01-water-202608.pdf',
+  '/docs/brochures/avo-trs01-prewedding-202608.pdf',
+  '/docs/brochures/avo-trs01-covid-202608.pdf',
+  '/docs/brochures/avo-trs01-competition-202608.pdf',
+  '/docs/brochures/avo-trs01-policy-202608-en.pdf',
+]);
+function printedSeparator(items, left, right) {
+  const a = items[left.run], b = items[right.run];
+  if (a.dir !== 'ltr' || b.dir !== 'ltr') return false;
+  if (left.run === right.run) return /^\s+$/u.test(a.str.slice(left.end, right.start));
+  const between = a.str.slice(left.end) +
+    items.slice(left.run + 1, right.run).map(item => item.str).join('') + b.str.slice(0, right.start);
+  if (between) return /^\s+$/u.test(between);
+  // A run split within a word at the same baseline is not a space.
+  const drop = a.transform[5] - b.transform[5], em = Math.max(a.height, b.height);
+  const gap = b.transform[4] - (a.transform[4] + a.width);
+  return gapBetween(a, b) && (drop > em * .75 && drop < em * 2.6 && gap < -em ||
+    // A side-by-side label and heading (e.g. red/black alert percentage).
+    gap > em * 2 && Math.abs(drop) < em * 1.5);
+}
 /** Unique literal quote only; indices are UTF-16 offsets into the unchanged quote. */
-export function detectQuoteSpacing(quote, items) {
+export function detectQuoteSpacing(quote, items, prose = false) {
   const q = normalized(quote); let page = ''; const positions = [];
   for (let run = 0; run < items.length; run++) {
     const n = normalized(items[run].str); page += n.value;
@@ -46,13 +72,22 @@ export function detectQuoteSpacing(quote, items) {
   const offsets = [];
   for (let i = 1; i < q.value.length; i++) {
     const a = q.value[i - 1], b = q.value[i];
-    if (!(/[\d%]/u.test(a) && /[\d$]/u.test(b) || /[a-z\p{Script=Han}]/u.test(a) && /\d/u.test(b) ||
-        /\d/u.test(a) && /^(?:hkd|usd|hk\$|us\$)/u.test(q.value.slice(i)))) continue;
+    const numeric = /[\d%]/u.test(a) && /[\d$]/u.test(b) || /[a-z\p{Script=Han}]/u.test(a) && /\d/u.test(b) ||
+        /\d/u.test(a) && /^(?:hkd|usd|hk\$|us\$)/u.test(q.value.slice(i));
+    const word = prose && (/[a-z]/u.test(a) && /[a-z\d(“–]/u.test(b) ||
+      /[.,:;)"”\d*%–-]/u.test(a) && /[a-z]/u.test(b) ||
+      /[.:;]/u.test(a) && /^\d+\./u.test(q.value.slice(i)) ||
+      /[a-z:]/u.test(a) && /[-%]/u.test(b) || /\d/u.test(a) && b === '–');
+    if (!numeric && !word) continue;
     const qp = q.positions[i - 1], qn = q.positions[i];
     if (qp.end !== qn.start || qn.start <= 0 || qn.start >= quote.length ||
         (/[\uD800-\uDBFF]/u.test(quote[qn.start - 1]) && /[\uDC00-\uDFFF]/u.test(quote[qn.start]))) continue;
     const left = positions[start + i - 1], right = positions[start + i];
-    if (left.run === right.run || left.end !== items[left.run].str.length || right.start !== 0 || !gapBetween(items[left.run], items[right.run])) continue;
+    if (word && printedSeparator(items, left, right)) {
+      offsets.push(qn.start);
+      continue;
+    }
+    if (!numeric || left.run === right.run || left.end !== items[left.run].str.length || right.start !== 0 || !gapBetween(items[left.run], items[right.run])) continue;
     offsets.push(qn.start);
   }
   return [...new Set(offsets)].sort((a, b) => a - b);
@@ -66,9 +101,9 @@ export async function buildPdfDisplaySpacing({ products, ids }) {
       if (!entry.review || !entry.page || !entry.url.startsWith('/docs/brochures/') || !entry.quote ||
           (entry.kind !== 'coverage' && entry.kind !== 'citation')) continue;
       stats.signedEntries++;
-      if (!prefilter.test(entry.quote)) continue;
-      stats.prefiltered++;
       const source = entry.url.split('#')[0];
+      if (!prefilter.test(entry.quote) && !(proseSources.has(source) && /[a-z]{3}/iu.test(entry.quote))) continue;
+      stats.prefiltered++;
       if (!docs.has(source)) docs.set(source, []);
       docs.get(source).push(entry);
     }
@@ -91,7 +126,7 @@ export async function buildPdfDisplaySpacing({ products, ids }) {
         const items = content.items.filter(item => 'str' in item);
         stats.pages++;
         for (const entry of rows) {
-          const offsets = detectQuoteSpacing(entry.quote, items);
+          const offsets = detectQuoteSpacing(entry.quote, items, proseSources.has(source));
           if (offsets === null) {
             // Multiple hits or a non-literal text layer: keep the source as-is.
             stats.unmatched++;

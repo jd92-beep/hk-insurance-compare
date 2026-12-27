@@ -74,3 +74,32 @@ test('scoped temporary real-PDF index preserves every character and the eight kn
     assert.notEqual(displayWithReviewedSpacing(entry.quote, entry.url, entry.page, entry.quote, generated, PDF_DOCUMENT_HASHES), entry.quote, `${id} ${kind}[${n}]`);
   }
 });
+
+test('prose restoration requires a printed space or physical wrap, not a word split across equal-baseline runs', () => {
+  const runs = [item('otherwise', 145, 80, 45), item('no refund', 60, 69, 51)];
+  assert.deepEqual(detectQuoteSpacing('otherwisenorefund', runs), []);
+  assert.deepEqual(detectQuoteSpacing('otherwisenorefund', runs, true), [9, 11]);
+  assert.deepEqual(detectQuoteSpacing('otherwise no refund', runs, true), []);
+  assert.deepEqual(detectQuoteSpacing('otherwise', [item('other', 0, 80, 28), item('wise', 28, 80, 20)], true), []);
+  assert.deepEqual(detectQuoteSpacing('1234', [item('12 34', 0, 80, 30)], true), []);
+  assert.equal(detectQuoteSpacing('otherwisenorefund', [...runs, ...runs], true), null);
+});
+
+test('TRS01 display restores the critical refund qualifier without changing the underlying local reference', () => {
+  const p = JSON.parse(readFileSync('public/data/insurance-data.json')).products.find(x => x.id === 'travel-avo');
+  const rows = evidenceEntries(p).filter(e => e.review && e.kind === 'citation');
+  for (const [selector, expected] of [
+    [/more than six \(6\) months/, /otherwise no refund/],
+    [/immigration departure/, /immigration departure clearance/],
+    [/automatic.*extended/i, /owing to an unexpected/],
+    [/BlackAlert100%/, /Red Alert 50% Black Alert 100%/],
+  ]) {
+    const sourceRow = rows.find(e => selector.test(e.quote));
+    assert.ok(sourceRow, String(selector));
+    const {quote, url, page} = sourceRow;
+    const value = reviewedQuoteDisplay(quote, url, page, quote);
+    assert.match(value, expected);
+    assert.equal(value.replaceAll(' ', ''), quote.replaceAll(' ', ''));
+    assert.equal(reviewedQuoteDisplay(quote, url, page + 1, quote), quote);
+  }
+});

@@ -96,7 +96,13 @@ export function findCoverageHeading(
     for (const first of cells) {
       if (lineText(first) !== lines[0]) continue;
       const heading = [...first];
-      const { height, x } = first[0];
+      // S00043 sets the "(k)" marker smaller and slightly above the text.
+      // Measure line spacing from the body, keeping the left and next-line
+      // checks. This only applies to explicitly reviewed, wrapped headings.
+      const { x, height: markerHeight } = first[0];
+      const height = /^\([a-z]\)$/iu.test(literal(first[0].text)) && first.length > 1
+        ? Math.min(markerHeight * 1.25, Math.max(markerHeight, first[1].height))
+        : markerHeight;
       let previous = first[0];
       for (const labelLine of lines.slice(1)) {
         const next = cells.find(([start]) => start.baseline > previous.baseline + height * 0.5 &&

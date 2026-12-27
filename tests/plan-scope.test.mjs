@@ -274,3 +274,37 @@ test('VHIS renewal, procedure and nursing conditions stay with a certified claus
   }
   assert.deepEqual(values(p, first, 'premium'), [null, '護理費用', null]);
 });
+test('Avo: apply HK role and clause limits to the right household plan', () => {
+  const avo = get('home-avo');
+  const limits = avo.coverage.map(c => values(avo, c.limit));
+  assert.match(limits[58][1], /純粹來自租約/);
+  assert.match(limits[66][2], /借貸餘額.*承按人/);
+  assert.match(limits[65][2], /不足.*80%/);
+  for (const [idx, tier] of [[0, 0], [30, 1]]) {
+    assert.match(limits[idx + 6][tier], /24小時內報警/);
+    assert.match(limits[idx + 10][tier], /超過8小時.*供應商書面確認/);
+    assert.match(limits[idx + 11][tier], /超過5年.*故障/);
+    assert.match(limits[idx + 14][tier], /電子器材.*24小時內報警/);
+    assert.match(limits[idx + 17][tier], /並非僱員補償/);
+  }
+  assert.equal(limits[65][1], null);
+  assert.equal(limits[29][2], null);
+  assert.equal(limits[47][2], null);
+});
+
+test('Every labelled Avo household limit, term and exclusion keeps the full condition and no other role receives it', () => {
+  const p = get('home-avo');
+  const names = comparableTiers(p).map(t => t.name);
+  const normalized = s => s?.normalize('NFKC').replace(/。$/u, '') ?? null;
+  for (const [field, paragraphs] of [['coverage', p.coverage.map(c => c.limit)], ['term', p.key_terms], ['term', p.exclusions]]) {
+    for (const text of paragraphs) {
+      const [role, ...body] = text.split('：');
+      assert.ok(names.includes(role) || role === '所有計劃均適用', text);
+      assert.deepEqual(values(p, text, field).map(normalized), names.map(name =>
+        role === '所有計劃均適用' ? normalized(text) : role === name ? normalized(body.join('：')) : null), text);
+    }
+  }
+  for (const other of ['租客另有保障', '租客', '租客計劃：', '自住計劃：', '']) {
+    assert.equal(values(p, '出租業主計劃：只限承按人；' + other + ' HK$20,000')[2], '只限承按人');
+  }
+});

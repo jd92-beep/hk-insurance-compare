@@ -305,6 +305,22 @@ test('Avo S00043: do not mix smokers with non-smokers or treat a dash as a price
   assert.deepEqual(at(30).smokerRates, ['HK$1,944', 'HK$2,703']);
   assert.deepEqual(at(60).rates, ['HK$5,785', 'HK$7,154']);
   assert.deepEqual(at(60).smokerRates, ['HK$7,521', 'HK$9,300']);
+  const proof = proofs[cert];
+  assert.equal(proof.rows.length, 100);
+  for (const age of proof.rows.keys()) {
+    assert.equal(at(age).renewalOnly, age > 80, 'renewal status ' + age);
+    assert.equal(at(age).smokerRates == null, age < 18, 'smoker rate ' + age);
+  }
+  const broken = (age, patch) => premiumAnchor({ [cert]: { ...proof, ...patch } }, cert, urls.get(cert), age);
+  assert.equal(broken(81, { lastApplicationAge: undefined }), null);
+  for (const age of [17, 18, 80, 81]) {
+    const rows = structuredClone(proof.rows);
+    if (age === 17) rows[age][1] = rows[age][1].replaceAll('-', '999');
+    if (age === 18) rows[age][1] = '18 1,200 - 1,400 -';
+    if (age === 80) rows[age][1] = rows[age][1].replace(/^80/, '80*');
+    if (age === 81) rows[age][1] = rows[age][1].replace('*', '');
+    assert.equal(broken(age, { rows }), null);
+  }
 });
 
 test('AXA: preserve all four rate columns, rider-only USD and distinct ages on the same row', () => {

@@ -326,3 +326,19 @@ test('rewritten BOC and Dah Sing shared conditions are fully visible without an 
     }
   }
 });
+
+test('trip restrictions after a semicolon keep the relevant threshold, not the next tier or a price', () => {
+  const p = get('travel-asia-insurance');
+  const head = '計劃A：HK$1,000；計劃B：HK$2,000；適用條件：限旅程中；';
+  for (const tail of ['該較低限額須另核對', '同一原因不可重複索償', '剛好6小時須確認', '與額外費用二選一']) {
+    const [a, b] = scoped(p, head + tail + '。須按原文核對；計劃B：只限特選。');
+    assert.ok(a.includes(tail) && b.includes(tail));
+    assert.ok(a.includes('須按原文核對') && b.includes('須按原文核對'));
+    assert.doesNotMatch(a, /特選|2,000/);
+    assert.doesNotMatch(b, /1,000/);
+    const ambiguous = scoped(p, head + tail + '。HK$900；其他計劃：HK$500。')[0];
+    assert.doesNotMatch(ambiguous, /900|500/);
+  }
+  const mixed = scoped(p, head + '同一原因只限計劃B。')[0];
+  assert.doesNotMatch(mixed, /只限計劃B/);
+});

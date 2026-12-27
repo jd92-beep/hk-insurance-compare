@@ -84,7 +84,10 @@ def _date_summary(product, role):
                            and d["effective_date"] != d.get("plan_effective_date")}):
             known.append("條款適用：" + day)
         supplements = product.get("supplements", product.get("documents", []))
-        for day in sorted({_effective_label(s) for s in supplements if s.get("supplement_for")}):
+        dates = {_effective_label(s) for s in supplements
+                 if s.get("supplement_for") and not s.get("supplement_sections")}
+        dates.update(section["effective_date"] for s in supplements for section in s.get("supplement_sections", []))
+        for day in sorted(dates):
             known.append("補充文件：" + day)
         # An update applying to contracts already in force can post-date the
         # linked wording. Keep its own date and link; never re-date the PDF.
@@ -214,6 +217,9 @@ def render_company(company, slug):
                 dates = [] if d.get("cert") and d.get("version") == d["cert"] else [f"文件版本：{_text(d.get('version'))}"]
                 if d.get("role") == "premium":
                     dates.append(f"保費生效：{_text(d.get('effective_date'))}")
+                elif d.get("supplement_sections"):
+                    for section in d["supplement_sections"]:
+                        dates.append(f"{_text(section['label'])}（第{section['page']}頁）：{section['effective_date']}")
                 elif not d.get("plan_effective_date"):
                     dates.append(f"文件生效：{_text(_effective_label(d))}")
                 if d.get("embedded_premium_date"):

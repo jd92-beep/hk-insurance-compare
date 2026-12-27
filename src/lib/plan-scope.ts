@@ -146,26 +146,41 @@ function listValue(text: string, index: number, count: number) {
   return [prefix, money, suffix].filter(Boolean).join(" ");
 }
 
+// A semicolon need not end the preceding eligibility condition. Recognize
+// explicit limits, mutually exclusive options and threshold qualifications;
+// a new label or standalone amount still starts a separate clause.
+const restrictionLead = /^(?:不保|不包括|不承保|自負|除外|須|必須|逾期|該(?:較低|分項|每年)?限額|同一(?:事故|原因|事件)|剛好\d+小時|與[^:;。]{1,20}二選一)/;
+
 // A full stop inside a labelled paragraph can introduce a sublimit or an
 // exclusion. Keep that qualification with the paragraph, but never inherit
 // a price, a new tier, or an amount on its own from a previous sentence.
 function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, field: Field) {
   const chunks: string[] = [];
-  for (const block of splitOutsideParentheses(text.normalize("NFKC"), ";\n")) {
+  const normalized = text.normalize("NFKC");
+  // A fully qualified VHIS paragraph may use semicolons for renewal rules,
+  // sublimits and exclusions. Apply the same continuation checks as after
+  // a full stop, but never carry across a new certificate, tier or amount.
+  const certificate = field !== "premium" && normalized.includes(";")
+    ? normalized.match(/^[^:;\n]+ ([SF]\d{5}):/) : null;
+  const id = certificate && labels.get(certificate[1].toLowerCase());
+  const qualified = id && labels.get(certificate[0].slice(0, -1).toLowerCase()) === id;
+  for (const block of splitOutsideParentheses(normalized, qualified ? "\n" : ";\n")) {
     let paragraph = false;
-    for (const sentence of splitOutsideParentheses(block, "。").map(normalize).filter(Boolean)) {
+    for (const sentence of splitOutsideParentheses(block, qualified ? "。;" : "。").map(normalize).filter(Boolean)) {
       const named = namedClause(sentence, labels);
       const heading = sentence.includes(":") &&
         (allPlans.test(sentence) || sentence.startsWith("適用條件:") || !!named?.id);
       // A count of covered diseases is a qualifier, not a price or a bare benefit.
       const diseaseCount = /^\d{1,3}種(?:兒童)?疾病/.test(sentence);
+      const renewalAges = /^\d{1,3}(?:至|–|-)\d{1,3}歲只供續保/.test(sentence);
       // In a VHIS restriction, “按標準計劃處理” names the basis of payment,
       // not a new plan. Mask only that phrase for the alias test, never in
       // the rendered clause. Any other named tier still breaks continuation.
       const labelText = field === "coverage" && sentence.startsWith("地域外非急症")
         ? sentence.replace("按標準計劃處理", "按此處理") : sentence;
       if (paragraph && !heading && !named &&
-          (diseaseCount || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
+          !(qualified && (/[SF]\d{5}|計劃\s*[\dA-Z]/i.test(sentence) || valueLead.test(sentence))) &&
+          (diseaseCount || renewalAges || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
           !(/^只(?:限|適用)/.test(sentence) && [...labels.keys()].some(label =>
             label.length > 1 && sentence.toLowerCase().includes(label))) &&
           !sentence.includes(":") && !legendAtStart(sentence, labels, field) &&
@@ -173,7 +188,8 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
         chunks[chunks.length - 1] += "。" + sentence;
       } else {
         chunks.push(sentence);
-        paragraph = field !== "premium" && heading && !excludedTierValue.test(named?.value ?? "");
+        paragraph = field !== "premium" && !excludedTierValue.test(named?.value ?? "") &&
+          (heading || (restrictionLead.test(sentence) && /^適用條件:/.test(chunks.at(-2) ?? "")));
       }
     }
   }
@@ -296,7 +312,7 @@ export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly 
     // Preserve an immediately following, explicitly worded restriction. Do
     // not infer a new plan, free-standing amount or optional product from it.
     if (conditionContinuation && last === "tier" && !foreignQualifier &&
-        /^(?:不保|不包括|不承保|自負|除外|須|必須|逾期)/.test(chunk) &&
+        restrictionLead.test(chunk) &&
         !chunk.includes(":") && !/(?:其他|另(?:有|設|購)|自選)(?:計劃|級別|保障)/.test(chunk) &&
         ![...labels.keys()].some(label => label.length > 1 && chunk.toLowerCase().includes(label))) {
       parts.push(chunk);

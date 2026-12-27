@@ -620,3 +620,26 @@ test("fixed card summaries link to the matching version and disappear when their
     assert.ok(!deriveCardSellingPoints(changed).some(point => point.text === first.text), id);
   }
 });
+
+test('Asia Superior: language, age and coverage boundaries stay separate by tier', () => {
+  const p = product('travel-asia-insurance');
+  const tiers = comparableTiers(p);
+  assert.equal(tiers.length, 2);
+  const byItem = name => p.coverage.find(c => c.item === name).limit;
+  for (const [i, tier] of tiers.entries()) {
+    const medical = scopePlanText(byItem('海外醫療費用及回港覆診'), tier, tiers).text;
+    assert.match(medical, /未滿18歲或超過70歲.*海外醫療最高/);
+    assert.match(medical, /會否連回港覆診合計.*核對/);
+    assert.ok(medical.includes(['250,000','350,000'][i]));
+    assert.ok(!medical.includes(['350,000','250,000'][i]));
+    assert.match(scopePlanText(byItem('行李延誤'), tier, tiers).text, /香港境外目的地.*至少.*超過6小時/);
+  }
+  assert.match(byItem('單人啟程'), /與取消行程二選一/);
+  assert.match(byItem('取消行程'), /與單人啟程二選一/);
+  assert.match(byItem('外遊警示行政費或簽證費'), /300.*出發前7日內發出/);
+  assert.match(byItem('個人法律責任'), /車輛、無人機/);
+  assert.ok(p.key_terms.some(t => /離開.*前4小時.*後4小時/.test(t)));
+  assert.ok(p.key_terms.some(t => /文職.*不適用於探險/.test(t)));
+  assert.ok(p.key_terms.some(t => /三／兩／一節指骨分別10%／8%／4%/.test(t)));
+  assert.ok(p.exclusions.some(t => /拒乘.*替代交通工具/.test(t)));
+});

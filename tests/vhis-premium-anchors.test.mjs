@@ -812,3 +812,110 @@ test('Allianz S00030 retains the archived tariff and its actual limits, not a cu
   }
   assert.equal(premiumAnchor(proofs, cert, policy, 30, undefined, false, true), null);
 });
+
+test("Asia Insurance: paired premium panels use the printed period, age and sex, never annual / 12", () => {
+  for (const [cert, amounts] of Object.entries({
+    "S00027-01-000-02": [[2153,2921,194,263], [8099,8253,729,743]],
+    "F00038-01-000-02": [[8046,10689,724,962], [25962,24023,2337,2162]],
+    "F00038-02-000-02": [[12671,16832,1140,1515], [40362,37348,3633,3361]],
+    "F00061-01-000-01": [[6314,8396,569,756], [22567,22885,2031,2060]],
+    "F00061-01-001-01": [[7792,9339,702,841], [29557,26257,2661,2364]],
+    "F00061-02-000-01": [[3587,5144,323,464], [17573,15539,1582,1399]],
+    "F00061-02-001-01": [[4543,6518,410,587], [21366,18888,1923,1701]],
+    "F00061-02-002-01": [[4267,6123,384,551], [20274,17923,1825,1613]],
+  })) {
+    const url = urls.get(cert);
+    const get = (age, monthly) => premiumAnchor(proofs, cert, url, age, undefined, false, monthly);
+    for (let age = 0; age < 100; age++) {
+      for (const monthly of [false, true]) {
+        const row = get(age, monthly);
+        assert.equal(row.ageLabel, String(age));
+        assert.equal(row.page, monthly ? 2 : 1);
+        assert.equal(row.period, monthly ? "monthly" : "annual");
+        assert.equal(row.renewalOnly, age > 80);
+        assert.equal(row.rates.length, 2);
+        if (age === 30 || age === 60) {
+          const numbers = amounts[age === 30 ? 0 : 1];
+          // iCare prints cents, the other two schedules show whole dollars.
+          const minimumFractionDigits = cert.startsWith("F00061") ? 2 : 0;
+          assert.deepEqual(row.rates, numbers.slice(monthly ? 2 : 0, monthly ? 4 : 2)
+            .map(v => "HK$" + v.toLocaleString('en-US', { minimumFractionDigits })));
+        }
+      }
+    }
+    assert.equal(get(100, true), null);
+  }
+  const cert = "S00027-01-000-02";
+  const get = value => premiumAnchor({[cert]:value}, cert, urls.get(cert), 0, undefined, false, true);
+  const marker = get(proofs[cert]);
+  assert.equal(marker.quote, '0 286 237 50 405 538');
+  const hit = findQuoteHighlights(marker.quote.split(' '), marker.quote, marker.selection);
+  assert.equal(hit.status, "matched");
+  assert.deepEqual(hit.spans.map(span => span.start.run), [0,1,2]);
+  for (const split of [-1,0,2.5,100]) {
+    const stale = structuredClone(proofs[cert]);
+    stale.monthly.rightFrom = split;
+    assert.equal(get(stale), null);
+  }
+  for (const bad of [[1, '50 405 538'], [2, '1 286 237'], [2, '50 405'], null]) {
+    const stale = structuredClone(proofs[cert]);
+    stale.monthly.rows[50] = bad;
+    assert.equal(get(stale), null);
+  }
+});
+
+test("Asia Insurance: issuer supplements are on their own pages, not appended to government wording", () => {
+  for (const plan of [...registry.standard_plans, ...registry.flexi_products.flatMap(p => p.levels)]
+    .filter(p => /^(S00027|F00038)-/.test(p.cert_no))) {
+    const {cert_no: cert, plan_doc_url: url} = plan;
+    const notes = wordingSupplements(cert, url);
+    const standard = cert.startsWith("S");
+    assert.deepEqual(notes.map(d => d.page), standard ? [47,48] : [54,55]);
+    assert.deepEqual(notes.map(d => d.effectiveDate), ["2022-03-01", "2023-01-01"]);
+    assert.equal(notes[0].sha256, notes[1].sha256);
+    assert.notEqual(notes[0].sha256, wordingAnchor(cert, url).sha256);
+    assert.match(notes[0].officialUrl, /^https:\/\/www\.asiainsurance\.hk\/_files\/ugd\//);
+    assert.match(notes[0].quote, /已退還予.*不得根據本條款及保障獲得支付/);
+    assert.match(notes[1].quote, /公營醫院.*領有牌照的醫院/);
+    assert.deepEqual(wordingSupplements(cert, url, {...PDF_DOCUMENT_HASHES, [notes[0].localUrl]:'0'.repeat(64)}), []);
+    const clauses = wordingClauses(cert, url);
+    assert.equal(clauses.length, standard ? 30 : 43);
+    if (!standard) {
+      assert.match(clauses.find(c => c.label==="二次索償").quote, /住院或日間手術.*其他保險公司/);
+      assert.match(clauses.find(c => c.label==="家居護士").quote, /連續住院三/);
+      assert.match(clauses.find(c => c.label==="輔助保健門檻").quote, /連續住院七.*或複雜手術/);
+    }
+  }
+});
+
+test('Asia Insurance: iCare monthly prices, room upgrades, extra annual limit and reset rules are plan-specific', () => {
+  const levels = registry.flexi_products.find(p => p.cert_base === 'F00061').levels;
+  assert.equal(levels.length, 5);
+  for (const { cert_no: cert, plan_doc_url: url } of levels) {
+    const smm = !cert.includes('-000-');
+    const notes = wordingSupplements(cert, url);
+    assert.deepEqual(notes.map(n => n.page), smm ? [57, 58] : [56, 57]);
+    assert.deepEqual(notes.map(n => n.effectiveDate), ['2022-03-01', '2023-01-01']);
+    const clauses = wordingClauses(cert, url);
+    const byName = label => clauses.find(c => c.label === label);
+    assert.equal(clauses.length, smm ? 56 : 50);
+    assert.match(byName('每年保障限額').quote, cert.startsWith('F00061-01') ? /650,000/ : /500,000/);
+    assert.equal(byName('無索償額外每年保障限額').page, smm ? 57 : 56);
+    assert.match(byName('無索償額外每年保障限額').quote, /10%.*兩.*連續保單年度.*沒有.*支付/);
+    assert.match(byName('超額退款').quote, /退還超出/);
+    assert.match(byName('無索償不累加').quote, /只增加.*10%/);
+    assert.match(byName('同一傷病再住院').quote, /上一次就相同傷病而住院後連續九十/);
+    assert.match(byName('同一傷病再治療').quote, /先前接受的醫療服務後連續九十/);
+    assert.match(byName('家居護士').quote, /連續住院七/);
+    assert.match(byName('不察覺的已有病症').quote, /首三十.*第三十一/);
+    assert.match(byName('指定套餐').quote, /大房.*預先批核/);
+    assert.equal(Boolean(byName('附加醫療保障')), smm);
+    if (!smm) continue;
+    const extra = byName('附加醫療保障').quote;
+    assert.match(extra, cert.includes('-002-') ? /120,000/ : /180,000/);
+    assert.match(extra, cert.startsWith('F00061-01') ? /半私家房/ : /大房/);
+    assert.match(extra, /20%/);
+    assert.match(byName('附加醫療深切治療及手術門檻').quote, /25日/);
+    assert.match(byName('升房共同保險').quote, cert.startsWith('F00061-01') ? /^半私家房.*50%.*87\.5%/ : /^大房.*50%.*75%.*87\.5%/);
+  }
+});

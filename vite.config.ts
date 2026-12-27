@@ -32,7 +32,16 @@ const documentMiddleware = (isPublic: boolean): Connect.NextHandleFunction => as
 export default defineConfig({
   base: '/',
   plugins: [
-    { ...inspectAttr(), apply: "serve" },
+    {
+      ...inspectAttr({
+        // Fragment groups table rows/breadcrumbs but never renders a DOM node.
+        // Adding code-path to it makes React report an invalid prop in preview.
+        predicate: node => node.type !== "JSXElement"
+          || node.openingElement.name.type !== "JSXIdentifier"
+          || node.openingElement.name.name !== "Fragment",
+      }),
+      apply: "serve",
+    },
     react(),
     cataloguePlugin(),
     cataloguePreview(),

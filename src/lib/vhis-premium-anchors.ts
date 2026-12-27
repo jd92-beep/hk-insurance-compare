@@ -567,10 +567,16 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
       renewalOnly: entry.renewalOnly || (entry.lastApplicationAge != null && age > entry.lastApplicationAge),
       rates: values.map(s => symbol + s) };
     if (monthly && entry.format === "age-male-female" && quote.replace(/\s+/g, "").length < 8) {
-      const next = cohort?.rows[age + 1 - cohort.start];
+      // A two-panel sheet can print 0 and 50 on the same line. Only
+      // use that right-hand context when the reviewed monthly table
+      // explicitly declares its split. Never assume it from the price.
+      const split = proof.monthly?.rightFrom;
+      if (split != null && (!Number.isInteger(split) || split <= entry.start || age >= split)) return null;
+      const adjacent = split != null ? age - entry.start + split : age + 1;
+      const next = cohort?.rows[adjacent - cohort.start];
       if (!next || next[0] !== page || !next[1]) return null;
       const context = next[1].trim().split(/\s+/);
-      if (context.length !== 3 || context[0] !== String(age + 1) ||
+      if (context.length !== 3 || context[0] !== String(adjacent) ||
           !context.slice(1).every(n => /^\d{1,3}(?:,\d{3})*$/.test(n))) return null;
       return { ...rate, quote: quote + " " + next[1], selection: { firstCell: 0, cellCount: 3 } };
     }

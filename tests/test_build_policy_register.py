@@ -73,6 +73,28 @@ class PolicyRegisterTests(unittest.TestCase):
             hospital = next(d for d in amendments if d["version"] == "醫院定義補充")
             self.assertEqual(hospital["effective_date"], "2023-04-01")
 
+    def test_asia_issuer_versions_are_distinct_from_each_embedded_amendment_date(self):
+        product = self.products["medical-asia-insurance"]
+        docs = [d for d in product["documents"] if d.get("supplement_sections")]
+        self.assertEqual(len(docs), 8)
+        self.assertEqual(len({d["supplement_for"] for d in docs}), 8)
+        for doc in docs:
+            cert = doc["supplement_for"]
+            code, page = {
+                "S00027": ("SVHIS-08112022", 47),
+                "F00038": ("FVHIS-08112022", 54),
+                "F00061": ("iCARE-01102026", 56 if "-000-" in cert else 57),
+            }[cert[:6]]
+            self.assertEqual(doc["version"], code)
+            self.assertIsNone(doc["effective_date"])
+            self.assertIsNone(doc["cert"])
+            self.assertIn("vhis-supplements.json:" + cert, doc["fields"])
+            sections = [{"label": "合資格稅項", "page": page, "effective_date": "2022-03-01"},
+                        {"label": "香港醫院定義", "page": page + 1, "effective_date": "2023-01-01"}]
+            self.assertEqual(doc["supplement_sections"], sections)
+            self.assertEqual(diff.source(doc, 0)["supplement_sections"], sections)
+            self.assertTrue({page, page + 1}.issubset(doc["pages"]))
+
     def test_quote_dates_and_promotions_are_not_published_tariff_dates(self):
         for product_id in ("home-fwd", "pet-fwd", "motor-fwd", "domestic-helper-fwd"):
             p = self.products[product_id]

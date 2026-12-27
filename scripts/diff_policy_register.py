@@ -9,7 +9,7 @@ from pathlib import Path
 
 PRODUCT_KEYS = ("name", "canonical_product_id", "category", "status", "review_state", "checked_at", "version", "official_urls",
                 "catalogue_sha256", "field_hashes", "premium_examples", "certifications", "changes", "limits", "documents")
-DOCUMENT_KEYS = ("local_path", "official_url", "source_url", "sha256", "cert", "supplement_for", "effective_basis", "effective_date", "version",
+DOCUMENT_KEYS = ("local_path", "official_url", "source_url", "sha256", "cert", "supplement_for", "supplement_sections", "effective_basis", "effective_date", "version",
                  "role", "fields", "pages", "plan_effective_date", "embedded_premium_date", "registry_status", "source_status",
                  "checked_at", "level", "period", "currency", "note", "scope", "has_registry_highlight", "references")
 MISSING = object()
@@ -44,7 +44,7 @@ def load(path):
 
 
 def source(doc, index):
-    keys = ("cert", "supplement_for", "effective_basis", "role", "version", "plan_effective_date", "embedded_premium_date", "effective_date",
+    keys = ("cert", "supplement_for", "supplement_sections", "effective_basis", "role", "version", "plan_effective_date", "embedded_premium_date", "effective_date",
             "checked_at", "source_status", "local_path", "official_url", "source_url", "sha256", "fields", "pages")
     return {"document_index": index, **{k: doc.get(k) for k in keys}}
 
@@ -205,7 +205,7 @@ def compare_pdf(report_path, candidate, selector, value, baseline=None):
 
 
 def edition(doc):
-    keys = ("role", "cert", "supplement_for", "effective_basis", "version", "plan_effective_date", "embedded_premium_date", "effective_date", "source_status")
+    keys = ("role", "cert", "supplement_for", "supplement_sections", "effective_basis", "version", "plan_effective_date", "embedded_premium_date", "effective_date", "source_status")
     return " · ".join(f"{k}={doc[k]}" for k in keys if doc.get(k)) or "no edition recorded"
 
 

@@ -168,6 +168,17 @@ class Register:
         if "supplement_for" in info:
             result["supplement_for"] = info["supplement_for"]
         result.update(extra)
+        if "supplement_sections" in info:
+            # One insurer PDF can contain several amendments with different
+            # commencement dates. The document code is not an effective date.
+            sections = info["supplement_sections"]
+            if not (info.get("supplement_for") and info.get("version") and sections and
+                    not info.get("effective_date") and all(s.get("label") and iso(s.get("effective_date")) and
+                    isinstance(s.get("page"), int) and s["page"] > 0 for s in sections)):
+                raise ValueError(f"Invalid embedded supplementary wording: {name}")
+            result["supplement_sections"] = sections
+            result["version"] = info["version"]
+            result["effective_date"] = None
         return result
 
     def product(self, p, bases, standalone=False):
@@ -197,7 +208,15 @@ class Register:
                     if doc.get("supplement_for"):
                         targets = doc["supplement_for"]
                         targets = [targets] if isinstance(targets, str) else targets
-                        if cert not in targets or day != doc["effective_date"] or doc["version"] != note["label"]:
+                        sections = doc.get("supplement_sections")
+                        if sections:
+                            anchors = [{"label": item["label"], "page": item["page"],
+                                        "effective_date": item["effectiveDate"]}
+                                       for item in self.supplements[cert] if item["localUrl"] == local]
+                            valid = sections == anchors and len({x["label"] for x in sections}) == len(sections)
+                        else:
+                            valid = day == doc["effective_date"] and doc["version"] == note["label"]
+                        if cert not in targets or not valid:
                             raise ValueError(f"Wrong VHIS certificate for supplement: {cert} {local}")
                         if at_inception:
                             doc["effective_basis"] = "policy-inception"
@@ -357,7 +376,9 @@ class Register:
                 if (not targets or len(set(targets)) != len(targets) or not set(targets) <= policy_ids
                         or ((bound or len(targets) > 1) and set(targets) != bound)
                         or d["cert"] or d["role"] != "policy"
-                        or (not d["effective_date"] and d.get("effective_basis") != "policy-inception")
+                        or (d.get("supplement_sections") and set(targets) != bound)
+                        or (not d["effective_date"] and not d.get("supplement_sections")
+                            and d.get("effective_basis") != "policy-inception")
                         or not d["sha256"] or not d["local_path"] or not d["official_url"]):
                     raise ValueError(f"Unbound or undated supplementary wording: {d['local_path']}")
             d["fields"] = sorted(set(d["fields"]))

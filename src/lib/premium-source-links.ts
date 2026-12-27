@@ -16,6 +16,19 @@ export function premiumSourceLinks(product: Product, sample: PremiumSample) {
     if (!ref || row[column] == null) return;
     const entry = indexed.find(e => e.reviewKey === ref && e.review?.source === (row.source ?? sample.source));
     if (!entry?.page || !entry.review) return;
+    // The first number is the trip duration, not an age. The two adult
+    // Asia columns precede the worldwide and child columns in this edition.
+    if (product.id === "travel-asia-insurance") {
+      const parts = entry.quote.trim().split(/\s+/u);
+      const tier = ["計劃A", "計劃B"].indexOf(row.plan);
+      const cell = entry.review.premium_cells;
+      if ((column !== "age30" && column !== "age60") || sample.currency !== "HKD" ||
+          sample.scenario !== "一名香港居民由香港出發，單次日本旅遊 7 日（亞洲區域）。" ||
+          entry.page !== 8 || tier < 0 || parts[0] !== "7" || parts.length !== 7 ||
+          cell?.cellCount !== 1 || cell.firstCell !== tier + 1 ||
+          !entry.item.startsWith(row.plan + "：亞洲單次7日（18至75歲成人）") ||
+          Number(parts[cell.firstCell]) !== row[column]) return;
+    }
     // Citi prints Worldwide first, then Worldwide ex-US. The catalogue
     // starts with ex-US; never use its row order to infer a price column.
     if (product.id === "high-end-aia-ceo") {

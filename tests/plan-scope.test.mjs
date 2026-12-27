@@ -258,3 +258,19 @@ test('Cigna Plus: ward upgrades do not include suites, and the worked claim is n
   assert.ok(example[2].includes('HK$' + reimbursement.toLocaleString('en-US')));
   for (const ward of scope('病房級別及升級折算')) assert.match(ward, /總統套房.*貴賓房.*豪華房.*不保/);
 });
+
+test('VHIS renewal, procedure and nursing conditions stay with a certified clause, not an amount or a new plan', () => {
+  const p = get('medical-asia-insurance');
+  const renewal = p.key_terms.find(s => s.startsWith('延愛 S00027：') && s.includes('81–99歲只供續保'));
+  const [standard, flex, other] = values(p, renewal, 'term');
+  assert.match(standard, /100歲.*81–99歲只供續保/);
+  assert.deepEqual([flex, other], [null, null]);
+  const first = '亞洲尚選 F00038：護理費用；輔助保健須連續住院至少7日';
+  const second = '延愛 S00027：手術後治療。81至99歲只供續保';
+  const pair = values(p, first + '；' + second, 'coverage');
+  assert.deepEqual(pair, ['手術後治療。81至99歲只供續保', '護理費用。輔助保健須連續住院至少7日', null]);
+  for (const unbound of ['HK$120,000', '每年 HK$1', '另一計劃', '計劃2限額', '外部 F99999-01-000-01']) {
+    assert.equal(values(p, first + '；' + unbound, 'coverage')[1], pair[1]);
+  }
+  assert.deepEqual(values(p, first, 'premium'), [null, '護理費用', null]);
+});

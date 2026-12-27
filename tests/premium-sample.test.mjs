@@ -243,3 +243,21 @@ test("Allianz direct offer: totals are not individual quotes, expire on Hong Kon
   assert.match(exported(last), /WINTER45/);
   assert.doesNotMatch(exported(ended), /全單總額|WINTER45/);
 });
+
+test("Asia Superior: day 7 and the selected adult Asia column bind both age examples", () => {
+  const link = premiumSourceLinks(asia, example);
+  for (const [i, row] of example.rows.entries()) {
+    const other = example.rows[1 - i];
+    const first = link(row, "age30");
+    assert.equal(first.page, 8);
+    assert.equal(link(row, "age60").href, first.href);
+    assert.notEqual(first.href, link(other, "age30").href);
+    assert.ok(first.summary.startsWith(row.plan + "："));
+    assert.equal(link({...row, plan:other.plan}, "age30"), undefined);
+    assert.equal(link({...row, age30:other.age30}, "age30"), undefined);
+    assert.equal(link({...row, age30:[246,373][i]}, "age30"), undefined);
+    assert.equal(link({...row, evidence:other.evidence}, "age60"), undefined);
+    const changedTrip = premiumSourceLinks(asia, {...example, scenario:"單次日本旅遊 5 日"});
+    assert.equal(changedTrip(row, "age60"), undefined);
+  }
+});

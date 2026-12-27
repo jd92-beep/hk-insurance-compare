@@ -82,7 +82,27 @@ if (process.argv[2] === '--ref') {
         const parts = entry.quote.trim().split(/\s+/u);
         assert.ok(Number.isInteger(firstCell) && firstCell >= 0 && firstCell + cellCount <= parts.length);
         const selected = parts.slice(firstCell, firstCell + cellCount);
-        if (review.premium_cells.rateColumn !== undefined) {
+        if (id === 'travel-asia-insurance') {
+          // p8: days, adult Asia A/B, adult Worldwide A/B, then child A/B.
+          // Ages 30 and 60 share the same 18–75 rate, not adjacent columns.
+          const sample = products.find(p => p.id === id).premium_sample;
+          const tier = firstCell - 1;
+          assert.ok(tier === 0 || tier === 1);
+          assert.equal(entry.url, '/docs/brochures/travel-asia-insurance-insurer-current-hk.pdf#page=8');
+          assert.equal(review.source, sample.source);
+          assert.equal(sample.method, 'published-table');
+          assert.equal(sample.currency, 'HKD');
+          assert.equal(sample.scenario, '一名香港居民由香港出發，單次日本旅遊 7 日（亞洲區域）。');
+          assert.deepEqual(review.premium_cells, { firstCell, cellCount: 1 });
+          assert.equal(review.premium_age, undefined);
+          assert.deepEqual(parts, ['7', '213', '333', '246', '373', '147', '186']);
+          const plan = tier === 0 ? '計劃A' : '計劃B';
+          const row = sample.rows.find(r => r.plan === plan);
+          assert.deepEqual(row.evidence, { age30: key, age60: key });
+          assert.equal(row.age30, Number(selected[0]));
+          assert.equal(row.age60, Number(selected[0]));
+          assert.equal(entry.item, plan + '：亞洲單次7日（18至75歲成人），每人 HK$' + selected[0] + '。');
+        } else if (review.premium_cells.rateColumn !== undefined) {
           // Thankful Care prints the notional amount on the left and rates
           // by nearest-birthday band across the row. Never match a price alone.
           assert.equal(id, 'accident-manulife-thankful-care');

@@ -295,3 +295,56 @@ test("Xtra Protect: claim deadlines and exclusions preserve both languages and d
   assert.match(xp.exclusions.at(-1), /健全天然牙齒/);
   assert.equal(xp.coverage[0].limit.includes("共用原有保額100%"), true);
 });
+
+test("Asia Superior: the bilingual tariffs agree and Japan's seven-day examples point only to the correct adult cells",
+  { skip: requiresPrivatePdf }, async () => {
+    const product = data.products.find(p => p.id === "travel-asia-insurance");
+    const entries = evidenceEntries(product).filter(e => e.review?.premium_cells);
+    assert.equal(entries.length, 2);
+    const doc = getDocument({ data: new Uint8Array(readFileSync("public" + entries[0].url.split("#")[0])), verbosity: 0 });
+    try {
+      const pdf = await doc.promise;
+      const read = async no => (await visiblePdfText(pdf, await pdf.getPage(no))).items.filter(x => "str" in x);
+      const english = await read(4);
+      const chinese = await read(8);
+      const tariff = (items, heading, annual) => {
+        const start = items.findIndex(x => x.str === heading);
+        const end = items.findIndex((x, i) => i > start && x.str.startsWith(annual));
+        assert.ok(start >= 0 && end > start);
+        const day = items.findIndex((x, i) => i > start && x.str === "1");
+        const column = items[day + 2].transform[4] - 8;
+        // 30 daily rows plus two per-extra-day bands, six prices each.
+        const rates = items.slice(day, end).filter(x => x.transform[4] >= column && /^[\d,]+$/.test(x.str));
+        assert.equal(rates.length, 32 * 6);
+        const yearly = items.slice(end).filter(x => /^\d,\d{3}$/.test(x.str)).slice(0, 2);
+        assert.deepEqual(yearly.map(x => x.str), ["1,700", "2,850"]);
+        return [...rates, ...yearly].map(x => x.str);
+      };
+      const tc = tariff(chinese, "保障期（日）", "全年旅遊計劃");
+      assert.deepEqual(tc, tariff(english, "(No. of Days)", "Annual Travel"));
+      const runs = chinese.map(x => x.str);
+      for (const [i, row] of product.premium_sample.rows.entries()) {
+        const e = entries.find(x => x.reviewKey === row.evidence.age30);
+        assert.equal(row.evidence.age60, row.evidence.age30);
+        assert.equal(e.page, 8);
+        assert.deepEqual(e.review.premium_cells, { firstCell: i + 1, cellCount: 1 });
+        const hit = findQuoteHighlights(runs, e.quote, e.review.premium_cells, chinese);
+        assert.equal(hit.status, "matched");
+        assert.equal(hit.spans.length, 1);
+        const pos = hit.spans[0].start.run;
+        assert.equal(pos, hit.spans[0].end.run);
+        const rate = chinese[pos], day = chinese[pos - 2 * (i + 1)];
+        assert.equal(day.str, "7");
+        assert.equal(rate.transform[5], day.transform[5]);
+        assert.equal(rate.str, tc[6 * 6 + i]);
+        assert.equal(Number(rate.str), row.age30);
+        assert.equal(row.age30, row.age60);
+        const centre = rate.transform[4] + rate.width / 2;
+        const headers = chinese.filter((x, j) => x.str === "計劃" && x.transform[5] > rate.transform[5] &&
+          x.transform[5] - rate.transform[5] < 90 && centre > x.transform[4] &&
+          centre < chinese[j + 2].transform[4] + chinese[j + 2].width);
+        assert.equal(headers.length, 1);
+        assert.equal("計劃" + runs[chinese.indexOf(headers[0]) + 2], row.plan);
+      }
+    } finally { await doc.destroy(); }
+  });

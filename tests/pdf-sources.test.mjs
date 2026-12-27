@@ -129,3 +129,13 @@ test('Allianz schedule: distributor file is opt-in, separate from the issuer and
     assert.deepEqual(build({...record, document_url:other, comparison_link:{...link, url:other}}), {});
   }
 });
+
+test('Blue Cross offer is an exact PDF endpoint, not a blanket rule for www or similarly named paths', () => {
+  const url = 'https://www.bluecross.com.hk/ch/ePromotion/IMPromotionTnC/Latest/';
+  const official = officialPdfSource('/docs/brochures/blue-cross-vhis-202607-202612-offer.pdf#page=1');
+  assert.equal(official?.url, url + '#page=1');
+  assert.equal(official?.sourcePageOnly, false);
+  for (const other of [url+'extra', url+'?extra=true', url.replace('Latest', 'Other')]) {
+    assert.deepEqual(buildIndex({[path]:a}, {[path]:make({document_url:other})}), {});
+  }
+});

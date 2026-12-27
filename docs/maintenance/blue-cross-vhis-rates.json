@@ -1,0 +1,279 @@
+{
+  "observed": "2026-12-27",
+  "product": "medical-blue-cross",
+  "reference": "./policies/blue-cross.json",
+  "description": "以下是額外覆核的公司費表和推廣條款，並非已刊載的 PDF。請比對 SHA-256、文件內版本、級別、受保人實際年齡及保單生效時年齡，不可以 URL 或抓取日代替。以名冊每一完整認可編號新連結及公司同日資料重新核對。",
+  "refresh": [
+    "先核對官方名冊 PDF 連結、公司目前所列文件及各自版本，再獨立核對新單、續保及繳費方式。",
+    "F00043 的 99/100 歲有分歧；除非獲適用版本確證，不要把公司表或政府表的單方數字設為成交價。",
+    "Latest 推廣連結會更新。2027 年不能沿用本次優惠試算。"
+  ],
+  "insurer": {
+    "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Standard_Brochure.pdf": {
+      "certificates": [
+        "S00032-01-000-02"
+      ],
+      "sha256": "2948110422226d2fb681ead5692dae73b8b5c3a2ab1c022b5a7260f10e767734",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 26
+    },
+    "https://ap.bluecross.com.hk/routing/document/leaflet/vhis_flexi/en": {
+      "certificates": [
+        "F00014-01-000-02"
+      ],
+      "sha256": "b2a7177cf1bef0c86512acff264b0afef88c073a891f7548b39137f7b656dd3a",
+      "applicability": "只供續保，2026-01 起",
+      "pages": 8
+    },
+    "https://ap.bluecross.com.hk/shared/general/VHISLYS_premium_table.pdf": {
+      "certificates": [
+        "F00073-01-000-01",
+        "F00073-02-000-01",
+        "F00073-03-000-01",
+        "F00073-04-000-01",
+        "F00073-05-000-01",
+        "F00073-06-000-01",
+        "F00073-07-000-01",
+        "F00073-08-000-01"
+      ],
+      "sha256": "f86ae7a753e1e234ead6828bc23a2debd9ee9f4d07bb14ef0ff5bc1bec516f6a",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 14
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW1.pdf": {
+      "certificates": [
+        "F00043-01-001-02"
+      ],
+      "sha256": "6f916bcae37b10b2a6b80259a8de47c83a404d547f055eb6b729675218207058",
+      "applicability": "只供續保，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW2.pdf": {
+      "certificates": [
+        "F00043-02-001-02"
+      ],
+      "sha256": "ad9bd56ca7bc82da98816fa6d811f622555286fa4137e6c94731bfed83fdd982",
+      "applicability": "只供續保，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW3.pdf": {
+      "certificates": [
+        "F00043-03-001-02"
+      ],
+      "sha256": "1fafd9447f3dbd7ee534f7178945c57f9bb028c1f939802ecd1d8403885b1cd6",
+      "applicability": "只供續保，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_W2.pdf": {
+      "certificates": [
+        "F00043-02-000-02",
+        "F00043-02-002-02"
+      ],
+      "sha256": "ee6b1acb524b74903524a390b6004d94539998b1a3014d31ed495b27cf8cf209",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/VHIS_Dynasty_Premium_Table_W3.pdf": {
+      "certificates": [
+        "F00059-03-000-01",
+        "F00059-07-000-01"
+      ],
+      "sha256": "fe66627f04ce106a38d75462bbff0a86539b1ec02520829cdb7610d5882e5702",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://www.bluecross.com.hk/ch/ePromotion/IMPromotionTnC/Latest/": {
+      "certificates": [],
+      "sha256": "5ff7df50cdced2a395c8d1e12b79e50951a747208aa331b122b144eb9f347884",
+      "applicability": "指定新單，2026-07-01 至 2026-12-31 須成功投保及生效（按推廣條款列四個系列，非逐級明列，並不包括 F00014）",
+      "pages": 2,
+      "certifiedSeries": [
+        "S00032",
+        "F00043",
+        "F00059",
+        "F00073"
+      ],
+      "appliesToRenewalOnlyTiers": false
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_W1.pdf": {
+      "certificates": [
+        "F00043-01-000-02",
+        "F00043-01-002-02"
+      ],
+      "sha256": "4e771e4e35938a3ecef00bfe488421d5d4ce1cb3f47915a9862b64309cd63968",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_W4.pdf": {
+      "certificates": [
+        "F00043-03-000-02",
+        "F00043-03-002-02"
+      ],
+      "sha256": "44ce69c379cfe85b072f322f4d486e5b53fbc6e1737d368e7b8af276b2558937",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/VHIS_Dynasty_Premium_Table_W1.pdf": {
+      "certificates": [
+        "F00059-01-000-01",
+        "F00059-05-000-01"
+      ],
+      "sha256": "603fd6f9d6adcf7fdd2198ae7fbbbad4424bfde79cb7ab2ac457bb8d0b2a5cca",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/VHIS_Dynasty_Premium_Table_W2.pdf": {
+      "certificates": [
+        "F00059-02-000-01",
+        "F00059-06-000-01"
+      ],
+      "sha256": "7e5a0a28fa2e7fa01d1ffe6cab30a85865c81f91c390f755630c65e580e8fa30",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/VHIS_Dynasty_Premium_Table_W4.pdf": {
+      "certificates": [
+        "F00059-04-000-01",
+        "F00059-08-000-01"
+      ],
+      "sha256": "b7cc3223c5942db7392d3e2908388ba4f1b05d3cae4896aa1be32d6dc39b8569",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    },
+    "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_W5.pdf": {
+      "certificates": [
+        "F00043-04-000-02"
+      ],
+      "sha256": "8514fed96d5fb11811b3bffdd77ffa6a043a3072310aecbbfb4a2dd6fc394c27",
+      "applicability": "公司保費表，2026-01 起",
+      "pages": 3
+    }
+  },
+  "disputedRenewal": {
+    "period": "annual",
+    "currency": "HKD",
+    "ages": [
+      99,
+      100
+    ],
+    "appliesToBothSexes": true,
+    "cohorts": [
+      "保單生效時 0–70 歲",
+      "保單生效時 71–80 歲"
+    ],
+    "unresolved": [
+      {
+        "cert": "F00043-01-001-02",
+        "cohort": 0,
+        "government": 253872,
+        "company": 248335,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-01-001-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW1.pdf#page=1"
+      },
+      {
+        "cert": "F00043-01-001-02",
+        "cohort": 1,
+        "government": 355419,
+        "company": 347667,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-01-001-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW1.pdf#page=2"
+      },
+      {
+        "cert": "F00043-01-002-02",
+        "cohort": 0,
+        "government": 236625,
+        "company": 231513,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-01-002-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=31"
+      },
+      {
+        "cert": "F00043-01-002-02",
+        "cohort": 1,
+        "government": 331273,
+        "company": 324115,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-01-002-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=32"
+      },
+      {
+        "cert": "F00043-02-001-02",
+        "cohort": 0,
+        "government": 152961,
+        "company": 149634,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-02-001-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW2.pdf#page=1"
+      },
+      {
+        "cert": "F00043-02-001-02",
+        "cohort": 1,
+        "government": 214144,
+        "company": 209484,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-02-001-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW2.pdf#page=2"
+      },
+      {
+        "cert": "F00043-02-002-02",
+        "cohort": 0,
+        "government": 143092,
+        "company": 140007,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-02-002-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=33"
+      },
+      {
+        "cert": "F00043-02-002-02",
+        "cohort": 1,
+        "government": 200331,
+        "company": 196008,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-02-002-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=34"
+      },
+      {
+        "cert": "F00043-03-001-02",
+        "cohort": 0,
+        "government": 93514,
+        "company": 91476,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-03-001-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW3.pdf#page=1"
+      },
+      {
+        "cert": "F00043-03-001-02",
+        "cohort": 1,
+        "government": 130919,
+        "company": 128067,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-03-001-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/general/Super_Flexi_VHIS-Premium_Table_RW3.pdf#page=2"
+      },
+      {
+        "cert": "F00043-03-002-02",
+        "cohort": 0,
+        "government": 87422,
+        "company": 85538,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-03-002-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=35"
+      },
+      {
+        "cert": "F00043-03-002-02",
+        "cohort": 1,
+        "government": 122391,
+        "company": 119751,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-03-002-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=36"
+      },
+      {
+        "cert": "F00043-04-000-02",
+        "cohort": 0,
+        "government": 71940,
+        "company": 70389,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-04-000-02-StandardPremium-Bilingual.pdf#page=1",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=37"
+      },
+      {
+        "cert": "F00043-04-000-02",
+        "cohort": 1,
+        "government": 100714,
+        "company": 98544,
+        "govURL": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00043/F00043-04-000-02-StandardPremium-Bilingual.pdf#page=5",
+        "companyURL": "https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf#page=38"
+      }
+    ]
+  }
+}

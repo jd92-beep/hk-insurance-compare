@@ -42,8 +42,8 @@
   "flexi_rider_only": 59,
   "offline_snapshots": {
     "registry_json_sha256": "1a37830d2ad028a2ced4fecaa8a390db0d8dce3255255cfd5b245f841276f860",
-    "premiums_json_sha256": "f3dca2f3336aff039728658fc2b04399e483af3b38cee452edd555189438df56",
-    "flexi_overrides_json_sha256": "fcd00a347dcfbd8563096911f98adfe0a5b7b15fac5939e15e1247823ec1c003",
+    "premiums_json_sha256": "218d2c2107c91f902116b666dc74b8c5fd65406b4c15146b80477ab8306034e8",
+    "flexi_overrides_json_sha256": "8c3691944f85e5910d365336a2591b330ff6576a37b67924b573a7442f1762e4",
     "provenance": "2026-12-26 government parsed registry and validated premium snapshot; offline hashes do not establish current government status. Registry and premiums JSON include the DATA.GOV.HK attribution. Excluding that field reproduces the checked data byte-for-byte."
   }
 }

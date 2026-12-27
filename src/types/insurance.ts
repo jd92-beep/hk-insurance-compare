@@ -30,6 +30,8 @@ export interface Citation {
 export interface PremiumSample {
   /** Inclusive HK end date for a displayed group offer. Not a per-person price. */
   groupOfferUntil?: string;
+  /** The observed calculator result includes a dated offer. Never carry it into a later quote. */
+  trialOffer?: { validUntil: string; source: string };
   /** A worked example in a brochure, not a general premium schedule. */
   illustration?: true;
   method: "official-calculator" | "published-table" | "form-default" | "official-display";

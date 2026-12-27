@@ -3,6 +3,7 @@ import type { PremiumSample, Product } from "@/types/insurance";
 import { useState } from "react";
 import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { Link } from "react-router";
+import { evidenceEntries, evidenceHref } from "@/lib/pdf-evidence";
 import { premiumSourceLinks } from "@/lib/premium-source-links";
 import { matchesTravelPeriod, travelTariffPeriods } from "@/lib/travel-plan-rows";
 import { premiumExamples, sampleAmount, sampleColumns, sampleTimeContext, sampleTitle } from "@/lib/premium-sample";
@@ -16,6 +17,9 @@ export default function PremiumExample({ product, tier }: { product: Product; ti
 
 function ExampleTable({ product, sample, tier }: { product: Product; sample: PremiumSample; tier?: string }) {
   const [period, setPeriod] = useState("");
+  const offerProofs = sample.trialOffer ? evidenceEntries(product).filter(entry =>
+    entry.kind === "citation" && entry.review?.source === sample.trialOffer?.source &&
+    product.citations?.[entry.index]?.claim_field === "promo") : [];
   const periods = product.category === "travel" && sample.rows.some(row => row.tariffOnly)
     ? travelTariffPeriods(sample.rows.map(row => row.plan)) : [];
   const rows = period ? sample.rows.filter(r => matchesTravelPeriod(r.plan, period)) : sample.rows;
@@ -91,6 +95,14 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
       </table>
       </div>
       <p className="mt-1 text-ink-soft">{sample.conditions}</p>
+      {offerProofs.length > 0 && <details className="mt-2">
+        <summary className="cursor-pointer py-1.5 font-semibold text-jade">核對試算優惠條款</summary>
+        <ul>{offerProofs.map(entry => <li key={entry.fingerprint}>
+          <Link className="inline-block py-1.5 text-jade underline underline-offset-4" to={evidenceHref(product.id, entry)}>
+            {entry.item} · 原文第 {entry.page} 頁
+          </Link>
+        </li>)}</ul>
+      </details>}
       <p className="mt-1 text-ink-soft">只供參考，唔係你嘅即時報價。</p>
       {sources.map(url => {
         const source = publicSourceLink(url);

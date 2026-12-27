@@ -10,6 +10,9 @@ const KNOWN = new Set(['matches-current-official-link', 'distributor-copy-checke
 const HOSTS = new Set(('www.aia.com.hk www.aig.com.hk ap.bluecross.com.hk www.axa.com.hk bolttechinsurance.hk www.vhis.gov.hk www.chubb.com dahsing.com www.dahsing.com www.fwd.com.hk info.zurich.com.hk www.msig.com.hk www.prudential.com.hk www.sunlife.com.hk insure.msig.hk www.bochk.com www.heyavo.com www.manulife.com.hk www.bowtie.com.hk www.libertyinternational.com www.hsbc.com.hk www.hangseng.com www.starrinsurance.com.hk hk.aonhappytails.com www.qbe.com www.generali.com.hk edocs.chubbtravelinsurance.com www.cignaglobal.com www.ocbc.com.hk www.chinalife.com.hk www.asiainsurance.hk www.cigna.com.hk www.boclife.com.hk www.dahsinginsurance.com www.bupa.com.hk www.dbs.com.hk www.citibank.com.hk www.ia.org.hk www.bupaglobal.com www.cntaiping.com v.icbc.com.cn www.asia.ccb.com www.icbcasia.com tplhk.cntaiping.com www.ctflife.com.hk www.ctflife.hk apac.studio.chubb.com www.cr.gov.hk cms.generali.com.hk www.hklife.com.hk hk-customer.qbe.com www.yflife.com www.fstb.gov.hk www.allianz-travel.com.hk').split(' '));
 function officialHost(u) {
   if (HOSTS.has(u.hostname)) return true;
+  // This campaign endpoint returns a PDF directly (not a general www page).
+  // The offer and its reviewed local file remain date- and digest-bound.
+  if (u.href === 'https://www.bluecross.com.hk/ch/ePromotion/IMPromotionTnC/Latest/') return true;
   return (u.hostname === 'edge.sitecorecloud.io' && u.pathname.startsWith('/zurichinsurf8c0-zwpshared-prod-d824/')) ||
     (u.hostname === 'hk-axa-web-2024.cdn.prismic.io' && u.pathname.startsWith('/hk-axa-web-2024/')) ||
     (u.hostname === 'odhk.blob.core.windows.net' && u.pathname.startsWith('/')) ||

@@ -5,7 +5,7 @@ import { certificateOf, clauseSourceLinks } from '../src/components/product/cita
 import { levelOf, vhisLevelRows } from '../src/lib/vhis-levels.ts';
 import { evidenceEntries, resolveEvidenceFromEntries } from '../src/lib/pdf-evidence.ts';
 import { premiumAnchor } from '../src/lib/vhis-premium-anchors.ts';
-import { premiumSample } from '../src/lib/premium-sample.ts';
+import { premiumExamples, premiumSample, sampleTimeContext, validPremiumSample } from '../src/lib/premium-sample.ts';
 import { comparableTiers, scopePlanText } from '../src/lib/plan-scope.ts';
 import { flattenProductsForPriceSort } from '../src/lib/price-sorting.ts';
 import { extractCertEntries } from '../src/components/product/vhis-utils.ts';
@@ -28,7 +28,7 @@ test('Blue Cross: isolate 28 certified levels, the two F00014 limits and all ren
   assert.deepEqual(extractCertEntries(blueCross).filter(c => c.renewalOnly).map(c => c.code), ['F00014']);
   assert.deepEqual(flattenProductsForPriceSort([blueCross]).map(x => x.numericPrice), [3469, null, 4919, 4502, 2883]);
   const tiers = comparableTiers(blueCross);
-  assert.deepEqual(tiers.map(t => premiumSample(blueCross,t.name)?.rows.length ?? 0), [2,0,14,8,8]);
+  assert.deepEqual(tiers.map(t => premiumSample(blueCross,t.name,new Date('2026-12-27T23:00:00+08:00'))?.rows.length ?? 0), [2,0,14,8,8]);
   assert.ok(blueCross.key_terms.find(t => t.includes('F00059') && t.includes('已有病症')).includes('首30日沒有保障，第31日起'));
   assert.match(blueCross.key_terms.find(t => t.includes('F00073') && t.includes('已有病症')), /不適用其他產品/);
   assert.match(blueCross.key_terms.find(t => t.includes('F00073') && t.includes('HK$1,500')), /不屬自願醫保認可產品/);
@@ -275,4 +275,45 @@ test('AXA scoped terms keep the once-only deductible change window, not an unrel
     const other = tiers.find(t => t.code === 'F00017');
     assert.equal(scopePlanText(term, other, tiers, 'term'), null);
   }
+});
+
+test('Blue Cross: a time-limited example disappears at HK midnight, not the standard rates', () => {
+  const lastMoment = new Date('2026-12-31T15:59:59.999Z');
+  const after = new Date('2026-12-31T16:00:00Z');
+  const trial = premiumSample(blueCross, undefined, lastMoment);
+  assert.equal(trial.trialOffer.validUntil, '2026-12-31');
+  assert.match(sampleTimeContext(trial), /2026-12-31.*投保及生效/);
+  assert.match(trial.conditions, /6個月.*取消/);
+  assert.equal(premiumSample(blueCross, undefined, after), null);
+  assert.deepEqual(premiumExamples(blueCross, undefined, after), []);
+  assert.equal(vhisLevelRows(blueCross).length, 28);
+  for (const change of [{source: 'https://example.org/outside'}, {validUntil: '2026-12-26'},
+    {validUntil: '2026-12-32'}]) {
+    assert.equal(validPremiumSample({...trial, trialOffer: {...trial.trialOffer, ...change}}, blueCross.source_urls), false);
+  }
+  assert.equal(validPremiumSample({...trial, method: 'published-table'}, blueCross.source_urls), false);
+  const terms = evidenceEntries(blueCross).filter(e => e.kind === 'citation' && e.review?.source === trial.trialOffer.source);
+  assert.ok(terms.some(e => e.page === 1 && e.quote.includes('20%')));
+  assert.ok(terms.some(e => e.quote.includes('轉移')));
+  assert.ok(terms.some(e => e.page === 2 && e.quote.includes('其他推廣')));
+});
+
+test('Blue Cross: qualifiers survive plan selection, including the age 85 exception and exact ward factors', () => {
+  const tiers = comparableTiers(blueCross);
+  const compact = s => s.normalize('NFKC').replace(/[\s;。]/gu, '');
+  for (const tier of tiers) {
+    for (const field of ['coverage','key_terms','exclusions']) for (const row of blueCross[field]) {
+      const line = row.limit ?? row;
+      if (!line.split('：')[0].endsWith(' ' + tier.code)) continue;
+      const scoped = scopePlanText(line, tier, tiers, field === 'coverage' ? 'coverage' : 'term');
+      assert.ok(scoped && compact(scoped.text).includes(compact(line.slice(line.indexOf('：')+1))), line);
+    }
+  }
+  const n = text => blueCross.coverage.filter(x => x.limit.includes(text)).length;
+  assert.equal(n('本級不附額外醫療保障'), 3);
+  assert.equal(n('系數取代原賠償百分比'), 7);
+  assert.equal(n('兩者總和的30%'), 16);
+  assert.equal(blueCross.key_terms.filter(t => t.includes('90日內提交')).length, 5);
+  assert.equal(blueCross.key_terms.filter(t => t.includes('可作受保人')).length, 4);
+  assert.equal(blueCross.key_terms.filter(t => t.includes('85歲時行使')).length, 2);
 });

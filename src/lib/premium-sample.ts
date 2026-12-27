@@ -37,6 +37,9 @@ export function validPremiumSample(value: unknown, sources: string[]): value is 
     !["official-calculator", "published-table", "form-default", "official-display"].includes(s.method) ||
     !["HKD", "USD"].includes(s.currency) || !officialSource(s.source, sources) ||
     !Array.isArray(s.rows) || !s.rows.length) return false;
+  if (s.trialOffer !== undefined &&
+      (!s.trialOffer || s.method !== "official-calculator" || !calendarDate(s.trialOffer.validUntil) ||
+       s.trialOffer.validUntil < s.checked || !officialSource(s.trialOffer.source, sources))) return false;
   if (s.groupOfferUntil !== undefined &&
       (s.method !== "official-display" || !calendarDate(s.groupOfferUntil) || s.groupOfferUntil < s.checked ||
        !s.rows.every(r => r && nonempty(r.tier)))) return false;
@@ -61,7 +64,8 @@ export function validPremiumSample(value: unknown, sources: string[]): value is 
 function selectSample(product: Product, sample?: PremiumSample, tier?: string, now = new Date()): PremiumSample | null {
   if (!sample || product.record_status !== "active" || hideUnavailablePremium(product) || isReferenceOnlyProduct(product) || !pastOrToday(sample.checked, now) ||
     (sample.groupOfferUntil !== undefined && hongKongDate(now) > sample.groupOfferUntil) ||
-    !validPremiumSample(sample, product.source_urls)) return null;
+    !validPremiumSample(sample, product.source_urls) ||
+    (sample.trialOffer && hongKongDate(now) > sample.trialOffer.validUntil)) return null;
   const rows = sample.rows.filter(r => !tier || (r.tier ?? r.plan) === tier);
   if (!rows.length) return null;
   const source = rows.every(r => r.source === rows[0].source) ? rows[0].source ?? sample.source : sample.source;
@@ -90,6 +94,7 @@ export function sampleTitle(s: PremiumSample) {
 
 /** Presentation only: the observation date is not a coverage or tariff date. */
 export function sampleTimeContext(s: PremiumSample) {
+  if (s.trialOffer) return `香港時間查核日試算快照，已計首年優惠。須於 ${s.trialOffer.validUntil} 或之前成功投保及生效，並符合優惠條件。`;
   if (s.groupOfferUntil) return `優惠至 ${s.groupOfferUntil}（香港時間）。金額按所列組合計，並非每人保費或即時報價。`;
   if (s.illustration) return "香港時間查核日唔等於個案投保日期；請核對小冊子個案條件。";
   if (s.method === "published-table") return "香港時間查核日唔等於費表生效日期；請核對適用版本。";

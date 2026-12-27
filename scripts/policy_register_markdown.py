@@ -5,7 +5,7 @@ from urllib.parse import quote, urlsplit
 STATES = {"corrected-duplicate-with-disclosures": "已更正，舊分類封存", "pending": "待覆核", "changed-since-review": "資料已改，須重核",
           "reviewed-with-disclosures": "已覆核，見限制", "registry-reviewed-with-disclosures": "名冊已覆核，見限制",
           "unidentified-with-disclosures": "產品身份待核", "withdrawn-with-disclosures": "已停售，見限制",
-          "external-text-with-disclosures": "僅外部文字，見限制", "service-only-with-disclosures": "只供現有客戶"}
+          "external-text-with-disclosures": "僅外部文字，見限制", "service-only-with-disclosures": "已核對保單服務；新投保狀態未核實"}
 ROLES = {"policy": "條款", "brochure": "小冊子", "premium": "保費表",
          "promotion": "優惠條款", "calculator": "即時試算", "other": "其他文件", "web": "網頁"}
 SOURCE_STATES = {"matches-current-official-link": "核對時與官網相符", "external": "外部來源",

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "24e5c6a40d4ea892d707b027de7edd0404d52e98f74737d793ddb1c727a622be",
+  "source_dataset_sha256": "e5bbba648b99ce5379291f9244d1a653354f69d90f4ed08969bc1c5d7e667001",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 1832,
-    "coverage_rows": 15498,
+    "pdfs": 1838,
+    "coverage_rows": 15499,
     "entry_statuses": {
-      "literal-match": 39657,
+      "literal-match": 39920,
       "no-text": 364,
-      "external-only": 980,
+      "external-only": 1007,
       "not-found": 110,
       "visual-row-match": 12,
       "missing-source": 6
@@ -948,7 +948,22 @@
         "source_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ZRVUGDnBzaiGiOSw_LPPM912-2611C%E2%80%9C20YearsBabyProCoverageBenefit%E2%80%9DProgramme_HK-Chi-.pdf",
         "scope": "20 Years BabyPro Coverage Benefit Programme · Hong Kong, Chinese · LPPM 912-2611C",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf",
+      "sha256": "c9edd68b65c67e6edcd6a49529669bf1a8f5448bc79290ff05ff549e47b1c331",
+      "bytes": 2883901,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 22,
+      "pdf_metadata_date": "D:20261110104710+08'00'",
+      "text_pages": 22,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/2026-november-campaign",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ygQojtgB4P8xQH3Q_AXA_OCTCustomerCampaign_NovRelabeling_HK_AGY_TC_v4.pdf",
+        "scope": "香港 2026 秋冬推廣，指定人壽基本計劃保費券第7–8頁，愛唯守（升級版）及愛寶保年繳危疾回贈第9、17、19頁。並非保單、費率或保證折扣。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -971,23 +986,39 @@
       "version_evidence": {
         "source_url": "https://www.axa.com.hk/zh/downloads/medical",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEPaYofJOwHRWg_AXAGEGRDE-MAR26_MedicalClaimForm-Dental--V1.pdf",
-        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
-        "checked_at": "2026-12-20"
+        "scope": "下載中心仍指向GEGR/DE-MAR26，列明原版；只核對文件要求，不據表格推論保障。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf",
+      "sha256": "a47a5a60b01d1c959e6f73f8b956c303c738283839c5778e269c783fda194910",
+      "bytes": 310522,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 6,
+      "pdf_metadata_date": "D:20261123102336+08'00'",
+      "text_pages": 6,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/VDzz5fRLtGg94axk_AXAGEGRIP-NOV26_MedicalClaimForm-InPatient-PartI-V1_Fillable.pdf",
+        "scope": "安盛下載中心指定原版等計劃的住院索償申請表 I。只核實索償文件，並非產品條款。",
+        "checked_at": "2026-12-27"
       }
     },
     {
       "path": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf",
       "sha256": "b62c491ed0079df0fee0bbfada6326a22e8dc39d563305e52002d5516d536306",
       "bytes": 308015,
-      "latest_version_status": "matches-current-official-link",
+      "latest_version_status": "superseded-edition",
       "pages": 10,
       "pdf_metadata_date": "D:20260310122258+08'00'",
       "text_pages": 10,
       "version_evidence": {
         "source_url": "https://www.axa.com.hk/zh/downloads/medical",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEVqYofJOwHRWi_AXAGEGRIP-MAR26_MedicalClaimForm-InPatient--V1.pdf",
-        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
-        "checked_at": "2026-12-20"
+        "scope": "下載中心已換用GEGR/IP-NOV26。原 MAR26 舊連結仍可讀，僅留作版本比對，不作現行申請指引。",
+        "checked_at": "2026-12-27",
+        "replaced_by": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf"
       }
     },
     {
@@ -1001,23 +1032,54 @@
       "version_evidence": {
         "source_url": "https://www.axa.com.hk/zh/downloads/medical",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEWaYofJOwHRWj_AXAGEGROP-MAR26_MedicalClaimForm-OutPatient--V1.pdf",
-        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
-        "checked_at": "2026-12-20"
+        "scope": "下載中心仍指向GEGR/OP-MAR26，列明原版；只核對文件要求，不據表格推論保障。",
+        "checked_at": "2026-12-27"
       }
     },
     {
       "path": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf",
       "sha256": "25aa537416d0ef9f9c551bdc578f35b13ac9d4741845e70dfebfb8114cc8667e",
       "bytes": 255639,
-      "latest_version_status": "matches-current-official-link",
+      "latest_version_status": "superseded-edition",
       "pages": 6,
       "pdf_metadata_date": "D:20260310122212+08'00'",
       "text_pages": 6,
       "version_evidence": {
         "source_url": "https://www.axa.com.hk/zh/downloads/medical",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
-        "scope": "安盛香港下載中心所連 MAR26 表格，適用計劃明列寰宇特選原版。只證實申請、索償文件或預先授權流程；保障及賠償資格以原版保單、批註及批核結果為準。",
-        "checked_at": "2026-12-20"
+        "scope": "下載中心已換用PA-NOV26。原 MAR26 舊連結仍可讀，僅留作版本比對，不作現行申請指引。",
+        "checked_at": "2026-12-27",
+        "replaced_by": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-hospitalisation-claim-ii-lfc032-2611.pdf",
+      "sha256": "0c63ce3e3c782cd5a7afb27a47418a45b15797fafae1257527ec519c0f271031",
+      "bytes": 523813,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 8,
+      "pdf_metadata_date": "D:20261123101902+08'00'",
+      "text_pages": 8,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/tr4NyKoSGIViC9TX_AXA_LFC032_2611_HospitalisationClaimFormII_CH_V5_Fillable.pdf",
+        "scope": "下載中心共用醫生表 II，只列填表責任，不推論每次索償均要提交。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf",
+      "sha256": "f222973430293fa983909d3a188f173006d5aa4ceec193dddaf45673d1191752",
+      "bytes": 332103,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 11,
+      "pdf_metadata_date": "D:20261201125951+08'00'",
+      "text_pages": 11,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/pre-authorisation",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/FICgLbMpntvY1gQj_AXAPA-NOV26Pre-authorizationformHK_V6.pdf",
+        "scope": "香港預先授權網頁及下載中心同檔；網絡內外適用計劃查官網，表格為通用表。只核實流程及通知進度。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1032,7 +1094,7 @@
         "source_url": "https://www.axa.com.hk/zh/smart-start-medical-insurance",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcQHNYClf9ni7K_HPPM803PT-RDCSmartStartMedicalInsuranceStandardpremiumschedule_HK-Chi-.pdf",
         "scope": "安盛香港智輕鬆醫療標準保費表，只比較第2和第4頁有附加額外醫療保障嘅組合。表列年費，實際報價及其他計劃成本另核。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1046,8 +1108,8 @@
       "version_evidence": {
         "source_url": "https://www.axa.com.hk/en/smart-start-medical-insurance",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShFZHNYClf9nikg_HPPM803-RDESmartStartMedicalInsuranceProductBrochure_Eng.pdf",
-        "scope": "香港版 HPPM 803-RDE，僅用於核對中英文無索償折扣條件及扣回附註，產品冊不替代合約。",
-        "checked_at": "2026-12-26"
+        "scope": "香港版 HPPM 803-RDE，用於對照中英文無索償折扣資格及扣回、醫療疏忽證明條件。兩冊用語不同，須查閱實際保單。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1062,7 +1124,7 @@
         "source_url": "https://www.axa.com.hk/zh/smart-start-medical-insurance",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcPnNYClf9ni7J_HPPM803-RDCSmartStartMedicalInsuranceProductBrochure_Chi.pdf",
         "scope": "安盛香港智輕鬆醫療保障繁中冊子。第8頁係自選額外醫療保障，只用表列經濟保障基礎。正式主約及批註另核。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1077,7 +1139,7 @@
         "source_url": "https://www.axa.com.hk/en/smart-protect-plus",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbw8rpReVYa4d5n_H797bAPP-SmartProtectPlus-Policy-DirectOnline--APP0523O_V1-N-H797b-.pdf",
         "scope": "安盛香港 SmartProtect Plus 直銷基本及簡易計劃 N-H797b；表列限額只適用於已標示嘅方案。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1171,6 +1233,21 @@
       }
     },
     {
+      "path": "/docs/brochures/axa-imotor-faq-p-h700c.pdf",
+      "sha256": "2adfab555a07374ebe7f694f6c3cb4eee3bf51cbc62706b8c0c352731d786826",
+      "bytes": 404191,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 6,
+      "pdf_metadata_date": "D:20210308164103+08'00'",
+      "text_pages": 6,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/car-insurance-protection",
+        "document_url": "https://www.axa.com.hk/imotor-faq-zh",
+        "scope": "直銷投保資格、墊底費、保費、取消及索償說明。不能代替 N-H424 保單或個別承保表。",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
       "path": "/docs/brochures/axa-imotor-p-h701c.pdf",
       "sha256": "eb5fa39ee7b9784008dcd963153662aa25c852247397ab04712ffee2ce61c936",
       "bytes": 297293,
@@ -1182,7 +1259,7 @@
         "source_url": "https://www.axa.com.hk/zh/car-insurance-protection",
         "document_url": "https://www.axa.com.hk/imotor-product-coverage-zh",
         "scope": "AXA Hong Kong iMotor product coverage VC10221-PC-C P-H701c, summary, policy controls",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1197,7 +1274,7 @@
         "source_url": "https://www.axa.com.hk/zh/car-insurance-protection",
         "document_url": "https://www.axa.com.hk/imotor-optional-cover-zh",
         "scope": "AXA Hong Kong iMotor optional cover VC10221-OC-C P-H702c, summary, policy controls",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1221,7 +1298,7 @@
         "source_url": "https://www.axa.com.hk/en/domestic-helper",
         "document_url": "https://www.axa.com.hk/pdf?axa-helper-product-brochure-combined-direct-en",
         "scope": "香港直銷 SmartHelper Plus 英文合併冊子；外籍家傭綜合計劃保障表實體第 4–6 頁。官網同時提供外籍家傭專用冊子，該三頁 PDF.js 文字順序完全一致。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1236,7 +1313,7 @@
         "source_url": "https://www.axa.com.hk/zh/domestic-helper",
         "document_url": "https://www.axa.com.hk/zh/pdf?axa-helper-product-brochure-foreign-helper-direct-zh",
         "scope": "Chinese foreign domestic helper brochure June 2023 linked on direct sales page",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1251,7 +1328,7 @@
         "source_url": "https://www.axa.com.hk/zh/domestic-helper",
         "document_url": "https://www.axa.com.hk/axa-helper-policy-wording-b2c",
         "scope": "SmartHelper Plus SDR0523D_V1 N-H849 full bilingual policy, foreign domestic helper comprehensive plan only",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1266,7 +1343,22 @@
         "source_url": "https://www.axa.com.hk/zh/home-insurance-protection/",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv07pReVYa4d3c_H726cSHZ-SmartHomePlus-Brochure-Direct--Chi--SHZ-B-0920D-C-C-H726c-.pdf",
         "scope": "香港直銷版產品說明書 SHZ-B-0920D-C，僅供參考，以英文保單條款為準。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/axa-smarthome-direct-shz1019d-tou-c.pdf",
+      "sha256": "b325479eb763db06144d5fa9d90114b10f37a24b57f95131c5a7f57aebc44123",
+      "bytes": 189177,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 2,
+      "pdf_metadata_date": "D:20191129130721+08'00'",
+      "text_pages": 2,
+      "version_evidence": {
+        "source_url": "https://www.axa.com.hk/zh/home-insurance-protection/",
+        "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv4rpReVYa4d3r_SmartHomePlus_TermsOfUse_Direct_ZH.pdf",
+        "scope": "香港直銷頁面網上申請程式的使用條款。非承保範圍，不能套用至其他渠道或已簽發的保單。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1281,7 +1373,7 @@
         "source_url": "https://www.axa.com.hk/zh/smart-protect-plus",
         "document_url": "https://www.axa.com.hk/zh/pdf?smartprotect-plus-product-brochure-direct-zh",
         "scope": "SmartProtect Plus Lite and Basic plans, direct channel C-H807b, June 2025, HKD annual premium rates",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1326,7 +1418,7 @@
         "source_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/iMfKiFVI7oQxYFMJ_LPPM916-2611C%E2%80%9CFirst20YearsTotalAssureCoverageBenefit%E2%80%9DProgramme_HK-Chi-.pdf",
         "scope": "First 20 Years TotalAssure Coverage Benefit Programme · Hong Kong, Chinese · LPPM 916-2611C",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -1341,7 +1433,7 @@
         "source_url": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcTHNYClf9ni7M_LPPM377-RDCSmartEliteTermSmartTermProductbrochure_HK%26MA-Chi-.pdf",
         "scope": "Smart Elite Term and Smart Term brochure, Traditional Chinese",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -3778,7 +3870,7 @@
         "source_url": "https://www.axa.com.hk/en/total-assure-plus-critical-illness",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/YRqTRDyqSup3-IJf_LPPM907-2611ETotalAssurePlusTotalAssurePlusBabyProProductBrochure_HK%26MA-Eng-.pdf",
         "scope": "TotalAssure Plus CI Insurance / BabyPro, Hong Kong, 2611E, benefit terms",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -3793,7 +3885,7 @@
         "source_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/K3Tpz1oQPsyTHoa-_LPPM907-2611CTotalAssurePlusTotalAssurePlusBabyProProductBrochure_HK%26MA-Chi-.pdf",
         "scope": "AXA 香港官方香港及澳門產品說明書，網站摘要限香港投保；正式主約及個別保單附錄另查。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -5346,7 +5438,7 @@
         "source_url": "https://www.axa.com.hk/zh/home-insurance-protection",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxQLpReVYa4d6d_H717SHZ-SmartHomePlus-Policy-Direct--SHZ0523D-V1-N-H717-.pdf",
         "scope": "安盛直銷 SmartHome Plus，按保單承保表列明 A／B／C／D 計劃。銀行分銷另查。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -6999,7 +7091,7 @@
         "source_url": "https://www.axa.com.hk/en/car-insurance-protection",
         "document_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRb88rpReVYa4eX0_H424VC1-AXAiMotor-Policy-bilingual--VC11122-B_V1-N-H424-.pdf",
         "scope": "安盛 iMotor 香港直銷主約；保單表列保額與記名司機、綜合保障條件分開。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -299060,13 +299152,16 @@
       "source_candidates": [
         "https://www.axa.com.hk/zh/downloads/medical",
         "https://www.axa.com.hk/zh/pre-authorisation",
-        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
-        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEVqYofJOwHRWi_AXAGEGRIP-MAR26_MedicalClaimForm-InPatient--V1.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/FICgLbMpntvY1gQj_AXAPA-NOV26Pre-authorizationformHK_V6.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/VDzz5fRLtGg94axk_AXAGEGRIP-NOV26_MedicalClaimForm-InPatient-PartI-V1_Fillable.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/tr4NyKoSGIViC9TX_AXA_LFC032_2611_HospitalisationClaimFormII_CH_V5_Fillable.pdf",
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEWaYofJOwHRWj_AXAGEGROP-MAR26_MedicalClaimForm-OutPatient--V1.pdf",
-        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEPaYofJOwHRWg_AXAGEGRDE-MAR26_MedicalClaimForm-Dental--V1.pdf"
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEPaYofJOwHRWg_AXAGEGRDE-MAR26_MedicalClaimForm-Dental--V1.pdf",
+        "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network"
       ],
       "counts": {
-        "literal-match": 9
+        "literal-match": 14,
+        "external-only": 12
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -299075,7 +299170,7 @@
           "kind": "coverage",
           "index": 0,
           "item": "預先授權",
-          "source": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "source": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf#page=1",
           "page": 1,
           "status": "literal-match",
           "flags": []
@@ -299083,8 +299178,8 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "寰宇特選原版：AXA的2026年預先授權表適用此產品，也列寰宇特選II、臻尚環球及卓宇；不同產品保障不可混用。",
-          "source": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "item": "寰宇特選原版：住院索償表 I 同時列出原版同寰宇特選 II，兩者嘅保障唔可以混用。表格列出安盛金融保險（香港）有限公司及安盛金融有限公司，請按自己保單核對承保人。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf#page=1",
           "page": 1,
           "status": "literal-match",
           "flags": []
@@ -299092,8 +299187,8 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "寰宇特選原版：預先授權表要求入院或治療前至少5個工作天遞交，收妥所需文件後2個工作天內或入院／治療前（較早者）通知進度。",
-          "source": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "item": "寰宇特選原版：住院索償表 I 同時列出原版同寰宇特選 II，兩者嘅保障唔可以混用。表格列出安盛金融保險（香港）有限公司及安盛金融有限公司，請按自己保單核對承保人。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf#page=1",
           "page": 1,
           "status": "literal-match",
           "flags": []
@@ -299101,8 +299196,8 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "寰宇特選原版：預先授權最終批核由AXA決定，指定網絡直接結算受已批限額及合資格費用限制，差額另行通知。",
-          "source": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf#page=1",
+          "item": "寰宇特選原版：入院或治療前至少 5 個工作天，要用電郵或傳真交妥預先授權表。安盛收到全部所需文件後，會喺 3 個工作天內或入院／治療前（以較早者為準）通知批核進度，唔係保證批出。",
+          "source": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf#page=1",
           "page": 1,
           "status": "literal-match",
           "flags": []
@@ -299110,17 +299205,17 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "寰宇特選原版：住院索償表文件清單包括出院報告副本及詳細分項費用明細正本或核證副本，其他文件按適用情況提交。",
-          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf#page=3",
-          "page": 3,
+          "item": "寰宇特選原版：安盛保留預先授權批核嘅最終決定權。指定網絡直接結算受預先批核額同合資格費用限制，完成賠償評估後如有差額會另發通知。",
+          "source": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf#page=1",
+          "page": 1,
           "status": "literal-match",
           "flags": []
         },
         {
           "kind": "citation",
           "index": 4,
-          "item": "寰宇特選原版：住院索償表指正本證明文件包括收據不獲退回，可於表格勾選索取核實副本。",
-          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf#page=3",
+          "item": "寰宇特選原版：住院索償表 I 嘅清單包括出院報告副本，以及詳細分項費用明細正本或核證副本；其他文件按適用情況提交。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf#page=3",
           "page": 3,
           "status": "literal-match",
           "flags": []
@@ -299128,6 +299223,24 @@
         {
           "kind": "citation",
           "index": 5,
+          "item": "寰宇特選原版：住院索償表 I 嘅清單包括出院報告副本，以及詳細分項費用明細正本或核證副本；其他文件按適用情況提交。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 6,
+          "item": "寰宇特選原版：住院索償表指正本證明文件包括收據不獲退回，可於表格勾選索取核實副本。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 7,
           "item": "寰宇特選原版：門診索償表要求分項費用明細正本或核證副本，實際承保以保單為準。",
           "source": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf#page=2",
           "page": 2,
@@ -299136,7 +299249,7 @@
         },
         {
           "kind": "citation",
-          "index": 6,
+          "index": 8,
           "item": "寰宇特選原版：門診索償表列明物理治療、脊醫及整骨醫生須提供轉介信，不能因此推定所有此類治療均承保。",
           "source": "/docs/brochures/axa-hk-global-elite-outpatient-claim-mar26.pdf#page=2",
           "page": 2,
@@ -299145,11 +299258,146 @@
         },
         {
           "kind": "citation",
-          "index": 7,
+          "index": 9,
           "item": "寰宇特選原版：牙科索償表列明分項費用明細正本或核證副本，牙科是否承保須按個別合約核實。",
           "source": "/docs/brochures/axa-hk-global-elite-dental-claim-mar26.pdf#page=2",
           "page": 2,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 10,
+          "item": "寰宇特選原版：預先授權表第二部分要由主診醫生填寫，費用由被保人或保單持有人承擔。",
+          "source": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 11,
+          "item": "寰宇特選原版：住院索償表 I 由被保人或保單持有人填寫。下載中心另列通用索償表 II；如需要，由主診醫生填寫，費用由索償人支付。呢份唔係預先授權表第二部分。",
+          "source": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "寰宇特選原版：住院索償表 I 由被保人或保單持有人填寫。下載中心另列通用索償表 II；如需要，由主診醫生填寫，費用由索償人支付。呢份唔係預先授權表第二部分。",
+          "source": "/docs/brochures/axa-hk-hospitalisation-claim-ii-lfc032-2611.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "寰宇特選原版：安盛官網列明網絡內外都有預先授權及免找數服務。網絡外要另按指引交表及證明；是否獲批、適用地區、醫療機構是否接受、自付費及不保事項仍須核對。",
+          "source": "https://www.axa.com.hk/zh/pre-authorisation",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "寰宇特選原版：安盛官網列明網絡內外都有預先授權及免找數服務。網絡外要另按指引交表及證明；是否獲批、適用地區、醫療機構是否接受、自付費及不保事項仍須核對。",
+          "source": "https://www.axa.com.hk/zh/pre-authorisation",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "寰宇特選原版｜非保單保證嘅增值服務：安盛列有跨境癌症醫療服務。要確診、經醫生評估合適並獲安盛確認。指定大灣區癌症醫療機構嘅跨境藥物治療或領藥，乳癌／肺癌／大腸癌／肝癌最少分別 10／5／10／15 個週期。口服藥按月及實際治療方案計；其他部位須個別批准。服務資格及內容可更改或終止。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "寰宇特選原版｜非保單保證嘅增值服務：安盛列有跨境癌症醫療服務。要確診、經醫生評估合適並獲安盛確認。指定大灣區癌症醫療機構嘅跨境藥物治療或領藥，乳癌／肺癌／大腸癌／肝癌最少分別 10／5／10／15 個週期。口服藥按月及實際治療方案計；其他部位須個別批准。服務資格及內容可更改或終止。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 17,
+          "item": "寰宇特選原版｜非保單保證嘅增值服務：安盛列有跨境癌症醫療服務。要確診、經醫生評估合適並獲安盛確認。指定大灣區癌症醫療機構嘅跨境藥物治療或領藥，乳癌／肺癌／大腸癌／肝癌最少分別 10／5／10／15 個週期。口服藥按月及實際治療方案計；其他部位須個別批准。服務資格及內容可更改或終止。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 18,
+          "item": "寰宇特選原版｜非保單保證嘅增值服務：安盛列有跨境癌症醫療服務。要確診、經醫生評估合適並獲安盛確認。指定大灣區癌症醫療機構嘅跨境藥物治療或領藥，乳癌／肺癌／大腸癌／肝癌最少分別 10／5／10／15 個週期。口服藥按月及實際治療方案計；其他部位須個別批准。服務資格及內容可更改或終止。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 19,
+          "item": "寰宇特選原版｜跨境癌症服務嘅保費豁免：要喺相關保單年度符合指定治療及週期條件，經安盛確認後 120 日內，可豁免達標保單年度緊接下一年度嘅年繳保費，扣除無索償折扣（如有）後、徵費前，上限 HK$50,000 或等值外幣。款項只存入保費儲備金戶口扣繳，唔可提取。終止、取消或唔續保會取消未用餘額。唔係一般保費報價或保證續保，服務可變。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 20,
+          "item": "寰宇特選原版｜跨境癌症服務嘅保費豁免：要喺相關保單年度符合指定治療及週期條件，經安盛確認後 120 日內，可豁免達標保單年度緊接下一年度嘅年繳保費，扣除無索償折扣（如有）後、徵費前，上限 HK$50,000 或等值外幣。款項只存入保費儲備金戶口扣繳，唔可提取。終止、取消或唔續保會取消未用餘額。唔係一般保費報價或保證續保，服務可變。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 21,
+          "item": "寰宇特選原版｜跨境癌症服務嘅保費豁免：要喺相關保單年度符合指定治療及週期條件，經安盛確認後 120 日內，可豁免達標保單年度緊接下一年度嘅年繳保費，扣除無索償折扣（如有）後、徵費前，上限 HK$50,000 或等值外幣。款項只存入保費儲備金戶口扣繳，唔可提取。終止、取消或唔續保會取消未用餘額。唔係一般保費報價或保證續保，服務可變。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 22,
+          "item": "寰宇特選原版｜跨境癌症服務嘅復康津貼：官網另列第三方提供嘅 HK$2,000 非現金津貼。完成指定跨境藥物治療或領藥週期後一個月內按保單通訊地址掛號寄出，寄出時保單必須生效，遺失或損毀不補。服務及條件可變，唔係保單保證嘅醫療賠款。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 23,
+          "item": "寰宇特選原版｜跨境癌症服務嘅復康津貼：官網另列第三方提供嘅 HK$2,000 非現金津貼。完成指定跨境藥物治療或領藥週期後一個月內按保單通訊地址掛號寄出，寄出時保單必須生效，遺失或損毀不補。服務及條件可變，唔係保單保證嘅醫療賠款。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 24,
+          "item": "寰宇特選原版｜跨境癌症服務嘅復康津貼：官網另列第三方提供嘅 HK$2,000 非現金津貼。完成指定跨境藥物治療或領藥週期後一個月內按保單通訊地址掛號寄出，寄出時保單必須生效，遺失或損毀不補。服務及條件可變，唔係保單保證嘅醫療賠款。",
+          "source": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -328148,7 +328396,7 @@
         "https://www.axa.com.hk/en/smart-start-medical-insurance"
       ],
       "counts": {
-        "literal-match": 65
+        "literal-match": 85
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -328354,7 +328602,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "所有計劃均適用：索償須於傷病第一次應診或治療後60天內提交充分證據，並按保單要求提交詳列費用賬單及收據正本。",
+          "item": "所有計劃均適用：索償時，公司須於傷病首次應診或治療後60天內收到按指定形式提交的充分證據，另須提交詳列費用的賬單正本及收據正本。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -328363,7 +328611,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "所有計劃均適用：冷靜期為交付保單或冷靜期通知書較早者翌日起計21個曆日，保單持有人須於期內提交簽署書面取消通知並由公司直接收到，已獲賠償者不退保費。",
+          "item": "所有計劃均適用：冷靜期由保單或冷靜期通知書交付予保單持有人或其指定代表（以較早者為準）翌日起計21個曆日。公司客戶服務須在期內直接收到持有人簽署的書面取消通知；取消前已索償並獲賠者不退保費。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -328390,7 +328638,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "所有計劃均適用：非醫療必需住院、治療及服務不保，超過一般合理收費部分不保。",
+          "item": "所有計劃均適用：非醫療必需住院、治療及服務不保，超過一般合理收費部分不保；身故保險賠償另按其條款。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -328399,7 +328647,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "所有計劃均適用：保單日期、附加契約生效或復效日期較後者前的已有病況或復發的慢性已有病況不保。",
+          "item": "所有計劃均適用：保單日期、附加契約生效或復效日期較後者前的已有病況或復發的慢性已有病況不保；身故保險賠償另按其條款。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -328408,7 +328656,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "所有計劃均適用：一般牙科不保，惟不涉及其他因素而直接因受保傷害必須進行的牙齒護理或手術除外，假牙及相關費用不保。",
+          "item": "所有計劃均適用：一般牙科不保，惟不涉及其他因素而直接因受保傷害必須進行的牙齒護理或手術除外，假牙及相關費用不保；身故保險賠償另按其條款。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -328435,7 +328683,7 @@
         {
           "kind": "citation",
           "index": 13,
-          "item": "所有計劃均適用：指定扁桃腺、腺樣增殖體、疝氣或女性生殖器官治療或手術須在保單日期或復效日期較後者起連續受保滿120天。",
+          "item": "所有計劃均適用：指定扁桃腺、腺樣增殖體、疝氣或女性生殖器官治療或手術須在保單日期或復效日期較後者起連續受保滿120天；身故保險賠償另按其條款。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -328453,7 +328701,7 @@
         {
           "kind": "citation",
           "index": 15,
-          "item": "所有計劃均適用：一般美容手術、眼鏡、矯正輔助裝置、屈光誤差治療及選擇性手術不保，受保單條款所限。",
+          "item": "所有計劃均適用：一般美容手術、眼鏡、矯正輔助裝置、屈光誤差治療及選擇性手術不保，受保單條款所限；身故保險賠償另按其條款。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -328543,7 +328791,7 @@
         {
           "kind": "citation",
           "index": 25,
-          "item": "醫療疏忽賠償有住院先決條件、30天時限及公眾承認和確認等要求。",
+          "item": "中文冊第8頁註j：除住院及30天等條件外，要求公開承認並經政府部門、法庭或死因審訊確認；與英文冊不同。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=8",
           "page": 8,
           "status": "literal-match",
@@ -328642,7 +328890,7 @@
         {
           "kind": "citation",
           "index": 36,
-          "item": "所有計劃均適用：襲擊、違法行為及企圖作出上述行為、戰爭引起的行為或在交戰國海陸空軍服役相關傷病不保，身故保險賠償另按其條款。",
+          "item": "所有計劃均適用：被保人襲擊或企圖襲擊他人、作出或企圖作出違法行為，或因戰爭引發的行為、在交戰國海陸空軍服役所致傷病不保（不論宣戰與否）；身故保險賠償另按其條款。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -328714,7 +328962,7 @@
         {
           "kind": "citation",
           "index": 44,
-          "item": "標準保費按上次生日年齡、性別及核保等計算，並非保證，未計徵費。",
+          "item": "標準保費按上次生日年齡、性別及核保等計算，並非保證，未計徵費。66至99歲的星號費率只供續保。",
           "source": "/docs/brochures/axa-hk-smart-start-standard-premium-hk-tc.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -328735,6 +328983,186 @@
           "item": "所有計劃均適用：英文產品冊的折扣扣回附註同樣列明智輕鬆或 Smart Medimoney（如適用），若有適用的以往年度賠償便會扣回。",
           "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-en.pdf#page=11",
           "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：英文冊第8頁註j以「或」連接公開承認與政府部門或法庭確認，與中文冊不同，須以適用合約核對。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-en.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "所有計劃均適用：冷靜期由保單或冷靜期通知書交付予保單持有人或其指定代表（以較早者為準）翌日起計21個曆日。公司客戶服務須在期內直接收到持有人簽署的書面取消通知；取消前已索償並獲賠者不退保費。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "所有計劃均適用：非醫療必需住院、治療及服務不保，超過一般合理收費部分不保；身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "所有計劃均適用：保單日期、附加契約生效或復效日期較後者前的已有病況或復發的慢性已有病況不保；身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "所有計劃均適用：一般牙科不保，惟不涉及其他因素而直接因受保傷害必須進行的牙齒護理或手術除外，假牙及相關費用不保；身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "所有計劃均適用：保單日期起30天內或復效日期起10天內（以較後者為準）感染及開始發生的受保疾病不獲賠償，不包括身故保險賠償。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "所有計劃均適用：懷孕、分娩或流產、絕育、不育及有關治療和先天性異常治療一般不獲賠償，不包括身故保險賠償。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "所有計劃均適用：指定扁桃腺、腺樣增殖體、疝氣或女性生殖器官治療或手術須在保單日期或復效日期較後者起連續受保滿120天；身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "所有計劃均適用：一般美容手術、眼鏡、矯正輔助裝置、屈光誤差治療及選擇性手術不保，受保單條款所限；身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "所有計劃均適用：人體免疫能力缺乏病毒及相關疾病或感染，包括愛滋病及衍生疾病，一般不獲賠償，不包括身故保險賠償。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "所有計劃均適用：藥物或酒精濫用、自傷或自殺（無論神志是否正常）相關傷病不保，身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "所有計劃均適用：一般體檢、療養、托護及休養護理相關傷病不保，身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "所有計劃均適用：未滿12歲包皮環切手術相關傷病不保，身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：被保人襲擊或企圖襲擊他人、作出或企圖作出違法行為，或因戰爭引發的行為、在交戰國海陸空軍服役所致傷病不保（不論宣戰與否）；身故保險賠償另按其條款。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "所有計劃均適用：安盛列明承保公司為安盛金融保險（香港）有限公司／安盛金融有限公司，個別合約以保單所列為準。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "所有計劃均適用：冷靜期後，若該保單年度未獲任何賠償，可提前30日書面通知取消。主動取消並在到期前獲接納，不退還全部或部分保費。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "所有計劃均適用：保費到期日後31天寬限期屆滿仍未繳費，保單可能終止。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "所有計劃均適用：公司可按合約修訂條款、保障及未來保費，於週年日前最少21天書面通知；亦可在週年日重訂手術分類。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "所有計劃均適用：公司可按合約修訂條款、保障及未來保費，於週年日前最少21天書面通知；亦可在週年日重訂手術分類。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "基本計劃：在被保人100歲生日當天或緊接其後的保單週年日自動終止。",
+          "source": "/docs/brochures/axa-hk-smart-start-with-smm-brochure-tc.pdf#page=9",
+          "page": 9,
           "status": "literal-match",
           "flags": []
         }
@@ -333659,10 +334087,11 @@
       "source_candidates": [
         "https://www.axa.com.hk/zh/home-insurance-protection/",
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxQLpReVYa4d6d_H717SHZ-SmartHomePlus-Policy-Direct--SHZ0523D-V1-N-H717-.pdf",
-        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv07pReVYa4d3c_H726cSHZ-SmartHomePlus-Brochure-Direct--Chi--SHZ-B-0920D-C-C-H726c-.pdf"
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv07pReVYa4d3c_H726cSHZ-SmartHomePlus-Brochure-Direct--Chi--SHZ-B-0920D-C-C-H726c-.pdf",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv4rpReVYa4d3r_SmartHomePlus_TermsOfUse_Direct_ZH.pdf"
       ],
       "counts": {
-        "literal-match": 73
+        "literal-match": 127
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -333832,7 +334261,7 @@
         {
           "kind": "coverage",
           "index": 18,
-          "item": "家居現金及信用卡盜用",
+          "item": "家居信用卡盜用",
           "source": "/docs/brochures/home-axa-hk.pdf#page=17",
           "page": 17,
           "status": "literal-match",
@@ -333947,6 +334376,15 @@
           "flags": []
         },
         {
+          "kind": "coverage",
+          "index": 31,
+          "item": "家居現金",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
           "kind": "citation",
           "index": 0,
           "item": "Plan A：自住業主、佔用人或租客，家居財物保額按公寓或獨立屋及建築或實用面積釐定，依承保表為準。",
@@ -334039,7 +334477,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "所有計劃均適用：第1節住家連續無人居住超過30日後的盜竊或企圖盜竊及指定水管設施漏水不保，並非所有風險一概不保。",
+          "item": "所有計劃均適用：第1節住家連續無人居住超過30日後的盜竊或企圖盜竊及指定固定供水、排水或暖氣裝置、洗衣機或水床漏水不保。這是家居財物限制，自選樓宇保障另有空置條款。",
           "source": "/docs/brochures/home-axa-hk.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -334321,6 +334759,483 @@
           "item": "條款對照：限 Plan C、D 及承保表列明的第8節，HK$120,000 取代第3節總限額，其他條款不變。 · 租金總額及級別",
           "source": "/docs/brochures/home-axa-hk.pdf#page=17",
           "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：House 只限指定類型，不超過四層。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "條款對照：貴重物品合計上限取家居財物保額三分之一與 HK$600,000 的較低者，並非每件上限。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "條款對照：每期一件及桌面電腦除外事項。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "條款對照：第2節附加保障與基本保障共用總額。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "條款對照：保額表指家居財物意外損失或損毀；第1.2節正文用語較廣。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：第4節分項及兩節不可重複索償。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "條款對照：第1節對現金、信用卡盜用、補領證件的除外同樣適用。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "條款對照：第7節樓宇空置、保單批註與受影響財物。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "條款對照：第7節事故通知、索償及書面延長時限。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "條款對照：純合約責任、正常耗損及還原費限制。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "條款對照：純合約責任、正常耗損及還原費限制。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "條款對照：第1.8節不保的供電及勞資情況。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "條款對照：家居現金的報警時限及除外。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "條款對照：信用卡未經授權使用的行為人及責任限制。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "條款對照：搬運每件、對或套限額及租約家電例外。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "條款對照：中文譯表最右欄與英文不符，不能以中文數字作限額。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "條款對照：保單明訂出現歧異時以英文版本為準。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=42",
+          "page": 42,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "條款對照：款項付予死者遺產。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "條款對照：第1.16節補領費及限制。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "條款對照：租約列明的業主家電在此延伸不保。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "條款對照：受託保管財物按件、對或套的分項限制。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "條款對照：重置專業費不可與第7節重複索償。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "條款對照：承建商及其他第三者保險限制。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "所有計劃均適用：第1節住家連續無人居住超過30日後的盜竊或企圖盜竊及指定固定供水、排水或暖氣裝置、洗衣機或水床漏水不保。這是家居財物限制，自選樓宇保障另有空置條款。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：一般索償須在受保事故後31日內書面通知，收到傳訊令狀或傳票須立即轉交。不得自行承認、否認第三者申索或私下協議。個別保障另有通知要求。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：自選樓宇保障第7節：知悉可能索償的事故須立即減損及書面通知，盜竊、疑似盜竊、故意或惡意破壞須報警。須於30日內交書面損失明細及其他保險資料，除非安盛書面延長。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "所有計劃均適用：連續空置逾30日的樓宇限制另見第7節；空置指受保人及其授權人士均沒有居住。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "所有計劃均適用：連續空置逾30日的樓宇限制另見第7節；空置指受保人及其授權人士均沒有居住。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "所有計劃均適用：須盡快書面通知影響保障的變動，例如由自住改出租、永久遷出或增加風險；改變使用身份可能影響保費及條款。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：投保人可提前7日書面通知取消。若取消前沒有發生或提出索償，可按餘下期間比例退費，受HK$500最低保費限制。公司掛號通知取消另按條款處理。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：投保人可提前7日書面通知取消。若取消前沒有發生或提出索償，可按餘下期間比例退費，受HK$500最低保費限制。公司掛號通知取消另按條款處理。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：家居財物一般按相若而非升級的新品處理。衣物、皮草、鞋、家用布品、窗簾及軟墊扣損耗；若只餘更高規格型號，會按功能或品質提升比例減值。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：家居財物一般按相若而非升級的新品處理。衣物、皮草、鞋、家用布品、窗簾及軟墊扣損耗；若只餘更高規格型號，會按功能或品質提升比例減值。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "所有計劃均適用：第1節一般家居財物不含前業主或發展商遺留或安裝的固定裝置，另看自選第5節。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "所有計劃均適用：第1節一般家居財物不含前業主或發展商遺留或安裝的固定裝置，另看自選第5節。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "Plan A：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "Plan A：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "Plan A：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "Plan A：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "Plan B：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "Plan B：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "Plan B：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "Plan B：租客的租約若明列業主供家用的電器，第1節家居財物可包括該等電器，但搬遷、暫時移走、山泥傾瀉及地陷延伸不包括。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "Plan C：出租業主損租不保事故前逾30日沒有租客、分租、法律權益終止、租客繼續交租、停止出租或由業主等延誤修復的指定情況。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "Plan D：出租業主損租不保事故前逾30日沒有租客、分租、法律權益終止、租客繼續交租、停止出租或由業主等延誤修復的指定情況。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：第三者財物損毀與由住所漏水引起的第三者水損，分別按第2節承保表的自負額或比例處理，同一索償不會重複扣兩種自負額。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "所有計劃均適用：大廈公用部分業主責任，只保按比例須負的獨立責任。若業主或法團已有第三者責任主保單，僅保超出該保單已付或應付的部分。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "所有計劃均適用：第2節另排除故意或惡意行為、經營或職業活動、其他物業、無人機或車船使用、純合約額外責任、犯罪活動及指定非香港判決等引起的責任。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "所有計劃均適用：傳染病條款 LMA5397 排除與所界定傳染病或其恐懼、威脅直接或間接相關的損失、費用及申索。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "Plan D：門鎖、鎖匙及窗戶更換的中文譯表列HK$6,000，但英文保額表為HK$5,000，按第42頁英文優先條款採用HK$5,000。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "Plan D：門鎖、鎖匙及窗戶更換的中文譯表列HK$6,000，但英文保額表為HK$5,000，按第42頁英文優先條款採用HK$5,000。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=37",
+          "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "Plan D：門鎖、鎖匙及窗戶更換的中文譯表列HK$6,000，但英文保額表為HK$5,000，按第42頁英文優先條款採用HK$5,000。",
+          "source": "/docs/brochures/home-axa-hk.pdf#page=42",
+          "page": 42,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "所有計劃均適用：只就安盛直銷網上申請程式，其使用條款列明服務對象為香港公民、香港永久居民及居港外國人（日本國民除外）。個別投保資格須向安盛確認，並非已生效保單的不保事項。",
+          "source": "/docs/brochures/axa-smarthome-direct-shz1019d-tou-c.pdf#page=2",
+          "page": 2,
           "status": "literal-match",
           "flags": []
         }
@@ -350324,10 +351239,13 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
-        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcTHNYClf9ni7M_LPPM377-RDCSmartEliteTermSmartTermProductbrochure_HK%26MA-Chi-.pdf"
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcTHNYClf9ni7M_LPPM377-RDCSmartEliteTermSmartTermProductbrochure_HK%26MA-Chi-.pdf",
+        "https://www.axa.com.hk/zh/2026-november-campaign",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ygQojtgB4P8xQH3Q_AXA_OCTCustomerCampaign_NovRelabeling_HK_AGY_TC_v4.pdf"
       ],
       "counts": {
-        "literal-match": 35
+        "literal-match": 46,
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -350407,7 +351325,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "所有計劃均適用：可作基本計劃，或附加於其他AXA基本計劃。",
+          "item": "所有計劃均適用：可作基本計劃，或以附加契約形式附加於其他安盛基本計劃。",
           "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -350416,7 +351334,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "1年定期續保：75歲前繳續保保費即可自動續保，以原年期或距75歲生日當天或其後保單週年日的較短者為準；5年定期續保：75歲前繳續保保費即可自動續保，以原年期或距75歲生日當天或其後保單週年日的較短者為準；10年定期續保：75歲前繳續保保費即可自動續保，以原年期或距75歲生日當天或其後保單週年日的較短者為準；保障至75歲：不適用續保。",
+          "item": "1年定期續保：75歲前繳續保保費即可自動續保，以原年期或距75歲生日當天或緊接其後保單週年日的較短者為準；5年定期續保：75歲前繳續保保費即可自動續保，以原年期或距75歲生日當天或緊接其後保單週年日的較短者為準；10年定期續保：75歲前繳續保保費即可自動續保，以原年期或距75歲生日當天或緊接其後保單週年日的較短者為準；保障至75歲：不適用續保。",
           "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -350425,7 +351343,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "所有計劃均適用：如附有增值權益，生效期間保額及保費每年自動增加，增幅參考消費物價指數增長及公司定的最低比率。",
+          "item": "所有計劃均適用：如附有增值權益，生效期間保額每年自動增加，保費相應增加。增幅參考消費物價指數增長，不少於公司不時訂定的最低比率。",
           "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -350479,7 +351397,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "所有計劃均適用：被保人於保單日期／附加契約生效日期或任何復效日期（較後者）起一年內自殺身故，不論神志是否正常，身故賠償只退還按條款計算的已繳保費，不包括利息。",
+          "item": "所有計劃均適用：不論神志是否正常，若被保人在保單日期、附加契約生效日期或基本計劃／附加契約復效日期（較後者）起一年內自殺身故，僅退還由該日起計已繳保費，不計利息。",
           "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -350644,6 +351562,159 @@
           "item": "所有計劃均適用：本頁按產品說明書列出主要保障，不是合約全文，完整不保事項及細則可向安盛索取保單合約核對。",
           "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=5",
           "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 27,
+          "item": "條款對照：附加契約貨幣須與基本計劃一致。",
+          "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 28,
+          "item": "條款對照：三款定期續保在續保時按年齡遞增，與非保證的費率檢討不同。",
+          "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 29,
+          "item": "條款對照：表列年期、上次生日的繕發年齡一一對照，10年期及保障至75歲的上限皆為65歲。",
+          "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "所有計劃均適用：真智精選及真智定期的說明書列安盛金融保險（香港）有限公司／安盛金融有限公司承保。安盛保留接納申請的最終決定權，確實承保公司按保單。",
+          "source": "/docs/brochures/axahk-lppm377-rdc-smart-elite-term-chi.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "所有計劃均適用：「數碼遙距」渠道另設條件：持有效香港身份證、居港、在港簽署、非轉保，已決定投保而毋須產品建議，因疫情不便面談，亦不能附加其他契約。只屬該網上渠道備註，是否仍可使用須向安盛確認。",
+          "source": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "所有計劃均適用：「數碼遙距」渠道另設條件：持有效香港身份證、居港、在港簽署、非轉保，已決定投保而毋須產品建議，因疫情不便面談，亦不能附加其他契約。只屬該網上渠道備註，是否仍可使用須向安盛確認。",
+          "source": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "所有計劃均適用：「數碼遙距」渠道另設條件：持有效香港身份證、居港、在港簽署、非轉保，已決定投保而毋須產品建議，因疫情不便面談，亦不能附加其他契約。只屬該網上渠道備註，是否仍可使用須向安盛確認。",
+          "source": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "所有計劃均適用：「數碼遙距」渠道另設條件：持有效香港身份證、居港、在港簽署、非轉保，已決定投保而毋須產品建議，因疫情不便面談，亦不能附加其他契約。只屬該網上渠道備註，是否仍可使用須向安盛確認。",
+          "source": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "所有計劃均適用：「數碼遙距」渠道另設條件：持有效香港身份證、居港、在港簽署、非轉保，已決定投保而毋須產品建議，因疫情不便面談，亦不能附加其他契約。只屬該網上渠道備註，是否仍可使用須向安盛確認。",
+          "source": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "所有計劃均適用：「數碼遙距」渠道另設條件：持有效香港身份證、居港、在港簽署、非轉保，已決定投保而毋須產品建議，因疫情不便面談，亦不能附加其他契約。只屬該網上渠道備註，是否仍可使用須向安盛確認。",
+          "source": "https://www.axa.com.hk/zh/smart-elite-term-smart-term",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "2026-09-28 至 2026-12-31 指定新基本計劃的現金券推廣。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "真智精選及真智定期基本計劃，年繳及首年年度化保費門檻。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "須申請並成功繕發，年度化保費包括核保加費，不含徵費，外幣另看兌換表。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "須到期付清首期，每滿HK$5,000可用HK$500券一張，最多HK$2,500。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "只扣首期，不可分拆或用於續保，未繕發、取消或退費不退券額。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "不能兌現、合併使用及取消再申請的限制。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "推廣並非保證，須安盛最終批核。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=8",
+          "page": 8,
           "status": "literal-match",
           "flags": []
         }
@@ -357793,10 +358864,12 @@
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/K3Tpz1oQPsyTHoa-_LPPM907-2611CTotalAssurePlusTotalAssurePlusBabyProProductBrochure_HK%26MA-Chi-.pdf",
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/iMfKiFVI7oQxYFMJ_LPPM916-2611C%E2%80%9CFirst20YearsTotalAssureCoverageBenefit%E2%80%9DProgramme_HK-Chi-.pdf",
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ZRVUGDnBzaiGiOSw_LPPM912-2611C%E2%80%9C20YearsBabyProCoverageBenefit%E2%80%9DProgramme_HK-Chi-.pdf",
-        "https://www.axa.com.hk/en/health-insurance-advisor/critical-illness"
+        "https://www.axa.com.hk/en/health-insurance-advisor/critical-illness",
+        "https://www.axa.com.hk/zh/2026-november-campaign",
+        "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ygQojtgB4P8xQH3Q_AXA_OCTCustomerCampaign_NovRelabeling_HK_AGY_TC_v4.pdf"
       ],
       "counts": {
-        "literal-match": 134,
+        "literal-match": 153,
         "external-only": 4
       },
       "reused_quote_claims": 2,
@@ -358115,7 +359188,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "所有計劃均適用：列明保障對由已存在的狀況、HIV相關疾病、自傷或自殺、酒精或非由醫生處方的藥物中毒、犯罪行為及指定航空活動造成的疾病或特殊教育需要不賠，輸血或職業感染愛滋病／HIV及指定商用航班情況有例外。",
+          "item": "所有計劃均適用：列明保障不賠由已存在狀況、HIV相關疾病、自傷或自殺、酒精或非醫生處方藥物中毒、犯罪行為或乘搭飛機直接或間接導致的受保疾病或特殊教育需要。輸血或職業感染愛滋病／HIV、商用飛機付費乘客或在機上工作的機組人員有例外。",
           "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=38",
           "page": 38,
           "status": "literal-match",
@@ -358124,7 +359197,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "所有計劃均適用：嚴重疾病多重賠償、兒童照顧者及中風復康索償，若被保人於確診日起計14天內身故不賠，持續癌症及即時支援按合約所指上次癌症報告遞交日起計14天內身故不賠。",
+          "item": "所有計劃均適用：多重嚴重疾病、兒童照顧者及中風復康索償，若被保人於確診日起14天內（包括確診日）身故不賠。持續癌症及即時支援則按合約所指緊接上次遞交癌症報告日起14天內（包括遞交日）身故不賠。",
           "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=38",
           "page": 38,
           "status": "literal-match",
@@ -358313,7 +359386,7 @@
         {
           "kind": "citation",
           "index": 30,
-          "item": "深切治療連複雜手術港澳境內及境外上限。",
+          "item": "第33頁※列出兩地金額，第29頁符號在愛寶保活產後60天減額旁，適用範圍須核實。",
           "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=33",
           "page": 33,
           "status": "literal-match",
@@ -358538,7 +359611,7 @@
         {
           "kind": "citation",
           "index": 55,
-          "item": "所有計劃均適用：增值權益附加條款須核保，不適用於10年繳費期，另有拒絕及終止條件。",
+          "item": "所有計劃均適用：增值權益附加條款須核保，10年繳費不適用，拒絕該年增額須最遲於相關保單週年日後30天內書面通知。以下最早發生時終止：連拒兩次、15／20／25年繳費分別於第6／11／16個保單週年日前一天、65歲指定週年日、非嚴重或嚴重疾病賠償應付、基本計劃繳清。",
           "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=44",
           "page": 44,
           "status": "literal-match",
@@ -359045,6 +360118,177 @@
           "item": "條款對照：兩個計劃 · 註30：第10個週年日及應扣款項",
           "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=43",
           "page": 43,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "條款對照：第11項註明上限不計即時支援、中風復康及其他列明給付。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=41",
+          "page": 41,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "所有計劃均適用：指定嚴重手術若直接或間接源自或涉及另一非嚴重疾病，只按該非嚴重疾病賠償。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=41",
+          "page": 41,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "條款對照：非嚴重疾病及早期風險已付及應付合計達保額100%後的限制。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=40",
+          "page": 40,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "條款對照：1,200%為多重與持續癌症合計，分類次數包括首次嚴重疾病賠償。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=41",
+          "page": 41,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "所有計劃均適用：持續癌症的治療須符合定義，純紓緩治療及荷爾蒙療法不計。末期癌症確認須專科醫生認為癌症無法治癒或控制且極可能在365日內致死，並獲公司接納。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=42",
+          "page": 42,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "條款對照：累計給付限制、持有人年齡及身故後保費豁免時段。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "條款對照：第29頁※位置：愛寶保活產後60天內嚴重疾病減額。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "條款對照：內地認可醫院的定義。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=44",
+          "page": 44,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "愛唯守危疾保險（升級版）：保單日期或復效日期（較後者）起60天內出現受保疾病或特殊教育需要的病徵（即使未求醫）、接受治療、藥物或檢查或確診，適用於此條的指定保障不賠；愛唯守危疾保險（升級版）– 愛寶保：復效日期起60天內出現受保疾病或特殊教育需要的病徵（即使未求醫）、接受治療、藥物或檢查或確診，適用於此條的指定保障不賠。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "所有計劃均適用：列明保障不賠由已存在狀況、HIV相關疾病、自傷或自殺、酒精或非醫生處方藥物中毒、犯罪行為或乘搭飛機直接或間接導致的受保疾病或特殊教育需要。輸血或職業感染愛滋病／HIV、商用飛機付費乘客或在機上工作的機組人員有例外。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "所有計劃均適用：多重嚴重疾病、兒童照顧者及中風復康索償，若被保人於確診日起14天內（包括確診日）身故不賠。持續癌症及即時支援則按合約所指緊接上次遞交癌症報告日起14天內（包括遞交日）身故不賠。",
+          "source": "/docs/brochures/critical-illness-axa-hk-en.pdf#page=38",
+          "page": 38,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "表二A的指定計劃、繳費年期及回贈月數。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "推廣期由2026年9月28日至12月31日。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "獎賞二A申請及繕發日期、年繳及年期限制。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "一次性回贈的實際百分比。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "發放時保額、核保加費及徵費處理。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "仍須生效及繳清到期保費，提前終止會失去回贈或收回未用額。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "發放時仍須年繳，存入保費儲備金戶口後只可抵第二年及其後保費。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "冷靜期取消再投保限制。",
+          "source": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf#page=19",
+          "page": 19,
           "status": "literal-match",
           "flags": []
         }
@@ -371760,11 +373004,12 @@
         "https://www.axa.com.hk/zh/pdf?smartprotect-plus-product-brochure-direct-zh",
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbw8rpReVYa4d5n_H797bAPP-SmartProtectPlus-Policy-DirectOnline--APP0523O_V1-N-H797b-.pdf",
         "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual",
-        "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=share"
+        "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=share",
+        "https://www.axa.com.hk/zh/smart-protect-plus-application-eligibility"
       ],
       "counts": {
-        "literal-match": 115,
-        "external-only": 5
+        "literal-match": 185,
+        "external-only": 8
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -371943,7 +373188,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "Lite Plan（個人保障）：每名受保人有獨立限額；Basic Plan（個人保障）：每名受保人有獨立限額；Basic Plan（共享保障）：各項按每段受保期或每宗意外之適用限額由所有受保人共享，合資格索償以先到先得處理，續保後恢復原有限額。",
+          "item": "Lite Plan（個人保障）：每名受保人有獨立限額；Basic Plan（個人保障）：每名受保人有獨立限額；Basic Plan（共享保障）：每日分項限額逐人計，其餘按每段受保期或每宗意外之適用限額由所有受保人共享，合資格索償以先到先得處理，續保後恢復原有限額。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -371961,7 +373206,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "所有計劃均適用：不保故意自殘、自殺或企圖自殺、疾病及已有情況，意外割傷或傷口引致感染有列明例外，醫療或手術須因受保傷害而必需。",
+          "item": "所有計劃均適用：一般不保持有人或受保人違法、故意涉險（救人例外）、自傷、自殺或企圖自殺、疾病及已有情況。意外割傷或傷口引致感染有列明例外，醫療或手術須因受保傷害而必要，為美觀而整容即使因燒傷也不保。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -371979,7 +373224,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "所有計劃均適用：一般不保警務、消防、軍事、戰爭、核輻射及罷工暴動騷亂，後者被動風險有例外，亦不保職業或可獲酬運動及跑步以外競速。",
+          "item": "所有計劃均適用：一般不保警務、消防、軍事、戰爭、核輻射及罷工暴動騷亂，後者被動風險有例外，亦不保職業或可獲酬運動及徒步以外競速。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -371997,7 +373242,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "所有計劃均適用：大流行直接或間接引致的損失不保。",
+          "item": "所有計劃均適用：世界衞生組織宣布的大流行直接或間接引致的損失不保。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -372150,7 +373395,7 @@
         {
           "kind": "citation",
           "index": 25,
-          "item": "Basic Plan（個人保障）：意外醫療限意外日起連續12個月實際合理必需費用，食物中毒須有公開新聞報道並在香港產生醫療費；Basic Plan（共享保障）：意外醫療限意外日起連續12個月實際合理必需費用，食物中毒須有公開新聞報道並在香港產生醫療費。",
+          "item": "Basic Plan（個人保障）：意外醫療限意外起連續12個月實際合理必需費用，英文第2節要求食物中毒事件在香港發生並有公開新聞報道，中文譯本寫在香港產生醫療費，歧異以英文為準；Basic Plan（共享保障）：意外醫療限意外起連續12個月實際合理必需費用，英文第2節要求食物中毒事件在香港發生並有公開新聞報道，中文譯本寫在香港產生醫療費，歧異以英文為準。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -372159,7 +373404,7 @@
         {
           "kind": "citation",
           "index": 26,
-          "item": "Basic Plan（個人保障）：意外醫療不包無醫療需要的私家房額外費用、條款所列非本地醫生諮詢或治療、自療及為親屬診治等，須有正式收據；Basic Plan（共享保障）：意外醫療不包無醫療需要的私家房額外費用、條款所列非本地醫生諮詢或治療、自療及為親屬診治等，須有正式收據。",
+          "item": "Basic Plan（個人保障）：意外醫療不包括非必需單人房差價、條款所列非當地醫生的診治及由本人或受保人親屬等提供的治療，索償須有正式收據；Basic Plan（共享保障）：意外醫療不包括非必需單人房差價、條款所列非當地醫生的診治及由本人或受保人親屬等提供的治療，索償須有正式收據。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -372177,7 +373422,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "Basic Plan（個人保障）：長者骨折須骨科醫生書面證明及影像報告，按受傷部位賠15%至100%，多項合共不超過100%；Basic Plan（共享保障）：長者骨折須骨科醫生書面證明及影像報告，按受傷部位賠15%至100%，多項合共不超過100%。",
+          "item": "Basic Plan（個人保障）：長者骨折須骨科醫生書面證明及影像，骨盆100%、足跟50%、頭骨／鎖骨／上肢／肘／腕40%、下顎30%、脊椎骨／肩胛骨／胸骨／手／足20%、上顎／顴骨／鼻／肋骨／尾骨／趾／指15%，多項合共不超過100%；Basic Plan（共享保障）：長者骨折須骨科醫生書面證明及影像，骨盆100%、足跟50%、頭骨／鎖骨／上肢／肘／腕40%、下顎30%、脊椎骨／肩胛骨／胸骨／手／足20%、上顎／顴骨／鼻／肋骨／尾骨／趾／指15%，多項合共不超過100%。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -372195,7 +373440,7 @@
         {
           "kind": "citation",
           "index": 30,
-          "item": "Basic Plan（個人保障）：住院現金：不足連續5日不賠，超過連續5日由首日起計，正好5日條文未明列，須向安盛核對；Basic Plan（共享保障）：住院現金：不足連續5日不賠，超過連續5日由首日起計，正好5日條文未明列，須向安盛核對。",
+          "item": "Basic Plan（個人保障）：住院現金：不足連續5日不賠，超過連續5日由首日起計，正好5日條文未明列，須向安盛核對。住院病人須有主診醫生證明及至少一天住院食宿費；Basic Plan（共享保障）：住院現金：不足連續5日不賠，超過連續5日由首日起計，正好5日條文未明列，須向安盛核對。住院病人須有主診醫生證明及至少一天住院食宿費。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -372222,7 +373467,7 @@
         {
           "kind": "citation",
           "index": 33,
-          "item": "Basic Plan（個人保障）：復康輔助器材須已獲相應永久傷殘最高賠償，按醫囑在香港住所或車輛加裝設備等另有條件；Basic Plan（共享保障）：復康輔助器材須已獲相應永久傷殘最高賠償，按醫囑在香港住所或車輛加裝設備等另有條件。",
+          "item": "Basic Plan（個人保障）：復康輔行工具須意外永久傷殘並符合第1.1(b)節最高賠額應付條件，按醫囑於香港住所或車輛為輔行工具安裝設備等，另有車主及院舍限制；Basic Plan（共享保障）：復康輔行工具須意外永久傷殘並符合第1.1(b)節最高賠額應付條件，按醫囑於香港住所或車輛為輔行工具安裝設備等，另有車主及院舍限制。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -372357,7 +373602,7 @@
         {
           "kind": "citation",
           "index": 48,
-          "item": "直銷保單徵費按適用比率收取；示例顯示是否已含徵費須另核。",
+          "item": "香港保單須付徵費。此處試算取用官網明列含徵費的總額，與小冊子年費表分開。",
           "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -372465,7 +373710,7 @@
         {
           "kind": "citation",
           "index": 60,
-          "item": "Basic Plan（個人保障）：自選體育運動不保潛水深度超過40米等指定活動；Basic Plan（共享保障）：自選體育運動不保潛水深度超過40米等指定活動。",
+          "item": "Basic Plan（個人保障）：自選體育不保潛水深度超過40米、海拔超過5,000米的運動、器材自然損耗等，大流行期間涉及強制隔離或違反自我隔離規定的指定運動意外也不保；Basic Plan（共享保障）：自選體育不保潛水深度超過40米、海拔超過5,000米的運動、器材自然損耗等，大流行期間涉及強制隔離或違反自我隔離規定的指定運動意外也不保。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=24",
           "page": 24,
           "status": "literal-match",
@@ -372555,7 +373800,7 @@
         {
           "kind": "citation",
           "index": 70,
-          "item": "Basic Plan（個人保障）：自選體育須符合條款，非職業運動時心臟驟停，12個月內因此死亡並有指定死因診斷，按意外死亡保障處理；Basic Plan（共享保障）：自選體育須符合條款，非職業運動時心臟驟停，12個月內因此死亡並有指定死因診斷，按意外死亡保障處理。",
+          "item": "Basic Plan（個人保障）：自選體育下非職業運動時心臟驟停，連續12個月內因此死亡並符合列明死因診斷，按意外死亡處理，從額外增加25%的第1.1節保額扣除，不是另一筆獨立保額；Basic Plan（共享保障）：自選體育下非職業運動時心臟驟停，連續12個月內因此死亡並符合列明死因診斷，按意外死亡處理，從額外增加25%的第1.1節保額扣除，不是另一筆獨立保額。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=24",
           "page": 24,
           "status": "literal-match",
@@ -372573,7 +373818,7 @@
         {
           "kind": "citation",
           "index": 72,
-          "item": "所有計劃均適用：受保期一年，適用時可按年或按月支付，要改繳付方式須最少90日前書面通知。",
+          "item": "所有計劃均適用：受保期一年，適用時可按年或按月支付，要改繳付方式須最少90日前書面通知，收到通知後下一受保期才生效。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=25",
           "page": 25,
           "status": "literal-match",
@@ -372636,7 +373881,7 @@
         {
           "kind": "citation",
           "index": 79,
-          "item": "條款對照：連續12個月內的實際合理必需費用，食物中毒須有公開報道且醫療費在港產生。 · 醫療時限及食物中毒",
+          "item": "條款對照：中文譯本指在港產生的醫療費，英文版要求食物中毒事件在港發生及有公開報道，以英文為準。",
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -372847,6 +374092,663 @@
           "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=24",
           "page": 24,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "基本計劃年度主要保障價目。共享欄為組合中的費率，並非單人可買的保單總價。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "共享保障下只收一名子女的保費。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "可選全年一次繳付或按月分12期，徵費及分攤可令每期不同。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "條款對照：英文傷殘表第7項比例欄空白，不能挪用上下行數字。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "條款對照：第7項中文列100%，英文對應格沒有數字。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "條款對照：中文譯本只供參考，歧異以英文為準。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=31",
+          "page": 31,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "所有計劃均適用：傷殘表第9至11項：雙耳或單耳永久完全失聰分別75%或20%，永久失語、單眼永久完全喪失晶體各50%。第12至15項左右手比例有別，慣用左手者對調。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "所有計劃均適用：傷殘表第9至11項：雙耳或單耳永久完全失聰分別75%或20%，永久失語、單眼永久完全喪失晶體各50%。第12至15項左右手比例有別，慣用左手者對調。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "所有計劃均適用：傷殘表第9至11項：雙耳或單耳永久完全失聰分別75%或20%，永久失語、單眼永久完全喪失晶體各50%。第12至15項左右手比例有別，慣用左手者對調。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "所有計劃均適用：腳趾喪失或永久完全失用：單足全部20%，大趾兩節7.5%、一節5%，其他單趾3%。表列腿骨或膝蓋骨骨折不癒合15%，腿短至少5厘米10%。第1至18項以外永久傷殘由安盛酌定。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "所有計劃均適用：受傷前部分失能的肢體或器官按意外所致程度酌定，原已完全失能者不賠該項。相同肢體及其指趾同時符合時只賠肢體。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "所有計劃均適用：受傷前部分失能的肢體或器官按意外所致程度酌定，原已完全失能者不賠該項。相同肢體及其指趾同時符合時只賠肢體。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "所有計劃均適用：意外後無法避免暴露於自然環境而直接身故有延伸保障。一般失蹤不推定身故，特定乘搭船舶或飛機全損失事屬例外，領款人須簽署日後發現在生等情況下的退款承諾。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "條款對照：第1.1節專科證明、連續時間及維生要求。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "條款對照：英文第1.2節：付費乘客上落或乘車、私人及租用汽車、企圖搶劫及其他觸發情況。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "條款對照：優先英文版：食物中毒事件發生地及新聞報道要求。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "條款對照：中英文歧異以英文為準。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=31",
+          "page": 31,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "Basic Plan（個人保障）：意外醫療限意外起連續12個月實際合理必需費用，英文第2節要求食物中毒事件在香港發生並有公開新聞報道，中文譯本寫在香港產生醫療費，歧異以英文為準；Basic Plan（共享保障）：意外醫療限意外起連續12個月實際合理必需費用，英文第2節要求食物中毒事件在香港發生並有公開新聞報道，中文譯本寫在香港產生醫療費，歧異以英文為準。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "Basic Plan（個人保障）：意外醫療限意外起連續12個月實際合理必需費用，英文第2節要求食物中毒事件在香港發生並有公開新聞報道，中文譯本寫在香港產生醫療費，歧異以英文為準；Basic Plan（共享保障）：意外醫療限意外起連續12個月實際合理必需費用，英文第2節要求食物中毒事件在香港發生並有公開新聞報道，中文譯本寫在香港產生醫療費，歧異以英文為準。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=31",
+          "page": 31,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "條款對照：第2節區分每宗意外及每段受保期限額。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "條款對照：共享保障的每日分項上限逐人計。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "條款對照：英文版為超過80歲才採HK$20,000上限。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "Basic Plan（個人保障）：長者骨折須骨科醫生書面證明及影像，骨盆100%、足跟50%、頭骨／鎖骨／上肢／肘／腕40%、下顎30%、脊椎骨／肩胛骨／胸骨／手／足20%、上顎／顴骨／鼻／肋骨／尾骨／趾／指15%，多項合共不超過100%；Basic Plan（共享保障）：長者骨折須骨科醫生書面證明及影像，骨盆100%、足跟50%、頭骨／鎖骨／上肢／肘／腕40%、下顎30%、脊椎骨／肩胛骨／胸骨／手／足20%、上顎／顴骨／鼻／肋骨／尾骨／趾／指15%，多項合共不超過100%。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "條款對照：共享的每日額按人計，子女及長者只續付至較高限額的差額。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "條款對照：住院病人定義包括有醫生證明需要住院及最少一天食宿費。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "條款對照：英文列少於及超過五天兩種情況，沒有列明正好五天。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "Lite Plan（個人保障）：每名受保人有獨立限額；Basic Plan（個人保障）：每名受保人有獨立限額；Basic Plan（共享保障）：每日分項限額逐人計，其餘按每段受保期或每宗意外之適用限額由所有受保人共享，合資格索償以先到先得處理，續保後恢復原有限額。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "Basic Plan（個人保障）：復康輔行工具須意外永久傷殘並符合第1.1(b)節最高賠額應付條件，按醫囑於香港住所或車輛為輔行工具安裝設備等，另有車主及院舍限制；Basic Plan（共享保障）：復康輔行工具須意外永久傷殘並符合第1.1(b)節最高賠額應付條件，按醫囑於香港住所或車輛為輔行工具安裝設備等，另有車主及院舍限制。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "Basic Plan（個人保障）：復康輔行工具須意外永久傷殘並符合第1.1(b)節最高賠額應付條件，按醫囑於香港住所或車輛為輔行工具安裝設備等，另有車主及院舍限制；Basic Plan（共享保障）：復康輔行工具須意外永久傷殘並符合第1.1(b)節最高賠額應付條件，按醫囑於香港住所或車輛為輔行工具安裝設備等，另有車主及院舍限制。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "條款對照：車輛須受保人或直系家人所有，指定安老院輔具及安裝開支不保。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "條款對照：可申請年假的家人、僱傭限制及每次首兩天的處理。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "條款對照：第3.5(a)節輔導的醫囑、報告及施虐人除外，非第3.5(b)節。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 135,
+          "item": "條款對照：第3.5(b)節另聘外傭的僱傭、同住、解僱、中介及證明。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 136,
+          "item": "所有計劃均適用：受虐者的創傷或心理諮詢費：若施虐者為持有人、本保單任何受保人或受虐受保人的直系家人，則不賠該項。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 137,
+          "item": "條款對照：在港工作、轉職原因及終止受僱證明。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 138,
+          "item": "條款對照：第三者損失、訟費及開支同意要求。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 139,
+          "item": "條款對照：未獲書面同意承認責任或和解不賠。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 140,
+          "item": "條款對照：暫時完全傷殘的起算、持續性及少於6期轉永久的規則。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 141,
+          "item": "條款對照：第7.2節所需的賬單、機構及租金例外。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 142,
+          "item": "條款對照：暫時完全傷殘的整段、等候期及連續性。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 143,
+          "item": "Basic Plan（個人保障）：收入及付款保障：自僱者須交收入紀錄連強積金結單或報稅紀錄，暫時完全傷殘須醫生報告。；Basic Plan（共享保障）：收入及付款保障：自僱者須交收入紀錄連強積金結單或報稅紀錄，暫時完全傷殘須醫生報告。。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 144,
+          "item": "Basic Plan（個人保障）：暫時完全傷殘須於意外起12個月內開始，不能履行原有工作或業務的任何職務，受保期內受醫生定期照顧不少於30天。；Basic Plan（共享保障）：暫時完全傷殘須於意外起12個月內開始，不能履行原有工作或業務的任何職務，受保期內受醫生定期照顧不少於30天。。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 145,
+          "item": "條款對照：自有器材的範圍及不包括項目，運動服裝另有定義。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 146,
+          "item": "Basic Plan（個人保障）：自選體育下非職業運動時心臟驟停，連續12個月內因此死亡並符合列明死因診斷，按意外死亡處理，從額外增加25%的第1.1節保額扣除，不是另一筆獨立保額；Basic Plan（共享保障）：自選體育下非職業運動時心臟驟停，連續12個月內因此死亡並符合列明死因診斷，按意外死亡處理，從額外增加25%的第1.1節保額扣除，不是另一筆獨立保額。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 147,
+          "item": "Basic Plan（個人保障）：住院現金：不足連續5日不賠，超過連續5日由首日起計，正好5日條文未明列，須向安盛核對。住院病人須有主診醫生證明及至少一天住院食宿費；Basic Plan（共享保障）：住院現金：不足連續5日不賠，超過連續5日由首日起計，正好5日條文未明列，須向安盛核對。住院病人須有主診醫生證明及至少一天住院食宿費。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 148,
+          "item": "所有計劃均適用：受保期一年，適用時可按年或按月支付，要改繳付方式須最少90日前書面通知，收到通知後下一受保期才生效。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 149,
+          "item": "所有計劃均適用：持有人須年滿18歲。受保人須為香港居民及屬本人、配偶或伴侶、子女、獨立子女、父母、配偶父母或所列繼親，個人保障也有關係限制。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 150,
+          "item": "所有計劃均適用：持有人須年滿18歲。受保人須為香港居民及屬本人、配偶或伴侶、子女、獨立子女、父母、配偶父母或所列繼親，個人保障也有關係限制。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 151,
+          "item": "所有計劃均適用：持有人須年滿18歲。受保人須為香港居民及屬本人、配偶或伴侶、子女、獨立子女、父母、配偶父母或所列繼親，個人保障也有關係限制。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 152,
+          "item": "所有計劃均適用：伴侶是以相等於婚姻的關係同住者，不限性別。保單另定義18至23歲已婚或非全日制學生的獨立子女，適用費率及網上資格須確認。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 153,
+          "item": "所有計劃均適用：伴侶是以相等於婚姻的關係同住者，不限性別。保單另定義18至23歲已婚或非全日制學生的獨立子女，適用費率及網上資格須確認。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 154,
+          "item": "所有計劃均適用：保單持有人身故時整份保單立即終止。首期保費未付則自起保日起無效，已付至少一期後欠繳則由欠繳該期到期日起終止。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 155,
+          "item": "所有計劃均適用：年繳持有人取消須提前30日書面通知，當期未曾亦不會索償才按未用期比例退費，最低保費可不退。安盛亦可提前30日通知取消。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 156,
+          "item": "所有計劃均適用：月繳持有人書面取消，收件後下一到期日生效，最遲再下一到期日。安盛通知取消須在通知後不少於30天的下次到期日生效，兩者已繳保費可不退。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 157,
+          "item": "所有計劃均適用：職業改變須於合理時間內書面通知，升至較高風險職業可被加費或取消。與持有人關係改變須於續保前書面通知更改保障，否則可能不退續期保費或拒賠。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 158,
+          "item": "所有計劃均適用：職業改變須於合理時間內書面通知，升至較高風險職業可被加費或取消。與持有人關係改變須於續保前書面通知更改保障，否則可能不退續期保費或拒賠。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 159,
+          "item": "所有計劃均適用：身故給付付予受保人遺產，除個人責任及另經接受的書面指示外，其他給付一般付予持有人。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 160,
+          "item": "所有計劃均適用：一般不保持有人或受保人違法、故意涉險（救人例外）、自傷、自殺或企圖自殺、疾病及已有情況。意外割傷或傷口引致感染有列明例外，醫療或手術須因受保傷害而必要，為美觀而整容即使因燒傷也不保。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 161,
+          "item": "所有計劃均適用：一般不保警務、消防、軍事、戰爭、核輻射及罷工暴動騷亂，後者被動風險有例外，亦不保職業或可獲酬運動及徒步以外競速。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 162,
+          "item": "所有計劃均適用：世界衞生組織宣布的大流行直接或間接引致的損失不保。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 163,
+          "item": "所有計劃均適用：一般身體或健康檢查、非醫療必需的檢查或治療等不保，涉及指定國際制裁或限制的保障及付款亦受限。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 164,
+          "item": "所有計劃均適用：一般身體或健康檢查、非醫療必需的檢查或治療等不保，涉及指定國際制裁或限制的保障及付款亦受限。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 165,
+          "item": "Basic Plan（個人保障）：意外醫療不包括非必需單人房差價、條款所列非當地醫生的診治及由本人或受保人親屬等提供的治療，索償須有正式收據；Basic Plan（共享保障）：意外醫療不包括非必需單人房差價、條款所列非當地醫生的診治及由本人或受保人親屬等提供的治療，索償須有正式收據。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 166,
+          "item": "Basic Plan（個人保障）：自選體育不保潛水深度超過40米、海拔超過5,000米的運動、器材自然損耗等，大流行期間涉及強制隔離或違反自我隔離規定的指定運動意外也不保；Basic Plan（共享保障）：自選體育不保潛水深度超過40米、海拔超過5,000米的運動、器材自然損耗等，大流行期間涉及強制隔離或違反自我隔離規定的指定運動意外也不保。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 167,
+          "item": "Basic Plan（個人保障）：自選體育不保潛水深度超過40米、海拔超過5,000米的運動、器材自然損耗等，大流行期間涉及強制隔離或違反自我隔離規定的指定運動意外也不保；Basic Plan（共享保障）：自選體育不保潛水深度超過40米、海拔超過5,000米的運動、器材自然損耗等，大流行期間涉及強制隔離或違反自我隔離規定的指定運動意外也不保。",
+          "source": "/docs/brochures/axa-hk-smartprotect-plus-direct-n-h797b.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 168,
+          "item": "Lite Plan（個人保障）：直銷主要保障標準年費（港元，未計徵費），成人職業第1／2類 365、第3類 547.50，子女 365，長者第1／2類 600、第3類 900。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 169,
+          "item": "Basic Plan（個人保障）：直銷每人主要保障標準年費（港元，未計優惠及徵費），成人第1／2類 1,218、第3類 1,827，子女1,008，長者第1／2類 2,206、第3類 3,309；Basic Plan（共享保障）：直銷主要保障標準年費（港元，未計優惠及徵費），成人第1／2類 966、第3類 1,449，子女798（只收一名），長者第1／2類 1,764、第3類 2,646。最少2人，以上不是全單合計。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 170,
+          "item": "Basic Plan（個人保障）：直銷每人主要保障標準年費（港元，未計優惠及徵費），成人第1／2類 1,218、第3類 1,827，子女1,008，長者第1／2類 2,206、第3類 3,309；Basic Plan（共享保障）：直銷主要保障標準年費（港元，未計優惠及徵費），成人第1／2類 966、第3類 1,449，子女798（只收一名），長者第1／2類 1,764、第3類 2,646。最少2人，以上不是全單合計。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 171,
+          "item": "Basic Plan（個人保障）：直銷自選年費（港元，未計優惠及徵費）：成人第1／2類及第3類收入保障分別 2,025及3,834，付款保障分別3,227及6,129，成人或子女體育運動210；Basic Plan（共享保障）：直銷自選年費（港元，未計優惠及徵費）：成人第1／2類及第3類收入保障分別1,310及2,484，付款保障分別 2,093及3,983，成人或子女體育運動172。共享合資格受保人須同選，並非全單合計。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 172,
+          "item": "Basic Plan（個人保障）：直銷自選年費（港元，未計優惠及徵費）：成人第1／2類及第3類收入保障分別 2,025及3,834，付款保障分別3,227及6,129，成人或子女體育運動210；Basic Plan（共享保障）：直銷自選年費（港元，未計優惠及徵費）：成人第1／2類及第3類收入保障分別1,310及2,484，付款保障分別 2,093及3,983，成人或子女體育運動172。共享合資格受保人須同選，並非全單合計。",
+          "source": "/docs/brochures/axa-smartprotect-app-0625-direct.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 173,
+          "item": "所有計劃均適用：網上申請人須為18歲或以上香港居民，每單最多10人。投保資格頁列的子女為6個月至17歲或18至23歲未婚全日制學生，未列保單另定義的獨立子女，投保前須核對渠道。",
+          "source": "https://www.axa.com.hk/zh/smart-protect-plus-application-eligibility",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 174,
+          "item": "所有計劃均適用：網上申請人須為18歲或以上香港居民，每單最多10人。投保資格頁列的子女為6個月至17歲或18至23歲未婚全日制學生，未列保單另定義的獨立子女，投保前須核對渠道。",
+          "source": "https://www.axa.com.hk/zh/smart-protect-plus-application-eligibility",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 175,
+          "item": "所有計劃均適用：網上申請人須為18歲或以上香港居民，每單最多10人。投保資格頁列的子女為6個月至17歲或18至23歲未婚全日制學生，未列保單另定義的獨立子女，投保前須核對渠道。",
+          "source": "https://www.axa.com.hk/zh/smart-protect-plus-application-eligibility",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -382773,11 +384675,13 @@
         "https://www.axa.com.hk/imotor-product-coverage-zh",
         "https://www.axa.com.hk/imotor-optional-cover-zh",
         "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRb88rpReVYa4eX0_H424VC1-AXAiMotor-Policy-bilingual--VC11122-B_V1-N-H424-.pdf",
-        "https://www.axa.com.hk/en/imotor/quotation"
+        "https://www.axa.com.hk/en/imotor/quotation",
+        "https://www.axa.com.hk/imotor-faq-zh",
+        "https://www.axa.com.hk/zh/imotor/quotation"
       ],
       "counts": {
-        "literal-match": 76,
-        "external-only": 1
+        "literal-match": 131,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -382983,7 +384887,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "第三者責任保險：不適用；綜合保險：車損涉及非記名、25歲以下或持正式牌不足兩年司機，以及停泊損毀等可能另有墊底費，盜竊另計，累計與例外見第8段。",
+          "item": "第三者責任保險：不適用；綜合保險：車損涉及非記名、未滿25歲或持正式牌不足兩年司機，以及停泊損毀等可能另有墊底費，盜竊另計，累計與例外見第8段。",
           "source": "/docs/brochures/motor-axa-hk.pdf#page=18",
           "page": 18,
           "status": "literal-match",
@@ -382992,7 +384896,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "所有計劃均適用：使用限社交、家庭、遊樂或受保人業務／職業，出租載客、賽車、車速測試或汽車貿易等不適用，除非實際保單另有有效批單。",
+          "item": "所有計劃均適用：使用限社交、家庭、遊樂或受保人的業務／職業。出租或收取報酬、賽車、配速、可靠性測試、車速測試及汽車貿易用途不適用，除非另有有效批單。",
           "source": "/docs/brochures/motor-axa-hk.pdf#page=17",
           "page": 17,
           "status": "literal-match",
@@ -383010,7 +384914,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "第三者責任保險：不適用；綜合保險：電動車電池固有缺陷、設計錯誤、機械或電子損壞、超負荷、不當改裝維修及非原廠設備兼容性等造成的損失受第7.2段排除。",
+          "item": "第三者責任保險：不適用；綜合保險：電動車的車輛及／或電池損失，如直接或間接由固有缺陷、設計錯誤、機械及電氣失調或超負荷、清潔、改動或改裝、修理或保養、誤用或違反車廠指示，或與非車廠供應或安裝的配件、設備、軟件或系統等相容性問題引致，受第7.2段排除，不限於不當維修。",
           "source": "/docs/brochures/motor-axa-hk.pdf#page=18",
           "page": 18,
           "status": "literal-match",
@@ -383217,7 +385121,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "所有計劃均適用：第三者財損涉及非記名、未滿25歲或持正式牌不足兩年司機，可另加墊底費。",
+          "item": "所有計劃均適用：第三者財損非記名、未滿25歲或持正式牌不足兩年可另加墊底費。FAQ 例子把三項跟適用基本額累加，但第13.4.1段只列基本、非記名及年輕司機，未列第13.3.3新牌一項，實際累計須核對承保表。",
           "source": "/docs/brochures/motor-axa-hk.pdf#page=20",
           "page": 20,
           "status": "literal-match",
@@ -383473,6 +385377,519 @@
           "source": "/docs/brochures/motor-axa-hk.pdf#page=25",
           "page": 25,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "第18.10段最低保費HK$500，不包括香港汽車保險局附加費，並非本車報價。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "保障、附加項目、車輛與駕駛者會影響保費，續保價不保證。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "所有計劃均適用：安盛直銷 FAQ 列明投保人須為持有有效香港身份證及香港駕駛執照的香港居民。投保時尚欠車輛登記號碼的，須於投保後14天內補交。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：安盛直銷 FAQ 列明投保人須為持有有效香港身份證及香港駕駛執照的香港居民。投保時尚欠車輛登記號碼的，須於投保後14天內補交。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "所有計劃均適用：申請及獲接納在同一天，保單只由安盛接納申請時生效。受保司機包括按受保人指示或獲准駕駛的合資格人士，須符合駕駛執照及未被取消資格等定義。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "所有計劃均適用：申請及獲接納在同一天，保單只由安盛接納申請時生效。受保司機包括按受保人指示或獲准駕駛的合資格人士，須符合駕駛執照及未被取消資格等定義。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "所有計劃均適用：安盛 FAQ 列明已選計劃不可減少保障範圍，可另購附加保障。保費可調整，續保通知按 FAQ 在屆滿前最少一個月發出，不代表保證續保。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "所有計劃均適用：安盛 FAQ 列明已選計劃不可減少保障範圍，可另購附加保障。保費可調整，續保通知按 FAQ 在屆滿前最少一個月發出，不代表保證續保。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "所有計劃均適用：安盛 FAQ 列明已選計劃不可減少保障範圍，可另購附加保障。保費可調整，續保通知按 FAQ 在屆滿前最少一個月發出，不代表保證續保。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：最低保費HK$500（未計香港汽車保險局附加費）。雙方取消各須提前7天通知，受保人取消時須當期沒有出現索償並於取消日或之前交還有效保險證書才可按比例退費，受第18.6段HK$500限制。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：最低保費HK$500（未計香港汽車保險局附加費）。雙方取消各須提前7天通知，受保人取消時須當期沒有出現索償並於取消日或之前交還有效保險證書才可按比例退費，受第18.6段HK$500限制。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "所有計劃均適用：最低保費HK$500（未計香港汽車保險局附加費）。雙方取消各須提前7天通知，受保人取消時須當期沒有出現索償並於取消日或之前交還有效保險證書才可按比例退費，受第18.6段HK$500限制。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "所有計劃均適用：可能索償須立即書面通知安盛並提供詳情，收到索償或法律文件須立即通知或轉交。盜竊或其他涉罪事故須即時報警並合作。FAQ 寫意外七天內通知，不能當作保單第18.3段容許延遲申報的期限。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "所有計劃均適用：可能索償須立即書面通知安盛並提供詳情，收到索償或法律文件須立即通知或轉交。盜竊或其他涉罪事故須即時報警並合作。FAQ 寫意外七天內通知，不能當作保單第18.3段容許延遲申報的期限。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：未先獲安盛書面同意不得承認責任、作出要約、承諾、付款或賠償。須配合處理抗辯、和解或追討。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：保單第18.8段列明先行仲裁及時限：若安盛拒絕承擔責任，按該段須在拒絕日起12個曆月內將索償提交仲裁，否則按條款視為放棄。實際權利須按適用法律確認。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：每宗事故可包括源於同一成因的一連串事件。第三者限額包括索償方訟費及書面同意的其他費用等，同一事件多名受償人合計受限，不按車數或人數倍增。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：每宗事故可包括源於同一成因的一連串事件。第三者限額包括索償方訟費及書面同意的其他費用等，同一事件多名受償人合計受限，不按車數或人數倍增。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "所有計劃均適用：第三者責任第12.2段不保因受僱而在受僱期間發生的傷亡，僱主限於提出彌償要求的人或該人的僱主，不是一概排除所有在職人士。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "所有計劃均適用：第三者財損不保要求彌償的人或其同住成員擁有、受託、看管或控制的財物，並對非由香港有管轄權法院首先作出的判決及適用墊底費設除外限制。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "所有計劃均適用：第三者責任不為已有其他保險彌償權者再作彌償。其他重疊保障一般按比例承擔。安盛因區內法律或香港汽車保險局協議必須支付保單原不承擔的款項，可按第14段要求即時償還。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "所有計劃均適用：第三者責任不為已有其他保險彌償權者再作彌償。其他重疊保障一般按比例承擔。安盛因區內法律或香港汽車保險局協議必須支付保單原不承擔的款項，可按第14段要求即時償還。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "所有計劃均適用：第三者責任不為已有其他保險彌償權者再作彌償。其他重疊保障一般按比例承擔。安盛因區內法律或香港汽車保險局協議必須支付保單原不承擔的款項，可按第14段要求即時償還。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "所有計劃均適用：事故或故障後若未修妥便行駛，由此擴大的損失、進一步損毀及第三者法律責任不保。車輛無人看管前須採取適當預防措施。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "條款對照：受僱期間因受僱引起傷亡的指定除外。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "條款對照：財產歸屬及保管限制，不只看事故金額。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "條款對照：同一宗事故多人共用限額。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "條款對照：原本淨購價按首次登記應課稅價值及已付首次登記稅計。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "條款對照：市值看意外前同廠同款相近車況、規格及車齡的替換成本。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "第三者責任保險：不適用；綜合保險：電動車的車輛及／或電池損失，如直接或間接由固有缺陷、設計錯誤、機械及電氣失調或超負荷、清潔、改動或改裝、修理或保養、誤用或違反車廠指示，或與非車廠供應或安裝的配件、設備、軟件或系統等相容性問題引致，受第7.2段排除，不限於不當維修。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：使用限社交、家庭、遊樂或受保人的業務／職業。出租或收取報酬、賽車、配速、可靠性測試、車速測試及汽車貿易用途不適用，除非另有有效批單。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "所有計劃均適用：第三者財損非記名、未滿25歲或持正式牌不足兩年可另加墊底費。FAQ 例子把三項跟適用基本額累加，但第13.4.1段只列基本、非記名及年輕司機，未列第13.3.3新牌一項，實際累計須核對承保表。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "所有計劃均適用：第三者財損非記名、未滿25歲或持正式牌不足兩年可另加墊底費。FAQ 例子把三項跟適用基本額累加，但第13.4.1段只列基本、非記名及年輕司機，未列第13.3.3新牌一項，實際累計須核對承保表。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "綜合保險：車損一般墊底費與非記名、年輕及新牌附加額按適用情況累計。盜竊或企圖盜竊另用盜竊墊底費，不再套第8.1及8.2段。非由先前意外引發的獨立火災、自燃、雷擊或爆炸亦不套該兩段。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "綜合保險：車損一般墊底費與非記名、年輕及新牌附加額按適用情況累計。盜竊或企圖盜竊另用盜竊墊底費，不再套第8.1及8.2段。非由先前意外引發的獨立火災、自燃、雷擊或爆炸亦不套該兩段。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "綜合保險：安盛可否決修理地點或維修商，若自選維修商報價看來不合理可另指定維修商。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "條款對照：自行授權維修仍有維修商及報價審批限制。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "條款對照：英文第15段受傷原因及合資格乘客。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "條款對照：第18.1段 Any One Event：HK$4,000。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "條款對照：第19.1段記名司機指定傷亡及每項給付。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "條款對照：第21.4段第三者自選保障的指定傷亡及每項給付。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：記名司機人身意外（第三者計劃僅限已加購）：直接或間接、全部或部分涉及蓄意自傷、自殺或企圖自殺、身體缺陷或虛弱，或受酒精或藥物影響時發生的意外，不付該項。須符合車輛用途限制。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：記名司機人身意外（第三者計劃僅限已加購）：直接或間接、全部或部分涉及蓄意自傷、自殺或企圖自殺、身體缺陷或虛弱，或受酒精或藥物影響時發生的意外，不付該項。須符合車輛用途限制。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "條款對照：拒絕換車或無同廠同款供應時回到一般條款。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "條款對照：保障何時終止、每日及合計限額和租車除外費用。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "條款對照：特許維修服務的額外項目，與一般拖車服務不同。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "條款對照：跨境自選的免費服務例外及拖車地區。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "條款對照：跨境墊底費、第三者責任除外與港珠澳大橋路段。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "條款對照：附加配件的除外及合規條件。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "條款對照：附加配件索償單據及證明。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "條款對照：英文第13.2段為超過兩年，並非滿兩年即符合。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "條款對照：另加保費的記名司機豁免限第13.1段。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "所有計劃均適用：自選保障表尾段號與現行條文不一致。以保單為準：第21.3段為記名司機第三者財產墊底費豁免，第21.4段為第三者保障另購的記名司機人身意外。",
+          "source": "/docs/brochures/axa-imotor-p-h702c.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "所有計劃均適用：自選保障表尾段號與現行條文不一致。以保單為準：第21.3段為記名司機第三者財產墊底費豁免，第21.4段為第三者保障另購的記名司機人身意外。",
+          "source": "/docs/brochures/motor-axa-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "所有計劃均適用：直銷 FAQ 列最多4名記名司機。中英文報價頁實測，投保人也駕駛時最多再加3名，不駕駛時最多填4名，並非本人另加4名。以承保表為準。",
+          "source": "/docs/brochures/axa-imotor-faq-p-h700c.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "所有計劃均適用：直銷 FAQ 列最多4名記名司機。中英文報價頁實測，投保人也駕駛時最多再加3名，不駕駛時最多填4名，並非本人另加4名。以承保表為準。",
+          "source": "https://www.axa.com.hk/en/imotor/quotation",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "所有計劃均適用：直銷 FAQ 列最多4名記名司機。中英文報價頁實測，投保人也駕駛時最多再加3名，不駕駛時最多填4名，並非本人另加4名。以承保表為準。",
+          "source": "https://www.axa.com.hk/zh/imotor/quotation",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -388831,11 +391248,14 @@
         "https://www.axa.com.hk/en/domestic-helper",
         "https://www.axa.com.hk/pdf?axa-helper-product-brochure-combined-direct-en",
         "https://www.axa.com.hk/axa-helper-policy-wording-b2c",
-        "https://www.axa.com.hk/zh/pdf?axa-helper-product-brochure-foreign-helper-direct-zh"
+        "https://www.axa.com.hk/zh/pdf?axa-helper-product-brochure-foreign-helper-direct-zh",
+        "https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm",
+        "https://www.fdh.labour.gov.hk/tc/employer_corner.html",
+        "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm"
       ],
       "counts": {
-        "literal-match": 85,
-        "external-only": 2
+        "literal-match": 114,
+        "external-only": 6
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -388996,7 +391416,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "所有計劃均適用：保單期內更換家傭須盡快書面通知保險公司，保障變更須按保單及保險公司要求處理。",
+          "item": "所有計劃均適用：保單期內影響保障的變更，包括更換家傭、家傭患病或出現身心缺損或虛弱等，須盡快書面通知安盛。",
           "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -389041,7 +391461,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "所有計劃均適用：個人責任不保僱主家中發生的意外，也不保香港以外意外、故意或惡意行為、受保人或家人及保管財物等，詳見第10項。",
+          "item": "所有計劃均適用：個人責任不保僱主家中發生的意外，也不保香港以外意外、食物及飲品中毒、故意或惡意行為、受保人或家人及保管財物等，詳見第10項。",
           "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=8",
           "page": 8,
           "status": "literal-match",
@@ -389419,7 +391839,7 @@
         {
           "kind": "citation",
           "index": 51,
-          "item": "所有計劃均適用：可能索償須盡快於30天內書面通知安盛，另有忠誠損失報警等個別期限。",
+          "item": "所有計劃均適用：可能引致索償的事故一般須於30天內書面通知安盛並詳述經過及傷情。立即轉交傳票或令狀，不可自行承認、否認第三者索償或與對方協議。個人意外另要求盡快且最遲3個月內書面通知，不宜等候或當作取代30天規定。忠誠損失另須於發現後24小時內報警。",
           "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=20",
           "page": 20,
           "status": "literal-match",
@@ -389621,6 +392041,303 @@
           "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=21",
           "page": 21,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "條款對照：英文冊子列條例及普通法。",
+          "source": "/docs/brochures/axa-smarthelper-plus-brochure.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "條款對照：英文第1項的責任、外遊及連費用限額。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "條款對照：Legislation 定義為事故時生效的《僱員補償條例》。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "條款對照：住院病人須經醫生確認必要且連續住院超過24小時。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "條款對照：日間手術另有定義。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "條款對照：醫生資格、執業範圍、表列中醫及親屬限制。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "條款對照：門診費第3項列醫生及跌打。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "條款對照：須屬必要及由合資格註冊牙醫提供。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "條款對照：英文要求休息日意外、身故或永久傷殘，列賠償比例、年度上限和受款人。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "條款對照：由生效日起分保單年度。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "條款對照：永久須連續12個月且屆時無改善希望。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "條款對照：完全傷殘的工作能力定義。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "條款對照：香港境外及因工作引起的死亡或受傷除外。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "條款對照：合約期滿前須遣返，身故及健康不適兩種計法。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "條款對照：正門及閘鎖屬年度總額內，僱主負舉證責任。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "所有計劃均適用：可能引致索償的事故一般須於30天內書面通知安盛並詳述經過及傷情。立即轉交傳票或令狀，不可自行承認、否認第三者索償或與對方協議。個人意外另要求盡快且最遲3個月內書面通知，不宜等候或當作取代30天規定。忠誠損失另須於發現後24小時內報警。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "所有計劃均適用：可能引致索償的事故一般須於30天內書面通知安盛並詳述經過及傷情。立即轉交傳票或令狀，不可自行承認、否認第三者索償或與對方協議。個人意外另要求盡快且最遲3個月內書面通知，不宜等候或當作取代30天規定。忠誠損失另須於發現後24小時內報警。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "所有計劃均適用：可能引致索償的事故一般須於30天內書面通知安盛並詳述經過及傷情。立即轉交傳票或令狀，不可自行承認、否認第三者索償或與對方協議。個人意外另要求盡快且最遲3個月內書面通知，不宜等候或當作取代30天規定。忠誠損失另須於發現後24小時內報警。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "所有計劃均適用：基本保障在續保日家傭年滿65歲即終止。續保時安盛可改保費、墊底費和條款，會盡合理努力提前30天書面通知，並非保證原價續保。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "所有計劃均適用：外傭一年及兩年保單，投保人可提前7天書面通知取消。安盛亦可按條款通知終止，第7天起生效。未到期部分按比例退款，最低保費HK$500，保期內有索償則不退。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "所有計劃均適用：已有狀況按初次保單生效日前已診斷、需治療、已發病或已出現徵狀等計，即使家傭不知情或未實際接受治療亦可包括。是否除外須分保障項目核對。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "所有計劃均適用：永久須持續12個月且屆時無改善希望，完全傷殘另按從事承保表所列業務或職業的能力界定。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "所有計劃均適用：永久須持續12個月且屆時無改善希望，完全傷殘另按從事承保表所列業務或職業的能力界定。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "所有計劃均適用：同一受保損失亦由其他保險承保時，安盛只按比例承擔。若安盛因法例必須支付原不須承擔的款項，投保人須償還。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：同一受保損失亦由其他保險承保時，安盛只按比例承擔。若安盛因法例必須支付原不須承擔的款項，投保人須償還。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：明知虛假或欺詐誇大索償可喪失全部保障。保單列香港英語仲裁條款，拒賠日起12個曆月內未按規定提交仲裁，該索償會被視作放棄，應及早處理。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：第1項僱員補償不保僅因協議增加的責任、塵肺病、間皮瘤或噪音引致失聰等。非僱員、遲付附加費、罰款、未充分通知安盛加入訴訟及若干境外判決等亦受限制。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：第1項僱員補償不保僅因協議增加的責任、塵肺病、間皮瘤或噪音引致失聰等。非僱員、遲付附加費、罰款、未充分通知安盛加入訴訟及若干境外判決等亦受限制。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：勞工處列明外傭僱主須投購僱員補償保險，涵蓋普通法責任。僱員不超過200人時每宗至少HK$100,000,000是法定最低投保額，並不代表僱主責任以此為限。",
+          "source": "https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "所有計劃均適用：勞工處列明外傭僱主須投購僱員補償保險，涵蓋普通法責任。僱員不超過200人時每宗至少HK$100,000,000是法定最低投保額，並不代表僱主責任以此為限。",
+          "source": "https://www.fdh.labour.gov.hk/tc/employer_corner.html",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "所有計劃均適用：標準合約下外傭在受僱期間不論是否因工生病或受傷，僱主均須提供免費醫療，包括診症、住院及牙科急診，外傭因私人理由自願離港期間除外。這項責任與保單報銷上限和除外條款不同。",
+          "source": "https://www.fdh.labour.gov.hk/tc/employer_corner.html",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：按保單第1項索償指引，表格2副本亦交安盛。向勞工處呈報是另一項責任，要按個案用表格2、2A或2B。工傷一般14天內，死亡7天內，逾期才獲悉事件則由知悉日起按相應時限計。",
+          "source": "/docs/brochures/axa-smarthelper-plus-policy-n-h849.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "所有計劃均適用：按保單第1項索償指引，表格2副本亦交安盛。向勞工處呈報是另一項責任，要按個案用表格2、2A或2B。工傷一般14天內，死亡7天內，逾期才獲悉事件則由知悉日起按相應時限計。",
+          "source": "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]

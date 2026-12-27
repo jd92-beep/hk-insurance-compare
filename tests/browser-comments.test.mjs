@@ -109,3 +109,31 @@ test("repaired source rows resolve to the same contract, role and relevant secti
     for (const index of indices) assert.ok(claims.some(e => e.index === index), p.id + " " + index);
   }
 });
+
+test("Global Elite original: current issuer links supersede two still readable March service forms, not the policy", () => {
+  const p = get("high-end-axa-global-elite");
+  const entries = evidenceEntries(p);
+  const files = JSON.parse(readFileSync("docs/review/pdf-version-evidence.json", "utf8"));
+  const old = ["/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf",
+    "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf"];
+  assert.equal(p.service_only, true);
+  for (const file of old) {
+    assert.equal(files[file].status, "superseded-edition");
+    const current = files[files[file].replaced_by];
+    assert.equal(current.status, "matches-current-official-link");
+    assert.ok(p.source_urls.includes(current.document_url));
+    assert.ok(!p.source_urls.includes(files[file].document_url));
+    assert.ok(!entries.some(e => e.url.startsWith(file)));
+  }
+  const timing = entries.find(e => e.kind === "citation" && e.item.includes("通知批核進度"));
+  assert.equal(timing.page, 1);
+  assert.match(timing.document, /PA-NOV26/);
+  assert.match(timing.quote.replace(/\s/g, ""), /至少五個工作天.*收妥所需文件後.*三個工作天內.*以較先者為準.*批核進度/);
+  assert.match(timing.item, /至少 5 個工作天.*3 個工作天內.*以較早者為準.*唔係保證批出/);
+  assert.ok(timing.review && entries.some(e => e.page === 3 && e.review && e.document.includes("GEGR/IP-NOV26")));
+  assert.ok(entries.some(e => e.page === 6 && e.review && e.document.includes("PA-NOV26") && e.quote.includes("主診醫生")));
+  assert.ok(entries.some(e => e.page === 1 && e.review && e.document.includes("LFC032-2611") && e.quote.includes("索償人支付")));
+  assert.ok(p.key_terms.some(t => /保費豁免.*120 日內.*下一年度.*徵費前.*50,000.*唔可提取/.test(t)));
+  assert.ok(p.key_terms.some(t => /復康津貼.*非現金.*寄出時保單必須生效/.test(t)));
+  assert.doesNotMatch(p.premium_range + p.premium_notes, /50,000|2,000/);
+});

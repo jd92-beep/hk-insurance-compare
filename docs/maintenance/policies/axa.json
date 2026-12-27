@@ -8,9 +8,9 @@
       "name": "「卓越」豐盛守護樂",
       "category": "accident",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "直銷 N-H797b、C-H807b 及官網 FAQ。核對年假、受虐、昏迷、意外醫療及自選保障，補充第7.2節中英分歧及英文優先原文。完成3個官網匿名預覽，核對原價、折扣與徵費。 核對第30頁運動附加25%並另連第24頁第8.1至8.4節的非職業運動人身意外、診斷、醫療、責任及器材損壞觸發，列明地區及受傷要求。",
-      "limits": "年齡僅選18至65歲組，非逐歲獨立定價。共享為兩位合計，季節折扣不保證延續。住院剛好5日須查詢；每日200按保單表而非宣傳推算。第7.2節不足6期轉為永久完全傷殘，依英文版及承保表，並非按月即付。",
+      "checked_at": "2026-12-27",
+      "changes": "直銷 N-H797b、C-H807b 及官網 FAQ。核對年假、受虐、昏迷、意外醫療及自選保障，補充第7.2節中英分歧及英文優先原文。完成3個官網匿名預覽，核對原價、折扣與徵費。 核對第30頁運動附加25%並另連第24頁第8.1至8.4節的非職業運動人身意外、診斷、醫療、責任及器材損壞觸發，列明地區及受傷要求。 2026-12-27：補正食物中毒地點、共享每日分項限額、雙倍賠償、受虐輔導及終止等條件，標明傷殘表第7項英文欄空白。重試三組年繳及一組月繳，與未扣優惠的直銷年費分列。",
+      "limits": "年齡僅選18至65歲組，非逐歲獨立定價。共享為兩位合計，季節折扣不保證延續。住院剛好5日須查詢；每日200按保單表而非宣傳推算。第7.2節不足6期轉為永久完全傷殘，依英文版及承保表，並非按月即付。 2026-12-27：英文傷殘表第7項空白、住院剛好5日及獨立子女網上資格須向安盛核對。MoneySmart 簡易折扣非安盛官網優惠證據，不能把共享單人費率當整單售價。",
       "status": "active",
       "version": "APP0523O_V1（N-H797b）、APP-B-0625（C-H807b）",
       "canonical_product_id": null,
@@ -21,16 +21,26 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-20",
-          "scenario": "年繳連徵費 · 2026年12月20日起一年 · 18–65歲職業第1類室內非體力工作 · 不加購",
-          "conditions": "30歲和60歲屬同一報價組別。個人為本人1位，共享為本人和伴侶共2位的總額。基本已扣季節優惠10%，簡易無折扣。",
+          "checked_at": "2026-12-27",
+          "scenario": "年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購",
+          "conditions": "30歲和60歲同屬一個報價組別，官網不逐歲計。個人為本人1位，共享為本人和伴侶共2位的總額。基本已扣當次季節優惠10%，簡易無折扣。",
           "source": "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual",
           "rows": 3,
-          "sha256": "341219f3ee0255463bd8a2a4860952e7135f5167f6ee5fc7770e0d44f6079993"
+          "sha256": "b9ef88f3ecc3d3fc61c46f981a68d8277f26ec157bccfcb8fff93007fbe9fc6f"
+        },
+        {
+          "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-27",
+          "scenario": "月繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 1人不加購",
+          "conditions": "基本計劃，已扣當次季節優惠10%。官網顯示的每月參考額，12期金額可能因分攤及徵費而異，不能乘12當確實年費。",
+          "source": "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual",
+          "rows": 1,
+          "sha256": "e2aa14ea8ed39d033b56856f789f6d07853a2664948351605a29434f2c8f0d92"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "aa21f5231b0525fb6e998c096c06b88e6f7ad902b39fe81cb68cb42dc75501d0",
+      "catalogue_sha256": "0e7a0e5be7630157a79719545b55cacda1bffae2ebd9675fc26b1aeeabd071f7",
       "field_hashes": {
         "id": "5f14b75f3298ed90c55a6cbf9f78358f8ae7d99bb8ccdf3f6fc0d9c6e019b978",
         "category": "a623e75c0b285e80e214a72a6d273ff31f775e85f1cd1072f7686e358198e3ae",
@@ -41,19 +51,19 @@
         "plan_tiers": "6a87729c451e1292579b96f8740889701f6813446cee54119cabd31f30a58f64",
         "premium_range": "4429f60252adcec2e3403b8d44559fd2ef37dc111e5a59caf4ca03865c52933d",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "23098b36c90b89918a0cef5eaeea1eebd0b4cec8117ebac4b56c2a23f86d8315",
-        "key_terms": "367f1cd03f833df97a41684b146b0723629ada84bb6284b90b92d52d9b39c4fe",
-        "exclusions": "a483f5370e9e6d94ebc678d54cb8ac38e1e4ebc339d5f7588c7cbbe8ebb79e40",
-        "source_urls": "f8cef09fff74ab3677c84b6c7ece51a5acbc4d0bf2f65db29dbfb8653ae0d890",
+        "premium_notes": "b4ff4abca4039103d8e3541e63f2e3969f0b0ae94baed0d45eae43e14414170d",
+        "key_terms": "afb1dcd78b592a1c3fe194f8b647a6d08c2597536b0811048c57bf487eded681",
+        "exclusions": "8a385f006adc20c83698e6907a8ffff94ff4d8db5897dc098b95dbdd37a79896",
+        "source_urls": "495ae174625c9757fbb2001c9cbdef56d946f2ac54ef4e0bdb08d6aa9d76bf92",
         "documents_found": "c3332bb509dddad1e812b07d18a5c0407224cd1aa213fba21a2d29b7d457140b",
         "official_buy_url": "e43ee50503708a19be77e789c9e364e1091c50e10ce93f1eeaafb0ed5f9bf453",
-        "review_notes": "2a02795c25815f6583663a1099562b9fa91a0297d0a7ebb58b4394174c649a3f",
+        "review_notes": "34158a4a463f9b6e5edcdb99580440a96f92540b09f1042e905a03a390099de5",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "note": "ca77d549da1986426e950753d874d265b9ca5e112d9eaf90a3f4e4db8b665eb7",
         "source_document_version": "faf9f28cfa844c2193265779ec226172f1d462d6aac7c81207d4c4382c7f717d",
         "premium_example_basis": "710f1ef74a7adda5411522366fba87b5a614aa90f546bd0e37272bfa4bcb30b7",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
       },
       "documents": [
         {
@@ -66,19 +76,81 @@
           "plan_effective_date": null,
           "version": "APP0523O_V1 (N-H797b)",
           "role": "policy",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
             "citations[100]",
             "citations[101]",
             "citations[102]",
+            "citations[106]",
+            "citations[107]",
+            "citations[108]",
+            "citations[109]",
             "citations[10]",
+            "citations[110]",
+            "citations[111]",
+            "citations[112]",
+            "citations[113]",
+            "citations[114]",
+            "citations[115]",
+            "citations[116]",
+            "citations[117]",
+            "citations[118]",
+            "citations[119]",
             "citations[11]",
+            "citations[120]",
+            "citations[121]",
+            "citations[122]",
+            "citations[123]",
+            "citations[124]",
+            "citations[125]",
+            "citations[126]",
+            "citations[127]",
+            "citations[128]",
+            "citations[129]",
             "citations[12]",
+            "citations[130]",
+            "citations[131]",
+            "citations[132]",
+            "citations[133]",
+            "citations[134]",
+            "citations[135]",
+            "citations[136]",
+            "citations[137]",
+            "citations[138]",
+            "citations[139]",
             "citations[13]",
+            "citations[140]",
+            "citations[141]",
+            "citations[142]",
+            "citations[143]",
+            "citations[144]",
+            "citations[145]",
+            "citations[146]",
+            "citations[147]",
+            "citations[148]",
+            "citations[149]",
             "citations[14]",
+            "citations[150]",
+            "citations[151]",
+            "citations[152]",
+            "citations[153]",
+            "citations[154]",
+            "citations[155]",
+            "citations[156]",
+            "citations[157]",
+            "citations[158]",
+            "citations[159]",
             "citations[15]",
+            "citations[160]",
+            "citations[161]",
+            "citations[162]",
+            "citations[163]",
+            "citations[164]",
+            "citations[165]",
+            "citations[166]",
+            "citations[167]",
             "citations[16]",
             "citations[17]",
             "citations[18]",
@@ -180,6 +252,8 @@
             "exclusions[10]",
             "exclusions[11]",
             "exclusions[12]",
+            "exclusions[13]",
+            "exclusions[14]",
             "exclusions[1]",
             "exclusions[2]",
             "exclusions[3]",
@@ -216,8 +290,21 @@
             "key_terms[36]",
             "key_terms[37]",
             "key_terms[38]",
+            "key_terms[39]",
             "key_terms[3]",
+            "key_terms[40]",
+            "key_terms[41]",
+            "key_terms[42]",
+            "key_terms[43]",
+            "key_terms[44]",
+            "key_terms[45]",
+            "key_terms[46]",
+            "key_terms[47]",
+            "key_terms[48]",
+            "key_terms[49]",
             "key_terms[4]",
+            "key_terms[50]",
+            "key_terms[51]",
             "key_terms[5]",
             "key_terms[6]",
             "key_terms[7]",
@@ -228,11 +315,17 @@
           ],
           "pages": [
             2,
+            3,
             4,
+            5,
+            6,
+            7,
             8,
             9,
             10,
             11,
+            12,
+            14,
             15,
             17,
             19,
@@ -253,17 +346,17 @@
             "coverage[0]": {
               "page": 28,
               "target": "意外死亡及永久傷殘",
-              "record_sha256": "0315db927f26fb7c11d23ef3f0a81255e449e01acfd6c69d1fa1615b98196af2"
+              "record_sha256": "64170b53e4d9738ab476cf1f43cd824e3659477a26fbd15fc80e6c3f425fdb3c"
             },
             "coverage[1]": {
               "page": 29,
               "target": "昏迷保障",
-              "record_sha256": "7787279ec7a25ef96ef26299fcb59ebf053603afde4fdae7ead48d6307eef713"
+              "record_sha256": "1da2afc49ecccead100e86aa2a6ace6200c10cc799bb0b2af0eadbdcf19497dd"
             },
             "coverage[2]": {
               "page": 28,
               "target": "意外死亡及永久傷殘雙倍賠償",
-              "record_sha256": "915bac30a58281c8c536aaf8492f11a28106a29965dfb97c0f58ab0bd733b932"
+              "record_sha256": "b859af59abd64c8d76488b1593416f3317a0af1cb9ba41dcb78c3ea6d3c4cd2e"
             },
             "coverage[3]": {
               "page": 28,
@@ -273,12 +366,12 @@
             "coverage[4]": {
               "page": 29,
               "target": "意外醫療費用",
-              "record_sha256": "23786b2dc25410a76b7457f5819f591904741dbcadc7a169b12a85d94d26c55e"
+              "record_sha256": "091350c743e49f49fad80289c0d4f55b9576602fbbe0e78eb0bf0e9c8b5d2712"
             },
             "coverage[5]": {
               "page": 29,
               "target": "脊醫或物理治療",
-              "record_sha256": "20fdfca0882f67b26659006a4f96f4a3ea0fd75fb3d1cbaf486ed8c214293785"
+              "record_sha256": "74fd529f0e7ee864548075f825b515f5e63bf245326414f697a03557f899591c"
             },
             "coverage[6]": {
               "page": 29,
@@ -288,7 +381,7 @@
             "coverage[7]": {
               "page": 29,
               "target": "住院現金及私家看護",
-              "record_sha256": "51a52c3ebc086f23e861e77b57014a2ee58c3ac31ec9f0877cad8b5347cf7c3d"
+              "record_sha256": "eaf94eadfe993814db5ebe02c1bb9cdd5ce822afb709852fa3971e3ca7980ba7"
             },
             "coverage[8]": {
               "page": 29,
@@ -298,22 +391,22 @@
             "coverage[9]": {
               "page": 28,
               "target": "年假補償",
-              "record_sha256": "edcdb2e14ad279530408ccd80aa9687fabd7fbeb4e0de34827fd798b75560d2d"
+              "record_sha256": "8df875efcc64682f78586ba54ed6a92edc5035ff515170956387878555a9621b"
             },
             "coverage[10]": {
               "page": 28,
               "target": "子女及長者受虐保障",
-              "record_sha256": "cd0fb68d0382c0752856537f337137abc3d535bf1daf9f6d60fa9b5326ad3464"
+              "record_sha256": "c31c60d878b456805ad824d6287aa3c6714bc860e8aa4c2a4a873a3e4664af3c"
             },
             "coverage[11]": {
               "page": 29,
               "target": "成人轉職津貼",
-              "record_sha256": "413c30c223e5e89c818fe09764f7d801000e5b2a830fcb6adfc500bda0118d5a"
+              "record_sha256": "cf9cbb3f6c68c68a94075cf9d26d597cfbd0a8ff9b8f8e099754cc07edb807d3"
             },
             "coverage[12]": {
               "page": 29,
               "target": "個人責任",
-              "record_sha256": "407b4cdda2ffaf189f42458a7b8cb3c07d94b0dadbc038d62e27c37d24f0aea6"
+              "record_sha256": "eac67f152057e41ad7087586f9297dfca1d2503c262e7eb68a9b8b8929008476"
             },
             "coverage[13]": {
               "page": 28,
@@ -323,17 +416,17 @@
             "coverage[14]": {
               "page": 30,
               "target": "自選收入保障",
-              "record_sha256": "9c5f7df0b35b9350decbc80ece29b5af854156fd24dd0ab700330b3d93e87ca0"
+              "record_sha256": "311b8d612bcd5461201903c8fc1dc87451505a626348bb09ec3a7405c15ed6f7"
             },
             "coverage[15]": {
               "page": 30,
               "target": "自選付款保障",
-              "record_sha256": "7536ae4da13cfae7febe1b63e8bf926aab555d8d2ef93afbc6a83d1193bcaeb8"
+              "record_sha256": "669a664686db1239d66adbc77ea711ac671e4cb198a1a8e8efe2deadda79b590"
             },
             "coverage[16]": {
               "page": 30,
               "target": "自選體育運動保障",
-              "record_sha256": "6dd606fcd3ca4a49761afa392f8770667e5f5b9dc01494dce305ead65f445a3f"
+              "record_sha256": "0c9cfe9bc15a8fc28da2f1dd45787447cdb6ada44fcedd85e76f7039b78786b4"
             },
             "citations[0]": {
               "page": 2,
@@ -348,7 +441,7 @@
             "citations[2]": {
               "page": 4,
               "target": "key_terms[2]",
-              "record_sha256": "fb1dbc029042e0407e0eb88594fad3aee7997158e82253a6eb646c4d5c0afe3d"
+              "record_sha256": "f3aab7696454ad9b408a8ca34c3b81a10a389b0d4366b10e3682b4e2b7f8105b"
             },
             "citations[3]": {
               "page": 11,
@@ -358,7 +451,7 @@
             "citations[4]": {
               "page": 10,
               "target": "exclusions[0]",
-              "record_sha256": "500e532bed1efa1fa2c173a4e042024a72babf884b35b9b6fff4ae0a85a5461d"
+              "record_sha256": "7e2cf06b5378c37f77793a55cd5cccbc6757cb61fc87f87f7278ae7acf0d0efe"
             },
             "citations[5]": {
               "page": 10,
@@ -368,7 +461,7 @@
             "citations[6]": {
               "page": 10,
               "target": "exclusions[2]",
-              "record_sha256": "2cbf7e801b16ad79172e199e09bbca3c6b27c5010a8e8f739ed2928811019116"
+              "record_sha256": "c360babf55c3c743ebae855857e3ca7d75ce9f6f3dec4e5ae2b3a35d9b65d878"
             },
             "citations[7]": {
               "page": 10,
@@ -378,7 +471,7 @@
             "citations[8]": {
               "page": 10,
               "target": "exclusions[4]",
-              "record_sha256": "d4983dc5e54f8b3fa7e5a36cd12caa4509a9f0dd5fd7ddde20cc1ce30305eb58"
+              "record_sha256": "f33f31e5f5d00829f33b5423267560634c673a710f2f1d3bce3ceb57cd9ac6e1"
             },
             "citations[9]": {
               "page": 17,
@@ -463,12 +556,12 @@
             "citations[25]": {
               "page": 21,
               "target": "key_terms[18]",
-              "record_sha256": "51dac40b2126094498d29b6a182a0375cbca785a1832d36af6bce972ac3186a9"
+              "record_sha256": "1b366aacaec5a9f4199680aac9a22e631f102130683b2cdd08c9f11e6c4613af"
             },
             "citations[26]": {
               "page": 21,
               "target": "exclusions[7]",
-              "record_sha256": "7414a933466fb80a46553c610e5f214465f9b85fb8f3c6791d23b93a3a7b5de9"
+              "record_sha256": "df5e898e84fd41c676d550c87786f9b07eef4873114014fe0e15e5a0e024fa0e"
             },
             "citations[27]": {
               "page": 26,
@@ -478,7 +571,7 @@
             "citations[28]": {
               "page": 21,
               "target": "key_terms[20]",
-              "record_sha256": "b51ef9eb605c4ea3a469b30cdeb2105369741a31a534e2daca09eec8c201b85a"
+              "record_sha256": "34aa30789835f63c07d75418b5f08ebdeb48134cc3497be3c0064a4d5e0341d5"
             },
             "citations[29]": {
               "page": 21,
@@ -488,7 +581,7 @@
             "citations[30]": {
               "page": 21,
               "target": "key_terms[21]",
-              "record_sha256": "dab88a5a8582b2ba6782aa9ee78a64d86a913acf15652bef2a9d9780578139f2"
+              "record_sha256": "c9c0de2d352e08db0a80cfefc720b044d197347f8b9bae88d822a8fc6ca244f7"
             },
             "citations[31]": {
               "page": 21,
@@ -503,7 +596,7 @@
             "citations[33]": {
               "page": 21,
               "target": "key_terms[23]",
-              "record_sha256": "06a10e9f54e357bcc08186dc8c2f27ad0859026abecc684a2778c7933184f6cc"
+              "record_sha256": "3d21aa681e411515f5401f60e18b20b62506b94b03a3a56f49d0f86e2c0676ad"
             },
             "citations[34]": {
               "page": 22,
@@ -613,7 +706,7 @@
             "citations[60]": {
               "page": 24,
               "target": "exclusions[12]",
-              "record_sha256": "a65050152ea52e1537e4afd241edaa7b33724553af5a6b4c668ca346f5fcaa79"
+              "record_sha256": "384be77024380a9fbac273f190cc85b8f509076ba41d669f1f6efb0342150393"
             },
             "citations[69]": {
               "page": 30,
@@ -623,7 +716,7 @@
             "citations[70]": {
               "page": 24,
               "target": "key_terms[35]",
-              "record_sha256": "7d29e4b5e397ece1db18ff5f4503830c8499c64ba296bcd124bf3828b3759ed1"
+              "record_sha256": "6be10807c8d24e4e6a313422716c969f373d9c5b793691942963b5dc3ef21970"
             },
             "citations[71]": {
               "page": 26,
@@ -633,7 +726,7 @@
             "citations[72]": {
               "page": 25,
               "target": "key_terms[37]",
-              "record_sha256": "40364cb7a9848c11b8433f0c3b0baff9938b64c8af02148441958fab230088d7"
+              "record_sha256": "3f81876569229aed7fb3cf3ecfaf470241cdc60f6bf9c27fb6e81ee8f80d4c98"
             },
             "citations[73]": {
               "page": 26,
@@ -668,7 +761,7 @@
             "citations[79]": {
               "page": 21,
               "target": "coverage[4]",
-              "record_sha256": "3bc90eed992dc36926cb82453c1805b4cb6335f322513116b121f138968bc8a5"
+              "record_sha256": "f2a45ffded850ec6f46fa33f0697d3d8473d6ed2509a8379629d1f6f5c7ce678"
             },
             "citations[80]": {
               "page": 26,
@@ -784,6 +877,316 @@
               "page": 24,
               "target": "coverage[16]",
               "record_sha256": "ec7807c3ca7ad12a0acb8065fc9aec1a57663c3c2789d0055d397acaeddaa3aa"
+            },
+            "citations[106]": {
+              "page": 4,
+              "target": "coverage[0]",
+              "record_sha256": "30b3186b776209f7a45b867eabfb802cb68c6005cc79d34d5b32c9082adf332e"
+            },
+            "citations[107]": {
+              "page": 19,
+              "target": "coverage[0]",
+              "record_sha256": "1a140d1ead765fb5804cc50b687504769ca0a71371ddeb915fc029fa5ef827c2"
+            },
+            "citations[108]": {
+              "page": 31,
+              "target": "coverage[0]",
+              "record_sha256": "8fa4c250d5329f44ed141e29dbfc58eb3578857cff9dc1d006fa5a461420d9a6"
+            },
+            "citations[109]": {
+              "page": 4,
+              "target": "key_terms[39]",
+              "record_sha256": "18b26fdaa86621a6c203e6f1432829773e74fde523efb273690c02108d5a214b"
+            },
+            "citations[110]": {
+              "page": 4,
+              "target": "key_terms[39]",
+              "record_sha256": "c52bff557ea4aae24824644de2319bc564faca68ad40ea14cfff7e59317973c5"
+            },
+            "citations[111]": {
+              "page": 5,
+              "target": "key_terms[39]",
+              "record_sha256": "6991aeab44cd6b3c0fb40dc67d67e0e5c129ffeb7dc81b42a53b5d041b18e069"
+            },
+            "citations[112]": {
+              "page": 5,
+              "target": "key_terms[40]",
+              "record_sha256": "82031281da34cd1944c0386b84706593923faa1a9ccb0b8492765a014af2c275"
+            },
+            "citations[113]": {
+              "page": 5,
+              "target": "key_terms[41]",
+              "record_sha256": "73394848fcfc69fe266c63f7dccb066d3935e7a77550554c1578a9c60bce6373"
+            },
+            "citations[114]": {
+              "page": 5,
+              "target": "key_terms[41]",
+              "record_sha256": "89e3d7a15b87d88ee7ee9431f0bd0f94e5ec8c352b3edb228616407da17ef759"
+            },
+            "citations[115]": {
+              "page": 5,
+              "target": "key_terms[42]",
+              "record_sha256": "9cb35ee07b39ee1b09fec090544b5ead1c4d904c00248d25df999fc2a46cb685"
+            },
+            "citations[116]": {
+              "page": 5,
+              "target": "coverage[1]",
+              "record_sha256": "3cc747b19cdbf42220099355b78a341d31bebf9edc956e728fc59467281ea2c6"
+            },
+            "citations[117]": {
+              "page": 5,
+              "target": "coverage[2]",
+              "record_sha256": "7da85d1e5df60ae3b42406952cb472a98027fba32496d3118136b5e8d5bfad34"
+            },
+            "citations[118]": {
+              "page": 6,
+              "target": "coverage[4]",
+              "record_sha256": "303b0a002b0c6b817b877fccec3975ba2205d7a39a73be92ea9938b772ae509e"
+            },
+            "citations[119]": {
+              "page": 31,
+              "target": "coverage[4]",
+              "record_sha256": "892d99cb3e41db8cffae7c65d30ada34cc4ca8f492137e42cdaff229d82404c5"
+            },
+            "citations[120]": {
+              "page": 6,
+              "target": "key_terms[18]",
+              "record_sha256": "4af6af219bdb317484fa4819dfc5c552b8ae7b096c2c1b7ff6b184ae03f2d1db"
+            },
+            "citations[121]": {
+              "page": 31,
+              "target": "key_terms[18]",
+              "record_sha256": "588e69b4ac5badb74df80b19489b398cbae12adc4469b9216113f678edf94d95"
+            },
+            "citations[122]": {
+              "page": 12,
+              "target": "coverage[5]",
+              "record_sha256": "8bda440ec66d829d95e254a6c3aceaf23ec4bfe915affec31ae453a2644161af"
+            },
+            "citations[123]": {
+              "page": 12,
+              "target": "coverage[5]",
+              "record_sha256": "1c79f62b37141ebd59fccfa36bcda237304a3c9905e5384c93585c976a0947d1"
+            },
+            "citations[124]": {
+              "page": 14,
+              "target": "coverage[6]",
+              "record_sha256": "9ed315e658b6a03b4bfd8f3048f8f4d7f7a7c31a358f5da69d6160bcc6ab36bc"
+            },
+            "citations[125]": {
+              "page": 6,
+              "target": "key_terms[20]",
+              "record_sha256": "fd239f37db684ce7514037d3cf13f804ec17204d81546e5095e2be8e187dac94"
+            },
+            "citations[126]": {
+              "page": 12,
+              "target": "coverage[7]",
+              "record_sha256": "13dda96a280b8181c2ee78dcb99388c29f0c6b1ec08f7757679311d5cc5b64de"
+            },
+            "citations[127]": {
+              "page": 2,
+              "target": "coverage[7]",
+              "record_sha256": "5936db77ce82f739fd4c714883325841100d7e1ab90bb1fd8ae97680a0bc2036"
+            },
+            "citations[128]": {
+              "page": 6,
+              "target": "coverage[7]",
+              "record_sha256": "4517ab805670feeb6125853ce9546e5b48999fbc223b203a7164edef9cd53157"
+            },
+            "citations[129]": {
+              "page": 12,
+              "target": "key_terms[2]",
+              "record_sha256": "27cd0242492ad734e114d83ff269c58f44c69ae0d70fc80760e361e8cf13489f"
+            },
+            "citations[130]": {
+              "page": 6,
+              "target": "key_terms[23]",
+              "record_sha256": "d033a775ff60408040f2657e8311a07d5857c1c8316c192b13477653a889e87a"
+            },
+            "citations[131]": {
+              "page": 6,
+              "target": "key_terms[23]",
+              "record_sha256": "7a305c34faf99965edfcea2e2a418d16d3aac09bbe1b2ac9d5f02b480c021e0d"
+            },
+            "citations[132]": {
+              "page": 6,
+              "target": "coverage[8]",
+              "record_sha256": "80690f48d48d3200aee4fcdbb50b55c525e7bad89a7543fccc38730a0bb72c63"
+            },
+            "citations[133]": {
+              "page": 7,
+              "target": "coverage[9]",
+              "record_sha256": "381721608e57fe2d2feee927811c8515358bb0cb47dfc6b8ee01c2421243eaec"
+            },
+            "citations[134]": {
+              "page": 7,
+              "target": "coverage[10]",
+              "record_sha256": "917b05a608ab7ef8f2c8f40209cebb322a8a3cc8e3f75229d831d2fe986dc2fd"
+            },
+            "citations[135]": {
+              "page": 7,
+              "target": "coverage[10]",
+              "record_sha256": "f76d67f0de31611761c7c94814ad83a428408ac617d32cae5d272506ea6ba500"
+            },
+            "citations[136]": {
+              "page": 7,
+              "target": "exclusions[13]",
+              "record_sha256": "3f07c5219f28975e34f72fff344c8daa1c05b9f5d1b3621a8e11036caa30c295"
+            },
+            "citations[137]": {
+              "page": 7,
+              "target": "coverage[11]",
+              "record_sha256": "f547272c3a9a084615e83f6f675effae6ba31963e2898beb12f850b12e6afe3d"
+            },
+            "citations[138]": {
+              "page": 7,
+              "target": "coverage[12]",
+              "record_sha256": "6b13e4b0ac1cf47473013738362e08ec95559eefcf662f07d4964bbcd1ebc080"
+            },
+            "citations[139]": {
+              "page": 7,
+              "target": "coverage[12]",
+              "record_sha256": "d9a98b2f2db6587a580123f39682e0d67a0e08f09306cf521bf3dd77a332a4a9"
+            },
+            "citations[140]": {
+              "page": 8,
+              "target": "coverage[14]",
+              "record_sha256": "59f1842ff2c4738a33a579a56ee018d61809f405868dd3e9967d3ae188391519"
+            },
+            "citations[141]": {
+              "page": 8,
+              "target": "coverage[15]",
+              "record_sha256": "7d238861dff8925836fc081ae5961c7c6a01a748bafd6574b52eeb887fc94d9f"
+            },
+            "citations[142]": {
+              "page": 8,
+              "target": "coverage[15]",
+              "record_sha256": "322903c32cb38b41f052e375ad24d6cacd4dd87dc1cbbc552472d7c85373ae7e"
+            },
+            "citations[143]": {
+              "page": 9,
+              "target": "key_terms[43]",
+              "record_sha256": "4656e7e143644124123e3a46b48e7156a026de727307fba90c7b2b0a5a986cd8"
+            },
+            "citations[144]": {
+              "page": 3,
+              "target": "key_terms[44]",
+              "record_sha256": "8779f175245a58626f7749343634398f20b6f9c1ac49ae269b83b237793dcacd"
+            },
+            "citations[145]": {
+              "page": 3,
+              "target": "coverage[16]",
+              "record_sha256": "6fe1abd397610f1d9835ae26c5d9166514091f7def60d268101ba4e17eaeffc0"
+            },
+            "citations[146]": {
+              "page": 9,
+              "target": "key_terms[35]",
+              "record_sha256": "6e053502c4b2a1720041e1372668afdc04d2e73324280a9d75e9a935aba91c56"
+            },
+            "citations[147]": {
+              "page": 2,
+              "target": "key_terms[21]",
+              "record_sha256": "c37c4a667afc84dd15ee76b27aa17cdd92a0451814d3b5ae5ffa6a36f6d54ecd"
+            },
+            "citations[148]": {
+              "page": 11,
+              "target": "key_terms[37]",
+              "record_sha256": "0b2ac2acde6548df532def389ef9dbb087daa670efd6dcb8cc5cca8befd24562"
+            },
+            "citations[149]": {
+              "page": 2,
+              "target": "key_terms[45]",
+              "record_sha256": "b27d4b6828fad0286440835adafa5b2cf5cd8f692303eef4fbcf02d4adc39864"
+            },
+            "citations[150]": {
+              "page": 4,
+              "target": "key_terms[45]",
+              "record_sha256": "c4891a46ad762d004be9d98d95624e3573b52656fba63e97fd2e60e18b458676"
+            },
+            "citations[151]": {
+              "page": 4,
+              "target": "key_terms[45]",
+              "record_sha256": "9cd2b2e0a6ccfbe7f6816fac941a0048c2bed0e0542934dc59b25b27742888f3"
+            },
+            "citations[152]": {
+              "page": 3,
+              "target": "key_terms[46]",
+              "record_sha256": "49043d8351e84b59d9635d58bbb8fcef71919ba7ff8c68e7c1f12f15aebe0b31"
+            },
+            "citations[153]": {
+              "page": 2,
+              "target": "key_terms[46]",
+              "record_sha256": "5956cd00a739a591b46807c98e1cd0bdcf08a7185de37bf031e2beb7830ec47b"
+            },
+            "citations[154]": {
+              "page": 10,
+              "target": "key_terms[47]",
+              "record_sha256": "58ddfc9be4696bb04dd9ac8b28be4063c610756513ddbaa915e4e83194418432"
+            },
+            "citations[155]": {
+              "page": 10,
+              "target": "key_terms[48]",
+              "record_sha256": "67ab058d267663e78bf037d4ee0fa49ff14a1e46d90a2d776b93a92593ae5699"
+            },
+            "citations[156]": {
+              "page": 10,
+              "target": "key_terms[49]",
+              "record_sha256": "2d99e4df0934473d0b8f6b19456e9ed345f338dec52be1270da52e6ae73e96da"
+            },
+            "citations[157]": {
+              "page": 11,
+              "target": "key_terms[50]",
+              "record_sha256": "caa079b0a50da497bb51d182c89341fd334b970696d9a1cdd99f8f0f20dda1b6"
+            },
+            "citations[158]": {
+              "page": 10,
+              "target": "key_terms[50]",
+              "record_sha256": "3059bbb48ca3c23eeb82c8665613ac70be8cce6f6fc77dfb81c2d0988e7ab44c"
+            },
+            "citations[159]": {
+              "page": 11,
+              "target": "key_terms[51]",
+              "record_sha256": "c52f2fd514d1e4b58e6bcc5e0f54a40b8d898c15b802f37ffa6d521bae71d83c"
+            },
+            "citations[160]": {
+              "page": 10,
+              "target": "exclusions[0]",
+              "record_sha256": "5565aec2e81001a734b7c454b15b21d34155858ea1073ad3717ba015a5fb6bb1"
+            },
+            "citations[161]": {
+              "page": 10,
+              "target": "exclusions[2]",
+              "record_sha256": "91bea9551b6cfbb00b044a82abcf889b76fbf9916ec23f8eb2b383f4e59321c2"
+            },
+            "citations[162]": {
+              "page": 3,
+              "target": "exclusions[4]",
+              "record_sha256": "0f5fb5fc5ccc9ea53111d1e3f6d1361c52a1b0a00aef68fd5e5c443314d6f559"
+            },
+            "citations[163]": {
+              "page": 10,
+              "target": "exclusions[14]",
+              "record_sha256": "503ac7f6157173f5bfa715cd74e97bfe70a07d19f824b836eb1ae1068d456527"
+            },
+            "citations[164]": {
+              "page": 10,
+              "target": "exclusions[14]",
+              "record_sha256": "12f24c2a59698aa7c32f319f99829e50e0420467298e31158ca15184e750fa82"
+            },
+            "citations[165]": {
+              "page": 6,
+              "target": "exclusions[7]",
+              "record_sha256": "95aff5690fb6edd02cf24b29131f44131bc9ed1694d0a43f11759a6f663ffddb"
+            },
+            "citations[166]": {
+              "page": 9,
+              "target": "exclusions[12]",
+              "record_sha256": "c6780e54ab3459a76bc2b88a7f26705d87f89912c6cb7c6d6a472b5b1bb5671c"
+            },
+            "citations[167]": {
+              "page": 9,
+              "target": "exclusions[12]",
+              "record_sha256": "28d379b2a58fdb4c37276db027379dacdee8792c5ba4e19cf54f24bcba3f0dd2"
             }
           }
         },
@@ -815,9 +1218,17 @@
           "plan_effective_date": null,
           "version": "APP-B-0625 (C-H807b)",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
+            "citations[103]",
+            "citations[104]",
+            "citations[105]",
+            "citations[168]",
+            "citations[169]",
+            "citations[170]",
+            "citations[171]",
+            "citations[172]",
             "citations[44]",
             "citations[45]",
             "citations[46]",
@@ -827,12 +1238,16 @@
             "citations[62]",
             "citations[63]",
             "key_terms[30]",
+            "key_terms[52]",
+            "key_terms[53]",
+            "key_terms[54]",
             "premium_notes",
             "premium_range",
             "source_urls[2]"
           ],
           "pages": [
             2,
+            4,
             8,
             10,
             12,
@@ -863,7 +1278,7 @@
             "citations[48]": {
               "page": 13,
               "target": "premium_notes",
-              "record_sha256": "96c4c712d95b59c3eeaab1ef75a02cd7402c6f3c7b8d8addb2beb4c6f7ae6fe1"
+              "record_sha256": "4f5508d556004a4546bb2f729d7e2e880b6b8f6e9b3ea6d6cab713d1ba39bfb9"
             },
             "citations[61]": {
               "page": 10,
@@ -879,6 +1294,46 @@
               "page": 10,
               "target": "key_terms[30]",
               "record_sha256": "e27a6eb2c9066e48dcfc357c27c37d2e3a5cb49922b7a6eef1d70d7970389838"
+            },
+            "citations[103]": {
+              "page": 10,
+              "target": "premium_notes",
+              "record_sha256": "94bed78da7002311d7987cd1ba6a4e3f3109407f80d4bf0c1cffcacdee2445dd"
+            },
+            "citations[104]": {
+              "page": 4,
+              "target": "premium_notes",
+              "record_sha256": "e1ebf67bded09e301dc51664459fe256b9f932baf3f8904b47e710a205c6cb08"
+            },
+            "citations[105]": {
+              "page": 10,
+              "target": "premium_notes",
+              "record_sha256": "e7562f0728835ca5a89978ebea7c69ac170da95691201ece2c866d7b0ac6067c"
+            },
+            "citations[168]": {
+              "page": 12,
+              "target": "key_terms[52]",
+              "record_sha256": "ef0c539750d30c0215291e3470290eaece3e086dcbff5f482c93dbdf028d7fb2"
+            },
+            "citations[169]": {
+              "page": 10,
+              "target": "key_terms[53]",
+              "record_sha256": "1fb0420335e2aefa1617e5f3d2f12334ed7aef90ad47fb98bf074450a4eb6722"
+            },
+            "citations[170]": {
+              "page": 4,
+              "target": "key_terms[53]",
+              "record_sha256": "015a525132230986a6c9cd391481dd12d8780210ca1e8e8c683e76a6afacea55"
+            },
+            "citations[171]": {
+              "page": 10,
+              "target": "key_terms[54]",
+              "record_sha256": "152021ced77b5fb9e8a33db0a1b7112dd9fcbce2621391485f560c4c0dc91223"
+            },
+            "citations[172]": {
+              "page": 10,
+              "target": "key_terms[54]",
+              "record_sha256": "989aa9f8c31d7af89045246f6b303e0e0cbfa33dc8b551ed73bdacde246215b4"
             }
           }
         },
@@ -896,6 +1351,7 @@
           "source_status": "external",
           "fields": [
             "premium_sample",
+            "premium_trials[0]",
             "source_urls[4]"
           ],
           "pages": [],
@@ -975,6 +1431,45 @@
               "record_sha256": "489efa84cc0a22faf6a5080c31fc8b8e770000d8e742d31d7dfbae2478f96a24"
             }
           }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.axa.com.hk/zh/smart-protect-plus-application-eligibility",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[173]",
+            "citations[174]",
+            "citations[175]",
+            "key_terms[55]",
+            "source_urls[6]"
+          ],
+          "pages": [],
+          "note": null,
+          "references": {
+            "citations[173]": {
+              "page": null,
+              "target": "key_terms[55]",
+              "record_sha256": "4ca6b164403b81e2528331c5bd0c912dd1662cc6b8bb31de32a6699876b1ac35"
+            },
+            "citations[174]": {
+              "page": null,
+              "target": "key_terms[55]",
+              "record_sha256": "fc02d4140c5a5a6fb75df5f7d675b64de98c3d4f5986844ace800f701b11c584"
+            },
+            "citations[175]": {
+              "page": null,
+              "target": "key_terms[55]",
+              "record_sha256": "51ae0142181d0936aeb86c2ab8a0188ba3d5d3f93e33d1b9a3c2ec24c58d1e29"
+            }
+          }
         }
       ]
     },
@@ -983,9 +1478,9 @@
       "name": "「愛唯守危疾保險（升級版）」／「愛唯守危疾保險（升級版）– 愛寶保」",
       "category": "critical-illness",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "區分愛寶保初生期、活產日起計條件、疾病賠償及20年推廣，按2611中英文冊子交叉核對。四個官方成人非吸煙月繳起價只在相符計劃顯示。修正PDF替代字型導致長句標記超出原文。 按第40頁註3界定指定保單週年日，補齊兒童、初生及照顧者年金條件，把末期癌症確認的例外限定於證明而非重開多重癌症賠償。普通與愛寶保的兩種20年保障分別依事件日及應付日。 首10年額外保障附註30分三處標明50%計法、愛寶保減額按該額20%及未繳保費扣減。 補連同頁不同段落的嚴重疾病、次數、持續癌症、照顧者、身故及兩種20年推廣條件；非嚴重疾病已在同一原文標示，完全重複的引文不作另一入口。 切換愛寶保後，活產證明最遲遞交時限和未交妥自動終止必須同時可見，擴展原文定位。 兩級金額後均保留其他貨幣及條款以保單為準。",
-      "limits": "官網21項定義提升及其適用限制只有網頁來源。試算為港澳居住、50萬保額、供款25年，未明示是否已含徵費，並非個人報價或愛寶保保費。",
+      "checked_at": "2026-12-27",
+      "changes": "區分愛寶保初生期、活產日起計條件、疾病賠償及20年推廣，按2611中英文冊子交叉核對。四個官方成人非吸煙月繳起價只在相符計劃顯示。修正PDF替代字型導致長句標記超出原文。 按第40頁註3界定指定保單週年日，補齊兒童、初生及照顧者年金條件，把末期癌症確認的例外限定於證明而非重開多重癌症賠償。普通與愛寶保的兩種20年保障分別依事件日及應付日。 首10年額外保障附註30分三處標明50%計法、愛寶保減額按該額20%及未繳保費扣減。 補連同頁不同段落的嚴重疾病、次數、持續癌症、照顧者、身故及兩種20年推廣條件；非嚴重疾病已在同一原文標示，完全重複的引文不作另一入口。 切換愛寶保後，活產證明最遲遞交時限和未交妥自動終止必須同時可見，擴展原文定位。 兩級金額後均保留其他貨幣及條款以保單為準。 2026-12-27：複核四個成人官網月繳起價，分開年繳保費回贈。補明多重危疾次數、累計門檻、豁免及等候期，不把第33頁深切治療連複雜手術※金額當作所有人通用上限。",
+      "limits": "官網21項定義提升及其適用限制只有網頁來源。試算為港澳居住、50萬保額、供款25年，未明示是否已含徵費，並非個人報價或愛寶保保費。 2026-12-27：LPPM907-2611 第29頁※位置與第33頁註文適用範圍須按完整合約確認。10Life 的非嚴重疾病數目及美元例子口徑不同；月繳起價是否計入徵費或優惠未明。",
       "status": "active",
       "version": "LPPM 907-2611C／E、916-2611C、912-2611C",
       "canonical_product_id": null,
@@ -996,16 +1491,16 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "scenario": "愛唯守（升級版）成人 · 非吸煙 · 居港或澳門 · 基本保額 HK$500,000 · 供款25年 · 每月起價",
           "conditions": "不適用於愛寶保。60歲為25年繳費的繕發年齡上限，未確認試算有否包含徵費或優惠，仍須核保。",
           "source": "https://www.axa.com.hk/en/health-insurance-advisor/critical-illness",
           "rows": 2,
-          "sha256": "bcc4519056f8e158b66197fc37617cb9fdd48cc5e696c7d28f1757b0548aeeee"
+          "sha256": "7dba7ad11ae0f534a81e292e157d1a4f209f0e4a894680812ea417176b99827f"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "3efbdefcf4619d5c125e23cf50cc09708fc8420f08af7f7824795548e1336573",
+      "catalogue_sha256": "04598fef50bb5c33a11e6d57fdaf5eb66d0cf39e40bd063c557ae462cb02de62",
       "field_hashes": {
         "id": "4d028b8318ccfa0c84ab8659dd121b62fcfc893a0c69d1e5da46ed87e64c8f20",
         "category": "a358dd5792537dbf932989bf30eddbf29c13e6cde731091cd6762d1ec7de8a93",
@@ -1017,18 +1512,19 @@
         "premium_range": "e9b8a6838b9f682471b26be7e1f0afb5ec975f15d40e0669d1931d75f2b685fc",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "premium_notes": "78c1b0b3de00f50857967660fd7f84adc52335637d8c1c10774ffb3bcf5a6c3c",
-        "key_terms": "248e7886f0a4b8aa73cbcdb7b6e3cac54bb4e203d604659968249e00a5c4a27b",
-        "exclusions": "48e9efbe40f7ef1927756c08803ba15d8cef1bcad6bc4251ee5df0dd72a75ca8",
-        "source_urls": "5504db5a49a4c502fd6fe04e86e1ac16c376215e45edbe136f074c2062f822d5",
-        "documents_found": "27edf226551e02c2136c3b531575a9698a144d217873f980c533ce5bd8c923d8",
+        "key_terms": "3e2f551c31e22388bfc67913ab814466640c73556fbc4944c33c52118d5df34f",
+        "exclusions": "0ed7d8a4f700169ae5471587e3deb625aa3ddcc66016aa798afdd0c481453e85",
+        "source_urls": "178372fc7850c4a7fcb13afd32af9dbfce577a5f7419f16d18807419963b07cf",
+        "documents_found": "31e9d8c6056710af4ea589411732dd2dc21c227bcd655beea55bebbb2c71f6ee",
         "official_buy_url": "9f913464e04c72fa14c7ebead7196dd3605a21b8a28d754cd21652877ad63cf0",
-        "review_notes": "ad95c860d06ec203c048cd41610d51d8faa1ba79459585fc3938de98923366b2",
+        "review_notes": "78740a6b4be7ae01dd628eefa39b00094b587408e9e610ba4f041bdb04abd3f5",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "note": "d524d1d9fbea001c220b98d19702fc1d4c302b74533ffb54a248be96f6d0e6ea",
         "source_document_version": "ab36ae0cfe2373bd06a227cf2b1045e7cfe550770b4511694c1820affa999b2a",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
+        "promo": "ce005a6022d36a5349a8dbe21f84182971925048a93cbf27f55f702a45ec98c1"
       },
       "documents": [
         {
@@ -1041,7 +1537,7 @@
           "plan_effective_date": null,
           "version": "LPPM 907-2611C",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[66]",
@@ -1094,7 +1590,7 @@
           "plan_effective_date": null,
           "version": "LPPM 907-2611E",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -1111,7 +1607,18 @@
             "citations[10]",
             "citations[110]",
             "citations[111]",
+            "citations[112]",
+            "citations[113]",
+            "citations[114]",
+            "citations[115]",
+            "citations[116]",
+            "citations[117]",
+            "citations[118]",
+            "citations[119]",
             "citations[11]",
+            "citations[120]",
+            "citations[121]",
+            "citations[122]",
             "citations[12]",
             "citations[13]",
             "citations[14]",
@@ -1241,7 +1748,9 @@
             "key_terms[22]",
             "key_terms[2]",
             "key_terms[38]",
+            "key_terms[39]",
             "key_terms[3]",
+            "key_terms[40]",
             "key_terms[4]",
             "key_terms[5]",
             "key_terms[6]",
@@ -1291,17 +1800,17 @@
             "coverage[2]": {
               "page": 29,
               "target": "非嚴重疾病",
-              "record_sha256": "3a6a44f7098b1c97b143a6861eae52df18a001e4c81830783175ab8cbdcdb405"
+              "record_sha256": "d3e858873e3221aa85af61cb1cdfe40a8f45b974d336e32bc962a09ada28de63"
             },
             "coverage[3]": {
               "page": 29,
               "target": "嚴重疾病",
-              "record_sha256": "d15865d312802703870b770abea7d95bccff20ee642d1b60993099f6e99ae016"
+              "record_sha256": "2535e5120824613a1e99426a15a75fefc398cb61bdeef8f9f8107687f6d3a674"
             },
             "coverage[4]": {
               "page": 4,
               "target": "多重危疾保障",
-              "record_sha256": "c1ebbeeee8767169da80eb305a43fd02bd156eed49ccbce93c680280670220d3"
+              "record_sha256": "bbc2e4a0fb4808dde2d320eccf25b38ff67b66c49d2670d39578cd9ec41df88f"
             },
             "coverage[5]": {
               "page": 6,
@@ -1311,7 +1820,7 @@
             "coverage[6]": {
               "page": 7,
               "target": "晚期癌症即時支援",
-              "record_sha256": "369ef2ea402fd08403ac5ba8b32ac6ffb4a6e15331fd594617f55eb3919e19ac"
+              "record_sha256": "3ab0a549cfd9874710d1355fdacc2574740eb75ad648b061bfd26dfba55d426a"
             },
             "coverage[7]": {
               "page": 10,
@@ -1371,7 +1880,7 @@
             "coverage[18]": {
               "page": 32,
               "target": "保單持有人身故保費豁免",
-              "record_sha256": "6abf76e51e478e734109a22b69cee5801caefdbed41b89ce77b1a3ff10adce40"
+              "record_sha256": "b43509bcf06be29e4a317282c53a62f7294a47a438c406983555c20590dae2d1"
             },
             "coverage[19]": {
               "page": 32,
@@ -1381,12 +1890,12 @@
             "coverage[20]": {
               "page": 30,
               "target": "身故保障",
-              "record_sha256": "c9c03e65a13f5b5978ef0dbd7f0e68c96deac89557fafbe5040eb4fa30f08cfb"
+              "record_sha256": "f6c585693bc93e6eeaedad6799a7c86a28446e9f8d576086f1af3aa75c3a460f"
             },
             "coverage[21]": {
               "page": 44,
               "target": "深切治療連複雜手術",
-              "record_sha256": "22aadbd9881b6ca91eb1bcdb264fd30a971873bf4ea8e1768e8d477087af9586"
+              "record_sha256": "255f5a607935388696daefa74cacf058dfc5ee94d95fb88b5ea9ffc274c5331e"
             },
             "coverage[22]": {
               "page": 16,
@@ -1441,12 +1950,12 @@
             "citations[8]": {
               "page": 38,
               "target": "exclusions[1]",
-              "record_sha256": "d868430ff1efc714f89db099970c2ae4a2469e18abebef2dc2a0ceadfdd1ba02"
+              "record_sha256": "83962e94a695efd19878f1de7457e7d2156d4aa82f609f57797578038069b736"
             },
             "citations[9]": {
               "page": 38,
               "target": "exclusions[2]",
-              "record_sha256": "4b5785d164b50c348e2b807b038d5adbf416031940fcbc98583c56247279842a"
+              "record_sha256": "8b1713c576085b6dc788dd4f25c6bfddbb52afb8f5631106870a7917c85e41d7"
             },
             "citations[10]": {
               "page": 43,
@@ -1551,7 +2060,7 @@
             "citations[30]": {
               "page": 33,
               "target": "coverage[21]",
-              "record_sha256": "71f2a8db85f66a997f8cbfc94adb432a0f49185bd422ff3d4af09f625da90096"
+              "record_sha256": "863b6d4ca4e6dea385097e44c62eb26da85f32c30c2c15938e2274e124b70956"
             },
             "citations[31]": {
               "page": 40,
@@ -1676,7 +2185,7 @@
             "citations[55]": {
               "page": 44,
               "target": "key_terms[22]",
-              "record_sha256": "f3b0b1a5c395e5a57752385e151dc902e79df59105598d528156ea2a4fca6535"
+              "record_sha256": "47c135fca993eca75ba6fe85f039e00b72c4909ced68bd326f606feed29d272b"
             },
             "citations[74]": {
               "page": 28,
@@ -1867,6 +2376,134 @@
               "page": 43,
               "target": "coverage[11]",
               "record_sha256": "82e216625702867f11746f95b843e2eb4c8eaf7b76f409e20d387dd58f3e10b0"
+            },
+            "citations[112]": {
+              "page": 41,
+              "target": "coverage[0]",
+              "record_sha256": "374979ba9bc4a1dfa4288ff1d8947e67209c9942c65ee3d3f4aa1e9755b4b97e"
+            },
+            "citations[113]": {
+              "page": 41,
+              "target": "key_terms[39]",
+              "record_sha256": "05c44f21bdaba972dd83ce113f5c166590672ecad74b4ac19fba91718170a3a7"
+            },
+            "citations[114]": {
+              "page": 40,
+              "target": "coverage[3]",
+              "record_sha256": "e6736ba5f30146f613e68656ef7afec2bc4a90bdac6d88ec86a8beb7b518306a"
+            },
+            "citations[115]": {
+              "page": 41,
+              "target": "coverage[4]",
+              "record_sha256": "328672f9069e2fcff7c7fff3bfd7e67cc875c45bdaf1cf94449e7b78b480d9a6"
+            },
+            "citations[116]": {
+              "page": 42,
+              "target": "key_terms[40]",
+              "record_sha256": "9b29ae7f6c5ecaf0ea2ce706c0ad60000e5c5c4a9374a33425958b89cad6e2b5"
+            },
+            "citations[117]": {
+              "page": 32,
+              "target": "coverage[18]",
+              "record_sha256": "852cdf5fc978596be40900297a566b60d67ec22e9f175cfce2498df18b78f133"
+            },
+            "citations[118]": {
+              "page": 29,
+              "target": "coverage[21]",
+              "record_sha256": "c2f8a9eb91ef9216a1bca54093902c880d71e0892936b1744ad40f179fa95e0f"
+            },
+            "citations[119]": {
+              "page": 44,
+              "target": "coverage[21]",
+              "record_sha256": "9467e591ba02765cdba4f63119f9886575fd1a75de2a1d9c76a7bb88cb621e68"
+            },
+            "citations[120]": {
+              "page": 38,
+              "target": "exclusions[0]",
+              "record_sha256": "baaa676a88276929df2fe32d38e2c66e9e0fe78525027981f3792972c41b8c65"
+            },
+            "citations[121]": {
+              "page": 38,
+              "target": "exclusions[1]",
+              "record_sha256": "e17647f1909ba3979476064c35028c04758030aa9bac3050a233901bcca73af6"
+            },
+            "citations[122]": {
+              "page": 38,
+              "target": "exclusions[2]",
+              "record_sha256": "41a95f1950dd397b899bfce9c416414ed1c0b442246425851574e52ea711d53e"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ygQojtgB4P8xQH3Q_AXA_OCTCustomerCampaign_NovRelabeling_HK_AGY_TC_v4.pdf",
+          "source_url": "https://www.axa.com.hk/zh/2026-november-campaign",
+          "sha256": "c9edd68b65c67e6edcd6a49529669bf1a8f5448bc79290ff05ff549e47b1c331",
+          "cert": null,
+          "effective_date": "2026-09-28",
+          "plan_effective_date": null,
+          "version": "LMKG 1437-2611",
+          "role": "promotion",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[123]",
+            "citations[124]",
+            "citations[125]",
+            "citations[126]",
+            "citations[127]",
+            "citations[128]",
+            "citations[129]",
+            "citations[130]",
+            "promo",
+            "source_urls[8]"
+          ],
+          "pages": [
+            9,
+            17,
+            19
+          ],
+          "note": "第7–8頁為醫療及人壽保障保費現金券，另見第9、17、19頁指定危疾基本計劃年繳回贈。申請期2026年9月28日至12月31日，發放條件及時間按獎賞分列。推廣並非保障或保費。",
+          "references": {
+            "citations[123]": {
+              "page": 9,
+              "target": "promo",
+              "record_sha256": "7c1d62155e17b0490f6abbf1ee553278fabcb61ecc5fd1b66390c2d23fa27c2a"
+            },
+            "citations[124]": {
+              "page": 17,
+              "target": "promo",
+              "record_sha256": "3a52710f7f5e0f7a0f36e617d6a52781ecc797a1c3f79eb0154ad7e0e2ea453d"
+            },
+            "citations[125]": {
+              "page": 19,
+              "target": "promo",
+              "record_sha256": "9bd336731d2abe45479ecd747beaac875bb5140e4cfaa485284b80c8d30b73f9"
+            },
+            "citations[126]": {
+              "page": 19,
+              "target": "promo",
+              "record_sha256": "f936068444739e36a3b7e4ecdc03a14e00c9f67bcb316f938616a936456d28c9"
+            },
+            "citations[127]": {
+              "page": 19,
+              "target": "promo",
+              "record_sha256": "2ab537fa8defac31c2b004ac6bc01493fc23098f58595558e162165df4e258cf"
+            },
+            "citations[128]": {
+              "page": 19,
+              "target": "promo",
+              "record_sha256": "6fa7e5e9e7097244fbcea29036940e8b265f2bc377f7a5f55e6c0c1cd5000f4c"
+            },
+            "citations[129]": {
+              "page": 19,
+              "target": "promo",
+              "record_sha256": "e68a00e155831cef59ff0e3250bd1678b1c063c7873d88d460a3f618f24da96f"
+            },
+            "citations[130]": {
+              "page": 19,
+              "target": "promo",
+              "record_sha256": "6be0c51dc2dc57fa4505b3387bb20e436e7b54c33af5e2daf11cd2fc5b52e815"
             }
           }
         },
@@ -1880,7 +2517,7 @@
           "plan_effective_date": null,
           "version": "LPPM912-2611C",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[60]",
@@ -1950,7 +2587,7 @@
           "plan_effective_date": null,
           "version": "LPPM916-2611C",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[56]",
@@ -2034,6 +2671,24 @@
         },
         {
           "local_path": null,
+          "official_url": "https://www.axa.com.hk/zh/2026-november-campaign",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[7]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
           "official_url": "https://www.axa.com.hk/zh/total-assure-plus-critical-illness",
           "source_url": null,
           "sha256": null,
@@ -2088,9 +2743,9 @@
       "name": "安盛「卓越」豐盛優傭樂（外傭綜合計劃）",
       "category": "domestic-helper",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "按保單中英版本及直銷說明書核對外傭綜合計劃共13節，分列1年、2年總價，修正換傭、既有病症、門診、家中意外限制。 補英文優先、外傭工作、補聘、家傭的個人法律責任及自選10項醫療。 分級檢查：顯示附加醫療60歲的冊子與保單年齡差異及非保證續保。 兩年期補標第二個保單年度，連結保障表及保單定義；家傭過失第三者責任並列英文保單與冊子用詞差異。",
-      "limits": "危疾附加冊子於續保段落列18至59歲，保單寫18至60歲未單列時點；指定心臟手術與心臟病除外並列，個別情況需向安盛確認。職務、責任、補聘均以英文為準。官網展示價不是年齡試算；個人化報價先要求身份及聯絡資料。",
+      "checked_at": "2026-12-27",
+      "changes": "按保單中英版本及直銷說明書核對外傭綜合計劃共13節，分列1年、2年總價，修正換傭、既有病症、門診、家中意外限制。 補英文優先、外傭工作、補聘、家傭的個人法律責任及自選10項醫療。 分級檢查：顯示附加醫療60歲的冊子與保單年齡差異及非保證續保。 兩年期補標第二個保單年度，連結保障表及保單定義；家傭過失第三者責任並列英文保單與冊子用詞差異。 2026-12-27：逐項對讀中英文保單及直銷冊子，核實兩個直銷總額。補住院時數、醫療人員資格、遣返、個人意外賠償及受款人、責任除外、退款與申報期限。另列勞工處僱主責任。",
+      "limits": "危疾附加冊子於續保段落列18至59歲，保單寫18至60歲未單列時點；指定心臟手術與心臟病除外並列，個別情況需向安盛確認。職務、責任、補聘均以英文為準。官網展示價不是年齡試算；個人化報價先要求身份及聯絡資料。 2026-12-27：普通法及門診人員範圍的冊子與條款用字不同，跨保單年度、60歲附加保障及指定手術與心臟病除外須向安盛確認。直銷展示並非按齡核保報價，未拆收費或列明優惠終止日。",
       "status": "active",
       "version": "SDR0523D_V1（N-H849）及直銷產品說明書（2023年6月、9月）",
       "canonical_product_id": null,
@@ -2101,16 +2756,16 @@
         {
           "field": "premium_sample",
           "method": "official-display",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "scenario": "外籍家傭綜合計劃官網直銷，未選自選附加保障；網頁標示限時20%優惠。",
-          "conditions": "產品頁總保費含適用徵費和收費；未輸入家傭年齡，不應視為30歲或60歲個別報價。優惠和續保條款可變。",
+          "conditions": "中英文直銷頁顯示總額，未拆分徵費及收費。頁面未問受保人年齡，不是30歲或60歲個別報價。兩年金額為整期，不是年費。",
           "source": "https://www.axa.com.hk/zh/domestic-helper",
           "rows": 2,
-          "sha256": "60d423dd4634dc2d3325de6004f8730e6591b03faa6a4e58bf70dcf83b1e9be6"
+          "sha256": "9dad885084b069e9430f4419a581c73368849d05ce04efcd8a76af30edcc46a5"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "7433b2875cd661f364e0f41ef4da818a6b20c77fb075f138fe7cf97d5c2ca36e",
+      "catalogue_sha256": "647674d36baeea7d3db2c49d694e2d1e103784218ccd7671ba521eebf31f83c8",
       "field_hashes": {
         "id": "a665dd70a8c02aa703eac526a73d1591777241735a096285c96c4b53baeafda2",
         "category": "b5bdc620073c10947402b8d11f1f3af37475bfc3fde95b4f6860410392cddb13",
@@ -2119,20 +2774,20 @@
         "product_name": "d314e74761075a663d7f0bbffcc774c580d2135afafe911da9bdab5aba0c4de8",
         "product_name_zh": "206750d68af0a5f973925857d189805795ae61a9fed61e5d24279e44faaeffd4",
         "plan_tiers": "b827253acf6559da6f515d03a885dc7c93f957ea3c4b689af0b07186dd051ba0",
-        "premium_range": "418101e7f0bc6a5a3a31e475708eab433a1cfb012284166634b51d9620d83eaa",
+        "premium_range": "b264a329b6783946444e7a45ac77e35bdad6cffd303477e6ea933895fdf73b8d",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "ee79facd383ab723cc74281cdeb6c8d4cdc8a380ccd4f86b441ccfebe281f782",
-        "key_terms": "5580176b0502c77de95693342e0e003b912b7ac564874a10eda058b9348e8a3c",
-        "exclusions": "826ada594bbce65e4bc0ab8cbc9dcebd038ebe8a3b8079b98d972975645fa31a",
-        "source_urls": "4d93fa47c896980e94cc46218cf100294de4b65fa232349cd8a069777ee3b843",
+        "premium_notes": "3b088ffdced0d241f56e98508a81933964f6fe6ed7a3402f175d6c152ef76864",
+        "key_terms": "9ee800fc4cdac7787d9884bba33a0e9d3cadf8c66eba970349898efa7eec3230",
+        "exclusions": "9ca65aebac424935b8a2eff19f73bb10878db81cff84a27e439b4097054f5749",
+        "source_urls": "4be2d1a8f159d722652eb96f4f9fa4dcbc418c83544a84686cea131d6d3d7a74",
         "documents_found": "1967c7b6ad502cb123b516352571bb34b6535a36d73bff9ed717996c6bf298d8",
-        "review_notes": "a31ba02665acc6096aa7dae3d6a3bbb69a4a43afecce713a74b7706e4836d2a3",
+        "review_notes": "a166fafec0025c3256a964ae533594b6f946dcae44b6fc4a0869d3296a13c386",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "note": "def20594eb7ff7f3486e0e720a290722da9b9ff5468d19632c6be419fb0c6add",
         "official_buy_url": "5f5c03ee507669f800c351ab37af145401c9a5d07bbd7c2ce3299d0efe811436",
         "source_document_version": "b1ef3467fb66aa150ae33d60749651716e689f1d552fdc2a41411710ff803574",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
       },
       "documents": [
         {
@@ -2145,10 +2800,13 @@
           "plan_effective_date": null,
           "version": "SDR0523D_V1(N-H849)",
           "role": "policy",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
+            "citations[100]",
+            "citations[101]",
+            "citations[105]",
             "citations[10]",
             "citations[11]",
             "citations[12]",
@@ -2198,8 +2856,33 @@
             "citations[71]",
             "citations[72]",
             "citations[73]",
+            "citations[75]",
+            "citations[76]",
+            "citations[77]",
+            "citations[78]",
+            "citations[79]",
             "citations[7]",
+            "citations[80]",
+            "citations[81]",
+            "citations[82]",
+            "citations[83]",
+            "citations[84]",
+            "citations[85]",
+            "citations[86]",
+            "citations[87]",
+            "citations[88]",
+            "citations[89]",
             "citations[8]",
+            "citations[90]",
+            "citations[91]",
+            "citations[92]",
+            "citations[93]",
+            "citations[94]",
+            "citations[95]",
+            "citations[96]",
+            "citations[97]",
+            "citations[98]",
+            "citations[99]",
             "citations[9]",
             "coverage[0]",
             "coverage[10]",
@@ -2215,6 +2898,7 @@
             "coverage[8]",
             "coverage[9]",
             "exclusions[0]",
+            "exclusions[10]",
             "exclusions[1]",
             "exclusions[2]",
             "exclusions[3]",
@@ -2226,6 +2910,13 @@
             "exclusions[9]",
             "key_terms[0]",
             "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[19]",
             "key_terms[1]",
             "key_terms[2]",
             "key_terms[4]",
@@ -2246,6 +2937,7 @@
             8,
             9,
             10,
+            11,
             12,
             13,
             15,
@@ -2261,32 +2953,32 @@
             "coverage[0]": {
               "page": 12,
               "target": "僱員補償",
-              "record_sha256": "4e24325514e72bb43a26460aab6eba31234cdd493b39bd8df2ba633053da8366"
+              "record_sha256": "71d151fbe219438fca124e0fd8b9af6b700d6a2df41694473f541cfbfed194a1"
             },
             "coverage[1]": {
               "page": 12,
               "target": "住院及手術費",
-              "record_sha256": "90ae395c0554deacbf36a0c773bf975cb668577f0887987d8401f6dabb2cb5bc"
+              "record_sha256": "10d2b948b87b19005e108e479333df8c5e0c440db7281efc7db9af1e3442f65d"
             },
             "coverage[2]": {
               "page": 12,
               "target": "門診費用",
-              "record_sha256": "71455ee6dea7fa29424ccf6dea0624f979b27d734e76786582794414c11d3906"
+              "record_sha256": "2fbe8a55cb6931d0f5e9ea9dd95312de388cd1f4e35638b2eabb1f299e307551"
             },
             "coverage[3]": {
               "page": 12,
               "target": "牙科費用",
-              "record_sha256": "7bacd0ce2df263275ebff9bde154037bb26d8805d841320b85a9134daf778757"
+              "record_sha256": "2fb9e544a46e0fdd808dac7b518bc1e38d60f390b0397b930dc68a11baafa128"
             },
             "coverage[4]": {
               "page": 12,
               "target": "休假期間個人意外",
-              "record_sha256": "340554dcbab9a3add8f91d06adf94eb86c75d52b1139d001b2d3a693b217bae7"
+              "record_sha256": "c5a0f68e1cc7cf58e87539374efa5ba1859f7b71b18ca8b7ccafb5809048c447"
             },
             "coverage[5]": {
               "page": 12,
               "target": "遣返費用",
-              "record_sha256": "7e45a29a3716c412cb5f5e7a6df38dda6e6d019e2e5285bd12fc0cf3a8c4f245"
+              "record_sha256": "193253bb16d7a31ab256057bb8b682bccc52aecd3ec7a3c7a30fad9eb3bcc5de"
             },
             "coverage[6]": {
               "page": 12,
@@ -2301,12 +2993,12 @@
             "coverage[8]": {
               "page": 13,
               "target": "家傭不誠實保障",
-              "record_sha256": "86f6f1d7cb783a7c39495fa6e536427ffdd188f893db063cc3277c6e0e1d9eaf"
+              "record_sha256": "0290afd3fabdca4738b8fb6fec9a71dc21f8558897c1b134685912d80ee0a8cf"
             },
             "coverage[9]": {
               "page": 13,
               "target": "第三者個人責任",
-              "record_sha256": "b08f454e3b31e8ded6fb216469f9a5bcbe97d64bb079a3fe79d447e4764131f4"
+              "record_sha256": "3fc56537e5204b82840889148252b522599345800a768c7948c6b763099ffdd6"
             },
             "coverage[10]": {
               "page": 13,
@@ -2341,7 +3033,7 @@
             "citations[4]": {
               "page": 10,
               "target": "key_terms[4]",
-              "record_sha256": "4f8de62c3410c1c407db2e1d5183f261a3180d28af8f2e35af5574dfe02aff24"
+              "record_sha256": "37cf89d9a969a87854c6574c2d59db9b45210509a3498c5f31c7dcf963d6ff81"
             },
             "citations[5]": {
               "page": 10,
@@ -2366,7 +3058,7 @@
             "citations[9]": {
               "page": 8,
               "target": "exclusions[0]",
-              "record_sha256": "c542268db2761fe81b8e2998ee19262a216ac47f441039032116c50dc48e8415"
+              "record_sha256": "18e017e0eaa6e14a7fb12263f12a9e1563f009cd5374a52fa618e41e5b13f793"
             },
             "citations[10]": {
               "page": 6,
@@ -2496,7 +3188,7 @@
             "citations[51]": {
               "page": 20,
               "target": "key_terms[9]",
-              "record_sha256": "99b7cce7d09eef6503633d4978495681da02ff5bf660009029018187668a09b8"
+              "record_sha256": "51e3ccc65667a7fd68faa23bace2ee22b658db836adf92afdd293183770ff593"
             },
             "citations[52]": {
               "page": 17,
@@ -2587,6 +3279,146 @@
               "page": 21,
               "target": "key_terms[10]",
               "record_sha256": "36a5243e7752f940ad96d44fef5284415fe5218abcf7da5d813de3cb2f7f4333"
+            },
+            "citations[75]": {
+              "page": 5,
+              "target": "coverage[0]",
+              "record_sha256": "18aa22af0e3a047a2b6c19b9c10435d973a2eb28a2480be2b9b06d98c9269fcf"
+            },
+            "citations[76]": {
+              "page": 4,
+              "target": "coverage[0]",
+              "record_sha256": "efb2fc55c4df9908ce24b3f2207ad2b4bed30db32b0802d3a617dfa0babbe5fb"
+            },
+            "citations[77]": {
+              "page": 4,
+              "target": "coverage[1]",
+              "record_sha256": "287546aeadb8798141d92ced3d01779a11f2b9e75d260c25406720d02e22bddb"
+            },
+            "citations[78]": {
+              "page": 3,
+              "target": "coverage[1]",
+              "record_sha256": "87b12d03a7b2289d8ebd51fd2a2e60b874bf16f79561894a71fc695197e156c4"
+            },
+            "citations[79]": {
+              "page": 4,
+              "target": "coverage[2]",
+              "record_sha256": "99fe6d577a9d781926d0f32f2159d41a405fb885087674244fd6855871f146a1"
+            },
+            "citations[80]": {
+              "page": 6,
+              "target": "coverage[2]",
+              "record_sha256": "f1211f761fc3652c46719505bf26302c6d16fda438b7365b0a6fe4e840329ded"
+            },
+            "citations[81]": {
+              "page": 6,
+              "target": "coverage[3]",
+              "record_sha256": "d66eb93511bb38b1d1b074df4c9a077709fa27d51955619223b7b8b6d0f9bc82"
+            },
+            "citations[82]": {
+              "page": 6,
+              "target": "coverage[4]",
+              "record_sha256": "42191fc318b13e6b2b5a1d9bd70864e0b9c8bc94a13240e529f9490cff93765f"
+            },
+            "citations[83]": {
+              "page": 4,
+              "target": "coverage[4]",
+              "record_sha256": "473f531ba5bac51ddfe262b86d7373c169b621019524b11275668c8ff743a07a"
+            },
+            "citations[84]": {
+              "page": 4,
+              "target": "coverage[4]",
+              "record_sha256": "763f1612dccf8cb3a713576ba1b1bb8f02d6c95beea85fbe121d02d475f892e2"
+            },
+            "citations[85]": {
+              "page": 4,
+              "target": "coverage[4]",
+              "record_sha256": "bc7d8a8c4b99c3b33978e3cce3134d21c07545de9799634c605265005ab8e292"
+            },
+            "citations[86]": {
+              "page": 7,
+              "target": "coverage[4]",
+              "record_sha256": "f9fa31e16d21d2d4b6bea79c51e5a66b1c670b1a308276342ff84f4f5cd4ad96"
+            },
+            "citations[87]": {
+              "page": 7,
+              "target": "coverage[5]",
+              "record_sha256": "916e81cec004fdbab331c92c40bae7d19cafc340d8b025969f0b4f8bdde752b5"
+            },
+            "citations[88]": {
+              "page": 8,
+              "target": "coverage[8]",
+              "record_sha256": "52030bef79df6b4846a7fb9d5f24637876b05db638c679c79bd01966ae4481f4"
+            },
+            "citations[89]": {
+              "page": 10,
+              "target": "key_terms[9]",
+              "record_sha256": "b5600c01dd4465cbb5f8a9492dfb70ff48fabcb35d9740c455d583a0ea17ca03"
+            },
+            "citations[90]": {
+              "page": 6,
+              "target": "key_terms[9]",
+              "record_sha256": "fde99292600e88f3a1c843cd0e50e1dcb01002700b3bf8068d5e07c56c9c0d9d"
+            },
+            "citations[91]": {
+              "page": 8,
+              "target": "key_terms[9]",
+              "record_sha256": "ac692df12764cbf9a9c05453f58240e8e273424a25d5b1d4d2cde57a41204410"
+            },
+            "citations[92]": {
+              "page": 10,
+              "target": "key_terms[11]",
+              "record_sha256": "1b759419e29253a22a6a612b44f31e5b514fdd695074270859818feba385e137"
+            },
+            "citations[93]": {
+              "page": 10,
+              "target": "key_terms[12]",
+              "record_sha256": "dc955497b6eab20e311d6e26fc6649463147bb8154c9b59806b2f54c4d8221c5"
+            },
+            "citations[94]": {
+              "page": 4,
+              "target": "key_terms[13]",
+              "record_sha256": "f149b38f7e6bcbf8b132da6a4e5c3ff1c765d7aab7ca9782fde8e8d24160a6de"
+            },
+            "citations[95]": {
+              "page": 4,
+              "target": "key_terms[14]",
+              "record_sha256": "1062b1f54c35c6f6f71d4cf53b05133d8c046255047a319dbadf4c7b7fd1e479"
+            },
+            "citations[96]": {
+              "page": 4,
+              "target": "key_terms[14]",
+              "record_sha256": "59f463788654de500f9335babdb0c77ecb97ec2b42c5f80fe5c1defb51bda661"
+            },
+            "citations[97]": {
+              "page": 10,
+              "target": "key_terms[15]",
+              "record_sha256": "992168c93ca3e6185b854ec06e7f756ac06f1076d385760d27722cfd1b7e8827"
+            },
+            "citations[98]": {
+              "page": 10,
+              "target": "key_terms[15]",
+              "record_sha256": "573186a943974b144d20f7540486141f3fc88ce7e56aa365f18af6c35811f267"
+            },
+            "citations[99]": {
+              "page": 10,
+              "target": "key_terms[16]",
+              "record_sha256": "a2323337e2b66e570cb4903ec4bef3f24986dbe602c7b340ebbdccc6ebb97983"
+            },
+            "citations[100]": {
+              "page": 5,
+              "target": "exclusions[10]",
+              "record_sha256": "76d9dab19c6811e0974769fe26ffcaa92770c45887cc5742ff630a95a2d4415f"
+            },
+            "citations[101]": {
+              "page": 5,
+              "target": "exclusions[10]",
+              "record_sha256": "7ef27208c22021d23c216c657846e975c6a362e6a29e52661c5bee57b3555d1a"
+            },
+            "citations[105]": {
+              "page": 11,
+              "target": "key_terms[19]",
+              "record_sha256": "558b0989544b65eb28818ce68345b10de4110f34b663617af76f0d79e3b5cfe8"
             }
           }
         },
@@ -2600,7 +3432,7 @@
           "plan_effective_date": null,
           "version": null,
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[16]",
@@ -2617,6 +3449,7 @@
             "citations[27]",
             "citations[28]",
             "citations[3]",
+            "citations[74]",
             "coverage[0]",
             "coverage[10]",
             "coverage[11]",
@@ -2710,6 +3543,11 @@
               "page": 6,
               "target": "coverage[12]",
               "record_sha256": "a643a02a3cef1dbe33f29638353314c1b91590d9ddf3ea3bd42186daddf152b1"
+            },
+            "citations[74]": {
+              "page": 4,
+              "target": "coverage[0]",
+              "record_sha256": "9ebe70301bf147a046e8d0c52a937908520f2a966667a41b8ee522244ab60c8d"
             }
           }
         },
@@ -2723,7 +3561,7 @@
           "plan_effective_date": null,
           "version": "SDR0623D-B (C-H862c)",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[32]",
@@ -2824,6 +3662,94 @@
           ],
           "pages": [],
           "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.fdh.labour.gov.hk/tc/employer_corner.html",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "勞工處外籍家庭傭工僱主專區 · 醫療安排",
+          "role": "web",
+          "checked_at": "2026-12-24",
+          "source_status": "external",
+          "fields": [
+            "citations[103]",
+            "citations[104]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "source_urls[6]"
+          ],
+          "pages": [],
+          "note": "法定及合約責任有別於保險賠償額。",
+          "references": {
+            "citations[103]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "191555b67a62c171f6d9e5d68dfb53a9dbcdfd9eca2e0aba21ee1fad4491b526"
+            },
+            "citations[104]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "c4b67c8d543468ee1cf33fdbc9902c67c88efbea7a22db3db246592cd547326a"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[106]",
+            "key_terms[19]",
+            "source_urls[7]"
+          ],
+          "pages": [],
+          "note": null,
+          "references": {
+            "citations[106]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "055539e1aa796421d32d6b708a7c2e04bf726ae716abcd913cf4ed9cd138835a"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "勞工處｜強制僱員補償投保",
+          "role": "web",
+          "checked_at": "2026-12-26",
+          "source_status": "external",
+          "fields": [
+            "citations[102]",
+            "key_terms[17]",
+            "source_urls[5]"
+          ],
+          "pages": [],
+          "note": "以每宗事故及僱員人數劃分，不是每位僱員的固定賠償。",
+          "references": {
+            "citations[102]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "90996a0bc7159723456cac4035f2fd7c9ec7d3011982999c12dfb691d57ba467"
+            }
+          }
         }
       ]
     },
@@ -2832,88 +3758,153 @@
       "name": "AXA安盛「寰宇特選醫療計劃」（原版）",
       "category": "high-end-medical",
       "review_state": "service-only-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "更正英文名稱為 Global Elite Health Plan；精簡預先授權、指定網絡直接結算及索償程序，移除 20 個舊空白模板。四份安盛 MAR26 文件與線上檔案一致。 加上明確的保單服務範圍標示，不納入自動配對、排名或報價。",
-      "limits": "只確認原版保單服務流程。舊冊子為 2012 年版本，舊站鏡像是 II，不能推算現行保費、承保限額、續保年齡或不保事項。未確認新單及原版 30／60 歲費率，無冒用其他產品入口。",
+      "checked_at": "2026-12-27",
+      "changes": "更正英文名稱為 Global Elite Health Plan；精簡預先授權、指定網絡直接結算及索償程序，移除 20 個舊空白模板。四份安盛 MAR26 文件與線上檔案一致。 加上明確的保單服務範圍標示，不納入自動配對、排名或報價。 2026-12-27：按安盛現行下載頁換用 PA-NOV26 及 GEGR/IP-NOV26；進度通知由 2 個改為 3 個工作天內或入院／治療前（較早者）。區分索償表 I、共用醫生表 II 及預先授權表；另核對癌症服務條件，資訊不作保費比較。",
+      "limits": "只確認原版保單服務流程。舊冊子為 2012 年版本，舊站鏡像是 II，不能推算現行保費、承保限額、續保年齡或不保事項。未確認新單及原版 30／60 歲費率，無冒用其他產品入口。 2026-12-27：只核對安盛香港原版服務文件。通用表格不能證明特定承保人、是否接受新單、一般保費或承保額度；不以 II、其他渠道或舊冊代替。未有可核實的原版 30／60 歲匿名報價。",
       "status": "unverified",
-      "version": "GEGR/PA、IP、OP、DE-MAR26（只核對原版預先授權及索償流程，不是保單保障表）",
+      "version": "預先授權 PA-NOV26；住院索償 GEGR/IP-NOV26 及醫生表 LFC032-2611；門診、牙科 GEGR/OP、DE-MAR26（服務文件，並非保單條款）",
       "canonical_product_id": null,
       "official_urls": [
-        "https://www.axa.com.hk/zh/downloads/medical"
+        "https://www.axa.com.hk/zh/downloads/medical",
+        "https://www.axa.com.hk/zh/pre-authorisation"
       ],
       "premium_examples": [],
       "certifications": {},
-      "catalogue_sha256": "21456992e517cceeada579c5a9b00fb8ca3f489cab4f61338274a8773ada1dae",
+      "catalogue_sha256": "aecca3ff2d46e3b4334b504fa29354ef2ecb5245717545a048151970dcf2d36d",
       "field_hashes": {
         "id": "dc21e86e8fbf319d183ce8d4f4a4becc2e38191df49bead42c9b96b1203187b3",
         "category": "37675d31461afad1ea2a4d77fea086d7477f68e44bd612d5c9ada788c3f1f4c9",
         "insurer": "a4e2f79298f324f1b3782aaf35a4f8d87df5cbedc15ae03033661de65d007046",
-        "insurer_zh": "5595c817b1610dea42a8ed9518c21770e3e9fcf95e2db2cec2f9970d6eba575f",
+        "insurer_zh": "45d25fd377c9d7786528aa48c603f691e30c3103608feda181b905cafe10e447",
         "product_name": "b310754f4ad13bb5fc31c9957da2f98ef0bb5d129aa8d96b59080fc7692cb302",
         "product_name_zh": "67c99f7e2f8abac8f8cb4a91a8960d7784bc4a529dc1d309e5b63f267948488e",
         "plan_tiers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "premium_range": "8f01b97af9483579a5046cf7aa4ab3e281d0e73076b76e5f5ee0a6723b951bb8",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "premium_notes": "a248eb0cf757c41c5d282f7cb8652a582ff720cd21d648f8dd150ff452d0ee72",
-        "key_terms": "3747815a52ba97e3afd6807e78b8f7c3811a45c6c6e9d05ebf80f89f4b826a2e",
+        "key_terms": "8027a2f9ce0aa3b62a4dd396932a65021c21dc476fb3d25b7491fe9487fe9745",
         "exclusions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "source_urls": "77ed4105a6dd953fa084300a22410248ca47979d24d7112e7b4192680562b7aa",
-        "documents_found": "bead628febc7d51e036a9286e4163e82ec845101a9c30307c191bb20ac3fab12",
-        "note": "fc78776d7b8da8e6076a916f5d3f243d5e317d968c84b2c137619f3d6c5ed9e9",
+        "source_urls": "b65db04ea534f4d38b92365973657e20fd7e524da41e1cb066a9fca9ed907e17",
+        "documents_found": "0b01802d5a260dc99461afa660b3da5217e504f2e8c4a37c50207e3088fefba4",
+        "note": "f09c724414ea8d7167b5d34cac1b7452e5f8d4dc72a3c6ace3e7b66808491f4b",
         "official_buy_url": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-        "review_notes": "65700d259ed499980093c93934c075a985f85c635a33c0c06c3db380ae24c982",
+        "review_notes": "a1d12fc1a763c253a0f1fa7cd28494dbc5a04fecf5161d5e3c4551925e4b3857",
         "record_status": "e9f69bb9e95e952aee0f44087595446891c645b7eaaaa25f08688125c242778d",
-        "source_document_version": "d165dce075d44e5bbffa40514b8e64c8658dccfa807071f6f8f935feb36fbfe7",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503",
+        "source_document_version": "a4aaf1ce1ac92174b867e18755d40dba91ed66a3d21a05e40a9af2e5153fbd45",
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
         "service_only": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
       },
       "documents": [
         {
-          "local_path": "/docs/brochures/axa-hk-global-elite-preauth-mar26.pdf",
-          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEMKYofJOwHRWf_AXAGEGRPA-MAR26GEGRPre-authorizationform_V1.pdf",
-          "source_url": "https://www.axa.com.hk/zh/downloads/medical",
-          "sha256": "25aa537416d0ef9f9c551bdc578f35b13ac9d4741845e70dfebfb8114cc8667e",
+          "local_path": "/docs/brochures/axa-hk-preauth-pa-nov26.pdf",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/FICgLbMpntvY1gQj_AXAPA-NOV26Pre-authorizationformHK_V6.pdf",
+          "source_url": "https://www.axa.com.hk/zh/pre-authorisation",
+          "sha256": "f222973430293fa983909d3a188f173006d5aa4ceec193dddaf45673d1191752",
           "cert": null,
           "effective_date": null,
           "plan_effective_date": null,
-          "version": "GEGR/PA-MAR26",
+          "version": "PA-NOV26",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
-            "citations[0]",
-            "citations[1]",
+            "citations[10]",
             "citations[2]",
+            "citations[3]",
             "coverage[0]",
-            "key_terms[0]",
             "key_terms[1]",
             "key_terms[2]",
+            "key_terms[8]",
             "source_urls[2]"
           ],
           "pages": [
-            1
+            1,
+            6
           ],
-          "note": "第1頁文件代碼 GEGR/PA-MAR26；代碼不等於生效日期。",
+          "note": "第1頁文件代碼 PA-NOV26；非保單生效或承保日期。",
           "references": {
             "coverage[0]": {
               "page": 1,
               "target": "預先授權",
-              "record_sha256": "ec36c8d4eac708b802b3276c31c59754e5f3f58afca03e9863b4c1eb2ffb4071"
-            },
-            "citations[0]": {
-              "page": 1,
-              "target": "key_terms[0]",
-              "record_sha256": "c12845fb6e4c03e341f29c0e72257b85fee59ee12e6e4245e3dc146ac1ef5630"
-            },
-            "citations[1]": {
-              "page": 1,
-              "target": "key_terms[1]",
-              "record_sha256": "1eb65c50727dc998b7cdb99332da4936738960c1fc30268f7e8cbc61b26f7580"
+              "record_sha256": "931e670547f89de9bcb42c282e2a2fcdb19aade0522e0cae7f8495c4d5e61954"
             },
             "citations[2]": {
               "page": 1,
+              "target": "key_terms[1]",
+              "record_sha256": "680b93811cf36f5004f27eaf9abcaa440b2a3a46c6dc4d87644b32793955a431"
+            },
+            "citations[3]": {
+              "page": 1,
               "target": "key_terms[2]",
-              "record_sha256": "d30c59038285167101f20258cdbf6cbc73903d3b0f712cff1315e0bda4221d96"
+              "record_sha256": "ec9c091f63e25d948d296f1dab4342aade93981ee51cee7c81b78ca616bdc0e5"
+            },
+            "citations[10]": {
+              "page": 6,
+              "target": "key_terms[8]",
+              "record_sha256": "55570cc7ea4f6890909f0021cf02f322fc461bf6b76912db61980d3ab7cf60ab"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/axa-hk-global-elite-inpatient-claim-gegr-nov26.pdf",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/VDzz5fRLtGg94axk_AXAGEGRIP-NOV26_MedicalClaimForm-InPatient-PartI-V1_Fillable.pdf",
+          "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+          "sha256": "a47a5a60b01d1c959e6f73f8b956c303c738283839c5778e269c783fda194910",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "GEGR/IP-NOV26",
+          "role": "other",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[0]",
+            "citations[11]",
+            "citations[1]",
+            "citations[4]",
+            "citations[5]",
+            "citations[6]",
+            "key_terms[0]",
+            "key_terms[3]",
+            "key_terms[4]",
+            "key_terms[9]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            1,
+            3
+          ],
+          "note": "第1頁文件代碼 GEGR/IP-NOV26；非保單生效或承保日期。",
+          "references": {
+            "citations[0]": {
+              "page": 1,
+              "target": "key_terms[0]",
+              "record_sha256": "efac95479a0af0b06da4409e1482353ad3e1ff4988149c9ac57f3a22355782c4"
+            },
+            "citations[1]": {
+              "page": 1,
+              "target": "key_terms[0]",
+              "record_sha256": "b083ee52048e400f96505cc9b4454defcc9e7dde1dfd23597142d22c3c43cf4f"
+            },
+            "citations[4]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "a7ce56ab782c3552c4765315baef84333fa27945c5fcdffce516c1820a93b038"
+            },
+            "citations[5]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "6d12de961d5aaa83bd27b42b212b8c4348de59689b5d7b1aa7ba740a5bc498a2"
+            },
+            "citations[6]": {
+              "page": 3,
+              "target": "key_terms[4]",
+              "record_sha256": "116387a97aaccb5cf53fb723f252d75ffbcf6658c106d5b2b71e01dbcc2cb1ca"
+            },
+            "citations[11]": {
+              "page": 1,
+              "target": "key_terms[9]",
+              "record_sha256": "5792aaa1489a29fda32c7c79915db95014787cfa76a55151644dd451b5bdfdca"
             }
           }
         },
@@ -2927,58 +3918,22 @@
           "plan_effective_date": null,
           "version": "GEGR/DE-MAR26",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
-            "citations[7]",
+            "citations[9]",
             "key_terms[7]",
-            "source_urls[5]"
+            "source_urls[6]"
           ],
           "pages": [
             2
           ],
           "note": "第1頁文件代碼 GEGR/DE-MAR26；代碼不等於生效日期。",
           "references": {
-            "citations[7]": {
+            "citations[9]": {
               "page": 2,
               "target": "key_terms[7]",
               "record_sha256": "f9f45c8b777b072441d1cbfddf829b8992f457a26295c328ade8a6bf4266c373"
-            }
-          }
-        },
-        {
-          "local_path": "/docs/brochures/axa-hk-global-elite-inpatient-claim-mar26.pdf",
-          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/agcEVqYofJOwHRWi_AXAGEGRIP-MAR26_MedicalClaimForm-InPatient--V1.pdf",
-          "source_url": "https://www.axa.com.hk/zh/downloads/medical",
-          "sha256": "b62c491ed0079df0fee0bbfada6326a22e8dc39d563305e52002d5516d536306",
-          "cert": null,
-          "effective_date": null,
-          "plan_effective_date": null,
-          "version": "GEGR/IP-MAR26",
-          "role": "other",
-          "checked_at": "2026-12-20",
-          "source_status": "matches-current-official-link",
-          "fields": [
-            "citations[3]",
-            "citations[4]",
-            "key_terms[3]",
-            "key_terms[4]",
-            "source_urls[3]"
-          ],
-          "pages": [
-            3
-          ],
-          "note": "第1頁文件代碼 GEGR/IP-MAR26；代碼不等於生效日期。",
-          "references": {
-            "citations[3]": {
-              "page": 3,
-              "target": "key_terms[3]",
-              "record_sha256": "adeea9265b876b0054c13c2ecfcbf818e7e302b9d6898f34a6f973952852a82a"
-            },
-            "citations[4]": {
-              "page": 3,
-              "target": "key_terms[4]",
-              "record_sha256": "1a8e9ea2bd293facf9f98cd95b0e2b34a9777f891335021dfb332253a8f27aea"
             }
           }
         },
@@ -2992,29 +3947,58 @@
           "plan_effective_date": null,
           "version": "GEGR/OP-MAR26",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
-            "citations[5]",
-            "citations[6]",
+            "citations[7]",
+            "citations[8]",
             "key_terms[5]",
             "key_terms[6]",
-            "source_urls[4]"
+            "source_urls[5]"
           ],
           "pages": [
             2
           ],
           "note": "第1頁文件代碼 GEGR/OP-MAR26；代碼不等於生效日期。",
           "references": {
-            "citations[5]": {
+            "citations[7]": {
               "page": 2,
               "target": "key_terms[5]",
               "record_sha256": "291bf55998ab0111701ff6af0e3f9d9c9af4f03b09397ee981c96fe483bec749"
             },
-            "citations[6]": {
+            "citations[8]": {
               "page": 2,
               "target": "key_terms[6]",
               "record_sha256": "a0cbe28d74e3e451948f2138742ea8a8a03e9fe2e23aefaa85baf5973263372f"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/axa-hk-hospitalisation-claim-ii-lfc032-2611.pdf",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/tr4NyKoSGIViC9TX_AXA_LFC032_2611_HospitalisationClaimFormII_CH_V5_Fillable.pdf",
+          "source_url": "https://www.axa.com.hk/zh/downloads/medical",
+          "sha256": "0c63ce3e3c782cd5a7afb27a47418a45b15797fafae1257527ec519c0f271031",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "LFC032-2611",
+          "role": "other",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[12]",
+            "key_terms[9]",
+            "source_urls[4]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "第1頁文件代碼 LFC032-2611；非保單生效或承保日期。",
+          "references": {
+            "citations[12]": {
+              "page": 1,
+              "target": "key_terms[9]",
+              "record_sha256": "501387781f2315834b606a7c5bef077bf17f4a52d17d881a160228e763ed4b88"
             }
           }
         },
@@ -3038,6 +4022,89 @@
         },
         {
           "local_path": null,
+          "official_url": "https://www.axa.com.hk/zh/greater-bay-area-medical-concierge-service-network",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[15]",
+            "citations[16]",
+            "citations[17]",
+            "citations[18]",
+            "citations[19]",
+            "citations[20]",
+            "citations[21]",
+            "citations[22]",
+            "citations[23]",
+            "citations[24]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "source_urls[7]"
+          ],
+          "pages": [],
+          "note": null,
+          "references": {
+            "citations[15]": {
+              "page": null,
+              "target": "key_terms[11]",
+              "record_sha256": "6dbcbbde65025c9c1e23c9c462d28ecf39e00cbf14e8a6a7b1b051eaa8838486"
+            },
+            "citations[16]": {
+              "page": null,
+              "target": "key_terms[11]",
+              "record_sha256": "315f2207beb40cdca47c978110862a8b597f7767ce8573ed030369ee5fd1ecf2"
+            },
+            "citations[17]": {
+              "page": null,
+              "target": "key_terms[11]",
+              "record_sha256": "200f5716903a02db809385e55f5eb00cc75189e6554ba54a8835524c57d95e38"
+            },
+            "citations[18]": {
+              "page": null,
+              "target": "key_terms[11]",
+              "record_sha256": "7faa4352ecb24c989f6aad3a219ee9bcd5a6503c099282e55e2f86ce9a190074"
+            },
+            "citations[19]": {
+              "page": null,
+              "target": "key_terms[12]",
+              "record_sha256": "e743ff095050cc2a3fd85ca3173ec406b0fd29344d857df2cb6c534fa434e22d"
+            },
+            "citations[20]": {
+              "page": null,
+              "target": "key_terms[12]",
+              "record_sha256": "4d86357a371754ccabe4231d4c47ca5dbf29ac2890c629093995b458a98e692c"
+            },
+            "citations[21]": {
+              "page": null,
+              "target": "key_terms[12]",
+              "record_sha256": "73f57fdaf76f168682025a9054ac82fac3e46cdb343c4ae9d9e6047fb50d6e0d"
+            },
+            "citations[22]": {
+              "page": null,
+              "target": "key_terms[13]",
+              "record_sha256": "ad39868796b3f7859d93dbd84edab08cdfbc511757fc56d80a74a8434c6e32ad"
+            },
+            "citations[23]": {
+              "page": null,
+              "target": "key_terms[13]",
+              "record_sha256": "b7c17079cfd8b23c9cb439403f3a732b603c29a684ff714f20dc1e545db1cbfe"
+            },
+            "citations[24]": {
+              "page": null,
+              "target": "key_terms[13]",
+              "record_sha256": "a81365871506af8d8b2b38a8a216c42716868c33bafccf883c365d20cc99ed53"
+            }
+          }
+        },
+        {
+          "local_path": null,
           "official_url": "https://www.axa.com.hk/zh/pre-authorisation",
           "source_url": null,
           "sha256": null,
@@ -3049,10 +4116,25 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "citations[13]",
+            "citations[14]",
+            "key_terms[10]",
             "source_urls[1]"
           ],
           "pages": [],
-          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+          "references": {
+            "citations[13]": {
+              "page": null,
+              "target": "key_terms[10]",
+              "record_sha256": "90415407036e7ea8576ae660b49738f254c1d07557abb3a3581d4aa0d6e109a5"
+            },
+            "citations[14]": {
+              "page": null,
+              "target": "key_terms[10]",
+              "record_sha256": "08b7e0d1d9f24dbc1240f5b9e2cf122d8b1012d82bafbe5358eee2b1c1951865"
+            }
+          }
         }
       ]
     },
@@ -3061,9 +4143,9 @@
       "name": "「卓越」豐盛優居樂家居保險",
       "category": "home",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "SHZ0523D V1 直銷公寓／獨立屋、A–D 責任、租金、住宿、家傭、漏水及自選保障逐條核對。6組網上試算，14條情境證據綁定相符保單，73項 PDF 實測；地點及身份見 quote-review.md。 另由基本責任直達升級限額，並連至兩項升級取代原限額及投保條件。",
-      "limits": "代銷、不同渠道及個別批單不共用；推廣折扣並非固定保費。沒有另列可得分的寵物專屬賠償，不能把一般除外推斷為所有寵物事故不保。",
+      "checked_at": "2026-12-27",
+      "changes": "SHZ0523D V1 直銷公寓／獨立屋、A–D 責任、租金、住宿、家傭、漏水及自選保障逐條核對。6組網上試算，14條情境證據綁定相符保單，73項 PDF 實測；地點及身份見 quote-review.md。 另由基本責任直達升級限額，並連至兩項升級取代原限額及投保條件。 2026-12-27：由動態入口核對 SHZ0523D V1、直銷說明書及網上使用條款，六次重算自住、租客及出租七折連徵費總額。標出門鎖中英差異及住宿觸發用語；補租客家電、租金損失、每對／每套、樓宇空置及通知時限等。",
+      "limits": "代銷、不同渠道及個別批單不共用；推廣折扣並非固定保費。沒有另列可得分的寵物專屬賠償，不能把一般除外推斷為所有寵物事故不保。 2026-12-27：以英文保單優先條款處理鎖具差異；第1.2節正文與保額表的住宿觸發描述仍須核實。比較站未提供相同承保表，勿混用水損自負額。",
       "status": "active",
       "version": "安盛香港直銷 SHZ0523D V1（N-H717），以英文保單表為準",
       "canonical_product_id": null,
@@ -3074,16 +4156,16 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "scenario": "2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下",
           "conditions": "所列係限時七折後總額，已包徵費。未加購自選保障，無天台、花園或泳池。自住同租客分別試算，結果相同。其他物業或時段保費可不同。",
           "source": "https://www.axa.com.hk/zh/home-insurance-protection/",
           "rows": 4,
-          "sha256": "ea4bc22ac11904405a6519c37ebadfb48dc24dd4a8639a202703e670d9564ae6"
+          "sha256": "1ca7c0eeebc16908dc7f8dcc8fc2949e1de33886405120f9ee6fa54278ac39fa"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "9531fc348e6db4058740ea4c6f719b9c5c84d96b16bd758fe0b30f8751ab1127",
+      "catalogue_sha256": "2dd23b088a52d002802776f9e891cdc5fb055cc93f3534feca088fbd76d767f3",
       "field_hashes": {
         "id": "4273cb12f7013dffa76ac2e82fa6fb368757c80b9c73c865d63d7765d380037f",
         "category": "58695d278ec15833c2ff83f37fa90b05fc3418ad22a91b5f26851f54c26be52a",
@@ -3095,17 +4177,17 @@
         "premium_range": "df949d35ce558631dc9bcfeef1afe7347c5b4cece93bb2ec4a7aef11f9d745b1",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "premium_notes": "dccae0a8f80e4963bb36e753a4acc72beee4a2968339ca71ec807699de073917",
-        "key_terms": "8947f62d731065f6c634f058559bec654d4d04d5909e5ec0c3b8c6aaf073bd92",
-        "exclusions": "81b904e617a5852fa8a55da2f5167b42a3abc44d4ba54db7f882cd4871a19740",
-        "source_urls": "ecf8b78f91bdb9e926bc016152edd89ac534122b28e7ed9668b6898250bbc892",
-        "documents_found": "e5bb782cf92936d7821d77cc78d03d1aad457e588156d8946e9d8a45f05ad0bd",
+        "key_terms": "9289c5d90bda92d6e6d44f5cc374f8187756ed8b1734b9a3f5614fc8239c6527",
+        "exclusions": "e706df121609977f83745921214992225d0357385b989c48427dd4dc3367820d",
+        "source_urls": "939cc32856199f7401240c4ac9e44e7bb40adbe51858edc7f523f0d7d9f8d378",
+        "documents_found": "c71b96327ccd9e925690be6dc58215bdebd3216b6e30e1923e582e8e520dce12",
         "official_buy_url": "fdb9b9c5d89dc0d1fb72b73f60be5efcefc999acdc35d65c2d0370ca2c136720",
-        "review_notes": "dfdf7ecd19bc83c8bcd35a0359fe408a5e70cc42561e9e7c79bfc403ec37d4c2",
+        "review_notes": "2ac4f13f848aec44d19870b803e046003ec42fa2d3431b77506dbad67261c567",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "8b9875565829cbf5628b5f4f2d423bbd525a9344e6fdac292a8fc77a7be01764",
-        "note": "c9dd885525cbea953b4a8d2aad55c76b68b6ee729247b4d773daf1732ff19f3b",
+        "note": "698fe0b8731ce9101d9738aa29aace02a5dab5a2aaa9257ea56f73fd184eca9f",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
       },
       "documents": [
         {
@@ -3118,7 +4200,7 @@
           "plan_effective_date": null,
           "version": "SHZ0523D_V1 (N-H717)",
           "role": "policy",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -3156,11 +4238,63 @@
             "citations[3]",
             "citations[40]",
             "citations[41]",
+            "citations[42]",
+            "citations[43]",
+            "citations[44]",
+            "citations[45]",
+            "citations[46]",
+            "citations[47]",
+            "citations[48]",
+            "citations[49]",
             "citations[4]",
+            "citations[50]",
+            "citations[51]",
+            "citations[52]",
+            "citations[53]",
+            "citations[54]",
+            "citations[55]",
+            "citations[56]",
+            "citations[57]",
+            "citations[58]",
+            "citations[59]",
             "citations[5]",
+            "citations[60]",
+            "citations[61]",
+            "citations[62]",
+            "citations[63]",
+            "citations[64]",
+            "citations[65]",
+            "citations[66]",
+            "citations[67]",
+            "citations[68]",
+            "citations[69]",
             "citations[6]",
+            "citations[70]",
+            "citations[71]",
+            "citations[72]",
+            "citations[73]",
+            "citations[74]",
+            "citations[75]",
+            "citations[76]",
+            "citations[77]",
+            "citations[78]",
+            "citations[79]",
             "citations[7]",
+            "citations[80]",
+            "citations[81]",
+            "citations[82]",
+            "citations[83]",
+            "citations[84]",
+            "citations[85]",
+            "citations[86]",
+            "citations[87]",
+            "citations[88]",
+            "citations[89]",
             "citations[8]",
+            "citations[90]",
+            "citations[91]",
+            "citations[92]",
+            "citations[93]",
             "citations[9]",
             "coverage[0]",
             "coverage[10]",
@@ -3186,6 +4320,7 @@
             "coverage[29]",
             "coverage[2]",
             "coverage[30]",
+            "coverage[31]",
             "coverage[3]",
             "coverage[4]",
             "coverage[5]",
@@ -3196,6 +4331,10 @@
             "exclusions[0]",
             "exclusions[10]",
             "exclusions[11]",
+            "exclusions[12]",
+            "exclusions[13]",
+            "exclusions[14]",
+            "exclusions[15]",
             "exclusions[1]",
             "exclusions[2]",
             "exclusions[3]",
@@ -3206,7 +4345,19 @@
             "exclusions[8]",
             "exclusions[9]",
             "key_terms[0]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[19]",
             "key_terms[1]",
+            "key_terms[20]",
+            "key_terms[21]",
+            "key_terms[22]",
             "key_terms[2]",
             "key_terms[3]",
             "key_terms[4]",
@@ -3219,7 +4370,11 @@
             "source_urls[1]"
           ],
           "pages": [
+            2,
+            3,
+            4,
             5,
+            6,
             7,
             8,
             9,
@@ -3227,9 +4382,12 @@
             11,
             12,
             13,
+            16,
             17,
             18,
-            19
+            19,
+            37,
+            42
           ],
           "note": "第22頁文件代碼 SHZ0523D_V1 (N-H717)；代碼不等於生效日期。 個人保單及批註可能不同。",
           "references": {
@@ -3241,7 +4399,7 @@
             "coverage[1]": {
               "page": 8,
               "target": "家居財物（獨立屋）",
-              "record_sha256": "84c00f7ce3773e920196fdd62855823ae1fc0d19c76f1e686eac0862ac210416"
+              "record_sha256": "3c89680685cf189bfce42239a02778c317b9d15192f1683e9a8a7034ab4b42e4"
             },
             "coverage[2]": {
               "page": 17,
@@ -3251,22 +4409,22 @@
             "coverage[3]": {
               "page": 17,
               "target": "桌面電腦",
-              "record_sha256": "ae41e4560510eeab100c138c8032c7e4b868f64499e350eba2ae770b4d390c28"
+              "record_sha256": "6b5997cff6e1713a6d292a00d37de91f4250907fd3412bbe58d98e15c24e01c1"
             },
             "coverage[4]": {
               "page": 18,
               "target": "第三者責任",
-              "record_sha256": "a32cdb70fa5de3f741112b69a980f89bd5e4696356da0e22727aebea32973258"
+              "record_sha256": "f720dc2fa4280d03d0de93b6426639a001a674abcb4f01b69027487f40ddb914"
             },
             "coverage[5]": {
               "page": 8,
               "target": "臨時住宿",
-              "record_sha256": "131a697cb803a4ab3a51d672cc709dea670506c8c8e70dbf54d142dca0c40107"
+              "record_sha256": "7aaa26a47883017573c7aa89bee99f9553f501341cb944c5d57df05f4722e8cd"
             },
             "coverage[6]": {
               "page": 17,
               "target": "颱風及黑雨臨時住宿和膳食",
-              "record_sha256": "1110af8300239a60f632136d2012bc2a0f33b2ad98f89a93ad83c966723df84d"
+              "record_sha256": "46910419cefb1441b50e607a519f368068100a05b4a696c35f29e5e4529d7f91"
             },
             "coverage[7]": {
               "page": 8,
@@ -3276,12 +4434,12 @@
             "coverage[8]": {
               "page": 18,
               "target": "租金損失",
-              "record_sha256": "5756db0ad7c802329dcb23f1cb23a160bc8ebbcb82a1c8bd9b633e23a80e8a00"
+              "record_sha256": "c119b971c28702208ee0d502ad98b74c91d838a6a74b9f08a5c09749ea5f22bb"
             },
             "coverage[9]": {
               "page": 19,
               "target": "全球個人物品（自選）",
-              "record_sha256": "236cd9dfbe8a23bb627a8c4be8dccdbe5d7ddaaa38133f775d8f29bc974c204a"
+              "record_sha256": "fec09520ac43a6a48003b8096670714ce8fda4edc7705db67defd90cfee0ef38"
             },
             "coverage[10]": {
               "page": 19,
@@ -3296,7 +4454,7 @@
             "coverage[12]": {
               "page": 19,
               "target": "樓宇保障（自選）",
-              "record_sha256": "3c77b0207f36744432c6cdc1a0f2e94cc54f0b2a3ac8797bc98d4fef8164dd7b"
+              "record_sha256": "29343348c9b47364831dc73ba2d6e3499354439c2c4fc51e365de3b761f6eaa1"
             },
             "coverage[13]": {
               "page": 19,
@@ -3311,22 +4469,22 @@
             "coverage[15]": {
               "page": 11,
               "target": "租客承租樓宇責任",
-              "record_sha256": "e84c51596f7fc8f9d55a851b93a3bedad9f2cf5bf97479b59355e7ababc1f31e"
+              "record_sha256": "5940c7fb206d658ab1351e48d3b94c8f9c4212d779ead3fd0a14dee67e04027f"
             },
             "coverage[16]": {
               "page": 17,
               "target": "冷凍食品",
-              "record_sha256": "ed1229733417e560a5d83598bf2e622fff48e5797fef9317c291667bc9deace2"
+              "record_sha256": "ff8951fbbd352f497e8da61b2cbd9137bcf65fd4680cb38717ab24cbf88584b8"
             },
             "coverage[17]": {
               "page": 17,
               "target": "家傭個人財物",
-              "record_sha256": "0d0206411968ec3ff3440541e253b79b8cff8a79aa7c852929d54c2fe0c72d1f"
+              "record_sha256": "d77bfefa7ddd4699c6a25bb25a79f6cef0ee7657c4ff6e0bd3c43b8f5960260b"
             },
             "coverage[18]": {
               "page": 17,
-              "target": "家居現金及信用卡盜用",
-              "record_sha256": "5ba24fdde72ac16fe991ccda1a0fcb9f700b736e1e7be9a4808d1f92717d6aa6"
+              "target": "家居信用卡盜用",
+              "record_sha256": "775ac6446b7693bfc36701e65cb698a7761ea8b57955c56dc63ddc9a6178db2a"
             },
             "coverage[19]": {
               "page": 17,
@@ -3336,12 +4494,12 @@
             "coverage[20]": {
               "page": 17,
               "target": "搬遷期間家居財物",
-              "record_sha256": "55cdb1257ec23bda2026746d1d26cc6c7f0f7bb2d9c5293ac71dead691764430"
+              "record_sha256": "8ec746784e4258816f625feb42439e96f9f9270b63cfc7b5652720c4bf86f57a"
             },
             "coverage[21]": {
               "page": 17,
               "target": "鎖、鎖匙與窗戶更換",
-              "record_sha256": "14db0e07a4adb3dbbf2facad7654de4d0fae9ec4425de86461a1092a30a518c8"
+              "record_sha256": "7edc61f221e8b0a1cc7148ed7f8cd894df07a5f0aea158e6375a625581faa28f"
             },
             "coverage[22]": {
               "page": 18,
@@ -3351,22 +4509,22 @@
             "coverage[23]": {
               "page": 18,
               "target": "意外身故",
-              "record_sha256": "597309ce7bee91528f06dca248439b30fb9f6d724c7f9950aa625e0c20c71df5"
+              "record_sha256": "63fba0944b5de905d9866d9dd1b794d3886ddae4d1324a2632eaae5f3abdf1cf"
             },
             "coverage[24]": {
               "page": 18,
               "target": "遺失證件及信用卡補領",
-              "record_sha256": "316f30c8ec628771290dae004e5de3ab4705ef9525e66dba3ed1d885400545ed"
+              "record_sha256": "66ed847017948485bca7eea603539f927d6614deb2139c655ce830c905fbd371"
             },
             "coverage[25]": {
               "page": 18,
               "target": "暫時移走財物",
-              "record_sha256": "48ee10ffe91b7567b8c82ef6e1f5d98e6cd4db49cb0112fc18cf7f0cc7c0ad1b"
+              "record_sha256": "b693111b7f0e211c384b95b0312931f1c4e74c990d6160273f46b4a58d4d524d"
             },
             "coverage[26]": {
               "page": 18,
               "target": "受託保管財物",
-              "record_sha256": "21ce5a16a1868336b1e0234e5733a5f9d0f011e1faba62f34182964b3a8b934a"
+              "record_sha256": "358b19f55f84e57949891df2c98ec7c9519c2432f4381e46ab5c349c7530c887"
             },
             "coverage[27]": {
               "page": 18,
@@ -3376,7 +4534,7 @@
             "coverage[28]": {
               "page": 17,
               "target": "重置專業費用",
-              "record_sha256": "2e53b55ffe9aa1f4fd51e9acaa1a090751a4cc1435906868ebb11a6cc51658b6"
+              "record_sha256": "0f5b2721232a01993e9462f6ff99e3dc4a25c9598698bbc4c4b11f2bd2017407"
             },
             "coverage[29]": {
               "page": 8,
@@ -3386,7 +4544,12 @@
             "coverage[30]": {
               "page": 11,
               "target": "裝修承建商責任延伸",
-              "record_sha256": "b9115fd642e9b47878f2d2d8a725197526ff8dc3a104b8c7af1e40da88257ef2"
+              "record_sha256": "1730f804cad91fd59c89c754f7b86a4c970a413e52ab0678cca0c12eb4152ea5"
+            },
+            "coverage[31]": {
+              "page": 17,
+              "target": "家居現金",
+              "record_sha256": "143acdeddab3ddf5fae8bacb6bd51f483932706164bf69eb2fa09d9a66a522b1"
             },
             "citations[0]": {
               "page": 7,
@@ -3441,7 +4604,7 @@
             "citations[10]": {
               "page": 11,
               "target": "exclusions[1]",
-              "record_sha256": "9b4b1337dbb87eceda7f5684291743d0615837c89c0b00fef13337254da75ebc"
+              "record_sha256": "cfa31a56ab8bdaa9235da947d49efd88f81e9d2ac835528a4f61d12e916d86ac"
             },
             "citations[11]": {
               "page": 11,
@@ -3592,6 +4755,266 @@
               "page": 17,
               "target": "coverage[13]",
               "record_sha256": "854d9de997c5e95980a281be1c68a95c554208497f1467c777441c9e69aadb95"
+            },
+            "citations[42]": {
+              "page": 2,
+              "target": "coverage[1]",
+              "record_sha256": "18b2469f927ca943794ab58805ecf424d0944b0b61c4a2fb748b80e055369d29"
+            },
+            "citations[43]": {
+              "page": 8,
+              "target": "coverage[2]",
+              "record_sha256": "5dedf6c3dbd45f553e5459cf05e992340e26eb0b20d2e8dbee05366a317dac35"
+            },
+            "citations[44]": {
+              "page": 8,
+              "target": "coverage[3]",
+              "record_sha256": "9aa70fc2c943bd12d9cd604d9cacdda528279816fb09f46d743e70280ab75bd7"
+            },
+            "citations[45]": {
+              "page": 11,
+              "target": "coverage[4]",
+              "record_sha256": "12cb0e928fa1efd548ab757cefbde03254172510d47af1b3f6a6afd50a9e8115"
+            },
+            "citations[46]": {
+              "page": 17,
+              "target": "coverage[5]",
+              "record_sha256": "35ea35f55a0566f09aadec12bf9354adca08d2bbc1a7dfa815e49abccb5bb191"
+            },
+            "citations[47]": {
+              "page": 12,
+              "target": "coverage[9]",
+              "record_sha256": "667cdef2d869e46d631e72cd090a87aa9cb9ccad3de6716715ef395d8c4254c0"
+            },
+            "citations[48]": {
+              "page": 13,
+              "target": "coverage[9]",
+              "record_sha256": "ecedf6e2e167bf5beb287218c323029ad67af4928fa21a4e29069259aa1669ea"
+            },
+            "citations[49]": {
+              "page": 16,
+              "target": "coverage[12]",
+              "record_sha256": "248c924623bee591cacee9431d7762c52fb063e1f10a39ac51a27563dc0e33da"
+            },
+            "citations[50]": {
+              "page": 16,
+              "target": "coverage[12]",
+              "record_sha256": "d51ef3e69eaa86987b0f9c29b006afb784ed6440ce377919fe7766f018f72f09"
+            },
+            "citations[51]": {
+              "page": 12,
+              "target": "coverage[15]",
+              "record_sha256": "cc3475d51c7a08f04e7709dca30c9bc92da22823a913a5583366045ecc3f35f6"
+            },
+            "citations[52]": {
+              "page": 12,
+              "target": "coverage[15]",
+              "record_sha256": "b514a83469a6443e7944ef8e3e829a51829e46c5f316416bd531d3fb54d08346"
+            },
+            "citations[53]": {
+              "page": 9,
+              "target": "coverage[16]",
+              "record_sha256": "affcbbd506cba8239dbc5b6a14e0c26a3a232afcbe5ee4a002f0df3a5515c595"
+            },
+            "citations[54]": {
+              "page": 9,
+              "target": "coverage[31]",
+              "record_sha256": "c63f9b8d0309043bf6b90ca8c8d7685a3d41800932619123249fbfb5517b2c41"
+            },
+            "citations[55]": {
+              "page": 8,
+              "target": "coverage[18]",
+              "record_sha256": "68e2baf2cf9524a633028dfd0e1beb93dc6a74154cda2922a1786430021dd0fa"
+            },
+            "citations[56]": {
+              "page": 9,
+              "target": "coverage[20]",
+              "record_sha256": "4b0767b3651e008ce21b588ff444cd2c12f63efc74045e87a8053d30b0cdc22d"
+            },
+            "citations[57]": {
+              "page": 37,
+              "target": "coverage[21]",
+              "record_sha256": "e8decd39ced3f9747c6bbfc2016e7eff33ee041e676db0b72fc68e33529c7b18"
+            },
+            "citations[58]": {
+              "page": 42,
+              "target": "coverage[21]",
+              "record_sha256": "2e5d2accc5c6f482f958ff5045f7601ec4c61a638cad94fb7b46c7b343df58a0"
+            },
+            "citations[59]": {
+              "page": 9,
+              "target": "coverage[23]",
+              "record_sha256": "38ceb3a59eda7abb6d8cc709140c57487e3e5d175f797f2fa6f9e719b0e3ea15"
+            },
+            "citations[60]": {
+              "page": 10,
+              "target": "coverage[24]",
+              "record_sha256": "6e71627c784f359c680ca2503b4482cdd0fd588c060dbe9ec34638481f55cc73"
+            },
+            "citations[61]": {
+              "page": 10,
+              "target": "coverage[25]",
+              "record_sha256": "a89da493e83c85823242e66e677fd4524efdf6e4a0bb53d62c67e7eb2f1cdf2c"
+            },
+            "citations[62]": {
+              "page": 10,
+              "target": "coverage[26]",
+              "record_sha256": "e1b037f493904f59191d07a9d04c6fd9d4183a7b138f7e3c9a29235bd346ae47"
+            },
+            "citations[63]": {
+              "page": 8,
+              "target": "coverage[28]",
+              "record_sha256": "97527f491caf65e0046ecf2c243022497433430f86a06da4e831b73eda8e497c"
+            },
+            "citations[64]": {
+              "page": 11,
+              "target": "coverage[30]",
+              "record_sha256": "4ef1a633f4898beb48e2cde9cfb1eebcd0116f30d437269ca8b1e949a098690a"
+            },
+            "citations[65]": {
+              "page": 11,
+              "target": "exclusions[1]",
+              "record_sha256": "54930df8a988d2b11a3abaa075301a503eed4671e79947365e257c32e006dc9e"
+            },
+            "citations[66]": {
+              "page": 4,
+              "target": "key_terms[11]",
+              "record_sha256": "fca7dbb6fa9ba5a14425a8574ff2d0061810b8aaaa8803c73f424cea826ba52b"
+            },
+            "citations[67]": {
+              "page": 16,
+              "target": "key_terms[12]",
+              "record_sha256": "4db54641fc0cb86befe0e26c8614076fec0956ddfb3149b77b4a5badf91b4274"
+            },
+            "citations[68]": {
+              "page": 3,
+              "target": "key_terms[13]",
+              "record_sha256": "da9056dbf6e6c9752948c2c1c11497dfb731795d65074bf9cd63a86c45de90ff"
+            },
+            "citations[69]": {
+              "page": 16,
+              "target": "key_terms[13]",
+              "record_sha256": "ef468609551d9784610cf8cb69b793e9bbac1d2eb241ffbe4f1f8c49e061a0f6"
+            },
+            "citations[70]": {
+              "page": 4,
+              "target": "key_terms[14]",
+              "record_sha256": "107be290245ce03e08d4542adc9250ed45c82423dc5c35de6c596316f96aa3bf"
+            },
+            "citations[71]": {
+              "page": 4,
+              "target": "key_terms[15]",
+              "record_sha256": "826137adfa0d2d2dd1cd0fc90d87216f7c31eb94de004546745a9dc3e39a9e1f"
+            },
+            "citations[72]": {
+              "page": 5,
+              "target": "key_terms[15]",
+              "record_sha256": "28198083d168262e62a52bf5e9040863ae64c3702f3448fcffa492a3830e25fd"
+            },
+            "citations[73]": {
+              "page": 7,
+              "target": "key_terms[16]",
+              "record_sha256": "f668654798c0ece34614191431a2f8f8c847de64ca79594acb06a6705f0e5e01"
+            },
+            "citations[74]": {
+              "page": 7,
+              "target": "key_terms[16]",
+              "record_sha256": "f98191d31d43d182f6652d3b4f6a73531f65986791d16ab5d15ececda63562f6"
+            },
+            "citations[75]": {
+              "page": 2,
+              "target": "key_terms[17]",
+              "record_sha256": "361125f573eaac833a88a7fc70d5b72a6ec2ecec81b2fc2599c5f131bcfc23dc"
+            },
+            "citations[76]": {
+              "page": 13,
+              "target": "key_terms[17]",
+              "record_sha256": "c25bd4157d2da7019eeedb0eb4652b870c7044acd54244e433130d4ba9424748"
+            },
+            "citations[77]": {
+              "page": 7,
+              "target": "key_terms[18]",
+              "record_sha256": "19200cbd06c7de34c1bc0a57a66ba77762657c01dbba95960eae65ce63d54c2d"
+            },
+            "citations[78]": {
+              "page": 9,
+              "target": "key_terms[18]",
+              "record_sha256": "88c767e6b5e1afaff106edc57480c4c7b8eb8be335f946b9d3e785c7bcc99921"
+            },
+            "citations[79]": {
+              "page": 10,
+              "target": "key_terms[18]",
+              "record_sha256": "ead2465261fca353c12a2f8033144d649e098b1d5a1c8c5131f7463960db6f1e"
+            },
+            "citations[80]": {
+              "page": 9,
+              "target": "key_terms[18]",
+              "record_sha256": "ca8d58ab27d5e42db44ea7617ae1fb94368abda19328ab6771aa4e6799e54f8c"
+            },
+            "citations[81]": {
+              "page": 7,
+              "target": "key_terms[19]",
+              "record_sha256": "abfc1e9ed7a7c4a066e9b384a2884e67f1ed206fc224e92f9557a32ca808fc31"
+            },
+            "citations[82]": {
+              "page": 9,
+              "target": "key_terms[19]",
+              "record_sha256": "78a7c29a9534cff34bbed5d89ef9c418bec0cb9c304de4fa4c2123c095bad1b6"
+            },
+            "citations[83]": {
+              "page": 10,
+              "target": "key_terms[19]",
+              "record_sha256": "032a5499f5b427ee527a57ca055cc609885f2de5918bb5af1522d02b4d558214"
+            },
+            "citations[84]": {
+              "page": 9,
+              "target": "key_terms[19]",
+              "record_sha256": "33d7b09e08dec2d0d6d782d57332807f2f6626848d70ae9c8045b4bdb88358e2"
+            },
+            "citations[85]": {
+              "page": 12,
+              "target": "exclusions[12]",
+              "record_sha256": "fa3cf92e910f640c22cdd3074bc876bcc75e428a99c5de4ad12c95643e78579e"
+            },
+            "citations[86]": {
+              "page": 12,
+              "target": "exclusions[13]",
+              "record_sha256": "1e1b481ca4def0192b6f9138a8120aacbfbc16aa381d54c530d6e0ecc25c8c88"
+            },
+            "citations[87]": {
+              "page": 12,
+              "target": "key_terms[20]",
+              "record_sha256": "8a88065e43352a6b3ab5c77cca20300d2a8610d1dddce728afb901d502ee5777"
+            },
+            "citations[88]": {
+              "page": 11,
+              "target": "key_terms[21]",
+              "record_sha256": "c2cbe97505bdfdb173133dd32507fa78ebdd624d4082923c580282f8c31422f5"
+            },
+            "citations[89]": {
+              "page": 12,
+              "target": "exclusions[14]",
+              "record_sha256": "7d020953abd9d9fe79b7ca25d9270f215748d13a1fa8a7011ef95ca321b981f5"
+            },
+            "citations[90]": {
+              "page": 6,
+              "target": "exclusions[15]",
+              "record_sha256": "1849672674210b5b74297276599bd455a8c5a5b5f34f1cd0813376e947d2ab26"
+            },
+            "citations[91]": {
+              "page": 17,
+              "target": "key_terms[22]",
+              "record_sha256": "41d330333c90169a37195e1fa06a3bbd6d2dfe15d6c4e2e9accb93d353a3ab4f"
+            },
+            "citations[92]": {
+              "page": 37,
+              "target": "key_terms[22]",
+              "record_sha256": "eb13fc92de57cef5b3c7df52a60a016e8b5ea051bfc1b74a1dc097dbd179d1fb"
+            },
+            "citations[93]": {
+              "page": 42,
+              "target": "key_terms[22]",
+              "record_sha256": "a97573d9bb2d66a1ebeef7de5efb5456b5b3d0f475140f2e705b9ee99e8e24c8"
             }
           }
         },
@@ -3605,7 +5028,7 @@
           "plan_effective_date": null,
           "version": "SHZ-B-0920D-C (C-H726c)",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[38]",
@@ -3621,6 +5044,35 @@
               "page": 2,
               "target": "key_terms[10]",
               "record_sha256": "de97adcc77a5118145e5822e09e1edca3b13aae92d83cf7aa309e20da91902b1"
+            }
+          }
+        },
+        {
+          "local_path": "/docs/brochures/axa-smarthome-direct-shz1019d-tou-c.pdf",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv4rpReVYa4d3r_SmartHomePlus_TermsOfUse_Direct_ZH.pdf",
+          "source_url": "https://www.axa.com.hk/zh/home-insurance-protection/",
+          "sha256": "b325479eb763db06144d5fa9d90114b10f37a24b57f95131c5a7f57aebc44123",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "SHZ1019D-TOU-C (P-H733c)",
+          "role": "other",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[94]",
+            "key_terms[23]",
+            "source_urls[3]"
+          ],
+          "pages": [
+            2
+          ],
+          "note": "使用條款第2頁編號；只適用直銷網上程式，非保單生效日期。",
+          "references": {
+            "citations[94]": {
+              "page": 2,
+              "target": "key_terms[23]",
+              "record_sha256": "0777d5ccc35c4000a90a7fb979a0eda0c48f41910ff6829e640a54c5738bff5a"
             }
           }
         },
@@ -3651,9 +5103,9 @@
       "name": "真智精選定期保險 / 真智定期保險",
       "category": "life",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-20",
-      "changes": "以LPPM 377-RDC第3頁年齡表為準（1／5年16至70；10年及至75歲16至65），補明轉換需批准及續保截止，刪除15、20年期及回贈。四選項手機與桌面檢查及35個引用通過。",
-      "limits": "10Life 十年版本列至70，與官方表不一；網上為顧問諮詢而非無需聯絡資料的報價。未沿用舊美元例子或第三方估算。只有公開說明書，保單合約可向公司索取。",
+      "checked_at": "2026-12-27",
+      "changes": "以LPPM 377-RDC第3頁年齡表為準（1／5年16至70；10年及至75歲16至65），補明轉換需批准及續保截止，刪除15、20年期及回贈。四選項手機與桌面檢查及35個引用通過。 2026-12-27：複核中英文四欄繕發年齡、續保加費及轉換；補明復效後首年限制和遙距渠道條件。秋冬指定新基本計劃首期券另列至12月31日，並非一般報價。",
+      "limits": "10Life 十年版本列至70，與官方表不一；網上為顧問諮詢而非無需聯絡資料的報價。未沿用舊美元例子或第三方估算。只有公開說明書，保單合約可向公司索取。 2026-12-27：10Life 十年續保卡仍寫16至70歲；現行 LPPM 377-RDC／RDE 均為16至65歲，未取得第三方同版合約。找不到官方無需聯絡資料的30／60歲即時報價或同版費表。",
       "status": "active",
       "version": "LPPM 377-RDC",
       "canonical_product_id": null,
@@ -3662,7 +5114,7 @@
       ],
       "premium_examples": [],
       "certifications": {},
-      "catalogue_sha256": "4c088782d27505599be4c8225d14741b58e3f2de6c4e1db999feaeeb21151386",
+      "catalogue_sha256": "27e91072765f407febfe0a267b8d6a0e43dcdb090f4e2c356a1136752dcec76d",
       "field_hashes": {
         "id": "cd46390ef91cebaba15b8ce62393f0285d4205cc0dcfcc3254bd35ae47229c10",
         "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
@@ -3675,18 +5127,19 @@
         "premium_range": "746d577464d6757a721e073c21ee963e722d2d5b6283fa0574779c0fb7262207",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "premium_notes": "294d9820562c62bf268dca4487dc3232715c45b27f505137efc08f017efefb56",
-        "key_terms": "6c6d6129e2d4992c45a41f4c2bf78d966ca32bd09f0c38c43828c5ccea9533e7",
-        "exclusions": "6ed5d0cd39ae3dfbb5060164051831e1e7ddac0dde4e058c646f6982007c2fcd",
-        "source_urls": "d8922a2a7789309b3a05cee66ad00aec96844e531244f84b7f3b199d002239c8",
-        "documents_found": "3ffd5a858f247094158c18e02205f8511617a81067d866837094aaab0f619b13",
+        "key_terms": "bce655e056c025585b4fa11caa0ea71b2f639737054674c2240c0092fe61514c",
+        "exclusions": "dd95ac997b8dddf6ff30fa7c1eac9d90706f75931666203fee1b0fd838776ec4",
+        "source_urls": "d32b0c73a3ec82233ac5abaa53a739bfd89e0ef42bec7fc9a8faa48b298bc1b2",
+        "documents_found": "8297950f8c106817ee4738c4dfc3f2eae8bfce17986bb2cccab3950114e8d178",
         "official_buy_url": "8b0bc580d31766bbd2a977a80864360012e916fa8ddf84b4b513c2d0f6763dd0",
-        "review_notes": "f30996803197c5c41db706dc594683c197e5ae11851fab16b646127322300761",
+        "review_notes": "4aa18793086c21f3bd528e94dbf4c74ea432006a3418a22740a7d6689e6fc96d",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "de5953cad26eec69174f93261f019b59429d63daa2a379a92734d383bdb802f0",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503",
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "note": "9f2a32b073f37e528573f5949e69fc8329b3c5c7ef4f609845e33f5f36b6035e",
-        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "promo": "bd6bfd0135c1da0197514288daa8904901b611b08b3f9b5a299f48b080c2f5ea"
       },
       "documents": [
         {
@@ -3699,7 +5152,7 @@
           "plan_effective_date": null,
           "version": "LPPM 377-RDC",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -3721,7 +5174,11 @@
             "citations[24]",
             "citations[25]",
             "citations[26]",
+            "citations[27]",
+            "citations[28]",
+            "citations[29]",
             "citations[2]",
+            "citations[30]",
             "citations[3]",
             "citations[4]",
             "citations[5]",
@@ -3745,6 +5202,7 @@
             "key_terms[13]",
             "key_terms[14]",
             "key_terms[15]",
+            "key_terms[16]",
             "key_terms[1]",
             "key_terms[2]",
             "key_terms[3]",
@@ -3768,7 +5226,7 @@
             "coverage[0]": {
               "page": 2,
               "target": "身故保障",
-              "record_sha256": "3b3a17e590642f5ed3fefa75cd932b3e8a18e2b75b31638c4c1f01140db8efe0"
+              "record_sha256": "65c00b3f5879d7da624a2299d78127d140f330bf279422f6b389a4f32e68a567"
             },
             "coverage[1]": {
               "page": 2,
@@ -3783,7 +5241,7 @@
             "coverage[3]": {
               "page": 3,
               "target": "最低保額",
-              "record_sha256": "249ec671540b5d7d50ef7c8ca71efc08096a4b2191d4e275b50ccb9f785a906a"
+              "record_sha256": "d617c6f5313a20d138c0694ab2f34ad69238fdf483e7db32fdb798f536ee5d5f"
             },
             "coverage[4]": {
               "page": 4,
@@ -3793,7 +5251,7 @@
             "coverage[5]": {
               "page": 3,
               "target": "保費調整",
-              "record_sha256": "8d078029dcb6c4743942c9af7994f0cc347d3eb15e974da1e7fb1b58986f659b"
+              "record_sha256": "aa6af6ad55be3e74a206b29fa93cd2bf792ccbdfd75e63284c64fe52edb8a2d9"
             },
             "coverage[6]": {
               "page": 2,
@@ -3808,17 +5266,17 @@
             "citations[0]": {
               "page": 2,
               "target": "key_terms[0]",
-              "record_sha256": "a27976565361bf1ed9f2c08cca904a517972f3f46ff84d8d49dc2ef14b621c11"
+              "record_sha256": "549e840e261d85ffcbfaec98f82bc7ef975b2ab4ae662951cd06864d2872b31f"
             },
             "citations[1]": {
               "page": 5,
               "target": "key_terms[1]",
-              "record_sha256": "c5ef1ca0cc95a9ff1f992d39d5a242e912650d50cfc8e615bad041c8930719a4"
+              "record_sha256": "81804a5447f1389912804c1be2ce6c21957d1fcdd487b44214a1c6753ddaffc3"
             },
             "citations[2]": {
               "page": 3,
               "target": "key_terms[2]",
-              "record_sha256": "71888f33608aa06051487348f700032b9063bc57201ef7fbc793de95fe2bb726"
+              "record_sha256": "c33019b7623ae74d885f57225053fca94881bd540dd89d64426ae4cc0527abd0"
             },
             "citations[3]": {
               "page": 4,
@@ -3848,7 +5306,7 @@
             "citations[8]": {
               "page": 4,
               "target": "exclusions[0]",
-              "record_sha256": "fa94ce66a583ade50d6d6f44c7290c7e501bff046716b670eaa8976d5c93fcb8"
+              "record_sha256": "8ad3b6241fed19ef11bbd6ff1b9f5ee4fd5b47b98d81f0e6ee9baacd2e69c5dd"
             },
             "citations[9]": {
               "page": 2,
@@ -3939,8 +5397,112 @@
               "page": 5,
               "target": "key_terms[15]",
               "record_sha256": "ef5c0e1e966dae2e01676c1918577ebdf80423fd3fd74cdb37871216935f00da"
+            },
+            "citations[27]": {
+              "page": 3,
+              "target": "coverage[3]",
+              "record_sha256": "878cae64f3fb592ced79f482c08ac64ad1035aae236cbde457462567f99f9658"
+            },
+            "citations[28]": {
+              "page": 4,
+              "target": "coverage[5]",
+              "record_sha256": "e5c4f17d4502d4d23f1ff7107ef31a9ecb8813cb70079618f667a32d89b5e47d"
+            },
+            "citations[29]": {
+              "page": 3,
+              "target": "coverage[2]",
+              "record_sha256": "d71678b05747959d0ea79bdb130d1023be19f82e386dddfa2659d938da73519d"
+            },
+            "citations[30]": {
+              "page": 5,
+              "target": "key_terms[16]",
+              "record_sha256": "b11729daf2bc8c19c41812a0c4d56a2c723261919a190af0c83f61539640c23f"
             }
           }
+        },
+        {
+          "local_path": "/docs/brochures/axa-campaign-2026-lmkg1437-2611-tc.pdf",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/ygQojtgB4P8xQH3Q_AXA_OCTCustomerCampaign_NovRelabeling_HK_AGY_TC_v4.pdf",
+          "source_url": "https://www.axa.com.hk/zh/2026-november-campaign",
+          "sha256": "c9edd68b65c67e6edcd6a49529669bf1a8f5448bc79290ff05ff549e47b1c331",
+          "cert": null,
+          "effective_date": "2026-09-28",
+          "plan_effective_date": null,
+          "version": "LMKG 1437-2611",
+          "role": "promotion",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
+            "citations[40]",
+            "citations[41]",
+            "citations[42]",
+            "citations[43]",
+            "promo",
+            "source_urls[3]"
+          ],
+          "pages": [
+            7,
+            8
+          ],
+          "note": "第7–8頁為醫療及人壽保障保費現金券，另見第9、17、19頁指定危疾基本計劃年繳回贈。申請期2026年9月28日至12月31日，發放條件及時間按獎賞分列。推廣並非保障或保費。",
+          "references": {
+            "citations[37]": {
+              "page": 7,
+              "target": "promo",
+              "record_sha256": "f7547feed6853a85a658d4feccdb75f5b9fb6567c3d6af65f55e09ca663b320d"
+            },
+            "citations[38]": {
+              "page": 7,
+              "target": "promo",
+              "record_sha256": "8343dd01bcf8676d1ea6e053addc5424168f7ca95a8e46ede4fe0ebcf8d565db"
+            },
+            "citations[39]": {
+              "page": 8,
+              "target": "promo",
+              "record_sha256": "9a9307dd9b2d76bc04182dd606b11ab4a627b2544b115001062e990d5cee2a45"
+            },
+            "citations[40]": {
+              "page": 8,
+              "target": "promo",
+              "record_sha256": "35e67850ffb2ea3b25a264c1af2125f7d79e83f678ae301791e1639452d8dffe"
+            },
+            "citations[41]": {
+              "page": 8,
+              "target": "promo",
+              "record_sha256": "796cb2d40d6b7d6a024b5104d0f852d2f357e5a2cb7b0fc3fb13ad055b9e64d6"
+            },
+            "citations[42]": {
+              "page": 8,
+              "target": "promo",
+              "record_sha256": "7d13ed9160d07b014bb98328487244b26ffe05f9de716c0152c38374712b3fff"
+            },
+            "citations[43]": {
+              "page": 8,
+              "target": "promo",
+              "record_sha256": "37764b251aaabbc1a21a9ecb99d47b99152de7fab9b6eea6fb0b3e97e25eeb5c"
+            }
+          }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.axa.com.hk/zh/2026-november-campaign",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[2]"
+          ],
+          "pages": [],
+          "note": null
         },
         {
           "local_path": null,
@@ -3955,11 +5517,50 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "citations[31]",
+            "citations[32]",
+            "citations[33]",
+            "citations[34]",
+            "citations[35]",
+            "citations[36]",
+            "key_terms[17]",
             "official_buy_url",
             "source_urls[0]"
           ],
           "pages": [],
-          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+          "references": {
+            "citations[31]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "157f9d0a2699fdb059637c8a19f177c7d529cb8d13bb979830856f1b769b11a5"
+            },
+            "citations[32]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "c7ae1d0d2d8cb6a56c94fd26effbd324156ad4870915a35c6143e7431d9d74b1"
+            },
+            "citations[33]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "38325ee300e9a31c9972ee5c27a5f992a3c37733efefb1341c91259cdf190f68"
+            },
+            "citations[34]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "89e230a44c028a36d09b8ea95f15bc31c6e1bc3fb581c652f169dd37da661167"
+            },
+            "citations[35]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "c03b46c300ce792f009cc19a3319d2e813eb3eca357a112e22b7d6668fb30b96"
+            },
+            "citations[36]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "30f93659e62096d7b69f17e464bdc940b2de1c825ee863c816767fcc6f218ff4"
+            }
+          }
         }
       ]
     },
@@ -30119,9 +31720,9 @@
       "name": "AXA 安盛 iMotor 保險",
       "category": "motor",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "直銷 N-H424 核清20項保障，補完整兩計劃逐項對照、代用車自付及時限、折舊補貼、電池與跨境例外、自選及門檻；官網相同車型30及60歲三保／綜合四個選定計劃後連徵費總額。 區分第16節一般折扣與19.2折扣保障，中英正文不超過與附錄少於的門檻差異保留，補充玻璃、拖車看管及運送。 分級檢查：保留跨境第三者責任限制及索償後40／50／60%折扣處理。 第21.1項延伸只供綜合保險，分清本地水路運載和廣東／大橋，補兩類上限與前提及醫療費網頁和保單差異。",
-      "limits": "醫療 HK$4,000 官網每年與保單每宗事故有異；無索償折扣保障剛好達門檻的摘要及正文有別。並列出處，不推斷待遇。初步報價未經核保，不適用其他情境。",
+      "checked_at": "2026-12-27",
+      "changes": "直銷 N-H424 核清20項保障，補完整兩計劃逐項對照、代用車自付及時限、折舊補貼、電池與跨境例外、自選及門檻；官網相同車型30及60歲三保／綜合四個選定計劃後連徵費總額。 區分第16節一般折扣與19.2折扣保障，中英正文不超過與附錄少於的門檻差異保留，補充玻璃、拖車看管及運送。 分級檢查：保留跨境第三者責任限制及索償後40／50／60%折扣處理。 第21.1項延伸只供綜合保險，分清本地水路運載和廣東／大橋，補兩類上限與前提及醫療費網頁和保單差異。 2026-12-27：重試兩年齡兩計劃，分列計劃欄年費及含徵費總額。補正電動車電池除外、第三者責任、跨境服務、索償通知及記名司機限制，新增直銷 FAQ 並核對兩語報價介面。 2026-12-27：在綜合保險級別保留第19.10段拖車、優先維修、洗車、送車、零件保養及盜竊限制，不套到第三者責任保險。",
+      "limits": "醫療 HK$4,000 官網每年與保單每宗事故有異；無索償折扣保障剛好達門檻的摘要及正文有別。並列出處，不推斷待遇。初步報價未經核保，不適用其他情境。 2026-12-27：醫療每宗與網頁每年、折扣保障臨界值及第13.4.1段累計範圍有差異。按保單立即書面通知，不把 FAQ 七天當寬限期。官網預覽未拆附加費，非核保成交價。",
       "status": "active",
       "version": "VC11122-B_V1（N-H424）、P-H701c、P-H702c",
       "canonical_product_id": null,
@@ -30132,16 +31733,26 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-20",
-          "scenario": "2022 Toyota Corolla 1.5 Sedan · 2026-12-20 至 2027-12-19 · 年繳連徵費",
+          "checked_at": "2026-12-27",
+          "scenario": "2022 Toyota Corolla 1.5 Sedan · 2026-12-27 至 2027-12-26 · 年繳連徵費",
           "conditions": "單身男性、文職、本人駕駛、駕駛年資選5+年、無索償折扣0%，無額外司機或加購。所列為官網選定計劃後的保費及徵費預覽，未經核保。",
           "source": "https://www.axa.com.hk/en/imotor/quotation",
           "rows": 2,
-          "sha256": "d289366fec6351fe68dd533a0589b63e1ccfd30245efa4f8eeb3b026cf2c9781"
+          "sha256": "a4b6ad842740cfc5430d5e6d12f852bed89884c39aef398a298d8270103ecd11"
+        },
+        {
+          "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-27",
+          "scenario": "同車同日的計劃選擇頁 · 2022 Toyota Corolla 1.5 Sedan · 2026-12-27 至 2027-12-26 · 年費欄（非總額）",
+          "conditions": "單身男性、文職、本人駕駛、駕駛年資選5+年、無索償折扣0%，無額外司機或加購。這是計劃欄的年費，不是另加一份保費，不可跟連徵費總額相加。",
+          "source": "https://www.axa.com.hk/en/imotor/quotation",
+          "rows": 2,
+          "sha256": "750141e9f2052c0a229f4b74beb36d52ff5a62a07d00f6856f629e953752bfd0"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "3321ec16a696267fe9a109be35bc642328930d3b4bbb1debf5431fe8f47223b1",
+      "catalogue_sha256": "082ee0045ac294e01ed46f9747b9a37d1fabe2df976cc80498fbd7651873d759",
       "field_hashes": {
         "id": "a52f54b0675f75eb4f7334d9fde2e880b13cbe9de03b8302252a36daf3817d37",
         "category": "a2a729a161e62a2abe07c8706516055962d8a6b234e8d45c1f17657a76ef69b7",
@@ -30152,18 +31763,18 @@
         "plan_tiers": "ade66d7ec8757c5bff93f82ec365b2b4af221831d789e841bef9c01e9c78e722",
         "premium_range": "aba887151ecb02d34c86b7cdc3e77058b77e5da04ebb6c5b0866a9f395ea50ac",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
-        "premium_notes": "079be50ac1f3a7a617439c6c4f91bf20f6a26f2a65f1ec8fa1a27b64ac7f08f6",
-        "key_terms": "007820ec6c1cb99dad8fd33d27436f3f2fc499b11c0071822e4867a861e3ad6e",
-        "exclusions": "8586d068564d4888aceaf3aedc214ff1db540dbfa3afcc5f6e10ea0dc2139032",
-        "source_urls": "df5d8fcd7504c6bd46e5154756c4cd350e0d69aad3c299c02a6a51d0e9b9994f",
-        "documents_found": "697c10535f2d16840d7d7b3b9ef4e185675bea58f5d4ea807c704f2070ac680e",
+        "premium_notes": "56218aa2654d381536174e6342973dc3c9f53d63de12f71f0d1090a824f6ac56",
+        "key_terms": "f6c21b7840747a7cfc5506829492f18a2fe329482256bf7ba675662bd3843e98",
+        "exclusions": "97da80707fbb1f7413e2a59f9a299e609e660a89cc3ecff697b628ee68cc859b",
+        "source_urls": "b866f080d3d54518ecc10c0ea7da091cd9cea0efcecf99fa4c8481b69d4cd349",
+        "documents_found": "a4cb57caca9012a2cb0a5c94eff656621a12cec8a6a9c5ba4c0d51a733d6d5bf",
         "official_buy_url": "3808ecced16281e370b7d5d4edbc2d84f41c27307d397a676bfbfd065cbf8ae4",
-        "review_notes": "568d73f3ffb56d554c7f529fce2fa43ff870edaba44e1a102cbad3bafc2d961a",
+        "review_notes": "be69ffa4d949ba2757b21b241c7f9d43b175129b0e276a962bc913c07cead4a3",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "note": "69941fe515327d0dfcc64682e02bbc5be04d45ba569c53a44dccba278f5086ae",
         "source_document_version": "7f99b7fc06577dd8f6047c84df22d04ccf2651c79bd0a06a7dec54202d4ad831",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503"
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
       },
       "documents": [
         {
@@ -30176,10 +31787,20 @@
           "plan_effective_date": null,
           "version": "VC11122-B_V1 (N-H424)",
           "role": "policy",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
+            "citations[100]",
+            "citations[101]",
+            "citations[102]",
+            "citations[103]",
+            "citations[104]",
+            "citations[105]",
+            "citations[106]",
+            "citations[107]",
+            "citations[108]",
+            "citations[110]",
             "citations[11]",
             "citations[13]",
             "citations[14]",
@@ -30227,10 +31848,44 @@
             "citations[54]",
             "citations[55]",
             "citations[56]",
+            "citations[57]",
             "citations[5]",
+            "citations[61]",
+            "citations[62]",
+            "citations[66]",
+            "citations[67]",
+            "citations[69]",
             "citations[6]",
+            "citations[71]",
+            "citations[72]",
+            "citations[73]",
+            "citations[74]",
+            "citations[75]",
+            "citations[76]",
+            "citations[77]",
+            "citations[78]",
+            "citations[79]",
             "citations[7]",
+            "citations[80]",
+            "citations[81]",
+            "citations[82]",
+            "citations[83]",
+            "citations[84]",
+            "citations[85]",
+            "citations[86]",
+            "citations[87]",
+            "citations[88]",
             "citations[8]",
+            "citations[90]",
+            "citations[91]",
+            "citations[92]",
+            "citations[93]",
+            "citations[94]",
+            "citations[95]",
+            "citations[96]",
+            "citations[97]",
+            "citations[98]",
+            "citations[99]",
             "citations[9]",
             "coverage[0]",
             "coverage[10]",
@@ -30257,7 +31912,20 @@
             "exclusions[2]",
             "exclusions[3]",
             "exclusions[4]",
+            "exclusions[5]",
+            "exclusions[6]",
+            "exclusions[7]",
+            "exclusions[8]",
+            "exclusions[9]",
             "key_terms[0]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[13]",
+            "key_terms[14]",
+            "key_terms[15]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
             "key_terms[1]",
             "key_terms[2]",
             "key_terms[3]",
@@ -30265,10 +31933,21 @@
             "key_terms[5]",
             "key_terms[6]",
             "key_terms[7]",
+            "key_terms[9]",
+            "premium_notes",
             "source_urls[4]"
           ],
           "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
             9,
+            10,
+            11,
+            12,
             13,
             16,
             17,
@@ -30298,27 +31977,27 @@
             "coverage[2]": {
               "page": 17,
               "target": "受保汽車損失或損毀",
-              "record_sha256": "340c136d1c7b3bcdbb6815fc894c1b4610279ab2b4ba332874b00f3a2161c3de"
+              "record_sha256": "e305b5efbb0378b66bc0224d16c1d2f26277d885ff5f23073b87e3d4bcdb1437"
             },
             "coverage[3]": {
               "page": 22,
               "target": "醫療費用",
-              "record_sha256": "3bdd3d5689358f28feaaaba97f66476831d5edf40870d39f6eda4b85d15049ac"
+              "record_sha256": "532627987cba1be10f533066e3e46f32678e80ebfdc445935d14175a6bb07f15"
             },
             "coverage[4]": {
               "page": 23,
               "target": "記名司機人身意外（綜合）",
-              "record_sha256": "6d2b15d7aacba2adfe7bf9c3056db7722155401b852e6da5f10097958588ecb8"
+              "record_sha256": "29f48e531020402eb928d80b28396949f08584d3129b808b5378600fb42973da"
             },
             "coverage[5]": {
               "page": 26,
               "target": "記名司機人身意外（第三者自選）",
-              "record_sha256": "362ec7f49100278f5ee1a7ccc7b1052545e23980c0982778741215429d92dd55"
+              "record_sha256": "68c93ee6447e09a1d8bbacb015bb6cf69f1280f3523f195b6448f6088acdce16"
             },
             "coverage[6]": {
               "page": 23,
               "target": "新換舊賠償",
-              "record_sha256": "cfb0038a7a7ba0a72b9cd75e10fedaa771f7ba447f41a648f2f43018c527ccf5"
+              "record_sha256": "879253684b3d8577f124bb31d50b9a5f89238f827267de25d0f54932fac14736"
             },
             "coverage[7]": {
               "page": 23,
@@ -30338,7 +32017,7 @@
             "coverage[10]": {
               "page": 24,
               "target": "代用車租金",
-              "record_sha256": "6020e9a4bdec2198708c788a1232a788d601e2a98207200808c4ad7b90ba0c97"
+              "record_sha256": "1a7dbd9251439c44cd14602e784289c05ecc63aa303737c099cdc0b07e57e0b8"
             },
             "coverage[11]": {
               "page": 17,
@@ -30353,22 +32032,22 @@
             "coverage[13]": {
               "page": 25,
               "target": "特許維修額外保障",
-              "record_sha256": "6b1e0b5c46db8762a677000aa78eacf0a86908d0c2d9dfa937f00c49997617ff"
+              "record_sha256": "cec9f1d7fe3223d41bdc436cd1c45c54aa022c1ee72da378f1c38f8de8f3553b"
             },
             "coverage[14]": {
               "page": 25,
               "target": "廣東及港珠澳大橋車損自選",
-              "record_sha256": "88e2a206ff0fc22c3eec2a44a8510ac08cc873090f211a992b73f7bc56e1c3d4"
+              "record_sha256": "8f51c86b73b0564c428a2b59f6007f90799d48ac8be51342a470724db1d69cc2"
             },
             "coverage[15]": {
               "page": 26,
               "target": "附加配件自選",
-              "record_sha256": "a9ea2560736d71aa6397f90466325d659b2dd031542a2d701beb3b3b0292d395"
+              "record_sha256": "e69db1d7d1451fd67c725df3e6af6629dc425c195f8950aa733574beb57c3e87"
             },
             "coverage[16]": {
               "page": 20,
               "target": "第三者財產墊底費豁免",
-              "record_sha256": "b98be71f4346311ea7d3d4ecea1dce30f0dda87bb2bea54e10ef83a6475fef92"
+              "record_sha256": "edccd3edd33856b452e16e62c2635891afdedc25993b36cfb1a97286fcdfe770"
             },
             "coverage[17]": {
               "page": 24,
@@ -30398,12 +32077,12 @@
             "citations[2]": {
               "page": 18,
               "target": "key_terms[2]",
-              "record_sha256": "2f7e997e55576b7f2184628272db5e431641f95e4e0b9a7e6b65c13ce42adac4"
+              "record_sha256": "35e8e6560aa96aead406d400f0ab80c3ff2267ad74a12a66d3038e1d0b8a5811"
             },
             "citations[3]": {
               "page": 17,
               "target": "key_terms[3]",
-              "record_sha256": "9bbbe49b7146b9cb7f8f14d6af19c559447ae69adfafa8e99f37c243a2297c65"
+              "record_sha256": "413889288ce0ee91dbdc777a27345f2f8044b02c081e5788b39873d93140ab66"
             },
             "citations[4]": {
               "page": 18,
@@ -30413,7 +32092,7 @@
             "citations[5]": {
               "page": 18,
               "target": "exclusions[1]",
-              "record_sha256": "d5da56f3f781f26fbe1308cfd45531663a6a27e31be1d50d179833ca6b983fd0"
+              "record_sha256": "35e8365a8ebf287279e173e0bec3d5e731de33cbdd6709a3fc221246781c83a4"
             },
             "citations[6]": {
               "page": 21,
@@ -30508,7 +32187,7 @@
             "citations[28]": {
               "page": 20,
               "target": "key_terms[4]",
-              "record_sha256": "98dab3306de88a63b4b614882373a94468cd5412f4f6f90b9d418434722ffe61"
+              "record_sha256": "8f18fb01916374ccfb0217d2c61b69d4bd82d5057b39daeaef88fa08114061de"
             },
             "citations[29]": {
               "page": 20,
@@ -30649,6 +32328,226 @@
               "page": 25,
               "target": "key_terms[1]",
               "record_sha256": "25400f65f863fd56702500aecb85aa3c24bd5e30dae11906d2f3fa08d22f13b1"
+            },
+            "citations[57]": {
+              "page": 8,
+              "target": "premium_notes",
+              "record_sha256": "68de814d39d6255b30a556b177e1cab245c4413ad188cb81409f8e9b99f53822"
+            },
+            "citations[61]": {
+              "page": 3,
+              "target": "key_terms[9]",
+              "record_sha256": "49929411920299b220e63e2a1e3167484e916dc88b786ec854354c96d82955fb"
+            },
+            "citations[62]": {
+              "page": 2,
+              "target": "key_terms[9]",
+              "record_sha256": "3dc3f36d0a9a2b3c4f31caf63b42c7c11a9d46a8a371f855047fff834ba48784"
+            },
+            "citations[66]": {
+              "page": 8,
+              "target": "key_terms[11]",
+              "record_sha256": "d82748eb2312191109cd250b263f05b983d84f550376be8eeef304c23c13e15b"
+            },
+            "citations[67]": {
+              "page": 8,
+              "target": "key_terms[11]",
+              "record_sha256": "07dff318006abc3dfca924f119de1785bcaaea1a6672778a2dae4f0c6f2dfdc4"
+            },
+            "citations[69]": {
+              "page": 8,
+              "target": "key_terms[12]",
+              "record_sha256": "b302d8fcb0a6e20685b7a6228ac558b65a07d1a4dfbcd25dbeed963f1d991f92"
+            },
+            "citations[71]": {
+              "page": 8,
+              "target": "key_terms[13]",
+              "record_sha256": "a30378e3f14d08a605493eccec8f2c50e4a7f473856076fcf545fb66c8d1739a"
+            },
+            "citations[72]": {
+              "page": 8,
+              "target": "key_terms[14]",
+              "record_sha256": "5184bab9dcfd6aa790c2f454620826965405531586504d6e07d19000aa40c4fb"
+            },
+            "citations[73]": {
+              "page": 2,
+              "target": "key_terms[15]",
+              "record_sha256": "b15b0423dc1cf61e4ce5959f37956c0207cab4dbc8dec17456316d63b7894e4d"
+            },
+            "citations[74]": {
+              "page": 5,
+              "target": "key_terms[15]",
+              "record_sha256": "218f9a030f89324a94115f3484d55ccc7bc58f9d1702e34cc6cfed5feb694aa7"
+            },
+            "citations[75]": {
+              "page": 5,
+              "target": "exclusions[5]",
+              "record_sha256": "ab9c278b36cc0588c2728ab846c7da4636c09f1036587a92eec0475a85346c78"
+            },
+            "citations[76]": {
+              "page": 6,
+              "target": "exclusions[6]",
+              "record_sha256": "6dbecceadf8214c939bddc250c01dba2f31b28ab71fd4d04a904c6984801bcd1"
+            },
+            "citations[77]": {
+              "page": 5,
+              "target": "exclusions[7]",
+              "record_sha256": "92ff785455dfb90af97bd40333605ffd7c5057c7554960f07917ab95e835001d"
+            },
+            "citations[78]": {
+              "page": 8,
+              "target": "exclusions[7]",
+              "record_sha256": "1f082615de62bbe583cfa1080453391be4d4ab8b4b73796f20d0d995477e45be"
+            },
+            "citations[79]": {
+              "page": 6,
+              "target": "exclusions[7]",
+              "record_sha256": "a25aada8f342678cd84b12615c24defaaa15b4306ca911814a5908a75f77200c"
+            },
+            "citations[80]": {
+              "page": 8,
+              "target": "exclusions[8]",
+              "record_sha256": "6f00fac11bcaeb38d572aac9e3205684760bd0a74e8133282700a79643ce0ef9"
+            },
+            "citations[81]": {
+              "page": 5,
+              "target": "coverage[0]",
+              "record_sha256": "6805e6c37dfc1932fbb6f548a9b6af4ec1b6e913c0716d794a5ea970949e16bd"
+            },
+            "citations[82]": {
+              "page": 6,
+              "target": "coverage[1]",
+              "record_sha256": "72ad61b38dba896d2a04a8ad421713a5cbbaedb65476ee107c964e1ed37f5e0d"
+            },
+            "citations[83]": {
+              "page": 5,
+              "target": "coverage[1]",
+              "record_sha256": "38b045db2fccb2f4bff99e60ca7e082227d90fa530ac00bfd689f79540fbe8d3"
+            },
+            "citations[84]": {
+              "page": 3,
+              "target": "coverage[2]",
+              "record_sha256": "041d06fe059cba9f69456684d5bc9a143af578c9c65174067a5fc2d43129c589"
+            },
+            "citations[85]": {
+              "page": 3,
+              "target": "coverage[2]",
+              "record_sha256": "e3ae9ac58cecfa756609c031e39b20771a6c37e0d967680b8710f3fe11f9e00d"
+            },
+            "citations[86]": {
+              "page": 4,
+              "target": "exclusions[1]",
+              "record_sha256": "d3a5ffcfd85ac78fd1f951d40073bd1e8e784b470773a0101cf57d5d3a274abe"
+            },
+            "citations[87]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "010e8dcbe385e14c2249ea29b23f2d51a33aab06ce9a9df9043d02a11da1c6db"
+            },
+            "citations[88]": {
+              "page": 6,
+              "target": "key_terms[4]",
+              "record_sha256": "933fda4df5eb093a2f58dbbfaeb06b27643ededbd5b8c0f149b3d6daadf9738b"
+            },
+            "citations[90]": {
+              "page": 4,
+              "target": "key_terms[16]",
+              "record_sha256": "3d924c9de67c6cfa9029b1fc8350ea8e10e7ac62981629a0949f556694882ab7"
+            },
+            "citations[91]": {
+              "page": 5,
+              "target": "key_terms[16]",
+              "record_sha256": "4f291b92444f922c24c1a11b1977ad84dfed85c169bdd98391ec688823d07050"
+            },
+            "citations[92]": {
+              "page": 4,
+              "target": "key_terms[17]",
+              "record_sha256": "f5474ce6211b55184b93bbfec4b83fbb79e4e0ffff9d14c7d7d0cd84cb57ec12"
+            },
+            "citations[93]": {
+              "page": 4,
+              "target": "coverage[18]",
+              "record_sha256": "81864d2fd513d0d523436805828c87851addf1167c46eebf205668a640250148"
+            },
+            "citations[94]": {
+              "page": 6,
+              "target": "coverage[3]",
+              "record_sha256": "113b5cae5c7c2f73299e708b6a586eb4116b36c64408b5c33680e56ec633720c"
+            },
+            "citations[95]": {
+              "page": 8,
+              "target": "coverage[3]",
+              "record_sha256": "ff8ed9761c66142d623a3a5e61a3ac501b5eff1c35387e168edcc38876ea1adc"
+            },
+            "citations[96]": {
+              "page": 9,
+              "target": "coverage[4]",
+              "record_sha256": "8ca782e04efd26430b6430f2d0bbca7ad0a966ee97d113d684e1c7816a3887ee"
+            },
+            "citations[97]": {
+              "page": 12,
+              "target": "coverage[5]",
+              "record_sha256": "82e3946f924e09b586df4991fb918bf4777523b24fc3aafcc0747ec1b11a0706"
+            },
+            "citations[98]": {
+              "page": 9,
+              "target": "exclusions[9]",
+              "record_sha256": "12dc7347c32dfea23d2d9d03beaafc7408b64e7bca61bd53620bb67987919616"
+            },
+            "citations[99]": {
+              "page": 12,
+              "target": "exclusions[9]",
+              "record_sha256": "0bcd6fc2a61654cdb6b2148bad00688fd2519943118540a1e4fd0847edd0d2a1"
+            },
+            "citations[100]": {
+              "page": 9,
+              "target": "coverage[6]",
+              "record_sha256": "5000183d0e9ca3fad9c2d9f4e7e0ce3e44535b9a578ea3ffa96fc215b06216a1"
+            },
+            "citations[101]": {
+              "page": 10,
+              "target": "coverage[10]",
+              "record_sha256": "7dcd3f6f3f775f0863160f87ac64fa68893ad42d1b70af1c19b754eb32b3f2df"
+            },
+            "citations[102]": {
+              "page": 11,
+              "target": "coverage[13]",
+              "record_sha256": "3c5659ba0a8fd8ed72df1bb6d513bb11b31118d3b07ae13cff35c91c695287b8"
+            },
+            "citations[103]": {
+              "page": 11,
+              "target": "coverage[14]",
+              "record_sha256": "5fcc2828bd12ecb21521c6b3d9c307ef3446c130793df2cae64d7657a69f5805"
+            },
+            "citations[104]": {
+              "page": 11,
+              "target": "coverage[14]",
+              "record_sha256": "b4f980f5a5df837b76a1c2693408c28bddeaec5c535e191338725e074ccdd86c"
+            },
+            "citations[105]": {
+              "page": 12,
+              "target": "coverage[15]",
+              "record_sha256": "b9fd1f041ac1049b9ad20a39f73559be8cc843c8fe384425b247142cc496032f"
+            },
+            "citations[106]": {
+              "page": 12,
+              "target": "coverage[15]",
+              "record_sha256": "0696b7fd1fff9dd0d2a0f06f15808a448081c549a5d6e84b52fc7747dcf77b4d"
+            },
+            "citations[107]": {
+              "page": 6,
+              "target": "coverage[16]",
+              "record_sha256": "b887eeb661a149ab8e246c7a0bc859454a012e284efbfbf44dcda8a13b888596"
+            },
+            "citations[108]": {
+              "page": 12,
+              "target": "coverage[16]",
+              "record_sha256": "8dbdd762205251db80f7dc51f10918360c2a88319a8f2e21d4ec54a3951def96"
+            },
+            "citations[110]": {
+              "page": 12,
+              "target": "key_terms[18]",
+              "record_sha256": "cee43a1b776494a32304a65a2d1dd3f945af28b06186717b9285806f914ec880"
             }
           }
         },
@@ -30671,6 +32570,98 @@
           "note": "第30頁文件代碼 VC11122-B_V1 (N-H424)；代碼不等於生效日期。 個人保單及批註可能不同。 已存來源快照與本地鏡像雜湊相同。"
         },
         {
+          "local_path": "/docs/brochures/axa-imotor-faq-p-h700c.pdf",
+          "official_url": "https://www.axa.com.hk/imotor-faq-zh",
+          "source_url": "https://www.axa.com.hk/zh/car-insurance-protection",
+          "sha256": "2adfab555a07374ebe7f694f6c3cb4eee3bf51cbc62706b8c0c352731d786826",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "VC10321-FAQ-C (P-H700c)",
+          "role": "other",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[111]",
+            "citations[58]",
+            "citations[59]",
+            "citations[60]",
+            "citations[63]",
+            "citations[64]",
+            "citations[65]",
+            "citations[68]",
+            "citations[70]",
+            "citations[89]",
+            "key_terms[10]",
+            "key_terms[11]",
+            "key_terms[12]",
+            "key_terms[19]",
+            "key_terms[4]",
+            "key_terms[8]",
+            "premium_notes",
+            "source_urls[6]"
+          ],
+          "pages": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "note": "直銷常見問題，版本見第6頁。第5頁七天內通知與保單第18.3段的立即通知須分開閱讀，不從文件編號推定生效日。",
+          "references": {
+            "citations[58]": {
+              "page": 4,
+              "target": "premium_notes",
+              "record_sha256": "7df9ed1a5e1475b841188ae7e61e07ae13f5dde246d9a892eaa57bdb88de6b55"
+            },
+            "citations[59]": {
+              "page": 1,
+              "target": "key_terms[8]",
+              "record_sha256": "16ee19ed3f0b3e211f9f772657e82bb8ad20b59765a4721e742e2f171ed6d265"
+            },
+            "citations[60]": {
+              "page": 1,
+              "target": "key_terms[8]",
+              "record_sha256": "c2445b124be0018e40ed56ca42c57e3d4e292681ad0e70d7461e70df7823058a"
+            },
+            "citations[63]": {
+              "page": 3,
+              "target": "key_terms[10]",
+              "record_sha256": "62755e04516abfb342903300734181fa1475f099ef6cf997555371c7bd4380b1"
+            },
+            "citations[64]": {
+              "page": 4,
+              "target": "key_terms[10]",
+              "record_sha256": "17b89958471c7c77c0dc4fd3d4b987783804efddb3bbc5e1f1449cf4458391e9"
+            },
+            "citations[65]": {
+              "page": 4,
+              "target": "key_terms[10]",
+              "record_sha256": "510709fad8cd3052ae0b3f0721d5e5b3f428ccdd464d39125e741446a1284100"
+            },
+            "citations[68]": {
+              "page": 4,
+              "target": "key_terms[11]",
+              "record_sha256": "f7133de8798519349fb7e21a4df1c707c31882f38bb728b864dbb63c8582f3d6"
+            },
+            "citations[70]": {
+              "page": 5,
+              "target": "key_terms[12]",
+              "record_sha256": "f32bbb8d0de1c81d563d53ea91ac1042ccf9041887026be92405bdbdf0609aaa"
+            },
+            "citations[89]": {
+              "page": 3,
+              "target": "key_terms[4]",
+              "record_sha256": "4ce7ec57e9e0c281643fcf7ec0120ffcaa4f68096aa95d0634cb29f1a446170c"
+            },
+            "citations[111]": {
+              "page": 3,
+              "target": "key_terms[19]",
+              "record_sha256": "6936daa248ca198f43427b270af40e40952ff5d74468166cd7305cb474ea3092"
+            }
+          }
+        },
+        {
           "local_path": "/docs/brochures/axa-imotor-p-h702c.pdf",
           "official_url": "https://www.axa.com.hk/imotor-optional-cover-zh",
           "source_url": "https://www.axa.com.hk/zh/car-insurance-protection",
@@ -30680,11 +32671,13 @@
           "plan_effective_date": null,
           "version": "VC10221-OC-C (P-H702c)",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
+            "citations[109]",
             "citations[23]",
             "coverage[15]",
+            "key_terms[18]",
             "source_urls[3]"
           ],
           "pages": [
@@ -30696,6 +32689,11 @@
               "page": 1,
               "target": "coverage[15]",
               "record_sha256": "faf063bac01755ed4d6d19c653e3e087b55b631817d880a8340c453e32d439dc"
+            },
+            "citations[109]": {
+              "page": 1,
+              "target": "key_terms[18]",
+              "record_sha256": "e87bfeb76c0351932bbd7022cf6276f744575acdf16af75cfa8b01f4bd4c8dc4"
             }
           }
         },
@@ -30709,7 +32707,7 @@
           "plan_effective_date": null,
           "version": "VC10221-PC-C (P-H701c)",
           "role": "other",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[10]",
@@ -30748,11 +32746,21 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "citations[112]",
+            "key_terms[19]",
             "premium_sample",
+            "premium_trials[0]",
             "source_urls[5]"
           ],
           "pages": [],
-          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。"
+          "note": "網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。",
+          "references": {
+            "citations[112]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "3cb1ed1ce326daf3241d06413c5d5f3455af0318b457c97af9370e8ac821d605"
+            }
+          }
         },
         {
           "local_path": null,
@@ -30781,6 +32789,33 @@
               "record_sha256": "30c2afb620ec76f4d7aba6fc04e709431eb5a6f722bc9a950b53ab8fd1adc498"
             }
           }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.axa.com.hk/zh/imotor/quotation",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[113]",
+            "key_terms[19]",
+            "source_urls[7]"
+          ],
+          "pages": [],
+          "note": null,
+          "references": {
+            "citations[113]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "5a1c61cbbb2fc112642ae309e8439ea34301fd121e0ca3cf708601ed28bfd400"
+            }
+          }
         }
       ]
     },
@@ -30789,9 +32824,9 @@
       "name": "安盛「智輕鬆醫療保障」自選額外醫療",
       "category": "top-up-medical",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "核實為智輕鬆嘅自選額外醫療，不是獨立 Smart Excess。香港版基本保障及額外保障分列，補住院日數、地域、等候期及不保事項；基本計劃／附加契約連額外醫療兩種組合列男女 30 及 60 歲年繳費，8 格直達對應 PDF 行。  HPPM 803-RDC 和 HPPM 803-RDE 第5頁提及不同關聯產品；第11頁扣回則同指真智住院現金保障。兩語分開引證，扣回由「可」改為符合條件時「會」扣回。 中英版本說明更新後，按相同費表及年齡行重新綁定8格保費原文。 已按原證據重驗級別切換，保留條件尾句：附加契約另受100歲終止日限制。",
-      "limits": "價格為上次生日年齡之港元標準年繳組合，未計徵費、個別核保或附加契約所需主約。官表未列生效日，未取得同版獨立比較網報價；折扣資格及扣回按冊子兩項不同引用核對。 中英文產品冊的附加產品措辭不一致，未扣減15%無索償折扣，個別保單須按合約確認。",
+      "checked_at": "2026-12-27",
+      "changes": "核實為智輕鬆嘅自選額外醫療，不是獨立 Smart Excess。香港版基本保障及額外保障分列，補住院日數、地域、等候期及不保事項；基本計劃／附加契約連額外醫療兩種組合列男女 30 及 60 歲年繳費，8 格直達對應 PDF 行。  HPPM 803-RDC 和 HPPM 803-RDE 第5頁提及不同關聯產品；第11頁扣回則同指真智住院現金保障。兩語分開引證，扣回由「可」改為符合條件時「會」扣回。 中英版本說明更新後，按相同費表及年齡行重新綁定8格保費原文。 已按原證據重驗級別切換，保留條件尾句：附加契約另受100歲終止日限制。 2026-12-27：核對安盛現行中英文產品冊及香港費表（800格及網站8個樣本）。並列醫療疏忽證明「並／或」差異，補明襲擊主語、身故例外、冷靜期、索償收件、終止及66至99歲只續保。 2026-12-27：在兩種繕發形式的保費欄保留首次投保及續保年齡條件，避免分句後被略去。",
+      "limits": "價格為上次生日年齡之港元標準年繳組合，未計徵費、個別核保或附加契約所需主約。官表未列生效日，未取得同版獨立比較網報價；折扣資格及扣回按冊子兩項不同引用核對。 中英文產品冊的附加產品措辭不一致，未扣減15%無索償折扣，個別保單須按合約確認。 2026-12-27：中英文產品冊第5頁無索償折扣、第8頁醫療疏忽條件有異。未取得適用保單，不裁定語言優先；費表非即時核保報價。",
       "status": "active",
       "version": "HPPM 803-RDC 保障冊；HPPM 803PT-RDC 香港標準保費表；英文 HPPM 803-RDE（折扣條件對照）",
       "canonical_product_id": null,
@@ -30802,16 +32837,16 @@
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "scenario": "智輕鬆連自選額外醫療 · 港元標準年繳 · 上次生日年齡",
           "conditions": "組合價，唔係額外醫療單買價。附加契約另付所附基本保單保費。未計徵費及核保調整；保費可變。",
           "source": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aShcQHNYClf9ni7K_HPPM803PT-RDCSmartStartMedicalInsuranceStandardpremiumschedule_HK-Chi-.pdf",
           "rows": 4,
-          "sha256": "5516fc25d831b89f535a0352c786d007adba86174c8fd26ae3ef28667c3b3331"
+          "sha256": "66f3fe6098f45c60c75cc5bfb62b6e01ab24ebbe2d68b3a4193d0a100360d59c"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "24bfe655437d6332613693b4731bb8c0a660b76aa95f4464129f1f62e8a81675",
+      "catalogue_sha256": "7cb01ebef25e2ced72c1e218d81834b2a86e54c789bc02d181c6d03596e71daf",
       "field_hashes": {
         "id": "efdedf3096f4e54345efbdfe2bb27ec501b37e608718ffbcaadde080b7ca3170",
         "category": "3299910e03f9e2b217d68809377cbd9ead9c0ca2c3352d24c6d4193fd5df7ca6",
@@ -30822,17 +32857,17 @@
         "plan_tiers": "9d6b3c6a353daecd9954b120b8d67052d6a2f662b919b54f1b0913158fe2d61f",
         "premium_range": "839d3ed90197346c6cb3f4e2b87090f9889d9f5f73bb2bfe48d067bfac51bec4",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "a81bdc2bb47e6d55750f919afe4e0a777a5c064a4b7c26a62161d7d4f33a7131",
-        "key_terms": "d1b987cbfefd281ae5ae1f77e2555a090e3e2ed64c4c083e59b098c6527bdc2f",
-        "exclusions": "92dc7bcd20b66ba2faa85145788da613816436949b03a00bff7c5f8921df8776",
+        "premium_notes": "18fd144f740f3f47f138726df02404af9c6c89538798fe0e101c2cf774aa2bf6",
+        "key_terms": "641bed762547648835b9cf8b80492d75b9982fd46d5b5b9e1c0d7647d9e18d3e",
+        "exclusions": "72d115096fd4bff9a8904738d041300c4c1e94e2cd5b4224df9f7fbb276e3b0d",
         "source_urls": "2b4bda612f0ce5f3b7c2cfae7d09b588879e5d494a62cb002a8c80feba80ccf2",
         "documents_found": "d022a08c0c8216665bcb64225c629177068726eb14701c7b183c8d8fcbf8d343",
-        "note": "0c14bb8b1ceb74c7b6429549abfca07f64cd68b2c8a0ff5a20d2ca2a5a4606f3",
+        "note": "c1570aa2c7c543f240d0ab96b2f9f5f8f2edd3414af8eda0058cdf6a517f9c14",
         "official_buy_url": "3c3f116039b4ca77ad77f2c44b6144da8ae81ad1d269038fbb33f73278117b74",
-        "review_notes": "958797db47890baf86b7bc644aeb314cf73868f46fd4fe1bea52219a7fa03186",
+        "review_notes": "f28fae710839a07ca0564fcd9b968a7c75cd2567699b8a5ccc9dd8dbff6caeb4",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "79519a002e1783e6e553eb36fac4757aa16016a80522b776b74fc64c1a64063b",
-        "last_verified_at": "f7d77b3cc9f2ba4cc7ce5ebd3bf5a304d98f4f2f8bb54a36e43bafb379cf2503",
+        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "premium_example_basis": "f93d4c247e61daa1b44ae72e4466a068351d35806e24424c71ebb25d5e198704"
@@ -30848,7 +32883,7 @@
           "plan_effective_date": null,
           "version": "HPPM 803PT-RDC",
           "role": "premium",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[40]",
@@ -30890,7 +32925,7 @@
             "citations[44]": {
               "page": 4,
               "target": "premium_notes",
-              "record_sha256": "531a555f61cfb88d8feac52385ac08e6153efaef0278fce0711b1b482a01bad8"
+              "record_sha256": "58684b5f05a797114a40efdb8db8bb56985723032da239a2c71e4d79b466eb53"
             }
           }
         },
@@ -30904,17 +32939,20 @@
           "plan_effective_date": null,
           "version": "HPPM 803-RDE",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[45]",
             "citations[46]",
+            "citations[47]",
+            "coverage[16]",
             "key_terms[14]",
             "key_terms[15]",
             "source_urls[3]"
           ],
           "pages": [
             5,
+            8,
             11
           ],
           "note": "第12頁文件代碼。第5頁資格用 Smart Medimoney，中文冊同頁用真智安心，兩冊第11頁扣回附註均指 Smart Medimoney。以客戶合約為準，未套用折扣。",
@@ -30928,6 +32966,11 @@
               "page": 11,
               "target": "key_terms[15]",
               "record_sha256": "9e3f7a1328be4b14528fb0d3eb35eb07d52f0343709c1d594ff1aa2da4f6f56e"
+            },
+            "citations[47]": {
+              "page": 8,
+              "target": "coverage[16]",
+              "record_sha256": "71ec3b6fade12cdeb8aa69e698c45f818c3dfdcfddc7c4cc0ffa821115a7ab31"
             }
           }
         },
@@ -30941,7 +32984,7 @@
           "plan_effective_date": null,
           "version": "HPPM 803-RDC",
           "role": "brochure",
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-27",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -30978,8 +33021,27 @@
             "citations[38]",
             "citations[39]",
             "citations[3]",
+            "citations[48]",
+            "citations[49]",
             "citations[4]",
+            "citations[50]",
+            "citations[51]",
+            "citations[52]",
+            "citations[53]",
+            "citations[54]",
+            "citations[55]",
+            "citations[56]",
+            "citations[57]",
+            "citations[58]",
+            "citations[59]",
             "citations[5]",
+            "citations[60]",
+            "citations[61]",
+            "citations[62]",
+            "citations[63]",
+            "citations[64]",
+            "citations[65]",
+            "citations[66]",
             "citations[6]",
             "citations[7]",
             "citations[8]",
@@ -31023,7 +33085,12 @@
             "key_terms[11]",
             "key_terms[12]",
             "key_terms[13]",
+            "key_terms[16]",
+            "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[19]",
             "key_terms[1]",
+            "key_terms[20]",
             "key_terms[2]",
             "key_terms[3]",
             "key_terms[4]",
@@ -31128,7 +33195,7 @@
             "coverage[16]": {
               "page": 7,
               "target": "醫療疏忽事故（基本保障）",
-              "record_sha256": "3490c2ca527b346202f2f0adc7509bf40028bd9873d45a4bc920b6cea24e5a3d"
+              "record_sha256": "0dfef3569d112b4f6220fe293f6acd3fbc2af26084c75bc9793c30eacd8a1808"
             },
             "coverage[17]": {
               "page": 7,
@@ -31158,12 +33225,12 @@
             "citations[4]": {
               "page": 9,
               "target": "key_terms[4]",
-              "record_sha256": "c9067aaef8cdb013edc716eda8ece57e2a2155f346f76379e406716a18405750"
+              "record_sha256": "07bef66577b8a5b3d276c44b438c3210685fafb707f16e3aebff7158bab3e9ac"
             },
             "citations[5]": {
               "page": 9,
               "target": "key_terms[5]",
-              "record_sha256": "fb0dbc3d74e239622de82d07b5eb8f9a3d61ba5db62a4d18037032ed8d7d7325"
+              "record_sha256": "eb1a6bf0360431a1fc71be11aef79cd5b01325c689c3ef0db1152a7ebf530f5e"
             },
             "citations[6]": {
               "page": 5,
@@ -31178,17 +33245,17 @@
             "citations[8]": {
               "page": 10,
               "target": "exclusions[0]",
-              "record_sha256": "1eca2575938ecd423a25ff35a98de43270cd608f2d26b12cdf8e069a06621b35"
+              "record_sha256": "75f47424fd8d66b8e93c52820a71f80e2868251f40bdb9117a650acf4064b9a7"
             },
             "citations[9]": {
               "page": 10,
               "target": "exclusions[1]",
-              "record_sha256": "5f4bcbd1586a4013e2d3a23b59e57209cf99835233ddffbf944d8ea77185dd8f"
+              "record_sha256": "e32b608e7ecf088ff7a8e58f4a2104db78988ad8eea8e0f81b0923252fad4b91"
             },
             "citations[10]": {
               "page": 10,
               "target": "exclusions[2]",
-              "record_sha256": "e9b23c965cbf96a50aab4e330f99c012208042a021b52c4be59c9cc06ed86980"
+              "record_sha256": "41759bca2895d9c29653a7d65e72041102344223e648c93ab68b233f2e9fa7ed"
             },
             "citations[11]": {
               "page": 10,
@@ -31203,7 +33270,7 @@
             "citations[13]": {
               "page": 10,
               "target": "exclusions[5]",
-              "record_sha256": "7ff3c807dcc5419bcfad212e0fb5bdf25dd29f031aefc0d6f976eea39d78d793"
+              "record_sha256": "ddddde67a56ee9580693dde0e93f1e3a3184e36d19a65cac4893a9109d20e80c"
             },
             "citations[14]": {
               "page": 10,
@@ -31213,7 +33280,7 @@
             "citations[15]": {
               "page": 10,
               "target": "exclusions[7]",
-              "record_sha256": "b0175f99d72e7717c40c5f91633bacce74cba16b6073caeed905a2aa51bcc751"
+              "record_sha256": "5eda5ef04a34f6f449b6d3664f2aaef89a99a3fbf0cd8f0e551c32e7ff2857d5"
             },
             "citations[16]": {
               "page": 10,
@@ -31263,7 +33330,7 @@
             "citations[25]": {
               "page": 8,
               "target": "coverage[16]",
-              "record_sha256": "819a4991acedb0b4aa3aa406310360d6a1b3bb65d407d69a9eab6c6a151a3da7"
+              "record_sha256": "a69f704b81ebf1f7b1a0d434b62ce113a8c2f3db6d0e7d26fc34e855f11f439f"
             },
             "citations[26]": {
               "page": 10,
@@ -31318,7 +33385,7 @@
             "citations[36]": {
               "page": 10,
               "target": "exclusions[12]",
-              "record_sha256": "c4f55918fdb6ad455fbbaed2c438ec6a480cacca42a19eb296b9b41893de0a9f"
+              "record_sha256": "186c288b62c6e1db6ebc74d2ea003a936a84d46db4c6f109ec322e7ccc82b7e6"
             },
             "citations[37]": {
               "page": 10,
@@ -31334,6 +33401,101 @@
               "page": 10,
               "target": "exclusions[15]",
               "record_sha256": "88b386623109358076a86ae439987f930ad976b4f9364c22682e9b238a687e41"
+            },
+            "citations[48]": {
+              "page": 9,
+              "target": "key_terms[5]",
+              "record_sha256": "8b464232db2364f0ad57fc2526c13be0ae9eb4f2e2c9e71d48f03fa0c2c2415b"
+            },
+            "citations[49]": {
+              "page": 10,
+              "target": "exclusions[0]",
+              "record_sha256": "f7f7cbdeee9023872e4eea66c9c2806b2483bffc51d57b3071d12a420d7e2b85"
+            },
+            "citations[50]": {
+              "page": 10,
+              "target": "exclusions[1]",
+              "record_sha256": "de9f272af78d57109291c8aa7de6cf48a1caa3c38fb3c655b3eb92f800c596d8"
+            },
+            "citations[51]": {
+              "page": 10,
+              "target": "exclusions[2]",
+              "record_sha256": "d95258a744ab0eb995aabb166a75d79ddea1bc3ae946a638d4e3fbe6962fe1cd"
+            },
+            "citations[52]": {
+              "page": 10,
+              "target": "exclusions[3]",
+              "record_sha256": "b905b94ec7b3f60e31959ff3e0c493f73146e1cf1615adad2a99b1f47af1877a"
+            },
+            "citations[53]": {
+              "page": 10,
+              "target": "exclusions[4]",
+              "record_sha256": "aab26f3e21f01bda49a0b04b320a7c43e82ed0864da239bb2e215f4f0be7c7f7"
+            },
+            "citations[54]": {
+              "page": 10,
+              "target": "exclusions[5]",
+              "record_sha256": "0e2d987d1e4883f06b92f3ad97561534f3407e52331caa1e6fc1ac7df8975ee1"
+            },
+            "citations[55]": {
+              "page": 10,
+              "target": "exclusions[7]",
+              "record_sha256": "d9e156961880e129b65d441234293ca232255272de86a29d8cb797f67d410d1f"
+            },
+            "citations[56]": {
+              "page": 10,
+              "target": "exclusions[8]",
+              "record_sha256": "74aa163626a368afba602a34793dcc6c5536cfbf6b260a28bef96da2573b8b9b"
+            },
+            "citations[57]": {
+              "page": 10,
+              "target": "exclusions[9]",
+              "record_sha256": "2286faccd301df65e67579142810cb54127b2e8c7d112fcbedbf0bd8d8c6443a"
+            },
+            "citations[58]": {
+              "page": 10,
+              "target": "exclusions[10]",
+              "record_sha256": "452fe7161848ce6a64005bec619ac91549dc6706ce210e59ae43fc229bb3ece9"
+            },
+            "citations[59]": {
+              "page": 10,
+              "target": "exclusions[11]",
+              "record_sha256": "4de6ed3d23eb911ae2362a39a195ae72e87151226e1cab5a11af6f09d0e14739"
+            },
+            "citations[60]": {
+              "page": 10,
+              "target": "exclusions[12]",
+              "record_sha256": "8a8ae2c16714c444effd07ffbd0d4ad6fc83d0e2e6e74634cef2cb2910ef88dd"
+            },
+            "citations[61]": {
+              "page": 11,
+              "target": "key_terms[16]",
+              "record_sha256": "27308e7460f4201f1f6cf15bd56aa8e3809adf702cb09f6f45c15c0f9fbbb1e9"
+            },
+            "citations[62]": {
+              "page": 9,
+              "target": "key_terms[17]",
+              "record_sha256": "3e50cc32baa291a7411bbb0f0551f67b842435df206ffc936e22ffd7481fae5f"
+            },
+            "citations[63]": {
+              "page": 9,
+              "target": "key_terms[18]",
+              "record_sha256": "e403a405a6c68ca16d09e2b8cec1009820291d59e350302318f469d366350778"
+            },
+            "citations[64]": {
+              "page": 9,
+              "target": "key_terms[19]",
+              "record_sha256": "14d9de7d11fe463a967db34544aaea3f4ec7558967df4b91ba26b967301b7354"
+            },
+            "citations[65]": {
+              "page": 11,
+              "target": "key_terms[19]",
+              "record_sha256": "63940a78ca468c74de622cb43be136a847423fa409d529f3fa24d189e0adaec4"
+            },
+            "citations[66]": {
+              "page": 9,
+              "target": "key_terms[20]",
+              "record_sha256": "d5569c400e57bb3428ada960e8de48bdc88ce2bac5ac88bef8c851757594ee2a"
             }
           }
         },

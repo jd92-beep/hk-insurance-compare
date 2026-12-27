@@ -339,3 +339,22 @@ test("Avo: a benefit table alone cannot earn points if qualifying clauses are ch
     }
   }
 });
+
+test("AXA household scores require both the limit and the qualifying clauses", () => {
+  for (const [scenario, criterion, qualifier, amount] of [
+    ["tenant", "lodging", "住宿保額表", 1_500],
+    ["tenant", "tenant", "還原費限制", 1],
+    ["helper", "helper-property", "家傭財物限制", 10_000],
+    ["landlord", "rent-loss", "損租計算", 75_000],
+  ]) {
+    const p = structuredClone(home.find(p => p.id === "home-axa"));
+    const rows = () => rankHomeProducts([p], scenario)[0].rows;
+    const score = () => rows().find(r => r.evidence?.id === criterion);
+    assert.equal(score().evidence.value, amount);
+    const link = rows().find(r => r.evidence?.id === qualifier).evidence.evidenceHref;
+    const params = new URL(link, "https://example.invalid").searchParams;
+    assert.equal(params.get("kind"), "citation");
+    p.citations[Number(params.get("entry"))].quote += "test: changed condition";
+    assert.equal(score().points, null);
+  }
+});

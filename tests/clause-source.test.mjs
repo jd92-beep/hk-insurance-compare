@@ -224,3 +224,26 @@ test('AIA: link the actual deductible, waiver, and both language versions; fail 
     assert.equal(find(changed).related, undefined);
   }
 });
+
+test("one verified heading and one verified full cell on the same page stay independently accessible", () => {
+  const { products } = JSON.parse(readFileSync(new URL('../public/data/insurance-data.json', import.meta.url), 'utf8'));
+  const product = products.find(p => p.id === 'critical-illness-axa');
+  const amount = p => clauseSourceLinks(p).supplements.get(2)?.find(link => query(link).get('entry') === '16');
+  const link = amount(product);
+  assert.ok(link);
+  const { entry } = resolveEvidence(product, query(link));
+  assert.equal(entry.page, 29);
+  assert.equal(entry.kind, 'citation');
+  assert.equal(entry.quote, product.coverage[2].quote);
+  assert.ok(entry.review && !entry.review.coverage_heading);
+  assert.ok(entry.quote.includes("HKD400,000") && entry.quote.includes("livebirth"));
+  for (const edit of [
+    p => { p.coverage[2].item += 'X'; },
+    p => { p.citations[16].quote += 'X'; },
+    p => { p.citations[16].page += 1; },
+  ]) {
+    const changed = structuredClone(product);
+    edit(changed);
+    assert.equal(amount(changed), undefined);
+  }
+});

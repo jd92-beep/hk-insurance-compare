@@ -11,6 +11,7 @@ import { quotePathway } from "../src/lib/quote-pathway.ts";
 import { coverageSupplementLinks } from "../src/components/product/citation/clause-source.ts";
 import { compareBenefits } from "../src/components/compare/benefit-sources.ts";
 import { premiumSample } from "../src/lib/premium-sample.ts";
+import { promoDisplay } from "../src/lib/premium-display.ts";
 import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
 
 const { products } = JSON.parse(readFileSync(new URL("../public/data/insurance-data.json", import.meta.url)));
@@ -642,4 +643,137 @@ test('Asia Superior: language, age and coverage boundaries stay separate by tier
   assert.ok(p.key_terms.some(t => /文職.*不適用於探險/.test(t)));
   assert.ok(p.key_terms.some(t => /三／兩／一節指骨分別10%／8%／4%/.test(t)));
   assert.ok(p.exclusions.some(t => /拒乘.*替代交通工具/.test(t)));
+});
+
+test("Smart Term voucher is separate from prices, has a reviewed schedule and expires at Hong Kong midnight", () => {
+  const p = product("life-axa");
+  assert.equal(p.premium_available, false);
+  assert.ok(!p.premium_sample);
+  const proofs = evidenceEntries(p).filter(e => e.kind === "citation" && p.citations[e.index].claim_field === "promo");
+  assert.deepEqual(new Set(proofs.map(e => e.page)), new Set([7, 8]));
+  assert.ok(proofs.every(e => e.review?.source === p.promo.source_url));
+  assert.match(p.promo.conditions, /年繳.*5,000.*不含徵費.*500.*五張/);
+  assert.equal(promoDisplay(p, new Date("2026-12-31T15:59:59Z")).present, true);
+  assert.equal(promoDisplay(p, new Date("2026-12-31T16:00:00Z")).present, false);
+  const tiers = comparableTiers(p), terms = p.coverage.find(t => t.item === "保費調整");
+  for (const [i,t] of tiers.entries()) {
+    const {text} = scopePlanText(terms.limit,t,tiers);
+    assert.match(text, /非保證/);
+    if (i < 3) assert.match(text,/續保時按已屆年齡遞增/);
+    else assert.match(text,/不按已屆年齡調整.*保單週年日/);
+  }
+});
+
+test("TotalAssure Plus separates the newborn ICU footnote, shared limits and annual reward from monthly examples", () => {
+  const p = product("critical-illness-axa");
+  const tiers = comparableTiers(p);
+  const rendered = (index, tier) => scopePlanText(p.coverage[index].limit, tiers[tier], tiers).text;
+  for (const i of [0, 1]) {
+    assert.match(rendered(4, i), /癌症5次.*各2次.*1次.*合共2次.*1,200%/);
+    assert.match(rendered(18, i), /50歲.*兩年.*75歲.*18歲.*不.*超過.*100%.*下一到期日.*25歲/);
+    assert.match(rendered(21, i), /120小時.*範圍未明.*不能當作通用上限/);
+  }
+  assert.doesNotMatch(rendered(21, 0), /40,000|20,000|活產/);
+  assert.match(rendered(21, 1), /活產後60天.*40,000.*20,000/);
+  const refs = field => evidenceEntries(p).filter(e => e.kind === "citation" && e.review &&
+    p.citations[e.index].claim_field === field);
+  assert.ok(refs("coverage[21]").some(e => e.page === 29 && e.quote.endsWith("※")));
+  assert.ok(refs("coverage[21]").some(e => e.page === 33 && e.quote.includes("40,000")));
+  assert.equal(refs("promo").length, 8);
+  assert.ok(refs("promo").every(e => e.review.source === p.promo.source_url));
+  assert.match(p.promo.conditions, /年繳.*16.66%.*41.67%.*不含徵費.*不可從月繳示例扣減/);
+  assert.equal(promoDisplay(p, new Date("2026-12-31T15:59:59Z")).present, true);
+  assert.equal(promoDisplay(p, new Date("2026-12-31T16:00:00Z")).present, false);
+});
+
+test("SmartProtect Plus keeps accident location, per-person sublimits and shared caps in their own clauses", () => {
+  const p = product("accident-axa");
+  const tiers = comparableTiers(p);
+  const limit = (i, tier) => scopePlanText(p.coverage[i].limit, tiers[tier], tiers).text;
+  assert.match(limit(0, 0), /第7項.*英文比例欄空白.*中文列100%.*確認/);
+  assert.match(limit(2, 0), /付費乘客.*私人或租用汽車.*企圖搶劫/);
+  assert.match(limit(10, 0), /直系家人.*不付諮詢費.*同住外傭/);
+  assert.equal(limit(4, 0), "不適用");
+  for (const i of [1, 2]) {
+    assert.match(limit(4, i), /英文版.*食物中毒事件須在香港發生.*中文版.*在港產生的醫療費/);
+    assert.match(limit(7, i), /每人每日HK\$200.*剛好5日條文未明列/);
+    assert.match(limit(15, i), /除住屋租金外.*受保人全名.*香港持牌/);
+    assert.match(limit(16, i), /器材須自有.*電子及摩打.*服裝包括鞋履/);
+  }
+  assert.match(limit(7, 2), /共享HK\$10,000.*差額至合計HK\$20,000/);
+  assert.doesNotMatch(limit(7, 1), /共享HK/);
+  const entries = evidenceEntries(p);
+  for (const [field, page, fragment] of [
+    ["coverage[4]", 6, "foodpoisoningeventhappenedinHongKongSAR"],
+    ["coverage[7]", 12, "perdayperInsuredPerson"],
+    ["coverage[10]", 7, "theabusedInsuredPerson’simmediatefamilymember"],
+    ["coverage[16]", 3, "nothiredby,loaned"],
+  ]) {
+    assert.ok(entries.some(e => e.kind === "citation" && e.review && e.page === page &&
+      p.citations[e.index].claim_field === field && e.quote.replace(/\s/g, "").includes(fragment)), field);
+  }
+  assert.equal(p.premium_trials[0].rows[0].noAge, 91.44);
+  assert.match(p.premium_trials[0].scenario, /月繳連徵費/);
+  assert.match(p.premium_trials[0].conditions, /不能乘12/);
+  assert.ok(p.key_terms.some(t => t.includes("持有人身故時整份保單立即終止")));
+});
+
+test("iMotor distinguishes claim notice, eligibility and statutory exclusions from its quote preview", () => {
+  const p = product("motor-axa");
+  const tiers = comparableTiers(p);
+  const text = (v, i) => scopePlanText(v, tiers[i], tiers, "term")?.text;
+  const notice = p.key_terms.find(t => t.includes("可能索償須立即"));
+  const count = p.key_terms.find(t => t.includes("不駕駛時最多填"));
+  const battery = p.exclusions[1];
+  const links = coverageSupplementLinks(p).get(3);
+  assert.ok(links.some(link => link.external && link.summary.includes("每保單年度")));
+  assert.ok(links.some(link => !link.external && link.page === 8 && link.summary.includes("Any One Event")));
+  for (const i of [0, 1]) {
+    assert.match(text(notice, i), /立即書面通知.*即時報警.*七天.*不能/);
+    assert.match(text(count, i), /4名.*再加3名.*不駕駛時最多填4名/);
+    assert.match(text(p.key_terms[8], i), /身份證.*駕駛執照.*14天/);
+  }
+  assert.equal(text(battery, 0), undefined); // Not a third-party plan exclusion.
+  assert.match(text(battery, 1), /清潔.*修理或保養.*不限於不當維修/);
+  assert.match(p.coverage[10].limit, /20%.*修妥或完好尋回.*燃油/);
+  const workshop = i => scopePlanText(p.coverage[13].limit, tiers[i], tiers, "coverage").text;
+  assert.equal(workshop(0), "不適用");
+  assert.match(workshop(1), /300交通津貼.*意外後區內.*拖車.*零件6個月.*盜竊及企圖盜竊不適用/);
+  assert.doesNotMatch(text(p.key_terms[1], 0), /廣東/);
+  assert.match(text(p.key_terms[1], 1), /廣東.*第三方責任不延伸.*香港海域/);
+  assert.match(p.coverage[14].limit, /不延伸第三者責任.*追討.*路邊協助.*拖車地區加廣東/);
+  const terms = evidenceEntries(p).filter(e => e.kind === "citation" && e.review && e.item === notice);
+  assert.ok(terms.some(e => e.page === 8 && /immediately give notice/.test(e.quote)));
+  assert.ok(terms.some(e => e.page === 5 && e.quote.includes("七天內")));
+  assert.deepEqual(p.premium_sample.rows.map(r => [r.age30, r.age60]), [[7021.44, 7045.16], [11000.38, 9921.56]]);
+  assert.deepEqual(p.premium_trials[0].rows.map(r => [r.age30, r.age60]), [[6810.32, 6833.33], [10669.62, 9623.24]]);
+  assert.match(p.premium_trials[0].conditions, /不可跟連徵費總額相加/);
+});
+
+test("SmartHelper keeps employment duties separate from reimbursable amounts for both foreign-helper durations", () => {
+  const p = product("domestic-helper-axa");
+  const tiers = comparableTiers(p);
+  for (const tier of tiers) {
+    const read = i => scopePlanText(p.coverage[i].limit, tier, tiers).text;
+    assert.match(read(0), /100,000,000.*普通法.*Legislation.*確認/);
+    assert.match(read(1), /超過24小時.*日間手術.*不過夜.*5,000/);
+    assert.match(read(2), /表列中醫.*物理治療師.*確認/);
+    assert.match(read(4), /休息日.*保單年度.*家傭或其遺產.*100%.*50%.*跨年度/);
+    assert.match(read(9), /食物及飲品中毒/);
+  }
+  assert.match(reviewed(p, "citation", 74, 4).quote, /and Common Law/);
+  assert.match(reviewed(p, "citation", 76, 4).quote, /Employees. Compensation Ordinance/);
+  assert.match(reviewed(p, "citation", 77, 4).quote, /more than 24 hours/);
+  assert.match(reviewed(p, "citation", 82, 6).quote, /rest days.*one Policy Year.*or her legal estate/);
+  assert.match(p.key_terms[9], /30天.*3個月.*24小時/);
+  assert.match(p.key_terms[12], /7天.*500.*不退/);
+  assert.match(p.key_terms[17], /法定最低投保額.*不代表/);
+  assert.match(p.key_terms[18], /免費醫療.*私人理由/);
+  assert.match(p.key_terms[19], /2、2A或2B.*14天.*7天.*知悉/);
+  assert.ok(p.citations.some(c => c.claim_field === "key_terms[19]" && c.url === "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm"));
+  assert.equal(p.premium_sample.method, "official-display");
+  assert.deepEqual(p.premium_sample.rows.map(r => [r.noAge, r.age30, r.age60]), [
+    [642.81, undefined, undefined], [1149.62, undefined, undefined],
+  ]);
+  assert.match(p.premium_sample.conditions, /未拆分.*兩年金額為整期/);
 });

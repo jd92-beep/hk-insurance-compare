@@ -342,3 +342,45 @@ test('trip restrictions after a semicolon keep the relevant threshold, not the n
   const mixed = scoped(p, head + '同一原因只限計劃B。')[0];
   assert.doesNotMatch(mixed, /只限計劃B/);
 });
+
+test('AXA Smart Start preserves conflicting proof requirements, exclusions and renewal-only rates in both forms', () => {
+  const p = get('topup-axa-smart-excess');
+  const i = p.coverage.findIndex(row => row.item.startsWith('醫療疏忽事故'));
+  const links = p.citations.filter(c => c.claim_field === 'coverage[' + i + ']' && c.page === 8);
+  assert.ok(links.some(c => c.url.includes('brochure-tc') && /承認疏忽.*並由/.test(c.quote)));
+  assert.ok(links.some(c => c.url.includes('brochure-en') && /hospital\s*or\s*the\s*negligence/i.test(c.quote)));
+  for (const tier of scoped(p, p.coverage[i].limit))
+    assert.match(tier, /30日.*中文冊.*「並」.*英文冊.*「或」.*核實/);
+  for (const note of scoped(p, p.premium_notes, 'premium-note'))
+    assert.match(note, /14日.*65歲.*66至99歲.*只供續保/);
+  for (const section of ['襲擊', '牙科', '已有病況', '非醫療必需', '一般美容手術', '扁桃腺']) {
+    const rule = p.exclusions.find(t => t.includes(section));
+    for (const tier of scoped(p, rule, 'term')) {
+      if (section === '襲擊') assert.match(tier, /被保人襲擊或企圖襲擊他人/);
+      assert.match(tier, /身故保險賠償另按其條款/);
+    }
+  }
+});
+
+test('SmartHome Plus direct separates cash from cards and keeps section-specific conditions', () => {
+  const p = get('home-axa');
+  const coverage = title => p.coverage.find(c => c.item === title);
+  const cash = coverage('家居現金'), card = coverage('家居信用卡盜用');
+  assert.match(cash.quote, /1\.12\s*Money/);
+  assert.doesNotMatch(cash.quote, /Credit Cards/);
+  assert.match(card.quote, /1\.6\s*Unauthorized/);
+  assert.doesNotMatch(card.quote, /1\.12|Frozen Food/);
+  for (const [item, amounts] of [[cash, ['1,000','2,000']], [card, ['3,000','5,000']]])
+    assert.deepEqual(scoped(p, item.limit).map(v => v?.match(/HK\$([\d,]+)/)?.[1] ?? v), [...amounts, '不適用', '不適用']);
+  const [a,b,c,d] = scoped(p, coverage('臨時住宿').limit);
+  assert.deepEqual([a,c,d], ['不適用','不適用','不適用']);
+  assert.match(b, /保額表指家居財物受損.*核實/);
+  const locks = coverage('鎖、鎖匙與窗戶更換');
+  assert.match(scoped(p, locks.limit)[3], /5,000.*英文表為準/);
+  const refs = p.citations.filter(c => c.claim_field === 'coverage[' + p.coverage.indexOf(locks) + ']');
+  assert.ok(refs.some(c => c.page === 37 && c.quote.includes('6,000')));
+  assert.ok(refs.some(c => c.page === 42 && c.quote.includes('英文版本為準')));
+  for (const v of scoped(p, coverage('樓宇保障（自選）').limit))
+    assert.match(v, /空置逾30日.*批註.*立即書面通知.*30日內/);
+  assert.ok(p.key_terms.some(v => /一般索償.*31日/.test(v)));
+});

@@ -86,10 +86,15 @@ export function coverageSupplementLinks(product: Product, entries = evidenceEntr
       // The same printed row can have two verified destinations: the
       // primary heading at left, and a review of its exact per-tier cells.
       const parts = source.review.highlight_segments;
-      const separateTierCells = primary.get(pos)?.review?.coverage_heading &&
-        parts?.length && parts.every(isTierRow);
+      const heading = primary.get(pos)?.review?.coverage_heading;
+      const separateTierCells = heading && parts?.length && parts.every(isTierRow);
+      // The main link intentionally lands on the left-hand heading. An
+      // independently verified, identical passage may instead target the
+      // amounts to its right (including the newborn reduction). Retain both.
+      const separateAmount = heading && !parts?.length && !source.review.coverage_heading &&
+        source.page === row.page && source.quote === row.quote;
       if (source.review.related_coverage !== undefined ||
-          (source.page === row.page && (!explicit || (source.quote === row.quote && !separateTierCells)))) continue;
+          (source.page === row.page && !separateAmount && (!explicit || (source.quote === row.quote && !separateTierCells)))) continue;
     } else {
       // A schedule and the endorsement referring to it can share a page
       // number in *different* files. Never infer a pair from that number,

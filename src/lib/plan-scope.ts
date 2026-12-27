@@ -172,7 +172,10 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
         (allPlans.test(sentence) || sentence.startsWith("適用條件:") || !!named?.id);
       // A count of covered diseases is a qualifier, not a price or a bare benefit.
       const diseaseCount = /^\d{1,3}種(?:兒童)?疾病/.test(sentence);
-      const renewalAges = /^\d{1,3}(?:至|–|-)\d{1,3}歲只供續保/.test(sentence);
+      const renewalAges = /^\d{1,3}(?:至|–|-)\d{1,3}歲只供續保/.test(sentence) ||
+        // An age-based request window qualifies the preceding deductible
+        // rule. Do not generalise this to arbitrary number-leading amounts.
+        (field === "term" && /^\d{1,3}歲及其後每隔\d{1,2}歲,於該生日當日或緊接其後的續保日/.test(sentence));
       // In a VHIS restriction, “按標準計劃處理” names the basis of payment,
       // not a new plan. Mask only that phrase for the alias test, never in
       // the rendered clause. Any other named tier still breaks continuation.

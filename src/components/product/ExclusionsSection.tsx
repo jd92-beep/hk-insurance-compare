@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/use-reduced-motion";
 import { TriangleAlert } from "lucide-react";
 import SectionHeading, { EASE_OUT_EXPO } from "@/components/product/SectionHeading";
 import CitationRef from "@/components/product/citation/CitationRef";
@@ -24,6 +25,7 @@ export default function ExclusionsSection({
   citationEntries?: CitationEntry[];
   scopeName?: string;
 }) {
+  const revealImmediately = useReducedMotion() || sourceLinks.some(link => link.mainCertificate);
   return (
     <div>
       <SectionHeading
@@ -36,7 +38,7 @@ export default function ExclusionsSection({
         <AgeReductionNotice product={{ exclusions }} />
       </div>
       <motion.div
-        initial={{ opacity: 0, y: 24 }}
+        initial={revealImmediately ? false : { opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-18% 0px" }}
         transition={{ duration: 0.6, ease: EASE_OUT_EXPO }}

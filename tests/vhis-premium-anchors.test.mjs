@@ -323,6 +323,28 @@ test('Avo S00043: do not mix smokers with non-smokers or treat a dash as a price
   }
 });
 
+test('AXA: all 51 tables retain the 14-day issue minimum and identify only the 19 starred renewal ages', () => {
+  const certs = [...urls.keys()].filter(c => /^(?:S000(?:14|33|38)|F000(?:17|18|34))-/.test(c));
+  assert.equal(certs.length, 51);
+  for (const cert of certs) {
+    const proof = proofs[cert];
+    for (let age=0; age<100; age++) {
+      const rate = premiumAnchor(proofs, cert, urls.get(cert), age);
+      assert.equal(rate?.renewalOnly, age > 80, cert + ' ' + age);
+      assert.equal(rate.ageLabel, String(age));
+      assert.match(rate.scope, /繕發年齡14天至80歲/);
+    }
+    const read = (override, age) => premiumAnchor({[cert]:{...proof, ...override}}, cert, urls.get(cert), age);
+    assert.equal(read({lastApplicationAge:81},81), null);
+    assert.equal(read({lastApplicationAge:undefined},80), null);
+    const rows = structuredClone(proof.rows);
+    rows[81][1] = rows[81][1].replace('81*', '81');
+    assert.equal(read({rows},81), null);
+    rows[80][1] = rows[80][1].replace(/\b80(?=\s|$)/,'80*');
+    assert.equal(read({rows},80), null);
+  }
+});
+
 test('AXA: preserve all four rate columns, rider-only USD and distinct ages on the same row', () => {
   for (const cert of ['S00014', 'S00033', 'S00038']) {
     assert.match(standardPremiumAgeNote(cert, 0), /14日/);

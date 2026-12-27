@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useReducedMotion } from "@/hooks/use-reduced-motion";
 import { motion } from "framer-motion";
 import { Plus } from "lucide-react";
 import SectionHeading, {
@@ -35,6 +36,9 @@ export default function KeyTermsSection({
   scopeName?: string;
   category: string;
 }) {
+  // Jumping directly to a certificate can focus an original further down
+  // a long list. Keep the focused text visible, including on first paint.
+  const revealImmediately = useReducedMotion() || sourceLinks.some(link => link.mainCertificate);
   const [open, setOpen] = useState<ReadonlySet<number>>(() => new Set([0]));
 
   const toggle = (i: number) => {
@@ -60,7 +64,7 @@ export default function KeyTermsSection({
         <p className="mb-3 text-ink-soft">暫未有可確認屬於呢個計劃嘅條款摘要。請查閱官方保單。</p>
       )}
       <motion.ul
-        initial="hidden"
+        initial={revealImmediately ? "show" : "hidden"}
         whileInView="show"
         viewport={{ once: true, margin: "-15% 0px" }}
         transition={{ staggerChildren: Math.min(0.06, 0.4 / Math.max(terms.length, 1)) }}

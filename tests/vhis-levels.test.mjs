@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { certificateOf, clauseSourceLinks } from '../src/components/product/citation/clause-source.ts';
 import { levelOf, vhisLevelRows } from '../src/lib/vhis-levels.ts';
 import { evidenceEntries, resolveEvidenceFromEntries } from '../src/lib/pdf-evidence.ts';
 import { premiumAnchor } from '../src/lib/vhis-premium-anchors.ts';
@@ -215,5 +216,63 @@ test('Blue Cross: region limits, ward adjustments and the minimum before the ded
   for (const cert of ['S00032', 'F00043', 'F00059']) {
     const term = blueCross.key_terms.find(t => t.includes(cert) && t.includes('新投保年齡'));
     assert.equal(term.includes('只供續保的級別除外'), cert === 'F00043');
+  }
+});
+
+test('AXA: no transfer of cooling-off periods, negligence triggers or USD rider caps across certificates', () => {
+  for (const [id, days] of [['S00014', 21], ['S00033', 21], ['S00038', 30]]) {
+    const cooling = axa.key_terms.filter(value => value.includes(id) && value.includes('冷靜期'));
+    assert.equal(cooling.length, 1);
+    assert.ok(cooling[0].includes('翌日起計' + days + '日'));
+    assert.ok(cooling[0].includes('續保不適用'));
+  }
+  const rows = axa.coverage.filter(row => row.item.includes('醫療疏忽事故'));
+  assert.equal(rows.length, 24);
+  for (const row of rows) {
+    assert.match(row.limit, /病房及膳食或深切治療須獲賠.*香港或澳門.*30日內身故.*政府、法庭或死因研訊確認/);
+  }
+  const rider = entries.find(e => e.kind === 'coverage' && e.item === '額外醫療附加保障（F00018-06-001-03）');
+  assert.equal(rider.page, 53);
+  assert.match(rider.limit, /每保單年度 US\$52,500/);
+  assert.doesNotMatch(rider.limit, /412,125/);
+});
+
+test('AXA: shared claims retain the exact set of each level’s supporting passages', () => {
+  const clauses = clauseSourceLinks(axa);
+  const byTopic = [...clauses.key_terms, ...clauses.exclusions];
+  assert.equal(byTopic.filter(x => !x.exact).length, 0);
+  assert.equal(certificateOf('not a plan (F00034)'), undefined);
+  const relocation = clauses.key_terms[axa.key_terms.findIndex(t => t.includes('搬到原非急症保障地域以外'))];
+  assert.equal(relocation.related.length, 53);
+  const docs = new Set([relocation.mainCertificate, ...relocation.related.map(x => certificateOf(x.document))]);
+  assert.equal(docs.size, 18);
+  for (const cert of docs) assert.match(cert, /^F00034-(?:0[1-9]|1[0-8])-000-05$/);
+  const grouped = byTopic.filter(x => x.mainCertificate);
+  assert.ok(grouped.length >= 29);
+  for (const x of grouped) {
+    const base = x.mainCertificate.slice(0, 6);
+    assert.equal(new Set([x.href, ...x.related.map(r => r.href)]).size, x.related.length + 1);
+    assert.ok(x.related.every(r => !r.external && r.page > 0 && certificateOf(r.document).startsWith(base + '-')));
+  }
+  // A missing certificate cannot silently degrade into an apparently complete group.
+  const changed = structuredClone(axa);
+  const i = changed.key_terms.findIndex(t => t.includes('搬到原非急症保障地域以外'));
+  const j = changed.citations.findLastIndex(c => c.claim_field === 'key_terms[' + i + ']');
+  changed.citations.splice(j, 1);
+  assert.equal(clauseSourceLinks(changed).key_terms[i].exact, false);
+});
+
+test('AXA scoped terms keep the once-only deductible change window, not an unrelated amount or another plan', () => {
+  const tiers = comparableTiers(axa);
+  const ours = tiers.find(t => t.code === 'F00034');
+  const terms = axa.key_terms.filter(t => t.includes('55歲及其後每隔5歲'));
+  assert.equal(terms.length, 16);
+  for (const term of terms) {
+    const text = term + 'HK$123,456。真智安心醫療保障 F00018：另一級別。';
+    const selected = scopePlanText(text, ours, tiers, 'term');
+    assert.match(selected.text, /55歲及其後每隔5歲.*續保日前30日內.*一生只限一次/);
+    assert.doesNotMatch(selected.text, /123,456|F00018|另一級別/);
+    const other = tiers.find(t => t.code === 'F00017');
+    assert.equal(scopePlanText(term, other, tiers, 'term'), null);
   }
 });

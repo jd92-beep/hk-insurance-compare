@@ -9,6 +9,8 @@ type ClauseTopic = "key_terms" | "exclusions";
 export interface ClauseSource {
   href: string;
   exact: boolean;
+  /** Only for a reviewed, multi-document set of the same VHIS clause. */
+  mainCertificate?: string;
   related?: Array<{ href: string; page: number | null; summary: string; document: string; external: boolean }>;
 }
 
@@ -20,6 +22,10 @@ export function clauseReferenceStamp(entry: EvidenceEntry): string | null {
   if (entry.kind !== "citation" || !hasExactLocation(entry)) return null;
   if (entry.url.startsWith("/docs/")) return entry.review && entry.reviewKey ? "pdf:" + entry.reviewKey : null;
   return entry.url.startsWith("https://") ? "web:" + entry.fingerprint : null;
+}
+
+export function certificateOf(document: string): string | undefined {
+  return /[（(]([SF]\d{5}-\d{2}-\d{3}-\d{2})[）)]$/u.exec(document)?.[1];
 }
 
 function reviewedSource(
@@ -35,7 +41,14 @@ function reviewedSource(
     href: evidenceHref(productId, entry), page: entry.page, summary: entry.item,
     document: entry.document, external: !entry.url.startsWith("/docs/"),
   }] : []);
-  return { href: evidenceHref(productId, primary), exact: true, related };
+  // Use the complete revision, not the common product base, to label
+  // otherwise identical passages from multiple certified plan levels.
+  const cert = certificateOf(primary.document);
+  const byLevel = related.length >= 6 && cert && related.every(r =>
+    !r.external && r.page && r.summary === primary.item && certificateOf(r.document)) &&
+    related.some(r => certificateOf(r.document) !== cert);
+  return { href: evidenceHref(productId, primary), exact: true, related,
+    ...(byLevel ? { mainCertificate: cert } : {}) };
 }
 
 const normalizeSummary = (text: string) => text.normalize("NFKC").trim();

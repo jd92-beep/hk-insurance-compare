@@ -114,6 +114,18 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
   // A two-column schedule can have two ages on one visual line (different text order).
   const symbol = entry.currency === "HKD" ? "HK$" : "US$";
   const columns = quote.trim().split(/\s+/);
+  // All 51 AXA annual schedules put * on ages 81–99. The age can be
+  // last, between the two rates, or on either half of the line. Verify
+  // the actual printed marker before showing the renewal label.
+  if (/^(?:S000(?:14|33|38)|F000(?:17|18|34))-/.test(cert)) {
+    const ageCell = entry.format === "basic-rider-age-last" ? 4
+      : entry.format === "male-age-female-left" ? (age < 50 ? 1 : 0)
+      : entry.format === "age-male-female" ? 0
+      : entry.format === "two-ages-one-rate" ? (age < 50 ? 0 : 2) : -1;
+    if (entry.period !== "annual" || entry.lastApplicationAge !== 80 || entry.renewalOnly ||
+        index !== 0 || entry.start !== 0 || entry.rows.length !== 100 || age > 99 ||
+        columns[ageCell] !== String(age) + (age > entry.lastApplicationAge ? "*" : "")) return null;
+  }
   if (entry.format === "entry-sex-annual-monthly") {
     // Zurich -02: table I and II have the same ages, not the same
     // application cohort. Several levels start table II mid-page.
@@ -612,7 +624,7 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
     // Two age/price pairs printed on the same line, not male/female or
     // basic/rider columns. Require both ages and highlight only one pair.
     const firstCell = age < 50 ? 0 : 2;
-    const last = entry.lastApplicationAge ?? (cert.startsWith("F00034-") ? 80 : undefined);
+    const last = entry.lastApplicationAge;
     const secondAge = age % 50 + 50;
     if (entry.period !== "annual" || columns.length !== 4 || last == null || age > 99 ||
         columns[0] !== String(age % 50) || columns[2] !== String(secondAge) + (secondAge > last ? "*" : "") ||
@@ -650,5 +662,6 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
     rates = columns.map(s => symbol + s);
     ageLabel = label.replace("*", "");
   }
-  return { ...entry, page, quote, rates, ageLabel, selection: undefined };
+  return { ...entry, page, quote, rates, ageLabel, selection: undefined,
+    renewalOnly: entry.renewalOnly || (entry.lastApplicationAge != null && age > entry.lastApplicationAge) };
 }

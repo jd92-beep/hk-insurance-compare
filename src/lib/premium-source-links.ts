@@ -16,6 +16,18 @@ export function premiumSourceLinks(product: Product, sample: PremiumSample) {
     if (!ref || row[column] == null) return;
     const entry = indexed.find(e => e.reviewKey === ref && e.review?.source === (row.source ?? sample.source));
     if (!entry?.page || !entry.review) return;
+    // Citi prints Worldwide first, then Worldwide ex-US. The catalogue
+    // starts with ex-US; never use its row order to infer a price column.
+    if (product.id === "high-end-aia-ceo") {
+      const cell = entry.review.premium_cells;
+      const age = entry.review.premium_age;
+      const area = row.tier === "至尊醫療計劃5" ? "全球不含美國"
+        : row.tier === "至尊醫療計劃（環球）5" ? "環球" : undefined;
+      const deductible = cell && ["0", "16,000", "25,000", "50,000"][cell.firstCell];
+      if (!area || !deductible || cell?.cellCount !== 1 || !age || column !== "age" + age ||
+          sample.currency !== "HKD" || row.plan !== area + " · 墊底費 HK$" + deductible ||
+          !entry.item.startsWith(row.plan + "：實歲" + age + "歲，")) return;
+    }
     // A daily or household amount is not interchangeable with a neighbouring
     // day or another column, even when the amount itself is identical.
     if (hasExtendedTariff &&
@@ -42,6 +54,32 @@ export function premiumSourceLinks(product: Product, sample: PremiumSample) {
     const selected = entry.review?.premium_cells
       ? reviewedFragments(entry.quote, entry.review).join(" ")
       : entry.quote;
+    // Plan 1 lists two independent billing options, not two ages.
+    if (product.id === "accident-aia" || entry.review.premium_cells?.billingPair) {
+      const mode = entry.review.premium_cells;
+      const [period, amount] = reviewedFragments(entry.quote, entry.review);
+      if (product.id !== "accident-aia" || !mode?.billingPair || sample.currency !== "HKD" ||
+          column !== "noAge" || period !== ["年繳", "月繳"][mode.firstCell] || !amount ||
+          row.tier !== "計劃1（只可以基本計劃投保）" || row.plan !== "計劃1 · " + period ||
+          !entry.item.startsWith(row.plan + "：HK$" + amount + "，") ||
+          Number(amount.replaceAll(",", "")) !== row.noAge) return;
+      return { href: evidenceHref(product.id, entry), page: entry.page, summary: entry.item };
+    }
+    // EasyGuard prints annual rates per $1,000, not the full annual
+    // premium. Check the exact profile and insured amount before converting.
+    if (product.id === "life-aia") {
+      const age = entry.review.premium_age;
+      const cell = entry.review.premium_cells;
+      const profile = ["男 · 非吸煙", "男 · 吸煙", "女 · 非吸煙", "女 · 吸煙"].indexOf(row.plan);
+      if (sample.currency !== "HKD" || sample.scenario !== "守康易基本計劃 · 保額 HK$1,000,000，標準風險，首年年繳。" ||
+          !age || !["30", "60"].includes(age) || column !== "age" + age || entry.review.premium_age_basis ||
+          profile < 0 || cell?.cellCount !== 1 || cell.firstCell !== profile + 1 ||
+          !/^\d+\.\d{2}$/.test(selected) || entry.quote.split(/\s+/)[0] !== age ||
+          !entry.item.startsWith(row.plan + "：實歲" + age + "歲，每千元年費率 " + selected + " × 1,000 ＝ HK$")) return;
+      // The table gives hundredths; using integer units avoids float drift.
+      if (Number(selected.replace(".", "")) * 10 !== row[column]) return;
+      return { href: evidenceHref(product.id, entry), page: entry.page, summary: entry.item };
+    }
     if (entry.review?.premium_cells?.rateColumn !== undefined) {
       const [label, rate] = reviewedFragments(entry.quote, entry.review);
       const band = entry.review.premium_cells.rateColumn;

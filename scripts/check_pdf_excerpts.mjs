@@ -125,6 +125,23 @@ if (process.argv[2] === '--ref') {
           assert.equal(row[column], Number(selected[0].replaceAll(',', '')));
           assert.equal(review.source, product.premium_sample.source);
           assert.equal(entry.item, row.plan + '：最近生日' + parts[0] + '歲，年繳 HK$' + selected[0] + '（未計徵費）。');
+        } else if (review.premium_cells.billingPair) {
+          assert.equal(id, 'accident-aia');
+          assert.equal(entry.url, '/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=5');
+          assert.deepEqual(review.premium_cells, { firstCell, cellCount: 2, billingPair: true });
+          assert.ok(firstCell === 0 || firstCell === 1);
+          assert.deepEqual(parts, ['年繳', '月繳', '計劃', '1', '2,128', '188']);
+          const sample = products.find(p => p.id === id).premium_sample;
+          assert.equal(review.source, sample.source);
+          assert.equal(sample.method, 'published-table');
+          assert.equal(sample.currency, 'HKD');
+          const rows = sample.rows.filter(row => row.evidence?.noAge === key);
+          assert.equal(rows.length, 1);
+          const row = rows[0];
+          assert.equal(row.plan, '計劃1 · ' + parts[firstCell]);
+          assert.equal(row.tier, '計劃1（只可以基本計劃投保）');
+          assert.equal(row.noAge, Number(parts[firstCell + 4].replaceAll(',', '')));
+          assert.ok(entry.item.startsWith(row.plan + '：HK$' + parts[firstCell + 4] + '，'));
         } else if (review.premium_cells.termIllustration) {
           assert.equal(id, 'life-china-life-overseas');
           assert.equal(products.find(p => p.id === id).record_status, 'archived');
@@ -634,6 +651,52 @@ if (process.argv[2] === '--ref') {
           else assert.equal(parts[0], "7");
           assert.equal(Number(selected[0].replaceAll(',', '')), row.noAge);
           assert.ok(entry.item.startsWith(row.plan + '參考保費 HK$' + selected[0] + '，'));
+        } else if (cellCount === 1 && id === 'life-aia') {
+          assert.equal(entry.url, '/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4');
+          assert.deepEqual(review.premium_cells, { firstCell, cellCount: 1 });
+          const [age, ...rates] = parts;
+          assert.equal(age, review.premium_age);
+          assert.ok(['30', '60'].includes(age) && !review.premium_age_basis);
+          assert.equal(rates.length, 4);
+          assert.ok(rates.every(rate => /^\d+\.\d{2}$/.test(rate)));
+          const sample = products.find(p => p.id === id).premium_sample;
+          assert.equal(sample.source, review.source);
+          assert.equal(sample.currency, 'HKD');
+          assert.equal(sample.scenario, '守康易基本計劃 · 保額 HK$1,000,000，標準風險，首年年繳。');
+          const column = 'age' + age;
+          const bound = sample.rows.filter(r => r.evidence?.[column] === key);
+          assert.equal(bound.length, 1);
+          const profiles = ['男 · 非吸煙', '男 · 吸煙', '女 · 非吸煙', '女 · 吸煙'];
+          const [row] = bound;
+          assert.equal(row.plan, profiles[firstCell - 1]);
+          // Reconstruct every amount in printed order from hundredths per $1,000.
+          assert.deepEqual(profiles.map(plan => sample.rows.find(r => r.plan === plan)[column]),
+            rates.map(rate => Number(rate.replace('.', '')) * 10));
+          assert.ok(entry.item.startsWith(row.plan + '：實歲' + age + '歲，每千元年費率 ' +
+            selected[0] + ' × 1,000 ＝ HK$' + row[column].toLocaleString('en-US') + '（保額100萬港元，首年年繳'));
+        } else if (cellCount === 1 && id === 'high-end-aia-ceo') {
+          // Each half of the Citi table contains four annual prices;
+          // the original age is printed separately at the far left.
+          assert.equal(entry.url, '/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17');
+          assert.deepEqual(review.premium_cells, { firstCell, cellCount: 1 });
+          const age = review.premium_age;
+          assert.ok(['30', '60'].includes(age) && !review.premium_age_basis);
+          const sample = products.find(p => p.id === id).premium_sample;
+          assert.equal(sample.source, review.source);
+          assert.equal(sample.currency, 'HKD');
+          const column = 'age' + age;
+          const bound = sample.rows.filter(r => r.evidence?.[column] === key);
+          assert.equal(bound.length, 1);
+          const [row] = bound;
+          const worldwide = row.tier === '至尊醫療計劃（環球）5';
+          assert.ok(worldwide || row.tier === '至尊醫療計劃5');
+          const area = worldwide ? '環球' : '全球不含美國';
+          const plans = ['0', '16,000', '25,000', '50,000'].map(d => area + ' · 墊底費 HK$' + d);
+          assert.equal(row.plan, plans[firstCell]);
+          assert.equal(parts.length, 4);
+          assert.deepEqual(parts.map(x => Number(x.replaceAll(',', ''))),
+            plans.map(plan => sample.rows.find(r => r.tier === row.tier && r.plan === plan)[column]));
+          assert.ok(entry.item.startsWith(row.plan + '：實歲' + age + '歲，核心保障首年年繳 HK$' + selected[0] + '（'));
         } else if (cellCount === 1 && id === 'topup-fwd-supplementary') {
           // EBoost has three pairs of annual and monthly rates, indexed by age next birthday.
           assert.equal(review.premium_age_basis, 'next-birthday');

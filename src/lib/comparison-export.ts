@@ -1,6 +1,9 @@
 import { AIA_RENEWAL_CONFLICT as renewal, AIA_DEDUCTIBLE_CONFLICT as deductible } from "./vhis-aia-conflicts.ts";
 import type { Product } from "../types/insurance";
 import { premiumExamples, sampleAmount, sampleColumns, sampleTitle } from "./premium-sample.ts";
+import { publicSourceLink } from "./public-source-link.ts";
+import { premiumSourceLinks } from "./premium-source-links.ts";
+import { illustrationParts, premiumLines } from "./premium-lines.ts";
 import { evidenceHref, sourceTarget } from "./pdf-evidence.ts";
 import { hideUnavailablePremium, recordStateLabel } from "./record-state-label.ts";
 import { productEvidence, type ClauseSource } from "../components/product/citation/clause-source.ts";
@@ -14,13 +17,31 @@ export function briefText(value: unknown): string {
     .split("").filter(ch=>ch.charCodeAt(0)>=32||ch==="\t").join("")
     .replace(/\t/g," ").replace(/[\\`*_[\]{}()#!|~]/g,"\\$&");
 }
-function safeLink(value: unknown, origin:string): string | null {
-  if(typeof value!=="string"||!sourceTarget(value))return null;
-  try {
-    const url=new URL(value,origin);
-    return url.href.replace(/[()<>"'`]/g,ch=>`%${ch.charCodeAt(0).toString(16).toUpperCase()}`);
-  }catch{return null;}
+// A brief may leave the development machine. Never export a private mirror,
+// even when the maintainer generated the file from the private viewer.
+function portableSource(value: unknown, page?: number | null) {
+  if (typeof value !== "string") return null;
+  const target = sourceTarget(value);
+  if (!target) return null;
+  const rawPage = new URLSearchParams(value.split("#")[1] ?? "").get("page");
+  const validPage = typeof page === "number" && Number.isSafeInteger(page) && page > 0 && page <= 100000;
+  if (validPage && rawPage && Number(rawPage) !== page) return null;
+  const source = publicSourceLink(value, validPage ? page : undefined, true);
+  if (!source || !sourceTarget(source.url) || source.url.startsWith("/")) return null;
+  const href = new URL(source.url).href.replace(/[()<>"'`|]/g, ch =>
+    "%" + ch.charCodeAt(0).toString(16).toUpperCase());
+  return { href, pageOnly: source.sourcePageOnly };
 }
+
+function referencePremium(p: Product, value: string | undefined, base: string) {
+  if (!value) return briefText(value);
+  return premiumLines(p, value).map(line => {
+    const links = illustrationParts(p, line).filter(part => part.href).map(part =>
+      `[核對示例 ${briefText(part.text)}](${new URL(part.href!, base).href})`);
+    return [briefText(line), ...links].join(" · ");
+  }).join("  \n");
+}
+
 function pageLabel(row: Product["coverage"][number]): string {
   const direct=typeof row.page==="number"&&Number.isSafeInteger(row.page)&&row.page>0&&row.page<=100000?row.page:null;
   const raw=typeof row.source_url==="string"?new URLSearchParams(row.source_url.split("#")[1]??"").get("page"):null;
@@ -63,17 +84,24 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
         `**${deductible.cert} 自付費差異：** [認可條款第 44 頁](${deductible.approved})及[AIA 英文頁](${deductible.en})列指定項目每保單年度 US$3,125，[AIA 中文頁](${deductible.zh})列 US$3,150（${deductible.checked} 查閱）。這是自付費，不是保費，請向 AIA 確認。`, "",
       ] : []),
       ...(hidePrice ? ["未有可核實嘅新投保費。"] : [
-        `網站保費參考文字（非即時同條件報價）：${briefText(p.premium_range)}`, `保費備註：${briefText(p.premium_notes)}`,
+        `網站保費參考文字（非即時同條件報價）：${referencePremium(p, p.premium_range, base)}`, `保費備註：${referencePremium(p, p.premium_notes, base)}`,
       ]), "",
     );
     for (const sample of hidePrice ? [] : premiumExamples(p)) {
       lines.push(sampleTitle(sample) + "（" + sample.checked + "，非即時報價）：" + briefText(sample.scenario), "");
       const columns = sampleColumns(sample);
+      const sourceFor = premiumSourceLinks(p, sample);
       for (const r of sample.rows) {
         const price = r.noAge === undefined
           ? columns.map(key => key.slice(3) + "歲 " + sampleAmount(sample, r[key])).join("／")
           : sampleAmount(sample, r.noAge) + (sample.method === "form-default" ? "（預設畫面）" : "");
-        lines.push("- " + briefText(r.plan) + "：" + price +
+        const tariffLinks = columns.map(key => {
+          const ref = sourceFor(r, key);
+          if (!ref) return "";
+          const when = key === "noAge" ? "" : key.slice(3) + "歲";
+          return ` · [核對${when}第${ref.page}頁](${new URL(ref.href, base).href})`;
+        }).join("");
+        lines.push("- " + briefText(r.plan) + "：" + price + tariffLinks +
           (r.source && r.source !== sample.source ? "，來源：" + briefText(r.source) : ""));
       }
       lines.push("", briefText(sample.conditions), "來源：" + briefText(sample.source), "");
@@ -81,8 +109,14 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
     lines.push("### 保障資料（網站摘要）","","| 項目 | 列示限額／條件 | 引用頁碼 | 核對入口 |","|---|---|---|---|");
     if(!p.coverage.length)lines.push("| 未提供保障摘要 | 未提供 | 頁碼未提供 | 未提供安全可用來源 |");
     for(const [i,row] of p.coverage.entries()){
-      const entry=entries.get(i);const raw=safeLink(row.source_url,base);
-      const link=entry&&raw?`[PDF中心／來源核對](${new URL(evidenceHref(p.id,entry),base).href}) · [原來源](${raw})`:"未提供安全可用來源";
+      const entry = entries.get(i);
+      const source = portableSource(row.source_url, row.page);
+      const reference = source
+        ? `[${source.pageOnly ? "來源頁（版本另核）" : "原來源"}](${source.href})`
+        : "未有可直接核對的公開原檔";
+      const link = entry
+        ? `[PDF中心／來源核對](${new URL(evidenceHref(p.id, entry), base).href}) · ${reference}`
+        : "未提供安全可用來源";
       lines.push(`| ${briefText(row.item)} | ${briefText(row.limit)} | ${briefText(pageLabel(row))} | ${link}${extraLinks(clauses.supplements.get(i))} |`);
     }
     lines.push("","### 重要條款（網站摘要）","");
@@ -90,10 +124,19 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
     lines.push("","### 不保事項（網站摘要，非完整保單）","");
     lines.push(...(p.exclusions?.length?p.exclusions.map((t,i)=>clauseLine(t, clauses.exclusions[i])):["未提供；不代表全部受保。"]));
     lines.push("","### 其他來源入口","");
-    const sources=[...new Set((p.source_urls??[]).map(url=>safeLink(url,base)).filter((url):url is string=>!!url))];
-    lines.push(...(sources.length?sources.map((url,i)=>`- [來源 ${i+1}（權威及適用版本待核對）](${url})`):["未提供安全可用來源。"]),"");
+    const sources = new Map<string, boolean>();
+    for (const value of p.source_urls ?? []) {
+      const source = portableSource(value);
+      if (source) sources.set(source.href, source.pageOnly || !!sources.get(source.href));
+    }
+    lines.push(...(sources.size ? [...sources].map(([url, pageOnly], i) =>
+      `- [來源 ${i + 1}${pageOnly ? "（來源頁，非原檔）" : "（權威及適用版本待核對）"}](${url})`) :
+      ["未提供安全可用來源。"]), "");
   }
   lines.push("## 投保前仍需覆核","","- 核對同一產品、計劃級別及適用地區；不要把不同來源文件的限額拼成一份保障。","- 打開來源頁及相關不保事項；缺頁碼或前後不一致時不可當成已定位。","- 向保險公司取得適用條件及當前報價；此檔案不更新、沒有報價有效期承諾。","");
-  const content=lines.join("\n");if(content.length>1000000)throw Error("Comparison brief exceeds export size limit");
+  // Bound the downloadable text for up to three complete products. A single
+  // large VHIS schedule with reviewed source URLs already exceeds 1M chars.
+  const content = lines.join("\n");
+  if (content.length > 4_000_000) throw Error("Comparison brief exceeds export size limit");
   return {filename:`insurance-comparison-${options.exportedAt.slice(0,10)}.md`,content};
 }

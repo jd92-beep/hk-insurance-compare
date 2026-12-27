@@ -7,6 +7,7 @@ export const PDF_DOCUMENT_HASHES: Readonly<Record<string, string>> = {
   "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf": "74f340c7b9a780142bbf759098be95edcc4c3abb6993091f9025763757adfafe",
   "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf": "bb1770ce6d35f4a29ae1e0690081ab496954577190c8e1677555ef4da2291d7a",
   "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf": "482a187516318d5d53cbb57c07ec0810da11ba6d4ef28515bf1a2e509054c20a",
+  "/docs/brochures/aia-hk-stepup-2-medical-protection-en.pdf": "21636307f87b3fc92aa72192366e16dbc1bfa331164265aa164a91f649bd5106",
   "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf": "98d165e977fd92046bce3ac298bb3ca8ddc5f81edbb6762993958b42d87ecf4c",
   "/docs/brochures/aia-onyoursideinsuranceplan2_en.pdf": "acfbd323e0ad2687f387cc24750aba628a2e7e2542a2e1b7cfc46ca36d6fec7f",
   "/docs/brochures/aia-xtraprotect-hk-en-202604.pdf": "359c5494e0016b88c766d0bc530285d1fe20daab45265308e6c61b79cf3d804a",

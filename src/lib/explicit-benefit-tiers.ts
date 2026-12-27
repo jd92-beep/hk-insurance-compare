@@ -2,7 +2,7 @@ import type { Product } from "../types/insurance.ts";
 import { parseProductPlanTiers } from "../components/product/plan-parser.ts";
 
 type TierRow = { label: string; value: string; detail?: string };
-type TierResult = { rows: TierRow[]; notes: string[] };
+type TierResult = { rows: TierRow[]; notes: string[]; independent?: true };
 type PlanName = { alias: string; label: string };
 type NamedValue = { label: string; value: string };
 
@@ -188,6 +188,8 @@ function vectorValues(text: string, labels: readonly string[], shared: "inline" 
 
 /** Render explicit plan-value associations only. A null result keeps the entire unmodified summary in the comparison. */
 export function explicitBenefitTiers(product: Product, text: string): TierResult | null {
+  const optional = outpatientBenefitTiers(product, text);
+  if (optional) return optional;
   const names = knownNames(product);
   if (new Set(names.map(name => name.label)).size < 2 || !text?.trim()) return null;
   const rows = new Map<string, TierRow>();
@@ -239,4 +241,58 @@ export function explicitBenefitTiers(product: Product, text: string): TierResult
     }
   }
   return rows.size >= 2 ? { rows: [...rows.values()], notes } : null;
+}
+
+// A member can choose the optional outpatient level independently of the
+// inpatient room. Never infer the outpatient amount from the selected room.
+export function outpatientBenefitTiers(product: Product, text: string): TierResult | null {
+  if (product.id !== "topup-aia-extra-medic" || !text) return null;
+  const list = text.normalize("NFKC").match(
+    /^所有計劃均適用:只限另選門診,按門診級別一至四依次最高 ([\dHK$,/]+),賠償比率80%。(.+)$/u,
+  );
+  if (!list) return null;
+  const values = list[1].split("/");
+  if (values.length !== 4 || !values.every(v => /^HK\$[1-9]\d{0,2}(,\d{3})*$/.test(v))) return null;
+  return {
+    independent: true,
+    rows: ["一", "二", "三", "四"].map((n, i) => ({ label: "附加門診" + n, value: values[i] })),
+    notes: ["以上係另選門診嘅各級上限，賠償比率80%。" + list[2].replace(/,(?!\d{3})/g, "，")],
+  };
+}
+
+/** Split only when the original text can be reconstructed. This keeps every
+ * shared restriction alongside the corresponding amounts, even after scoping. */
+export function plainBenefitTiers(product: Product, text: string, selected = false): TierResult | null {
+  const levels = selected ? outpatientBenefitTiers(product, text) : explicitBenefitTiers(product, text);
+  if (!levels || levels.independent) return levels;
+  if (levels.rows.some(row => row.detail)) return null;
+  const exact = [" ", "："].some(separator => [
+    ...levels.rows.map(row => row.label.split(/[（(]/, 1)[0] + separator + row.value),
+    ...levels.notes,
+  ].join("；") === text.replace(/。$/u, ""));
+  if (!exact) return null;
+  if (!text.endsWith("。") || !levels.notes.length) return levels;
+  return { ...levels, notes: levels.notes.map((n, i) => i + 1 === levels.notes.length ? n + "。" : n) };
+}
+
+/** A compact row per level, never a positional join of differently named plans.
+ * Retain the notes and evidence link for each separate column. */
+export function alignedBenefitAmounts(
+  product: Product,
+  points: readonly { label: string; text: string; evidenceLink?: string }[],
+  selected?: string,
+) {
+  const labels = product.plan_tiers ?? [];
+  if (points.length < 2 || labels.length < 2 || new Set(labels).size !== labels.length) return null;
+  const columns: { label: string; href: string; notes: string[]; tiers: TierRow[] }[] = [];
+  for (const point of points) {
+    if (!point.evidenceLink) return null;
+    const levels = plainBenefitTiers(product, point.text);
+    if (!levels || levels.independent || levels.rows.length !== labels.length ||
+      levels.rows.some((r, i) => r.label !== labels[i] || !/^HK\$\d{1,3}(?:,\d{3})*$/.test(r.value))) return null;
+    columns.push({ label: point.label, href: point.evidenceLink, notes: levels.notes, tiers: levels.rows });
+  }
+  const rows = labels.flatMap((label, i) => selected && label !== selected
+    ? [] : [{ label, amounts: columns.map(c => c.tiers[i].value) }]);
+  return rows.length ? { columns, rows } : null;
 }

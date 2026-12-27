@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-27",
-  "source_dataset_sha256": "bbc36ad97cd9e7c43dc4541f693c5ada8c00c7884725e38ba576f6d4d73ed2c9",
+  "source_dataset_sha256": "7a7e7b65444f73957c53bb82bae8214af789b8a5b2aa27b2aef051627cd44cf4",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 1815,
-    "coverage_rows": 15427,
+    "pdfs": 1816,
+    "coverage_rows": 15487,
     "entry_statuses": {
-      "literal-match": 36019,
-      "external-only": 952,
+      "literal-match": 36479,
+      "external-only": 953,
       "no-text": 278,
       "not-found": 110,
       "visual-row-match": 12,
@@ -116,8 +116,8 @@
       "version_evidence": {
         "source_url": "https://www.aia.com.hk/zh-hk/products/health/ceo-medical-plan-5-series",
         "document_url": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/ceo-medical-plan-5/CEO5_tc.pdf",
-        "scope": "CEO Medical Plan 5 and Worldwide 5 Hong Kong brochure. Does not resolve the old mixed catalogue identity.",
-        "checked_at": "2026-12-02"
+        "scope": "香港版 CEO5、CEOW5 中文產品簡介 PTA999421.0724，非合約。以實際計劃、貨幣、地域、病房、附加保障及個人保單為準。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -132,7 +132,7 @@
         "source_url": "https://www.aia.com.hk/zh-hk/products/life/easyguard-term-life-plan",
         "document_url": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/easyguard-term-life/EasyGuardTermLife_tc.pdf",
         "scope": "EasyGuard Term Life brochure, Traditional Chinese",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -147,7 +147,22 @@
         "source_url": "https://www.aia.com.hk/zh-hk/about-aia/campaigns-and-events/recent-promotion/aia-promotional-campaign-quarter-4-2026",
         "document_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/about-aia/campaign-and-events/zh-hk/aia-promotional-campaign-quarter-4-2026-tc.pdf",
         "scope": "友邦香港2026年第4季推廣，第10條守康易及第12條愛伴航2系列；限指定期間及合資格新保單。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "path": "/docs/brochures/aia-hk-stepup-2-medical-protection-en.pdf",
+      "sha256": "21636307f87b3fc92aa72192366e16dbc1bfa331164265aa164a91f649bd5106",
+      "bytes": 2656085,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 18,
+      "pdf_metadata_date": "D:20231127093427+08'00'",
+      "text_pages": 17,
+      "version_evidence": {
+        "source_url": "https://www.aia.com.hk/en/products/group-insurance/stepup-2-medical-protection-plan",
+        "document_url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_en_hk.pdf",
+        "scope": "AIA Hong Kong StepUp Medical Protection Plan 2，英文產品簡介（PTA001274.1223）。用於核對投保及既有疾病的時間範圍；非完整契約。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -162,7 +177,7 @@
         "source_url": "https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan",
         "document_url": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_tc_hk.pdf.coredownload.inline.pdf",
         "scope": "友邦香港員工福利產品頁所連「友心意」2 繁中香港版冊。只用香港版及公開利益一覽，實際承保文件與保費另核。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -177,7 +192,7 @@
         "source_url": "https://www.aia.com.hk/en/products/health/on-your-side-insurance-plan-2",
         "document_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/en/on-your-side-plan-2/OnYourSideInsurancePlan2_en.pdf",
         "scope": "On Your Side Insurance Plan 2 and First Gift brochure, English",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -192,7 +207,7 @@
         "source_url": "https://www.aia.com.hk/en/products/health/xtra-protect",
         "document_url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_en.pdf",
         "scope": "Xtra Protect Hong Kong-only brochure PTA999947.0426",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -207,7 +222,7 @@
         "source_url": "https://www.aia.com.hk/en/products/health/xtra-protect",
         "document_url": "https://www.aia.com.hk/content/dam/hk-ecom/en/pdf/provisions/xtra_protect.pdf",
         "scope": "HK Xtra Protect English policy provisions linked separately from the brochure",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -222,7 +237,7 @@
         "source_url": "https://www.aia.com.hk/zh-hk/products/health/xtra-protect",
         "document_url": "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/xtraprotect/XtraProtect_tc.pdf",
         "scope": "友邦香港「添意保」計劃1，PTA999948.0426，非澳門版。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -237,7 +252,7 @@
         "source_url": "https://www.aia.com.hk/zh-hk/products/health/xtra-protect",
         "document_url": "https://www.aia.com.hk/content/dam/hk-ecom/zh-hk/pdf/provisions/xtra_protect.pdf",
         "scope": "香港計劃「添意保」中文契約樣本 05282020 DCHD（以簽發保單及批註為準）。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -3508,7 +3523,7 @@
         "source_url": "https://www.aia.com.hk/zh-hk/products/health/on-your-side-insurance-plan-2",
         "document_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/on-your-side-plan-2/OnYourSideInsurancePlan2_tc.pdf",
         "scope": "香港 AIA 兩款 OYS2 產品小冊子；保單主約及其他版本仍須核對。",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -4046,7 +4061,7 @@
         "source_url": "https://www.fstb.gov.hk/fsb/iia/chi/establishment/doc/iia-lb-070617_c.pdf",
         "document_url": "https://www.fstb.gov.hk/fsb/iia/chi/establishment/doc/iia-lb-070617_c.pdf",
         "scope": "香港財庫局立法會參考資料摘要 INS/2/3C(2017) 第9段及註5；屬徵費制度說明，非友邦保單或最新費率公告。與保監局現行財務安排、2026年11月4日諮詢文件第7頁現行徵費核對。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -4949,8 +4964,8 @@
       "version_evidence": {
         "source_url": "https://www.citibank.com.hk/en/pdf/0821/insurance/CEO5_EN.pdf",
         "document_url": "https://www.citibank.com.hk/en/pdf/0821/insurance/CEO5_EN.pdf",
-        "scope": "AIA 香港 CEO5 / CEOW5 花旗香港分銷版（CEO5PT_Citi_Eng_2026/07），2026-07-15 生效的首年核心保障年繳例子。只限此版及渠道，非個人報價。",
-        "checked_at": "2026-12-20"
+        "scope": "AIA 香港花旗分銷版 CEO5／CEOW5，費表2026-07-15生效。摘要與費表的投保形式描述不同；實際投保資格與選購條件須向公司確認。",
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -4965,7 +4980,7 @@
         "source_url": "https://www.aia.com.hk/en/products/health/ceo-medical-plan-5-series",
         "document_url": "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/ceo-medical-plan-5/CEO5_en.pdf",
         "scope": "AIA 香港專用 CEO5、CEOW5 產品小冊子。地域、貨幣、選配同實際承保表另核。",
-        "checked_at": "2026-12-20"
+        "checked_at": "2026-12-27"
       }
     },
     {
@@ -271037,10 +271052,11 @@
         "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/ceo-medical-plan-5/CEO5_en.pdf",
         "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/ceo-medical-plan-5/CEO5_tc.pdf",
         "https://www.citibank.com.hk/en/pdf/0821/insurance/CEO5_EN.pdf",
-        "https://www.citibank.com.hk/ch/pdf/0821/insurance/CEO5_TC.pdf"
+        "https://www.citibank.com.hk/ch/pdf/0821/insurance/CEO5_TC.pdf",
+        "https://www.hkbea.com/pdf/aia/ceo-medical-plan5-brochure-tc.pdf"
       ],
       "counts": {
-        "literal-match": 17
+        "literal-match": 132
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -271087,6 +271103,303 @@
           "item": "涵蓋病房級別",
           "source": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=7",
           "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 5,
+          "item": "無索償墊底費折扣",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 6,
+          "item": "私家看護費用",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 7,
+          "item": "住院陪床惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 8,
+          "item": "住院現金惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 9,
+          "item": "次級病房現金惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 10,
+          "item": "手術惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 11,
+          "item": "日間手術惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 12,
+          "item": "醫療裝置費用惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 13,
+          "item": "日間手術現金惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 14,
+          "item": "出院或日間手術後門診",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 15,
+          "item": "手術後家中看護",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 16,
+          "item": "康復惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 17,
+          "item": "善終關懷服務",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 18,
+          "item": "出院或日間手術後輔助惠益",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 19,
+          "item": "住院或日間手術前門診",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 20,
+          "item": "癌症治療費用",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 21,
+          "item": "透析費用",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 22,
+          "item": "HIV／愛滋病治療",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 23,
+          "item": "精神或神經疾病住院",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 24,
+          "item": "重建手術",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 25,
+          "item": "中風康復：家居設備",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 26,
+          "item": "中風康復：輔助診療",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 27,
+          "item": "中風康復：傷殘津貼",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 28,
+          "item": "妊娠併發症",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 29,
+          "item": "意外急症門診",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 30,
+          "item": "意外緊急牙齒治療",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 31,
+          "item": "環球緊急支援服務",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 32,
+          "item": "身故恩恤賠償",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 33,
+          "item": "選購門診：諮詢、化驗及藥物",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 34,
+          "item": "選購門診：另類治療",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 35,
+          "item": "選購門診：精神病治療",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 36,
+          "item": "選購門診：疫苗及健康檢查",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 37,
+          "item": "選購牙科：例行治療及主要恢復性治療",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
           "status": "literal-match",
           "flags": []
         },
@@ -271193,6 +271506,744 @@
           "kind": "citation",
           "index": 11,
           "item": "至尊醫療計劃（環球）5：花旗香港渠道，60歲核心保障首年年繳保費例子，按每年墊底費 HK$0、16,000、25,000、50,000，依次為 HK$203,680、92,960、83,680、58,704（2026-07-15 生效，未計徵費及選購項目，非保證或個人報價）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 12,
+          "item": "條款對照：終身及每年限額的適用範圍：第1至28項及選購門診。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 13,
+          "item": "條款對照：列明每年墊底費的適用範圍及例外。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "條款對照：專科及深切治療旁的符號：要有醫生簽發的轉介信。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "條款對照：指定地區連續居留365天的60%賠償限制，第29及30項除外。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "條款對照：入住高於標準私家房級別，按病房收費比例調低賠償。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 17,
+          "item": "條款對照：折扣重設、例外的賠償項目及原墊底費計算基礎。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 18,
+          "item": "條款對照：住院現金惠益 · 每日現金額（按保單貨幣）。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 19,
+          "item": "條款對照：次級病房現金惠益 · 每日現金額及每次住院日數。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 20,
+          "item": "條款對照：手術惠益 · 器官捐贈者手術的適用範圍。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 21,
+          "item": "條款對照：手術惠益 · 捐贈者手術的30%限額基礎。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 22,
+          "item": "條款對照：醫療裝置費用惠益 · 其他人工裝置及重建物料。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 23,
+          "item": "條款對照：醫療裝置費用惠益 · 第12b、c的每項限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 24,
+          "item": "條款對照：日間手術現金惠益 · 每項手術的現金額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 25,
+          "item": "條款對照：康復惠益 · 每年限額，另有日數限制。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 26,
+          "item": "條款對照：善終關懷服務 · 每人限額，並非每年。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 27,
+          "item": "條款對照：出院或日間手術後輔助惠益 · 每次住院或日間手術合計。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 28,
+          "item": "條款對照：出院或日間手術後輔助惠益 · 第18a項每次限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 29,
+          "item": "條款對照：出院或日間手術後輔助惠益 · 第18b項中醫每次限額和次數。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "條款對照：精神或神經疾病住院 · 每年金額限制。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "條款對照：重建手術 · 按每次受保受傷或疾病計。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "條款對照：中風康復：家居設備 · 第25a項以個人計。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "條款對照：中風康復：輔助診療 · 第25b項每次及每人合計限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "條款對照：中風康復：傷殘津貼 · 第25c項每月限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "條款對照：第25c項英文本只列傷殘持續6個月，並無「超過」字眼。",
+          "source": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "條款對照：第25c項每人最多24個月。",
+          "source": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "條款對照：環球緊急支援服務 · 第29a–d項每人上限。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "條款對照：環球緊急支援服務 · 家屬及未滿18歲兒童的條件。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "條款對照：身故恩恤賠償 · 按保單幣種支付。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "條款對照：選購門診：諮詢、化驗及藥物 · 門診諮詢每日及每年次數。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "條款對照：選購門診：另類治療 · 第34項年度限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：選購門診：疫苗及健康檢查 · 金額及檢查次數。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "條款對照：選購牙科：例行治療及主要恢復性治療 · 上列第37及38項每年限額，非合併限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "條款對照：選購牙科：例行治療及主要恢復性治療 · 第37及38項名稱。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "條款對照：主要牙科不保條文只點名第37項例外，須向公司查明第28項的協調方式。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "條款對照：主要牙科不保條文只點名第37項例外，第38項須另向公司核實。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：花旗香港費表：已選門診者才可選牙科。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "條款對照：不保條文明列第23項例外，未明示如何與第35項協調。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "條款對照：旅程定義、電話例外及第三方提供服務。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "條款對照：第23項在主要不保條文的例外。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "兩個計劃均適用：第1–7、10–12、14–24、25b、26–28及31–38項須符合醫療所需和合理及慣常原則。全數受保並非沒有地域、病房、分項、墊底費或適用總限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "兩個計劃均適用：花旗簡介概要列基本計劃，後附費表同時提及獨立及附加投保形式。費表不代表實際可售形式，須確認渠道及主約條件。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "兩個計劃均適用：花旗簡介概要列基本計劃，後附費表同時提及獨立及附加投保形式。費表不代表實際可售形式，須確認渠道及主約條件。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "兩個計劃均適用：花旗香港費表列明須已選門診才可選牙科，不能據此推論其他渠道。友邦保障表列牙科保障年齡至66歲。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "兩個計劃均適用：花旗香港費表列明須已選門診才可選牙科，不能據此推論其他渠道。友邦保障表列牙科保障年齡至66歲。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "兩個計劃均適用：牙科不保條文只點名例行牙科第37項例外，保障表另列意外緊急牙科第28項及選購主要恢復性治療第38項。簡介未交代兩者如何配合，投保前須核對合約。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "兩個計劃均適用：牙科不保條文只點名例行牙科第37項例外，保障表另列意外緊急牙科第28項及選購主要恢復性治療第38項。簡介未交代兩者如何配合，投保前須核對合約。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "兩個計劃均適用：牙科不保條文只點名例行牙科第37項例外，保障表另列意外緊急牙科第28項及選購主要恢復性治療第38項。簡介未交代兩者如何配合，投保前須核對合約。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "兩個計劃均適用：精神病或精神分裂不保條文點名住院第23項為例外，保障表另列選購門診第35項。適用範圍須向公司核對，不能當作全部不保或必賠。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "兩個計劃均適用：精神病或精神分裂不保條文點名住院第23項為例外，保障表另列選購門診第35項。適用範圍須向公司核對，不能當作全部不保或必賠。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "兩個計劃均適用：精神病或精神分裂不保條文點名住院第23項為例外，保障表另列選購門診第35項。適用範圍須向公司核對，不能當作全部不保或必賠。",
+          "source": "/docs/brochures/high-end-aia-ceo-en-hk.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "兩個計劃均適用：保單可因受保人身故、到期後31日內未繳保費、累積惠益達個人終身賠償限額，或附加契約所依附的基本計劃終止而終止；詳情以保單為準。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "兩個計劃均適用：若因到期後31日內未繳保費而終止，而受保人於終止當日正在住院，保障自動額外延長30日、毋須另付費，仍受原計劃保障限額規限。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "兩個計劃均適用：合資格費用如已獲法律或政府、僱主、第三方或友邦提供的醫療或保險計劃賠償，該費用不會再次於此計劃賠償。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "兩個計劃均適用：環球緊急支援除24小時電話諮詢外只在定義的旅程提供；旅程須由香港、澳門或中國內地出發，並於出發時為該地方永久居民的境外旅行。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "兩個計劃均適用：醫療網絡、出院免找數及醫療費用預先批核為額外服務，並非保單保障內容，相關服務條件及變動以供應商及友邦資料為準。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "兩個計劃均適用：索償時須於受保事故發生後20日內以書面通知，並於90日內遞交所需表格及文件證明；具體要求及任何例外以保單為準。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "兩個計劃均適用：友邦可因需要檢討及調整保費，亦保留修改利益、條款及產品內容的權利；有更改時會於續保或保單年度終結前31日以書面通知。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "兩個計劃均適用：按中文簡介，受保前已存在的疾病，以及受保人17歲前顯現或被診斷的先天性殘疾不保；當中17歲界線只就上述先天性殘疾表述，完整不保事項以保單為準。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "兩個計劃均適用：懷孕、流產、分娩、墮胎或其他生育相關併發症不保；妊娠併發症惠益屬所列例外，仍須符合該惠益條件。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "兩個計劃均適用：HIV或愛滋病相關併發症不保；HIV／愛滋病治療惠益為所列例外，須符合適用條件。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "兩個計劃均適用：小冊子列出戰爭、軍事行動、騷亂、違法或意圖違法行為及拒捕等不保因素；對恐怖活動、特定污染及旅行地區另有具體條件與例外，須核對完整保單。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "兩個計劃均適用：健康檢查一般不保；門診惠益下接種疫苗及健康檢查為列明例外，須符合該選購保障的條件及限額。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "兩個計劃均適用：受保人連續在指定北美或西歐地區逗留365日後，該地區醫療服務賠償永久減至應付額60%，保障表第29及30項除外，具體國家與條款見產品簡介。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "兩個計劃均適用：受保人連續在指定北美或西歐地區逗留365日後，該地區醫療服務賠償永久減至應付額60%，保障表第29及30項除外，具體國家與條款見產品簡介。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "兩個計劃均適用：受保人連續在指定北美或西歐地區逗留365日後，該地區醫療服務賠償永久減至應付額60%，保障表第29及30項除外，具體國家與條款見產品簡介。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "兩個計劃均適用：意外受傷保障即時生效，一般疾病為30日後，扁桃腺、腺樣體、疝氣及女性生殖器官特有疾病的指定檢查或治療等為120日後，專科醫生網絡服務為180日後，選購牙科為6個月後，妊娠併發症為10個月後，HIV／愛滋病治療為5年後。",
+          "source": "/docs/brochures/aia-ceo-medical-plan-5-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "全球不含美國 · 墊底費 HK$0：實歲30歲，核心保障首年年繳 HK$39,360（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "全球不含美國 · 墊底費 HK$0：實歲60歲，核心保障首年年繳 HK$114,080（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "全球不含美國 · 墊底費 HK$16,000：實歲30歲，核心保障首年年繳 HK$17,920（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "全球不含美國 · 墊底費 HK$16,000：實歲60歲，核心保障首年年繳 HK$53,440（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "全球不含美國 · 墊底費 HK$25,000：實歲30歲，核心保障首年年繳 HK$16,320（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "全球不含美國 · 墊底費 HK$25,000：實歲60歲，核心保障首年年繳 HK$48,160（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "全球不含美國 · 墊底費 HK$50,000：實歲30歲，核心保障首年年繳 HK$11,328（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "全球不含美國 · 墊底費 HK$50,000：實歲60歲，核心保障首年年繳 HK$33,712（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "環球 · 墊底費 HK$0：實歲30歲，核心保障首年年繳 HK$81,600（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "環球 · 墊底費 HK$0：實歲60歲，核心保障首年年繳 HK$203,680（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "環球 · 墊底費 HK$16,000：實歲30歲，核心保障首年年繳 HK$36,160（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "環球 · 墊底費 HK$16,000：實歲60歲，核心保障首年年繳 HK$92,960（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "環球 · 墊底費 HK$25,000：實歲30歲，核心保障首年年繳 HK$32,640（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "環球 · 墊底費 HK$25,000：實歲60歲，核心保障首年年繳 HK$83,680（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "環球 · 墊底費 HK$50,000：實歲30歲，核心保障首年年繳 HK$22,720（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
+          "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "環球 · 墊底費 HK$50,000：實歲60歲，核心保障首年年繳 HK$58,704（花旗香港，2026-07-15 生效表，不含選購及徵費）。",
           "source": "/docs/brochures/high-end-aia-ceo-citi-202607-en.pdf#page=17",
           "page": 17,
           "status": "literal-match",
@@ -298928,10 +299979,14 @@
       "semantic_claim_status": "requires-human-review",
       "source_candidates": [
         "https://www.aia.com.hk/zh-hk/products/group-insurance/stepup-2-medical-protection-plan",
-        "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_tc_hk.pdf.coredownload.inline.pdf"
+        "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_tc_hk.pdf.coredownload.inline.pdf",
+        "https://www.aia.com.hk/en/products/group-insurance/stepup-2-medical-protection-plan",
+        "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/employee-benefits/employee-voluntary-solutions/stepup2/StepUp2_en_hk.pdf",
+        "https://www.aia.com.hk/zh-hk/products/further-product-information/important-note-for-plan-change"
       ],
       "counts": {
-        "literal-match": 28
+        "literal-match": 148,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -299063,6 +300118,240 @@
           "flags": []
         },
         {
+          "kind": "coverage",
+          "index": 14,
+          "item": "每日病房及膳食",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 15,
+          "item": "醫生巡房費",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 16,
+          "item": "專科醫生費用",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 17,
+          "item": "住院雜費",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 18,
+          "item": "深切治療費用",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 19,
+          "item": "私家看護費用",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 20,
+          "item": "住院陪床惠益",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 21,
+          "item": "手術惠益",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 22,
+          "item": "一般日間手術惠益",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 23,
+          "item": "醫療裝置費用",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 24,
+          "item": "住院或日間手術前門診",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 25,
+          "item": "住院或日間手術後覆診",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 26,
+          "item": "先進診斷掃描",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 27,
+          "item": "精神或神經疾病住院",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 28,
+          "item": "意外急症門診",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 29,
+          "item": "指定癌症治療及診斷檢查",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 30,
+          "item": "腎透析治療",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 31,
+          "item": "環球緊急支援服務",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 32,
+          "item": "入住較高級別病房的調整基數",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 33,
+          "item": "附加門診｜一般門診諮詢",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 34,
+          "item": "附加門診｜專科門診治療",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 35,
+          "item": "附加門診｜物理治療及脊醫治療",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 36,
+          "item": "附加門診｜註冊中醫師諮詢",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 37,
+          "item": "附加門診｜精神疾病或情緒失調諮詢",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 38,
+          "item": "附加門診｜診斷程序及化驗費",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "coverage",
+          "index": 39,
+          "item": "附加門診｜指定註冊藥房配藥費",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
           "kind": "citation",
           "index": 0,
           "item": "所有計劃均適用：供合資格AIA團體醫療保險成員申請，受保人投保年齡15日至69歲，可終身續保但受保單取消等條款限制。",
@@ -299185,6 +300474,861 @@
           "item": "保費每年覆核，保單年度終結時可調整。",
           "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
           "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 14,
+          "item": "條款對照：先扣墊底費，餘額再按賠償比率計；簡介以非網絡合資格費用10萬港元為例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 15,
+          "item": "條款對照：升房不等於提升計劃級別。合資格賠償要再乘調整基數，最低可為零。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 16,
+          "item": "條款對照：非網絡先扣適用墊底費再計80%，不是按全張帳單計。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 17,
+          "item": "條款對照：第16項的四類指定手術與一般第9項日間手術不同。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 18,
+          "item": "條款對照：免找數仍受限額約束，超額由受保人負責。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 19,
+          "item": "條款對照：VIP 係計劃名稱，表列受保病房仍然係標準私家房。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 20,
+          "item": "條款對照：第17及18項均列轉介標記，合用一個年度上限。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 21,
+          "item": "條款對照：意外身故的額外不保事故及民航例外。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 22,
+          "item": "條款對照：第20項須入住康復中心及接受康復治療，不能推算所有復康費都受保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 23,
+          "item": "條款對照：第20項表列轉介標記，須註冊醫生轉介。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 24,
+          "item": "條款對照：第21項表列轉介標記，須註冊醫生轉介。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 25,
+          "item": "條款對照：第23項註13：入住香港或澳門政府醫院可豁免墊底費。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 26,
+          "item": "條款對照：第24項以第9項同一手術有賠償為前提，唔係因為屬第16項就自動符合。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 27,
+          "item": "條款對照：升房調整表；入住高於受保級別的病房，可賠償比例會再下調。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 28,
+          "item": "條款對照：保障表轉介標記的意思。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 29,
+          "item": "條款對照：保障表轉介標記的意思。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "條款對照：保障表轉介標記的意思。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "條款對照：核對賠償比率及墊底費的項目編號。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "條款對照：保障表轉介標記的意思。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "條款對照：住院及治療要由註冊精神科專科醫生建議。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "條款對照：精神或神經疾病不保事項保留第14項及附加門診第5項例外。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "條款對照：核對賠償比率及墊底費的項目編號。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "條款對照：兩項共用的年度限額，並非每項各有一份。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "條款對照：保障表轉介標記的意思。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "條款對照：兩項共用的年度限額，並非每項各有一份。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "條款對照：保障表轉介標記的意思。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "條款對照：電話諮詢包括在內；不當作另一筆現金額度。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "條款對照：限香港、澳門或內地永久居民由相應地點出發的境外旅程。除電話諮詢外只在旅途中提供。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：級別較高時才按調整基數調整。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "條款對照：第1至4項的合計求診次數。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "條款對照：第1至4項的合計求診次數。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：此項有轉介標記。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "條款對照：第1至4項的合計求診次數。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "條款對照：此項有轉介標記。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "條款對照：第1至4項的合計求診次數。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "條款對照：精神科醫生診斷標記。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "條款對照：此項有轉介標記。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "條款對照：門診級別和賠償比率，唔係主計劃的住院比例。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "條款對照：此項有轉介標記。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "所有計劃均適用：供合資格AIA團體醫療保險成員申請，受保人投保年齡15日至69歲，可終身續保但受保單取消等條款限制。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：新加入團體醫保的僱員及合資格家屬於保障生效日起60日內申請主要保障，計劃一至三免醫療核保，計劃四如原團體病房低於標準私家房則須核保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "所有計劃均適用：新加入團體醫保的僱員及合資格家屬於保障生效日起60日內申請主要保障，計劃一至三免醫療核保，計劃四如原團體病房低於標準私家房則須核保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "所有計劃均適用：團體醫保保單週年日起60日內、保障終止前後各30日內或年滿70歲前60日內申請主要保障，較原房級高須醫療核保，同級或以下則免。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "所有計劃均適用：香港或澳門政府醫院合資格服務可按網絡保障同墊底費處理（除網絡日間手術），受當地身份證及公眾醫院收費條件規限。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "所有計劃均適用：AIA團體醫保成員申請時須持香港身份證，團體計劃不包括自選或附加保障，公司於投保及／或最新保單週年日時須有至少8名全職僱員。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "所有計劃均適用：保險公司可按產品簡介所述，提前不少於30日書面通知取消保單，終身續保須受保單條款約束。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：友心意2、友心意及全程保醫療保障合計一生只可受保一次，終止後亦不可再次參加。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：簡介列有首個保單年度九折：合資格僱員及家屬在新加入團體醫保的保障生效日起、或現有團體醫保的保單週年日起60日內申請。只適用於主要保障及同時申請的附加門診，家屬須獲僱主計劃提供非自選的家屬保障。未列截止日，現時適用資格須向友邦確認。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "所有計劃均適用：簡介列有首個保單年度九折：合資格僱員及家屬在新加入團體醫保的保障生效日起、或現有團體醫保的保單週年日起60日內申請。只適用於主要保障及同時申請的附加門診，家屬須獲僱主計劃提供非自選的家屬保障。未列截止日，現時適用資格須向友邦確認。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "所有計劃均適用：簡介列有首個保單年度九折：合資格僱員及家屬在新加入團體醫保的保障生效日起、或現有團體醫保的保單週年日起60日內申請。只適用於主要保障及同時申請的附加門診，家屬須獲僱主計劃提供非自選的家屬保障。未列截止日，現時適用資格須向友邦確認。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "所有計劃均適用：附加門診可另選級別，不等同主計劃病房級別。與主要保障同時申請，門診部分免醫療核保；保單生效後可在週年日前30日內申請，須接受核保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：附加門診可另選級別，不等同主計劃病房級別。與主要保障同時申請，門診部分免醫療核保；保單生效後可在週年日前30日內申請，須接受核保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：轉工、團體保障結束或退休後仍可按條款續保，續保保費按當時適用費率計。計劃無儲蓄成分，須持續繳付保費。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：轉工、團體保障結束或退休後仍可按條款續保，續保保費按當時適用費率計。計劃無儲蓄成分，須持續繳付保費。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：轉工、團體保障結束或退休後仍可按條款續保，續保保費按當時適用費率計。計劃無儲蓄成分，須持續繳付保費。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "所有計劃均適用：同時受保於友邦團體醫保而條款或理賠方式有別，友邦可按團體計劃酌情評估；會籍終止或不再受保後，按「友心意2」條款評估。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "所有計劃均適用：同一住院、手術或服務另有團體醫保時，先向其他團體保單索償。已依法或由政府、僱主、第三方等賠償的費用不能重複索償。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "所有計劃均適用：同一住院、手術或服務另有團體醫保時，先向其他團體保單索償。已依法或由政府、僱主、第三方等賠償的費用不能重複索償。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "所有計劃均適用：團體醫保和本計劃的醫療網絡可能不同，使用其中一方的網絡，不代表另一方亦當作網絡個案。醫生名單可能變動。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "所有計劃均適用：團體醫保和本計劃的醫療網絡可能不同，使用其中一方的網絡，不代表另一方亦當作網絡個案。醫生名單可能變動。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "所有計劃均適用：第16項的指定網絡診所手術包括指定晶狀體手術、結腸鏡、上消化道內視鏡至十二指腸及切除皮膚腫塊或腫瘤。免找數仍受限額約束，差額由受保人支付。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "所有計劃均適用：第16項的指定網絡診所手術包括指定晶狀體手術、結腸鏡、上消化道內視鏡至十二指腸及切除皮膚腫塊或腫瘤。免找數仍受限額約束，差額由受保人支付。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "所有計劃均適用：出院免找數、醫療費用預先批核及個人療程與復康管理屬非保證的行政安排，並非合約保障；適用地區及服務安排須另核。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "所有計劃均適用：出院免找數、醫療費用預先批核及個人療程與復康管理屬非保證的行政安排，並非合約保障；適用地區及服務安排須另核。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "所有計劃均適用：僅賠付醫療所需及合理慣常的費用。實驗性、普查及預防服務不屬醫療所需，不合理收費可引致賠償調整。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "所有計劃均適用：僅賠付醫療所需及合理慣常的費用。實驗性、普查及預防服務不屬醫療所需，不合理收費可引致賠償調整。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "所有計劃均適用：環球緊急支援只適用於永久居民由相應的香港、澳門或中國內地出發的境外旅程；電話諮詢可於出發前及旅途中使用，其餘只限旅途中，由第三方提供，服務可改動或終止。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "所有計劃均適用：保單生效後不設升級；更改保障或範圍須經友邦批准。利益及條款可按年改動，更改會於續保或保單年度終結前30日書面通知。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "所有計劃均適用：保單生效後不設升級；更改保障或範圍須經友邦批准。利益及條款可按年改動，更改會於續保或保單年度終結前30日書面通知。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "所有計劃均適用：受保人身故或逾期未繳可終止保障。保單持有人可書面申請終止；如由友邦按取消條款取消，餘下保費及相應徵費扣除保單債務後不計息退還。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "所有計劃均適用：受保人身故或逾期未繳可終止保障。保單持有人可書面申請終止；如由友邦按取消條款取消，餘下保費及相應徵費扣除保單債務後不計息退還。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "所有計劃均適用：索償須於受保事故發生後90日內提交所需表格和證明。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "所有計劃均適用：冷靜期取消須簽署書面通知並按指定方式送達。以交付新保單或冷靜期通知書予本人或指定代表兩者較早為準，緊接起計21個曆日內辦理，可取回保費及徵費。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "所有計劃均適用：保費徵費另按香港適用安排繳付。保費每年覆核，受理賠成本及其他因素影響；通脹也可能影響保費或保障金額。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "所有計劃均適用：保費徵費另按香港適用安排繳付。保費每年覆核，受理賠成本及其他因素影響；通脹也可能影響保費或保障金額。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "所有計劃均適用：保費徵費另按香港適用安排繳付。保費每年覆核，受理賠成本及其他因素影響；通脹也可能影響保費或保障金額。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "所有計劃均適用：如屬原「友心意」轉至「友心意2」，部分定義或不保事項沿用舊計劃日期。新保障生效前90天內已治療而新計劃不列為不保的病傷，按指引比較舊、新計劃的適用賠償，取較低者。並非一般新投保規則，能否轉換須另核。",
+          "source": "https://www.aia.com.hk/zh-hk/products/further-product-information/important-note-for-plan-change",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "所有計劃均適用：自毀、故意自傷或濫用藥物所致的費用不保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：戰爭、軍事行動、騷亂、違法或意圖違法、拒捕及指定恐怖活動等不保；旅行地涉及戰事或列明風險亦有限制。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：懷孕、分娩及其他指定生育情況或相關併發症，以及愛滋病或感染 HIV 相關併發症不保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：精神或神經疾病一般不保，但主要保障第14項及另選門診第5項有指定例外，須符合精神科專科醫生等規定。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：精神或神經疾病一般不保，但主要保障第14項及另選門診第5項有指定例外，須符合精神科專科醫生等規定。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：精神或神經疾病一般不保，但主要保障第14項及另選門診第5項有指定例外，須符合精神科專科醫生等規定。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "所有計劃均適用：美容或整形手術、牙科、屈光矯正等一般不保，意外受傷必要治療的例外須核實。健康檢查、復康或療養列為不保。不過，VIP另有指定康復中心惠益，不能一概視為受保或不保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "所有計劃均適用：美容或整形手術、牙科、屈光矯正等一般不保，意外受傷必要治療的例外須核實。健康檢查、復康或療養列為不保。不過，VIP另有指定康復中心惠益，不能一概視為受保或不保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：意外死亡另不保襲擊或謀殺、賽車或賽馬、酒精或非醫生處方藥物影響下的意外，以及指定航空活動。商業航空公司在規定載客航線飛行的例外按條款處理。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "所有計劃均適用：生效之前90日曾診療、諮詢或獲處方嘅既有病況一般不保，連續獲友邦團體醫保及／或友心意2最少12個月按例外處理。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-en.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "所有計劃均適用：簡介列有首個保單年度九折：合資格僱員及家屬在新加入團體醫保的保障生效日起、或現有團體醫保的保單週年日起60日內申請。只適用於主要保障及同時申請的附加門診，家屬須獲僱主計劃提供非自選的家屬保障。未列截止日，現時適用資格須向友邦確認。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-en.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "所有計劃均適用：附加門診可另選級別，不等同主計劃病房級別。與主要保障同時申請，門診部分免醫療核保；保單生效後可在週年日前30日內申請，須接受核保。",
+          "source": "/docs/brochures/aia-hk-stepup-2-medical-protection-en.pdf#page=13",
+          "page": 13,
           "status": "literal-match",
           "flags": []
         }
@@ -319301,7 +321445,7 @@
         "https://www.fstb.gov.hk/fsb/iia/chi/establishment/doc/iia-lb-070617_c.pdf"
       ],
       "counts": {
-        "literal-match": 29
+        "literal-match": 62
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -319563,6 +321707,303 @@
           "index": 22,
           "item": "個人長期保險保費徵費：自2021年4月1日起為保費的0.1%，一般每保單年度上限HK$100。現行安排見保監局「財務安排」，並非保險公司收費。",
           "source": "/docs/brochures/fstb-ia-levy-20170607-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 23,
+          "item": "條款對照：受保人85歲生日後首個保單週年日終止身故賠償。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 24,
+          "item": "條款對照：可每年續保至85歲；不因健康改變加費，但適用費率跟續保年齡而定。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 25,
+          "item": "條款對照：保單另有終止條件；注意有效附加契約與主計劃身故保障的分別。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 26,
+          "item": "條款對照：第2頁簡述70歲前的權益，實際截止點見第3頁完整說明。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 27,
+          "item": "條款對照：一經轉為終身人壽保險，原保單終止。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 28,
+          "item": "條款對照：71至84歲有星號的費率為續保用途，並非接受新投保。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 29,
+          "item": "條款對照：按年續保至受保人85歲須持續繳費；逾期31日未繳可終止保障。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "保費率非保證，公司可覆核並於保單年度終結時調整，並就更改於年度終結前31日書面通知。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "保費率非保證，公司可覆核並於保單年度終結時調整，並就更改於年度終結前31日書面通知。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "純保障基本計劃，不含儲蓄成分。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "如持續投保，須繳付保費至受保人85歲。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "保費調整會考慮整個計劃的理賠、投資回報及前景、退保、失效及相關開支，不等於保證保費不變。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "索償須遞交指定表格及證明文件，表格可在友邦網站下載；詳情以保單契約為準。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "須承受承保公司信貸風險；若公司未能履約，可能損失已繳保費及利益。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "非本地貨幣保單有匯率風險，利益價值可能減少，日後繳費成本可能提高。通脹亦可能降低保障的實際價值。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "簡介不屬保險契約。完整條款以保單為準，可於投保前向友邦索取合約範本。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "第5頁標有星號的費率只適用於續保；表內71至84歲並非可新投保的年齡。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "0.09是指定保額下每千元保額的年繳費率扣減，不是百分比折扣，且只適用於基本計劃。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "2026年第4季守康易：限指定銷售渠道，並非所有渠道或產品均適用。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "2026年第4季守康易：回贈計及核保加費（如有），其他計劃、附加契約及保費徵費不計。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "2026年第4季守康易：每張合資格新保單只享一次；同時符合多項要求時取較高的回贈或折扣優惠。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "2026年第4季守康易：推廣前已申請或繕發，於推廣期撤回或取消並再投保相同計劃，不適用。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "2026年第4季守康易：計劃轉換一般不適用。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "2026年第4季守康易：若保單日期早於申請日，第一次回贈可能遲於首個保單週年日後下一期保費到期日。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "2026年第4季守康易：按第10(e)條，回贈一般於相應週年日後下一期到期時抵銷保費，另須注意一般條款8。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "男 · 非吸煙：實歲30歲，每千元年費率 0.92 × 1,000 ＝ HK$920（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "男 · 非吸煙：實歲60歲，每千元年費率 7.60 × 1,000 ＝ HK$7,600（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "男 · 吸煙：實歲30歲，每千元年費率 1.30 × 1,000 ＝ HK$1,300（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "男 · 吸煙：實歲60歲，每千元年費率 15.01 × 1,000 ＝ HK$15,010（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "女 · 非吸煙：實歲30歲，每千元年費率 0.91 × 1,000 ＝ HK$910（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "女 · 非吸煙：實歲60歲，每千元年費率 5.45 × 1,000 ＝ HK$5,450（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "女 · 吸煙：實歲30歲，每千元年費率 1.20 × 1,000 ＝ HK$1,200（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "女 · 吸煙：實歲60歲，每千元年費率 10.29 × 1,000 ＝ HK$10,290（保額100萬港元，首年年繳，不含徵費、核保加費及回贈）。",
+          "source": "/docs/brochures/aia-easyguardtermlife_tc.pdf.coredownload.inline.pdf#page=4",
           "page": 4,
           "status": "literal-match",
           "flags": []
@@ -325649,7 +328090,7 @@
         "https://www.aia.com.hk/content/dam/hk-wise/pdf/about-aia/campaign-and-events/zh-hk/aia-promotional-campaign-quarter-4-2026-tc.pdf"
       ],
       "counts": {
-        "literal-match": 62
+        "literal-match": 153
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -325808,6 +328249,15 @@
           "flags": []
         },
         {
+          "kind": "coverage",
+          "index": 17,
+          "item": "退保發還總額",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
           "kind": "citation",
           "index": 0,
           "item": "愛伴航保險計劃2：10年繳費期投保年齡15日至65歲，18年期15日至62歲，25年期15日至55歲。",
@@ -325828,7 +328278,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "愛伴航–首護摯寶保險計劃2：申索前須已把受保人轉為初生子女，出生後須盡快且最遲於首個保單週年日前14日通知及提交出生證明核證副本，否則於該週年日終止。",
+          "item": "愛伴航–首護摯寶保險計劃2：處理初生子女索償前須完成受保人轉換。出生後盡快、最遲在首個保單週年日前14日通知及交出生證明的核證真實副本，否則保單於該週年日終止。",
           "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -325945,7 +328395,7 @@
         {
           "kind": "citation",
           "index": 15,
-          "item": "所有計劃均適用：ICU另設不保事項，包括整形手術（意外受傷後90日內所需者除外）、懷孕及生育相關、精神或行為問題、純檢查或物理治療、實驗或未獲當地批准的指定療法，詳閱契約。",
+          "item": "所有計劃均適用：ICU另設不保事項，包括整形手術（受傷而於意外起計90日內施行除外）、妊娠、代母、生育或節育等、精神或行為問題、純物理治療或診斷檢查、實驗或非主流治療及未獲當地批准的指定新藥或幹細胞治療，詳閱契約。",
           "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
           "page": 20,
           "status": "literal-match",
@@ -326053,7 +328503,7 @@
         {
           "kind": "citation",
           "index": 27,
-          "item": "愛伴航2｜Bob：18年繳費、保額US$100,000，簡介列示年繳US$4,650，並非採用額外保費選項後的首期合計。",
+          "item": "愛伴航2｜Bob：18年繳費、原有保額US$100,000，圖示年繳保費US$4,650，並無標明個人首期應繳總額。",
           "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -326209,6 +328659,816 @@
           "item": "條款對照：只限首護摯寶出生後首90日 · 兩級限額另按初生期規則計算",
           "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
           "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "英文版核對｜年繳保費欄：US$4,650，18年繳費期。",
+          "source": "/docs/brochures/aia-onyoursideinsuranceplan2_en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "英文版核對｜圖中已繳額外保費US$20,367。",
+          "source": "/docs/brochures/aia-onyoursideinsuranceplan2_en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "愛伴航2｜整期節省示例另假設無索償、提款、借款、減保額，且按時付清。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "英文版核對｜US$11,439為另有假設的全期節省示例，並非保證回贈。",
+          "source": "/docs/brochures/aia-onyoursideinsuranceplan2_en.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "美元及年、半年、季、月繳方式須連同註20的首年限制閱讀。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "首護摯寶首年年繳及子女轉換，普通版選額外保費的首年年繳限制。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "保費率可於年度結束時調整，有變更於年度終結前31日書面通知。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "額外保費方式不可撤銷；先比較兩份利益說明的回報、保障及保費。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "愛伴航–首護摯寶保險計劃2：處理初生子女索償前須完成受保人轉換。出生後盡快、最遲在首個保單週年日前14日通知及交出生證明的核證真實副本，否則保單於該週年日終止。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "所有計劃均適用：除身故賠償外，未披露既有疾病、自致傷害及由愛滋病或HIV直接或間接引致的暴發性病毒性肝炎或癌病不保。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "所有計劃均適用：ICU另設不保事項，包括整形手術（受傷而於意外起計90日內施行除外）、妊娠、代母、生育或節育等、精神或行為問題、純物理治療或診斷檢查、實驗或非主流治療及未獲當地批准的指定新藥或幹細胞治療，詳閱契約。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "條款對照：九項早期危疾每項每人的上限，包括兩種睡眠窒息症、微創搭橋及指定血管介入。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "條款對照：骨質疏鬆症連骨折的例外及其餘34項。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "條款對照：13種嚴重兒童疾病的保障年齡、比例及每項個人上限。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "條款對照：涵蓋癌症持續、轉移或復發等指定情況，不適用於全部危疾。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "條款對照：生存期及先後確診的等候期。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "條款對照：年滿70歲後持續患上同一前列腺癌，再次索償的治療條件。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "條款對照：腦退化測試與柏金遜症定義有指定達標期限。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "條款對照：10X達1,000%或指定總賠償達1,100%等終止條件，另列不計項目。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "條款對照：總賠償額不包括非保證終期分紅。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "條款對照：積極治療的定義不包括激素治療。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "條款對照：現金選項本身500%、癌症合計600%及其他終止條件。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "條款對照：須於85歲生日當日或緊隨的週年日或之前達指定測驗或定義。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "條款對照：基本計劃終止或轉為非分紅計劃，年金終止。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "條款對照：各項只預支一次，兩項成長保障與自閉症共用限額。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "條款對照：由出生開始按條款提供危疾保障，須併讀註19。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "條款對照：首90日按疾病和深切治療的應付賠償比例計，包括適用的升級保障。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "條款對照：90日後按應付額100%計，包括適用的升級保障。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "條款對照：處理子女索償前必須已轉換受保人。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "條款對照：早期及雙倍早期危疾仍合計受該疾病上限約束。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "條款對照：已付基本保費排除附加契約、預繳及超額付款。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "條款對照：懷孕終止或胎死腹中時保單終止，不論是否獲退款。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "條款對照：住院光照治療須符合醫療所需。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "條款對照：腫瘤科醫生建議及醫療所需的定義。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "條款對照：餘額已扣除已支付的預支賠償。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "條款對照：支付賠償前扣除未償還欠款。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "條款對照：升級保障轉換須符合核保決定，按轉換時已屆年齡另付保費。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "條款對照：付清、首10年完結、基本計劃終止或轉換等終止條件。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "條款對照：身故項目付予受益人，其餘付予保單持有人。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "條款對照：以已付賠償金額作分子時，該金額不包括終期分紅、升級及健康程式保障增值。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "條款對照：年度基數：按支付或批准豁免的保單年度遞減。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "條款對照：賠償和不同豁免採用的分子不同，分母為原有保額。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "條款對照：按計劃適用的指定賠償和豁免項目。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "條款對照：全數豁免、預支達100%、第五年終結等會令保障終止。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "條款對照：早年退保可能導致虧損。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "條款對照：滿5年後才可能派發終期分紅。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "條款對照：分紅不累積、可為零，預支達100%後不再提供。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "所有計劃均適用：各受保疾病及每級深切治療各預支一次，原位癌可按不同器官最多預支兩次。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "愛伴航–首護摯寶保險計劃2：受保的兒童成長疾病每項只預支一次，專注力不足／過度活躍症及妥瑞症與自閉症共用限額。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "所有計劃均適用：深切治療級別二如手術未列入自願醫保手術表，或手術表或分類變更，友邦會參考政府、相關機構或醫學組織的資料，按相近難度及複雜程度判定。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "所有計劃均適用：10X再索償持續的同一前列腺癌，如年滿70歲，須在兩次確診之間已接受或正接受專科醫生建議且醫療所需的手術、電療、化療、標靶或其組合，不包括激素治療。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "所有計劃均適用：10X及終身年金的指定腦退化須證明MMSE不高於10/30，柏金遜須符合友邦定義，期限為85歲生日當天或緊隨的保單週年日。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "所有計劃均適用：升級保障轉換權視繕發時核保決定。由第9個週年日或64歲生日後的週年日較早者起，未付餘額可免再交健康資料轉為當時可選的終身壽險或附危疾的終身壽險，新計劃按當時年齡另計費，原升級保障退保。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：投保時才可選擇加繳額外保費，繕發時一次繳交，金額由友邦決定。須選年繳，可於首個保單週年日後改繳費頻率，但不可取消或更改額外保費選項。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：額外保費保障按指定賠償已付金額、基本保單現時保額或相關豁免保額除以原有保額，按不同賠償或豁免項目選用相應比例。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：額外保費保障會在餘下基本定期保費全獲豁免、預支達100%、第5年完結、基本計劃終止或轉成非分紅計劃時終止，以最早者為準。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：長期分紅保險，至少每年檢視分紅，可分盈餘受投資表現、保障及開支影響，並不確定。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：長期分紅保險，至少每年檢視分紅，可分盈餘受投資表現、保障及開支影響，並不確定。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "所有計劃均適用：目標資產組合為債券及其他固定收入工具25%至100%、增長型資產0%至75%。實際投資可以不同，比例並非回報率。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "所有計劃均適用：滿5年後退保、身故或出現指定受保事故，才可能按條件獲終期分紅。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：終期分紅並非保證、不累積，可跌至零，退保時或較低。預支賠償達原有保額100%後不再提供。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "所有計劃均適用：如停繳而無選擇現金價值安排，可能自動以保單貸款繳費，貸款超過保證現金價值即失去保障。可選的非分紅轉換只提供人壽保障，保額及年期可能減少。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "所有計劃均適用：到期後31日內仍未繳費、欠款連利息超過保證現金價值或轉為非分紅保險後保障期屆滿，均可導致保單終止。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "愛伴航–首護摯寶保險計劃2：準媽媽身故但受保初生子女仍生存，不會單因此身故而終止。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "所有計劃均適用：「全助你」由第三方在中國內地提供，香港及澳門不適用。「一站式腫瘤支援服務」由第三方在香港提供，澳門不適用。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "所有計劃均適用：另有保險公司信貸、美元匯率及通脹風險，折算後保費可能較高、實際利益可能減少。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "所有計劃均適用：索償須交所需表格和相關證明，細節以保單契約為準。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "所有計劃均適用：受保人生存期間自生效日起持續有效超過兩年，除欺詐或欠費外，友邦不就效力提出異議。意外、住院或殘廢附加契約不適用。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "所有計劃均適用：冷靜期以新保單或冷靜期通知書交付本人或指定代表較早者起計，須於緊接的21個曆日內向指定客戶服務中心遞交已簽署書面通知，可取回已繳保費及徵費。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "所有計劃均適用：嚴重疾病、10X及持續癌症現金的「癌」不包括甲狀腺TNM T1N0M0或以下、前列腺TNM T1a/T1b或以下、慢性淋巴性白血病RAI III以下、非黑色素瘤皮膚癌、與HIV同時存在的癌、癌前病變、非侵略性癌及原位癌。早期危疾另有定義。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "所有計劃均適用：原位癌保障不包括CIN II或以下、PIN II或以下及皮膚原位癌。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "所有計劃均適用：早期惡性腫瘤另列甲狀腺TNM T1N0M0、前列腺TNM T1a/T1b、慢性淋巴性白血病RAI I或II及非黑色素瘤皮膚癌，並非全部早期腫瘤。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "2026年第4季｜10年期：年度定期保費分界US$8,000／16,000，分別列出只繳定期及另繳額外保費的回贈。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "2026年第4季｜18年期：年度定期保費分界US$5,000／10,000，分別列出只繳定期及另繳額外保費的回贈。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "2026年第4季｜25年期：年度定期保費分界US$4,000／8,000，分別列出只繳定期及另繳額外保費的回贈。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "2026年第4季｜第12(c)(i)條：只繳定期，分三年回贈。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "2026年第4季｜第12(c)(ii)條：另繳額外保費的三年安排。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "2026年第4季｜第12(d)條：未用金額取消及持續生效的條件。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "2026年第4季｜第12(e)條：同一保單持有人投保指定儲蓄計劃的附加條件。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "2026年第4季｜第12(f)條：同一持有人投保指定醫療，相關附加契約須附於合資格新基本計劃並如期生效。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "2026年第4季｜第12(f)條：指定醫療須持續生效。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "2026年第4季｜第12(g)條：兩種繳法合計回贈分別上限10及22個月。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 127,
+          "item": "2026年第4季｜第12(i)條：以回贈時最近一期保費按繳款方式折算。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 128,
+          "item": "2026年第4季｜一般條款2至3：限適用渠道及港澳繕發。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 129,
+          "item": "2026年第4季｜一般條款4至5：核保加費、徵費與同時符合多項優惠的處理。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "2026年第4季｜一般條款6至8：重投、轉換和倒簽限制。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "2026年第4季｜第22條：須仍接受申請，條款可能變更。",
+          "source": "/docs/brochures/aia-hk-2026-q4-rebate-extended-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "條款對照：首10年內身故適用的升級額度須扣已付金額。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "條款對照：只限選繳及符合條件的首5個保單年度。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "條款對照：身故時的額外保費保障如適用，付予受益人。",
+          "source": "/docs/brochures/critical-illness-aia-hk.pdf#page=12",
+          "page": 12,
           "status": "literal-match",
           "flags": []
         }
@@ -338947,10 +342207,11 @@
         "https://www.aia.com.hk/content/dam/hk/en/pdf/product-brochure/individuals/xtraprotect/XtraProtect_en.pdf",
         "https://www.aia.com.hk/content/dam/hk-ecom/en/pdf/provisions/xtra_protect.pdf",
         "https://www.aia.com.hk/content/dam/hk/zh-hk/pdf/product-brochure/individuals/xtraprotect/XtraProtect_tc.pdf",
-        "https://www.aia.com.hk/content/dam/hk-ecom/zh-hk/pdf/provisions/xtra_protect.pdf"
+        "https://www.aia.com.hk/content/dam/hk-ecom/zh-hk/pdf/provisions/xtra_protect.pdf",
+        "https://www.aia.com.hk/zh-hk/products/health/xtra-protect/buy-online/checkout-beginning"
       ],
       "counts": {
-        "literal-match": 35
+        "literal-match": 136
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -339039,7 +342300,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "投保年齡18至65歲，保障至緊接76歲生日後的保單週年日，只以基本計劃投保，無儲蓄成分。",
+          "item": "投保年齡18至65歲（上次生日年齡），76歲生日前可按適用費率續保，最遲於緊隨76歲生日後的保單週年日終止，並非保證續保。香港官網只列計劃1，以基本計劃投保，不含儲蓄。",
           "source": "/docs/brochures/aia-xtraprotect-hk-en-202604.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -339057,7 +342318,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "意外身故及斷肢與永久完全傷殘的累計賠償最高為原有保障額100%，未達100%時相關保障額及保費按比例調減，包括之後意外的醫療費用限額，只有醫療費用索償不減額，累計致保障額為零時保單終止。",
+          "item": "意外死亡及斷肢與永久完全傷殘合計最多為原有保額100%。未達100%時，保額及之後意外的醫療保額按比例調減，保費自賠償後下一保單月起按新保額調減。只索償醫療費用不減額。累計致保額為零時保單終止。",
           "source": "/docs/brochures/aia-xtraprotect-hk-en-provisions.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -339084,7 +342345,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "AIA可提前30日書面通知終止保單，退回未到期保費；產品可按條款續保及調整。",
+          "item": "友邦可提前最少30日書面通知取消保單，只退回已繳但保障未生效的保費。可以按條款修訂保障及調整費率。",
           "source": "/docs/brochures/aia-xtraprotect-hk-en-202604.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -339255,7 +342516,7 @@
         {
           "kind": "citation",
           "index": 24,
-          "item": "首次保費後，續期保費由到期日起計有31日寬限期。期間保單仍有效；若有損失，友邦可從賠償扣除到期未繳保費。",
+          "item": "首次繳費後，每次到期日起有31日寬限期，期間保單仍有效，若有損失可從賠償扣除欠費。期滿未繳，視為自欠費到期日起失效且不具價值。",
           "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=12",
           "page": 12,
           "status": "literal-match",
@@ -339267,6 +342528,915 @@
           "item": "條款對照：計劃1 · 身體三級燒傷面積及賠償比例",
           "source": "/docs/brochures/aia-xtraprotect-hk-en-provisions.pdf#page=4",
           "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 26,
+          "item": "條款對照：180日表列損失期限包括意外當日，按比例不多於保額。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 27,
+          "item": "條款對照：香港簡介的兩項180日限制。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 28,
+          "item": "條款對照：同一意外多項表列損失只付最高一項。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 29,
+          "item": "條款對照：意外死亡及斷肢與永久完全傷殘累計共用100%上限。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 30,
+          "item": "條款對照：同宗傷殘不會重複支付兩項。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "條款對照：受保受傷所致持續不能從事適合的有薪工作，並非只看原職務。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "條款對照：起算日期包括意外當日，持續滿6個月及第7個月起月底付款等條件。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "條款對照：同一傷殘不能重複取得兩項賠償。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 34,
+          "item": "條款對照：按條款須持續提供傷殘證明。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 35,
+          "item": "條款對照：兩項累計共用100%上限，並非另加一筆保額。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 36,
+          "item": "條款對照：52週期限及合資格醫療、手術及住院。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 37,
+          "item": "條款對照：出院日起31天內、指定家居護理屬醫療費用項下，並非每日定額。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 38,
+          "item": "條款對照：中醫、跌打、脊醫及物理治療的合資格提供者及限制。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 39,
+          "item": "條款對照：醫療所需定義與不計項目。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 40,
+          "item": "條款對照：合理及慣常的界線、當地收費標準和調整權。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 41,
+          "item": "條款對照：住院須符合條款的診治、住院病人身分及連續六小時要求。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 42,
+          "item": "條款對照：支付身故及斷肢或永久完全傷殘賠償後，醫療費用上限可隨之降低。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "條款對照：意外或自然死亡均須提供死亡證明。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "條款對照：不影響同一受保人在指定兩家公司其他保單及附加契約的同類賠償。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "條款對照：無在生受益人的支付安排。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 46,
+          "item": "條款對照：身故體恤津貼不適用第7頁所列主要不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 47,
+          "item": "條款對照：永久居民資格、同人跨保單合併上限及電話支援。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 48,
+          "item": "條款對照：腿骨或膝蓋骨未能復原及5厘米門檻。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 49,
+          "item": "條款對照：三級指全層皮膚受損。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 50,
+          "item": "條款對照：三級燒傷以全身皮膚面積計，兩組各有三個門檻。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 51,
+          "item": "條款對照：人身、肢體、視力、語言、聽力、精神失常及晶體各項比例。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 52,
+          "item": "條款對照：永久完全失聰、肢體切斷位置、視力、失語及功能喪失的契約定義。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "條款對照：上述比例不因同一意外出現多項損失而相加。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "條款對照：四指連拇指及四指，不同手別分開。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "條款對照：拇指按關節及左右手計。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "條款對照：其他手指按關節及左右手計。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "條款對照：腳趾及拇趾的三個比例。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "條款對照：慣用左手者對調左右手比例。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "條款對照：手指腳趾切斷位置的契約定義。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "條款對照：同一意外多項損失不得相加。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "投保年齡18至65歲（上次生日年齡），76歲生日前可按適用費率續保，最遲於緊隨76歲生日後的保單週年日終止，並非保證續保。香港官網只列計劃1，以基本計劃投保，不含儲蓄。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "投保年齡18至65歲（上次生日年齡），76歲生日前可按適用費率續保，最遲於緊隨76歲生日後的保單週年日終止，並非保證續保。香港官網只列計劃1，以基本計劃投保，不含儲蓄。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "投保年齡18至65歲（上次生日年齡），76歲生日前可按適用費率續保，最遲於緊隨76歲生日後的保單週年日終止，並非保證續保。香港官網只列計劃1，以基本計劃投保，不含儲蓄。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "身故及斷肢賠償按受保意外起180日內的表列損失支付，同一意外多項表列損失只賠最高一項，並與同一意外造成的傷殘之永久完全傷殘賠償互斥。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "意外死亡及斷肢與永久完全傷殘合計最多為原有保額100%。未達100%時，保額及之後意外的醫療保額按比例調減，保費自賠償後下一保單月起按新保額調減。只索償醫療費用不減額。累計致保額為零時保單終止。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "冷靜期由保單或冷靜期通知書交付翌日起計21個曆日，以較早交付者為準，書面通知須符合文件要求。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "職業、工作、職責或其他活動改變須即時通知，保費及可購保障可因職業風險而調整，不可保職業有關的損失不獲保障。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "友邦可提前最少30日書面通知取消保單，只退回已繳但保障未生效的保費。可以按條款修訂保障及調整費率。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "永久完全傷殘須連續達6個月且在付款期持續；同一意外的傷殘不可重複索賠。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "意外醫療限意外日起52星期內所需的合理及慣常醫療費用，按每宗意外計算。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "意外或自然身故均適用身故體恤津貼，須提供死亡證明。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "首次繳費後，每次到期日起有31日寬限期，期間保單仍有效，若有損失可從賠償扣除欠費。期滿未繳，視為自欠費到期日起失效且不具價值。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "除身故體恤津貼外，戰爭、革命，以及戰時或戰鬥行動／恢復公共秩序命令下服役引致的事故不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "除身故體恤津貼外，違法或企圖違法、拒捕；自殺或企圖自殺、自致傷害、故意冒異常危險（救人除外）及精神錯亂期間受傷不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "除身故體恤津貼外，腐敗物質或細菌感染引致的事故不保，但意外受傷以致傷口膿腫除外。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 76,
+          "item": "除身故體恤津貼外，受酒精或非處方藥物影響時或因此發生的意外、懷孕／流產／分娩及其併發症不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 77,
+          "item": "除身故體恤津貼外，進出、操作、維修或乘搭航空器不保，但合適領有牌照的私人或商用航空器之付費乘客除外，駕駛員、操作員及機組人員不在例外。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 78,
+          "item": "除身故體恤津貼外，以職業身份參與或可藉參與獲取收入／報酬的運動，以及職業司機執勤時在港澳以外進出、駕駛、操作、維修或乘搭陸上車輛的相關事故不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 79,
+          "item": "除身故體恤津貼外，受僱全職或兼職警員、見習警員或懲教人員涉及襲擊、謀殺、暴動、民變、罷工或拘捕的事故，及受僱消防員或滅火救人及保護財物執勤期間涉及暴動、民變或罷工的事故不保，按契約確定適用範圍。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 80,
+          "item": "除身故體恤津貼外，非醫療所需或不符合良好醫療常規的治療或檢查、疾病、愛滋病、HIV感染相關情況及17歲前已顯現或確診的先天缺陷不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 81,
+          "item": "除身故體恤津貼外，例行檢查、與入院／診斷／疾病／受傷無直接關係之檢查、療養或休養護理、美容或整形及任何選擇性手術不保。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 82,
+          "item": "保單有效期內的意外須不可預料及非自願。受保受傷須由繕發或最近生效日期（較後者）後發生的意外直接、獨立及單獨引致，並非疾病等其他原因。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 83,
+          "item": "保單有效期內的意外須不可預料及非自願。受保受傷須由繕發或最近生效日期（較後者）後發生的意外直接、獨立及單獨引致，並非疾病等其他原因。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 84,
+          "item": "保單有效期內的意外須不可預料及非自願。受保受傷須由繕發或最近生效日期（較後者）後發生的意外直接、獨立及單獨引致，並非疾病等其他原因。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 85,
+          "item": "永久完全傷殘指因受保受傷完全及持續無法從事按知識、訓練或經驗適合而能賺取報酬的任何工作、職業或商業活動。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 86,
+          "item": "友邦可要求持續殘廢證明，連續殘廢兩年後每年最多要求一次。未能提供或恢復從事有報酬的工作可即時停止月賠。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 87,
+          "item": "住院須由註冊醫生建議，作住院病人連續留院最少6小時接受醫療所需治療。中途離院不符合連續逗留定義。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 88,
+          "item": "住院須由註冊醫生建議，作住院病人連續留院最少6小時接受醫療所需治療。中途離院不符合連續逗留定義。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 89,
+          "item": "醫院須具牌照、診斷、大型手術及24小時護理設施等，不包括主要作療養、康復、戒酒或戒毒的機構。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 90,
+          "item": "出院當日起31天內的醫療所需家居護理只限原住院受傷的康復所需，由主診註冊醫生指定，並由合資格註冊或畢業護士提供，仍受每宗意外上限限制。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "出院當日起31天內的醫療所需家居護理只限原住院受傷的康復所需，由主診註冊醫生指定，並由合資格註冊或畢業護士提供，仍受每宗意外上限限制。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "指定醫護須符合當地註冊等條件。契約所指獨立人士排除持有人、受保人、其直系親屬、商業合夥人、僱主或僱員、友邦保險代理及相關中介人或代表。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "指定醫護須符合當地註冊等條件。契約所指獨立人士排除持有人、受保人、其直系親屬、商業合夥人、僱主或僱員、友邦保險代理及相關中介人或代表。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "指定醫護須符合當地註冊等條件。契約所指獨立人士排除持有人、受保人、其直系親屬、商業合夥人、僱主或僱員、友邦保險代理及相關中介人或代表。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "指定醫護須符合當地註冊等條件。契約所指獨立人士排除持有人、受保人、其直系親屬、商業合夥人、僱主或僱員、友邦保險代理及相關中介人或代表。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "醫療所需須符合認可慣例，為診斷或治療所需且不能以較低護理水平安全妥善提供。實驗、普查和預防項目不計。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "合理及慣常費用須合乎當地一般收費及醫療標準，不包括純因有保險而產生的開支。友邦可按條款調整不合理的金額。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "死亡索償須立即書面通知。其他意外索償的30日書面通知，中文契約由引致受傷的意外發生日計，英文寫損失日後。勿假定可由較遲日期起計。不能如期通知有合理解釋並盡快補交的例外，須按簽發契約確認。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "死亡索償須立即書面通知。其他意外索償的30日書面通知，中文契約由引致受傷的意外發生日計，英文寫損失日後。勿假定可由較遲日期起計。不能如期通知有合理解釋並盡快補交的例外，須按簽發契約確認。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-en-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "損害發生後90日內須提交損害證明。15日條款涉及未能提供或提交申請表時的書面替代證明，並非延長通知或交證明期限。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "損害發生後90日內須提交損害證明。15日條款涉及未能提供或提交申請表時的書面替代證明，並非延長通知或交證明期限。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "損害發生後90日內須提交損害證明。15日條款涉及未能提供或提交申請表時的書面替代證明，並非延長通知或交證明期限。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-en-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "索償未解決時可要求附加證明及身體檢查，身故時可在適當及法律許可下要求驗屍。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "保單、申請書及批註合成契約，實際保額及貨幣須核對保單資料頁、利益表和批註。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "保單、申請書及批註合成契約，實際保額及貨幣須核對保單資料頁、利益表和批註。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "誤報年齡導致少付保費可按比例減少賠償。因誤報年齡或性別多繳的保費無息退回；如真實年齡不合核保資格，保單無效且不付利益。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "樣本契約列明，受適用法律規限，就保單追討的訴訟須在公司對賠償作最後決定後兩年內提出。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "逾寬限期欠繳、退保或取消、緊隨76歲生日後的週年日、身故或共用保額用盡等，以最先發生者終止。終止前已提交的索償不受影響。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "友邦可於保單週年日或續保時調整保障、限制或保費，須提前30日書面通知。不同意須於變更生效後30日內書面通知，保單及附加契約將於友邦收妥通知後的保費到期日終止。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "轉任較高風險職業或受傷時從事更高風險的有薪工作，可能按已付保費在較高風險費率及限制下能買到的保障額賠償。轉往不受保職業或職務引起的損失不賠。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "轉任較高風險職業或受傷時從事更高風險的有薪工作，可能按已付保費在較高風險費率及限制下能買到的保障額賠償。轉往不受保職業或職務引起的損失不賠。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "轉往較低風險職業並提交證明後，按轉職日期或收證明前緊接的保單週年日較後者計算適用費率。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "欠費到期日起120日內可書面申請復效，須交可保證明及繳清逾期保費與利息。友邦可拒絕；復效時利息按複息計，失效至復效期間無保障。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "持有人及受保人均在生時，利益付予持有人。受保人身故按適用法律及受益人指定付款，無在生受益人時付予在生持有人，否則歸持有人遺產。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "更改受益人須符合指定書面程序，書面確認時持有人與受保人均須在生，並須批註作實。只遞交通知並不等於更改已生效。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "非分紅保單，不分享公司盈餘。須留意保險公司信貸、非本地貨幣匯率及通脹風險。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "非分紅保單，不分享公司盈餘。須留意保險公司信貸、非本地貨幣匯率及通脹風險。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "香港計劃有年繳、半年繳、季繳和月繳選項。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "職業影響保費和保障額，職業或職務等改變須通知。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "費率每年覆核，可按整體理賠、開支、投資表現及退保等調整，變更須提前30日書面通知。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 121,
+          "item": "香港保單的保費須另繳保險業監管局徵費。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 122,
+          "item": "76歲生日前可按適用費率續保，續保保費可變。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 123,
+          "item": "週年日或續保時的調整及不同意時的通知、終止程序。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 124,
+          "item": "轉任較高風險工作可影響已繳保費能購得的保障。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-provisions.pdf#page=11",
+          "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 125,
+          "item": "計劃1 · 年繳：HK$2,128，按職業及條款釐定，徵費另計。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 126,
+          "item": "計劃1 · 月繳：HK$188，按職業及條款釐定，徵費另計。",
+          "source": "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf#page=5",
+          "page": 5,
           "status": "literal-match",
           "flags": []
         }

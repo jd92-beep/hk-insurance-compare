@@ -86,7 +86,7 @@ export function deriveCardSellingPoints(product: Product): CardSellingPoint[] {
     ? /家居物品|家居財物|室內財物|家庭財物|法律責任/
     : product.category === "critical-illness"
     ? /嚴重危疾|危疾保障|多重危疾|早期危疾/
-    : /每年(?:最高)?保障(?:限額|總額)|終身保障限額|海外醫療|醫療費用|身故|危疾保障/;
+    : /每年(?:最高)?保障(?:限額|總額)|終身保障限額|每病症保障限額|網絡專用額外每病症限額|每病症非網絡墊底費|海外醫療|醫療費用|身故|危疾保障/;
   const secondary = /病房|手術|業餘及休閒運動|嚴重危疾|公眾責任|第三者|救援|緊急醫療運送/;
   const weight = (item: string) => priority.test(item) ? 0 : secondary.test(item) ? 1 : 2;
   const rank = (row: Product["coverage"][number]) =>

@@ -165,6 +165,7 @@ const HIGH_END_MEDICAL: CanonicalBenefit[] = [
   // 順序＝匹配優先次序（具體關鍵字在前，避免被通用關鍵字如「自付費」攔截）
   { id: "full-cover", label: "全數賠償保障範圍", keywords: ["全數賠償", "全額賠償", "全額", "全數", "Full Cover"] },
   { id: "annual-lifetime-limit", label: "保障限額（核對年期）", keywords: ["終身保障限額", "每年保障限額", "終身保額", "每年最高", "終身最高", "年度保額", "保障限額", "終身限額", "年度限額"] },
+  { id: "lower-room-cash", label: "次級病房現金惠益", keywords: ["次級病房現金惠益"] },
   { id: "room-level", label: "病房相關保障（核對級別）", keywords: ["病房級別", "病房級數", "標準私家房", "半私家房", "私家房", "半私家", "私家病房", "病房及膳食", "病房"] },
   { id: "cashless", label: "免找數／醫療網絡相關條款", keywords: ["出院免找數", "免找數", "醫療費用直付", "直付", "醫療網絡", "Cashless"] },
   { id: "ncd-deductible", label: "自付費折扣相關條款", keywords: ["扣減自付費", "減免自付費", "墊底費扣減", "墊底費折扣", "自付費折扣"] },
@@ -185,6 +186,16 @@ const TOP_UP_MEDICAL: CanonicalBenefit[] = [
   { id: "annual-limit", label: "每年最高賠償限額", keywords: ["每年最高", "年度最高", "每年保障限額", "每年限額", "年度保額", "年度保障限額"] },
   { id: "simplified-underwriting", label: "核保及加入條件", keywords: ["免核保", "簡易核保", "免驗身", "加入條件", "投保資格", "核保"] },
   { id: "guaranteed-conversion", label: "轉保及轉換相關權益", keywords: ["保證轉保", "保證轉換", "轉保權", "離職轉保", "退休轉保", "轉換權益", "轉換至個人", "Guaranteed Conversion"] },
+  // A cash grant, an outpatient rider and a procedure are not interchangeable.
+  { id: "inpatient-meals", label: "每日病房及膳食", keywords: ["每日病房及膳食"] },
+  { id: "inpatient-misc", label: "住院雜費", keywords: ["住院雜費"] },
+  { id: "inpatient-companion", label: "住院陪床", keywords: ["住院陪床"] },
+  { id: "inpatient-psychiatric", label: "精神或神經疾病住院", keywords: ["精神或神經疾病住院"] },
+  { id: "network-day-surgery", label: "指定網絡日間手術", keywords: ["指定網絡日間手術"] },
+  { id: "day-surgery", label: "一般日間手術", keywords: ["一般日間手術惠益"] },
+  { id: "pre-admission", label: "住院或日間手術前門診", keywords: ["住院或日間手術前門診"] },
+  { id: "post-admission", label: "住院或日間手術後覆診", keywords: ["住院或日間手術後覆診"] },
+  { id: "emergency-outpatient", label: "意外急症門診", keywords: ["意外急症門診"] },
   { id: "outpatient-followup", label: "門診及覆診相關保障", keywords: ["門診手術", "日間手術", "專科覆診", "出院後覆診", "出院後", "門診護理", "覆診", "門診"] },
   { id: "hospital-surgical", label: "住院及手術涵蓋項目", keywords: ["住院及手術", "主要醫療", "住院費用", "外科手術", "手術費用", "病房及膳食", "住院醫療", "住院"] },
 ];
@@ -260,6 +271,12 @@ export function canonicalBenefitsFor(category: string): CanonicalBenefit[] {
 
 /** 條目名命中嘅首個標準保障（按定義順序） */
 function matchBenefit(itemName: string, benefits: CanonicalBenefit[]): CanonicalBenefit | undefined {
+  // An optional schedule has its own levels and caps. Preserve each
+  // named service as its own row instead of a single general follow-up.
+  if (benefits === TOP_UP_MEDICAL && itemName.startsWith("附加門診｜")) return undefined;
+  if (benefits === HIGH_END_MEDICAL && itemName === "環球緊急支援服務") {
+    return benefits.find(b => b.id === "evacuation");
+  }
   // This is follow-up outpatient care, not the broad inpatient/surgery benefit.
   // Keep the override specific so genuinely combined hospital benefits retain their scope.
   if (benefits === MEDICAL && /^住院[／/]日間手術前後門診/.test(itemName)) {

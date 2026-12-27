@@ -71,7 +71,7 @@ export default function PremiumSection({
         style={{ borderLeft: `4px solid ${color}` }}
       >
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h3 className="font-sans text-[18px] font-bold text-ink">保費範圍</h3>
+          <h3 className="font-sans text-[18px] font-bold text-ink">{product.id === "critical-illness-aia" ? "簡介保費示例（非報價）" : "保費範圍"}</h3>
           {isReferenceOnlyProduct(product)
             ? <span className="chip bg-amber-wash font-bold text-amber">歷史資料，非現行報價</span>
             : pendingPremium(product)
@@ -84,7 +84,7 @@ export default function PremiumSection({
 
         <PremiumExample product={exampleSource} tier={scopeName} />
         {!repeatedTariff && (premiumRange || (scopeName && !hasScopedPremium)) && (
-          <PremiumText className="mt-4 font-sans text-[18px] font-medium leading-[1.7] text-ink"
+          <PremiumText product={exampleSource} className="mt-4 font-sans text-[18px] font-medium leading-[1.7] text-ink"
             text={premiumRange || "暫未有可確認屬於呢個計劃嘅公開保費。"} />
         )}
 
@@ -138,7 +138,7 @@ export default function PremiumSection({
           </div>
         ) : (
           premiumNotes && premiumNotes !== premiumRange && (
-            <PremiumText text={premiumNotes} className="mt-3 max-w-[38em] text-[15px] leading-[1.8] text-ink-soft" />
+            <PremiumText product={exampleSource} text={premiumNotes} className="mt-3 max-w-[38em] text-[15px] leading-[1.8] text-ink-soft" />
           )
         )}
 

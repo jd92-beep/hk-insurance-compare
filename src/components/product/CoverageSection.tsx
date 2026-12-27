@@ -13,7 +13,7 @@ import { Link } from "react-router";
 import { pendingEvidenceHref, sourceHref, sourceTarget } from "@/lib/pdf-evidence";
 import type { scopePlanText } from "@/lib/plan-scope";
 import { levelOf } from "@/lib/vhis-levels";
-import { explicitBenefitTiers } from "@/lib/explicit-benefit-tiers";
+import { plainBenefitTiers } from "@/lib/explicit-benefit-tiers";
 import { useProduct } from "@/providers/InsuranceDataProvider";
 import { cn } from "@/lib/utils";
 
@@ -391,10 +391,7 @@ const CoverageList = React.memo(function CoverageList({
         >
           {displayed.map((c, i) => {
             const effectiveLimit = limitFor(c);
-            const levels = product && !scopeName && !levelOf(c) && explicitBenefitTiers(product, effectiveLimit);
-            const plainRows = levels && !levels.notes.length && levels.rows.every(row => !row.detail) &&
-              [" ", "："].some(separator => levels.rows.map(row =>
-                row.label.split(/[（(]/, 1)[0] + separator + row.value).join("；") === effectiveLimit);
+            const levels = product && !levelOf(c) && plainBenefitTiers(product, effectiveLimit, Boolean(scopeName));
 
             return (
               <ListItem
@@ -415,7 +412,7 @@ const CoverageList = React.memo(function CoverageList({
                   productId={productId}
                 />
                 <div className="flex flex-col sm:max-w-[60%] sm:shrink-0 sm:items-end">
-                  {plainRows ? <dl className="w-full divide-y divide-line/60 text-[15px] leading-[1.7] text-ink-soft sm:min-w-64">
+                  {levels ? <dl className="w-full divide-y divide-line/60 text-[15px] leading-[1.7] text-ink-soft sm:min-w-64">
                     {levels.rows.map(({ label, value }) => (
                       <div key={label} className="flex flex-wrap justify-between gap-x-4 py-0.5">
                         <dt>{label}</dt>
@@ -423,6 +420,8 @@ const CoverageList = React.memo(function CoverageList({
                       </div>
                     ))}
                   </dl> : <span className="text-[15px] leading-[1.7] text-ink-soft sm:text-right">{effectiveLimit}</span>}
+                  {levels && levels.notes.map((note, index) =>
+                    <p key={index} className="mt-1 text-sm leading-relaxed text-ink-soft sm:text-right">{note}</p>)}
                   {conditionLinks(c)}
                 </div>
               </ListItem>

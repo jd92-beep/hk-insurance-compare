@@ -4,6 +4,7 @@ import type { PlanTierItem } from "@/components/product/plan-parser";
 import CertCodeChip from "@/components/product/CertCodeChip";
 import { deriveKeyFacts, extractCertEntries, standardPremiumBasis } from "@/components/product/vhis-utils";
 import { deriveCardSellingPoints } from "@/lib/product-card-data";
+import { alignedBenefitAmounts } from "@/lib/explicit-benefit-tiers";
 import { cn } from "@/lib/utils";
 
 export interface ProductSideRailProps {
@@ -46,8 +47,9 @@ export default function ProductSideRail({
     ? scopedCoverage?.find(claim => claim.item.includes("每年保障限額"))?.limit
     : facts.annualLimitRaw;
   const annualLimit = annualText?.startsWith("未核實") ? undefined : annualText;
-  const points = selectedTier ? [] : deriveCardSellingPoints(product)
-    .filter(point => point.text !== annualLimit).slice(0, 2);
+  const candidates = deriveCardSellingPoints(product).filter(point => point.text !== annualLimit);
+  const summary = !annualLimit && alignedBenefitAmounts(product, candidates, selectedTier?.name);
+  const points = selectedTier || summary ? [] : candidates.slice(0, 2);
   const lifetimeLimit = selectedTier
     ? scopedCoverage?.find(claim => claim.item.includes("終身保障限額"))?.limit
     : undefined;
@@ -60,6 +62,7 @@ export default function ProductSideRail({
     Boolean(lifetimeLimit) ||
     Boolean(standardPremium30) ||
     Boolean(selectedTier) ||
+    Boolean(summary) ||
     points.length > 0;
   if (!hasFacts) return null;
 
@@ -135,6 +138,33 @@ export default function ProductSideRail({
           )}
         </div>
       )}
+
+      {summary && <div className="mt-3">
+        <table className="w-full text-sm leading-relaxed max-sm:block" aria-label="各級保障重點">
+          <thead className="bg-paper-2 max-sm:sr-only">
+            <tr className="text-ink-soft">
+              <th scope="col" className="px-2 py-2 text-left">級別</th>
+              {summary.columns.map(c => <th scope="col" key={c.label} className="text-balance px-2 py-2 text-right">{c.label}</th>)}
+            </tr>
+          </thead>
+          <tbody className="max-sm:block">
+            {summary.rows.map(row => <tr key={row.label} className="border-b border-line max-sm:block max-sm:py-2">
+              <th scope="row" className="text-balance text-left max-sm:block sm:px-2 sm:py-2">{row.label}</th>
+              {row.amounts.map((amount, index) => <td key={index}
+                className="text-right font-semibold tabular-nums max-sm:flex max-sm:flex-wrap max-sm:justify-between max-sm:gap-x-2 sm:px-2 sm:py-2">
+                <span className="text-left font-normal text-ink-soft sm:hidden" aria-hidden>{summary.columns[index].label}</span>
+                <span className="ml-auto">{amount}</span>
+              </td>)}
+            </tr>)}
+          </tbody>
+        </table>
+        <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-ink-soft">
+          {summary.columns.map(c => <li key={c.label}>
+            <a className="font-semibold text-jade underline" href={c.href} target="_blank" rel="noreferrer">{c.label}原文 ↗</a>
+            {" "}{c.notes.join("；")}
+          </li>)}
+        </ul>
+      </div>}
 
       <dl className="mt-3 flex flex-col gap-2.5">
         {annualLimit && (

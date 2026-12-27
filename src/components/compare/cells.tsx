@@ -45,14 +45,14 @@ function TermText({ product, text }: { product: Product; text: string }) {
 export function PremiumRangeCell({ product }: { product: Product }) {
   if (hideUnavailablePremium(product)) return <span className="text-base text-ink-soft">未有可核實嘅新投保費</span>;
   if (repeatsTravelSample(product)) return <span className="text-sm text-ink-soft">見上方各級參考保費</span>;
-  return <PremiumText className="break-words text-base leading-relaxed text-ink" text={product.premium_range || '未提供參考保費'} />;
+  return <PremiumText product={product} className="break-words text-base leading-relaxed text-ink" text={product.premium_range || '未提供參考保費'} />;
 }
 
 /** 保費備註（small） */
 export function PremiumNotesCell({ product }: { product: Product }) {
   if (hideUnavailablePremium(product)) return <span className="text-base text-ink-soft">保費及現售資格待核</span>;
   if (!product.premium_notes) return <span className="text-base text-ink-soft">另向保險公司查詢保費條件</span>;
-  return <PremiumText className="text-base leading-relaxed text-ink-soft" text={product.premium_notes} />;
+  return <PremiumText product={product} className="text-base leading-relaxed text-ink-soft" text={product.premium_notes} />;
 }
 
 /** 公開保費狀態：快照欄位，唔係即時報價保證 */

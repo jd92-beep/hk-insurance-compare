@@ -28,6 +28,7 @@ export default function CompareTray() {
       {visible && (
         <motion.div
           key="compare-tray"
+          data-compare-tray
           initial={{ y: 80, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 80, opacity: 0 }}

@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {officialPdfSource} from '../src/lib/pdf-sources.ts';
 import {comparisonBrief} from '../src/lib/comparison-export.ts';
 import {parseInsuranceData} from '../src/lib/data-integrity.ts';
 const fixture={id:'sample',category:'travel',insurer:'TEST',insurer_zh:'測試',product_name:'Sample',product_name_zh:'示例',plan_tiers:['PlanA'],coverage:[{item:'醫療',limit:'每人每年 HK$1,000',source_url:'/docs/brochures/sample.pdf',quote:'Sample claim to be reviewed',page:2}],premium_range:'參考文字',premium_notes:'另需報價',key_terms:['按條款'],exclusions:['特定限制'],source_urls:['https://example.test/policy'],citations:[]};
@@ -60,4 +61,72 @@ test('brief retains coverage supplements and clause evidence, not a guessed docu
   assert.match(out,/\[原文核對\]\(https:\/\/site.example\/documents\?product=topup-cigna-plus&kind=citation&entry=37&ref=[a-f0-9]+\)/);
   assert.match(out,/kind=citation&entry=48&ref=/);
   assert.match(comparisonBrief([fixture],options).content, /按條款 · 原文待核/);
+});
+
+test("portable briefs use reviewed public sources, retain centre links, and support the largest triple", () => {
+  const { products } = JSON.parse(readFileSync("public/data/insurance-data.json"));
+  const sizes = [];
+  const checked = { mapped: 0, landing: 0, absent: 0 };
+  for (const p of products) {
+    const { content } = comparisonBrief([p], options);
+    assert.doesNotMatch(content, /site\.example\/docs\/brochures\//, p.id);
+    sizes.push({ p, size: content.length });
+    const table = content.split("### 保障資料（網站摘要）")[1].split("### 重要條款")[0];
+    const rows = table.split("\n").filter(line => line.startsWith("| ")).slice(1);
+    for (const [i, c] of p.coverage.entries()) {
+      if (!c.source_url?.startsWith("/docs/brochures/")) continue;
+      const origin = officialPdfSource(c.source_url);
+      const row = rows[i];
+      assert.ok(row.includes("/documents?product=" + p.id + "&kind=coverage&entry=" + i + "&ref="), p.id + ":" + i);
+      if (!origin) {
+        checked.absent++;
+        assert.match(row, /未有可直接核對的公開原檔/);
+        assert.doesNotMatch(row, /\[原來源\]/);
+        continue;
+      }
+      const url = new URL(origin.url).href.replace(/[()<>"'`|]/g, ch => "%" + ch.charCodeAt(0).toString(16).toUpperCase());
+      if (origin.sourcePageOnly) {
+        checked.landing++;
+        assert.ok(row.includes("[來源頁（版本另核）](" + url + ")"), p.id);
+        assert.doesNotMatch(row, /\[原來源\]/);
+      } else {
+        checked.mapped++;
+        assert.ok(row.includes("[原來源](" + url + ")"), p.id + ":" + i);
+      }
+    }
+  }
+  assert.ok(checked.mapped > 0);
+  const largest = sizes.sort((a, b) => b.size - a.size).slice(0, 3).map(s => s.p);
+  const bundle = comparisonBrief(largest, options).content;
+  for (const product of largest) assert.ok(bundle.includes("產品ID：" + product.id));
+  assert.equal((bundle.match(/\[PDF中心／來源核對\]/g) ?? []).length,
+    largest.reduce((n, p) => n + p.coverage.filter(c => c.source_url).length, 0));
+});
+
+test("a local file with no mapping stays in the centre only; never invent a page or redirect a conflicting one", () => {
+  const p = structuredClone(fixture);
+  const path = "/docs/brochures/aia-xtraprotect-hk-tc-202604.pdf";
+  p.source_urls = ["/docs/brochures/unknown.pdf", path];
+  p.coverage = [
+    { ...p.coverage[0], source_url: path + "#page=9", page: 5 },
+    { ...p.coverage[0], source_url: path, page: null },
+    p.coverage[0],
+  ];
+  const out = comparisonBrief([p], options).content;
+  assert.doesNotMatch(out, /site\.example\/docs\/|#page=[159]\b/);
+  assert.match(out, /頁碼不一致/);
+  assert.match(out, /未有可直接核對的公開原檔/);
+  assert.match(out, /XtraProtect_tc\.pdf\)/);
+});
+
+test("downloaded AIA examples retain each reviewed price reference, not links for live calculator amounts", () => {
+  const { products } = JSON.parse(readFileSync("public/data/insurance-data.json"));
+  for (const [id, n] of [["high-end-aia-ceo", 16], ["life-aia", 8], ["critical-illness-aia", 5], ["accident-aia", 2]]) {
+    const out = comparisonBrief([products.find(p => p.id === id)], options).content.split("### 保障資料")[0];
+    const links = [...out.matchAll(/\[核對(?:示例 |\d+歲|第)[^\]]+\]\(([^)]+)\)/g)].map(m => m[1]);
+    assert.equal(links.length, n);
+    assert.equal(new Set(links).size, n);
+    assert.ok(links.every(href => href.startsWith("https://site.example/documents?product=" + id + "&kind=citation&")));
+    if (id === "accident-aia") assert.doesNotMatch(out.split("官網試算例子")[1], /kind=citation/);
+  }
 });

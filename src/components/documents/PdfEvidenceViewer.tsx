@@ -11,6 +11,7 @@ import { findQuoteHighlights, isScanRegion, reviewedFragments } from "@/lib/pdf-
 import type { PdfPageRegion, PdfQuoteSegments, PdfTableSelection, QuoteResult, QuoteSpan, ReviewedExcerpt } from "@/lib/pdf-evidence";
 import { findCoverageHeading, premiumAgeOnRow } from "@/lib/pdf-coverage-heading";
 import type { CoverageHeading } from "@/lib/pdf-coverage-heading";
+import { locateSelection } from "./locate-selection";
 import PdfToolbar from "@/components/documents/PdfToolbar";
 import LocalPdfOpen from "@/components/documents/LocalPdfOpen";
 import { officialPdfHref } from "@/lib/local-pdf-source";
@@ -127,7 +128,7 @@ function SelectedReference({ pdf, hash, page, quote, highlightVerified, highligh
   const [locateRequest, setLocateRequest] = useState(0);
   const valid = current >= 1 && current <= pdf.numPages;
   const shown = valid ? current : 1;
-  return <div className="flex min-h-0 flex-1 flex-col" data-lenis-prevent>
+  return <div className="flex min-h-0 flex-1 flex-col" data-pdf-reader data-lenis-prevent>
     <PdfToolbar actions={toolbarActions}>
       <div role="group" aria-label="PDF 分頁" className="flex items-center">
         <button type="button" className={toolButton} disabled={shown <= 1} onClick={() => setCurrent(shown - 1)} aria-label="上一頁"><ChevronLeft size={16} aria-hidden="true" /></button>
@@ -185,15 +186,13 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
     if (!currentPaint?.rects.length) return;
     const location = JSON.stringify([currentPaint.key, locateRequest]);
     if (locatedPaint.current === location) return;
-    const first = host.current?.querySelector("[data-pdf-highlight]");
-    if (!first) return;
     const frame = window.requestAnimationFrame(() => {
-      if (!first.isConnected) return;
-      first.scrollIntoView({ block: "center", inline: "nearest", behavior: "instant" });
+      if (!host.current?.isConnected) return;
+      locateSelection(host.current, Boolean(premiumAge));
       locatedPaint.current = location;
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [currentPaint, locateRequest]);
+  }, [currentPaint, locateRequest, premiumAge]);
   useEffect(() => {
     if (!host.current) return;
     const observer = new ResizeObserver(([entry]) => setWidth(Math.max(240, Math.floor(entry.contentRect.width - 24))));
@@ -342,11 +341,12 @@ function PdfPage({ pdf, hash, page, quote, highlightVerified, highlightSegments,
         {currentPaint.accessible.truncated && <p className="mt-1 text-ink-soft">文字較長，只顯示前 600 字；請參閱原頁。</p>}
       </details>
     )}
-    <div ref={surface} className="relative mx-3 my-3 w-fit bg-white shadow-md [--scale-round-x:1px] [--scale-round-y:1px]">
+    <div ref={surface} className="relative isolate mx-3 my-3 w-fit bg-white shadow-md [--scale-round-x:1px] [--scale-round-y:1px]">
       <canvas key={retry ? "retry" : "first"} ref={canvas} className="h-full w-full" aria-label={`PDF 第 ${page} 頁`} />
       <div key={retry ? "retry-text" : "first-text"} ref={layer} className="textLayer" />
-      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        {currentPaint?.rects.map((r, i) => <mark key={i} data-pdf-highlight className="absolute bg-yellow-200/45" style={{ left: r.x, top: r.y, width: r.width, height: r.height }} />)}
+      {/* Tint the paper, not the glyphs. A normal translucent overlay washes out dark text. */}
+      <div className="pointer-events-none absolute inset-0 mix-blend-multiply" aria-hidden="true">
+        {currentPaint?.rects.map((r, i) => <mark key={i} data-pdf-highlight className="absolute bg-yellow-200/45 [forced-color-adjust:none]" style={{ left: r.x, top: r.y, width: r.width, height: r.height }} />)}
       </div>
     </div>
   </div>;

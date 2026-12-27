@@ -101,18 +101,28 @@ export type PdfTableSelection = {
   rateColumn?: number;
   /** Four payment terms, followed by their four amounts in PDF paint order. */
   termIllustration?: boolean;
+  /** Annual and monthly headers, a split plan number, then the two prices. */
+  billingPair?: true;
   visualRow?: boolean;
 };
 function tableParts(quote: string, selection: PdfTableSelection) {
+  if (selection.billingPair) {
+    if (selection.termIllustration || selection.visualRow || selection.rateColumn !== undefined ||
+        selection.secondPair !== undefined || selection.cellCount !== 2 ||
+        ![0, 1].includes(selection.firstCell)) return [];
+    const parts = quote.trim().split(/\s+/u);
+    return parts.length === 6 && parts.slice(0, 4).join(" ") === "年繳 月繳 計劃 1" &&
+      parts.slice(4).every(value => /^[1-9]\d{0,2}(?:,\d{3})*$/.test(value)) ? parts : [];
+  }
   if (!selection.termIllustration) return quote.trim().split(/\s+/u);
   const parts = quote.trim().match(/\d+ years|\S+/gu) ?? [];
   return parts.length === 8 && parts.slice(0, 4).every(s => /^\d{1,2} years$/.test(s)) &&
     new Set(parts.slice(0, 4)).size === 4 && parts.slice(4).every(s => /^\d{2,3},\d{3}$/.test(s))
     ? parts : [];
 }
-function selectedCell({ firstCell, cellCount, secondPair, termIllustration, rateColumn }: PdfTableSelection, index: number) {
+function selectedCell({ firstCell, cellCount, secondPair, termIllustration, billingPair, rateColumn }: PdfTableSelection, index: number) {
   if (rateColumn !== undefined) return index === 0 || index === rateColumn;
-  if (termIllustration) return index === firstCell || index === firstCell + 4;
+  if (termIllustration || billingPair) return index === firstCell || index === firstCell + 4;
   return secondPair == null ? index >= firstCell && index < firstCell + cellCount :
     index === firstCell || index === firstCell + 1 || index === secondPair || index === secondPair + 1;
 }
@@ -285,7 +295,7 @@ export function findQuoteHighlights(runs: string[], quote: string, segments?: Pd
   const target = normalize(quote);
   if (target.length < 8) return { status: "no-quote" };
   if (segments && "firstCell" in segments && segments.visualRow)
-    return segments.secondPair === undefined && segments.rateColumn === undefined && !segments.termIllustration ? visualTableRow(runs, quote, segments, layout) : { status: "not-found" };
+    return segments.secondPair === undefined && segments.rateColumn === undefined && !segments.termIllustration && !segments.billingPair ? visualTableRow(runs, quote, segments, layout) : { status: "not-found" };
   let text = "";
   const offsets: { run: number; offset: number; end: number }[] = [];
   runs.forEach((run, runIndex) => {
@@ -349,7 +359,7 @@ export function findQuoteHighlights(runs: string[], quote: string, segments?: Pd
         (secondPair !== undefined && (!Number.isInteger(secondPair) || cellCount !== 4 ||
           firstCell % 2 !== 0 || cells.length % 4 !== 0 || secondPair !== firstCell + cells.length / 2 ||
           secondPair + 2 > cells.length || cells[firstCell] !== cells[secondPair])) ||
-        (segments.termIllustration ? firstCell > 3 || cellCount !== 2 || secondPair !== undefined :
+        (segments.termIllustration || segments.billingPair ? firstCell > 3 || cellCount !== 2 || secondPair !== undefined :
           !cells.every((value, index) => /^[\d,.+*]+$/.test(value) ||
             // Some tariffs publish an unavailable column in each tier. It
             // can anchor a row, but must never itself be a selected rate.

@@ -13,7 +13,7 @@ import { HomeRankingCard } from "@/components/HomeRanking";
 import { PriorityCardRows } from "@/components/TravelPriorityResults";
 import type { Priorities } from "@/lib/travel-priorities";
 import VerifiedPromotion from "@/components/VerifiedPromotion";
-import { purchaseUrl } from "@/lib/product-availability";
+import { canOfferComparison, purchaseUrl } from "@/lib/product-availability";
 import { Fragment, useState, type MouseEvent } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -490,7 +490,7 @@ export default function ProductTable({
 
                   {/* 比較 */}
                   <td className="px-4 py-4 text-center align-top">
-                    <button
+                    {inTray || canOfferComparison(p) ? <button
                       type="button"
                       onClick={(e) => handleCompare(e, p.id)}
                       aria-pressed={inTray}
@@ -504,7 +504,7 @@ export default function ProductTable({
                       style={!inTray ? { borderColor: "var(--line-strong)" } : undefined}
                     >
                       {inTray ? <Check size={15} /> : <Plus size={15} />}
-                    </button>
+                    </button> : <span className="text-sm text-ink-soft">僅供查核</span>}
                   </td>
                 </motion.tr>
                 <AnimatePresence initial={false}>

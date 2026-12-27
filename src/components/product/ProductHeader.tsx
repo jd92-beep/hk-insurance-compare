@@ -8,6 +8,7 @@ import type { Product } from "@/types/insurance";
 import { useCategories } from "@/providers/InsuranceDataProvider";
 import HarbourBanner from "@/components/HarbourBanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { canOfferComparison } from "@/lib/product-availability";
 import CompareCTA from "@/components/product/CompareCTA";
 import PlanOfficialLinks from "@/components/product/PlanOfficialLinks";
 
@@ -94,7 +95,7 @@ export default function ProductHeader({ product, scopeName }: { product: Product
             <Link className="btn-primary min-h-11" to={`/product/${encodeURIComponent(product.canonical_product_id)}`}>
               查看正確分類的保障及保費
             </Link>
-          ) : <CompareCTA productId={product.id} fromPlan={!!scopeName} className="w-full sm:w-auto" />}
+          ) : canOfferComparison(product) && <CompareCTA productId={product.id} fromPlan={!!scopeName} className="w-full sm:w-auto" />}
           {choosePlan ? <PlanOfficialLinks product={product} /> : buyUrl && (
             <a
               href={buyUrl}

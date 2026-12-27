@@ -559,7 +559,7 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
     if (entry.period !== "monthly" || columns.length !== 5 || label !== String(age) + (age === 120 ? "+*" : age >= 81 ? "*" : "") ||
         !columns.slice(0, 4).every(value => /^(?:\d{1,3}(?:,\d{3})*|\d+)\.\d{2}$/.test(value))) return null;
     return { ...entry, page, quote, ageLabel: label.replace("*", ""), selection: undefined, bySex: true,
-      rates: [symbol + male, symbol + female], smokerRates: [symbol + maleSmoker, symbol + femaleSmoker] };
+      renewalOnly: age > 80, rates: [symbol + male, symbol + female], smokerRates: [symbol + maleSmoker, symbol + femaleSmoker] };
   }
   if (entry.format === "age-male-ns-s-female-ns-s" || entry.format === "age-smoking-by-period") {
     if (entry.format === "age-smoking-by-period" && (entry.period !== "annual" ||
@@ -638,7 +638,7 @@ export function premiumAnchor(proofs: PremiumProofs | undefined, cert: string, u
         expected.some((a, i) => columns[2*i+1] !== String(a) + (a === 120 ? "+*" : a >= 81 ? "*" : "") ||
           !/^\d{1,3}(?:,\d{3})*\.\d{2}$/.test(columns[2*i]))) return null;
     return { ...entry, page, quote, ageLabel: columns[firstCell+1].replace("*", ""),
-      rates: [symbol + columns[firstCell]], selection: { firstCell, cellCount: 2 } };
+      renewalOnly: age > 80, rates: [symbol + columns[firstCell]], selection: { firstCell, cellCount: 2 } };
   }
   if (entry.format === "two-ages-one-rate") {
     // Two age/price pairs printed on the same line, not male/female or

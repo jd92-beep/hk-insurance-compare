@@ -67,3 +67,36 @@ test("MaidSafe physical table: the Blue Diamond highlight does not include the G
   assert.match(parts[1], /額外住院及手術.*計劃 B.*20,000.*計劃 C.*25,000/);
   assert.doesNotMatch(parts.join(" "), /千足金/);
 });
+
+test('VTop p.7 fixes the broken font only on the checked document and text; terms remain searchable', () => {
+  const p = products.find(x => x.id === 'topup-bupa-carepro');
+  const expected = ['無須核保', '須進行核保', '包括首尾歲數', '子女出生後', '其他資格條件'];
+  for (const [idx, n] of [14, 15, 16, 18, 24].entries()) {
+    const { quote, url, page } = p.citations.find(c => c.claim_field === 'key_terms[' + n + ']' && c.page === 7);
+    const display = reviewedQuoteDisplay(quote, url, page, quote);
+    assert.ok(display.includes(expected[idx]));
+    assert.doesNotMatch(display, /[\u0001\uac00-\ud7a3\ue000-\uf8ff⥃]|[a-z]{21}/i);
+    assert.equal(reviewedQuoteDisplay(quote, url, page + 1, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url, page, quote + 'x'), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url.replace('-2026.', '-2027.'), page, quote), quote);
+  }
+  for (const [i, marker] of [[3, '③'], [8, '③'], [16, '④'], [17, '⑨'], [24, '⑤'], [26, '⑥']]) {
+    const {quote, page, source_url} = p.coverage[i];
+    const display = reviewedQuoteDisplay(quote, source_url, page, quote);
+    assert.ok(display.includes(marker));
+    assert.doesNotMatch(display, /[\ue000-\uf8ff]/u);
+  }
+});
+
+test('China Life F00024: the signed 20% cell excludes the next heading only for its precise source', () => {
+  const cl = products.find(p => p.id === 'medical-china-life-overseas');
+  const rows = cl.citations.filter(c => c.quote === '共同保險20%III.額外保障');
+  assert.equal(rows.length, 2);
+  for (const { quote, url, page } of rows) {
+    assert.equal(reviewedQuoteDisplay(quote, url, page, quote), '共同保險 20%');
+    assert.equal(reviewedQuoteDisplay(quote, url + '0', page, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url, page + 1, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url, page, quote + 'x'), quote);
+    assert.equal(reviewedQuoteDisplay('III.額外保障', url, page, quote), 'III.額外保障');
+  }
+});

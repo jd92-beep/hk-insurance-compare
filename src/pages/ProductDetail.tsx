@@ -12,7 +12,7 @@ import { getInsurerColor } from "@/lib/insurer-colors";
 import { comparableTiers, needsCrossTierOriginal, scopePlanText } from "@/lib/plan-scope";
 import { evidenceEntries, evidenceHref, pendingEvidenceHref } from "@/lib/pdf-evidence";
 import CrossTierOriginals, { type CrossTierOriginal } from "@/components/product/CrossTierOriginals";
-import { isReferenceOnlyProduct, pendingIdentity, withPlanDestination } from "@/lib/product-availability";
+import { canOfferComparison, isReferenceOnlyProduct, pendingIdentity, withPlanDestination } from "@/lib/product-availability";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EmptyState from "@/components/EmptyState";
 import ProductHeader, { deriveSeriesInfo } from "@/components/product/ProductHeader";
@@ -349,25 +349,27 @@ export default function ProductDetail() {
 
       <RelatedPreview current={product} catName={catName} />
 
-      {/* S4 底部 CTA 帶 */}
-      <section className="py-14 max-md:py-10">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-12% 0px" }}
-          transition={{ duration: 0.5, ease: EASE_OUT_EXPO }}
-          className="site-container flex flex-col items-center gap-6 text-center"
-        >
-          <h2 className="h3-style text-ink">同其他{catName}並排睇？</h2>
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <CompareCTA productId={product.id} />
-            <Link to={`/category/${product.category}`} className="btn-ghost">
-              <ArrowLeft size={16} />
-              返{catName}類別
-            </Link>
-          </div>
-        </motion.div>
-      </section>
+      {/* Do not suggest comparisons from a corrected classification or an unidentified record. */}
+      {canOfferComparison(product) && (
+        <section className="py-14 max-md:py-10">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-12% 0px" }}
+            transition={{ duration: 0.5, ease: EASE_OUT_EXPO }}
+            className="site-container flex flex-col items-center gap-6 text-center"
+          >
+            <h2 className="h3-style text-ink">同其他{catName}並排睇？</h2>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <CompareCTA productId={product.id} />
+              <Link to={`/category/${product.category}`} className="btn-ghost">
+                <ArrowLeft size={16} />
+                返{catName}類別
+              </Link>
+            </div>
+          </motion.div>
+        </section>
+      )}
     </div>
   );
 }

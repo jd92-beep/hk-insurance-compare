@@ -1,4 +1,4 @@
-import { purchaseUrl, isReferenceOnlyProduct, pendingIdentity } from "./product-availability.ts";
+import { purchaseUrl, isReferenceOnlyProduct, canOfferComparison } from "./product-availability.ts";
 import type { Category, InsuranceData, Product } from "../types/insurance";
 
 // Directory rows do not contain dummy coverage, premiums or citations. Consumers
@@ -39,8 +39,9 @@ export const FEATURED_TRAVEL_IDS = ["travel-fwd", "travel-blue-cross", "travel-h
 
 /** Used for both the lightweight index and the corresponding cards. */
 export function peerProducts<T extends ProductSummary>(products: T[], current: ProductSummary): T[] {
+  if (!canOfferComparison(current)) return [];
   return products.filter(p => p.category === current.category && p.id !== current.id &&
-    !isReferenceOnlyProduct(p) && !pendingIdentity(p))
+    !isReferenceOnlyProduct(p) && canOfferComparison(p))
     .sort((a, b) => Number(b.premium_available) - Number(a.premium_available))
     .slice(0, 6);
 }

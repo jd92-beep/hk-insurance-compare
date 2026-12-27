@@ -14,12 +14,16 @@ export default function LocalPdfOpen({ page, fragments, verified, heading, revie
   onSelect: (file: File) => void;
 }) {
   const href = officialPdfHref(officialUrl, page, sourcePageOnly);
+  const publisher = comparisonCopy && new URL(comparisonCopy.url).hostname;
+  const isMoneyHero = publisher === "mhgprod.blob.core.windows.net";
   return <div className="min-h-0 flex-1 overflow-auto" data-lenis-prevent><section className="m-4 rounded-xl border border-line bg-paper-2 p-4 text-sm text-ink" aria-label="使用本機 PDF 核對">
     <h3 className="font-bold">使用本機 PDF 核對</h3>
     {comparisonCopy ? <>
-      <p className="mt-2">保險公司網頁列出保障額。下方保障表由 MoneyHero 存放，並非官方網站或完整保單（核對：{comparisonCopy.checked}）。</p>
+      <p className="mt-2 break-words">{isMoneyHero
+        ? "保險公司網頁列出保障額。下方保障表由 MoneyHero 存放，並非官方網站或完整保單"
+        : `下方係 ${publisher} 存放嘅第三方對照檔，並非保險公司官網。頁碼只適用於呢份文件，唔代表現行條款`}（核對：{comparisonCopy.checked}）。</p>
       <a className="inline-flex min-h-11 items-center font-bold text-jade underline" href={comparisonCopy.url}
-        target="_blank" rel="noopener noreferrer">開啟 MoneyHero 保障表第 {page} 頁（新分頁）</a>
+        target="_blank" rel="noopener noreferrer">開啟{isMoneyHero ? " MoneyHero 保障表" : "第三方對照檔"}第 {page} 頁（新分頁）</a>
       <p>下載後在此選取檔案，版本指紋相符才會標示原文。檔案不會上傳。</p>
     </> : <p className="mt-2">如官方來源仍提供相同版本，請自行下載 PDF 再選擇檔案；版本指紋相同後會顯示第 {page} 頁{verified ? "並定位已核對的原文" : "；未核對的摘錄不會自動高亮"}。版本不同時無法定位。</p>}
     {showOfficialLink !== false && (href ? <a className="mt-2 inline-flex min-h-11 items-center font-bold text-jade underline" href={href} target="_blank" rel="noopener noreferrer">開啟官方來源（新分頁）</a> : <p className="mt-2 text-ink-soft">暫未提供可用的官方來源連結。</p>)}

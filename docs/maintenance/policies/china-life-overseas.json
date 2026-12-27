@@ -8,9 +8,9 @@
       "name": "盈豐寶終身保險計劃（升級版）· 舊冊參考",
       "category": "life",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "比對兩組202012中英文小冊子，拆開8個供款年期、各自保證現金比例和日期。修正身故扣款、附加保障、退保及費用；不再把舊例利率或終期紅利列作現行保障。40歲女性8個示例只按年期顯示，各自核對同一行的年期及金額標記。",
-      "limits": "查閱公司現行產品目錄未找到同名計劃的新單合約或費率；外部舊頁不證明現售或停售。列作歷史參考，不能投保、報價、按價格排序，個人合約及批註另核。",
+      "checked_at": "2026-12-28",
+      "changes": "比對兩組202012中英文小冊子，拆開8個供款年期、各自保證現金比例和日期。修正身故扣款、附加保障、退保及費用；不再把舊例利率或終期紅利列作現行保障。40歲女性8個示例只按年期顯示，各自核對同一行的年期及金額標記。 2026-12-28：按兩套中英舊冊分開八種供款安排；現金派發只標所選行、對應週年日及比例。補全截短的保單終止條文、冷靜期異文、預繳與部分提款、保單費及舊例假設。 2026-12-28：按各供款期完整展示各十四項共同條款，避免分句令核對摘要被篩走。",
+      "limits": "查閱公司現行產品目錄未找到同名計劃的新單合約或費率；外部舊頁不證明現售或停售。列作歷史參考，不能投保、報價、按價格排序，個人合約及批註另核。 2026-12-28：仍只供舊冊參考，未確認可新投或已停售。正式合約、索償與冷靜期語言優先次序及現行費率未獲確認。",
       "status": "archived",
       "version": "C230–C233_202012 及 C234–C237_202012 中英文產品冊（版號並非保單生效日期）",
       "canonical_product_id": null,
@@ -19,7 +19,7 @@
       ],
       "premium_examples": [],
       "certifications": {},
-      "catalogue_sha256": "f766195b54a4adbc6872e530b6f663ea8951ce7255aea93fde8e97ec180c4d03",
+      "catalogue_sha256": "179b64aedf6f31caa38e7c6293688af5db4badad636b7a487ded7089ad7b0670",
       "field_hashes": {
         "id": "df613e05eee3ba983a14d0d8b8ae9a786787e767f95b27df9023d6b2fdd8b3f7",
         "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
@@ -32,14 +32,14 @@
         "premium_range": "b714404dbbbb63325004f8a655d7fa70e365533e066a9551f1cbcdf32f2965e5",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "premium_notes": "ea6e6f9fba5050a51d8a64d35b8046a64d62375b34fbe074a624ae6e8f123116",
-        "key_terms": "eedf000323242148c1de7467387425e259b00c3d9a72561aa95fc6c18b1b7042",
+        "key_terms": "d92cd4ff70d659387884aca5bfee989505934bd1e605cb21980c803cbc0177f8",
         "exclusions": "4c980c64619d29d0b91d8ed9baada81ca5f983d69dff96bfbe0845964bc52461",
         "source_urls": "56874faad95e6695b0861b027d0b258968edd7cb69be0d6df7ec5879cafcf029",
         "documents_found": "93082d2c27a8550f5593bc6362b95ce5b77a84f6a5d4f29725d0d4050731943a",
-        "review_notes": "ef876fcaf3148964ccd4e842d0045fb6b7a785715674dc75ce6320a612894bc7",
+        "review_notes": "6af04d29846c7c19d03d6a42a60ed3dde6261c3e2503d1531ec48ffa86c99455",
         "record_status": "755fa0b108c82d33e224d3866283218cc2acb6d675e2111fe650ffa5f2c7ec58",
         "source_document_version": "5ca77edc99d95349fd1895455f41aaa2be55399bfb424a34d0ff69c2b14743d0",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "note": "748dff42ac25fa13cf2d36d29ae841c826feac05f793c8af7e566281db89ed8d",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
       },
@@ -54,18 +54,24 @@
           "plan_effective_date": null,
           "version": "C230–C233_202012",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[13]",
             "citations[14]",
             "citations[15]",
             "citations[16]",
+            "citations[42]",
+            "citations[67]",
+            "citations[68]",
+            "citations[69]",
+            "key_terms[7]",
             "premium_notes",
             "source_urls[5]"
           ],
           "pages": [
-            3
+            3,
+            4
           ],
           "note": "英文舊冊，第3頁40歲女性歷史例子，並非現價。",
           "references": {
@@ -88,6 +94,26 @@
               "page": 3,
               "target": "premium_notes",
               "record_sha256": "9d694827356ac945dbe32be75545fa0ab11a3d78179f6c1c2caa2f0e35bc35e4"
+            },
+            "citations[42]": {
+              "page": 4,
+              "target": "key_terms[7]",
+              "record_sha256": "04877d0aeb5f7e335f2b296fba16a3aa0252ecee0ab4a68c6419ca834d146e7b"
+            },
+            "citations[67]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "23233084490421315b5bcc48d335c2cfdfd75b753c2e04fd8b155d1dd0bffda6"
+            },
+            "citations[68]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "116686b47f09466b066d82ab9659cfd15e7d240df1a15c4797903f3eb7ad8552"
+            },
+            "citations[69]": {
+              "page": 3,
+              "target": "premium_notes",
+              "record_sha256": "8a2d22d0606b52a9888ae4b46ee10fe2f314ae82cc914944364f0a4ee0d8b9e2"
             }
           }
         },
@@ -101,7 +127,7 @@
           "plan_effective_date": null,
           "version": "C230–C233_202012",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -110,8 +136,22 @@
             "citations[12]",
             "citations[1]",
             "citations[2]",
+            "citations[37]",
+            "citations[38]",
+            "citations[39]",
             "citations[3]",
+            "citations[40]",
+            "citations[41]",
+            "citations[43]",
+            "citations[44]",
+            "citations[45]",
+            "citations[46]",
+            "citations[47]",
+            "citations[48]",
+            "citations[49]",
             "citations[4]",
+            "citations[50]",
+            "citations[51]",
             "citations[5]",
             "citations[6]",
             "citations[7]",
@@ -131,6 +171,8 @@
             "key_terms[10]",
             "key_terms[11]",
             "key_terms[1]",
+            "key_terms[24]",
+            "key_terms[25]",
             "key_terms[2]",
             "key_terms[3]",
             "key_terms[4]",
@@ -151,7 +193,7 @@
             "coverage[0]": {
               "page": 2,
               "target": "身故賠償（C230–C233）",
-              "record_sha256": "010a9eab03d64e6ad0d941d1df114f8bf0f0477d4531b65c5de7b837cfcd7078"
+              "record_sha256": "770e62d3ad01d3d4dea1945d21180275b36be701db8ba9f464323dc248bbf487"
             },
             "coverage[1]": {
               "page": 2,
@@ -161,22 +203,22 @@
             "coverage[2]": {
               "page": 2,
               "target": "保證現金派發時間（6年供款）",
-              "record_sha256": "51dc7dda013d1d562252743ed70f952c6ca6a6963784b12e93d6195a89efe906"
+              "record_sha256": "2b9c67b03a886954113f31ff5b729128e95e73c0d02bebe2847e111ac1367662"
             },
             "coverage[3]": {
               "page": 2,
               "target": "保證現金派發時間（8年供款）",
-              "record_sha256": "4e6394b25cf430aab76bbe3dffc9aa302a0a3ec160119359987a1ac9e6cb4350"
+              "record_sha256": "065656c4bdf7112b58af59dce774beec8845e4593cc63e4aacfa2af24cbf92eb"
             },
             "coverage[4]": {
               "page": 2,
               "target": "保證現金派發時間（12年供款）",
-              "record_sha256": "607b6a25f1d23536f26096d2ae4f6f74c2cbc2d5ffe7f74f87646d7a33e61d0c"
+              "record_sha256": "b8f88c22513d969359848986e6cd43919da7782d1c4f9dde37a0025f21ec2908"
             },
             "coverage[5]": {
               "page": 2,
               "target": "保證現金派發時間（18年供款）",
-              "record_sha256": "811c3c8704e9d2afb4662f2d18ddfdb87b2bb230d33572cf7c3d3307825f24b8"
+              "record_sha256": "ba65125cece68b80fc8a6f8d840f6397d4fc38ca704075922a81903a9d5f4562"
             },
             "coverage[6]": {
               "page": 2,
@@ -186,7 +228,7 @@
             "coverage[7]": {
               "page": 2,
               "target": "期滿利益（C230–C233）",
-              "record_sha256": "f5c8c681ba70b8fa37988ad3cbf422e9d9efc359676810b6f8170240a3be2a9d"
+              "record_sha256": "5f9a16e10c870c1414fe982ce9e1b27af4259b0565ea308f088a6a6c3a5bb00a"
             },
             "coverage[8]": {
               "page": 2,
@@ -196,7 +238,7 @@
             "citations[0]": {
               "page": 3,
               "target": "key_terms[0]",
-              "record_sha256": "2e0575223d83d85c66b8f05d80353fce88e432f391f58021bc4d4969a3004003"
+              "record_sha256": "78738679bc98b5a004b9f6e670160dc30d268227c58f76ded84edf256d94d85d"
             },
             "citations[1]": {
               "page": 2,
@@ -211,7 +253,7 @@
             "citations[3]": {
               "page": 3,
               "target": "key_terms[3]",
-              "record_sha256": "d0414a243ea545b4fdf68e6d6813bdb2f09d8e4ec469199dfbf00c07d05d996d"
+              "record_sha256": "dbe50c378688a224336dd8f3749510da5f94b37ff18d3a878bf2e572e172eb01"
             },
             "citations[4]": {
               "page": 3,
@@ -226,27 +268,27 @@
             "citations[6]": {
               "page": 4,
               "target": "key_terms[6]",
-              "record_sha256": "c625320fa680f9014710d068f3d450fbea0ed63aa61995d581daf018a7eb76a8"
+              "record_sha256": "46c10bd56f69d08cd0aafe8c0f3a0a3eba3376f8175b1a9baa4dd56536325847"
             },
             "citations[7]": {
               "page": 4,
               "target": "key_terms[7]",
-              "record_sha256": "41b0b4aa43cd391975b0a878722bac51809159568e08fd26e1e9f8879b03f891"
+              "record_sha256": "0c25f54b657d1706dc58a3134543ed0d79bc4e28f847bea1686905416d1a072d"
             },
             "citations[8]": {
               "page": 3,
               "target": "key_terms[8]",
-              "record_sha256": "436732162a2e492fe484a6e8aa799d19bf96c8de5411a5f339688e4372b52ef4"
+              "record_sha256": "d2e31e157ac3ad5117872a84543dfd577787d220a054158c2b01af9dc896308a"
             },
             "citations[9]": {
               "page": 4,
               "target": "key_terms[9]",
-              "record_sha256": "685d046909b98b4b19b4cc30874b935c994776496d0a791dd99677f9f64f3cf7"
+              "record_sha256": "41bd2b96ef34fda250bbe9c845c04165eee22c2bc0aa1fafd82f4b3d61f85c42"
             },
             "citations[10]": {
               "page": 4,
               "target": "key_terms[10]",
-              "record_sha256": "5b3a537f84c09f7399e5d50c9c8ae39b064e626d7596edd04517d89d305c4c2f"
+              "record_sha256": "12f5573c391287d9f6840d31160571537f318cfa7570bd6e81109c7dfacecee3"
             },
             "citations[11]": {
               "page": 4,
@@ -257,6 +299,76 @@
               "page": 4,
               "target": "key_terms[11]",
               "record_sha256": "a7b001a59274afbee7c3812a88d182c8f474488dec7cbdfd5f68b66a8f9d1831"
+            },
+            "citations[37]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "36d324e63c5a5c547f79b8227cba4129a2c6a27779184f47601af6c92c60759b"
+            },
+            "citations[38]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "1d64085129c55e2168f1d7b7f0a88032e0cd45e4b7479b33e928aca7d71b1a8b"
+            },
+            "citations[39]": {
+              "page": 3,
+              "target": "key_terms[0]",
+              "record_sha256": "65d55b1d7305c513b4113f01bc3c7b424b94e88e9b7bc0e8f8b99e660d841ae2"
+            },
+            "citations[40]": {
+              "page": 4,
+              "target": "key_terms[3]",
+              "record_sha256": "0dcd1e0b13900f7e2bce84a4560761250bdef4460efa9630b4b231d310add40c"
+            },
+            "citations[41]": {
+              "page": 3,
+              "target": "key_terms[3]",
+              "record_sha256": "4f25e3b30ba4a8d2d37665653290939cc2d6cccb9b009443b38059dfd24f115f"
+            },
+            "citations[43]": {
+              "page": 3,
+              "target": "key_terms[10]",
+              "record_sha256": "edc3cc7733950855ef3fbf63445a6a49dcad099f1fb06d1103e805a5c93191db"
+            },
+            "citations[44]": {
+              "page": 4,
+              "target": "key_terms[10]",
+              "record_sha256": "b3da898ed54137eaff1a3de13d96de844fe63ed621520f5d4d2fc181e8a75a18"
+            },
+            "citations[45]": {
+              "page": 4,
+              "target": "key_terms[24]",
+              "record_sha256": "db1d2e408c6a267b8cbedb549b4029166026fdd3bde000f51571cd7e9fb2ac28"
+            },
+            "citations[46]": {
+              "page": 4,
+              "target": "key_terms[25]",
+              "record_sha256": "2d39d7a2d688d2977b2a6d808dfa55d5105c6b4bb61d98f635a5ac88ec18b0c3"
+            },
+            "citations[47]": {
+              "page": 4,
+              "target": "key_terms[25]",
+              "record_sha256": "bda4c97b4da7f8fd99052b8ff3b4120c2d8c69b44d0f1923e444ae4215939edd"
+            },
+            "citations[48]": {
+              "page": 3,
+              "target": "coverage[0]",
+              "record_sha256": "5b2c1d1511bbf11dac8dd4e797a3d85008f48e74febe3496622944ac0818f59c"
+            },
+            "citations[49]": {
+              "page": 3,
+              "target": "coverage[0]",
+              "record_sha256": "10ba7737e4075f5d188b793090e3841b24496841c012e2a6f75b12f4ab29fd52"
+            },
+            "citations[50]": {
+              "page": 3,
+              "target": "coverage[7]",
+              "record_sha256": "80d9b9ab80f8c54023fb930f40d5344e3f2261a7a8075cd946d1436d1e6ffdec"
+            },
+            "citations[51]": {
+              "page": 3,
+              "target": "coverage[7]",
+              "record_sha256": "df94ef1d89a57c92cb4b344cec84bfef9c0e347589e0cad9f43aca315a83ecb8"
             }
           }
         },
@@ -270,7 +382,7 @@
           "plan_effective_date": null,
           "version": "C234–C237_202012",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[30]",
@@ -280,11 +392,14 @@
             "citations[34]",
             "citations[35]",
             "citations[36]",
+            "citations[57]",
+            "key_terms[19]",
             "premium_notes",
             "source_urls[7]"
           ],
           "pages": [
-            3
+            3,
+            4
           ],
           "note": "英文舊冊，第3頁40歲女性歷史例子，並非現價。",
           "references": {
@@ -322,6 +437,11 @@
               "page": 3,
               "target": "premium_notes",
               "record_sha256": "ae271272dc4ad1afad7426db6bc1f930fd0c49dad7bb26de0e0cd05b4564b84f"
+            },
+            "citations[57]": {
+              "page": 4,
+              "target": "key_terms[19]",
+              "record_sha256": "1a62565fd3ba3abaa6adc7eef435e66c4f0fc973b5f17364006bbcf08599ced5"
             }
           }
         },
@@ -335,7 +455,7 @@
           "plan_effective_date": null,
           "version": "C234–C237_202012",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[17]",
@@ -351,6 +471,20 @@
             "citations[27]",
             "citations[28]",
             "citations[29]",
+            "citations[52]",
+            "citations[53]",
+            "citations[54]",
+            "citations[55]",
+            "citations[56]",
+            "citations[58]",
+            "citations[59]",
+            "citations[60]",
+            "citations[61]",
+            "citations[62]",
+            "citations[63]",
+            "citations[64]",
+            "citations[65]",
+            "citations[66]",
             "coverage[10]",
             "coverage[11]",
             "coverage[12]",
@@ -373,6 +507,8 @@
             "key_terms[21]",
             "key_terms[22]",
             "key_terms[23]",
+            "key_terms[26]",
+            "key_terms[27]",
             "source_urls[6]"
           ],
           "pages": [
@@ -385,7 +521,7 @@
             "coverage[9]": {
               "page": 2,
               "target": "身故賠償（C234–C237）",
-              "record_sha256": "0772c4e576d23975e8dcf5ecf6152c4265c16de8a086cb1d84366ce4c210f996"
+              "record_sha256": "c7e6db762d7dff6fccc9f76263614ce298d3f27c333028c9e5923f0a95497ddf"
             },
             "coverage[10]": {
               "page": 2,
@@ -395,22 +531,22 @@
             "coverage[11]": {
               "page": 2,
               "target": "保證現金派發時間（5年供款）",
-              "record_sha256": "db71a7e678b334953c04758de9e92dd1b75cb4708e64b81e7a952441b2f761d2"
+              "record_sha256": "070f57e6dc7205f5042f2b801e7f8a7b4b00cd5ad5e2c07be79da1e6b9540c89"
             },
             "coverage[12]": {
               "page": 2,
               "target": "保證現金派發時間（10年供款）",
-              "record_sha256": "5378c4030a9d3bb48183566452b5dbca5a38ec47cab089113352f976acb4cb03"
+              "record_sha256": "42297fa387e934e0d2844f4130c992b37a2e9af3a6aebea2ffe77483c07be7ec"
             },
             "coverage[13]": {
               "page": 2,
               "target": "保證現金派發時間（15年供款）",
-              "record_sha256": "4bdd3441f6422089e3cddcf4752918fff47929266268c2b1887d9b7b2874714f"
+              "record_sha256": "52dba6277d44c3451dcb53053f04cee6104b37e4f5a5f7d98c04ab9371237b62"
             },
             "coverage[14]": {
               "page": 2,
               "target": "保證現金派發時間（20年供款）",
-              "record_sha256": "97834852778a8f25adcb9008439bb124969dd40812dfae2c840928babb1db6c4"
+              "record_sha256": "6b91c6f9f58688605611f93652fd1a1c816ffd67aab12170ffd6a72daaeb23fd"
             },
             "coverage[15]": {
               "page": 2,
@@ -420,7 +556,7 @@
             "coverage[16]": {
               "page": 2,
               "target": "期滿利益（C234–C237）",
-              "record_sha256": "d9b5666e4b308acb418965ec94933c718d7eda19f1a664d33479c6962ca7b6f1"
+              "record_sha256": "f9b699a1c488808558bba4961434e08f8313bcc401a512668c23a34f2e5e3332"
             },
             "coverage[17]": {
               "page": 2,
@@ -430,7 +566,7 @@
             "citations[17]": {
               "page": 3,
               "target": "key_terms[12]",
-              "record_sha256": "12373ff145e93a38d3687a59c0fd999111065398da689a9db416ea884f646385"
+              "record_sha256": "08c16395bfd1117df88db4610482e9f0ef2ec48b3ce67e8f23cf2cd1339759e0"
             },
             "citations[18]": {
               "page": 2,
@@ -445,7 +581,7 @@
             "citations[20]": {
               "page": 3,
               "target": "key_terms[15]",
-              "record_sha256": "2fa727bb567d9ee6aeaa82ae9630e8e424aa33de6cf031910af188d9557102e9"
+              "record_sha256": "37a76ccdbaa342a245aad71d5a90cfd17f71d5b38fe6e4ff4ac9ec2d3ced7178"
             },
             "citations[21]": {
               "page": 3,
@@ -460,27 +596,27 @@
             "citations[23]": {
               "page": 4,
               "target": "key_terms[18]",
-              "record_sha256": "cc5ee5416927689549ef0a398d048364109532ddf2326fed33474ccde45ccfbd"
+              "record_sha256": "f0c0db93e69365a9ccb1b9a6670c205ea44da8dad639c5dcf6e28b0efa51dbaa"
             },
             "citations[24]": {
               "page": 4,
               "target": "key_terms[19]",
-              "record_sha256": "7ee3bc64f4a67cec1e9732d050e9ce7739e9ec5deebfc743c5665fc2c5f1ce03"
+              "record_sha256": "a89f4a5e2a32914d52e4689b92df9169241b48fe92da13f052ca7169cb0b95c3"
             },
             "citations[25]": {
               "page": 3,
               "target": "key_terms[20]",
-              "record_sha256": "951faaf11dcd4e0a197d02ca1ff7ef5e117301634ac082d3f8d166ac373f2ce1"
+              "record_sha256": "83b6854de4038a7d985ac838df68d95111c35ec4407f74dfdf2b131cb9c93f3f"
             },
             "citations[26]": {
               "page": 4,
               "target": "key_terms[21]",
-              "record_sha256": "67ca8eab3f65ac6880378515c701d487039bdeed964ce1b06e3e51701fc8f78b"
+              "record_sha256": "fd5804a8455e793bf0d90bef168269f3e5c82457edd616a78bda80c354bc0576"
             },
             "citations[27]": {
               "page": 4,
               "target": "key_terms[22]",
-              "record_sha256": "aeff420b4f68d7b02e8576ccf531b4606925346a10d666ba6c004ccb417c4a6b"
+              "record_sha256": "8e133833853ce573df9f50051d48c5ea99e88fc6747847e307ccf30567d2800c"
             },
             "citations[28]": {
               "page": 4,
@@ -491,6 +627,76 @@
               "page": 4,
               "target": "key_terms[23]",
               "record_sha256": "d0989f5a1ffb57d0ab16e4c0c48c0e13c1d3e7f3e443219cc6032e195acbf2ec"
+            },
+            "citations[52]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "1a7451b50a3ea16b188bcb9583e058edcd3519bc12a3625f41273e0270437546"
+            },
+            "citations[53]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "42ea887cfaecbb86061dfe99419def8aa1101cd21cff5fab1fc431d0f5fcd56e"
+            },
+            "citations[54]": {
+              "page": 3,
+              "target": "key_terms[12]",
+              "record_sha256": "3b732b787dd47cd11a24f971a95428c176cbeb86839deb009db52fd0c4cabf01"
+            },
+            "citations[55]": {
+              "page": 4,
+              "target": "key_terms[15]",
+              "record_sha256": "07bc9cf72873302e8ba1d1dff5a2bd7cdb03a98053a9dfc493597b9ace4f0f2d"
+            },
+            "citations[56]": {
+              "page": 3,
+              "target": "key_terms[15]",
+              "record_sha256": "49c2850a1e38608b0f7061d0497f114d80b71fa866d48121c1a1c9f48bda6b95"
+            },
+            "citations[58]": {
+              "page": 3,
+              "target": "key_terms[22]",
+              "record_sha256": "979d3157d6ede894cc0ef30c7bebf43afaa9168d9c39bd7bfd857df67cc1609b"
+            },
+            "citations[59]": {
+              "page": 4,
+              "target": "key_terms[22]",
+              "record_sha256": "f8498b9fc3ad5a117fb13eef5870e753d81f6c394f50b44fbacdbce902fc0ccb"
+            },
+            "citations[60]": {
+              "page": 4,
+              "target": "key_terms[26]",
+              "record_sha256": "48f2f71db042ea12262517810912277364e56db6c61297122682fc4471ffab3a"
+            },
+            "citations[61]": {
+              "page": 4,
+              "target": "key_terms[27]",
+              "record_sha256": "0c7c7050dadc1b9e3bf8be9c780abc3334bad5a8752cbb82ba88b28e5c434cf4"
+            },
+            "citations[62]": {
+              "page": 4,
+              "target": "key_terms[27]",
+              "record_sha256": "d77a2a25b47578c393c812ff123d2899c21d8362010b95ad9f4e9f72a89a6f13"
+            },
+            "citations[63]": {
+              "page": 3,
+              "target": "coverage[9]",
+              "record_sha256": "45763bc6513fdfeadd44f657c70f69c340366b041dab38ebc29e7db0aea5e1ce"
+            },
+            "citations[64]": {
+              "page": 3,
+              "target": "coverage[9]",
+              "record_sha256": "d7650c32c5b66801ceea0208d4acfabd985986ca6255272448d218741735ea92"
+            },
+            "citations[65]": {
+              "page": 3,
+              "target": "coverage[16]",
+              "record_sha256": "3ca9862ad96851bf9fa6675739adb94e89d73e13cb247eeb49792c0dc1680c0c"
+            },
+            "citations[66]": {
+              "page": 3,
+              "target": "coverage[16]",
+              "record_sha256": "25f8000e50ea94032f1b4934e2b4179277503c4e88e36bd166d41502e8d3756f"
             }
           }
         },
@@ -573,9 +779,9 @@
       "name": "衛您健康醫療保險計劃（S00021）／健康常伴醫療保險計劃（F00024）／健康常伴優越醫療保險計劃（F00030）",
       "category": "medical",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "按現售6個認可編號核對主條款、補充文件、143項保障及130項引用；-03基本年度限額為80萬、110萬或150萬，附加、病房及未知已有病症按版本分開。年／月男女2,400格按政府及公司原表核算，補回續保與投保年齡限制。 S00021 等候期比例對準第19頁；F00024 超額年度限額與20%分頁核對。五個靈活級別補意外24小時日症及先額外後基本、事故30日身故和責任確認；移除相鄰項目字母。 另補第二次索償的同日計法、醫生書面建議及術後照顧90日跨頁限制，移除兩個下一行字母。",
-      "limits": "一般新單由15天至80歲。H142及H143網上渠道核對時暫停服務，舊索引未更新；只列未計徵費、個別核保及優惠的表價。小冊子3處按目視核對定位。",
+      "checked_at": "2026-12-28",
+      "changes": "按現售6個認可編號核對主條款、補充文件、143項保障及130項引用；-03基本年度限額為80萬、110萬或150萬，附加、病房及未知已有病症按版本分開。年／月男女2,400格按政府及公司原表核算，補回續保與投保年齡限制。 S00021 等候期比例對準第19頁；F00024 超額年度限額與20%分頁核對。五個靈活級別補意外24小時日症及先額外後基本、事故30日身故和責任確認；移除相鄰項目字母。 另補第二次索償的同日計法、醫生書面建議及術後照顧90日跨頁限制，移除兩個下一行字母。 2026-12-28：逐一對照六個有效認可編號的保障及保費；補足自願升房適用項目、混合精神科歸項、支付次序、證明和指定手術等資格。 2026-12-28：還原升房表列間距，保留腳註與百分比的界線，避免註2與50%連讀。",
+      "limits": "一般新單由15天至80歲。H142及H143網上渠道核對時暫停服務，舊索引未更新；只列未計徵費、個別核保及優惠的表價。小冊子3處按目視核對定位。 2026-12-28：標準保費不計個別核保或折扣。舊投保頁或限時推廣並非現版條款；不據此報價。 2026-12-28：房型定義按補充文件甲，不按醫院名稱推定。",
       "status": "active",
       "version": "政府認可版本生效日：衛您健康醫療保險計劃 S00021 2021年4月1日；政府認可版本生效日：健康常伴醫療保險計劃 F00024 2026年6月1日；政府認可版本生效日：健康常伴優越醫療保險計劃 F00030 2026年6月1日；衛您健康標準保費表2019年4月1日生效，補充文件乙、丙分別2022年3月1日及2023年4月1日生效；健康常伴及優越標準保費表2026年6月1日生效",
       "canonical_product_id": null,
@@ -587,9 +793,9 @@
       "certifications": {
         "F00024": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-24",
-          "changes": "確認-03自2026-06-01生效；年度基本限額80萬、超額12萬及20%共保；未知已有病症首30日不賠。修正續保及出生年齡標示；200格年費對公司表、200格公司月費對官方因子均相符。",
-          "limits": "政府表只列年費與月費因子，月費引用另一本公司表；舊網上渠道索引仍列-02，實測系統維護，並非個人報價。",
+          "checked_at": "2026-12-28",
+          "changes": "確認-03自2026-06-01生效；年度基本限額80萬、超額12萬及20%共保；未知已有病症首30日不賠。修正續保及出生年齡標示；200格年費對公司表、200格公司月費對官方因子均相符。 2026-12-28：重取名冊、條款及費率 PDF。核對200個年繳及月繳年齡列（含首保年齡分組）；0至99歲桌面及手機共200處顯示，原文及費表共214次開啟。 逐格覆核公司年、月費及政府年費；月繳因子0.087，不是年費除十二。",
+          "limits": "政府表只列年費與月費因子，月費引用另一本公司表；舊網上渠道索引仍列-02，實測系統維護，並非個人報價。 舊投保頁及優惠未確認套用現版，依官方認可編號。",
           "registry_sha256": "ebc012833d8bde07b05e3f0f8042a5f385cfece75c321841ca12ed0d87250cbe",
           "plan_name": "健康常伴醫療保險計劃",
           "registry_status": "active",
@@ -600,9 +806,9 @@
         },
         "F00030": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-24",
-          "changes": "現行四級-03：半私家及私家基本年度限額分別110萬及150萬；只有連附加保障級別另有24萬及48萬超額保障。核對四級800個年費及800個月費。新投保15天至80歲，81–99歲只供續保。",
-          "limits": "政府表只列年費及月繳因子，月繳切換公司費表第2、4、6、8頁；不套用舊網上渠道或第三方舊腎透析限額，保費未計徵費及核保。",
+          "checked_at": "2026-12-28",
+          "changes": "現行四級-03：半私家及私家基本年度限額分別110萬及150萬；只有連附加保障級別另有24萬及48萬超額保障。核對四級800個年費及800個月費。新投保15天至80歲，81–99歲只供續保。 2026-12-28：重取名冊、條款及費率 PDF。核對800個年繳及月繳年齡列（含首保年齡分組）；0至99歲桌面及手機共800處顯示，原文及費表共856次開啟。 逐格覆核公司年、月費及政府年費；月繳因子0.087，不是年費除十二。",
+          "limits": "政府表只列年費及月繳因子，月繳切換公司費表第2、4、6、8頁；不套用舊網上渠道或第三方舊腎透析限額，保費未計徵費及核保。 舊投保頁及優惠未確認套用現版，依官方認可編號。",
           "registry_sha256": "23af6453aee160e9c21990286004f23de0f5ca336d5979dfb51ba17431fedc86",
           "plan_name": "健康常伴優越醫療保險計劃",
           "registry_status": "active",
@@ -613,9 +819,9 @@
         },
         "S00021": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-24",
-          "changes": "認可版本2021-04-01，費表2019-04-01，另收錄公司2022及2023年兩補充文件。政府及公司400格相符，限定左右男女欄同齡兩組、末兩行短欄及81–99歲續保；新增0歲出生15日註釋。",
-          "limits": "公司電子渠道列18–80歲，與手冊一般投保年齡有別。H142實測系統維護；標價不計徵費、核保及合資格優惠，非即時報價。",
+          "checked_at": "2026-12-28",
+          "changes": "認可版本2021-04-01，費表2019-04-01，另收錄公司2022及2023年兩補充文件。政府及公司400格相符，限定左右男女欄同齡兩組、末兩行短欄及81–99歲續保；新增0歲出生15日註釋。 2026-12-28：重取名冊、條款及費率 PDF。核對200個年繳及月繳年齡列（含首保年齡分組）；0至99歲桌面及手機共200處顯示，原文及費表共214次開啟。 逐格覆核公司年、月費及政府年費；月繳因子0.087，不是年費除十二。 醫務衞生局截至2026-11-30工作表男女200格相符。",
+          "limits": "公司電子渠道列18–80歲，與手冊一般投保年齡有別。H142實測系統維護；標價不計徵費、核保及合資格優惠，非即時報價。 舊投保頁及優惠未確認套用現版，依官方認可編號。",
           "registry_sha256": "f8804b90dae8412e139b90c5cc8da6f4f5f06ebe45e01f695396641896b27823",
           "plan_name": "衛您健康醫療保險計劃",
           "registry_status": "active",
@@ -625,7 +831,7 @@
           "issuer_page": "https://www.chinalife.com.hk/zh-hk/products/insurance/voluntary-health-insurance-scheme-standard-plan-guard-your-health-medical"
         }
       },
-      "catalogue_sha256": "c84fdf784dbbc6013a52dac0b8e20614b1a6335ebf61d085ca3b6f04f1ce0f38",
+      "catalogue_sha256": "a90b5e0052953f2040c6baf295dc62239df0d74491b7049f71dd7f6c5c6cc5a5",
       "field_hashes": {
         "id": "276b00da8061a0407a3d26cf86e2a07b6fe73c3ed9a7dcb5c1695bec2f7756c8",
         "category": "b41d81e22da55c3af6d162d92f1a4e5cef4fc257fe534c49686e294365a04b6c",
@@ -637,18 +843,18 @@
         "premium_range": "72167a1a73e0a477bcdbbd95637e0828fd8ae6c7859b3b0c778dc7ca4821e6b3",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "premium_notes": "fe02577c4cd388b8e3ac565356395b5c0b9d09548fc1a3dd7e232e120e2d5981",
-        "key_terms": "64a65f34c47f4b89e8e187a1b4b990cf058149aed38f765e37013234cb4a88e6",
+        "key_terms": "8b7eff4c9ce50cd9c4a5296ff1373ae2bf2535fd3cd0727432d5dc5475da2ad9",
         "exclusions": "1343fa6225db543ad5f4443ffc73b3c468c25cc587017f86c5f0fdc163b19b6a",
         "source_urls": "88f705d7a586896af846292c177583e6294f6b717d2ef4b7f5462ce3e382aaf0",
         "documents_found": "c7475bacffff8584efeefb535fda012afa22f04ef200f0a318cc2bb2fa7e5e07",
         "note": "e9a23419387c8d68828790652a3df79c0ff35ec31665c9f5d5078959d855cb1e",
-        "review_notes": "6e87de02ae5abb0c356698a5168d866cd1cc3ce2c66939a0dae3f89a7f15a91d",
+        "review_notes": "ae2ee2565312063b6d05c8617968644a063d5c9ce4643d0114381daba82ef3cf",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "official_buy_url": "f0efa320fdc0edfaa02bbf41d9452b2ffa5a93831cc68d9132c5dc7b185681ea",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "plan_official_urls": "d53f004edb20b3fff82db4bdb9d92e1d18278d3ffc8e81640455eb4dd271234e",
         "source_document_version": "a5f6d25bdcec4512af90d9ced5249ae23d775807a5364dd57ba085704f3c6c37",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -661,7 +867,7 @@
           "plan_effective_date": null,
           "version": "S00021-01-000-02（另載補充文件乙及丙）",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[26]",
@@ -880,7 +1086,7 @@
           "plan_effective_date": null,
           "version": "H142_202606",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[28]",
@@ -909,7 +1115,7 @@
           "plan_effective_date": null,
           "version": "H143-H147_202606",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[112]",
@@ -1003,7 +1209,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00024-01-000-03",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[130]",
@@ -1011,6 +1217,22 @@
             "citations[136]",
             "citations[141]",
             "citations[146]",
+            "citations[154]",
+            "citations[173]",
+            "citations[174]",
+            "citations[175]",
+            "citations[176]",
+            "citations[177]",
+            "citations[178]",
+            "citations[179]",
+            "citations[180]",
+            "citations[181]",
+            "citations[182]",
+            "citations[183]",
+            "citations[184]",
+            "citations[241]",
+            "citations[242]",
+            "citations[243]",
             "citations[34]",
             "citations[35]",
             "citations[36]",
@@ -1120,6 +1342,8 @@
             14,
             15,
             16,
+            17,
+            18,
             19,
             20,
             21,
@@ -1151,7 +1375,7 @@
             "coverage[12]": {
               "page": 36,
               "target": "合資格病房（F00024）",
-              "record_sha256": "bc730bdfe63e851dc326652cdefaa4f66f068d2863c697c4f39690107beb0ee3"
+              "record_sha256": "5246fab96ac6f86d748819d8644cc8b0a151c8f52c5bf614bdcbffbae66c1b25"
             },
             "coverage[17]": {
               "page": 36,
@@ -1161,32 +1385,32 @@
             "coverage[23]": {
               "page": 36,
               "target": "病房及膳食（F00024）",
-              "record_sha256": "a577ac60adf88fbe273bed054db918a7bbcb1cdfbf81920c55a63d2b406c6e4a"
+              "record_sha256": "6cb2ab0fb75171b590803d0b43109bbc01f1b6ac212b954c442983994627ab8d"
             },
             "coverage[29]": {
               "page": 36,
               "target": "主診醫生巡房費（F00024）",
-              "record_sha256": "ce29bc39ee910425c31918d26e83ae1152dd48929c35879266b322af1866e271"
+              "record_sha256": "e8510387de261564e05c3f67aa1b4c7cbf85e34ae6756761fafdf81c97a0dcf0"
             },
             "coverage[35]": {
               "page": 36,
               "target": "住院或日間手術前後門診（F00024）",
-              "record_sha256": "73b1deaf020bfb60b6338cbb555f9655c4d8c3ce6968c6fda3e186ab2af60c7a"
+              "record_sha256": "bb4e6a6417a94eab6333a30c1dcb0d120fbe0e10080ed1196ff3318d84a39c6f"
             },
             "coverage[45]": {
               "page": 36,
               "target": "外科醫生費（F00024）",
-              "record_sha256": "70ac03b339f32a2b07f797bee5e5f5d5da7ca40792b1fdbac44218529dc65e4a"
+              "record_sha256": "fed36246ebc13eff249275bf134b4d4fc46ca6b3be8720cde10398fa1e231b4f"
             },
             "coverage[50]": {
               "page": 37,
               "target": "大灣區指定醫院指定手術現金（F00024）",
-              "record_sha256": "4cfc78775d65df2b6dfeb29d02c0dd8f58011bf999128d51f7edbb3d769058f3"
+              "record_sha256": "ef38480dff5724df76452a828a6c4c94febbc020623e0b39a90798136f7fd90e"
             },
             "coverage[56]": {
               "page": 36,
               "target": "專科醫生費（F00024）",
-              "record_sha256": "17feac782758ccfd0b32ee2a50e5c32e7bedf4ad088a001f6e2cc809404a58a0"
+              "record_sha256": "1db3082ed634bac0882a3459b00bde331365cdd3023f8cc6a73505ac7d7768e2"
             },
             "coverage[66]": {
               "page": 37,
@@ -1201,62 +1425,62 @@
             "coverage[77]": {
               "page": 36,
               "target": "手術室費（F00024）",
-              "record_sha256": "88085ca6ed6607ebdd6d014d6a1fa92713d52d39e46243b8b1ffcc0159277930"
+              "record_sha256": "911246b1f0cecb6c28ac47c4fe00b26895b26b4ce730ab97b44ebc91796501ce"
             },
             "coverage[83]": {
               "page": 36,
               "target": "深切治療（F00024）",
-              "record_sha256": "cc9ae6b092929b443096335c5c6f738461af43a35affcc555417073310448fad"
+              "record_sha256": "f6674b03fbd531efff282b9d6549df8a51294f5b64ac34a184aeea99feeaca35"
             },
             "coverage[88]": {
               "page": 37,
               "target": "第二次索償現金（F00024）",
-              "record_sha256": "720a1b4bafde09d8d3b3221e8e142a08f9421c506be04a18940e498d866d18c2"
+              "record_sha256": "70e543d29c842ff7519510be617ac546289829a86509a2f639d2b286648c344f"
             },
             "coverage[94]": {
               "page": 36,
               "target": "精神科治療（F00024）",
-              "record_sha256": "bc93f1c1b9ddb781fde06386068995bb48f708a57a0d43bba032656ce650ea5e"
+              "record_sha256": "d28d70578944863eadcb9e7358148fc4e1b41e0c8be4fc4b32e05770c7270991"
             },
             "coverage[99]": {
               "page": 37,
               "target": "術後家中看護（F00024）",
-              "record_sha256": "82ee22b6debe3251d280478e80a9630c3a56dab7c6e573bc9c36124351deb16e"
+              "record_sha256": "a1a12f8f9e9b6e5c4287c6e26b8afe3253ff60a97c1da63e4af5f95cd9f8194f"
             },
             "coverage[105]": {
               "page": 36,
               "target": "訂明診斷成像檢測（F00024）",
-              "record_sha256": "e7592e148ca17d777067aee567895ec35353213b19fc66c8b7cf9a9307c03c44"
+              "record_sha256": "3c917d172957d398a58210272ddb22bc24b354eb6d909a77fd7f95533b8e4848"
             },
             "coverage[111]": {
               "page": 36,
               "target": "訂明非手術癌症治療（F00024）",
-              "record_sha256": "962eedd1e479a090e46ec9d286743371c675a2bc3fa6caa14917781ba9bb535f"
+              "record_sha256": "1ff5fcacb1ec76cb410853ac1157f143ba4bcca7fb0d70b102251ba4dc5ef53e"
             },
             "coverage[116]": {
               "page": 37,
               "target": "醫療事故身故賠償（F00024）",
-              "record_sha256": "5362379b4984cac1dbd222b8cbe8c146d6eb2f42e9c38d159b70a55f03a15cf1"
+              "record_sha256": "285d8b1208de45401952c5a4e7b6c11844e574b5713253be2c7ad1e4b73d4094"
             },
             "coverage[121]": {
               "page": 37,
               "target": "門診腎透析（F00024）",
-              "record_sha256": "c2f6a3ed8eed0d15d44d02472a7b68e77e126028859497d648ba2dedef47e020"
+              "record_sha256": "d9a3ee8713bb104dc568ed34f4570d9a0441a76931434426136d2f993625ea86"
             },
             "coverage[126]": {
               "page": 37,
               "target": "陪床費（F00024）",
-              "record_sha256": "471de46471c71d33899067d1ce0a004eeb676f947560afded05f8b686a7f37df"
+              "record_sha256": "60dc4293677fa1017e9b8c1f9922f7f8ba210bcd697bd19c94e1b7dc477ac3e6"
             },
             "coverage[132]": {
               "page": 36,
               "target": "雜項開支（F00024）",
-              "record_sha256": "1c00f07bbbbe5f24eefda55c7cfe5f02a070bd3f17cf1859ef1b8c875f260e34"
+              "record_sha256": "d6d0d381d32a8aa1d4b389d241cbbf59241b9043b6c29be4d64b6ec7f4ffb430"
             },
             "coverage[138]": {
               "page": 36,
               "target": "麻醉科醫生費（F00024）",
-              "record_sha256": "c3873bbd8a490d3bc107019097b93093d612386dff3c775a4c9bf57f07b41fcc"
+              "record_sha256": "64fcae6d25afafde7475ef2ade6058b1bef29db80e613ddc5be7d5c9d5aa912e"
             },
             "citations[34]": {
               "page": 16,
@@ -1311,7 +1535,7 @@
             "citations[44]": {
               "page": 28,
               "target": "key_terms[25]",
-              "record_sha256": "2eca11c9305aaec764963b3748507e7632d40f29b16eb9626b0ea29c788b5a98"
+              "record_sha256": "e2027fa67e4d95433c71a0a58339452e03b4fddd91cfd28eac5e6e0e1a1d2b25"
             },
             "citations[45]": {
               "page": 37,
@@ -1462,6 +1686,86 @@
               "page": 35,
               "target": "coverage[99]",
               "record_sha256": "9a738cea625f67b97339fee7821eea583ec269ef411d25d64481e6bfd4bee02b"
+            },
+            "citations[154]": {
+              "page": 28,
+              "target": "coverage[12]",
+              "record_sha256": "afb856fbb1b2bb58d67445d0616ed7676a52473096cdcbe8e529630b0c371424"
+            },
+            "citations[173]": {
+              "page": 16,
+              "target": "coverage[23]",
+              "record_sha256": "9cb4eabc892746cddbbae3da586d0d9c64d229973432e211b2dd8d90dc038b0e"
+            },
+            "citations[174]": {
+              "page": 17,
+              "target": "coverage[29]",
+              "record_sha256": "79d0a4f73ab5b83f4610250dd485f8d94c26395cbe8d4876b8aa0f1cf110b1bc"
+            },
+            "citations[175]": {
+              "page": 18,
+              "target": "coverage[35]",
+              "record_sha256": "992d8e1d1509fa8ec60a44369222bfaf98a327d2998c282c8f8b9b5ac65732b6"
+            },
+            "citations[176]": {
+              "page": 17,
+              "target": "coverage[45]",
+              "record_sha256": "30b51a6a7caf220c3f3aa2f5e04871e2c583f9e30d19414a86adaedc38d208e9"
+            },
+            "citations[177]": {
+              "page": 17,
+              "target": "coverage[56]",
+              "record_sha256": "d7a5b818cd847a5e1f974da24ff963afcf59aa0deb71b58c47c4eb3415945ee6"
+            },
+            "citations[178]": {
+              "page": 17,
+              "target": "coverage[77]",
+              "record_sha256": "1389039bd9ffc6cb224a914c3907c26b17bebf96fb2125fbe59a531f00891262"
+            },
+            "citations[179]": {
+              "page": 17,
+              "target": "coverage[83]",
+              "record_sha256": "477376e6be9d27f4f46ea656bd0dfd1188adeb57efb850b35ba461086a1a6923"
+            },
+            "citations[180]": {
+              "page": 18,
+              "target": "coverage[94]",
+              "record_sha256": "38d93f7e916f30dc765b3f2703f483efa2d2500a07db8b40223d46cecf2eae00"
+            },
+            "citations[181]": {
+              "page": 18,
+              "target": "coverage[105]",
+              "record_sha256": "c1ec6710f96b36f0e1f46c0482df26b7f579eb444ba51135437bd73ca5d2b624"
+            },
+            "citations[182]": {
+              "page": 18,
+              "target": "coverage[111]",
+              "record_sha256": "234e0c074c9ea96168beceedf318fb2717e1a6bf6b2d8cb2b9b60c94a1ef3921"
+            },
+            "citations[183]": {
+              "page": 16,
+              "target": "coverage[132]",
+              "record_sha256": "cea62a206353c780e2a5da7f68275bf13ae1f48418eb910cb876dc5f3f5652da"
+            },
+            "citations[184]": {
+              "page": 17,
+              "target": "coverage[138]",
+              "record_sha256": "10ceaa19654e547c9a5fc914ade503d7c0549020bbe60fadee47f97c5c4e0cc1"
+            },
+            "citations[241]": {
+              "page": 30,
+              "target": "coverage[50]",
+              "record_sha256": "1ce84405459bfab50281093dc2f234b47ddbdf32ddcc9298d549d888d958129d"
+            },
+            "citations[242]": {
+              "page": 35,
+              "target": "coverage[121]",
+              "record_sha256": "9ba74f18b33d125ca12b6a2de029ed31eca90e096d8a0be0a2a29fb045687740"
+            },
+            "citations[243]": {
+              "page": 35,
+              "target": "coverage[126]",
+              "record_sha256": "f3241c2c09670c36c928d0ce67d5a8c467c059f645d4f81d6fe6aa733ee8e249"
             }
           }
         },
@@ -1475,7 +1779,7 @@
           "plan_effective_date": null,
           "version": "F00024-01-000-03 兩頁公司原表",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[72]",
@@ -1516,7 +1820,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00024-01-000-03",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[71]",
@@ -1568,7 +1872,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-01-000-03",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[100]",
@@ -1588,6 +1892,24 @@
             "citations[142]",
             "citations[147]",
             "citations[148]",
+            "citations[155]",
+            "citations[185]",
+            "citations[186]",
+            "citations[187]",
+            "citations[188]",
+            "citations[189]",
+            "citations[190]",
+            "citations[191]",
+            "citations[192]",
+            "citations[193]",
+            "citations[194]",
+            "citations[195]",
+            "citations[196]",
+            "citations[233]",
+            "citations[234]",
+            "citations[244]",
+            "citations[245]",
+            "citations[246]",
             "citations[76]",
             "citations[77]",
             "citations[78]",
@@ -1685,6 +2007,8 @@
             14,
             15,
             16,
+            17,
+            18,
             19,
             20,
             21,
@@ -1718,7 +2042,7 @@
             "coverage[13]": {
               "page": 38,
               "target": "合資格病房級別（半私家）（F00030）",
-              "record_sha256": "9c6f342a928677d86e7138f53aeaf1a31028a1290f27c37552f8d129fc53a27f"
+              "record_sha256": "ce646fcc2b968269083306a9bd53ef1009455ba75e825d0ae03741e2ee869a1f"
             },
             "coverage[18]": {
               "page": 38,
@@ -1728,42 +2052,42 @@
             "coverage[24]": {
               "page": 38,
               "target": "病房及膳食（半私家）（F00030）",
-              "record_sha256": "958c5003b9ab2ce3eb5494d4a5cd2ffef7b06638931a6cbe26178b6dc7fd966d"
+              "record_sha256": "f0af9d22f069ac0fb326d7075deee6d23eba4ed4c21f08af6dd884ed3c2d521a"
             },
             "coverage[30]": {
               "page": 38,
               "target": "主診醫生巡房費（半私家）（F00030）",
-              "record_sha256": "6e7625827fb784acf0f6e3976a971851c57320b0364fded04dd93325bb12f9fc"
+              "record_sha256": "2042ca80f25fb4392cf9b223ebdfdb09aa2b00347896fba72c35a5c317652861"
             },
             "coverage[36]": {
               "page": 38,
               "target": "住院或日間手術前後門診（半私家）（F00030）",
-              "record_sha256": "667a92a0f09bb11bb1cdbbdeb933e4ee6af917c1ae7d49ccacbbd32cfa4dc9a5"
+              "record_sha256": "6e232c851c8e6282559564a45772768259a8a912e76731ed10bc0207d4146a54"
             },
             "coverage[40]": {
               "page": 39,
               "target": "器官捐贈者保障（半私家）（F00030）",
-              "record_sha256": "e5964319e1c22aa64e3cdb43bb3ef5e78a96e6c09ddf3cf97147a7595fc364da"
+              "record_sha256": "e3e97137da4dd5d2a3f08f1e2770fca6e281c8166c5dc565468c2d33eb8a1e1a"
             },
             "coverage[46]": {
               "page": 38,
               "target": "外科醫生費（半私家）（F00030）",
-              "record_sha256": "079882381c7fc480bbed231e31a3b0912e6aca6e63c3a0baa908fb713ab4fb16"
+              "record_sha256": "4b5b557d50b840f1aa3798368de9233c0333e51acb4cde55995b658e0190ab4a"
             },
             "coverage[51]": {
               "page": 39,
               "target": "大灣區指定醫院指定手術現金（半私家）（F00030）",
-              "record_sha256": "0457c2d23b79cb0225fc06c0230b41057afbe98426f0857809c238f03632b7da"
+              "record_sha256": "c3210dd6f50156d24e9a4608a3a403ee5b9699457b3c9beae1d40be46007dca5"
             },
             "coverage[57]": {
               "page": 38,
               "target": "專科醫生費（半私家）（F00030）",
-              "record_sha256": "b5d659169eef375cbdec089ef14ce0c22c5d1103e7bdc72c20d9f76ecc52e64d"
+              "record_sha256": "c80354cae435ae8e39aff7a49bfa9318049f2c2add4330cae84db88bee726a01"
             },
             "coverage[61]": {
               "page": 39,
               "target": "復康治療（半私家）（F00030）",
-              "record_sha256": "8f123e5ee04fe4ec92cd6e08b32c22d99c091b1c6d310b25706f033aa1cc7c5f"
+              "record_sha256": "7afe653cbe311fb46592aa19a3a34faa7bb01e3daf80748682a9a33318b7998f"
             },
             "coverage[67]": {
               "page": 39,
@@ -1778,62 +2102,62 @@
             "coverage[78]": {
               "page": 38,
               "target": "手術室費（半私家）（F00030）",
-              "record_sha256": "68759805b6272c229ea50a8e1c1dbfeba85a97f0a3ba828b338251a431148560"
+              "record_sha256": "fc1936682e0ccd3bcb520603ae843a21fcdd3cde0969683f5cc2443aa8623c73"
             },
             "coverage[84]": {
               "page": 38,
               "target": "深切治療（半私家）（F00030）",
-              "record_sha256": "df59c57eb6dd3a84a83caffbb0bc2062723223d28f54e420ccb36494d8b0506f"
+              "record_sha256": "f7729c2f42d7da1f4853fb69d01ddd2ec38d88be069ec1afaa5d70348445579f"
             },
             "coverage[89]": {
               "page": 39,
               "target": "第二次索償現金（半私家）（F00030）",
-              "record_sha256": "426a5ea8dfd297475ecc8704bda18e60bfd089179cea4fda055e5401e9a4520d"
+              "record_sha256": "dcc6aeee4e1f36d0b7df7d362ee10e994d8d6d9afb6f5b7864e171ca8479b22f"
             },
             "coverage[95]": {
               "page": 38,
               "target": "精神科治療（半私家）（F00030）",
-              "record_sha256": "e5b035f76a49665c7a6aed157ef1d820816066801ce47180929a897db8f5cc5b"
+              "record_sha256": "b344da8b08fd194166d8739ab5744a9c34b02894fca1885e23f4ad4e97c2d723"
             },
             "coverage[100]": {
               "page": 38,
               "target": "術後家中看護（半私家）（F00030）",
-              "record_sha256": "f2358b2fd9e1063893a88f1637d4b3b4b48eae286a739d680a015f6d2281d922"
+              "record_sha256": "88507f9fb246f4b1694ecbeb3ef4356cf918179ecc2ffea3a57a80d973adbdd6"
             },
             "coverage[106]": {
               "page": 38,
               "target": "訂明診斷成像檢測（半私家）（F00030）",
-              "record_sha256": "69064b15e0ac2999daa17cf9800c4a175c471ec8676d5a81f70036a8c2804a30"
+              "record_sha256": "491bc05ead32411e0278ddfa064b31f5c74bbf40bc18fa96633981b0d2ae7884"
             },
             "coverage[112]": {
               "page": 38,
               "target": "訂明非手術癌症治療（半私家）（F00030）",
-              "record_sha256": "edd000197cb2f06094476a64d7d1345442173feaccd11c1c86ec767e80a199ef"
+              "record_sha256": "5cf41e820e9a63b82ad2a0d3861a3f3998e26bc9d11ccfc9f11b4323af6e3eb5"
             },
             "coverage[117]": {
               "page": 39,
               "target": "醫療事故身故賠償（半私家）（F00030）",
-              "record_sha256": "42ee7cf1db2936d6e7488d2489268ada1b094eef568e9e41919d280d1d5f59cb"
+              "record_sha256": "6df87934d58fcee00563ef7f51da468dac6d96889f1d85c3b06f8c6140a733cc"
             },
             "coverage[122]": {
               "page": 39,
               "target": "門診腎透析（半私家）（F00030）",
-              "record_sha256": "44ae64f33d0dceea101d23e6bcc193c4454f6af9463f6acf11949f7b21b60018"
+              "record_sha256": "e6f95c53768e4e73823d2ff5031969e9a806ec0d40da1fc62f7ce228c000d7db"
             },
             "coverage[127]": {
               "page": 38,
               "target": "陪床費（半私家）（F00030）",
-              "record_sha256": "c32adfdcc7b64effbe1939fa7a770443b2d89564e91ab3fefe40412074a28d76"
+              "record_sha256": "3831ab55262bc6c18cbcf2729a36fc3739a8ff591c1800408cf12980806a1979"
             },
             "coverage[133]": {
               "page": 38,
               "target": "雜項開支（半私家）（F00030）",
-              "record_sha256": "e8f6bc706409011f0b141f0c68cf8d8ce61a34d5d3c91a225ae7ee12a589a6f9"
+              "record_sha256": "1e93418c2e6fa86a1d2fcc9a8739871a2f87d2ea186377be7325a685530d5150"
             },
             "coverage[139]": {
               "page": 38,
               "target": "麻醉科醫生費（半私家）（F00030）",
-              "record_sha256": "3cfff19e1538694780e8608803fc23cdea80c7ef9526d253921b6bbd646f2b6a"
+              "record_sha256": "a48e8c7dd852b77919950d6db79455b5383d3ea7a41787c657a5653fa4e786b3"
             },
             "citations[76]": {
               "page": 16,
@@ -1888,7 +2212,7 @@
             "citations[86]": {
               "page": 28,
               "target": "key_terms[48]",
-              "record_sha256": "ea8f855e5d54172f9bae70dce535f5f8d25bc33f3e38d82d81ce375b3327a3b0"
+              "record_sha256": "7a0547e70db246377c23df9565d3c20f8ff54a91c6576510e9ba1825dbce6fde"
             },
             "citations[87]": {
               "page": 29,
@@ -2034,6 +2358,96 @@
               "page": 39,
               "target": "coverage[100]",
               "record_sha256": "55cbf3a6ac82279bc59489be8616a796a6c1f551a6bb3e7c97cf151147693efd"
+            },
+            "citations[155]": {
+              "page": 28,
+              "target": "coverage[13]",
+              "record_sha256": "930409b941b1cbd2eb50bb5bb3cb477810a5745c67032b434752f72a8d484177"
+            },
+            "citations[185]": {
+              "page": 16,
+              "target": "coverage[24]",
+              "record_sha256": "59512479d69a6b9e8758249ba9892edb8116cc3a340ebc15db560d28ca0d1d4e"
+            },
+            "citations[186]": {
+              "page": 17,
+              "target": "coverage[30]",
+              "record_sha256": "42cbec32b508a1065973d4db3746b018644742fdcbb540596d144aac654cff57"
+            },
+            "citations[187]": {
+              "page": 18,
+              "target": "coverage[36]",
+              "record_sha256": "8b839908f9e5f7ec13c4650b7b1eaacc26ca4f2c0b5102bbffa74135132b46a8"
+            },
+            "citations[188]": {
+              "page": 17,
+              "target": "coverage[46]",
+              "record_sha256": "d29054fb50331ee527368110d978e7da1486f34b944f7a19e4a3eb456249b25d"
+            },
+            "citations[189]": {
+              "page": 17,
+              "target": "coverage[57]",
+              "record_sha256": "2ceb393ac96bf969af3587d620fdeb64ba04d427b8efb6356e1c4d924943643b"
+            },
+            "citations[190]": {
+              "page": 17,
+              "target": "coverage[78]",
+              "record_sha256": "558ff6195d36185a0487f5f79cb8d2f6b5afbd9aa9a85b9a11949f7528f46ba6"
+            },
+            "citations[191]": {
+              "page": 17,
+              "target": "coverage[84]",
+              "record_sha256": "7e58142096802086a227219998792582d206c3fe04cf6182003b3ae7cc7d7626"
+            },
+            "citations[192]": {
+              "page": 18,
+              "target": "coverage[95]",
+              "record_sha256": "5501912710fa13510832627bca36f9d852afdfe225e327a7b8a086ac77316837"
+            },
+            "citations[193]": {
+              "page": 18,
+              "target": "coverage[106]",
+              "record_sha256": "033c61047965e36f1053817ae0d9c34c809abba72e9421d05eba70bbd46f8e4d"
+            },
+            "citations[194]": {
+              "page": 18,
+              "target": "coverage[112]",
+              "record_sha256": "ecc34a3eed230e24562df6b28009e9a6448273e8e9a0b6201ea162715dd289e8"
+            },
+            "citations[195]": {
+              "page": 16,
+              "target": "coverage[133]",
+              "record_sha256": "c2c9e605f5a5ab3d20d9ea90e902f8328bfcc2a68f5e9ff6a0f87258acb13f73"
+            },
+            "citations[196]": {
+              "page": 17,
+              "target": "coverage[139]",
+              "record_sha256": "69ceba8e0c639f7ca1be55dbe9b2648891e1eaf4d73bc44fec2ad30119857d24"
+            },
+            "citations[233]": {
+              "page": 30,
+              "target": "coverage[40]",
+              "record_sha256": "a03431797db9695beadda5da55d22105496eb51da04b6f41489c02f5ff2466da"
+            },
+            "citations[234]": {
+              "page": 31,
+              "target": "coverage[61]",
+              "record_sha256": "9b78f4cfe3b7ec75e6dcfb4e81c96cbad52db696e476d20a406678539a41d573"
+            },
+            "citations[244]": {
+              "page": 33,
+              "target": "coverage[51]",
+              "record_sha256": "ac08f9764152cc6992ab545d6615a88b653e77f8883c2caca0527be517344df5"
+            },
+            "citations[245]": {
+              "page": 31,
+              "target": "coverage[122]",
+              "record_sha256": "02397122146d2e955d9b08043ede3276d973fd055a910428c803a2a8f19a4d2f"
+            },
+            "citations[246]": {
+              "page": 30,
+              "target": "coverage[127]",
+              "record_sha256": "e5209c4b1bcf6a4f6ff1f08508af557e041b5e5ee29b4eb088321a44c8c1ea28"
             }
           }
         },
@@ -2047,7 +2461,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-01-000-03",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[113]",
@@ -2099,7 +2513,7 @@
           "plan_effective_date": null,
           "version": "F00030 四級-03 八頁公司原表",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[114]",
@@ -2182,7 +2596,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-01-001-03",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[133]",
@@ -2190,6 +2604,25 @@
             "citations[143]",
             "citations[149]",
             "citations[150]",
+            "citations[156]",
+            "citations[159]",
+            "citations[197]",
+            "citations[198]",
+            "citations[199]",
+            "citations[200]",
+            "citations[201]",
+            "citations[202]",
+            "citations[203]",
+            "citations[204]",
+            "citations[205]",
+            "citations[206]",
+            "citations[207]",
+            "citations[208]",
+            "citations[235]",
+            "citations[236]",
+            "citations[247]",
+            "citations[248]",
+            "citations[249]",
             "citations[97]",
             "coverage[101]",
             "coverage[107]",
@@ -2217,14 +2650,21 @@
             "coverage[90]",
             "coverage[96]",
             "coverage[9]",
+            "key_terms[49]",
             "key_terms[59]",
             "source_urls[13]",
             "vhis-plans.json:F00030-01-001-03.plan_doc_url",
             "vhis-wording.json:F00030-01-001-03"
           ],
           "pages": [
+            16,
+            17,
+            18,
+            28,
             30,
+            31,
             32,
+            33,
             38,
             39
           ],
@@ -2246,7 +2686,7 @@
             "coverage[14]": {
               "page": 38,
               "target": "合資格病房級別（半私家連附加）（F00030）",
-              "record_sha256": "aba83793c5b2272ec5589fc880c0c0f0472979f8373417d5b04e5b38011c685f"
+              "record_sha256": "07e9e5fec04b8b8917522a242e847e1c2887b35cc3b1478e2af1ba56d8a62f16"
             },
             "coverage[19]": {
               "page": 38,
@@ -2256,42 +2696,42 @@
             "coverage[25]": {
               "page": 38,
               "target": "病房及膳食（半私家連附加）（F00030）",
-              "record_sha256": "93c54ca26a5f90504a7df811a810212ceb4b0a6d155b95e256c990f7e72b80df"
+              "record_sha256": "0b373343f1b9f85ff2e33ec698ed4e5060fdabc5209eb852db1072cb89d0302c"
             },
             "coverage[31]": {
               "page": 38,
               "target": "主診醫生巡房費（半私家連附加）（F00030）",
-              "record_sha256": "273b249f1dfc51b8dfea2bbb36d0b29ce405d57fdf532a496be8106e32aa3edb"
+              "record_sha256": "193acc4f1b376ec053864f1424e3d525dbd19647a2f7e72cd4caa9e22c0d4ea8"
             },
             "coverage[37]": {
               "page": 38,
               "target": "住院或日間手術前後門診（半私家連附加）（F00030）",
-              "record_sha256": "1a3597e95567c12187403999803507f21f41a92fd4eb51442490b90ff4cc15ca"
+              "record_sha256": "8172d848958089b20f3a9b55049b5b0c499bd6ca78f90377378962abafa253c8"
             },
             "coverage[41]": {
               "page": 39,
               "target": "器官捐贈者保障（半私家連附加）（F00030）",
-              "record_sha256": "95865c4b30189c0ca5fd420db80fd311d6d6560ca960068866579c5e9d7de921"
+              "record_sha256": "d6afa084b900466095ea6bcea3e754471a06f30d2c9be7c8eda6ec9e72ed8499"
             },
             "coverage[47]": {
               "page": 38,
               "target": "外科醫生費（半私家連附加）（F00030）",
-              "record_sha256": "6e2d3bec4be1a43df110b8b9964fe8a7ffb1dbdf774b2740c792233a241dc2b9"
+              "record_sha256": "69faeaf8e325f617728aa271e8463bf4e312d20aceefaebaf6f3b66cfb13892b"
             },
             "coverage[52]": {
               "page": 39,
               "target": "大灣區指定醫院指定手術現金（半私家連附加）（F00030）",
-              "record_sha256": "e6216c353b75cce659d44654f29ffbc533fe4127cad384185dfebdf8215208fd"
+              "record_sha256": "3141cdd7ca20bdacf29a45168c62c5e7128280e40bc8dc7c1166287cb800f386"
             },
             "coverage[58]": {
               "page": 38,
               "target": "專科醫生費（半私家連附加）（F00030）",
-              "record_sha256": "f569fe473b6f8cfb8ca13843a7246f24e297a8102318f667264aa4b6335ad979"
+              "record_sha256": "94cd84256dd36bd33631dfb16e131abfbda2951d9b2ed808fb0d7e3c6ff33bda"
             },
             "coverage[62]": {
               "page": 39,
               "target": "復康治療（半私家連附加）（F00030）",
-              "record_sha256": "ac67f146b00a42fba870855354a4d2c2cb0991a66d9fba9dd48e4a3953b3b5ad"
+              "record_sha256": "8d658b0bf900242913d8520adecf38889ba915351369e04ed5e10b2f93880929"
             },
             "coverage[68]": {
               "page": 39,
@@ -2306,62 +2746,62 @@
             "coverage[79]": {
               "page": 38,
               "target": "手術室費（半私家連附加）（F00030）",
-              "record_sha256": "e30a3a27576192566464026b82fee1793d91b9998e939b941e1821e7654dae88"
+              "record_sha256": "6f7ae500c71f680a096d33f1792f93ad948cc5907ced37de229b7b27622f2b65"
             },
             "coverage[85]": {
               "page": 38,
               "target": "深切治療（半私家連附加）（F00030）",
-              "record_sha256": "abe082a8d7455427c97a980d555ac30832c77e34d100457202ad126f84667518"
+              "record_sha256": "6315526e61b2a7f60ff8dbeebc6c22ed213e8510e4ab91985e8ff4646885a232"
             },
             "coverage[90]": {
               "page": 39,
               "target": "第二次索償現金（半私家連附加）（F00030）",
-              "record_sha256": "3170b053c73285bf28d7dbeb95508f39e46e4ddc325cf35d7e9756bbfa5a9086"
+              "record_sha256": "d2c9c5b0fe500b12a7854985825a12892b4b300273170faeb10081948107e88f"
             },
             "coverage[96]": {
               "page": 38,
               "target": "精神科治療（半私家連附加）（F00030）",
-              "record_sha256": "7ab31bd0e05300524ceb722efe06ae55d1579be8d666e3495571157f127d91e4"
+              "record_sha256": "93c4ff1b0869b73be83c2e1fc5d29df06eef8bc4dcd3bc2e9eb17446128fc914"
             },
             "coverage[101]": {
               "page": 38,
               "target": "術後家中看護（半私家連附加）（F00030）",
-              "record_sha256": "92922a023102c40f9fd972354f35d95459b7f0d376fb9f69982970221e84ca2c"
+              "record_sha256": "508a9b298a8e09c6e4e8d58beb4c39de8e63c30673d1c7dfe0ea2173ab2962b5"
             },
             "coverage[107]": {
               "page": 38,
               "target": "訂明診斷成像檢測（半私家連附加）（F00030）",
-              "record_sha256": "fbd9abfdd848b3cbf3cd0b9c59c2b59de842dbcbe715990f98d02b74c4180574"
+              "record_sha256": "0702ea13219ae37745e1e580fb019b1cdbe500aa2a78e6801cdc56f7c4e87f1b"
             },
             "coverage[113]": {
               "page": 38,
               "target": "訂明非手術癌症治療（半私家連附加）（F00030）",
-              "record_sha256": "a2890af2f7d97fbb277d73b21c1e976c3e06c16256483672caa3f76c386e5922"
+              "record_sha256": "8a1a3ee0435ed03595f46f986b6137ab8a47644d8649d93053f200c7392df9b1"
             },
             "coverage[118]": {
               "page": 39,
               "target": "醫療事故身故賠償（半私家連附加）（F00030）",
-              "record_sha256": "27051a34b652cdfeac9c205410a41b7eccf1da03f7953c8758ea205b9c60bc34"
+              "record_sha256": "dd8d12f160d20a4be1c04069495767085b27f07e650d4701cbb49c88f7638074"
             },
             "coverage[123]": {
               "page": 39,
               "target": "門診腎透析（半私家連附加）（F00030）",
-              "record_sha256": "0cafcbf204b023711c3fb3e95e0a48462fa8d1aeeadad97a59134d4f5bbd655f"
+              "record_sha256": "b4012e32d6087cc9d4b2df979d454855e25e527e405070751f1abaeedb897070"
             },
             "coverage[128]": {
               "page": 38,
               "target": "陪床費（半私家連附加）（F00030）",
-              "record_sha256": "bef8c8365ae87e5376dccb5b460c87403567e7a19c4ae696d7644a0a8dff6d3b"
+              "record_sha256": "b3e807b12bd166fdf3b067b76439967cbafd6bf9ae01f25fd72503fef6124e07"
             },
             "coverage[134]": {
               "page": 38,
               "target": "雜項開支（半私家連附加）（F00030）",
-              "record_sha256": "c1c0ea12a8e25c27dcdc134ecd5d4011b20ac2202352a87a9c47020a74666318"
+              "record_sha256": "12792154b3a3999097518b5cc2f53d0a1e06192a75f33223a97a3130c89cbc54"
             },
             "coverage[140]": {
               "page": 38,
               "target": "麻醉科醫生費（半私家連附加）（F00030）",
-              "record_sha256": "9d84018f379cf860b457bbe455123b435861336b3ab5187761e5f538dd2b43f2"
+              "record_sha256": "862603f4cae2e231f04bda2012a81842baf06b8a7002e4b6bc0bf798ce9faece"
             },
             "citations[97]": {
               "page": 39,
@@ -2392,6 +2832,101 @@
               "page": 39,
               "target": "coverage[101]",
               "record_sha256": "8f91db857893f6ab91a8027600a264bd6c96f4505f0ed1ec4712248f6c308566"
+            },
+            "citations[156]": {
+              "page": 28,
+              "target": "coverage[14]",
+              "record_sha256": "daea7b8ce1705e8c043f6018d13dcb9af4e16f24ec8f280cb97888e32b8f302b"
+            },
+            "citations[159]": {
+              "page": 38,
+              "target": "key_terms[49]",
+              "record_sha256": "98b41d9627507d02ba384555e06a57c4378f874af1063bb0e2f9793e85bf32f8"
+            },
+            "citations[197]": {
+              "page": 16,
+              "target": "coverage[25]",
+              "record_sha256": "ce9756ce1e330e702f2e42c9e38f521cbfcdefdb4ff8d8de9e25c6345bb9a749"
+            },
+            "citations[198]": {
+              "page": 17,
+              "target": "coverage[31]",
+              "record_sha256": "3f3539f409441be744420d32fc6bdc39c16dd6131851855a14fe5e4a7fb1825c"
+            },
+            "citations[199]": {
+              "page": 18,
+              "target": "coverage[37]",
+              "record_sha256": "c19d03605f56d2eee125d8e9b49c9390dd83aa9753a592c4b650becc0a6c79b1"
+            },
+            "citations[200]": {
+              "page": 17,
+              "target": "coverage[47]",
+              "record_sha256": "90d6679bf2dc86d8c24f425e424cddfd30f864b2aca459e7fd9d3844d23ab384"
+            },
+            "citations[201]": {
+              "page": 17,
+              "target": "coverage[58]",
+              "record_sha256": "7e75c964045027be95994c26b65921fd62e2592712d27b71f845b06888d8a981"
+            },
+            "citations[202]": {
+              "page": 17,
+              "target": "coverage[79]",
+              "record_sha256": "56699c56e100f3c8e95eac7b9d58b36314936e40640e688a1ce35b7550323a56"
+            },
+            "citations[203]": {
+              "page": 17,
+              "target": "coverage[85]",
+              "record_sha256": "83739df92bbbd2a0ebbbafaafc98594b33ab442ee6337db95be5c8cad6d3e62b"
+            },
+            "citations[204]": {
+              "page": 18,
+              "target": "coverage[96]",
+              "record_sha256": "0762bb61dbc0e375f75293e2d34389fcd5d83ba2f6d7eef0c534672926b92f03"
+            },
+            "citations[205]": {
+              "page": 18,
+              "target": "coverage[107]",
+              "record_sha256": "fe0b1a46471067f4189d53402a97e2680632e28a99fb46c7fa7ba13d5941e182"
+            },
+            "citations[206]": {
+              "page": 18,
+              "target": "coverage[113]",
+              "record_sha256": "89024b90e6756b609992a26cc7b9cc4c5ce099bc7ff5f9f88fd8db321aec2ed6"
+            },
+            "citations[207]": {
+              "page": 16,
+              "target": "coverage[134]",
+              "record_sha256": "46e6cd387f6ca97f93611c352379be6e73366f7a906642fc210187e11569bf12"
+            },
+            "citations[208]": {
+              "page": 17,
+              "target": "coverage[140]",
+              "record_sha256": "b0a8cc439d48f6baa9f7d99fb5d0f6dc45ca14339a4ac9c3758c872abe380cc8"
+            },
+            "citations[235]": {
+              "page": 30,
+              "target": "coverage[41]",
+              "record_sha256": "19040ac4bf4a691e7e69774f3f67b459ecb08d545f103447570cc110f3cda7c6"
+            },
+            "citations[236]": {
+              "page": 31,
+              "target": "coverage[62]",
+              "record_sha256": "3f43f13dfcfec97a7cf60b09e162dad874f721b87e5654306adfafbdac0c9347"
+            },
+            "citations[247]": {
+              "page": 33,
+              "target": "coverage[52]",
+              "record_sha256": "17ed3944072cf5bc6dc197e4efcc5360217b422df4ef1d509e43cda6dfe414ba"
+            },
+            "citations[248]": {
+              "page": 31,
+              "target": "coverage[123]",
+              "record_sha256": "089b00ae54f2c46a9bf7cc05cb5652f170362a1da99de59d9c44990afb85e404"
+            },
+            "citations[249]": {
+              "page": 30,
+              "target": "coverage[128]",
+              "record_sha256": "47453a54f3f17d6511fc36101a896d51200cffbabf423b945e09b0766a42a89b"
             }
           }
         },
@@ -2405,7 +2940,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-01-001-03",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[118]",
@@ -2450,13 +2985,31 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-02-000-03",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[134]",
             "citations[139]",
             "citations[144]",
             "citations[151]",
+            "citations[157]",
+            "citations[209]",
+            "citations[210]",
+            "citations[211]",
+            "citations[212]",
+            "citations[213]",
+            "citations[214]",
+            "citations[215]",
+            "citations[216]",
+            "citations[217]",
+            "citations[218]",
+            "citations[219]",
+            "citations[220]",
+            "citations[237]",
+            "citations[238]",
+            "citations[250]",
+            "citations[251]",
+            "citations[252]",
             "coverage[102]",
             "coverage[108]",
             "coverage[10]",
@@ -2488,8 +3041,14 @@
             "vhis-wording.json:F00030-02-000-03"
           ],
           "pages": [
+            16,
+            17,
+            18,
+            28,
             30,
+            31,
             32,
+            33,
             38,
             39
           ],
@@ -2511,7 +3070,7 @@
             "coverage[15]": {
               "page": 38,
               "target": "合資格病房級別（私家）（F00030）",
-              "record_sha256": "a709b0ce2e0cb12ccfa9c004ef54061982885f540c0e9df9cadc769ae9eb75cd"
+              "record_sha256": "dea1565057822a9d0d02336abcff87b1751e8dca09c49e0877076f560e6c7eef"
             },
             "coverage[20]": {
               "page": 38,
@@ -2521,42 +3080,42 @@
             "coverage[26]": {
               "page": 38,
               "target": "病房及膳食（私家）（F00030）",
-              "record_sha256": "1b93e7c950ef921f2cbd48e22f2cbb5608a23bf32680dd4db17dad1931bee176"
+              "record_sha256": "b3dd3145f76a600e11134f28b2b687b4dc3c9cb4802cfbd70f4d9d0410f1aec6"
             },
             "coverage[32]": {
               "page": 38,
               "target": "主診醫生巡房費（私家）（F00030）",
-              "record_sha256": "0fa8078262240492d9e4c9ae69acedfee7264fee0c4ee115c9bb4e0c3e029e28"
+              "record_sha256": "37f199e31d34707f1b6b2287d4d1a8fe39454ed9b148afe9481fedd128675237"
             },
             "coverage[38]": {
               "page": 38,
               "target": "住院或日間手術前後門診（私家）（F00030）",
-              "record_sha256": "f2754166decbac4b28f9fe90bb95857f5201ea9f78b390bcf478c897b49dafd9"
+              "record_sha256": "264b10d4b943e10a0e1928975d41f4fded34315b101a5aab0cac51284f4b319b"
             },
             "coverage[42]": {
               "page": 39,
               "target": "器官捐贈者保障（私家）（F00030）",
-              "record_sha256": "e48b50e7a470d0cf9606462de683954589b522bf6ca0d26cd7cc91ae5b8fd09c"
+              "record_sha256": "f6e9c8da1cb5dd4de5d55d9278e5d63bf394799c246f5b7c317868af329053e7"
             },
             "coverage[48]": {
               "page": 38,
               "target": "外科醫生費（私家）（F00030）",
-              "record_sha256": "68de1be60dfcf4fe1779bb975acfea5b9b5890c45884d5d6333e4dc0622ef4b4"
+              "record_sha256": "9f5ce8a0f5b2d96a42a4f8a29959a98ee6d0e41f21f04fa6f7a5ec20a909e1af"
             },
             "coverage[53]": {
               "page": 39,
               "target": "大灣區指定醫院指定手術現金（私家）（F00030）",
-              "record_sha256": "b57c4fdf295e21b481bb979ae9b653ef3d6f1e4106f082e0cadd396c4b47bc88"
+              "record_sha256": "c27afb335aab30f25b423a7f83c3e4c50bb7ef61de86f037d7164d170cbd0aa5"
             },
             "coverage[59]": {
               "page": 38,
               "target": "專科醫生費（私家）（F00030）",
-              "record_sha256": "0962e828607d031f64418aa2d5c11c7558b474e88bf4ef29b9d834ff740e415c"
+              "record_sha256": "d37b2130b147698b8be4355fbea4d6d219a8e3cd12849eceb8abf47350bbe6cf"
             },
             "coverage[63]": {
               "page": 39,
               "target": "復康治療（私家）（F00030）",
-              "record_sha256": "28978da6a3c9dd3444193e0e1da6a529ed37deb15e614d7ec81ea98edcb74a11"
+              "record_sha256": "d075c64394ed93e55dd0fe98f2aee5c13abce150539d24dc674711576f1f0971"
             },
             "coverage[69]": {
               "page": 39,
@@ -2571,62 +3130,62 @@
             "coverage[80]": {
               "page": 38,
               "target": "手術室費（私家）（F00030）",
-              "record_sha256": "e8f78ec7330af641c14d075994a1a65398535d62d727fc499b5b51f2d1684bd9"
+              "record_sha256": "0c6bad44a5d58a9478740196f3bfbfc66ec49e249200a636cc73f97ee20074b9"
             },
             "coverage[86]": {
               "page": 38,
               "target": "深切治療（私家）（F00030）",
-              "record_sha256": "5d2fc79caaf841dc39c809635e075f204ec6aebf59554f874e716f7fdbabc9b3"
+              "record_sha256": "eabca061d65e82bda1afa1c1938ae49a7e2c7a8dbaeb252c77beadfbc7b8e60d"
             },
             "coverage[91]": {
               "page": 39,
               "target": "第二次索償現金（私家）（F00030）",
-              "record_sha256": "49d5deb6a031bf48f21f69194f864cac0bdc9c7da4374b8d8831fdb0c47e86cb"
+              "record_sha256": "136dc28b5ce863409d3fc83784b2b74422081f372ccbd2351fbc01b66e3bbbc2"
             },
             "coverage[97]": {
               "page": 38,
               "target": "精神科治療（私家）（F00030）",
-              "record_sha256": "5bd97763f5047efce15087d861e9af9368c829a23e009e3cf6048228088f1bb8"
+              "record_sha256": "d8b586b1ce2dda4f8d35b7cad09a1113b394b8f89fdba0cbc6f920a2f02796ac"
             },
             "coverage[102]": {
               "page": 38,
               "target": "術後家中看護（私家）（F00030）",
-              "record_sha256": "3c4d3991521e4434240b0c465ceb22658bd15236b318e51625c40a1b3a34104d"
+              "record_sha256": "d27d5d6b2c68ab67ffd3a13445ca3f98211508a482f0b4536c37e1cecef6cc32"
             },
             "coverage[108]": {
               "page": 38,
               "target": "訂明診斷成像檢測（私家）（F00030）",
-              "record_sha256": "bd702e7974d587dd0363a6188c0cc9f1a81345a194d71cdea83d037268224ac5"
+              "record_sha256": "5c41d273b31caac3aef7463ce57c06b9e1cad5ee3bc3d3593dbacf78cb022040"
             },
             "coverage[114]": {
               "page": 38,
               "target": "訂明非手術癌症治療（私家）（F00030）",
-              "record_sha256": "76a2501faf641173f54d8a53aeb236512f29ba4ff0a9f07bcdc890cbd459f1d9"
+              "record_sha256": "ab2e1d8c04ad5d20cc98b37c4c7019c2a72b653ca2292bfcbe72bd950d91b6d4"
             },
             "coverage[119]": {
               "page": 39,
               "target": "醫療事故身故賠償（私家）（F00030）",
-              "record_sha256": "3df8f45bb65be3681a0a168abd0feaedbdf30ab5526cfa296e9258d9df9f5857"
+              "record_sha256": "660f6f12e672d14b4b0e0870a5ad784c49dfb65b6a39c031fb59c100800454a9"
             },
             "coverage[124]": {
               "page": 39,
               "target": "門診腎透析（私家）（F00030）",
-              "record_sha256": "732e00baecf875c400999d1fb6b5c21ae8213c88f15a7f09f39b7462b2fd302e"
+              "record_sha256": "8b9a6c88ffc28e05668c5ae483dd311a8fe9d8700a42f5163cacf4f1cdf22143"
             },
             "coverage[129]": {
               "page": 38,
               "target": "陪床費（私家）（F00030）",
-              "record_sha256": "524fdf62a663859620d8e66b60d71461520c951b08c5ec01b18e0f8e5e44bfcf"
+              "record_sha256": "2c17621bf61bb8c938f6fd8d1c83894187d9b8a498e287fe4cdc3bb243feaba9"
             },
             "coverage[135]": {
               "page": 38,
               "target": "雜項開支（私家）（F00030）",
-              "record_sha256": "d58b84446755f7533f387836d72335ef1c8026fd21ef4e245122e1b26b63482b"
+              "record_sha256": "3c050af6a0201191a79fda2622c6391e86426dea898098bd72b0ad2c73f16416"
             },
             "coverage[141]": {
               "page": 38,
               "target": "麻醉科醫生費（私家）（F00030）",
-              "record_sha256": "e4ee5877985c821d7b08f90a97fa6ff2e654d80d305ade0149b034462bd50979"
+              "record_sha256": "e13574564f81b61451ec8302169ac344e29d22164653746ad42e0316a2610348"
             },
             "citations[134]": {
               "page": 30,
@@ -2647,6 +3206,96 @@
               "page": 30,
               "target": "coverage[102]",
               "record_sha256": "385a759948fdcb11c77d00d28b35efea090cc629d15bd27f6acfd58b5b33d676"
+            },
+            "citations[157]": {
+              "page": 28,
+              "target": "coverage[15]",
+              "record_sha256": "c322fdec9749e1144dad6920b93675a525750a8923d05a2b38ed565c3cdd1797"
+            },
+            "citations[209]": {
+              "page": 16,
+              "target": "coverage[26]",
+              "record_sha256": "851e7aacb770224c70892cc66dbcad8d3d5fe9f67445fb921090ca031d21cc4c"
+            },
+            "citations[210]": {
+              "page": 17,
+              "target": "coverage[32]",
+              "record_sha256": "363804e405050637694df6ec53170df1504d2b62710f0f83c12298fce2315eac"
+            },
+            "citations[211]": {
+              "page": 18,
+              "target": "coverage[38]",
+              "record_sha256": "7aa2569cc293e8048b73b6004bc0f9d4ea556369e5c780e4c448fba3b079219f"
+            },
+            "citations[212]": {
+              "page": 17,
+              "target": "coverage[48]",
+              "record_sha256": "46d2e5573fbf8903b291d9af32f430d364aa906299373a97758ebfddff68c9a9"
+            },
+            "citations[213]": {
+              "page": 17,
+              "target": "coverage[59]",
+              "record_sha256": "0b6dc937269fd5e3d3fb8b0801994297cd6220dc0172ed080d9bb4a4f5f7bd14"
+            },
+            "citations[214]": {
+              "page": 17,
+              "target": "coverage[80]",
+              "record_sha256": "1af44132e9ca0903ad88144ca845e13a3e6cda8c4d0a73ab412806ee7c203ad6"
+            },
+            "citations[215]": {
+              "page": 17,
+              "target": "coverage[86]",
+              "record_sha256": "2e44486eb857b3e08d6fd9b10ed382cc4b8d575c1777445f4d86a0cd864a1ea7"
+            },
+            "citations[216]": {
+              "page": 18,
+              "target": "coverage[97]",
+              "record_sha256": "666a7f9ab91f1f5d3ee96ac468580ec91ba2d0febac7d0f1b76db61d5bd41fc2"
+            },
+            "citations[217]": {
+              "page": 18,
+              "target": "coverage[108]",
+              "record_sha256": "a0b4be5a783b0f8abbdf031cec1393f37d526d99afb8032b49c2f526e8cdd419"
+            },
+            "citations[218]": {
+              "page": 18,
+              "target": "coverage[114]",
+              "record_sha256": "dff986558c245b2957c60be8f752577f6ccaf54d33a3d31a60b21edfca245e6d"
+            },
+            "citations[219]": {
+              "page": 16,
+              "target": "coverage[135]",
+              "record_sha256": "a28ee23bcf9f492e7d8e42a3ca0ea28390b09807ba32f5ef440867c20e9f2b18"
+            },
+            "citations[220]": {
+              "page": 17,
+              "target": "coverage[141]",
+              "record_sha256": "91fa3fad4fac489a7270e792cdc440ba399d63b7142b19ee6ec8f957900ae6e2"
+            },
+            "citations[237]": {
+              "page": 30,
+              "target": "coverage[42]",
+              "record_sha256": "f2bcfcf27df031964ea6a2be5c547a4d3d2046a95dbeba9c677bf7cf738e3064"
+            },
+            "citations[238]": {
+              "page": 31,
+              "target": "coverage[63]",
+              "record_sha256": "10f458a23eda006c6b926de53d5713440e4dde52ee899c16c63f3b8b5e71be58"
+            },
+            "citations[250]": {
+              "page": 33,
+              "target": "coverage[53]",
+              "record_sha256": "08514621c58c85d820dddfdb53fd08f53f29a20d4597517794239b2e9d02eda8"
+            },
+            "citations[251]": {
+              "page": 31,
+              "target": "coverage[124]",
+              "record_sha256": "0ff4d44583fbef155787ce433fc70f42c03e1d6b7d9bc38607b3c26309c49e80"
+            },
+            "citations[252]": {
+              "page": 30,
+              "target": "coverage[129]",
+              "record_sha256": "ba14c51da59105d50fa05e44b786f5e59a75435967c6ea38a5af7aadb15ccd85"
             }
           }
         },
@@ -2660,7 +3309,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-02-000-03",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[122]",
@@ -2705,7 +3354,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-02-001-03",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[135]",
@@ -2713,6 +3362,25 @@
             "citations[145]",
             "citations[152]",
             "citations[153]",
+            "citations[158]",
+            "citations[160]",
+            "citations[221]",
+            "citations[222]",
+            "citations[223]",
+            "citations[224]",
+            "citations[225]",
+            "citations[226]",
+            "citations[227]",
+            "citations[228]",
+            "citations[229]",
+            "citations[230]",
+            "citations[231]",
+            "citations[232]",
+            "citations[239]",
+            "citations[240]",
+            "citations[253]",
+            "citations[254]",
+            "citations[255]",
             "coverage[103]",
             "coverage[109]",
             "coverage[115]",
@@ -2739,13 +3407,20 @@
             "coverage[87]",
             "coverage[92]",
             "coverage[98]",
+            "key_terms[49]",
             "source_urls[17]",
             "vhis-plans.json:F00030-02-001-03.plan_doc_url",
             "vhis-wording.json:F00030-02-001-03"
           ],
           "pages": [
+            16,
+            17,
+            18,
+            28,
             30,
+            31,
             32,
+            33,
             38,
             39
           ],
@@ -2767,7 +3442,7 @@
             "coverage[16]": {
               "page": 38,
               "target": "合資格病房級別（私家連附加）（F00030）",
-              "record_sha256": "4352d02350856b73bdb46fc518c33e286053e3211d6d62f60dfcc79169fa3349"
+              "record_sha256": "f30bad534523c1e3fbbd0639bdf89966aaca41514f019e371da7e2f51c936d91"
             },
             "coverage[21]": {
               "page": 38,
@@ -2777,42 +3452,42 @@
             "coverage[27]": {
               "page": 38,
               "target": "病房及膳食（私家連附加）（F00030）",
-              "record_sha256": "ab826d6d5586ec2255d8c985f5644b8cd7097a5c7591218e23e753f2323912d8"
+              "record_sha256": "0d9780408b3be4556cc32245f93ab84b814440664385666f00b4c5b1a3e9a61d"
             },
             "coverage[33]": {
               "page": 38,
               "target": "主診醫生巡房費（私家連附加）（F00030）",
-              "record_sha256": "3d365e2ab230326d5c130edada27caeb788582a6bf13b9b42329833010584d96"
+              "record_sha256": "dbd98fab0f0e167e4de7df28acfc03cfa1fe4af0093bfd03e5b29b771bee8871"
             },
             "coverage[39]": {
               "page": 38,
               "target": "住院或日間手術前後門診（私家連附加）（F00030）",
-              "record_sha256": "cda75b81ffbf17b5defac397f2f4f783698dbeb7ce5815222dfa534b4d43a54e"
+              "record_sha256": "c1e9b287ba88507e4b298e934c08519d6af6d64300d2e4316ce2565561b2bca1"
             },
             "coverage[43]": {
               "page": 39,
               "target": "器官捐贈者保障（私家連附加）（F00030）",
-              "record_sha256": "8dd3984766f527870db42f94f2df27a97151362c693068e940eaaf5babba9733"
+              "record_sha256": "e2c5fc21356a9db8340781b4d4a6ea7bf2ca6bcdebc7c9b30ac4caabb30c7ad7"
             },
             "coverage[49]": {
               "page": 38,
               "target": "外科醫生費（私家連附加）（F00030）",
-              "record_sha256": "073343e4174697b4593a469a58d3b23484ecb31b8f2ddbfeb3a13a7570d99963"
+              "record_sha256": "7996735d8b0281d491995f477f6ce1bff643ef5e02963b5cca1cc4f234354635"
             },
             "coverage[54]": {
               "page": 39,
               "target": "大灣區指定醫院指定手術現金（私家連附加）（F00030）",
-              "record_sha256": "049ffb59bb48f1552ad5567330109c5f02e03b82fab9040cf287b5dfc86a7985"
+              "record_sha256": "14ba6451266e604fc22023d7493f51f4ebb492bec884a6d756f65db88501c745"
             },
             "coverage[60]": {
               "page": 38,
               "target": "專科醫生費（私家連附加）（F00030）",
-              "record_sha256": "731e58bb25440f1dbe5f6c0b8f9436892e418779952935234e453a5cc491bcf1"
+              "record_sha256": "c811a7a52d6889699ae09ba63b6ad2fc48c488b2934f44668d5c2b88678bf3e1"
             },
             "coverage[64]": {
               "page": 39,
               "target": "復康治療（私家連附加）（F00030）",
-              "record_sha256": "617bfd81d59e49434f926f70bf2eae6adab67db739692fa765bca09c1abe5bb0"
+              "record_sha256": "bb47275251699c3b89d0404aa69bb0a3576b113d22e9679e3cea0fad158748ca"
             },
             "coverage[70]": {
               "page": 39,
@@ -2827,62 +3502,62 @@
             "coverage[81]": {
               "page": 38,
               "target": "手術室費（私家連附加）（F00030）",
-              "record_sha256": "7f168ccc6480a9990e6b79aa1bb656bb6f238be153f861d313b8d2a4e14b4d62"
+              "record_sha256": "4cc5c0111317cd8b9787c8765edbf3d239faa95e8f9d3ea0aa00e8697d45c9bf"
             },
             "coverage[87]": {
               "page": 38,
               "target": "深切治療（私家連附加）（F00030）",
-              "record_sha256": "4364f3ed79926d418192119479af7f6e2369e65e8a11aef41f5091b438efe7e6"
+              "record_sha256": "39df437e14d8415d4b42c0bb4fb439331e4ce5778d62f9a74f7647b36832fec7"
             },
             "coverage[92]": {
               "page": 39,
               "target": "第二次索償現金（私家連附加）（F00030）",
-              "record_sha256": "cfac9a4a5093eefc45982757a28c0a1de673f57596e9e43c88070c44eb19b779"
+              "record_sha256": "7e98b14710b9154e480a48867d90f754ebc6d53f3c99e09406d63d1bd6c15a8d"
             },
             "coverage[98]": {
               "page": 38,
               "target": "精神科治療（私家連附加）（F00030）",
-              "record_sha256": "4d7c2d11effa5db332d556674aca5a802ecf21371a352c1a148317433553e681"
+              "record_sha256": "ba797998d447a70f4e26c3f67b9cc4034af3a85ca87fdb54100847f3a6387539"
             },
             "coverage[103]": {
               "page": 38,
               "target": "術後家中看護（私家連附加）（F00030）",
-              "record_sha256": "00f5c9ffed9c7b7f5996831b8467466ea70a49251eb4ad133b65006a2236e999"
+              "record_sha256": "e39ad4430f289f54c5e17e9aab7088461c98d1076178081b548563b7e328a0a0"
             },
             "coverage[109]": {
               "page": 38,
               "target": "訂明診斷成像檢測（私家連附加）（F00030）",
-              "record_sha256": "dd7962e69439bc4c050867af9b1361e19e0c085ba46bac175e02c0f2f0bb324b"
+              "record_sha256": "28fd670b6cef1effe5154cc7a65596b5fd5c36268851c742d0983ff18f3f6ca1"
             },
             "coverage[115]": {
               "page": 38,
               "target": "訂明非手術癌症治療（私家連附加）（F00030）",
-              "record_sha256": "3a2c3a6e1e7f322fbcc06824334f4878ec3b9fb6e4c8c02a945711521d4858c0"
+              "record_sha256": "b255b64c4074829ee99ba8ae49ce89a82aefe848d8077dbfad9d60161d778eeb"
             },
             "coverage[120]": {
               "page": 39,
               "target": "醫療事故身故賠償（私家連附加）（F00030）",
-              "record_sha256": "0f94a41445d9ae6d9402593f6c76ade824d9d050f4f3365d77908d4aa33cba95"
+              "record_sha256": "2993d831dd8d6494f164737d9a2d9db1ca30a8e256918a7516a72e124059a903"
             },
             "coverage[125]": {
               "page": 39,
               "target": "門診腎透析（私家連附加）（F00030）",
-              "record_sha256": "d9d308a789ac0ff883e6c7c7e7d95c3fb77094809169bfb6c71472837466015c"
+              "record_sha256": "9b5a4a06464fc3d3182bec5df147af17462e7ea954f04ddb2775b6bac397db7f"
             },
             "coverage[130]": {
               "page": 38,
               "target": "陪床費（私家連附加）（F00030）",
-              "record_sha256": "e5b936da193c6971c4d547611de1af233952a6fd4c5985575cc1b177eaa9299c"
+              "record_sha256": "f4b2bdf6f63eae4b24ca8cdf4857e17d80471044397545d747e30bf3b3fccf10"
             },
             "coverage[136]": {
               "page": 38,
               "target": "雜項開支（私家連附加）（F00030）",
-              "record_sha256": "ee6969fa38e07eac93777702a371cc706b61470d42549f3e860db6eeea9c760b"
+              "record_sha256": "af2c6280052092df16e3f3e4b24eb227bb930f3b4032e68b571c5c2827072c9c"
             },
             "coverage[142]": {
               "page": 38,
               "target": "麻醉科醫生費（私家連附加）（F00030）",
-              "record_sha256": "b76c738a9f85b9e1344ab469e26b98d1b420593975a5dbd11ce9964971907163"
+              "record_sha256": "eb034f386e9f792d705fdc062a2adbf3ede0857ff97373bb55d49f4918e573c3"
             },
             "citations[135]": {
               "page": 30,
@@ -2908,6 +3583,101 @@
               "page": 39,
               "target": "coverage[103]",
               "record_sha256": "0fcc37bb8d32ef4102ff7a88a3b511ef847f25472469a26639a4abc466bd0a0b"
+            },
+            "citations[158]": {
+              "page": 28,
+              "target": "coverage[16]",
+              "record_sha256": "b8fc176f6518b5bbd136fd01d31b7c1a898ccb3302870bbcd4e07b4855db2aaa"
+            },
+            "citations[160]": {
+              "page": 38,
+              "target": "key_terms[49]",
+              "record_sha256": "8a146c8a2c5a1ab78a3710646bb8abf8cae5566cc03eb2af79df78cad8e840e1"
+            },
+            "citations[221]": {
+              "page": 16,
+              "target": "coverage[27]",
+              "record_sha256": "0361ef5ac66fe137ebcc05c5ead52130b865aec3382056ac4a1df35c1189db8c"
+            },
+            "citations[222]": {
+              "page": 17,
+              "target": "coverage[33]",
+              "record_sha256": "b133999619840351125e8ede7846cef227b887d138b863cba72791556cd1e98c"
+            },
+            "citations[223]": {
+              "page": 18,
+              "target": "coverage[39]",
+              "record_sha256": "5aaa24fd7ea3d04a02d95b02acb47b99a56c4c94ff969060726528213e07eb5a"
+            },
+            "citations[224]": {
+              "page": 17,
+              "target": "coverage[49]",
+              "record_sha256": "b45b398fb1a3eb6c0853c9a782974d7b0a4aff2a7569e7840b801e70eaae60d6"
+            },
+            "citations[225]": {
+              "page": 17,
+              "target": "coverage[60]",
+              "record_sha256": "c26f94d72bc484e1bf68ae88f00365d86c490d8395d4bf16aeaf71d725443a74"
+            },
+            "citations[226]": {
+              "page": 17,
+              "target": "coverage[81]",
+              "record_sha256": "d787cfb7dcf5d9d663daa955d7b03bf1f3220da7759fdaf2f9a8035fda0beaf2"
+            },
+            "citations[227]": {
+              "page": 17,
+              "target": "coverage[87]",
+              "record_sha256": "f48d5dd980b6d8f6e9d3b3cba4e33237a5a66beed4a294dcc28ff3af9f378e16"
+            },
+            "citations[228]": {
+              "page": 18,
+              "target": "coverage[98]",
+              "record_sha256": "2c67e91ff7252556dc556f4107d7caf1f33367d08ef931f571118ba1d38f433a"
+            },
+            "citations[229]": {
+              "page": 18,
+              "target": "coverage[109]",
+              "record_sha256": "65ed843579aec6ba2a4d720b0fe1cb620ceda32bbc65d25f2226335e49900757"
+            },
+            "citations[230]": {
+              "page": 18,
+              "target": "coverage[115]",
+              "record_sha256": "12343f629c6bc03793b35d6ee7378fcb99e6c62a06a0d1f09d07b7abeff88cb8"
+            },
+            "citations[231]": {
+              "page": 16,
+              "target": "coverage[136]",
+              "record_sha256": "2865375c860113ff4ce3505eee7a2cc52932b6081c2d5552feb1d34bead9fd4c"
+            },
+            "citations[232]": {
+              "page": 17,
+              "target": "coverage[142]",
+              "record_sha256": "d4f937cab79f5dcba8298a2f321673a849da25ce86ff177029396003d370a418"
+            },
+            "citations[239]": {
+              "page": 30,
+              "target": "coverage[43]",
+              "record_sha256": "30dfea81399a3050ab524226ea61bf6c60a6ef99b3b350f897377b2aa82285d4"
+            },
+            "citations[240]": {
+              "page": 31,
+              "target": "coverage[64]",
+              "record_sha256": "b3cd5fc8bbe5b061b94b6d18985b3a661cf5dd44d4d8f42a26dde14f1216d42c"
+            },
+            "citations[253]": {
+              "page": 33,
+              "target": "coverage[54]",
+              "record_sha256": "35d31d7281010222420724886d5e529e072f6285c0f0cec0ebf2f234c150d265"
+            },
+            "citations[254]": {
+              "page": 31,
+              "target": "coverage[125]",
+              "record_sha256": "2023b463394895fc47c862294a4ccde50dafb50e9f579b595d2e4c29f1b42986"
+            },
+            "citations[255]": {
+              "page": 30,
+              "target": "coverage[130]",
+              "record_sha256": "40943090d614fd03739ccd180f1bebc7b73b6cf5c3a01bdfc3f6bcccad5658c4"
             }
           }
         },
@@ -2921,7 +3691,7 @@
           "plan_effective_date": "2026-06-01",
           "version": "F00030-02-001-03",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[126]",
@@ -2966,7 +3736,7 @@
           "plan_effective_date": "2021-04-01",
           "version": "S00021-01-000-02",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -2976,7 +3746,19 @@
             "citations[13]",
             "citations[14]",
             "citations[15]",
+            "citations[161]",
+            "citations[162]",
+            "citations[163]",
+            "citations[164]",
+            "citations[165]",
+            "citations[166]",
+            "citations[167]",
+            "citations[168]",
+            "citations[169]",
             "citations[16]",
+            "citations[170]",
+            "citations[171]",
+            "citations[172]",
             "citations[17]",
             "citations[18]",
             "citations[19]",
@@ -3048,6 +3830,8 @@
             12,
             14,
             15,
+            16,
+            17,
             18,
             19,
             20,
@@ -3072,27 +3856,27 @@
             "coverage[22]": {
               "page": 29,
               "target": "病房及膳食（S00021）",
-              "record_sha256": "5ea04b1c6c8eb92838ad6e8c81222dee711ead687355f9a0a3b41ad39271c06d"
+              "record_sha256": "3f063117fcfcbeebe2d5415c714d3b1b22bbec55a5793a558b5a2be2e560acc5"
             },
             "coverage[28]": {
               "page": 29,
               "target": "主診醫生巡房費（S00021）",
-              "record_sha256": "74930135caeb5b7c71ff9d640a37b3626c7e0c2d967fa4cef22118ea799660d4"
+              "record_sha256": "9058821bb6698c555429d3655347e0589d5bb0942760d32d8c5410207e911c4f"
             },
             "coverage[34]": {
               "page": 29,
               "target": "住院或日間手術前後門診（S00021）",
-              "record_sha256": "421a633c3c40f0b2bcc2100efe9b022c66aee97b4c2d9df85ea82a6b1197eb6b"
+              "record_sha256": "618314c17ea732b1a75ead9ca8d47cd248ddb40b93acb6bbfd1c476af8865ffd"
             },
             "coverage[44]": {
               "page": 29,
               "target": "外科醫生費（S00021）",
-              "record_sha256": "ffbb14e6399fc1dbc49da80a2ec86ad27b91923766d26a3c8bb3108ed7e77e99"
+              "record_sha256": "a8d3e2c47176e64ab19c3b50db5e1b06db456aed6b4d40e6a80de135f1bd12ff"
             },
             "coverage[55]": {
               "page": 29,
               "target": "專科醫生費（S00021）",
-              "record_sha256": "f4c61e979fac3e0f068139ef08b549f46f3d9f69e011e9f401f64b9ecedbbf8e"
+              "record_sha256": "3766dfb557e586b0db4358ac9539af3e142b9d80d760cc0c59c086b569e9f116"
             },
             "coverage[65]": {
               "page": 29,
@@ -3102,37 +3886,37 @@
             "coverage[76]": {
               "page": 29,
               "target": "手術室費（S00021）",
-              "record_sha256": "11790b1d1be999f883ecfa1d7eb67994942965e6ee48c02786da1d4e588b64c6"
+              "record_sha256": "e75a4b132edcb7639da35aa35d0d382a3e8335a942801c5a8ee08bb21e89f8d8"
             },
             "coverage[82]": {
               "page": 29,
               "target": "深切治療（S00021）",
-              "record_sha256": "1b93be430ac7323d4f7934dbe9c0f88b7ad1083db26b6691cb0c3650a205b8bc"
+              "record_sha256": "17d7126b0a8a49c102728bacd83c73a7ea8ec6a44fb4a0d86b37d356bca7e0bc"
             },
             "coverage[93]": {
               "page": 29,
               "target": "精神科治療（S00021）",
-              "record_sha256": "371ba3bcda85e0bd9eea1d0dc671c2fa99127b94c8730d5ca22d1045be2e362a"
+              "record_sha256": "fec1a1944385d6959945cca7bd334917e4f8848ebaf3537eeb133afc6fe407d3"
             },
             "coverage[104]": {
               "page": 29,
               "target": "訂明診斷成像檢測（S00021）",
-              "record_sha256": "6764240ace242dec1f13ade7e12613a1edb5e6da13f8aafe009ffb93e34889c1"
+              "record_sha256": "8fb90ea36a7cb120ea2fcbf4ce464c9cbaf2c38a705eca8b96fccbc896cb3f39"
             },
             "coverage[110]": {
               "page": 29,
               "target": "訂明非手術癌症治療（S00021）",
-              "record_sha256": "7caa9214dc023ad5d8348759cf957a4f2b01f70d79e87749802ae1e37fdc51b0"
+              "record_sha256": "2a859ad41dcc7a3a24abada2cb0ffc578f977432defdb14c3d50de03b9485f0e"
             },
             "coverage[131]": {
               "page": 29,
               "target": "雜項開支（S00021）",
-              "record_sha256": "c46154b3aed51a4735b246d7430853c4274a7bb3cb2c5c4ac605ba0c46131095"
+              "record_sha256": "aec0f7de6a4dff5b29eb70c685ef635e5c72c81784a0c614c4a2aa0779505e98"
             },
             "coverage[137]": {
               "page": 29,
               "target": "麻醉科醫生費（S00021）",
-              "record_sha256": "f6ddccc8d21dd34ef102d2a892220a73a183385acd41aeda55dffaad98306beb"
+              "record_sha256": "e5740b333cab90e4a6514bac48729be606134e280dc4ead7c437ee032969316d"
             },
             "citations[0]": {
               "page": 15,
@@ -3263,6 +4047,66 @@
               "page": 21,
               "target": "exclusions[13]",
               "record_sha256": "ef1925f19f101160b6b941a263f762a4e3edc887574017cfc45316657dbb0e4a"
+            },
+            "citations[161]": {
+              "page": 16,
+              "target": "coverage[22]",
+              "record_sha256": "4261803e7dcba6ef1df8607c5d7ab1fa4280866bb4d32038e7a93507aa8cf51f"
+            },
+            "citations[162]": {
+              "page": 16,
+              "target": "coverage[28]",
+              "record_sha256": "0ded22ca860ff371e08963b8420abc8b2aba60ac3f6403a96dc2a123d75986b3"
+            },
+            "citations[163]": {
+              "page": 18,
+              "target": "coverage[34]",
+              "record_sha256": "7b3cab90292b8dbbcfcd6ac5dab4f62a5f8b6da469b28fdd54212e088dcf59b4"
+            },
+            "citations[164]": {
+              "page": 17,
+              "target": "coverage[44]",
+              "record_sha256": "b306f9b60e81eb3377a750d47c5a451e673faf43ed70a90f6e076a20ff2dec86"
+            },
+            "citations[165]": {
+              "page": 16,
+              "target": "coverage[55]",
+              "record_sha256": "931092ce6a6f8d7055f1db6f3e2ec674389a22fe4ed50d9f07119a1bb3fe7441"
+            },
+            "citations[166]": {
+              "page": 17,
+              "target": "coverage[76]",
+              "record_sha256": "0997ac97da89ba6dc93c5cfa510c06debbe84999c4d7ecd5022212b532fcbf98"
+            },
+            "citations[167]": {
+              "page": 17,
+              "target": "coverage[82]",
+              "record_sha256": "89d342fbfe087436d29c4ed368f3d6905e24cd38596f0c8357d3290ebb991b35"
+            },
+            "citations[168]": {
+              "page": 18,
+              "target": "coverage[93]",
+              "record_sha256": "f4a1346907bbbf0d5d970d6e1dcfbb2863241b5c7207f2b729607d4dc91b8ad5"
+            },
+            "citations[169]": {
+              "page": 17,
+              "target": "coverage[104]",
+              "record_sha256": "68d491599fedeae43e2494a5f3f16b4bb126719676d289e6230988fc7cbf1076"
+            },
+            "citations[170]": {
+              "page": 17,
+              "target": "coverage[110]",
+              "record_sha256": "e15467e48e7ae3bd0ade176b93e10eeb46cc2418245e095b875610112059d084"
+            },
+            "citations[171]": {
+              "page": 16,
+              "target": "coverage[131]",
+              "record_sha256": "b39efd6acf54a11c93535c198fab4fab9d288f40117db6be0e25c37a7761abcf"
+            },
+            "citations[172]": {
+              "page": 17,
+              "target": "coverage[137]",
+              "record_sha256": "96ea213b508f276fbee7f2d6b8da233a7dd093827eb3e361370e03aa41b6fb92"
             }
           }
         },
@@ -3276,7 +4120,7 @@
           "plan_effective_date": "2021-04-01",
           "version": "S00021-01-000-02",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[29]",

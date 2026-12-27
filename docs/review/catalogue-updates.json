@@ -816,6 +816,330 @@
           "note": "按富衛網頁及20PET細則為優惠試算獨立設限，香港時間2026年12月31日後隱藏優惠試算，不隱藏無碼例子。"
         }
       }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰自願醫保",
+      "decisions": {
+        "medical-bowtie": {
+          "previous_sha256": "01779cb30088e0d4745ee18c7694c4d7dd52b742b8152dbbc49d810444630434",
+          "catalogue_sha256": "288b05e7123e622c14b0b00ae81a8e9530cc8a135442d7a40e8e023205f79ad7",
+          "review_date": "2026-12-28",
+          "note": "重取15個認可編號的30份政府原檔，對照365項保障及30／60歲月費。釐清美容例外、HIV推定、索償及冷靜期、麻醉及手術室條件、指定治療場所、看護與自理能力資格。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰粉紅",
+      "decisions": {
+        "high-end-bowtie-pink": {
+          "previous_sha256": "0f58c918d52567c72ec6d221a5bffbfaa8985215db605e4ca15755b4ec10bc0c",
+          "catalogue_sha256": "c31abdc07507df5091fecd70e7b51eb11c632bc88b997e6a50500c0b4940a07e",
+          "review_date": "2026-12-28",
+          "note": "F00060兩個入口對齊300條保障，重核12級條款及月費、兩份醫健組合附約。釐清失能事前能力、疾病與意外例外、康復賠償順序、冷靜期和索償時限。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰粉紅附約",
+      "decisions": {
+        "high-end-bowtie-pink": {
+          "previous_sha256": "c31abdc07507df5091fecd70e7b51eb11c632bc88b997e6a50500c0b4940a07e",
+          "catalogue_sha256": "29041076f6d449e2c9302842991143591e4c6fa2040b1d010f3555fcfcfdf737",
+          "review_date": "2026-12-28",
+          "note": "分開兩份醫健組合附約及主約的索償限期和遲通知條件；補足醫療疏忽及失能的單一原因要求。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 觸木保舊分類",
+      "decisions": {
+        "topup-bowtie-combat": {
+          "previous_sha256": "5f27455570aa3ab9faa4f93a8862210ab022130928beeabc70670cecdbc4cc05",
+          "catalogue_sha256": "357652dea3e41fd7b9c56512b74a1d87f54234668a57111d74b476b35c5022b1",
+          "review_date": "2026-12-28",
+          "note": "官網仍連結觸木保條款03。舊分類不另報價；第8及11頁確認意外受傷及保障期內12個月的費用限制，連回意外醫保。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 觸木保舊分類範圍",
+      "decisions": {
+        "topup-bowtie-combat": {
+          "previous_sha256": "357652dea3e41fd7b9c56512b74a1d87f54234668a57111d74b476b35c5022b1",
+          "catalogue_sha256": "301ee646e94e0f8f9a3c5a793ce4d55ef053a902a4badf01546f0fd3a6bbad4d",
+          "review_date": "2026-12-28",
+          "note": "區分因意外受傷的醫療費用保障與第14頁的恩恤身故保障，避免把意外限制套用到整份合約。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰人壽保",
+      "decisions": {
+        "life-bowtie": {
+          "previous_sha256": "c3d3afeb1f7ddf6a28a75ae39ffdb1a16b035d09f160936fbae6ed217ff280fb",
+          "catalogue_sha256": "5c1f81968e0ad5e8eadec9774f432a4bcf228c4e59d4326d30da01e84951aa05",
+          "review_date": "2026-12-28",
+          "note": "重取四份主附約、兩份風險摘要及四份費表。核對64個月費數字，一年期另重跑男女吸煙及非吸煙共8組試算。補冷靜期起點差異、加額上限、減額條款及圓夢保持有份數。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰人壽級別",
+      "decisions": {
+        "life-bowtie": {
+          "previous_sha256": "5c1f81968e0ad5e8eadec9774f432a4bcf228c4e59d4326d30da01e84951aa05",
+          "catalogue_sha256": "fd7f350e22e7656301455648f17c2fe0bc667f3aea5cbb7853a5d450f8586fd9",
+          "review_date": "2026-12-28",
+          "note": "修正年期篩選時未完整顯示的冷靜期及加額限制，保留官網與條款的用字差異。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰危疾保",
+      "decisions": {
+        "critical-illness-bowtie": {
+          "previous_sha256": "3c02dc5fecbf89880d826b0653b730a2e75832e66d7471c7f70d37991349e59b",
+          "catalogue_sha256": "8905a6d489eca0cdd5ccdfa83253bd985ac550459c0f13266fea2e7d2fca59fe",
+          "review_date": "2026-12-28",
+          "note": "重取三款中英文主約、定義、風險摘要及標準月費表。新癌只豁免先前積極治療要求，補等候期起點、冠狀動脈50%門檻、取消時限及恩恤身故英文依據，重核30及60歲的24組試算。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰寵物原條目",
+      "decisions": {
+        "pet-bowtie": {
+          "previous_sha256": "3528990a466c20c025f0c4c885ad9163e14117825209f5aa148482e34e4d6af8",
+          "catalogue_sha256": "e21ef14f7a1b4dde0febf2c758db96d14a253b5381ba55aafe551547c46e7c7b",
+          "review_date": "2026-12-28",
+          "note": "重查保泰產品目錄及寵物文章，未找到同名香港保單。匿名公司比較及首年價不可歸於保泰，維持封存，不列保障及報價。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保泰汽車原條目",
+      "decisions": {
+        "motor-bowtie": {
+          "previous_sha256": "b47db3003743363913c5f8cda72d7ee7efc55d859116d821f09ebe089b1ba796",
+          "catalogue_sha256": "3ae79e6597c65ddfbfd14922ae5ac0f5dd5a3213dd4828dfd6dea52e7fc26003",
+          "review_date": "2026-12-28",
+          "note": "覆核保泰產品目錄、汽車保險比較文章及授權類別，未有同名香港合約或投保渠道的證據。保持封存，不顯示其他公司車保報價。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 觸木保意外醫療計劃",
+      "decisions": {
+        "accident-bowtie": {
+          "previous_sha256": "43eb4f3b38b946ab47bf9700963bc60b1d155378613cf6871639f274d31b64d6",
+          "catalogue_sha256": "4f035bc543b679c0b54a6d9768b31b2a1f58a90c3b7ad8a61452fa5146f85c65",
+          "review_date": "2026-12-28",
+          "note": "重核主約03、費表01、手術表及摘要。分開通知及遞交文件時限、住院與門診物理治療、續保邊界及調費；重試30、55歲男女原價及優惠。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保柏自願醫保四款39級",
+      "decisions": {
+        "medical-bupa": {
+          "previous_sha256": "75922409e27ea541bec0b8cff711fd80e90e4493e090cdf1ec9dde3049db749c",
+          "catalogue_sha256": "a550c512e65709361e462537dfd741a1da15dc6029f12a89861caca8a25c2912",
+          "review_date": "2026-12-28",
+          "note": "逐級重核政府條款、費表與保柏費率。修正環球優越及非凡的精神科保障地域，自付費列連同適用項目標示，補足美國非急症50%計算、升房、急症門診、看護及調整自付費條件。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保柏環球 Elite 香港版",
+      "decisions": {
+        "high-end-bupa-elite": {
+          "previous_sha256": "37794e0e30b47846331c565fe74450772b452378cf2bd96b403685a929bcdaa8",
+          "catalogue_sha256": "9208f8cd2bc9a9daa64f8c32c5381dd022e0e4c9fc67131a019cf1c77dd57841",
+          "review_date": "2026-12-28",
+          "note": "核對香港官網、比較表、申請表及三份中介副本。修正疤痕修訂除外，補明自付額消耗限額、醫院與醫生網絡分別、癌症用藥、生育例外。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保柏環球 Elite 原文",
+      "decisions": {
+        "high-end-bupa-elite": {
+          "previous_sha256": "9208f8cd2bc9a9daa64f8c32c5381dd022e0e4c9fc67131a019cf1c77dd57841",
+          "catalogue_sha256": "b7d3ca3e84d096055e448c6e9587a4c0ea7fafcf2f218e032b46068cbd7be6b0",
+          "review_date": "2026-12-28",
+          "note": "按同一版 PDF 對齊英文換行及段末，明示標準網絡外醫院需先付費索償。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 保柏易增值 VTop",
+      "decisions": {
+        "topup-bupa-carepro": {
+          "previous_sha256": "3e34e7cf5981f42110efec30ebffac751545db4597f4b77e24c8f5ad8f70b284",
+          "catalogue_sha256": "03f70760ffc3414cde8279c8449cfe79ec131a31f200dabcb397d6539f0f524c",
+          "review_date": "2026-12-28",
+          "note": "兩版費表逐格重比；列明非團體會員已有病症說法衝突、小型團保人數差異、自選精神科門診及輔導的合約例外、意外牙科雙語差異及藥房版本。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 中國人壽（海外）自願醫保",
+      "decisions": {
+        "medical-china-life-overseas": {
+          "previous_sha256": "c84fdf784dbbc6013a52dac0b8e20614b1a6335ebf61d085ca3b6f04f1ce0f38",
+          "catalogue_sha256": "79e05abd1216985b4ff3d48dba2897a04e640d0900c01948e4536b2d6c80836d",
+          "review_date": "2026-12-28",
+          "note": "逐一對照六個有效認可編號的保障及保費；補足自願升房適用項目、混合精神科歸項、支付次序、證明和指定手術等資格。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 房型腳註與升房比例",
+      "decisions": {
+        "medical-china-life-overseas": {
+          "previous_sha256": "79e05abd1216985b4ff3d48dba2897a04e640d0900c01948e4536b2d6c80836d",
+          "catalogue_sha256": "a90b5e0052953f2040c6baf295dc62239df0d74491b7049f71dd7f6c5c6cc5a5",
+          "review_date": "2026-12-28",
+          "note": "還原升房表列間距，保留腳註與百分比的界線，避免註2與50%連讀。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 中國人壽（海外）盈豐寶升級版舊冊",
+      "decisions": {
+        "life-china-life-overseas": {
+          "previous_sha256": "f766195b54a4adbc6872e530b6f663ea8951ce7255aea93fde8e97ec180c4d03",
+          "catalogue_sha256": "487439a2052e12205a77320544e3c508d15d209926d31305b863ff94bba4a15c",
+          "review_date": "2026-12-28",
+          "note": "按兩套中英舊冊分開八種供款安排；現金派發只標所選行、對應週年日及比例。補全截短的保單終止條文、冷靜期異文、預繳與部分提款、保單費及舊例假設。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 盈豐寶供款期分組",
+      "decisions": {
+        "life-china-life-overseas": {
+          "previous_sha256": "487439a2052e12205a77320544e3c508d15d209926d31305b863ff94bba4a15c",
+          "catalogue_sha256": "179b64aedf6f31caa38e7c6293688af5db4badad636b7a487ded7089ad7b0670",
+          "review_date": "2026-12-28",
+          "note": "按各供款期完整展示各十四項共同條款，避免分句令核對摘要被篩走。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 中國太平旅遊2019舊版",
+      "decisions": {
+        "travel-cntaiping": {
+          "previous_sha256": "7fad05a7cb49ef02838db4fbc1ab0f1718a9d38f6beec592c9893e5dcba88ea6",
+          "catalogue_sha256": "234989bdf4e747d599bf9589796e43ca95b635f2eb6378476e6c048ae7af40a3",
+          "review_date": "2026-12-28",
+          "note": "核對雙語舊冊及2019中文版原頁。改正適遊時點、補明年齡邊界、兒童金錢限制、行李報告、援助資格與各項事故條件。舊保單第10頁三個環球級別單次上限確為182日，不混用第12頁舉證期限。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 太平覆診返港限制",
+      "decisions": {
+        "travel-cntaiping": {
+          "previous_sha256": "234989bdf4e747d599bf9589796e43ca95b635f2eb6378476e6c048ae7af40a3",
+          "catalogue_sha256": "bf56dc1104de9cf938bb10832062339081f72576e04a2adc092131dab09e7241",
+          "review_date": "2026-12-28",
+          "note": "將返港期限及傳染病例外連回覆診摘要同一組原文。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 太平自願醫療標準保險計劃",
+      "decisions": {
+        "medical-china-taiping": {
+          "previous_sha256": "a3297314aea69628018b18bdb00bde694062fe7dd87039b64f8dc6709c17497d",
+          "catalogue_sha256": "2496e8315abcfcb685db5e665b252e0fb4543fb08ccef37965a3eb74693b843f",
+          "review_date": "2026-12-28",
+          "note": "核對 S00016 認可條款、兩份附錄、中英文及四欄年費；分列(a)至(l)限制、逾期索償、意外身故及冷靜期文件差異。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 中國太平居安心",
+      "decisions": {
+        "home-china-taiping": {
+          "previous_sha256": "3ba8511736c05cd6d1a59f27bbff70639b1262207c2840aef18685c15de1141f",
+          "catalogue_sha256": "a69ed456639365cd8411b8ff971dc3fada0d103aecf1d88384531301f77574ca",
+          "review_date": "2026-12-28",
+          "note": "公司012021原圖逐格檢視：更正家居及車位責任的人身傷亡、入屋行劫投保人身故字眼及補領、搬屋、裝修、暫居和自選限制。工銀032021只作渠道對照。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 中國太平私用汽車",
+      "decisions": {
+        "motor-china-taiping": {
+          "previous_sha256": "4af6c1de1637f680cd58439d5242a24dbe6a2104c35ded4c36ae2531d1f3300d",
+          "catalogue_sha256": "31e0c21b900b67a9d5aeb4aefcebfa1d0aeb785fac5724748c48e99383831a33",
+          "review_date": "2026-12-28",
+          "note": "對照私家車樣本中英、建行亞洲072019及消委會調查。釐清同住戶、25歲、醫藥、僱員、拖移及申索條件；分列建行投保、舉證和維修流程。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 太平私家車引文邊界",
+      "decisions": {
+        "motor-china-taiping": {
+          "previous_sha256": "31e0c21b900b67a9d5aeb4aefcebfa1d0aeb785fac5724748c48e99383831a33",
+          "catalogue_sha256": "5f5ec247ed15cc8ae880b27e5a0e657c71ba5a16e2ef6f93f9e268c35a109986",
+          "review_date": "2026-12-28",
+          "note": "核對承保表用途代碼、強制自付額同一原因合併計算、建行所需文件，將截斷或跨入下一款的引文改至完整證據。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 太平家傭（分渠道歷史資料）",
+      "decisions": {
+        "domestic-helper-cntaiping": {
+          "previous_sha256": "266e643f1914a2014a833f778f12a6a3056d6d53aa2d77316097a1e4bde62cfc",
+          "catalogue_sha256": "43bdc2b08765e44b27b3282dd4f451122d4552287ec93b0897ac123d5f09de81",
+          "review_date": "2026-12-28",
+          "note": "兩渠道麻醉及手術室費按手術費計，列明指定五項等待期、非處方指定藥物及遣送除外差異。舊投保書列同意承保要求。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第十八輪 · 太平 S00016 分級顯示",
+      "decisions": {
+        "medical-china-taiping": {
+          "previous_sha256": "2496e8315abcfcb685db5e665b252e0fb4543fb08ccef37965a3eb74693b843f",
+          "catalogue_sha256": "fb0bd42a2efb296ad598b63b3ce1e3986f696eca7365c31b4acf135591cb5581",
+          "review_date": "2026-12-28",
+          "note": "修正級別篩選誤把「另」當作新計劃的分隔，保留申請表及認可條款的冷靜期差異。"
+        }
+      }
     }
   ]
 }

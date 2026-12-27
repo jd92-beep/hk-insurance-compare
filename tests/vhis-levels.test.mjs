@@ -317,3 +317,41 @@ test('Blue Cross: qualifiers survive plan selection, including the age 85 except
   assert.equal(blueCross.key_terms.filter(t => t.includes('可作受保人')).length, 4);
   assert.equal(blueCross.key_terms.filter(t => t.includes('85歲時行使')).length, 2);
 });
+
+test('Bowtie: only discounted trial quotes expire at HK midnight, not the ordinary monthly prices', () => {
+  const p = read('public/data/insurance-data.json').products.find(p => p.id === 'medical-bowtie');
+  const before = premiumExamples(p, undefined, new Date('2026-12-30T15:59:59.999Z'));
+  const after = premiumExamples(p, undefined, new Date('2026-12-30T16:00:00Z'));
+  assert.equal(before.length, 4);
+  assert.equal(after.length, 2);
+  assert.deepEqual(before.filter(s => !s.trialOffer), after);
+  for (const s of before.filter(s => s.trialOffer)) {
+    assert.match(s.scenario, /END2026/);
+    assert.match(sampleTimeContext(s), /優惠期至 2026-12-30/);
+    assert.doesNotMatch(sampleTimeContext(s), /須於.*生效/);
+    assert.equal(validPremiumSample({...s, trialOffer: {...s.trialOffer, deadlineType: 'invalid'}}, p.source_urls), false);
+  }
+  for (const i of [4, 18, 32]) assert.match(p.exclusions[i], /90日例外不適用/);
+  for (const start of [0,15,40,...Array.from({length:12}, (_,k) => 65 + 25*k)]) {
+    for (const offset of [8,9]) assert.match(p.coverage[start+offset].limit, /須相關外科醫生費可獲賠償/);
+  }
+});
+
+test('Bowtie Pink: same main-policy prices and coverage, separate clocks for the optional riders', () => {
+  const products = read('public/data/insurance-data.json').products;
+  const series = products.find(p => p.id === 'medical-bowtie');
+  const pink = products.find(p => p.id === 'high-end-bowtie-pink');
+  for (const now of [new Date('2026-12-30T15:59:59Z'), new Date('2026-12-30T16:00:00Z')]) {
+    assert.deepEqual(premiumExamples(pink, undefined, now),
+      premiumExamples(series, undefined, now).filter(s => s.scenario.startsWith('Pink')));
+  }
+  assert.ok(pink.key_terms.some(s => /出院.*90日內提交索償/.test(s)));
+  for (const rider of ['港怡醫院', '香港中文大學醫院']) {
+    const idx = pink.key_terms.findIndex(s => s.includes(rider) && /受保事件發生後90日/.test(s));
+    assert.notEqual(idx, -1);
+    const proof = pink.citations.find(c => c.claim_field === 'key_terms[' + idx + ']');
+    assert.equal(proof.page, 13);
+    assert.match(proof.quote, /合理可能/);
+    assert.match(proof.url, rider === '港怡醫院' ? /ghk-rider/ : /cuhkmc-rider/);
+  }
+});

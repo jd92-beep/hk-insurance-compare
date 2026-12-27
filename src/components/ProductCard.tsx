@@ -21,7 +21,7 @@ import {
 import type { Product } from "@/types/insurance";
 import type { FeatureMatchResult } from "@/lib/feature-filters";
 import { getInsurerColor } from "@/lib/insurer-colors";
-import { isReferenceOnlyProduct } from "@/lib/product-availability";
+import { canOfferComparison, isReferenceOnlyProduct } from "@/lib/product-availability";
 import { useCompare } from "@/providers/CompareProvider";
 import { useFavorites } from "@/providers/FavoritesProvider";
 import { toastCompareToggle, toastFavoriteToggle } from "@/lib/ui-feedback";
@@ -61,6 +61,7 @@ export default function ProductCard({
   const compare = useCompare();
   const { isFavorite, toggleFavorite } = useFavorites();
   const selected = compare.has(product.id);
+  const compareAction = selected || canOfferComparison(product);
   const isFav = isFavorite(product.id);
   const title = product.product_name_zh || product.product_name;
   const historical = isReferenceOnlyProduct(product);
@@ -305,14 +306,14 @@ export default function ProductCard({
           </div>
 
           {/* 底部雙按鈕：睇計劃詳情 & 加入比較 */}
-          <div className="mt-auto grid grid-cols-2 gap-2.5 pt-1">
+          <div className={cn("mt-auto grid gap-2.5 pt-1", compareAction && "grid-cols-2")}>
             <Link
               to={detailHref}
               className="inline-flex min-h-10 items-center justify-center rounded-lg border border-line-strong px-2 py-2 text-center text-sm font-bold text-ink hover:bg-paper-2 transition-colors"
             >
               睇詳情
             </Link>
-            <button
+            {compareAction && <button
               type="button"
               aria-pressed={selected}
               disabled={!selected && compare.isFull}
@@ -338,10 +339,10 @@ export default function ProductCard({
                 <Plus size={16} aria-hidden="true" />
               )}
               {selected ? "已加入比較" : "加入比較"}
-            </button>
+            </button>}
           </div>
 
-          {!selected && compare.isFull && (
+          {compareAction && !selected && compare.isFull && (
             <p className="text-sm text-ink-soft text-center">
               已揀三項。請先在比較清單移除一項。
             </p>

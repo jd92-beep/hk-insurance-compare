@@ -97,19 +97,42 @@ export function buildIndex(manifest, evidence) {
 
 // Optional secondary source, never an issuer URL. Keep this map separate:
 // a distributor copy does not inherit a page number by similarity or hash alias.
+// The cross-check may be an insurer page OR a different, separately
+// catalogued issuer PDF. In the latter case it is never the source of
+// the excerpt's page number. Only a reviewed distributor copy can be.
+function comparisonHost(doc, source) {
+  if (doc.search) return false;
+  const publisher = source.hostname;
+  if (doc.hostname === 'mhgprod.blob.core.windows.net') {
+    return publisher === 'www.allianz-travel.com.hk' &&
+      /^\/moneyhero\/strapi-uploads\/[A-Za-z0-9_-]+\.pdf$/i.test(doc.pathname);
+  }
+  if (publisher === 'www.bupaglobal.com') {
+    return ['docs.navigator-insurance.com', 'www.insudoc.com'].includes(doc.hostname) && /^\/dl\/\d+\.pdf$/.test(doc.pathname);
+  }
+  if (publisher === 'www.cntaiping.com' || publisher === 'www.asia.ccb.com') {
+    if (doc.hostname === 'insudoc.com') return /^\/dl\/\d+\.pdf$/.test(doc.pathname);
+    return publisher === 'www.cntaiping.com' && doc.hostname === 'hkyingtak.com.hk' &&
+      /^\/wp-content\/uploads\/2025\/02\/(?:%[A-F0-9]{2})+-((?:%[A-F0-9]{2})+)\.pdf$/.test(doc.pathname);
+  }
+  return false;
+}
+
 export function buildComparisonCopies(index, evidence) {
   const copies = {};
   for (const [path, record] of Object.entries(evidence)) {
     const link = record.comparison_link;
     if (!link || record.status !== 'distributor-copy-checked-against-issuer' ||
-        !index[path]?.sourcePageOnly || index[path].url !== record.source_url ||
         link.sha256 !== record.sha256 || link.url !== record.document_url ||
         link.source !== record.source_url || link.checked_at !== record.checked_at ||
         !/^\d{4}-\d{2}-\d{2}$/.test(record.checked_at ?? '')) continue;
-    const u = checkedURL(link.url);
-    if (u.hostname !== 'mhgprod.blob.core.windows.net' ||
-        !/^\/moneyhero\/strapi-uploads\/[A-Za-z0-9_-]+\.pdf$/i.test(u.pathname) ||
-        u.search || checkedURL(link.source).hostname !== 'www.allianz-travel.com.hk') continue;
+    const u = checkedURL(link.url), source = checkedURL(link.source);
+    if (!comparisonHost(u, source)) continue;
+    const bound = index[path];
+    if (htmlPage(source)) {
+      if (!bound?.sourcePageOnly || bound.url !== link.source) continue;
+    } else if (bound || !source.pathname.endsWith('.pdf') ||
+        !Object.values(index).some(x => !x.sourcePageOnly && !x.historical && x.url === link.source)) continue;
     copies[path] = { url: u.href, sha256: record.sha256, checked: record.checked_at };
   }
   return copies;

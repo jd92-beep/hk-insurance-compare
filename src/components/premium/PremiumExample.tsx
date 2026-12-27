@@ -20,6 +20,7 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
   const offerProofs = sample.trialOffer ? evidenceEntries(product).filter(entry =>
     entry.kind === "citation" && entry.review?.source === sample.trialOffer?.source &&
     product.citations?.[entry.index]?.claim_field === "promo") : [];
+  const offerLink = !offerProofs.length && sample.trialOffer && publicSourceLink(sample.trialOffer.source);
   const periods = product.category === "travel" && sample.rows.some(row => row.tariffOnly)
     ? travelTariffPeriods(sample.rows.map(row => row.plan)) : [];
   const rows = period ? sample.rows.filter(r => matchesTravelPeriod(r.plan, period)) : sample.rows;
@@ -95,6 +96,8 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
       </table>
       </div>
       <p className="mt-1 text-ink-soft">{sample.conditions}</p>
+      {offerLink && <a className="block w-fit py-1.5 font-semibold text-jade underline"
+        href={offerLink.url} target="_blank" rel="noopener noreferrer">核對官網優惠期及資格 ↗</a>}
       {offerProofs.length > 0 && <details className="mt-2">
         <summary className="cursor-pointer py-1.5 font-semibold text-jade">核對試算優惠條款</summary>
         <ul>{offerProofs.map(entry => <li key={entry.fingerprint}>

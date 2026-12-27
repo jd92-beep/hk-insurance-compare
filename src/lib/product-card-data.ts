@@ -46,7 +46,7 @@ const spotlights: Record<string, Pick<CardSellingPoint, "label" | "text"> & { fi
   "travel-cntaiping": {
     label: "2019 年舊版",
     text: "尊貴、優越及標準計劃單次最長 182 日，中國計劃最長 60 日。",
-    fingerprint: "5b9355c4c041c974",
+    fingerprint: "c082700a7ef68bd1",
   },
   "home-china-taiping": {
     label: "工銀分銷・2021 年 3 月舊版",

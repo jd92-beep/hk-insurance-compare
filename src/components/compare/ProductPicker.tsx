@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/dialog";
 import { useCategories, useProductDirectory } from "@/providers/InsuranceDataProvider";
 import { CATEGORY_META, CATEGORY_ORDER, categoryColor } from "@/lib/categories";
-import { isReferenceOnlyProduct } from "@/lib/product-availability";
+import { canOfferComparison, isReferenceOnlyProduct } from "@/lib/product-availability";
 import { cn } from "@/lib/utils";
 import { captureDialogFocus, restoreDialogFocus, type DialogFocusOrigin } from "@/lib/dialog-focus";
 
@@ -61,7 +61,7 @@ export default function ProductPicker({
       p.product_name_zh.toLowerCase().includes(q);
     const byCat = new Map<string, ProductSummary[]>();
     for (const p of products) {
-      if (!match(p)) continue;
+      if (!canOfferComparison(p) || !match(p)) continue;
       const list = byCat.get(p.category) ?? [];
       list.push(p);
       byCat.set(p.category, list);

@@ -6,6 +6,7 @@ import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { visiblePdfText } from '../src/lib/pdf-visible-text.ts';
 import { mirroredPdfHash } from '../src/lib/pdf-integrity.ts';
 import { premiumAnchor } from '../src/lib/vhis-premium-anchors.ts';
+import { couponCells } from '../src/lib/pdf-coupon.ts';
 import { evidenceEntries, findQuote, findQuoteHighlights, isScanRegion, isTierRow, sourceTarget } from '../src/lib/pdf-evidence.ts';
 import { validatePublicPhysicalRows, validateTravelWiseRows } from './check_public_physical.mjs';
 
@@ -812,13 +813,27 @@ if (process.argv[2] === '--ref') {
       }
       if (review.highlight_segments !== undefined) {
         assert.ok(Array.isArray(review.highlight_segments) && review.highlight_segments.length > 0);
-        assert.equal(new Set(review.highlight_segments.map(s => JSON.stringify(s))).size, review.highlight_segments.length);
+        const coupon = id === "life-china-life-overseas" && entry.kind === "coverage" && entry.item.startsWith("保證現金派發時間");
+        // Equal percentages are permitted only at separately verified coupon intersections.
+        if (!coupon) assert.equal(new Set(review.highlight_segments.map(s => JSON.stringify(s))).size, review.highlight_segments.length);
         // Validate with the same contextual boundaries used by the viewer.
         // Isolated short numbers or split-row labels must never be page searches.
         const physical = review.highlight_segments.some(part => typeof part === 'object' && part !== null && 'row' in part);
         const leading = review.highlight_segments.some(part => part && typeof part === 'object' && 'leadingAmount' in part);
         let match;
-        if (leading) {
+        if (coupon) {
+          const parts = review.highlight_segments;
+          assert.equal(entry.item, '保證現金派發時間（' + parts[1] + '供款）');
+          assert.equal(entry.page, 2);
+          assert.ok(couponCells(entry.quote, parts), 'coupon amounts must match their reviewed term and anniversary');
+          if (metadataOnly) {
+            physicalUnverified++;
+            total++;
+            continue;
+          }
+          const layout = await physicalPage(entry);
+          match = findQuoteHighlights(layout.map(s => s.str), entry.quote, parts, layout);
+        } else if (leading) {
           const parts = review.highlight_segments, cell = parts.at(-1), labels = parts.slice(0, -1);
           assert.equal(physical, false);
           assert.equal(entry.kind, 'coverage');

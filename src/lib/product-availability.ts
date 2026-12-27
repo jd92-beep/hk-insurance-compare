@@ -10,6 +10,10 @@ export function isReferenceOnlyProduct(product: Pick<Product, "id" | "record_sta
 export function pendingIdentity(product: Pick<Product, "identity_unconfirmed" | "product_name_zh">): boolean {
   return product.identity_unconfirmed === true || Boolean(product.product_name_zh?.includes("原產品名稱待核"));
 }
+/** Keep old links readable without offering a duplicate or unidentified policy as a new choice. */
+export function canOfferComparison(product: Pick<Product, "canonical_product_id" | "identity_unconfirmed" | "product_name_zh">): boolean {
+  return !product.canonical_product_id && !pendingIdentity(product);
+}
 /** Keep service documents discoverable without presenting them as sale or tariff evidence. */
 export function hideUnavailablePremium(product: Product): boolean {
   return pendingIdentity(product) || product.service_only === true;

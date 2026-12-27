@@ -38,6 +38,13 @@ function gapBetween(a, b) {
 // in older transcriptions. Only reinsert whitespace supported by the PDF
 // text or a real line wrap. Never feed a display offset to the locator.
 const proseSources = new Set([
+  '/docs/brochures/bupaglobal-elite-hkx-20250616-membership-guide.pdf',
+  '/docs/brochures/high-end-bupa-elite-app-hk.pdf',
+  '/docs/brochures/topup-bupa-carepro-current-hk.pdf',
+  '/docs/brochures/topup-bupa-carepro-wording-hk.pdf',
+  '/docs/brochures/topup-bupa-vtop-application-0925.pdf',
+  '/docs/brochures/topup-bupa-vtop-sob-2026.pdf',
+  '/docs/brochures/topup-bupa-vtop-terms-dec2026.pdf',
   '/docs/brochures/avo-trs01-benefits-202608-en.pdf',
   '/docs/brochures/avo-trs01-winter-202608.pdf',
   '/docs/brochures/avo-trs01-water-202608.pdf',

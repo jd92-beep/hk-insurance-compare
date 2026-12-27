@@ -5,17 +5,24 @@ export function locateSelection(host: HTMLElement, showPrice: boolean) {
   const first = marks[0];
   if (!first) return;
   const box = host.getBoundingClientRect();
-  const start = first.getBoundingClientRect();
-  const end = (showPrice ? marks[marks.length - 1] : first).getBoundingClientRect();
-  const left = Math.min(start.left, end.left);
-  const right = Math.max(start.right, end.right);
+  // PDF paint order can put the table heading first and the selected
+  // benefit below the fold. Reveal the complete group when it fits.
+  const bounds = Array.from(marks, mark => mark.getBoundingClientRect());
+  const start = bounds[0];
+  const end = showPrice ? bounds[bounds.length - 1] : start;
+  const left = Math.min(...bounds.map(r => r.left));
+  const right = Math.max(...bounds.map(r => r.right));
+  const top = Math.min(...bounds.map(r => r.top));
+  const bottom = Math.max(...bounds.map(r => r.bottom));
+  const fits = bottom - top <= host.clientHeight - 16;
+  const middle = fits ? (top + bottom) / 2 : start.top + start.height / 2;
   // On a zoomed price table the age at far left and the selected amount
   // may not fit together. Keep the amount rather than only the age.
   const target = right - left <= host.clientWidth - 16 ? { left, right } : end;
   const dx = target.right > box.left + host.clientWidth - 8 ? target.right - box.left - host.clientWidth + 8
     : Math.min(0, target.left - box.left - 8);
   host.scrollBy({
-    top: start.top + start.height / 2 - box.top - host.clientHeight / 2,
+    top: middle - box.top - host.clientHeight / 2,
     left: dx, behavior: "instant",
   });
 
@@ -28,7 +35,8 @@ export function locateSelection(host: HTMLElement, showPrice: boolean) {
   const controls = reader.getBoundingClientRect().top;
   const mark = first.getBoundingClientRect();
   const upper = controls - header - 8;
-  const lower = mark.bottom - visibleBottom;
+  const showGroup = fits && bottom - top <= visibleBottom - header - 8;
+  const lower = (showGroup ? mark.top + (bottom - start.top) : mark.bottom) - visibleBottom;
   // Move the page only as far as necessary. If the screen is too short
   // for both controls and selection, the requested row takes priority.
   const dy = Math.max(lower, Math.min(0, upper));

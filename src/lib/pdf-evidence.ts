@@ -1,3 +1,4 @@
+import { couponCells } from "./pdf-coupon.ts";
 import { PDF_DOCUMENT_HASHES } from "./generated/pdf-manifest.ts";
 import { mirroredPdfHash } from "./pdf-integrity.ts";
 import type { Product } from "@/types/insurance";
@@ -377,6 +378,33 @@ export function findQuoteHighlights(runs: string[], quote: string, segments?: Pd
       {run:first.run,offset:first.offset},{run:last.run,offset:last.end});
   }
   const spans: QuoteSpan[] = [];
+  if (Array.isArray(segments) && segments[0] === "保證可支取現金（保額之百分比）" && target.startsWith("保費供款年期第")) {
+    const cells = couponCells(quote, segments);
+    if (!cells || !layout || layout.length !== runs.length || text.lastIndexOf(target) !== start)
+      return { status: "not-found" };
+    const centers: { x: number; y: number }[] = [];
+    for (const { offset, value } of cells) {
+      const first = offsets[start + offset], last = offsets[start + offset + value.length - 1];
+      const line = layout.slice(first.run, last.run + 1);
+      const left = line[0], right = line[line.length - 1];
+      if (normalize(line.map(s => s.str).join("")) !== value ||
+          !line.every((s, i) => s.str === runs[first.run + i] && s.width > 0 && s.height > 0 &&
+            s.transform[1] === 0 && s.transform[2] === 0 && s.transform[0] > 0 && s.transform[3] > 0 &&
+            Math.abs(s.transform[5] - left.transform[5]) < 2 &&
+            (i === 0 || Math.abs(s.transform[4] - line[i - 1].transform[4] - line[i - 1].width) < 3)))
+        return { status: "not-found" };
+      centers.push({ x: (left.transform[4] + right.transform[4] + right.width) / 2, y: left.transform[5] });
+      spans.push({ start: { run: first.run, offset: first.offset }, end: { run: last.run, offset: last.end } });
+    }
+    // The selected rate must be beside the payment term AND below the matching anniversary.
+    for (let i = 3; i < centers.length; i += 2) {
+      const value = centers[i], heading = centers[i - 1];
+      if (!(Math.abs(value.y - centers[1].y) < 2 && Math.abs(value.x - heading.x) < 3 &&
+            heading.y > value.y && heading.y - value.y < 80 && value.x > centers[i - 2].x + 50))
+        return { status: "not-found" };
+    }
+    return { status: "matched", spans };
+  }
   if (segments && "firstCell" in segments) {
     const { firstCell, cellCount, secondPair } = segments;
     const cells = tableParts(quote, segments).map(normalize);

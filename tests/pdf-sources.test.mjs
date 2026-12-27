@@ -139,3 +139,30 @@ test('Blue Cross offer is an exact PDF endpoint, not a blanket rule for www or s
     assert.deepEqual(buildIndex({[path]:a}, {[path]:make({document_url:other})}), {});
   }
 });
+
+test("secondary policy copy uses its own pages, not the companion official brochure's", () => {
+  const companion = "/docs/brochures/china-taiping-ccb-motor-072019.pdf";
+  const key = "/docs/brochures/china-taiping-hk-private-motor-policy-specimen.pdf";
+  const sha = "ed8ae78e0c5397eea759717b360a38a4297f6f1e9b687b0455f7f01a0e0c5418";
+  const source = "https://www.asia.ccb.com/hongkong_tc/personal/insurance/doc/motor_insurance.pdf";
+  const url = "https://insudoc.com/dl/7002.pdf";
+  const link = { sha256:sha, source, url, checked_at:"2026-12-28" };
+  const record = make({ sha256:sha, status:"distributor-copy-checked-against-issuer",
+    source_url:source, document_url:url, checked_at:link.checked_at, comparison_link:link });
+  const check = (row, withSource = true) => {
+    const records = { [key]:row, ...(withSource ? { [companion]:make({ document_url:source }) } : {}) };
+    return buildComparisonCopies(buildIndex({[key]:sha,[companion]:a},records),records);
+  };
+  assert.equal(officialPdfSource(key + "#page=3"), null);
+  assert.equal(check(record)[key]?.url, url);
+  assert.equal(comparisonPdfCopy(key, 3, sha)?.url, url + "#page=3");
+  assert.equal(comparisonPdfCopy(key + "#page=3#page=4", 3, sha), null);
+  assert.equal(comparisonPdfCopy(key + "#page=2", 3, sha), null);
+  assert.equal(comparisonPdfCopy(key, 3, b), null);
+  assert.deepEqual(check(record, false), {});
+  assert.deepEqual(check({...record, comparison_link:undefined}), {});
+  assert.deepEqual(check({...record, checked_at:"2026-12-27"}), {});
+  for (const other of [url + "?key=1", url.replace("/dl/", "/path/"), url.replace(".com", ".com.example.org")]) {
+    assert.deepEqual(check({...record,document_url:other,comparison_link:{...link,url:other}}), {});
+  }
+});

@@ -1,3 +1,4 @@
+import { vtopDisplay } from "./vtop-display.ts";
 import { PDF_DOCUMENT_HASHES } from "./generated/pdf-manifest.ts";
 import spacing from "./generated/pdf-display-spacing.json" with { type: "json" };
 import { pdfDisplayFingerprint } from "./pdf-fingerprint.ts";
@@ -62,6 +63,12 @@ export function displayWithReviewedSpacing(text: string, source: string | undefi
 }
 
 export function reviewedQuoteDisplay(text: string, source: string | undefined, page: number | null | undefined, rawQuote: string): string {
+  // The signed F00024 locator extends into heading III for uniqueness.
+  // Display the same coinsurance cell as its reviewed highlight, not the next heading.
+  const healthPartner = "/docs/brochures/vhis-f00024-01-000-03-zh.pdf";
+  if (page === 37 && (source === healthPartner || source === healthPartner + "#page=37") &&
+      PDF_DOCUMENT_HASHES[healthPartner] === "eb40bdf7c6c16aa3df098d9347a1c13a65b22d5eb4a1da7f6830558ae7e4cc49" &&
+      rawQuote === "共同保險20%III.額外保障" && text === rawQuote) return "共同保險 20%";
   if (source?.split("#")[0] === BLUE_HOME && page === 9 && PDF_DOCUMENT_HASHES[BLUE_HOME] === BLUE_HOME_SHA &&
       rawQuote === BLUE_HOME_P9 && text === BLUE_HOME_P9) {
     // P.9: six distinct plan columns, followed by eight numbered rows.
@@ -80,6 +87,6 @@ export function reviewedQuoteDisplay(text: string, source: string | undefined, p
       }
     }
   }
-  if (!HAS_SPACING) return text;
-  return displayWithReviewedSpacing(text, source, page, rawQuote, SPACING, PDF_DOCUMENT_HASHES);
+  const spaced = HAS_SPACING ? displayWithReviewedSpacing(text, source, page, rawQuote, SPACING, PDF_DOCUMENT_HASHES) : text;
+  return vtopDisplay(spaced, text, source, page, rawQuote);
 }

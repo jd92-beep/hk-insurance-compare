@@ -5,7 +5,7 @@ import { lazy, Suspense, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Check, ExternalLink, Heart, Plus } from "lucide-react";
 import type { FlatProductItem } from "@/lib/price-sorting";
-import { isReferenceOnlyProduct, pendingIdentity, pendingPremium, purchaseUrl, withPlanDestination } from "@/lib/product-availability";
+import { canOfferComparison, isReferenceOnlyProduct, pendingIdentity, pendingPremium, purchaseUrl, withPlanDestination } from "@/lib/product-availability";
 import { useCompare } from "@/providers/CompareProvider";
 import { useFavorites } from "@/providers/FavoritesProvider";
 import { toastCompareToggle, toastFavoriteToggle } from "@/lib/ui-feedback";
@@ -58,6 +58,7 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
   const navigate = useNavigate();
   const compare = useCompare();
   const selected = compare.has(item.product.id);
+  const compareAction = selected || canOfferComparison(item.product);
   const { isFavorite, toggleFavorite } = useFavorites();
   const isFav = isFavorite(item.product.id);
   const buyUrl = purchaseUrl(withPlanDestination(item.product, item.tier?.code ?? item.tier?.fullName));
@@ -144,7 +145,7 @@ export function MinimalQuoteCard({ item, priorities }: { item: FlatProductItem; 
         >
           睇計劃詳情 →
         </Link>
-        {Boolean(priorities?.selected.length) && (
+        {compareAction && Boolean(priorities?.selected.length) && (
           <button type="button" aria-pressed={selected} disabled={!selected && compare.isFull}
             className="min-h-11 rounded-lg border border-line-strong px-2 font-bold text-ink disabled:opacity-50"
             onClick={() => {
@@ -180,6 +181,7 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
   const compare = useCompare();
   const { isFavorite, toggleFavorite } = useFavorites();
   const selected = compare.has(item.product.id);
+  const compareAction = selected || canOfferComparison(item.product);
   const isFav = isFavorite(item.product.id);
   const buyUrl = purchaseUrl(withPlanDestination(item.product, item.tier?.code ?? item.tier?.fullName));
   const detailHref = `/product/${item.product.id}${item.tier ? `?tier=${item.tier.id}` : ""}`;
@@ -289,14 +291,14 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
           </div>
 
         <div className="mt-4 flex flex-col gap-2 border-t border-line pt-4">
-          <div className="grid grid-cols-2 gap-2">
+          <div className={cn("grid gap-2", compareAction && "grid-cols-2")}>
             <Link
               to={detailHref}
               className="inline-flex min-h-11 items-center justify-center rounded-xl border border-line-strong px-2 py-2 text-center text-sm font-bold text-ink hover:bg-paper-2"
             >
               睇計劃詳情
             </Link>
-            <button
+            {compareAction && <button
               type="button"
               aria-pressed={selected}
               disabled={!selected && compare.isFull}
@@ -317,7 +319,7 @@ export function FlatPriceCard({ item, priorities }: { item: FlatProductItem; pri
             >
               {selected ? <Check size={16} /> : <Plus size={16} />}
               <span>{item.tier ? (selected ? "已加入整款產品" : "比較整款產品") : (selected ? "已加入" : "加入比較")}</span>
-            </button>
+            </button>}
           </div>
           {item.product.plan_official_urls && !item.tier ? (
             <Link className="font-bold text-jade underline" to={detailHref + "#pd-tiers"}>分計劃睇官網</Link>

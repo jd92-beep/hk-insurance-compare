@@ -1053,3 +1053,20 @@ test('Asia Insurance: iCare monthly prices, room upgrades, extra annual limit an
     assert.match(byName('升房共同保險').quote, cert.startsWith('F00061-01') ? /^半私家房.*50%.*87\.5%/ : /^大房.*50%.*75%.*87\.5%/);
   }
 });
+
+test('Bowtie: the * on the monthly age column means renewal only for all 15 certificates', () => {
+  let checked = 0;
+  for (const base of ['S00023', 'F00031', 'F00060']) {
+    const proofs = read(folder + base + '.json');
+    for (const cert of Object.keys(proofs)) {
+      for (const age of [80, 81, base === 'S00023' ? 99 : 120]) {
+        const marker = premiumAnchor(proofs, cert, urls.get(cert), age);
+        assert.equal(marker?.renewalOnly, age > 80, cert + ' @ ' + age);
+        assert.equal(marker?.period, 'monthly');
+        if (age === 120) assert.equal(marker.ageLabel, '120+');
+      }
+      checked++;
+    }
+  }
+  assert.equal(checked, 15);
+});

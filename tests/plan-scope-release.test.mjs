@@ -461,3 +461,128 @@ test('BOCG motor: HK example stays with comprehensive; mainland limits are add-o
     for (const value of scoped(p, row, 'term')) assert.match(value, check);
   }
 });
+
+test('Bowtie life: annual promotion is not a level-term quote or a rider discount', async () => {
+  const { premiumExamples } = await import('../src/lib/premium-sample.ts');
+  const p = get('life-bowtie');
+  const before = new Date('2026-12-30T15:59:59.999Z');
+  const after = new Date('2026-12-30T16:00:00Z');
+  const titles = (tier, date) => premiumExamples(p, tier, date).map(x => x.scenario);
+  for (const [i, name] of p.plan_tiers.entries()) {
+    const current = titles(name, before);
+    assert.equal(current.filter(s => s.includes('END2026')).length, i === 0 ? 1 : 0);
+    assert.deepEqual(titles(name, after), current.filter(s => !s.includes('END2026')));
+    assert.equal(titles(name, after).length, 2);
+  }
+  for (const i of [13, 32]) {
+    const claims = p.citations.filter(c => c.claim_field === 'key_terms[' + i + ']');
+    assert.ok(claims.some(c => c.page && /簽發日/.test(c.quote)));
+    assert.ok(claims.some(c => !c.page && /生效日/.test(c.quote)));
+  }
+});
+
+test('Bowtie repeat claims: the new cancer exception is confined to active treatment', () => {
+  const p = get('critical-illness-bowtie');
+  for (const [index, flags] of [[7,[false,true,false]], [21,[false,false,true]]]) {
+    const wording = scoped(p, p.key_terms[index], 'term');
+    assert.deepEqual(wording.map(Boolean), flags);
+    assert.match(wording.find(Boolean), /新癌症.*須在.*等候期完結.*12個月曾接受積極治療.*新癌症只免此治療要求/);
+  }
+  assert.match(p.key_terms[10], /首次索償.*不得超過50%/);
+  assert.match(p.key_terms[17], /中文主約及中文官網.*英文主約及英文官網/);
+  for (const index of [16, 32, 40]) {
+    const wording = scoped(p, p.key_terms[index], 'term').filter(Boolean);
+    assert.equal(wording.length, 1);
+    assert.match(wording[0], /30個工作.*週月日.*官網.*續保日前至少30天/);
+  }
+});
+
+test('Bupa psychiatric admission follows the policy and not the standard plan by default', () => {
+  const p = get('medical-bupa');
+  const policies = [
+    ['S00020', 1, /香港住院/, 18],
+    ['F00029', 6, /香港住院/, 20],
+    ['F00035', 8, /全球.*專科醫生建議住院/, 20],
+    ['F00040', 6, /專科醫生建議.*高於標準私家房.*只限香港/, 20],
+  ];
+  for (const [plan, count, check, page] of policies) {
+    const rows = p.coverage.filter(c => c.item.startsWith('精神科治療') && c.item.includes(plan));
+    assert.equal(rows.length, count, plan);
+    for (const c of rows) {
+      const text = scoped(p, c.limit).filter(Boolean);
+      assert.equal(text.length, 1);
+      assert.match(text[0], check);
+      if (plan === 'F00035') {
+        assert.equal(text[0].includes('香港住院'), false);
+        assert.equal(text[0].includes('183天'), c.item.includes('至臻'));
+      }
+      if (plan === 'F00040') {
+        assert.match(text[0], c.item.includes('倍') ? /全球但不包括美國/ : /亞洲地區、澳洲及新西蘭/);
+      }
+      const related = p.citations.filter(x => x.claim_field === 'coverage[' + p.coverage.indexOf(c) + ']');
+      assert.ok(related.some(x => x.page === page && x.quote.includes('專科醫生建議') &&
+        x.url.split('#')[0] === c.source_url.split('#')[0]), c.item);
+    }
+  }
+});
+
+test('Bupa deductibles include the covered rows in each schedule, not just the last word and amount', () => {
+  const p = get('medical-bupa');
+  const rows = p.coverage.filter(c => c.item.startsWith('每年自付費'));
+  assert.equal(rows.length, 32);
+  for (const { item, limit, quote } of rows) {
+    const normalized = quote.normalize('NFKC').replace(/\s/gu, '');
+    const text = scoped(p, limit).find(Boolean);
+    assert.ok(normalized.includes('基本保障下保障項目(a)–(l)'));
+    assert.match(text, /基本保障\(a\)–\(l\)/);
+    const extra = item.includes('倍精選') ? 'j' : item.includes('精選') ? null : 'k';
+    if (extra) {
+      assert.ok(normalized.includes('額外保障下保障項目(a)–(' + extra + ')'));
+      assert.ok(text.includes('額外保障(a)–(' + extra + ')'));
+    } else {
+      assert.ok(!normalized.includes('額外保障'));
+      assert.ok(text.includes('精選不適用癌症自付費豁免'));
+    }
+  }
+  const threshold = p.citations.find(x => x.quote.includes('就美國之限制') && x.quote.includes('183'));
+  assert.ok(threshold);
+  assert.ok(!threshold.quote.includes('每日病房收費'));
+  assert.ok(p.citations.some(x => x.claim_field === threshold.claim_field && x.page === 42 && x.quote.includes('50%')));
+});
+
+test('Bupa Global Elite qualifications stay with the cited HK guide, not a VHIS table or a universal rate', () => {
+  const p = get('high-end-bupa-elite');
+  assert.equal(p.premium_available, false);
+  assert.ok(p.show_scope_note && p.note.includes('未能確認指南適用所有新單或續保'));
+  const summary = title => p.coverage.find(c => c.item === title).limit;
+  assert.match(summary('每人每年總保障限額'), /HK\$78,000,000.*自付額.*計入/);
+  assert.match(summary('香港醫院網絡'), /標準網絡.*50%.*非網絡醫生.*不能一概/);
+  assert.match(summary('先進治療藥物'), /治癌.*另按癌症保障/);
+  assert.match(summary('輔助生育治療'), /冷凍.*療程內採集.*例外/);
+  assert.ok(p.exclusions.some(x => x.includes('疤痕影響身體功能亦不賠修訂費')));
+  for (const [i, page, clue] of [[0, 21, 'count towards'], [3, 10, 'only pay part'], [14, 14, 'covered separately']]) {
+    assert.ok(p.citations.some(x => x.claim_field === 'coverage[' + i + ']' && x.page === page && x.quote.replace(/\s+/g, ' ').includes(clue)));
+  }
+});
+
+test('VTop: all six tiers keep the pre-existing conditions conflict, clinical exceptions and dated pharmacy changes', () => {
+  const p = get('topup-bupa-carepro');
+  const levels = comparableTiers(p);
+  assert.equal(levels.length, 6);
+  const all = (value, clue, field = 'term') => {
+    for (const tier of levels) assert.match(scopePlanText(value, tier, levels, field)?.text || '', clue, tier.name);
+  };
+  all(p.key_terms[1], /12個月.*非保柏團體會員.*不保.*書面確認/);
+  all(p.key_terms[19], /2至9人.*成員.*僱員/);
+  all(p.key_terms[30], /2026年版.*萬寧.*2027年版.*電子醫療卡.*5歲.*7天/);
+  all(p.exclusions[0], /第10\(a\).*不設已有病症保障/);
+  for (const i of [5, 8]) all(p.exclusions[i], /C8\/C9.*濫藥及酗酒/);
+  for (const i of [24, 25]) all(p.coverage[i].limit, /先天性疾病.*懷孕.*並非涵蓋原疾病/, 'coverage');
+  all(p.exclusions[14], /入院治療.*英文為準/);
+  const rows = p.premium_sample.rows;
+  for (const edition of ['2026', '2027']) {
+    const group = rows.filter(r => r.plan.startsWith(edition + ' 版'));
+    assert.equal(group.length, 12);
+    assert.ok(group.every(r => r.age30 > 0 && r.age60 > 0 && r.evidence.age30 && r.evidence.age60));
+  }
+});

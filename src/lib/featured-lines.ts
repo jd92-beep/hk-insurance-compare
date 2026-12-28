@@ -1,3 +1,6 @@
+import type { Product } from "../types/insurance.ts";
+import { explicitBenefitTiers } from "./explicit-benefit-tiers.ts";
+
 /** Only transpose aligned, explicitly named tiers. Leave unfamiliar formats intact. */
 export function featuredLines(value: string): string[] {
   // Newer schedules may list both age bands under each named plan instead
@@ -40,8 +43,22 @@ export type FeaturedCell = { label: string; value: string } | { note: string; he
 
 /** A physical table row for each tier: wrapping in one column moves the entire next row.
  * A second age band stays with its own plan, not alongside another insurer's first band. */
-export function featuredMatrix(values: string[]): FeaturedCell[][][] {
-  const columns = values.map(value => {
+export function featuredMatrix(values: string[], products: readonly Product[] = []): FeaturedCell[][][] {
+  const columns = values.map((value, index) => {
+    // For simple schedules keep the same tier order as the medical rows.
+    // Require the parser's labels and amounts to reconstruct the whole prefix:
+    // never drop age bands, timing restrictions or a shared cap to fit a row.
+    const product = products[index];
+    const boundary = value.indexOf("；適用條件：");
+    if (product && boundary > 0) {
+      const tiers = explicitBenefitTiers(product, value)?.rows;
+      if (tiers && tiers.length > 1 && tiers.every(t => !t.detail && /^(?:不適用|(?:最高)?HK\$[\d,]+)$/.test(t.value)) &&
+          tiers.map(t => t.label + "：" + t.value).join("；") === value.slice(0, boundary)) {
+        const ordered = tiers.length === 2 && tiers[0].label === "基本計劃" && tiers[1].label === "標準計劃"
+          ? [tiers[1], tiers[0]] : tiers;
+        return { heading: null, tiers: ordered, tail: [{ note: value.slice(boundary + 1) }] };
+      }
+    }
     const lines = featuredLines(value);
     const tiers: FeaturedCell[] = [];
     const tail: FeaturedCell[] = [];

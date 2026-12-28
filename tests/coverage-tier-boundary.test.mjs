@@ -25,6 +25,26 @@ test('product coverage and the plan matrix keep other plan amounts out of a focu
     };
     const tiers = comparableTiers(product);
     assert.equal(tiers.length, 2);
+    const { MemoryRouter } = await import("react-router");
+    const support = [
+      { href: "/documents?ref=first", page: 2, summary: "條款對照：醫療保障 · 受醫療需要限制" },
+      { href: "/documents?ref=second", page: 2, summary: "條款對照：醫療保障 · 受醫療需要限制" },
+      { href: "/documents?ref=third", page: 5, summary: "條款對照：醫療保障 · 受醫療需要限制" },
+    ];
+    const withLinks = limit => renderToStaticMarkup(React.createElement(MemoryRouter, null,
+      React.createElement(CoverageSection, {
+        coverage: [product.coverage[0]],
+        supplements: new Map([[0, support]]),
+        scopedLimits: [{ kind: "tier", text: limit }],
+      })));
+    const linked = withLinks("HK$100,000");
+    assert.equal((linked.match(/<p\b[^>]*>受醫療需要限制<\/p>/g) ?? []).length, 1);
+    for (const [i, link] of support.entries()) {
+      assert.ok(linked.includes('href="' + link.href + '"'));
+      assert.ok(linked.includes('原文 ' + (i + 1) + ' · 第 ' + link.page + ' 頁'));
+    }
+    assert.doesNotMatch(withLinks("不適用"), /受醫療需要限制|documents\?ref=/);
+
     const coverage = renderToStaticMarkup(React.createElement(CoverageSection, { coverage: product.coverage }));
     assert.ok(coverage.includes(multi));
     assert.ok(coverage.includes('HK$999,999'));

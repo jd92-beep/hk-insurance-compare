@@ -31,13 +31,13 @@
 | [大新保險](dah-sing.md) | 7 / 7 | — | 2026-12-28 | [JSON](dah-sing.json) |
 | [豐亞保險](directasia.md) | 1 / 1 | — | 2026-12-28 | [JSON](directasia.json) |
 | [富衛保險](fwd.md) | 11 / 11 | — | 2026-12-28 | [JSON](fwd.json) |
-| [忠意保險](generali.md) | 5 / 5 | — | 2026-12-26 | [JSON](generali.json) |
-| [恒生銀行](hang-seng.md) | 1 / 1 | — | 2026-12-26 | [JSON](hang-seng.json) |
-| [香港人壽](hong-kong-life.md) | 1 / 1 | — | 2026-12-26 | [JSON](hong-kong-life.json) |
-| [滙豐銀行](hsbc.md) | 3 / 3 | — | 2026-12-26 | [JSON](hsbc.json) |
-| [滙豐人壽](hsbc-life.md) | 3 / 3 | 3 / 3 | 2026-12-26 | [JSON](hsbc-life.json) |
-| [利寶國際保險](liberty.md) | 3 / 3 | — | 2026-12-26 | [JSON](liberty.json) |
-| [宏利](manulife.md) | 7 / 7 | — | 2026-12-26 | [JSON](manulife.json) |
+| [忠意保險](generali.md) | 5 / 5 | — | 2026-12-28 | [JSON](generali.json) |
+| [恒生銀行](hang-seng.md) | 1 / 1 | — | 2026-12-28 | [JSON](hang-seng.json) |
+| [香港人壽](hong-kong-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](hong-kong-life.json) |
+| [滙豐銀行](hsbc.md) | 3 / 3 | — | 2026-12-28 | [JSON](hsbc.json) |
+| [滙豐人壽](hsbc-life.md) | 3 / 3 | 3 / 3 | 2026-12-28 | [JSON](hsbc-life.json) |
+| [利寶國際保險](liberty.md) | 3 / 3 | — | 2026-12-28 | [JSON](liberty.json) |
+| [宏利](manulife.md) | 7 / 7 | — | 2026-12-28 | [JSON](manulife.json) |
 | [三井住友保險](msig.md) | 7 / 7 | — | 2026-12-26 | [JSON](msig.json) |
 | [OneDegree 保險](onedegree.md) | 2 / 2 | — | 2026-12-26 | [JSON](onedegree.json) |
 | [保誠保險](prudential.md) | 9 / 9 | — | 2026-12-26 | [JSON](prudential.json) |

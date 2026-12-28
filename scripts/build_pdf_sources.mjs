@@ -107,6 +107,11 @@ function comparisonHost(doc, source) {
     return publisher === 'www.allianz-travel.com.hk' &&
       /^\/moneyhero\/strapi-uploads\/[A-Za-z0-9_-]+\.pdf$/i.test(doc.pathname);
   }
+  if (publisher === 'www.generali.com.hk') {
+    // Nova's first page is the reviewed helper leaflet, not the policy.
+    return source.href === 'https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance' &&
+      doc.href === 'https://www.nova-insure.com/uploads/file/202502/DHI_Leaflet__Website_.pdf';
+  }
   if (publisher === 'www.chubb.com') {
     // Only the reviewed MyHomeGuard pair: this is the distributor's
     // September 2022 specimen, not the policy for a new application.

@@ -83,3 +83,34 @@ test('滙家保 PDF image cells: actual age 30 uses row 31; age 60 and other pla
     }
   }
 });
+
+test('HSBC Life: age next birthday, financing and disability exclusions stay within the right policy', () => {
+  assert.match(product.premium_range, /已滿60歲按下次生日計超出20年期/);
+  assert.match(product.premium_range, /全面核保[^；]*已滿60歲按下次生日計超出新投保/);
+  const at = i => product.key_terms.map(k => scopePlanText(k, tiers[i], tiers, 'term')?.text ?? '').join(' ');
+  assert.match(at(2), /含儲蓄成分.*退保.*少於.*匯率/);
+  for (const i of [0, 1, 3, 4]) assert.doesNotMatch(at(i), /含儲蓄成分/);
+  const limits = covers(2).map(c => c.limit).join(' ');
+  assert.match(limits, /簡易核保.*625,000美元.*312,500美元.*全面核保/);
+  assert.match(limits, /非保證息率.*更改受益人/);
+  const disability = product.exclusions.find(x => x.includes('完全及永久傷殘預支'));
+  assert.match(disability, /指定危險運動.*固定航線/);
+  assert.doesNotMatch(disability, /一年等候/);
+  assert.ok(product.citations.some(x => x.page === 17 && x.claim_summary === disability && x.quote.includes('機艙服務員')));
+});
+
+test('HSBC critical illness: definitions and exclusions refer to the right policy or rider', () => {
+  const cells = [[1, 6, 21], [10, 31, 34], [19, 2, 4]];
+  for (const [plan, [i, heartPage, strokePage]] of cells.entries()) {
+    const scoped = scopePlanText(ci.coverage[i].limit, variants[plan], variants);
+    assert.match(scoped.text, /心肌病.*IV級.*六個月.*中風.*六週.*短暫性腦缺血/);
+    const refs = ci.citations.filter(c => c.claim_field === 'coverage[' + i + ']');
+    assert.ok(refs.some(c => c.page === heartPage && c.quote.includes('心肌病心肌功能受損')));
+    assert.ok(refs.some(c => c.page === strokePage && c.quote.includes('無症狀中風')));
+  }
+  assert.match(ci.exclusions[9], /酒精濫用.*HIV.*輸血/);
+  assert.ok(ci.citations.some(c => c.claim_field === 'exclusions[9]' &&
+    c.url.endsWith('family-protector-ci-202012.pdf#page=7') && c.quote.includes('確診危疾當日')));
+  assert.match(ci.coverage[21].limit, /額外保費.*額外比率/);
+  assert.doesNotMatch(ci.coverage[21].limit, /附加費率可沿用/);
+});

@@ -605,7 +605,7 @@ export const CATEGORY_METRICS_MAP: Record<string, MetricDefinition[]> = {
     {
       "id": "psychiatric-treatment",
       "label": "精神科治療每年上限",
-      "description": "香港境內私家醫院專科精神科住院治療費用（標準計劃每年 HK$30,000）",
+      "description": "按專科醫生建議在香港合資格醫院住院接受精神科治療的合資格費用（標準計劃每保單年度 HK$30,000）",
       "unitType": "currency",
       "unitSuffix": "HKD",
       "category": "medical",

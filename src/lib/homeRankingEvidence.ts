@@ -101,7 +101,7 @@ const chubbHome = [
 ];
 const libertyHome = [
   pdf("contents", "家居財物每年 HK$1,500,000、每件 HK$100,000，每宗自負 HK$250。未核實樓宇結構保障。", liberty, 3, 1_500_000),
-  pdf("liability", "個人責任每年 HK$5,000,000。", liberty, 3, 5_000_000),
+  pdf("liability", "疏忽令第三者受傷或財物受損，個人責任每年 HK$5,000,000。", liberty, 3, 5_000_000),
   pdf("lodging", "受保事故令住所不宜居住，每年 HK$65,000、每日 HK$1,500。", liberty, 3, 1_500),
 ];
 const easyHomeJurisdiction = pdf("判決限制", "原審判決須來自香港有司法管轄權嘅法院，喺香港執行外地判決嘅命令亦唔保。", fwdTerms, 8);
@@ -177,7 +177,9 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
     landlord: { plan: "家居超卓萬全保 · 計劃B（出租業主）", rows: [
       pdf("rent-loss", "財物意外損毀令住宅不適宜居住，最高 HK$75,000，每月 HK$25,000、最多3個月；先扣首兩星期租金，損失不足一整月不保（第10頁）。", hsbc, 22, 75_000),
       pdf("租金損失條件", "須扣首兩星期租金；租金損失不足一整月不保。", hsbc, 10),
-      pdf("default", "另列欠租上限 HK$25,000；取得判決後1個月仍未收到欠款。", hsbc, 22, 1),
+      pdf("default", "欠租上限 HK$25,000，唔係每月；取得判決後1個月仍未收到欠款。", hsbc, 22, 1),
+      pdf("出租期間盜竊", "英文第1項列明，住所全部或部分出租或借出期間嘅盜竊不保。唔好將家居財物總額當作租客盜竊保障。", `${docs}hsbc-hk-residencesurance-policy.pdf`, 8),
+      pdf("中文分租條文", "中文版寫分租或借出，整租前請向安盛確認適用條款。", hsbc, 8),
       pdf("liability", "個人法律責任 HK$20,000,000；樓齡超過40年，第三者水損每宗自負 HK$7,500。", hsbc, 22, 20_000_000),
     ] },
     leaks: { plan: "家居超卓萬全保 · 計劃4（自住）", rows: [

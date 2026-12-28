@@ -213,7 +213,30 @@ const CoverageList = React.memo(function CoverageList({
           </ul>
         </details>
       ) : null;
-    return <>{links.filter(link => !link.external).map(source => {
+    const local = links.filter(link => !link.external);
+    const first = local[0];
+    // Several distinct highlights can explain the same limit. Show its
+    // description once, but keep every deep link and its physical page.
+    if (!excluded && local.length > 1 && first?.summary.startsWith("條款對照：") &&
+        local.every(link => link.summary === first.summary)) {
+      return <>
+        <div className="min-w-0 text-sm text-ink-soft">
+          <p>{first.summary.split(" · ").at(-1)}</p>
+          <div className="flex flex-wrap gap-x-3">
+            {local.map((source, index) => (
+              <Link key={source.href} to={source.href}
+                aria-label={`${c.item}：原文 ${index + 1} · 第 ${source.page} 頁 · ${source.summary}`}
+                title={source.summary}
+                className="inline-flex min-h-11 items-center font-bold text-jade underline-offset-4 hover:underline">
+                原文 {index + 1} · 第 {source.page} 頁
+              </Link>
+            ))}
+          </div>
+        </div>
+        {supporting}
+      </>;
+    }
+    return <>{local.map(source => {
       const schedule = source.summary.startsWith("級別對照：");
       // A tier may be explicitly excluded even though another tier has
       // conditions on another page. Keep the schedule showing both columns.

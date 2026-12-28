@@ -77,7 +77,11 @@ test('Hong Kong Life: benefits and no-claim conditions open the corresponding ce
     const pages = index => links.supplements.get(index).map(x => x.page);
     const tcm = at('中醫指定癌症');
     assert.match(p.coverage[tcm].limit, /非入侵性原位癌/);
-    assert.ok(pages(tcm).includes(36));
+    const rehab = at('復康保障');
+    const nurse = at('手術後家中看護');
+    assert.match(p.coverage[rehab].limit, /合法註冊.*不包括醫院/);
+    for (const i of [nurse, tcm]) assert.match(p.coverage[i].limit, /獨立人士.*事先.*書面批准.*直系親屬/);
+    for (const i of [rehab, nurse, tcm]) assert.ok(pages(i).includes(36));
     if (cert.includes('-001-')) {
       const extra = at('額外醫療保障');
       assert.match(p.coverage[extra].limit, /180日.*40日.*90日.*15次/);
@@ -87,6 +91,10 @@ test('Hong Kong Life: benefits and no-claim conditions open the corresponding ce
       for (const page of [34,35,36,42]) assert.ok(pages(room).includes(page));
     }
   }
+  const joint = p.key_terms.findIndex(text => text.includes('F00039：同一合資格費用'));
+  const refs = p.citations.filter(c => c.claim_field === 'key_terms[' + joint + ']');
+  assert.equal(new Set(refs.map(c => c.url)).size, 6);
+  for (const ref of refs) assert.equal(ref.page, ref.url.includes('-001-') ? 43 : 42);
   for (const [i,term] of p.key_terms.entries()) {
     if (!term.includes('F00039') || !term.includes('無索償')) continue;
     const support = p.citations.filter(c=>c.claim_field==='key_terms['+i+']');

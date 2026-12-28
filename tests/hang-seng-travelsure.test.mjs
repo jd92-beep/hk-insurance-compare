@@ -41,7 +41,7 @@ test('Travelsure: agent, age limits, threshold and policy wording take priority'
   const tiers = comparableTiers(p);
   for (const tier of tiers) {
     const v = scopePlanText(p.coverage[0].limit, tier, tiers).text;
-    assert.match(v, /須立刻通知.*B節總額/);
+    assert.match(v, /^單次旅程：.*須立刻通知.*首筆費用產生起12個月.*B節總額/);
     assert.deepEqual(v.match(/HK\$[\d,]+/g), [tier.name === '基本計劃' ? 'HK$600,000' : 'HK$1,000,000']);
   }
   for (const name of ['行李延誤','租車自負額']) {
@@ -66,4 +66,14 @@ test('Travelsure: show both alert conditions on each tier; do not confuse cancel
   }
   assert.ok(p.citations.some(c => c.page === 15 && c.quote.includes('BlackAlert') &&
     c.quote.includes('RedAlert') && c.quote.includes('atleastone(1)dayafter')));
+});
+
+test('Travelsure: shared time limits and cancellation evidence stay on both tiers', () => {
+  const tiers = comparableTiers(p);
+  assert.equal(tiers.length, 2);
+  for (const tier of tiers) {
+    for (const [index, expected] of [[0, /須立刻通知.*B\(a\)不保自首筆費用產生起12個月後的開支.*B節總額/], [1, /結束後/], [3, /24個月/], [18, /須危及生命/]]) {
+      assert.match(scopePlanText(p.coverage[index].limit, tier, tiers).text, expected);
+    }
+  }
 });

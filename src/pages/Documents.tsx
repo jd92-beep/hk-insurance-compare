@@ -1,5 +1,6 @@
 import { officialOnly } from "@/lib/pdf-delivery";
 import { officialPdfSource } from "@/lib/pdf-sources";
+import { archiveLandingPage } from "@/lib/issuer-page";
 import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
 import HarbourBanner from "@/components/HarbourBanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -425,7 +426,7 @@ export default function Documents() {
                     <ExternalLink size={12} />
                   </a>
                 )}
-                {reviewSource && (!officialOnly || !sameSource(reviewSource, directHref)) && (
+                {reviewSource && (!officialOnly || (!archiveLandingPage(reviewSource) && !sameSource(reviewSource, directHref))) && (
                   <a className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-bold"
                     href={reviewSource} target="_blank" rel="noopener noreferrer">
                     核對來源 <ExternalLink size={12} />

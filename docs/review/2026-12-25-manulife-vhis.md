@@ -1,5 +1,7 @@
 # 宏利｜48 個自願醫保版本交叉核對（2026-12-25）
 
+> 後續：[2026-12-28 第 21 輪，第 113 項](2026-12-28-round-21.md)在公司網頁下載連結核到全部 48 個完整編號，並找到晉逸精選港元零自付費公司樣本第 74 頁的第二醫療意見條文索引。下文保留 12 月 25 日的查閱情況；索引仍不能證明最新公司檔案指紋。
+
 [維護索引及每份鏡本指紋](../maintenance/policies/manulife.md) · [政府認可名單](https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html) · [宏利一般申請程序](https://www.manulife.com.hk/zh-hk/individual/products/health/vhis/voluntary-health-insurance-scheme/general-procedures.html)
 
 範圍：medical-manulife。四款產品不是同一張保單的四個級別。下表按完整認可編號比對香港版本，頁碼從 PDF 第 1 頁計算。日期為當次記錄，不是對日後更新的保證。

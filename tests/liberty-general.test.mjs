@@ -17,6 +17,10 @@ test('Liberty Home: annual rates by area, add-on and deductible notes are not on
   assert.match(home.premium_notes, /建築面積.*A年費HK\$200.*B年費HK\$780.*已含徵費.*少於500.*500或以下/);
   assert.deepEqual(refs(home, 0), [0]);
   assert.ok(refs(home, 14).includes(1));
+  assert.match(home.coverage[14].limit, /疏忽.*第三者.*財物/);
+  assert.ok(refs(home, 14).some(index => /因疏忽導致第三者/.test(home.citations[index].quote)));
+  assert.match(home.coverage[22].limit, /未說明此分項/);
+  assert.ok(home.citations.some(c => c.claim_field === 'key_terms[6]' && c.quote.includes('approval before making any repairs')));
   assert.ok(refs(home, 16).includes(2));
   assert.ok(refs(home, 18).includes(3));
   assert.match(home.coverage[18].limit, /每日HK\$300.*每年HK\$20,000.*每宗自負HK\$300.*家傭A不適用/);
@@ -52,4 +56,17 @@ test('Liberty Motor: the PDF order is privilege then standard, and neither colum
     assert.match(text, /Privilege.*Standard Comprehensive/);
     for (const val of amounts.flat()) assert.ok(text.includes(val));
   }
+});
+
+test('Liberty Motor: rental, repair and recovery are conditional, and third party is not comprehensive', () => {
+  const p = get('motor-liberty');
+  const passages = i => refs(p, i).map(j => p.citations[j].quote).join(' ');
+  assert.match(p.coverage[5].limit, /包括代用車保障.*自身車損.*租車報價/);
+  assert.match(passages(5), /損毀作出索償.*Temporary Substitute Vehicle Benefit/);
+  assert.match(passages(2), /同意或授權.*自負額及折舊/);
+  assert.match(passages(4), /車牌/);
+  assert.match(passages(11), /可以選擇向第三者/);
+  assert.ok(p.key_terms.some(t => /^標準第三者保單：.*自行向第三者追討/.test(t)));
+  assert.ok(p.key_terms.some(t => /立即通知利寶.*14天/.test(t)));
+  assert.ok(p.key_terms.some(t => /所有記名司機的香港駕駛執照/.test(t)));
 });

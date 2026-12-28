@@ -4,6 +4,7 @@ import { test } from "node:test";
 import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
 import { withPlanDestination } from "../src/lib/product-availability.ts";
 import { evidenceEntries, findQuoteHighlights, reviewedFragments } from "../src/lib/pdf-evidence.ts";
+import { coverageSupplementLinks } from "../src/components/product/citation/clause-source.ts";
 import { premiumSourceLinks } from "../src/lib/premium-source-links.ts";
 
 const { products } = JSON.parse(readFileSync(new URL("../public/data/insurance-data.json", import.meta.url)));
@@ -36,6 +37,15 @@ test("Thankful Care: notional amounts and nearest-birthday columns stay aligned 
   const sample = p.premium_sample;
   const resolve = premiumSourceLinks(p, sample);
   const targets = evidenceEntries(p);
+  const supplements = coverageSupplementLinks(p, targets);
+  for (const [benefit, page, term] of [[4,7,/乘客身份/], [5,7,/非意外身故/], [5,7,/年繳方式/], [6,6,/晶狀體/]]) {
+    assert.ok(supplements.get(benefit)?.some(ref => ref.page === page && term.test(ref.summary)), term.source);
+  }
+  assert.match(sample.scenario, /最接近生日/);
+  const cash = p.coverage[5].limit;
+  assert.match(cash, /30年起105%/);
+  assert.match(cash, /已付喪失功能.*完全傷殘.*部分退保.*按比例減少/);
+  assert.match(cash, /按年繳方式.*到期應付.*實收.*額外保費.*名義額下調/);
   const amounts = [500000,600000,700000,800000,900000,1000000,2000000,3000000];
   assert.equal(sample.rows.length, amounts.length);
   for (const [i, row] of sample.rows.entries()) {
@@ -84,7 +94,20 @@ test("Take Care: Plan 2 and Benefit 2 distinguish terms, fee tables and the conf
   assert.ok(!rider.some(c => c.item.includes("豁免")));
   const [planNotes, riderNotes] = tiers.map(t => scopePlanText(p.premium_notes, t, tiers, "premium-note").text);
   assert.match(planNotes, /2018-11-05.*300 保單費/);
-  assert.match(riderNotes, /2018-03-26/);
+  assert.match(planNotes, /試算年繳均為 HK\$3,370.*月繳例為 HK\$135/);
+  assert.doesNotMatch(planNotes, /3,070/);
+  assert.doesNotMatch(riderNotes, /3,370|HK\$135/);
+  assert.match(riderNotes, /2018-03-26.*HK\$3,070/);
+  for (const group of [basic, rider]) {
+    const medical = group.find(row => row.item.endsWith("意外受傷醫療"));
+    assert.match(medical.limit, /其他保單或途徑.*扣減後餘額.*較低者/);
+  }
+  const refs = coverageSupplementLinks(p);
+  assert.ok(refs.get(1)?.some(ref => ref.page === 6 && /每月 1%/.test(ref.summary)));
+  assert.ok(refs.get(10)?.some(ref => ref.page === 7 && /6%/.test(ref.summary)));
+  assert.ok(refs.get(21)?.some(ref => /晶狀體/.test(ref.summary)));
+  assert.ok(refs.get(31)?.some(ref => /起算日期/.test(ref.summary)));
+  assert.ok(p.key_terms.some(t => t.startsWith("個人意外附加保障2：") && /其他保單.*較低者/.test(t)));
   assert.doesNotMatch(riderNotes, /300 保單費/);
   const idx = p.coverage.findIndex(c => c.item === "附加｜意外受傷醫療");
   assert.ok(idx >= 0 && /中英文第11\(ii\)項.*超過.*不超過.*兩者矛盾/.test(p.coverage[idx].limit));

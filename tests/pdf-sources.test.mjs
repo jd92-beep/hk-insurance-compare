@@ -191,3 +191,23 @@ test("Chubb: a verified MyHomeGuard comparison PDF is neither a current policy n
   for (const other of [url + '?copy=1', url.replace('20221102', '20221103'), url.replace('.com', '.com.example.org')])
     assert.deepEqual(check(other, source), {});
 });
+
+test('Generali helper: link only the reviewed Nova leaflet with its product page', () => {
+  const key = '/docs/brochures/generali-hk-helper-brochure-nova-20190930.pdf';
+  const sha = '4f013d039ce2a47376e5f1439bcbdd079786f357c3ead85d4001894b1ff5a341';
+  const source = 'https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance';
+  const url = 'https://www.nova-insure.com/uploads/file/202502/DHI_Leaflet__Website_.pdf';
+  const check = (copy, official) => {
+    const link = { sha256:sha, source:official, url:copy, checked_at:"2026-12-28" };
+    const records = { [key]:make({ sha256:sha, status:"distributor-copy-checked-against-issuer",
+      source_url:official, document_url:copy, checked_at:link.checked_at, comparison_link:link }) };
+    return buildComparisonCopies(buildIndex({[key]:sha}, records), records);
+  };
+  assert.deepEqual(officialPdfSource(key + '#page=1'), {url:source, sourcePageOnly:true});
+  assert.equal(check(url, source)[key]?.url, url);
+  assert.equal(comparisonPdfCopy(key, 1, sha)?.url, url + '#page=1');
+  assert.equal(comparisonPdfCopy(key, 1, b), null);
+  assert.deepEqual(check(url, source + '-other'), {});
+  assert.deepEqual(check(url.replace('.pdf', '-other.pdf'), source), {});
+  assert.deepEqual(check(url + '?ref=x', source), {});
+});

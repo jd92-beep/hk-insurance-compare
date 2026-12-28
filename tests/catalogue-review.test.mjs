@@ -158,3 +158,37 @@ test('second opinion service: certification exclusion is not an exclusion from t
   assert.ok(refs.every(c => c.url.includes('deluxe-0-ded-policy-provision-current.pdf') && c.page === 72));
   assert.ok(refs.some(c => c.quote.includes('支付服務費用')));
 });
+test('Manulife: supplementary samples, isolation bills, follow-up care and exceptions stay with their groups', () => {
+  const p = get('medical-manulife');
+  const sample = p.key_terms.findIndex(t => /F00071-01-000-03.*第二醫療意見.*服務費/.test(t));
+  assert.ok(sample >= 0);
+  const refs = p.citations.filter(c => c.claim_field === 'key_terms[' + sample + ']');
+  assert.equal(refs.length, 4);
+  assert.ok(refs.every(c => c.url.endsWith('/advance-hkd0-ded-sup-bnf-provision-current.pdf#page=74') && c.page === 74));
+  assert.ok(refs.some(c => c.quote.includes('支付服務費用')));
+  for (const i of [30, 56, 82]) assert.match(p.coverage[i].limit, /F00019.*確診.*隔離病房.*只賠超出.*非定額/);
+  for (const i of [8, 23, 49, 75, 100, 144, 184, 228, 269, 310, 350, 390, 431]) {
+    assert.match(p.coverage[i].limit, /手術室另收.*雜項/);
+    assert.match(p.coverage[i + 1].limit, /書面建議.*住院.*日症/);
+    assert.match(p.coverage[i + 2].limit, /指定專科門診.*診斷成像另按/);
+  }
+  for (const i of [113, 156, 197, 241, 282, 322, 362, 403, 444]) {
+    const conditions = [/註冊護士家訪.*不足一天/, /書面建議.*先用盡/, /推拿/, /12個月內/, /復康中心.*不與/,
+      /捐贈者手術併發症/, /善終院舍/, /12個月後首次確診/, /醫院門診部/, /牙冠/, /傳統治療.*贊助部分/];
+    conditions.forEach((re, j) => assert.match(p.coverage[i + j].limit, re, String(i + j)));
+  }
+  for (const i of [25, 36]) assert.match(p.exclusions[i], /癌症重建手術例外/);
+  for (const i of [20, 31, 42]) assert.match(p.exclusions[i], /監管機構批准.*適應症.*不受此項排除.*8歲前/);
+  for (const i of [31, 42]) assert.match(p.exclusions[i], /第15節.*癌症非傳統治療/);
+});
+
+test('Manulife critical illness: different advisor rates, deadlines and no automatic net price', () => {
+  const p = get('critical-illness-manulife');
+  const active = promoDisplay(p, new Date('2026-12-31T15:59:59Z'));
+  assert.equal(active.present, true);
+  assert.match(active.sourceUrl, /manulife\.com\.hk.*promotions\/critical-illness\.pdf$/);
+  assert.match(active.note, /宏健守護.*均減 6%.*4%／12%／16%.*宏伴護航.*只限首年.*6%／12%／15%/);
+  assert.match(active.note, /2027-03-31.*基本保費.*徵費.*六個月.*追回/);
+  assert.equal(active.code, undefined);
+  assert.equal(promoDisplay(p, new Date('2026-12-31T16:00:00Z')).present, false);
+});

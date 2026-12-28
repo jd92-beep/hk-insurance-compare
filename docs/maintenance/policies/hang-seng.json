@@ -8,9 +8,9 @@
       "name": "旅遊綜合保障計劃（單次旅程保障）｜安達承保",
       "category": "travel",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "恒生銀行分銷、安達承保。按最新單次04/2026正文及保障表A–O分26行，校正警示雙時限、L超過10小時、B共用總額、F手機及運送通知、PHEIC，並統一首頁及級別選擇的醫療列。5組個人原價與折後表格逐格綁定，另實測6種行程。 重取4份恒生官檔與鏡像雜湊一致，現行第四季指定折扣與另一回贈分開。經恒生轉安達重做6格成年組試算，澳門級別與四地價錢逐格一致。I節紅黑警示發出及生效時點、恐襲天災持續條件提升至摘要，連至英中段落；J節及F、L通知和賠付限制分列。",
-      "limits": "英文A(b)(2)與A節疾病除外併列，患病安恤金須向安達確認。4條網頁佐證無PDF；恒生轉安達自動折扣為匿名成人組別試算，不核定個人資格，非逐歲定價；折後整元與實價分開。",
+      "checked_at": "2026-12-28",
+      "changes": "恒生銀行分銷、安達承保。按最新單次04/2026正文及保障表A–O分26行，校正警示雙時限、L超過10小時、B共用總額、F手機及運送通知、PHEIC，並統一首頁及級別選擇的醫療列。5組個人原價與折後表格逐格綁定，另實測6種行程。 重取4份恒生官檔與鏡像雜湊一致，現行第四季指定折扣與另一回贈分開。經恒生轉安達重做6格成年組試算，澳門級別與四地價錢逐格一致。I節紅黑警示發出及生效時點、恐襲天災持續條件提升至摘要，連至英中段落；J節及F、L通知和賠付限制分列。 2026-12-28：補醫療、覆診及傷殘設施期限、取消旅程兩種傷病證明及陪審傳召條件，分開季度折扣與另行回贈。 2026-12-28：恢復單次旅程標題與標準及基本兩級橫向對照，保留通知、首筆費用起計 12 個月及共同上限限制。",
+      "limits": "英文A(b)(2)與A節疾病除外併列，患病安恤金須向安達確認。4條網頁佐證無PDF；恒生轉安達自動折扣為匿名成人組別試算，不核定個人資格，非逐歲定價；折後整元與實價分開。 2026-12-28：重查四份官方檔案。28日重試時安達報價頁報錯，保留26日六組報價日期及整元費表差異。",
       "status": "active",
       "version": "安達單次旅程保障 04/2026 編印（英文為準）；恒生單次保費表及2026年第四季優惠分列",
       "canonical_product_id": null,
@@ -21,12 +21,12 @@
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "scenario": "單次個人保費表｜原價與2026年第四季75折示例（整元）",
           "conditions": "含徵費，折扣須另符合資格。地區3分是否包括美加；亞洲包括日本、內地及澳門等指定地區。基本計劃最長5天。此表非即時價，折扣額取整可與官網試算相差數角。",
           "source": "https://www.hangseng.com/content/dam/wpb/hase/rwd/personal/insurance-and-mpf/pdfs/planpremium_travelsure_tc.pdf",
           "rows": 10,
-          "sha256": "2dc4156949928d79020e185dc01c6a617aeeb612351a898ece21caff3360f502"
+          "sha256": "5e6a26f521e7a95e0e35f165c9d2a9fa9c41a289fe7b61fc166da64a63b47e19"
         },
         {
           "field": "premium_trials[0]",
@@ -40,7 +40,7 @@
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "b9c171c8f12ece62f070f94099c06dd5ce8d9318507c36017cce122edf9fb0b2",
+      "catalogue_sha256": "f6a41b5e0ce9c7f0ecd2ae77fdec9f2d82d89c8517255493c85f923aa2374af1",
       "field_hashes": {
         "id": "c54c09792b52792d2c5c1aaa6891ad6b8cdc28131509c5e1dcce90d867edb1cf",
         "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
@@ -51,23 +51,23 @@
         "plan_tiers": "b45d3bac91a211d0fb67c44ee512899d52b222c1e8bc1e37f03a4c68097215f7",
         "premium_range": "186b63c24d7130159a6e95ef7bf2c97711deed7ad7ece3053dc6836aa3a71625",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "1c4537923a71bf8e9a8195ca957c065e163b8294f6fa4aeffd0ac39548a947ef",
-        "key_terms": "4908427062d345bba2fa035f85d2b8ce4792bd4f2391afda7f600fd611d2038f",
+        "premium_notes": "eedf1a571e3f667cf83d863a93309e8cf0f240719bc83a9e029cdb8790dacf23",
+        "key_terms": "10dff9308359ccc7666233235ec978909c18a2b98a0d648a6b673db1b3ea5fad",
         "exclusions": "7d62704ce7d70a2159e84d1842b21c30a777296ffb5bf1b532eff91c6675c6b2",
         "source_urls": "715c67e3286412b6d96e91f6e9034bd0181bbcb18a749f04d24e7413ad6d13f5",
         "documents_found": "83787f1ab6ddc8fe44418ec1b23bf1af3c3c5faa0be25b96e0c696d3da261462",
         "trip_type": "0fff5f85e4fa1de522cb860c8f414693642420ddf27f55e3f9975a17728b7469",
         "destination_scope": "2a5766e4e36a9f5b79db4eb2beb09d6d7c58691c6be02fa9ff2cdae70915562f",
-        "review_notes": "392aeac7a3a1f54bf041232d5b695d178d0a3f6436bd3622e074ad751c981277",
+        "review_notes": "86bf14c631f244422c716e08f42ded844fab6543ac1518a00dbd078d614b8f2a",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "45691f2c8166f2562401ed47f01317af173ccbdd4a35c7edfef4f28013e00a55",
         "official_buy_url": "83c2a906c4c266fa55e87fd26318e5104aa60ff826ecd4cc66514b19ee37d962",
         "document_name": "00e0c69f2fd20e48951ca1c55acdeaf9ca498ebbcf9d7362e4e38ad18a7f4727",
         "pdf_file": "6aa9704131f510b93ca6c4d382d567b5b80744b820d64df553dae38600b674e0",
-        "promo": "668e5e1414fe4ea43b7c8b59211b2fa534db5f138b6d3664d60e01634f6b9ee4",
+        "promo": "d07ef95d31aefe7fd959c66d5056840f0a7a689e36bcfcf4b54c54f496178141",
         "note": "f318b6ab0fe9f6da0391674e547dfdee159c8535856186ae35da215f7ea2861a",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -80,7 +80,7 @@
           "plan_effective_date": null,
           "version": "安達單次旅程 04/2026 編印・46頁・英文為準",
           "role": "policy",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -100,7 +100,12 @@
             "citations[124]",
             "citations[125]",
             "citations[126]",
+            "citations[127]",
+            "citations[128]",
+            "citations[129]",
             "citations[12]",
+            "citations[130]",
+            "citations[131]",
             "citations[13]",
             "citations[14]",
             "citations[15]",
@@ -244,6 +249,7 @@
             5,
             8,
             9,
+            10,
             15,
             16,
             18,
@@ -270,12 +276,12 @@
             "coverage[0]": {
               "page": 27,
               "target": "海外醫療費用",
-              "record_sha256": "407ff4a644112a0d03a39370c72aad7ab68310ad1544904ac8ad4cda8edb42f9"
+              "record_sha256": "5fd2ebe0165beb73b602ac0181573c2873287605478f3ff349d1397f866adfb6"
             },
             "coverage[1]": {
               "page": 27,
               "target": "返港覆診",
-              "record_sha256": "6c2cfbb08d27091a751e07a94519e4119744039469d66f09eca1a0ddce587f73"
+              "record_sha256": "f567792efca17310000a40cfa982a40ef6c54d1636e1d1bc547f4c0f62cc9ae5"
             },
             "coverage[2]": {
               "page": 27,
@@ -285,7 +291,7 @@
             "coverage[3]": {
               "page": 27,
               "target": "傷殘設施津貼",
-              "record_sha256": "9ab22850c983b83113a287011e03976a40a4bd88de833ca9c13a81d24eb148d7"
+              "record_sha256": "e09de9b077eb701a35a0531b380ab8103a5348acebbcb960237e4a35cae72bf0"
             },
             "coverage[4]": {
               "page": 27,
@@ -360,7 +366,7 @@
             "coverage[18]": {
               "page": 27,
               "target": "取消旅程",
-              "record_sha256": "22b9c0c059509d4c96e204b4a90012748e3c7603f360b073601ef822069fd872"
+              "record_sha256": "c27c99625edf6b601d76a8d2ee0d2f07c64d6bf3bf30dd42f60b9cbbeedc650a"
             },
             "coverage[19]": {
               "page": 27,
@@ -906,6 +912,31 @@
               "page": 5,
               "target": "key_terms[8]",
               "record_sha256": "cfce83abd45a9ca7b55b81f8024dab6e121edcacc6cd5671df85f93d82234c1b"
+            },
+            "citations[127]": {
+              "page": 10,
+              "target": "coverage[0]",
+              "record_sha256": "a6a7a72f95adef1c74f6887deb565537a57e2dea6e53823d16b2980fb78bdee2"
+            },
+            "citations[128]": {
+              "page": 10,
+              "target": "coverage[1]",
+              "record_sha256": "4002f17b5731701f6736a47336528517a9762c55c59b83a5667573308af763d9"
+            },
+            "citations[129]": {
+              "page": 10,
+              "target": "coverage[3]",
+              "record_sha256": "7fe47c498452d5bcab33a64cb62fc7c075bd94c6e26918b1df9126dfc61a28cf"
+            },
+            "citations[130]": {
+              "page": 15,
+              "target": "coverage[18]",
+              "record_sha256": "c07844dcb96acdeb20e09ae7d1aaaefb51b872d4c0f5914e6e2b48cba32275e4"
+            },
+            "citations[131]": {
+              "page": 15,
+              "target": "coverage[18]",
+              "record_sha256": "c86107e7e7dc54a441f777f65f9c9bc910d9525cf7d16a80e3a33421fef35f4f"
             }
           }
         },
@@ -919,7 +950,7 @@
           "plan_effective_date": null,
           "version": "恒生單次個人表・含徵費及75折・無明示生效日",
           "role": "premium",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[100]",
@@ -1056,7 +1087,7 @@
           "plan_effective_date": null,
           "version": "恒生承保範圍・版本未標明",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[92]",
@@ -1090,6 +1121,8 @@
           "fields": [
             "citations[110]",
             "citations[111]",
+            "citations[142]",
+            "key_terms[19]",
             "promo",
             "source_urls[3]"
           ],
@@ -1105,6 +1138,11 @@
               "page": null,
               "target": "promo",
               "record_sha256": "84b3ded02e2812e1793d84e851c547bb34e15dec3bb4a2a46066030efcd7899a"
+            },
+            "citations[142]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "2a1beb531fd413b0d15d724dcd95e9eaa67e996b38a37d0ddf19299bcc31d838"
             }
           }
         },
@@ -1140,6 +1178,18 @@
           "source_status": "external",
           "fields": [
             "citations[112]",
+            "citations[132]",
+            "citations[133]",
+            "citations[134]",
+            "citations[135]",
+            "citations[136]",
+            "citations[137]",
+            "citations[138]",
+            "citations[139]",
+            "citations[140]",
+            "citations[141]",
+            "key_terms[18]",
+            "key_terms[19]",
             "premium_notes",
             "source_urls[2]"
           ],
@@ -1150,6 +1200,56 @@
               "page": null,
               "target": "premium_notes",
               "record_sha256": "03c8d26a4cc0c274ab1f44dd12a1f995cf1fd4b6d7dea6f641f23fec1eb9f6d6"
+            },
+            "citations[132]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "a26e7baa3200bf991b2cd29e70305cb34a3b5500d13e283e4ef7419a1b113d8e"
+            },
+            "citations[133]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "4e11cec7c49d2f9606fba96d799e884b51e5d753abcd02d018fbf2caaa307802"
+            },
+            "citations[134]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "c4bfe82b7e83c076773c0b7c8e943c7a23e8b70f31f9ebf979685eff6ecbab30"
+            },
+            "citations[135]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "9e0fdd42a683373e0a24cc6936da35d9623d25378b9836bac30a1b1848b64fe9"
+            },
+            "citations[136]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "95f4591eb7b2709298fa1e9e87e76d75be7abaaf431abfc65ac2043476289651"
+            },
+            "citations[137]": {
+              "page": null,
+              "target": "key_terms[18]",
+              "record_sha256": "7427e921a16f3f77bbb61a55279641c4de41514e73f5cdf8e2b3e4ec84ab0c17"
+            },
+            "citations[138]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "6be4f20d4e0cfdec8a1c5c9eea34254c9ce5550e5c1265b056dd5e5005e3ebae"
+            },
+            "citations[139]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "3d00dabf6e1f19e963f89978f6e80fde353456e3065d5252eafcb660c586a1b3"
+            },
+            "citations[140]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "03ba41126e41cafc67b0ddc213afa760f926f98a4f1f2e9fc098d06e16aa551a"
+            },
+            "citations[141]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "10b27d8084e8052629e65235edf2fc788afc1bd4d59e7f035a4fc4deab085d44"
             }
           }
         },
@@ -1192,7 +1292,7 @@
           "plan_effective_date": null,
           "version": "單次網上聲明・英繁簡・未標版號",
           "role": "other",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[63]",

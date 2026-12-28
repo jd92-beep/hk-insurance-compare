@@ -1,6 +1,6 @@
 import { officialPdfHref } from "@/lib/local-pdf-source";
 
-export default function LocalPdfOpen({ page, fragments, verified, heading, reviewedHeading, officialUrl, sourcePageOnly, comparisonCopy, showOfficialLink, canVerify, onSelect }: {
+export default function LocalPdfOpen({ page, fragments, verified, heading, reviewedHeading, officialUrl, sourcePageOnly, comparisonCopy, issuerReference, showOfficialLink, canVerify, onSelect }: {
   page: number;
   fragments: readonly string[];
   verified: boolean;
@@ -8,6 +8,7 @@ export default function LocalPdfOpen({ page, fragments, verified, heading, revie
   reviewedHeading?: string;
   officialUrl?: string;
   sourcePageOnly?: boolean;
+  issuerReference?: { url: string; checked: string } | null;
   comparisonCopy?: { url: string; checked: string } | null;
   showOfficialLink?: boolean;
   canVerify: boolean;
@@ -18,7 +19,12 @@ export default function LocalPdfOpen({ page, fragments, verified, heading, revie
   const isMoneyHero = publisher === "mhgprod.blob.core.windows.net";
   return <div className="min-h-0 flex-1 overflow-auto" data-lenis-prevent><section className="m-4 rounded-xl border border-line bg-paper-2 p-4 text-sm text-ink" aria-label="使用本機 PDF 核對">
     <h3 className="font-bold">使用本機 PDF 核對</h3>
-    {comparisonCopy ? <>
+    {issuerReference ? <>
+      <p className="mt-2">已按官網文件逐頁核對呢段文字（{issuerReference.checked}）。留存對照檔暫時無法下載，官網檔案未確認完全相同。</p>
+      <a className="inline-flex min-h-11 items-center font-bold text-jade underline" href={issuerReference.url}
+        target="_blank" rel="noopener noreferrer">開啟官網對照文件第 {page} 頁（新分頁）</a>
+      <p>只會喺本機檔案與留存版本指紋相同時標示原文。檔案不會上傳。</p>
+    </> : comparisonCopy ? <>
       <p className="mt-2 break-words">{isMoneyHero
         ? "保險公司網頁列出保障額。下方保障表由 MoneyHero 存放，並非官方網站或完整保單"
         : `下方係 ${publisher} 存放嘅第三方對照檔，並非保險公司官網。頁碼只適用於呢份文件，唔代表現行條款`}（核對：{comparisonCopy.checked}）。</p>

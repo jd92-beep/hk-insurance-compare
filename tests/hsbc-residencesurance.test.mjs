@@ -12,6 +12,12 @@ const line = label => tiers.map(t=>scopePlanText(p.coverage.find(c=>c.item===lab
 test('HSBC ResidenceSurance: separate tenant fixtures, temporary accommodation, landlord rent and liability excess',()=>{
   assert.deepEqual(tiers.map(t=>t.name),['住用計劃1','住用計劃2','住用計劃3','住用計劃4','出租計劃A','出租計劃B']);
   assert.equal(p.coverage.length,31);
+  assert.match(p.coverage[5].limit,/額外費用不超過HK\$5,000.*不代表/);
+  assert.match(p.exclusions[8],/傳染病.*均不適用於家庭傭工/);
+  for (const t of tiers.slice(4)) {
+    assert.match(scopePlanText(p.coverage[0].limit,t,tiers,'coverage').text,/盜竊.*勿假定整租獲保/);
+    assert.match(scopePlanText(p.coverage[23].limit,t,tiers,'coverage').text,/不是每月限額/);
+  }
   for(const c of p.coverage) for(const t of tiers) assert.ok(scopePlanText(c.limit,t,tiers,'coverage'));
   assert.equal(line('發展商或前業主裝置')[0],'不保');
   assert.match(line('租客須負責的現任業主裝置')[0],/^HK\$300,000.*30,000/);

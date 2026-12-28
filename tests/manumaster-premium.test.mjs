@@ -78,3 +78,28 @@ test('ManuMaster: both readings of the old Classic deadline are traceable, not a
   assert.match(product.coverage[5].limit, /減至25%/);
   assert.match(product.coverage[10].limit, /不影響無索償期/);
 });
+
+test("ManuMaster: use the correct cash, donor, cancer and companion-bed rows in the DBS schedule", () => {
+  const find = label => product.coverage.find(c => c.item === label);
+  assert.match(find("政府醫院普通病房現金").limit, /必須的醫療服務.*無治療費/);
+  assert.match(find("中醫治療").limit, /880 或 US\$110.*770 或 US\$97/);
+  assert.match(find("在生器官捐贈者手術費").limit, /捐贈者在醫院.*慣常實際收費/);
+  assert.match(find("癌症治療").limit, /基因測試.*特定標靶藥/);
+  assert.match(find("癌症治療").limit, /在港治療.*衞生署.*指定患者/);
+  const bed = find("住院陪床費");
+  assert.equal(bed.page, 13);
+  assert.equal(bed.quote.replace(/\s/g, ""), "(6)住院陪床費");
+  assert.match(bed.limit, /自付額.*全數.*年度.*終身/);
+  assert.ok(product.citations.some(c => c.claim_field === "coverage[" + product.coverage.indexOf(bed) + "]" &&
+    c.page === 16 && c.quote.includes("個人終身賠償限額")));
+});
+
+test("ManuMaster: conditional renewal discount and deductible reward are distinct", () => {
+  const i = product.key_terms.findIndex(v => v.includes("ManulifeMOVE"));
+  assert.match(product.key_terms[i], /年滿18歲.*步數.*續保折扣最高10%.*六個月內/);
+  const refs = product.citations.filter(c => c.claim_field === "key_terms[" + i + "]");
+  assert.ok(refs.some(c => c.page === 11 && c.quote.includes("10%")));
+  assert.ok(refs.some(c => c.url.endsWith("/manulifemove/faq/other-faq.html") && c.quote.includes("六個月內")));
+  assert.ok(refs.some(c => c.url.endsWith("/manulifemove/terms-and-conditions.html") && c.quote.includes("selected bank")));
+  assert.match(product.coverage.find(c => c.item.includes("無索償自付額")).limit, /15%.*並非現金折扣/);
+});

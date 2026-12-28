@@ -59,6 +59,16 @@ test("homepage medical tiers stay on shared rows across all three providers and 
     ["經濟","尊尚","標準計劃"],["特選","智選","基本計劃"],["頭等","郵輪",undefined],
   ]);
   assert.match(rows.at(-1)[0][0].note, /71至80歲/);
+  const cancellation = compareBenefits(featured).find(r => r.key === "cancellation").limits;
+  const grid = featuredMatrix(cancellation, featured);
+  assert.deepEqual(grid.slice(0,3).map(row => row.map(cell => cell[0]?.value)), [
+    ["不適用", "HK$50,000", "最高HK$30,000"],
+    ["HK$25,000", "HK$15,000", "最高HK$5,000"],
+    ["HK$50,000", "HK$80,000", undefined],
+  ]);
+  assert.equal(grid[2][1][0].label, "郵輪計劃（單次及全年）");
+  assert.equal(grid[0][2][0].label, "標準計劃");
+  assert.deepEqual(grid.at(-1).map(c => c[0].note), cancellation.map(s => s.slice(s.indexOf("；適用條件：") + 1)));
 });
 
 test("each common cell has its own approved anchor; distinct services retain separate evidence", () => {

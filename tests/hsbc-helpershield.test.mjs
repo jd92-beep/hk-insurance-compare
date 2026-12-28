@@ -11,6 +11,12 @@ const byTier = name => tiers.map(t=>scopePlanText(p.coverage.find(c=>c.item===na
 test('HelperShield: AXA schedule changes by employment and level; no clinical bills on local or basic plans',()=>{
   assert.deepEqual(tiers.map(t=>t.name),['外傭基本','外傭全面','本地兼職','陪月員']);
   assert.equal(p.coverage.length,17);
+  for (const tier of tiers) {
+    const sub = i => scopePlanText(p.coverage[i].limit, tier, tiers, 'coverage').text;
+    assert.match(sub(0), /恐怖活動.*政府批准及款項/);
+    if (tier.name.startsWith('外傭')) assert.match(sub(12), /流動電話.*電腦不保/);
+    if (tier.name === '外傭全面') assert.match(sub(5), /累計獲賠達最高賠償額/);
+  }
   for (const c of p.coverage) for(const t of tiers) assert.ok(scopePlanText(c.limit,t,tiers,'coverage'));
   assert.deepEqual(byTier('醫院費用及手術'),['每年HK$25,000','每年HK$35,000','不保','不保']);
   assert.deepEqual(byTier('診所非手術門診').map(v=>v==='不保'),[true,false,true,true]);
@@ -24,14 +30,14 @@ test('HelperShield: AXA schedule changes by employment and level; no clinical bi
 test('HelperShield: levy-inclusive totals keep optional rider and wage band separate; no synthetic 60-year-old foreign helper',()=>{
   const {rows,method,conditions,checked}=p.premium_sample;
   assert.equal(method,'official-calculator');
-  assert.equal(checked,'2026-12-26');
+  assert.equal(checked,'2026-12-28');
   assert.match(conditions,/60歲不適用/);
   assert.deepEqual(rows.map(row=>row.noAge),[610.60,1068.65,1099.07,1957.92,980.96,1439.02,1765.73,2624.59,350.32,720.67,990.92,1341.24,1681.56]);
   assert.ok(rows.every(r=>!r.age30&&!r.age60));
   assert.deepEqual(tiers.map(t=>rows.filter(r=>r.tier===t.name&&r.plan.includes('加選')).length),[2,2,0,0]);
   assert.match(p.promo.tag,/外傭兩年期/);
-  assert.equal(promoDisplay(p,new Date('2026-12-26T15:59Z')).present,true);
-  assert.equal(promoDisplay(p,new Date('2027-01-27T12:00Z')).present,false); // needs rechecking after 31 days
+  assert.equal(promoDisplay(p,new Date('2026-12-28T15:59Z')).present,true);
+  assert.equal(promoDisplay(p,new Date('2027-01-29T12:00Z')).present,false); // needs rechecking after 31 days
   const refreshed={...p,promo:{...p.promo,reviewed_at:'2027-02-01'}};
   assert.equal(promoDisplay(refreshed,new Date('2027-02-15T15:59Z')).present,true);
   assert.equal(promoDisplay(refreshed,new Date('2027-02-15T16:00Z')).present,false);
@@ -50,5 +56,5 @@ test('HelperShield: direct comparison includes conflict, replacement and reporti
   assert.equal(rider.quote.match(/50,000/g)?.length,2);
   assert.match(rider.limit,/心瓣置換.*排除心臟病/);
   supports(rider.item,8);
-  assert.match(p.promo.conditions,/只列2026年內申請/);
+  assert.match(p.promo.conditions,/限2026年內申請及2027年1月31日或之前簽發/);
 });

@@ -399,7 +399,7 @@ function FlexiPlanRows({ plan, levels, premiums, onOpen, productLink, age }: {
             <Link to={productLink} className="font-bold leading-snug text-ink hover:text-jade hover:underline">{plan.name_zh}</Link>
           ) : <span className="sr-only">{plan.name_zh} · </span>}
           <span className="block text-sm font-medium text-ink-soft">{tier}</span>
-          <CertificateSourceNote cert={level.cert_no} />
+          <CertificateSourceNote cert={level.cert_no} age={age} effectiveDate={schedule?.effective_date} />
           {level.status !== "active" && <div className="mt-1"><StatusBadge status={level.status} /></div>}
           {index === 0 && level.status === "renewal-only" && <RenewalSourceNote certs={[level.cert_no]} />}
         </th>
@@ -787,7 +787,7 @@ export default function Vhis() {
                           ? <Link to={findProductForVhis(plan, products)} className="font-bold leading-snug text-ink hover:text-jade hover:underline">{plan.name_zh}</Link>
                           : <span className="font-bold leading-snug text-ink">{plan.name_zh}</span>}
                         {plan.status !== "active" && <div className="mt-1"><StatusBadge status={plan.status} /></div>}
-                        <CertificateSourceNote cert={plan.cert_no} />
+                        <CertificateSourceNote cert={plan.cert_no} age={age} effectiveDate={premiums?.standard[plan.cert_base]?.effective_date} />
                       </th>
                       <td className={cn(CELL, "whitespace-nowrap font-grotesk text-ink-soft")}>{plan.cert_no}</td>
                       <td className={CELL}>

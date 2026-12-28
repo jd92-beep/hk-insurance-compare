@@ -50,7 +50,7 @@ export default function FeaturedCompare() {
     { key: "cancellation", label: "取消旅程" },
   ].map(({ key, label }) => {
     const limits = matched.find(row => row.key === key)?.limits;
-    return { key, label, rows: featuredMatrix(featured.map((_, i) => limits?.[i] ?? "待核對原文")) };
+    return { key, label, rows: featuredMatrix(featured.map((_, i) => limits?.[i] ?? "待核對原文"), featured) };
   });
   const samePolicy = new Set(featured.map(p => p.coverage[0]?.source_url)).size < featured.length;
   if (featured.length < 2) return null;

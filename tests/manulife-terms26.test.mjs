@@ -16,7 +16,9 @@ test('ManuTerm: the HK$800 floor is not a quote; the 20-year entry age stops at 
   for (const [i, tier] of tiers.entries()) {
     const text = index => scopePlanText(p.coverage[index].limit, tier, tiers).text;
     assert.equal(extractItemPrice(p, tier).numericPrice, null);
-    assert.match(text(1), /繳至75歲/);
+    assert.match(text(1), /每次調整後10個保單年度內維持不變.*繳至75歲/);
+    assert.match(text(9), /身故保障.*不是承諾給付額/);
+    assert.match(p.coverage[9].quote, /本計劃於保單轉換日之身故賠償額/);
     assert.match(text(3), i ? /16至55/ : /16至65/);
     assert.match(text(4), /320,000.*最低年費 HK\$800/);
     assert.match(text(5), /取較低/);
@@ -59,4 +61,25 @@ test('IncomeGuard: anchor a repeated percentage block to its own diagnosis row a
   assert.equal(findQuoteHighlights(runs, source.quote, [label, {...block,after:'missingcontextanchor'}]).status, 'not-found');
   cells[2].transform[5] = 443;
   assert.equal(match(cells).status, 'not-found');
+});
+
+test('IncomeGuard / IncomeShield: label the shared caps, the lock window and each plan’s sources', () => {
+  const p = get('critical-illness-manulife'), tiers = comparableTiers(p);
+  const entries = evidenceEntries(p);
+  assert.match(p.coverage[5].limit, /加護合計另限.*80%.*分開/);
+  for (const i of [11, 35]) assert.match(p.coverage[i].limit, /較低者.*2,000,000.*250,000 扣除/);
+  assert.match(p.coverage[11].limit, /扣減不計指定早期/);
+  assert.doesNotMatch(p.coverage[35].limit, /扣減不計指定早期/);
+  for (const i of [19, 42]) assert.match(p.coverage[i].limit, /31日內.*書面.*不可撤回/);
+  for (const i of [41, 42, 43]) {
+    const term = p.coverage[i];
+    assert.equal(scopePlanText(term.limit, tiers[0], tiers), null);
+    assert.ok(scopePlanText(term.limit, tiers[1], tiers)?.text);
+    const e = entries.find(v => v.kind === 'coverage' && v.index === i);
+    const extra = externalCoverageReferences(p, e, entries);
+    assert.ok(extra.length > 0 && extra.every(v => v.page && v.url.includes('/incomeshield-') && !v.review));
+  }
+  assert.match(p.coverage[41].limit, /嚴重危疾獲賠後不再支付/);
+  assert.match(p.coverage[43].limit, /發出後首90日內均未發現/);
+  assert.match(p.coverage[34].quote, /持續守護保障\+（見註10）/);
 });

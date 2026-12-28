@@ -8,9 +8,9 @@
       "name": "人身意外保障計劃",
       "category": "accident",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "按忠意香港中英文頁連結核對IPZ/202407及JAN24，補齊20項傷殘表、A1累計達額終止、轉職、短期費、A5扣項、A7及十九項不保和第8頁批註。分列子女免費保障及三職業共十二格參考年費，逐格點擊。 IPZ/202407保單39,417規範字元全文相同，JAN24冊除導覽字外正文相符。分開A2實際醫療費12個月、A3引述的費用定義90日及交證明90日，運送與定義排除須問承保人。核對A1事件限制和左手、已有病症連續受保例外、職業及子女12格表價，不作即時價。",
-      "limits": "分銷鏡像按官方索引內容比對，非當日重取雜湊。Bravo入口實測轉往維護通告，報價與新單狀態未確認。A2的12個月與另一90日定義、A4事件與單張例子的差異須查實際承保表及批註。",
+      "checked_at": "2026-12-28",
+      "changes": "按忠意香港中英文頁連結核對IPZ/202407及JAN24，補齊20項傷殘表、A1累計達額終止、轉職、短期費、A5扣項、A7及十九項不保和第8頁批註。分列子女免費保障及三職業共十二格參考年費，逐格點擊。 IPZ/202407保單39,417規範字元全文相同，JAN24冊除導覽字外正文相符。分開A2實際醫療費12個月、A3引述的費用定義90日及交證明90日，運送與定義排除須問承保人。核對A1事件限制和左手、已有病症連續受保例外、職業及子女12格表價，不作即時價。 2026-12-28：按繁英官網連結核對三款計劃12格保費及153條逐頁原文，列明承保表未列住所地址時A4不適用。",
+      "limits": "分銷鏡像按官方索引內容比對，非當日重取雜湊。Bravo入口實測轉往維護通告，報價與新單狀態未確認。A2的12個月與另一90日定義、A4事件與單張例子的差異須查實際承保表及批註。 2026-12-28：留存Bravo版本與官網逐頁文字核對，未確認檔案位元相同，不將轉載檔當官方檔。BRAVO轉往通知頁，未確認銷售及即時價。",
       "status": "active",
       "version": "IPZ/202407 八頁保單樣本；AH/PAI/ENTC/JAN24 十頁雙語冊（官網2024檔名）",
       "canonical_product_id": null,
@@ -21,16 +21,16 @@
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "scenario": "每名成人年度表價（30或60歲按職業類別選行），子女表列費用另行列出。",
           "conditions": "JAN24產品冊，非即時報價。未套用家庭折扣或另計徵費。子女表價不代表可單獨投保，亦非夫婦同投同級別時獲贈的部分保障價格。",
           "source": "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_leaflet_IPA.pdf",
           "rows": 12,
-          "sha256": "03851904d319ec86f19cd6b234c1264652a8d3d42c48908d4af526e6bb95962c"
+          "sha256": "cae60b488a72da40562b9255ad5487d73ed00faeb4e5db3070d2e95e33d3ec95"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "ca5fe5f2b4f890ace961dc6042a4cdcd8424952e878315faf992445972c5dabd",
+      "catalogue_sha256": "b7df1a323c81596d17ab5cc2a1d2301e4235bf53d49e4691acb997d497600d3e",
       "field_hashes": {
         "id": "18e1cd9b4a6c17b93771eba1125ccf0b356f009a521f91400de5b918f47a0d66",
         "category": "a623e75c0b285e80e214a72a6d273ff31f775e85f1cd1072f7686e358198e3ae",
@@ -39,7 +39,7 @@
         "product_name_zh": "18a24ab48176f1dab610eb74dc311628f1410bd88078dd0256bc7ea7ca273445",
         "plan_tiers": "9f0d62ab3d008d16b6b3dc9a424e77efaecc2f08a67689571094bcd65989ca18",
         "premium_range": "ca22cb001e02fe7df299a76fd923c0e4dc08a490c986e3904301d487f40b7f2c",
-        "premium_notes": "b346346d30dd9f9296b2bf7f2cbf8b76675cba8ecdce0db2e02a57cd5a5ed262",
+        "premium_notes": "13a9870274e842f74d8e696df93d0cb9bd28cc8ac256b35eff81d9a3438313bb",
         "key_terms": "07d6b9ab72c62e6f0a3e7569f0913d040f3ef90f455ab45a14d28a464eb37a54",
         "exclusions": "4ad2b552bb1b69d171b156a7322d94a0d5c962fd12b26efaea6fecc80668b969",
         "documents_found": "30751e7739e95748a0d1e3cab149b5b7b429747eca96e237cb6f8ab12ad94984",
@@ -47,21 +47,21 @@
         "insurer_zh": "6053c461d0a8d300e77d7d050312f7fc8e317cbb6494f6bfcd009fb1d63c697d",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "6bea7b3043bf3b95e1de4e9127e6c68a29413c3e26e706fe68d2a9a2f303b176",
+        "review_notes": "fd0bd5fbc8027ee229fd8d6a3ec48147d43049d8fdf48473e0a200193ef57cc7",
         "official_buy_url": "09520b702bb846b76cb43ebe0b604f6f9ef0e5644c927635b8e5a5a03c58912b",
         "source_document_version": "c0a02ecfee3dbdac786ae5e62e0d81d4cb5a1d256ea7118866c5e47f0fbf57f4",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "pdf_file": "810d4df5e68db3bd95cb2fe68bfeec5171c27575caeeb6e49a1162c9715b1b05",
         "document_name": "d3dd3fca5e2582c2aa7f5f3b64bc381985188d9103574818ec240bc484658c14",
-        "note": "35740a96db3a39e731fb4ca586284e445129eebcc6efce3420c4a5392cac40c0",
+        "note": "841967122e660ed9788f0f858b242ce3ebf5347c639cb204b456d3139183c3e8",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
       },
       "documents": [
         {
           "local_path": "/docs/brochures/generali-hk-bravo-ipa-ipz-202407.pdf",
           "official_url": "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_Provision_Generali_Personal_Accident_Insurance_Policy.pdf",
-          "source_url": "https://www.generali.com.hk//file-library/a8d8b70b-317c-4cd8-872a-cc0069229683/GeneraliPersonalAccidentinsurance_PolicyWording_July20241PZ-TC.pdf",
+          "source_url": "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan",
           "sha256": "652bafdd1f529ee93b6d497907e7691d93227bc22bea3e7c114f9e8628f96409",
           "cert": null,
           "effective_date": null,
@@ -870,7 +870,7 @@
         {
           "local_path": "/docs/brochures/generali-hk-bravo-ipa-benefits-and-premium.pdf",
           "official_url": "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_leaflet_IPA.pdf",
-          "source_url": "https://www.generali.com.hk//file-library/ab1237cb-3bff-4cbf-aa17-a80080a3cec1/GeneraliIPABrochure_2024-TC.pdf",
+          "source_url": "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan",
           "sha256": "7678a2b06c39b8cdbacb542a8f93c20cd93584cac26be36942d28852f0bb4ea3",
           "cert": null,
           "effective_date": null,
@@ -958,7 +958,7 @@
             "coverage[6]": {
               "page": 6,
               "target": "家居意外額外保障",
-              "record_sha256": "5d547417706dc66a9f632d5190ecccd69d31ec09f11b3ae1a00f05e06588cfd1"
+              "record_sha256": "4351f5292a7a11877410c2c28eba0b356eda36fc0fbab137f67697c169867760"
             },
             "coverage[9]": {
               "page": 6,
@@ -1308,9 +1308,9 @@
       "name": "加愛無限保險計劃",
       "category": "critical-illness",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "重核2026年10月版3份文件、完整69+69個病名及5款符號、10間指定醫院，細分重賠/早期終止/轉換/身故與主要不保。區分0歲受保人與30歲投保人、32歲個案及指定渠道翌年回贈。 OCT26 14頁官網文字差異為字型、欄位及頁碼次序，逐個比對138病名；補足五組符號、精神疾病上限、癌症重賠、轉換、自殺及中英既有狀況字眼，未以32歲個案或0歲受保人例子作30歲報價。核對Q4指定渠道，非現金折扣。",
-      "limits": "現行官網索引與既存同碼鏡像逐頁文字及版面核對，未成功再下載官網檔案驗新雜湊；未獲主約或可匿名取得的30及60歲保費。心臟病發作、中風重賠起點、職業感染及終止時點有文字差異，主約優先。",
+      "checked_at": "2026-12-28",
+      "changes": "重核2026年10月版3份文件、完整69+69個病名及5款符號、10間指定醫院，細分重賠/早期終止/轉換/身故與主要不保。區分0歲受保人與30歲投保人、32歲個案及指定渠道翌年回贈。 OCT26 14頁官網文字差異為字型、欄位及頁碼次序，逐個比對138病名；補足五組符號、精神疾病上限、癌症重賠、轉換、自殺及中英既有狀況字眼，未以32歲個案或0歲受保人例子作30歲報價。核對Q4指定渠道，非現金折扣。 2026-12-28：核對OCT26兩個產品冊入口、指定醫院名單與指定渠道第四季回贈，明列器官狀況須連續達標及繳清後預存餘額去向。 2026-12-28：從早期疾病個別上限另連20%計法及累計終止條款，避免單看個別上限。",
+      "limits": "現行官網索引與既存同碼鏡像逐頁文字及版面核對，未成功再下載官網檔案驗新雜湊；未獲主約或可匿名取得的30及60歲保費。心臟病發作、中風重賠起點、職業感染及終止時點有文字差異，主約優先。 2026-12-28：未公開完整主約；嬰兒及32歲示例並非30／60歲即時報價。",
       "status": "active",
       "version": "香港產品冊 RL/LGPIP/ENTC/OCT26；指定醫院表 RL/DHF/LGPIP/ENTC/OCT26；第四季推廣 RL/PF/ENTC/OCT26（非主約版本）",
       "canonical_product_id": null,
@@ -1319,7 +1319,7 @@
       ],
       "premium_examples": [],
       "certifications": {},
-      "catalogue_sha256": "e1e968ca845ac19f60de0cc9df4db4f79acae76077662d6055eb18d3ea3dfe82",
+      "catalogue_sha256": "5d0c7a1bc6b692a69301aa0998335a2620f6538607ae07345cccf68767d0af15",
       "field_hashes": {
         "id": "b5a5253bf9b1f7cef51b52a5499b83679dedce0012ced83cf1c667c44671b9a4",
         "category": "a358dd5792537dbf932989bf30eddbf29c13e6cde731091cd6762d1ec7de8a93",
@@ -1329,21 +1329,21 @@
         "plan_tiers": "dd16b8dd263b2278ded7e8f8c14788f4db06b56bcefb0ef518336eeebfc13a0b",
         "premium_range": "30ff12ab94236200127b2445915fa7f336cc8c68bf610ccaf1e762040d586f94",
         "premium_notes": "5c4618f051c7f0bd698b8f4eb25437b4d6c079c785fc0eba326e16a5fab32c31",
-        "key_terms": "3f4e75ce518c1149c21c0b61634d7499519908e02771134e33d26c034eafa383",
+        "key_terms": "c72b22af302c6dfba79485bcd4020effb3cdc51c42b144e0f3b0584eb81bfe4c",
         "exclusions": "4548a6cbad40c738e77038b4cdfea88da862e9bbb9bffa537b08817f8c1ef1e0",
         "documents_found": "539bb7e9c57a5db90ece9ef8f7cb0787c43405fb3dbf02109c0e660ddd5fc0df",
         "source_urls": "7af9e15cf31d26873cd2191100a7e5c0843a27374da8d181c79e0895782cfcb1",
         "insurer_zh": "5ed88c5572778bc170419989b6b3533e3d35937626fa637441cb494561980ec8",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "4e12faa144e018245e433398fc9793a53ec802748fc492f5a9c7abe9c1c6e996",
+        "review_notes": "0c960e61b2935dabf5b2851519091f167c56fb9f99ea1fffb35425c5f5af7cdd",
         "official_buy_url": "133bfdb6b449199012931f1ec587c634e7f6e3819d566e87a1c1878c77b378f6",
         "source_document_version": "bbc1f10d5a85cf58e1a04ef15f46ea7886367aefc6723860591d1102fc58b5ed",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "pdf_file": "05a0e48f9a2892412fe4022d2961161c1ce61cc2432356fc9e2935fdc10fa52a",
         "document_name": "f001a031cad44e5522d7d79d0babc386e38ce8929d4c1e6d313f7e4e0dfa559f",
-        "promo": "33cbbe88534707900a9b7026a8b4fdbf305bb7d2467bf79e19df28640c956504",
+        "promo": "87b0b9e8d7db8038d234d6aed8f889460d1352c40262ef448e992fb203c5f622",
         "note": "043192a6fde93043571320c82efff7c7fab6c3564b21b2c8215ce3edccfa564a",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
       },
@@ -1433,6 +1433,10 @@
             "citations[7]",
             "citations[80]",
             "citations[81]",
+            "citations[82]",
+            "citations[83]",
+            "citations[84]",
+            "citations[85]",
             "citations[8]",
             "citations[9]",
             "coverage[0]",
@@ -1529,7 +1533,7 @@
             "coverage[7]": {
               "page": 5,
               "target": "主要器官功能損害",
-              "record_sha256": "99c116ca2a25ff18f4d310944d0fd75d5a513a656187b5188b5a8f5b05ae011d"
+              "record_sha256": "51b3e8bddd95ed1ac9e8c4956f61690c9c5375d95e7fd2419814784eeaa4f9d3"
             },
             "coverage[8]": {
               "page": 12,
@@ -1719,7 +1723,7 @@
             "citations[29]": {
               "page": 10,
               "target": "key_terms[5]",
-              "record_sha256": "0fd363f519900dc20126a8d2876715b3dff07f403e3a97be586afb18b86397f4"
+              "record_sha256": "51769f145768f7835b738abd29688478dacfd4cc8d40274d17983cb20ce15773"
             },
             "citations[30]": {
               "page": 10,
@@ -1940,6 +1944,26 @@
               "page": 9,
               "target": "coverage[15]",
               "record_sha256": "972ce131e012f1230a383ce5882bc1c58a20c61a54a4ec8428992d369e63562a"
+            },
+            "citations[82]": {
+              "page": 5,
+              "target": "coverage[7]",
+              "record_sha256": "89e75dc1eb729f6eed41281f4d3127864db9d7e8637dc54c5396aa1c798d675a"
+            },
+            "citations[83]": {
+              "page": 10,
+              "target": "key_terms[5]",
+              "record_sha256": "079a7a1821b04eb8d83754e863e8c7e72149dbd09aa33258176258f597b87cdc"
+            },
+            "citations[84]": {
+              "page": 6,
+              "target": "coverage[11]",
+              "record_sha256": "40011e65d9273bd45fe8064862d2bf8ff54ae1ecfee72199d9c1b0105eb30388"
+            },
+            "citations[85]": {
+              "page": 12,
+              "target": "coverage[11]",
+              "record_sha256": "40eb05e5a46ac8e736f3a9a5a12357a6680acace14592dc6bfe39c5d397eff29"
             }
           }
         },
@@ -2091,9 +2115,9 @@
       "name": "忠意家庭僱傭保險",
       "category": "domestic-helper",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "取回官方DHIP/202407原件13頁並逐位元核對。依雙語單張，30歲一名外傭年費基本500及自選加100，另計徵費。分清借貸及忠誠只屬第4節，15日按疾病開始日期、香港休息日意外及三節60歲續保條件。 官網索引DHIP/202407與13頁正文逐頁相符，複核官網中英文小冊連結不同，僅保留舊冊兩個參考表價，不推算60歲。勞工處一般回程與保險遣送分開。MoneySmart無門診卡亦列忠誠保障，依保單限定自選第4節，補足分項、15日及身故不同賠連結。 把官網無自付額聲明自是否另繳保費移到獨立一項，同時列明意外牙科及自選門診扣其他可獲賠款的兩處原文。",
-      "limits": "單張未標費率生效日期，新域轉載附頁不是保單。未取得即時價，60歲不推算保費。盜竊通知與發現條件的連詞、地域及個別附表由忠意確認，法定責任另參照勞工處。",
+      "checked_at": "2026-12-28",
+      "changes": "取回官方DHIP/202407原件13頁並逐位元核對。依雙語單張，30歲一名外傭年費基本500及自選加100，另計徵費。分清借貸及忠誠只屬第4節，15日按疾病開始日期、香港休息日意外及三節60歲續保條件。 官網索引DHIP/202407與13頁正文逐頁相符，複核官網中英文小冊連結不同，僅保留舊冊兩個參考表價，不推算60歲。勞工處一般回程與保險遣送分開。MoneySmart無門診卡亦列忠誠保障，依保單限定自選第4節，補足分項、15日及身故不同賠連結。 把官網無自付額聲明自是否另繳保費移到獨立一項，同時列明意外牙科及自選門診扣其他可獲賠款的兩處原文。 2026-12-28：更正承保人為忠意保險有限公司香港分行，核對繁英兩個費表連結及新域轉載第1頁，補薪酬低報、遣送出發地、家居財物除外及外傭工傷呈報。",
+      "limits": "單張未標費率生效日期，新域轉載附頁不是保單。未取得即時價，60歲不推算保費。盜竊通知與發現條件的連詞、地域及個別附表由忠意確認，法定責任另參照勞工處。 2026-12-28：公開單張沒有生效日期，保費並非即時價，60歲、忠誠及個別承保條件仍須確認。",
       "status": "active",
       "version": "DHIP/202407 英文保單；20190930 標題之雙語單張，無明示適用日期",
       "canonical_product_id": null,
@@ -2104,16 +2128,16 @@
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "scenario": "一名30歲海外家庭傭工，按雙語單張的一年保費。",
           "conditions": "基本加自選門診合計HK$600，另計徵費及相關收費。單張無費率生效日期，僅供參考，非即時價。60歲各節適用性須另核。",
           "source": "https://www.nova-insure.com/uploads/file/202502/DHI_Leaflet__Website_.pdf",
           "rows": 2,
-          "sha256": "3ce55ef651c385b3d8b184d605d6b247ad443e9c3c9b95086d00e6ee3054e0a6"
+          "sha256": "fdb194c3adea93fc163b86759277a06c544d7434c2b188a4897263706822efa2"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "95a7a9d6f55a1d5c745165615f72c13dd38ceeb3915953950d028d7060ac2436",
+      "catalogue_sha256": "00ed22d37babeb1b2275c90243ef08299fc1b5ee249858a9f528cec4aba5e521",
       "field_hashes": {
         "id": "ab1369d278b48abc482e84de3a4788b3c94c176c85f0cd4a2761d2d3966c7aaa",
         "category": "b5bdc620073c10947402b8d11f1f3af37475bfc3fde95b4f6860410392cddb13",
@@ -2122,23 +2146,23 @@
         "product_name_zh": "22db26000e76c24af9b27b73748972cac9c061791aa8f30531d594c2f89292e9",
         "plan_tiers": "ea3f954a6bb0f9cfa787b6b7c722a7616f8dcd2073fdf947260f733cc2be7954",
         "premium_range": "256a48cc7159697380ad2771e00c8546a4b6fc75e2e63c94cc766972ee2321c2",
-        "premium_notes": "7cd50fe7916952ec0a653a03fee0b1f82cfc281c7de321d9bd88e2a16fcef889",
-        "key_terms": "6f6496ba3f1e2133831219b91e860531d65dbaf6c4cda696ce63297b5a7eaf4f",
+        "premium_notes": "b26de24b9da6a598427d08b23bbd6dff30b78d0532979afb10ac3133734fccb4",
+        "key_terms": "bb532348f88679a96f07affa41473e301162a87df79b50772ad55cb699cfa6b9",
         "exclusions": "187e8084acf0cc789419422f74cfd464ecfe991fbba58545cde0b07e7c7dc0a6",
         "documents_found": "ca4d71ec5528cd284e171f78f372e062c6b0bb42e366c5de33ed0ac75c9848c3",
-        "source_urls": "1f6fc8060a2c70f83940c026bf9a7db3ba435b163dcf68205f91b9319f150961",
+        "source_urls": "796b960cc87206954eb93ce2b4dd83b096f10a7e35952fff9f4f05e22f17cd7f",
         "insurer_zh": "6053c461d0a8d300e77d7d050312f7fc8e317cbb6494f6bfcd009fb1d63c697d",
         "official_buy_url": "fd19394f3065f3d8b0645cd06dfa9abbcb26b01b85e905e9d48ffc8d8909644b",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "d26a320e1e768e2a229a3476c9b7a37a9fd22560aee0ba5ff4c4be691648001b",
+        "review_notes": "2b23a79b8aadacbfcbc59af6ffb1176a579c08fb2a1c20e2db26c0412976ba83",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "source_document_version": "4fd0a801aaf72a13208c8c06933a39663dab89b1caa0decd2bda54f6eb4c3193",
         "pdf_file": "e573dd6d38d8f3f6e02734524d9b81943dcfcc0227d42b30d66990c826c3f29a",
         "document_name": "0e23085c3225d82d9fe5df2ef493f36719606e3adaaf2073998ada7c86e28905",
-        "note": "1af01b07f45ebe592c5f5d68740c5c6b4efdb81d1b8b8c417bbff4fa763fc68d",
+        "note": "85f3b296d2930c6fc0d50531a736c20c33e2ca9a321ab5bf301aadd21e6c919c",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -2204,7 +2228,12 @@
             "citations[63]",
             "citations[66]",
             "citations[67]",
+            "citations[68]",
+            "citations[69]",
             "citations[6]",
+            "citations[70]",
+            "citations[71]",
+            "citations[72]",
             "citations[7]",
             "citations[8]",
             "citations[9]",
@@ -2239,6 +2268,7 @@
             "key_terms[10]",
             "key_terms[11]",
             "key_terms[12]",
+            "key_terms[13]",
             "key_terms[1]",
             "key_terms[3]",
             "key_terms[4]",
@@ -2294,7 +2324,7 @@
             "coverage[5]": {
               "page": 8,
               "target": "遣送費用",
-              "record_sha256": "5b02060f4ea0eed53eb16de108db6b06fc11e29c0aaa9aac33dca6ec86cc6866"
+              "record_sha256": "52ab2ea77bec89852044e659d0734b4703d413e04c00856984858caa7f6948b3"
             },
             "coverage[6]": {
               "page": 8,
@@ -2324,7 +2354,7 @@
             "coverage[11]": {
               "page": 9,
               "target": "家傭盜竊（自選門診附加）",
-              "record_sha256": "91c8776f8e5c6ad5050653c503792d08df4702f29ce0f20fe143eb4fa6d1b46e"
+              "record_sha256": "6013a9ab60ff6594a592ceddeaeffcf642eef70771611ab4a38def601e5119d3"
             },
             "coverage[12]": {
               "page": 9,
@@ -2600,6 +2630,31 @@
               "page": 9,
               "target": "key_terms[12]",
               "record_sha256": "e38da8ba54620479053b0660bab76f37bb995e93cdd9281772d3e2738a1ce517"
+            },
+            "citations[68]": {
+              "page": 8,
+              "target": "coverage[5]",
+              "record_sha256": "af6b2d38e75f7346c5cb2435cb39b91cfb11091406a7fc9b0d63dc3fa9d4d392"
+            },
+            "citations[69]": {
+              "page": 9,
+              "target": "coverage[11]",
+              "record_sha256": "de37638058dc325949021ee88091e61aa2cae4591ad7759090a6b409f8e4081f"
+            },
+            "citations[70]": {
+              "page": 4,
+              "target": "key_terms[13]",
+              "record_sha256": "dc700210208943c6b007768b7c703a8888eb1c105be5d6b889a7806f3d5f20a0"
+            },
+            "citations[71]": {
+              "page": 5,
+              "target": "key_terms[13]",
+              "record_sha256": "c90605f2dd47eecf0c19c9a3747c7eb1331f6a72bfa288375b722782871dc059"
+            },
+            "citations[72]": {
+              "page": 4,
+              "target": "key_terms[13]",
+              "record_sha256": "a32d589596edb45f3362ae86f249225ea4fe4b52069ea79f145fe41bbaf01d2a"
             }
           }
         },
@@ -2678,14 +2733,14 @@
         {
           "local_path": "/docs/brochures/generali-hk-helper-brochure-nova-20190930.pdf",
           "official_url": "https://www.nova-insure.com/uploads/file/202502/DHI_Leaflet__Website_.pdf",
-          "source_url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
+          "source_url": "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance",
           "sha256": "4f013d039ce2a47376e5f1439bcbdd079786f357c3ead85d4001894b1ff5a341",
           "cert": null,
           "effective_date": null,
           "plan_effective_date": null,
           "version": "20190930_Domestic_Helper_final｜新域轉載",
           "role": "brochure",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "distributor-copy-checked-against-issuer",
           "fields": [
             "citations[14]",
@@ -2752,6 +2807,24 @@
         },
         {
           "local_path": null,
+          "official_url": "https://www.generali.com.hk/file-library/5917e990-ddfb-4a00-85f2-023d2249ccef/domestic-helper-product-brochure-en-tc.pdf",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "other",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "source_urls[10]"
+          ],
+          "pages": [],
+          "note": null
+        },
+        {
+          "local_path": null,
           "official_url": "https://www.fdh.labour.gov.hk/en/employer_corner.html",
           "source_url": null,
           "sha256": null,
@@ -2765,8 +2838,13 @@
           "fields": [
             "citations[30]",
             "citations[65]",
+            "citations[73]",
+            "citations[74]",
+            "citations[75]",
+            "citations[76]",
             "coverage[5]",
             "key_terms[11]",
+            "key_terms[14]",
             "source_urls[7]"
           ],
           "pages": [],
@@ -2781,6 +2859,26 @@
               "page": null,
               "target": "coverage[5]",
               "record_sha256": "286d808e77ea386b94d38b4bc374ab7b0a2b1fdd8344a5776567a39281b4ed07"
+            },
+            "citations[73]": {
+              "page": null,
+              "target": "key_terms[14]",
+              "record_sha256": "fe01b3df5b72cd5428f27fe064b9c03f234e9a4d0246a7150b12135b0961218c"
+            },
+            "citations[74]": {
+              "page": null,
+              "target": "key_terms[14]",
+              "record_sha256": "5b85823da33c6b83c8a3a2faa0a3c2674c589edc49556430bde6c7aad6776215"
+            },
+            "citations[75]": {
+              "page": null,
+              "target": "key_terms[14]",
+              "record_sha256": "1f2147359872daf6ea6046f3b64e5271410870d292b4eaba36464db28347921f"
+            },
+            "citations[76]": {
+              "page": null,
+              "target": "key_terms[14]",
+              "record_sha256": "b8919d7a166483230c2261032ee4c2f94befcd42657ca5f11963a621cd7916ad"
             }
           }
         },
@@ -2870,6 +2968,39 @@
               "record_sha256": "1dda10a387043aeb89427294b683b1f1bec7e39d089193de7c291a1fb47bd605"
             }
           }
+        },
+        {
+          "local_path": null,
+          "official_url": "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm",
+          "source_url": null,
+          "sha256": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external",
+          "fields": [
+            "citations[77]",
+            "citations[78]",
+            "key_terms[15]",
+            "source_urls[11]"
+          ],
+          "pages": [],
+          "note": null,
+          "references": {
+            "citations[77]": {
+              "page": null,
+              "target": "key_terms[15]",
+              "record_sha256": "414ed45be9a5e96bcd70b802564970e6f3f71cec079d8167376fa614c2942b34"
+            },
+            "citations[78]": {
+              "page": null,
+              "target": "key_terms[15]",
+              "record_sha256": "5c2ac960306aaac1798450cc943c7f2b840a4fe77f0fef2a8bf3c762f7c934f0"
+            }
+          }
         }
       ]
     },
@@ -2878,9 +3009,9 @@
       "name": "智勝保險計劃",
       "category": "life",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "智勝分開保證期、保費繳付及保障年期，修正定價公式、純保障、保證轉換條件、冷靜期與終止。鏡像第4頁5個私用字型欄位逐格目視並以解碼覆查，年齡按上次生日。 官網智勝OCT26再核，按實圖重查5項私用字碼欄位，保證期不當供款期，另連漏繳、轉換口徑與承保費率。保監局GL29按實體6及7頁標識交付、順延與轉換例外，外部索引不冒充本地高亮。未取得年齡報價。",
-      "limits": "官網與兩語產品冊索引可查，但當日官網及報價頁遇安全驗證。不能當成重取PDF或確認接受新單。正式主約、寬限日數、30/60歲價格及轉換目標待核，指引29以交付計，與冊內發予用語有差。",
+      "checked_at": "2026-12-28",
+      "changes": "智勝分開保證期、保費繳付及保障年期，修正定價公式、純保障、保證轉換條件、冷靜期與終止。鏡像第4頁5個私用字型欄位逐格目視並以解碼覆查，年齡按上次生日。 官網智勝OCT26再核，按實圖重查5項私用字碼欄位，保證期不當供款期，另連漏繳、轉換口徑與承保費率。保監局GL29按實體6及7頁標識交付、順延與轉換例外，外部索引不冒充本地高亮。未取得年齡報價。 2026-12-28：核對OCT26三種保證期及指引29，分開保證續保、保費保證和欠繳失效，轉換權直連新保額及審批要求。",
+      "limits": "官網與兩語產品冊索引可查，但當日官網及報價頁遇安全驗證。不能當成重取PDF或確認接受新單。正式主約、寬限日數、30/60歲價格及轉換目標待核，指引29以交付計，與冊內發予用語有差。 2026-12-28：未有完整主約、寬限日數或30／60歲個人報價。",
       "status": "active",
       "version": "RL/LMIP/ENTC/OCT26 產品冊（非主約）；另核保監局指引29",
       "canonical_product_id": null,
@@ -2889,7 +3020,7 @@
       ],
       "premium_examples": [],
       "certifications": {},
-      "catalogue_sha256": "4f66492ba8b0347d41c4c3a9637590581ff7ca9442bac212d97cb4b94e71ade1",
+      "catalogue_sha256": "f440f2134d5c834d8cf7721e11a844e751a1281bc9884643f1c3060e3f2d069c",
       "field_hashes": {
         "id": "ec7113d156654e3389d1ab572dd5d8a7bafc0a958001e453376cf1a13e625305",
         "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
@@ -2898,18 +3029,18 @@
         "product_name_zh": "de83a547fd2139d8385ebbb6b90fe08afa31cb49b98a672e08be70eada1d6452",
         "plan_tiers": "ceec688ce7894e7bf13334fac3082f087ddd80b2781547529701472b302470f9",
         "premium_range": "28ecbffc9608d65c82ace702d90c1c73d983b246b371196b23b8cc0b53d61737",
-        "premium_notes": "234aff101f35f1729547e1aee79f9c42f57fff08c2ef884524ab5bfc0f94ff18",
+        "premium_notes": "f4bdbe7b73765dd1d47e935504e59ce1c58f49a7320ea225a3f73737d9c51229",
         "key_terms": "07d59f818d03858a19918c7f2b2a2836291cb181144c8ccad3fea1e37ef7feb0",
         "exclusions": "44bda8acd42650fd7e6a1ef8ede0ef59089cdae11f518eba0334c162779a164b",
         "documents_found": "d78ca2a9a3e618bd348e095bb97ccb591c2dcf89ac1e4e697e761858fec99a02",
         "source_urls": "854dbf740e5bf827917b7ca837d3c387965d703b3e5f109dd43ef04e069126fb",
         "insurer_zh": "5ed88c5572778bc170419989b6b3533e3d35937626fa637441cb494561980ec8",
-        "review_notes": "ae41bd57a4efc11d1a8225e4c1d1ac070702a55a04832029a5cf0599b45a04be",
+        "review_notes": "36d7575f0208d39c66e6ed940191476864cec8d509bf4b8a4d6107e3fb7b1b67",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "official_buy_url": "dd13c41d19e3192a04969df8110bd3016560de5d00a71923ea877562356b505c",
         "source_document_version": "0318bfdb4a839f3fd33d26e424844f83a1f05a1f2950e54ae3f410de4f20981b",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "document_name": "cbea9c569da185cc39553e9f12db0bb2e985e8b9efea7435583a1ef1505cb8c7",
         "pdf_file": "ae8277fd55d277882f0077e82660d4d2ceaf319da3fe9ef9ef165f067828d6bd",
@@ -2943,6 +3074,9 @@
             "citations[22]",
             "citations[23]",
             "citations[24]",
+            "citations[25]",
+            "citations[26]",
+            "citations[27]",
             "citations[2]",
             "citations[3]",
             "citations[4]",
@@ -2999,7 +3133,7 @@
             "coverage[3]": {
               "page": 3,
               "target": "保障年期",
-              "record_sha256": "49c6c2b687409b50b5fbf99c055470f762c4e61c5e157acd4f03373b6abfa435"
+              "record_sha256": "5505c6a72ce851de6cc6f3b525200cf78e190abb5e58e4c7b651b08abde9ebd1"
             },
             "coverage[4]": {
               "page": 4,
@@ -3125,6 +3259,21 @@
               "page": 3,
               "target": "coverage[7]",
               "record_sha256": "ce79587f2c89ec6f75256d121097ecd90c6d4cc12eeb6c6aee89b584ff7f3738"
+            },
+            "citations[25]": {
+              "page": 5,
+              "target": "coverage[3]",
+              "record_sha256": "6e36255c8248e990700da5e82d01daaaee89a7974c7cd6f8e1c11c7164cdcf9b"
+            },
+            "citations[26]": {
+              "page": 5,
+              "target": "coverage[3]",
+              "record_sha256": "2e516816f4cfb327022973773530720884455017897378d69b0ed129efd2efbe"
+            },
+            "citations[27]": {
+              "page": 4,
+              "target": "coverage[7]",
+              "record_sha256": "149fa33984bbf08af9ce6ccb3d9a87c0179200f135a55aaf28ec67b2908e8c85"
             }
           }
         },
@@ -3242,8 +3391,8 @@
       "name": "忠意旅遊保",
       "category": "travel",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "BTJ/202505 中英31頁官方正文與鏡像正規化逐字一致。補齊43行包括九項單次尊貴自選郵輪、黑警90/7日期限區分、懷孕意外例外及行李扣減，移除混入NovaCare。30日×10欄、額外日、全年價及六個個人表價格定位。 BRAVO 官網雙語 BTJ/202505 共31頁正文再核，116,864個規範字符全同（不等於遠端檔案位元比對）。補齊2a／2b殘疾比例、5a折舊、已存在病症時點、72歲續保限制及第16條退費與單張／條號差異。AUG24六個基本保費示例重算一致，12月26日QR仍轉通知頁但403，不判定仍維護，非新單報價。",
+      "checked_at": "2026-12-28",
+      "changes": "BTJ/202505 中英31頁官方正文與鏡像正規化逐字一致。補齊43行包括九項單次尊貴自選郵輪、黑警90/7日期限區分、懷孕意外例外及行李扣減，移除混入NovaCare。30日×10欄、額外日、全年價及六個個人表價格定位。 BRAVO 官網雙語 BTJ/202505 共31頁正文再核，116,864個規範字符全同（不等於遠端檔案位元比對）。補齊2a／2b殘疾比例、5a折舊、已存在病症時點、72歲續保限制及第16條退費與單張／條號差異。AUG24六個基本保費示例重算一致，12月26日QR仍轉通知頁但403，不判定仍維護，非新單報價。 2026-12-28：按BTJ/202505補指定傳染病的香港治療例外、隔離地點及時長、綁架及物品定義與重複保險限制。AUG24公開表價非實付，保留原檔比對日及版本疑問。",
       "limits": "BRAVO 二維碼實測指向暫停服務通告，30/60歲採用AUG24個人表價，未計徵費及折扣。全文一致不代表原檔位元組或所有新單適用；同因行李損失與強制隔離等須核對附表、除外與批註。",
       "status": "active",
       "version": "保單 BTJ/202505；費表及保障表 AH/BTJ/EN/AUG24（另對中文 AUG24），版碼並非生效日期",
@@ -3264,7 +3413,7 @@
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "9f203a4199179349ab2379c26a00565500a11e75cac1c24e334578a371548c24",
+      "catalogue_sha256": "1e6759ff43fe594013b3c087d42ef0e9430e24d1a2f7657c940a85326a6307c9",
       "field_hashes": {
         "id": "fb79ad1ca59c2f1451d48dd1ba2a5a0b89db63b19f684347775222e877defced",
         "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
@@ -3275,8 +3424,8 @@
         "plan_tiers": "154d7d9fc4d70c23658cad1ee4fd07d9a30b3a725bc5f8cc670db3439d67d8b5",
         "premium_range": "3964712a37dad40b348c7df6cf06b32301c79ad0cc79ec86037beee3a2f4c5dc",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "65a835361210971f5ae5903f5d3b34d6643cad633a21c51e7f8027b7aa224b68",
-        "key_terms": "9ca764f3ac604a7046ca1f5d75472e6c3837e849160264a3641ebda8f65ae03a",
+        "premium_notes": "b37d43fc2facdd5f815070e143b5f4d03893429a6b7ab2464ffc6b220b5d97ba",
+        "key_terms": "75719997748963d12c041ae9874aac4bd56c4c6a5f4245f50fff428647cdd4e0",
         "exclusions": "b4f7440e4f161041c99432f5da70bd3e37fd781444bfe90c7aa7b032db885b2a",
         "source_urls": "3c1d468507f25dbe7ec04e3f8ddfacf5836590fea11680a5421d857f2b00a26c",
         "documents_found": "9f2dc19aaf4a837833d960b204b290008dd0f593c9eb223ce7753fcd271db447",
@@ -3285,13 +3434,13 @@
         "official_buy_url": "8b15ca0393ab82603d3190eed492ca99102f407b61e0dc07e78b4e0eee22b7e0",
         "source_document_version": "5ea09f59c751bc7188d9ed1fe9403c9ad801eab5322ae95410f961ecb0122943",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "2e02301c38bc508c9079640127f8b6a0e713c2c8e82f7ddbf7cc0261dfb92700",
+        "review_notes": "5a852db993bda11443ed305d5f88e5201fa41c73e43731ee75b02fae5e06f486",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "pdf_file": "fd536d60630320a1243ffd1e9cef6921c3f7db24e15778c1f7064583d95d59a5",
         "document_name": "f3c5a092fe4418525f1d5bd250118da589a7dbef559dc54fd292324e5c48f407",
-        "note": "93adb060e147aa17f19a7676dfa266ee553864f3df3aaabc12a56ba684f23962",
+        "note": "73dbde5a11887e554e293dd992ae5ee73796697612fe056c461fb6b70a55e2d1",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -3326,6 +3475,13 @@
             "citations[11]",
             "citations[120]",
             "citations[121]",
+            "citations[122]",
+            "citations[123]",
+            "citations[124]",
+            "citations[125]",
+            "citations[126]",
+            "citations[127]",
+            "citations[128]",
             "citations[13]",
             "citations[15]",
             "citations[19]",
@@ -3426,6 +3582,7 @@
             "exclusions[9]",
             "key_terms[0]",
             "key_terms[10]",
+            "key_terms[11]",
             "key_terms[2]",
             "key_terms[3]",
             "key_terms[4]",
@@ -3466,7 +3623,7 @@
             "coverage[1]": {
               "page": 18,
               "target": "返港覆診",
-              "record_sha256": "51e8c527c7fff55204d821a0c2d765973588344bdd727b14457e17d50b9d0b59"
+              "record_sha256": "4ca6a2e83cc406dbf61d750d38c569d960f490a37fd9d25641f3df7e28b903ba"
             },
             "coverage[2]": {
               "page": 19,
@@ -3606,7 +3763,7 @@
             "coverage[29]": {
               "page": 24,
               "target": "強制隔離現金津貼",
-              "record_sha256": "a6e0557941f48c3a0eda73c0e3dc3bcc97513e5764710d77d785400fd35b33b5"
+              "record_sha256": "f4e7d053770aa545ee588cd75dec3b8d9a4ce701e374f1c0c84afe43ac1f13a4"
             },
             "coverage[30]": {
               "page": 24,
@@ -3616,12 +3773,12 @@
             "coverage[31]": {
               "page": 24,
               "target": "綁架保障",
-              "record_sha256": "945f619d4a414ceb6dfae8a1b029d94b3cfb2e17bdc69f957bce8987b6fb6ed3"
+              "record_sha256": "a002346491c126c085bfbb8fa63194de67c889c047c6f6dd6c0525409d052efc"
             },
             "coverage[32]": {
               "page": 24,
               "target": "家居物品損失",
-              "record_sha256": "ac1af53f80c0c53f4780da84583b402e8ad3a437c82a570feb97a66c3410806a"
+              "record_sha256": "84126106dee2b463b13981a520e84c8fa648cddf7dceed7a62cb418f98b2a678"
             },
             "coverage[33]": {
               "page": 25,
@@ -3987,6 +4144,41 @@
               "page": 23,
               "target": "coverage[19]",
               "record_sha256": "22bd214db68fe773fa9b182cb277551e930ac6ccce968f965ce6e1f48a31db55"
+            },
+            "citations[122]": {
+              "page": 18,
+              "target": "coverage[1]",
+              "record_sha256": "a5ff8d6e0370c3a50f93c979e098bff338fc08860ec4fa0db551c1a6983a5639"
+            },
+            "citations[123]": {
+              "page": 17,
+              "target": "coverage[1]",
+              "record_sha256": "87bb6d7f2cd0dd5b2397023df4341c109bf3826e1257e9099c3908b07841337a"
+            },
+            "citations[124]": {
+              "page": 16,
+              "target": "coverage[29]",
+              "record_sha256": "37b363ea1f502860a0536f8dd5c2c33728d2e1f9aa8aaf52462726e45c785e89"
+            },
+            "citations[125]": {
+              "page": 17,
+              "target": "coverage[29]",
+              "record_sha256": "6a1c2d73abf25c45151077ce79e06d8456fa8a9fc807cea2a04c7b6d374f3d0e"
+            },
+            "citations[126]": {
+              "page": 17,
+              "target": "coverage[31]",
+              "record_sha256": "3f3051c92df246b951afce6aec341a86208c3226799505b1dddf526563eac969"
+            },
+            "citations[127]": {
+              "page": 16,
+              "target": "coverage[32]",
+              "record_sha256": "7e4326d9186598e6974393d8b810f6fad107165d5f3819c726dcd726dc30f69a"
+            },
+            "citations[128]": {
+              "page": 28,
+              "target": "key_terms[11]",
+              "record_sha256": "25ca4be0923835da95806ea91046e9a99d9488a549e2afa93dd06a7f337a0035"
             }
           }
         },
@@ -4468,7 +4660,7 @@
             "citations[104]": {
               "page": null,
               "target": "premium_notes",
-              "record_sha256": "c4f5e7c011226203dfd5a35fda771e2e1f8c5731349c9734ba80af196ef75c1e"
+              "record_sha256": "3fb087fa43d076d6a9805ceb8b513dd40c03369db2c5fcec60bce15a274ebbcb"
             }
           }
         },

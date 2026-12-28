@@ -1,5 +1,6 @@
 import { officialOnly } from "@/lib/pdf-delivery";
 import { officialPdfSource } from "@/lib/pdf-sources";
+import { archiveLandingPage } from "@/lib/issuer-page";
 import { lazy, Suspense, useEffect, useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { ExternalLink, FileText } from "lucide-react";
@@ -33,8 +34,9 @@ export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName,
   const sameSource = !!reviewSource && !!href && reviewSource.split("#")[0] === href.split("#")[0];
   // Apply the same version and excerpt checks as the product and comparison
   // tables. A shared index alone is not evidence for a related clause.
-  const related = useMemo(() => entry && product
-    ? coverageSupplementLinks(product, entries).get(entry.index) ?? [] : [], [entry, product, entries]);
+  const supplements = useMemo(() => isOpen && product
+    ? coverageSupplementLinks(product, entries) : null, [isOpen, product, entries]);
+  const related = (entry && supplements?.get(entry.index)) ?? [];
   const center = entry && product ? evidenceHref(product.id, entry) :
     productId && itemTitle ? pendingEvidenceHref(productId, "coverage", itemTitle) : "/documents";
   const summary = [scopeName, itemTitle, displayLimit ?? limitText].filter(Boolean).join(" · ");
@@ -50,7 +52,7 @@ export default function PdfViewerDrawer({ isOpen, onClose, pdfUrl, documentName,
     {target && href && <a className={actionClass} href={href} target="_blank" rel="noopener noreferrer">
       {target.local ? (officialOnly ? (official?.historical ? "開啟官方歷史原檔" : official?.sourcePageOnly ? "開啟官方來源頁" : "開啟官方原檔") : "開啟鏡像原檔") : "開啟來源網站"}<ExternalLink size={13} aria-hidden="true" />
     </a>}
-    {officialOnly && target?.local && reviewSource && !sameSource && <a className={actionClass} href={reviewSource} target="_blank" rel="noopener noreferrer">核對紀錄來源<ExternalLink size={13} aria-hidden="true" /></a>}
+    {officialOnly && target?.local && reviewSource && !archiveLandingPage(reviewSource) && !sameSource && <a className={actionClass} href={reviewSource} target="_blank" rel="noopener noreferrer">核對紀錄來源<ExternalLink size={13} aria-hidden="true" /></a>}
   </>;
   return <Sheet open={isOpen} onOpenChange={open => !open && onClose()}>
     <SheetContent side="right" closeLabel="關閉原文" closeClassName="right-1 top-1 inline-flex size-11 items-center justify-center"

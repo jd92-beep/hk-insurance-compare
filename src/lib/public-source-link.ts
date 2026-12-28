@@ -1,3 +1,4 @@
+import { archiveLandingPage } from "./issuer-page.ts";
 import { officialOnly } from "./pdf-delivery.ts";
 import { isHistoricalOriginal, officialPdfSource, type OfficialPdfSource } from "./pdf-sources.ts";
 import { sourceHref, sourceTarget } from "./pdf-evidence.ts";
@@ -9,6 +10,8 @@ export function publicSourceLink(url: string | undefined, page?: number | null, 
   if (publicMode && target.local) {
     return officialPdfSource(page ? `${target.url}#page=${page}` : url);
   }
+  const landing = publicMode && archiveLandingPage(url);
+  if (landing) return { url: landing, sourcePageOnly: true };
   const href = sourceHref(url, page);
   if (!href) return null;
   return !target.local && isHistoricalOriginal(href)

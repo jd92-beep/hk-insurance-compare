@@ -35,6 +35,11 @@ test('TravelSurance: region, trip type and conditions match the named plan',()=>
   assert.deepEqual(byTier('行程縮短').map(x=>x.split('；')[0]),['不保','HK$25,000','HK$50,000','HK$25,000','HK$50,000','HK$25,000','HK$50,000']);
   assert.match(byTier('手提電話遺失或損毀')[0],/5B每部HK\$2,000.*20%/);
   assert.match(byTier('行李及個人財物')[0],/^HK\$1,000/);
+  assert.equal(byTier('意外身故信用卡欠款')[0], '不保');
+  for (const row of byTier('意外身故信用卡欠款').slice(1)) assert.match(row, /排除應計利息及財務費用.*不假定手續費受保/);
+  assert.ok(p.citations.some(c => c.claim_field === 'coverage[12]' && c.page === 12 && /financial charges/i.test(c.quote)));
+  for (const i of [0, 2, 4, 6]) assert.match(byTier('旅程延誤更改行程費用')[i], /9A及9B.*均不能再領9C/);
+  assert.match(p.exclusions[4], /目的地.*香港政府.*第2項.*海外緊急援助.*海外住院現金/);
   assert.match(byTier('行李延誤應急開支')[2],/超過6小時.*至少6小時.*安盛/);
   const quotes=p.citations.map(c=>c.quote.replaceAll(' ','')).join('');
   assert.ok(quotes.includes('fordelayover6hours')&&quotes.includes('foratleast6hoursfromthescheduledarrivaltime'));
@@ -49,8 +54,8 @@ test('TravelSurance: observed first-year adult pricing distinct from rate sheet 
     assert.match(row.plan,j%2?/WINTER/:/無碼/);
     assert.equal(row.age30??row.age60,undefined);
   }
-  assert.equal(promoDisplay(p,new Date('2026-12-25T15:59Z')).present,false); // The new check wasn't available then.
-  assert.equal(promoDisplay(p,new Date('2026-12-26T14:00Z')).present,true);
+  assert.equal(promoDisplay(p,new Date('2026-12-27T15:59Z')).present,false); // The new check wasn't available then.
+  assert.equal(promoDisplay(p,new Date('2026-12-28T14:00Z')).present,true);
   assert.equal(promoDisplay(p,new Date('2027-02-15T16:00Z')).present,false);
 });
 

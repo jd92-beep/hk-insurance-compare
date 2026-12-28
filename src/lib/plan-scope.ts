@@ -181,6 +181,10 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
         (allPlans.test(sentence) || sentence.startsWith("適用條件:") || !!named?.id);
       // A count of covered diseases is a qualifier, not a price or a bare benefit.
       const diseaseCount = /^\d{1,3}種(?:兒童)?疾病/.test(sentence);
+      // A shared age-boundary warning can start with digits. Accept only
+      // the definition pointer, never a new age-band payout or a free price.
+      const ageBoundaryNote = field === "coverage" && /^適用條件:/.test(chunks.at(-1) ?? "") &&
+        /^\d{1,3}(?:及|與)\d{1,3}歲分界見年齡定義(?:,須核對[中英]文保單)?$/.test(sentence);
       const renewalAges = /^\d{1,3}(?:至|–|-)\d{1,3}歲只供續保/.test(sentence) ||
         // An age-based request window qualifies the preceding deductible
         // rule. Do not generalise this to arbitrary number-leading amounts.
@@ -192,7 +196,7 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
         ? sentence.replace("按標準計劃處理", "按此處理") : sentence;
       if (paragraph && !heading && !named &&
           !(qualified && (/[SF]\d{5}|計劃\s*[\dA-Z]/i.test(sentence) || valueLead.test(sentence))) &&
-          (diseaseCount || renewalAges || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
+          (diseaseCount || renewalAges || ageBoundaryNote || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
           !(/^只(?:限|適用)/.test(sentence) && [...labels.keys()].some(label =>
             label.length > 1 && sentence.toLowerCase().includes(label))) &&
           !sentence.includes(":") && !legendAtStart(sentence, labels, field) &&

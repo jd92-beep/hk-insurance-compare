@@ -210,3 +210,32 @@ test('LionGuardian: bilingual definition of conditions and the actual symbol row
     assert.ok(selected.every(text => text.includes(mark)));
   }
 });
+
+test('IPZ: official page links need an exact reviewed selection and are not original-file matches', async () => {
+  const {issuerPageMatch, archiveLandingPage} = await import('../src/lib/issuer-page.ts');
+  const {officialPdfSource, comparisonPdfCopy} = await import('../src/lib/pdf-sources.ts');
+  const {mirroredPdfHash} = await import('../src/lib/pdf-integrity.ts');
+  const {publicSourceLink} = await import('../src/lib/public-source-link.ts');
+  const p = products.find(x => x.id === 'accident-generali');
+  const entries = evidenceEntries(p).filter(e => e.review);
+  assert.equal(entries.length, 153);
+  for (const e of entries) {
+    const path = e.url.split('#')[0], hash = mirroredPdfHash(path);
+    const page = officialPdfSource(e.url);
+    assert.deepEqual(page, { url: p.source_urls[0], sourcePageOnly: true });
+    assert.equal(archiveLandingPage(e.review.source), p.source_urls[0]);
+    assert.deepEqual(publicSourceLink(e.review.source, null, true), page);
+    assert.equal(comparisonPdfCopy(path, e.page, hash), null);
+    const match = issuerPageMatch(path, e.page, hash, e.fingerprint);
+    const expected = path.endsWith('-ipa-ipz-202407.pdf') ? p.source_urls[3] : p.source_urls[2];
+    assert.equal(match?.url, expected + '#page=' + e.page);
+    assert.equal(issuerPageMatch(path, e.page + 1, hash, e.fingerprint), null);
+    assert.equal(issuerPageMatch(path, e.page, 'a'.repeat(64), e.fingerprint), null);
+    assert.equal(issuerPageMatch(path, e.page, hash, 'changed'), null);
+    assert.equal(issuerPageMatch(path + '#page=' + e.page, e.page, hash, e.fingerprint), null);
+  }
+  assert.match(p.coverage[6].limit, /未列住所地址則不適用/);
+  for (const tier of comparableTiers(p)) {
+    assert.match(scopePlanText(p.premium_notes, tier, comparableTiers(p), 'premium-note').text, /職業分級表.*九折.*徵費.*即時價/);
+  }
+});

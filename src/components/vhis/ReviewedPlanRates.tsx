@@ -92,7 +92,7 @@ export default function ReviewedPlanRates({ cert }: { cert: string }) {
                 {level.status === "renewal-only" && <strong className="block text-xs text-amber">只供現有保單續保</strong>}
                 {title}<span className="block text-xs font-normal text-ink-soft">{level.cert_no}</span>
                 {anchor.policyForm === "rider" && <span className="block text-xs text-ink-soft">只列附加契約保費</span>}
-                <CertificateSourceNote cert={level.cert_no} />
+                <CertificateSourceNote cert={level.cert_no} age={anchor.period === "annual" ? age : undefined} effectiveDate={anchor.effectiveDate} />
               </th>
               {attainedSmoking && prices.length === 1 ? <>
                 <td className="px-3 py-2 tabular-nums">{prices[0]}</td>

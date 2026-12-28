@@ -35,7 +35,40 @@ export function ChubbHomeCareNote({ refs }: { refs?: ReadonlyMap<string, string>
 }
 
 /** Keep a source discrepancy next to the exact affected level, never series-wide. */
-export default function CertificateSourceNote({ cert }: { cert: string }) {
+export default function CertificateSourceNote({ cert, age, effectiveDate }: {
+  cert: string;
+  age?: number;
+  effectiveDate?: string | null;
+}) {
+  if (cert === "S00017-01-000-02" || cert === "F00048-01-001-02") {
+    const standard = cert.startsWith("S");
+    return (
+      <span role="note" className="mt-1 block max-w-72 whitespace-normal text-xs font-normal leading-relaxed text-ink-soft">
+        本表採用政府登記版本。2026-12-28 核對時，<a className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer"
+          href={standard ? "https://www.libertyinternational.com/hk-zh/vhis-standard" : "https://www.libertyinternational.com/hk-zh/vhis-flexi"}>
+          利寶條款下載頁</a>{standard
+          ? "連到尾碼 -000-01，並非本表嘅 -000-02。"
+          : "「升級，包括附加醫療保障」連到尾碼 -000-02，不含本表 -001-02 嘅附加醫療。"}
+        請對照自己保單編號。
+      </span>
+    );
+  }
+  if (cert === "F00046-01-000-02" && effectiveDate === "2026-11-01") return (
+    <span role="note" className="mt-1 block max-w-72 whitespace-normal text-xs font-normal leading-relaxed text-ink-soft">
+      2026-12-28 核對時，<a className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer"
+        href="https://www.libertyinternational.com/hk-zh/vhis-flexi">利寶中文頁</a>仍連至尊尚舊費表（2021-07-01）。
+      本表採用政府及<a className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer"
+        href="https://www.libertyinternational.com/get-document/a77dbf7c-7248-436c-9501-ca0726989c11">公司英文費表</a>一致嘅年費（2026-11-01 生效）。
+    </span>
+  );
+  if (age === 30 && effectiveDate === "2026-11-30" &&
+      (cert === "S00042-01-000-02" || /^F00076-0[12]-000-02$/.test(cert))) return (
+    <span role="note" className="mt-1 block max-w-72 whitespace-normal text-xs font-normal leading-relaxed text-ink-soft">
+      <a className="font-semibold text-jade underline" target="_blank" rel="noopener noreferrer"
+        href="https://www.hangseng.com/zh-hk/personal/insurance-mpf/medical-critical-illness/vhis/">恒生比較頁</a>
+      嘅 30 歲年費例子較低（2026-12-28 核對）。本表採用 2026-11-30 生效嘅標準保費。
+    </span>
+  );
   if (cert === "F00027-01-000-03" || /^F0005[56]-/.test(cert)) return <ChubbSourceNote cert={cert} />;
   if (cert === "S00040-01-000-02" || /^F00042-0[123]-000-02$/.test(cert)) return (
     <span role="note" className="mt-1 block max-w-72 whitespace-normal text-xs font-normal leading-relaxed text-ink-soft">

@@ -52,8 +52,14 @@ test('Liberty: same annual cap with or without SMM, separate wording and two ame
       assert.match(clauses[0].quote, /並不會賠償.*共同保險金額/);
       assert.match(a.caption, /20%共同保險/);
       assert.equal(wordingAnchor(cert, doc.replace('-001-', '-000-')), null);
-    } else {
+    } else if (cert.startsWith('S')) {
       assert.deepEqual(clauses, []);
+    }
+    if (/^F0004[78]/.test(cert)) {
+      const base = clauses.at(-1);
+      assert.equal(base.page, cert.startsWith('F00047') ? 22 : 23);
+      assert.match(base.quote, /所有保障均不設醫院病房級別選擇的限制.*附加醫療保障/);
+      assert.match(base.caption, cert.includes('-001-') ? /另有病房限制/ : /沒有附加醫療保障/);
     }
   }
 });
@@ -82,4 +88,16 @@ test('Liberty: the rider, exhaustion conditions and the room-upgrade conflict re
   assert.ok(notes.some(c => c.page === 51 && c.quote.includes('除非自願')));
   assert.ok(notes.some(c => c.page === 53 && c.quote.includes('involuntaryupgrade')));
   assert.ok(notes.some(c => c.page === 5 && c.claim_summary.includes('較有利')));
+});
+
+test('Liberty: specialist, surgeon, imaging and follow-up conditions apply to all four plans', () => {
+  const product = read('public/data/insurance-data.json').products.find(p => p.id === 'medical-liberty-international');
+  for (const i of [4, 18, 36, 55]) {
+    const at = delta => product.coverage[i + delta].limit;
+    assert.match(at(0), /住院期間.*書面建議.*不可是該主診醫生/);
+    for (const j of [3, 4]) assert.match(at(j), /外科醫生費.*3\(f\)/);
+    assert.match(at(5), /日症.*主診註冊醫生書面建議/);
+    assert.match(at(7), /跟進.*書面建議.*直接相關/);
+  }
+  for (const i of [6, 17, 28, 39]) assert.match(product.exclusions[i], /產科狀況及其併發症/);
 });

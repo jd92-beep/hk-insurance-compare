@@ -586,3 +586,23 @@ test('VTop: all six tiers keep the pre-existing conditions conflict, clinical ex
     assert.ok(group.every(r => r.age30 > 0 && r.age60 > 0 && r.evidence.age30 && r.evidence.age60));
   }
 });
+
+test('An age boundary in the common travel conditions survives for each tier, not new age-band pay-outs', () => {
+  const p = get('travel-cntaiping');
+  const rows = p.coverage.filter(r => r.limit.includes('18及75歲分界見年齡定義'));
+  assert.equal(rows.length, 3);
+  for (const row of rows) {
+    const values = scoped(p, row.limit);
+    assert.equal(values.length, 4);
+    for (const value of values) {
+      assert.match(value, /18及75歲分界見年齡定義,須核對英文保單/);
+      assert.equal((value.match(/HK\$/g) || []).length, 2);
+    }
+  }
+  const head = '尊貴計劃：HK$100；優越計劃：HK$200；標準計劃：不適用；中國計劃：HK$400；適用條件：須依定義。';
+  const [first,, excluded] = scoped(p, head + '18及75歲分界見年齡定義，須核對英文保單。18至75歲HK$700。優越計劃：HK$800。');
+  assert.match(first, /須核對英文保單/);
+  assert.doesNotMatch(first, /200|400|700|800/);
+  assert.doesNotMatch(excluded, /須核對英文保單/);
+  assert.doesNotMatch(scoped(p, head + '18及75歲分界見年齡定義，HK$700。')[0], /700/);
+});

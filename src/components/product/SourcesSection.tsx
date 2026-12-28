@@ -1,3 +1,4 @@
+import { archiveLandingPage } from "@/lib/issuer-page";
 import { officialOnly } from "@/lib/pdf-delivery";
 import { isHistoricalOriginal } from "@/lib/pdf-sources";
 import { publicSourceLink } from "@/lib/public-source-link";
@@ -39,7 +40,7 @@ function fileNameOf(url: string): string {
 export default function SourcesSection({ product }: { product: Product }) {
   const { generatedAt } = useInsuranceData();
   const lifecycle = productLifecycle(product, generatedAt);
-  const sources = product.source_urls ?? [];
+  const sources = (product.source_urls ?? []).filter(url => !officialOnly || !archiveLandingPage(url));
   const docs = product.documents_found ?? [];
 
   return (

@@ -27,3 +27,22 @@ test('MediExtra: keep the historic age, deductible and billing period paired, ne
   assert.match(notes[2], /HK\$50,000 → HK\$9,379\/HK\$860/);
   assert.match(notes[2], /60歲 自選.*HK\$17,833\/HK\$1,635/);
 });
+
+test('MediExtra: do not silently merge the 2021 declaration with the later variation instructions', () => {
+  const sourcesFor = word => {
+    const i = p.key_terms.findIndex(t => t.includes(word));
+    assert.notEqual(i, -1, word);
+    return p.citations.filter(c => c.claim_field === 'key_terms[' + i + ']');
+  };
+  const eligibility = sourcesFor('55、60或65歲');
+  assert.ok(eligibility.some(c => c.page === 12 && c.quote.includes('本人知道')));
+  assert.ok(eligibility.some(c => c.page === 3 && c.quote.includes('六十五歲')));
+  const variation = rows => rows.filter(c => c.url.startsWith('/docs/brochures/prudential-mediextra-variation-0425.pdf#page='));
+  const ending = sourcesFor('10日前收到終止通知');
+  assert.ok(ending.some(c => c.page === 13));
+  assert.ok(variation(ending).some(c => c.page === 1 && c.quote.includes('十個工作天')));
+  const buyback = variation(sourcesFor('更改表G欄'));
+  assert.deepEqual(buyback.map(c => c.page), [1, 1, 2]);
+  assert.match(buyback[2].quote, /只供更改投保等級者/);
+  assert.ok(variation(sourcesFor('更改表F欄')).some(c => c.quote.includes('不能再次提出申請')));
+});

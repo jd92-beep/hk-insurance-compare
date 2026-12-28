@@ -232,3 +232,24 @@ test('a short percentage needs a complete table anchor, adjoining cells and its 
   assert.equal(match([label, '15%', '3%', '2%'], [label, '3%']).status, 'no-quote');
   assert.equal(findQuote(runs, '3%').status, 'no-quote');
 });
+
+test('Signed iHome headings can start after a control separator, not after another word or in the wrong passage', () => {
+  const items = [
+    textRun('12.', 43, 755, 15),
+    textRun('\u0003', 58, 755, 3),
+    textRun('租客法律責任', 61, 755, 60),
+    textRun('為家居財物保障最高賠償額的10%', 195, 755, 150),
+  ];
+  const review = { label: '租客法律責任', reviewedText: '租客法律責任' };
+  const anchor = findQuote(items.map(item => item.str), items[2].str + items[3].str);
+  assert.equal(anchor.status, 'matched');
+  const heading = () => findCoverageHeading({ items }, viewport, anchor, review);
+  assert.deepEqual(heading(), [{ start: { run: 2, offset: 0 }, end: { run: 2, offset: 6 } }]);
+  assert.equal(findCoverageHeading({ items }, viewport, { ...anchor, start: { run: 3, offset: 0 } }, review), undefined);
+  assert.equal(findCoverageHeading({ items }, viewport, { ...anchor, end: { run: 2, offset: 4 } }, review), undefined);
+  items[0] = textRun('不保',43,755,15);
+  assert.equal(heading(), undefined);
+  items[0] = textRun('12.',43,755,15);
+  items[1] = textRun('不',58,755,3);
+  assert.equal(heading(), undefined);
+});

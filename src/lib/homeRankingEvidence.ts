@@ -59,8 +59,10 @@ const dahHome = [
     requires: ["住宿條件"] },
   pdf("住宿條件", "因受保意外致居所損毀並經公司判斷不宜住，按實際必需合理開支賠償。同一意外不能兼取租金損失。", dah, 14),
 ];
+const msigPolicy = `${docs}msig-ihome-ihmad04.pdf`;
 const msigHome = [
   pdf("contents", "每年 HK$1,000,000，普通家居財物每件／套／系列 HK$100,000。", msig, 4, 1_000_000),
+  pdf("家財自負額", "一般每宗自負 HK$500，水損等指定情況另計。排名比較保額，唔係扣除自負額後嘅實賠。", msigPolicy, 3),
   pdf("liability", "每年 HK$8,000,000；包括列明家人、家傭或業主公用地方責任，屬共用限額。", msig, 5, 8_000_000),
   pdf("lodging", "每年上限 HK$50,000；人住臨時居所每日 HK$1,500。寵物寄宿另有每日限額。", msig, 4, 1_500),
 ];
@@ -197,13 +199,15 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
     helper: { plan: "iHome · 計劃A（自住）＋自選家傭保障A", rows: [
       pdf("helper-property", "同住家傭留喺屋企嘅個人物品每宗及每年 HK$5,000；計入家居財物總額。", msig, 4, 5_000),
       pdf("helper-comp", "僱員賠償每次事故 HK$100,000,000。", msig, 6, 1, true),
-      pdf("helper-medical", "家傭保障A住院醫療每年 HK$5,000，等候14天。HK$30,000 手術及住院只屬另購嘅家傭保障B。", msig, 6, 1, true),
+      pdf("helper-medical", "家傭保障 A 住院期間醫療及手術每人每保險期合共 HK$5,000，唔計保障 B 嘅額外項目。", msigPolicy, 31, 1, true),
+      pdf("住院等候期", "保障 A 醫療及相關費用由生效日起有14日等候期。", msigPolicy, 33),
     ] },
     landlord: { plan: "iHome · 計劃A", rows: [
       pdf("rent-loss", "家居物品項係租客繼續支付嘅租金。樓宇項雖提到應收租金，亦列明出租除外，未有適用批單前唔當成收租保障。", `${docs}msig-ihome-ihmad04.pdf`, 26),
     ] },
     leaks: { plan: "iHome · 計劃A（多層大廈）", rows: [
       pdf("excess", "樓齡30年或以下家居財物水損自負 HK$1,000 或索償額5%（較高者）；例子為 HK$1,000。", msig, 9, 1_000),
+      pdf("樓齡證明", "未能證明樓齡等情況，自負額按 HK$10,000 或索償額20%較高者，另核承保表。", msigPolicy, 3),
       pdf("滲水及第三者", "冊子列滲漏及相關人傷或財物損失，要符合理賠條件；維修不善或逐漸老化唔受保。個人責任水損一般每宗自負 HK$3,000。", msig, 2),
     ] },
   },
@@ -284,7 +288,8 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
     ] },
     leaks: { plan: "尊尚計劃（自住）", rows: [
       pdf("excess", "家居財物水濕損失每項索償自負 HK$1,500 或經調整損失10%（取較高者）。以 HK$10,000 水損計，自負 HK$1,500。", odGuide, 1, 1_500),
-      pdf("第三者水損", "第三者責任水損另有自負額；例子唔計樓下索償、修喉或家居維修服務。", odGuide, 1),
+      pdf("第三者水損", "第三者責任水濕損失按 HK$1,500 或經調整損失10%取高；例子唔計樓下索償或修喉。", odGuide, 1),
+      pdf("同一事故自負額", "同一事故涉及多節索償只付最高適用自負額，唔係逐節相加。", odPolicy, 24),
     ] },
   },
   "home-avo": {

@@ -240,13 +240,15 @@
   },
   "home-msig": {
     "tenant": {
-      "contents": "30d60a8b6a363080",
+      "contents": "dda3cbdc883c80a2",
+      "家財自負額": "8bc76ac289efbd10",
       "liability": "c9b8f37bd52e76d0",
       "lodging": "ff7cd3eb1220cb86",
       "tenant": "d6804cb82e3b31"
     },
     "owner": {
-      "contents": "30d60a8b6a363080",
+      "contents": "dda3cbdc883c80a2",
+      "家財自負額": "8bc76ac289efbd10",
       "liability": "c9b8f37bd52e76d0",
       "lodging": "ff7cd3eb1220cb86"
     },
@@ -256,13 +258,15 @@
     "helper": {
       "helper-property": "dd93cc8d68e184fc",
       "helper-comp": "cce86a55652bd3a4",
-      "helper-medical": "c4271380c677c076"
+      "helper-medical": "cbfce2e676e5e40",
+      "住院等候期": "15064e0ddade62af"
     },
     "landlord": {
       "rent-loss": "5bb125d0b549565d"
     },
     "leaks": {
-      "excess": "bc53d06b7a9dfc2d",
+      "excess": "d06d31ebede777e3",
+      "樓齡證明": "fa09b56e4200bf9b",
       "滲水及第三者": "ec95432f660e32d6"
     }
   },
@@ -281,18 +285,19 @@
       "pet-boarding": "c31270e5fb2837f1",
       "pet-liability": "53055dfcf77b52a0",
       "pet-damage": "8a87ed0bfcd1f02f",
-      "寵物損毀上限": "a8abbaef7ed10e0a"
+      "寵物損毀上限": "f28a768980f17591"
     },
     "landlord": {
       "rent-loss": "797119ffe85b5d39",
-      "default": "5e72a378591ceda9",
+      "default": "ef5297bee003b7e1",
       "damage": "1732b581576054a4",
       "liability": "ef32259b62a6847c",
-      "租客破壞限額表": "d1c8d0eca21675af"
+      "租客破壞限額表": "d560d485366a86b9"
     },
     "leaks": {
       "excess": "88ca83d9db2b7e7f",
-      "第三者水損": "1bf923d938589c68"
+      "第三者水損": "4b98c51f63240bf9",
+      "同一事故自負額": "1a164516b74b5402"
     }
   },
   "home-prudential": {
@@ -317,7 +322,7 @@
       "家傭及物件定義": "86156fa1b8f7a507"
     },
     "leaks": {
-      "excess": "ad25e62eafc70691",
+      "excess": "e62b0d8dedae0546",
       "鄰居水濕（不論過失）": "f959f596f7c11ce2",
       "水濕和解條件": "a5c9570777368a7f"
     }

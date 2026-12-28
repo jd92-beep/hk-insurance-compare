@@ -23,3 +23,25 @@ test('PremierFlex: hospital and regional eligibility are different axes', () => 
   assert.equal(p.premium_available, false);
   assert.equal(p.quote_method, 'adviser');
 });
+
+test('PremierFlex: the claim window is not the number of covered days', () => {
+  for (const text of row('手術後每日家中看護')) {
+    assert.match(text, /60日內.*註冊護士.*每保單年度最多30日.*書面建議/);
+    assert.doesNotMatch(text, /120日/);
+  }
+  assert.ok(row('健康保障').every(s => s.includes('第3、5、7等保單年度') && s.includes('選1項1次')));
+  const notes = p.citations.filter(c => c.quote.startsWith('11.我們有權') && c.page === 28);
+  for (const i of [9, 10, 12, 22, 24, 26, 27]) assert.ok(notes.some(c => c.claim_field === 'coverage[' + i + ']'));
+  assert.ok(row('出院或日間手術後跟進門診').every(t => t.includes('除註冊脊椎治療師外')));
+  for (const i of [8, 14]) assert.match(p.exclusions[i], /首5年.*首次感染或出現.*6個月內.*意外須於30日內.*72小時內/);
+  assert.match(p.exclusions[14], /門診寶生效日/);
+});
+
+test('PremierFlex: special maturity and annualised premium rebates do not create an unconditional price', () => {
+  assert.match(p.key_terms[15], /50%.*延期年金.*20%.*2027年2月28日.*不作即減/);
+  assert.match(p.key_terms[16], /特選客戶.*2026年1至4月.*2027年6月30日.*額外4%.*不可.*併用/);
+  const proof = p.citations.filter(c => c.claim_field === 'key_terms[16]');
+  assert.ok(proof.every(c => c.url.endsWith('prudential-maturity-program-2026-r3.pdf#page=' + c.page)));
+  assert.deepEqual([...new Set(proof.map(c => c.page))], [1, 2, 3]);
+  assert.equal(p.premium_sample == null, true);
+});

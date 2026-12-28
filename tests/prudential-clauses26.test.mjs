@@ -39,6 +39,39 @@ test('PRUhealth VHIS benefits retain their own level and clickable eligibility t
   }
 });
 
+test('PRUhealth: cancer TCM may follow hospital care without non-surgical treatment; annual and disability limits differ', () => {
+  const p = product('medical-prudential');
+  for (const [base, count] of [['F00013', 16], ['F00068', 6]]) {
+    const k = p.key_terms.findIndex(x => x.includes(base) && x.includes('中醫指定癌症治療'));
+    assert.ok(k >= 0);
+    assert.match(p.key_terms[k], /註冊中醫.*指定癌症.*住院及／或接受訂明非手術癌症治療.*90日/);
+    const clauses = p.citations.filter(c => c.claim_field === 'key_terms[' + k + ']' && c.page === 27);
+    assert.equal(new Set(clauses.map(c => c.url)).size, count);
+    for (const c of clauses) assert.match(c.quote, /指定癌症.*而住院及\/或接受訂明非手術癌症治療/);
+  }
+  const limited = p.coverage.filter(x => x.item.startsWith('中醫指定癌症治療'));
+  const extended = p.coverage.filter(x => x.item.startsWith('額外醫療護理及輔助服務'));
+  assert.equal(limited.length, 12);
+  assert.equal(extended.length, 16);
+  for (const x of limited) assert.match(x.limit, /住院及／或訂明非手術癌症治療.*90日.*II\(f\).*每保單年度最多15次/);
+  for (const x of extended) {
+    assert.match(x.limit, /80%.*第16次起指定癌症中醫.*每保單年度每傷病最多16次.*每日1次/);
+    // The main link selects the first heading (住院陪床). These other rows
+    // must take the reader to their own amount, not just the first heading.
+    const nested = related(p, p.coverage.indexOf(x)).filter(c => c.url === x.source_url);
+    for (const [label, trigger] of [['手術後家中護理', '第16次護理'], ['輔助服務', '第11次診治'], ['指定癌症中醫', '第16次診治']]) {
+      const part = nested.find(c => c.claim_summary.endsWith(label + '限額'));
+      assert.ok(part?.quote.includes(trigger) && part.quote.includes('80%') && x.quote.includes(part.quote), x.item + ': ' + label);
+    }
+  }
+  for (const row of [...limited, ...extended]) {
+    const clause = row.source_url.split('#')[0] + '#page=27';
+    assert.ok(related(p, p.coverage.indexOf(row)).some(c => c.url === clause && c.quote.includes('而住院及/或接受')), row.item);
+  }
+  assert.ok(p.key_terms.some(x => x.includes('F00050') && /註冊精神科醫生.*書面建議.*註冊臨床心理學家則無此要求/.test(x)));
+  assert.ok(p.key_terms.some(x => /回贈50%.*延期年金.*20%.*2027年2月28日.*保費儲蓄戶口.*不是即減/.test(x)));
+});
+
 test('PremierFlex: the Mainland, accident, authorisation and outpatient limitations belong to the relevant benefits', () => {
   const p = product('high-end-prudential-apex');
   assert.match(p.coverage[2].limit, /港澳台僅限.*美國.*地區外.*意外/);

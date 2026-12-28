@@ -64,3 +64,26 @@ test('Prudential: verify column order from visual source, including repeated age
   p[c].rows[60][1] = p[c].rows[60][1].replace('54,226.40', '55,226.40');
   assert.equal(premiumAnchor(p, c, p[c].officialUrl, 60), null);
 });
+
+test('Prudential: each summary for ages 30 and 60 matches its own certificate, schedule and printed amounts', () => {
+  const p = read('public/data/insurance-data.json').products.find(x => x.id === 'medical-prudential');
+  for (const [field, age] of [['premium_range', 30], ['premium_notes', 60]]) {
+    const examples = p.citations.filter(c => c.claim_field === field);
+    assert.equal(examples.length, 39);
+    for (const base of ['S00026', 'F00013', 'F00050', 'F00068']) {
+      const book = proofs(base);
+      for (const [code, source] of Object.entries(book)) {
+        const rows = examples.filter(c => c.claim_summary.includes(code));
+        assert.equal(rows.length, 1, code);
+        const cite = rows[0];
+        const price = premiumAnchor(book, code, source.officialUrl, age);
+        assert.ok(p[field].includes(cite.claim_summary));
+        assert.ok(cite.claim_summary.includes('實歲' + age + '（下次生日' + (age + 1) + '歲）'));
+        assert.deepEqual(cite.claim_summary.match(/(?:HK|US)\$[\d,]+\.\d{2}/g), price.rates, code);
+        assert.equal(cite.page, price.page);
+        assert.equal(cite.url, source.localUrl + '#page=' + price.page);
+        if (price.basicRenewalOnly) assert.match(cite.claim_summary, /基本計劃（只供續保）/);
+      }
+    }
+  }
+});

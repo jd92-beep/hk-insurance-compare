@@ -32,3 +32,14 @@ test('PRUChoice Home: distinguish 500 sq ft saleable from 500 sq ft gross, keep 
   assert.equal(rates.filter(c => c.claim_summary.includes('小康無表列費率')).length, 5);
   assert.equal(p.citations.filter(c => c.claim_summary.includes('電器保養每年另加')).length, 13);
 });
+
+test('PRUChoice Home HK: vacancy wording and loss excess rules stay bound to their sections', () => {
+  const ix = p.exclusions.findIndex(e => e.includes('連續空置超過45日'));
+  assert.match(p.exclusions[ix], /樓宇結構.*書面同意.*水管爆裂及水浸.*仍須符合其他條件.*英文為準/);
+  const cites = p.citations.filter(c => c.claim_field === 'exclusions[' + ix + ']');
+  assert.ok(cites.some(c => c.page === 5 && c.quote.replaceAll(/\s/g, '').includes('inexcessofForty-five')));
+  assert.ok(cites.some(c => c.page === 20 && c.quote.includes('均以英文內容為準')));
+  assert.ok(row('家居財物水濕自負額').every(s => /類似物品.*1,000.*10%.*不適用於第三者法律責任/.test(s)));
+  assert.ok(row('樓宇結構保障（自選）').every(s => /自負額每宗HK\$3,000.*火災或爆炸/.test(s)));
+  assert.ok(p.key_terms.some(s => s.includes('PRUeShop') && s.includes('同時遞交兩份申請表')));
+});

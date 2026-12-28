@@ -9,7 +9,9 @@ import { evidenceEntries } from '../src/lib/pdf-evidence.ts';
 const p = JSON.parse(readFileSync('public/data/insurance-data.json')).products.find(x => x.id === 'accident-msig');
 
 test('iSafe keeps single, couple, and child-count quotes separate from the three H1049 tariffs', () => {
-  const [base, single, couple, family] = premiumExamples(p);
+  const asOf = new Date('2026-12-31T15:59:59Z');
+  const [base, single, couple, family] = premiumExamples(p, undefined, asOf);
+  assert.deepEqual(premiumExamples(p, undefined, new Date('2026-12-31T16:00:00Z')), [base]);
   assert.deepEqual(flattenProductsForPriceSort([p]).map(r => r.numericPrice), [1185,2310,3440]);
   const link = premiumSourceLinks(p, base);
   assert.deepEqual(base.rows.map(r => r.noAge), [1185,2310,3440]);
@@ -26,10 +28,12 @@ test('iSafe keeps single, couple, and child-count quotes separate from the three
   assert.deepEqual(couple.rows.map(r => r.age30), [1779.28,3468.47]);
   assert.deepEqual(family.rows.map(r => r.age30), [2582.58,2582.58,...Array(6).fill(2754.75)]);
   assert.ok(family.rows.every((r,i) => r.plan.endsWith((i+1) + '名子女') && r.tier === p.plan_tiers[2]));
-  assert.deepEqual(premiumExamples(p, p.plan_tiers[2]).map(s => s.rows.length), [1,8]);
+  assert.deepEqual(premiumExamples(p, p.plan_tiers[2], asOf).map(s => s.rows.length), [1,8]);
 });
 
 test('iSafe highlights benefit schedule rather than prices; corrections retain controlling English wording', () => {
+  assert.match(p.coverage[5].limit, /應付賠款扣減.*中文意譯稱扣減上限/);
+  assert.match(p.coverage[13].limit, /傷勢須住院治療，其後進行/);
   const entries = evidenceEntries(p);
   const coverage = entries.filter(e => e.kind === 'coverage');
   assert.equal(coverage.length, 18);

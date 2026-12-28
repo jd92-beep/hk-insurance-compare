@@ -26,3 +26,14 @@ test('Furkid Care: no blanket lifetime renewal or HK$400 new business quote', ()
   assert.ok(p.key_terms.some(t => t.includes('事故後31天內')));
   assert.ok(p.key_terms.some(t => /30日.*180日.*7日.*至少一年/.test(t)));
 });
+
+test('Furkid: applicant ownership and an expired redemption must not imply unlimited renewal for everyone', () => {
+  assert.ok(p.key_terms.some(s => /申請人.*主人.*同住/.test(s)));
+  assert.ok(p.key_terms.some(s => /非現售優惠.*2025年7月1日.*2026年9月30日.*換領信/.test(s)));
+  const term = p.key_terms.findIndex(s => /只限已成功換領.*未滿8歲.*35%.*不是整體保費增幅/.test(s));
+  const links = p.citations.filter(c => c.claim_field === 'key_terms[' + term + ']');
+  assert.ok(links.some(c => c.page === 8 && c.quote.replaceAll(/\s/g,'').includes('underage8')));
+  assert.ok(links.some(c => c.page === 8 && c.quote.includes('附加保費')));
+  assert.equal(extractItemPrice(p).numericPrice, null);
+  assert.ok(!p.promo);
+});

@@ -93,3 +93,35 @@ test('archived HTML quotations cannot be reused as active policy proof', () => {
   p.record_status = 'active';
   assert.deepEqual(resolve(p, record), []);
 });
+
+test('secondary pages need explicit review, the same active insurer origin and the full registered set', () => {
+  const p = fixture();
+  p.record_status = 'active';
+  p.citations[1].url = 'https://insurer.example/claims/example';
+  p.source_urls = [p.coverage[0].source_url, p.citations[1].url];
+  const pair = (p, related) => {
+    const entries = evidenceEntries(p);
+    return externalCoverageGroup(p, entries.find(x => x.kind === 'coverage'), entries, related);
+  };
+  assert.equal(pair(p, false), undefined);
+  const { stamps } = pair(p, true);
+  assert.match(stamps[0], /^html:related:/);
+  const record = { version: p.source_document_version, tiers: [...p.plan_tiers], groups: { 0: stamps } };
+  assert.equal(resolve(p, record).length, 2);
+  assert.deepEqual(resolve(p, { ...record, groups: { 0: [stamps[0].replace('related:', ''), ...stamps.slice(1)] } }), []);
+  for (const edit of [
+    x => x.record_status = 'archived',
+    x => x.source_urls.shift(),
+    x => x.source_urls.pop(),
+    x => x.source_urls[1] = x.citations[1].url = 'https://other.example/claims/example',
+    x => x.source_urls[1] = x.citations[1].url = 'https://insurer.example/terms.pdf',
+    x => x.citations[1].quote = ' ',
+  ]) {
+    const copy = structuredClone(p);
+    edit(copy);
+    assert.equal(pair(copy, true), undefined);
+    assert.deepEqual(resolve(copy, record), []);
+  }
+  p.citations[1].quote += ' changed';
+  assert.deepEqual(resolve(p, record), []);
+});

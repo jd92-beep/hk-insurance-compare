@@ -122,9 +122,9 @@ test('malformed travel record is preserved for investigation but cannot be purch
 test('catalogue MSIG campaign has a verified window and stops at HK midnight', () => {
   const p = get('travel-msig');
   assert.equal(promoDisplay(p, new Date('2026-11-30T15:59:59Z')).present, false);
-  assert.equal(p.promo.reviewed_at, '2026-12-26');
-  assert.equal(promoDisplay(p, new Date('2026-12-25T15:59:59Z')).present, false);
-  assert.equal(promoDisplay(p, new Date('2026-12-25T16:00:00Z')).present, true);
+  assert.equal(p.promo.reviewed_at, '2026-12-28');
+  assert.equal(promoDisplay(p, new Date('2026-12-27T15:59:59Z')).present, false);
+  assert.equal(promoDisplay(p, new Date('2026-12-27T16:00:00Z')).present, true);
   assert.equal(promoDisplay(p, new Date('2026-12-31T15:59:59Z')).present, true);
   assert.equal(promoDisplay(p, new Date('2026-12-31T16:00:00Z')).present, false);
   assert.equal(p.original_price, undefined);

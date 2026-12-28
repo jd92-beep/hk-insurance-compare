@@ -64,6 +64,10 @@ test('iSafe totals link to original death benefit; insurer and insured terminati
 test('motor: online quote selector is not the proposal form; bank endorsements are not Direct', () => {
   const p = get('motor-msig');
   assert.match(p.premium_notes, /H56.*第三者及綜合.*只見綜合/);
+  assert.match(p.key_terms[0], /紙本 H56.*網上索價表只見綜合保障/);
+  assert.ok(p.citations.some(c => c.claim_field === 'key_terms[0]' && c.page === 1));
+  assert.ok(p.citations.some(c => c.claim_field === 'key_terms[0]' && c.url.endsWith('/getquote')));
+  assert.match(p.exclusions[0], /^所有計劃均適用：跨境前.*綜合車保為例.*並非直銷第三者主約/);
   assert.ok(p.citations.some(x => x.url.endsWith('getquote') && x.quote.includes('綜合保障')));
   for (const i of [72,73]) {
     assert.doesNotMatch(p.citations[i].quote, /FreeTowingService/);

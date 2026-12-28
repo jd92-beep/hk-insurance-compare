@@ -1944,6 +1944,258 @@
           "note": "恢復單次旅程標題與標準及基本兩級橫向對照，保留通知、首筆費用起計 12 個月及共同上限限制。"
         }
       }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友 iTravel Go 單次及全年",
+      "decisions": {
+        "travel-msig": {
+          "previous_sha256": "93aa1ea7d518ff9d84f2da682f68ab4e9cbc2f0bf2f6aeff60fedb19c7ce3698",
+          "catalogue_sha256": "5d9dd0c0484808326bce1091da44464bc9299c5f42678491467d907e904473e2",
+          "review_date": "2026-12-28",
+          "note": "核對單次及全年三個級別、保單及費表，修復19個跨文件條款連結。補英文取消、縮短、寄艙行李延誤條件。另試個人有碼與無碼12個報價，按推廣期隱藏。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友 iTravel Go 跨文件索引",
+      "decisions": {
+        "travel-msig": {
+          "previous_sha256": "5d9dd0c0484808326bce1091da44464bc9299c5f42678491467d907e904473e2",
+          "catalogue_sha256": "4be609721f5f54890d00ea32211084eb8d50502f631a67fde14b9946bcac33d6",
+          "review_date": "2026-12-28",
+          "note": "比對兩語產品頁所連版本，單次 H1044 及全年 H1045 各自位元一致。將13條跨文件補充頁綁定回各自的住院、運動及特色保障。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友適健保及優健保",
+      "decisions": {
+        "medical-msig": {
+          "previous_sha256": "f83b55995107bfee1db2a6c36d8612631e679832f2a12f3e142db17b19892f72",
+          "catalogue_sha256": "73c8a64e987b59eb9e0dbd1315f4b59edbf6d4c4760eb45bc29f706acff3ed03",
+          "review_date": "2026-12-28",
+          "note": "比對7個認可版本、公司合訂本、補充文件及中英文費表。補中英文效力、精神科混合費、手術及看護條件、復康服務及附加保障計算，接回55個補充定位。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友 iHome",
+      "decisions": {
+        "home-msig": {
+          "previous_sha256": "5bd76d52ab35536a877855284bcbd2aa1cae320904d2339f9579b0ebc7fb8f20",
+          "catalogue_sha256": "eb51fbb27bae47e2f9b729cda9a5ec4d1fc570479829a5f6ee21581e37af523e",
+          "review_date": "2026-12-28",
+          "note": "實測兩類保障五個面積組別共20個首年網上價格，期滿不再展示推廣試算。補家居財物及無樓齡證明水損自負額，主連結改指身故賠償而非腳趾，另存兩語原表差異。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友 iSafe 意外",
+      "decisions": {
+        "accident-msig": {
+          "previous_sha256": "16f0d34c903e31c4539a95958f874eb4334556d6bd05b9a4f60e731c27f4d4af",
+          "catalogue_sha256": "c9df7549866a9253bc9d6f66d9787394455c47ae4272ae7370e68b439baf3a54",
+          "review_date": "2026-12-28",
+          "note": "重核 PAIAD0B、H1049 及18項保障，按英文修正燒傷賠款扣減、住院與重建手術先後及殯儀收據。重試12個情境，14個折後價只顯示至推廣期末。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友私家車",
+      "decisions": {
+        "motor-msig": {
+          "previous_sha256": "f4dc467f8f19f1b630ecbf7abb31fd8f0342ffe4a40d99f7e8fc10897d2c63bf",
+          "catalogue_sha256": "c09737b2d9eda25c9477af1a06ac217f8c4fbff01ee1c30753a3a0c652cb8964",
+          "review_date": "2026-12-28",
+          "note": "重核 H56、直銷中英文網頁及兩份銀行渠道對照本。分清投保書及網上索價選項，兩款均提示核對跨境地域，不用綜合例子斷言第三者主約。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友 iHelper 家庭傭工保險",
+      "decisions": {
+        "domestic-helper-msig": {
+          "previous_sha256": "b4b304fb9e375219e2a989afb5ebc1f3e24a4ef7965a3d1b0cdecf60ef88dd81",
+          "catalogue_sha256": "4587538e3c5285babffc58f08794fc5b50011584f575f043045418b13cc23110",
+          "review_date": "2026-12-28",
+          "note": "按英文條款更正跨期職業病、香港境外起程遣返、代攜及無人看管物品除外。補忠誠保障發現期限、報警及補聘條件。核對18個表價或加費及56個試算總額，優惠期後隱藏試算。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 三井住友與怡安至寵愛",
+      "decisions": {
+        "pet-msig": {
+          "previous_sha256": "77a5c9fe8926d159ba4663d65c5b8f7a2a7abb11d59fc4f25ac53a2486f7967f",
+          "catalogue_sha256": "9eaed107a5957b817182fcb93943f7c78f5316e41ef839e31ef7032353f4c95a",
+          "review_date": "2026-12-28",
+          "note": "對照16頁樣本、四級報價17頁條款與兩語冊子，補充手術共用上限、分節總額與網頁措辭差異。說明合資格費用及共同保險的計算次序，重試63個寵物情境金額。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · OneDegree 家居保險",
+      "decisions": {
+        "home-onedegree": {
+          "previous_sha256": "31177dc8046fd95c5a3f9b7c39cd99276caeb065056819119ac7328da076d960",
+          "catalogue_sha256": "a6829b63becc114b78fb72b6a0b36b7078125e1823a072d2deb4016ed6a3f998",
+          "review_date": "2026-12-28",
+          "note": "重核2026-08-05起適用 Homev8、費表及中英報價明細。修正冷凍食品機械故障年限及同一事故最高自負額。164個金額分折前及首年優惠，優惠期滿只保留折前試算。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · OneDegree 寵物CEO Plan®",
+      "decisions": {
+        "pet-onedegree": {
+          "previous_sha256": "ec7957c42e0e2467b669c2984059fc445f091eeef9d5f381b6f9d4a2ce3b34f2",
+          "catalogue_sha256": "66bcfa7ad213836b1dc9bf40181ac98aef230e00dd80bd489b33af7ba413c0ed",
+          "review_date": "2026-12-28",
+          "note": "按現行 v11 及中英文保障表修正取消條件，補充指定檢查、慢性病跨齡升級例子及年中賠償比率。按33個品種、年齡與性別組合各重試年繳和月繳，另試兩組指定碼。35例共列352個數值，優惠期滿保留折前金額。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 保誠精選「旅遊樂」",
+      "decisions": {
+        "travel-prudential": {
+          "previous_sha256": "fec3483ed9905e41fa2d505911a78ab9324144bb3c726d8e22307131952a40c9",
+          "catalogue_sha256": "c698ea9c8cf01ff6a79766532d2981d01461573dfd7fd30a0a76371cf12d4aac",
+          "review_date": "2026-12-28",
+          "note": "核對08/26主約連新冠批單、小冊、索償表及小冊二維碼直達費表266格。補明毛孩保單申請人、出發前及事故時有效的要求。分開三個計劃年齡說明，修復選單次後漏列投保人及受保人年齡。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 保誠自願醫保四系列39款",
+      "decisions": {
+        "medical-prudential": {
+          "previous_sha256": "286b584a8d43711b6d08477bde991b0fbb019f73cde8d2f7738adfa0ed38d589",
+          "catalogue_sha256": "f6fb41e53b74dbb6655e12fd2003eaebb4bbcc7654f7e7c96a57017472e38482",
+          "review_date": "2026-12-28",
+          "note": "重核39份政府認可條款及保費表、中英文正文78對和補充156對。11,532個年費值中7,660格可與公司費表比較並相符，靈活自主基本另3,872格只供續保。修正靈活自主及摯稱心中醫癌症治療觸發條件，補回指定癌症住院途徑；區分尚賓復康診療、基本精神科住院及僱員與年金回贈條件。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 保誠自願醫保分項定位",
+      "decisions": {
+        "medical-prudential": {
+          "previous_sha256": "f6fb41e53b74dbb6655e12fd2003eaebb4bbcc7654f7e7c96a57017472e38482",
+          "catalogue_sha256": "acde0cdccfcb228075429fe346bd3e0bc132f6c43bd858b56c26f781a2a5874c",
+          "review_date": "2026-12-28",
+          "note": "16款額外醫療護理及輔助服務：保留左側陪床起始標題，另分開48個手術後家中護理、輔助服務、指定癌症中醫賠償列的頁內定位。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 保誠高端醫療自由行",
+      "decisions": {
+        "high-end-prudential-apex": {
+          "previous_sha256": "ce8d8f02786e0e0d67b04ae76155db7f858bc3f661543bfd4ce69b8c27e56fa0",
+          "catalogue_sha256": "08bb1aa0b55abbb14f71b3e5c3007ace195a3fbc1b3aceee7ed1c99b59311dd1",
+          "review_date": "2026-12-28",
+          "note": "覆核香港版四級保障、健康保障隔年選項、書面建議證明及例外，區分一般及意外HIV索償條件。補第四季回贈條件及特選客戶付清保費／期滿優惠R3，與個人報價分開。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 健康寶舊冊及保單服務",
+      "decisions": {
+        "topup-prudential-mediextra": {
+          "previous_sha256": "4eec32d96f57a077df306086e8fd3f91a9b73d0910acd20dd0030cb7f549bbda",
+          "catalogue_sha256": "d893782acdfb9ef13c1d63ab560c70cef10c09060002d2ffff296c30513258ba",
+          "review_date": "2026-12-28",
+          "note": "按中英文官網現存舊冊、索償表及更改表核對。補續保回購年齡及健康聲明異文、更改表提前一個月和10個工作天收件要求、取消基本與自選之分。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 續保期、年齡及保費折扣",
+      "decisions": {
+        "life-prudential": {
+          "previous_sha256": "1640c05307191d12271c7e449c99e83c7e6bdf17e44ff52228a9759bf6f9ad34",
+          "catalogue_sha256": "6ba597ec8df8c72e7224583d6ae3d9491e7e23e82e98e299feaf5607fc116a9c",
+          "review_date": "2026-12-28",
+          "note": "香港中英文產品及小冊核對，補列風險級別劃一檢討、保額折扣例子基數不明及原文定位。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 危疾加護 III 香港版",
+      "decisions": {
+        "critical-illness-prudential": {
+          "previous_sha256": "e176e4b63c5ab69b358c9fc26f97229a5f8cca22544a32314e479de77bdea764",
+          "catalogue_sha256": "a62806e02069dafb9c0ec92214880063c6d0f457ae6cb0f2af43b4a409e29d35",
+          "review_date": "2026-12-28",
+          "note": "核對香港兩語小冊及優惠原文。補醫療需要、已賠深切治療扣減、癌症延伸類別、欠費貸款與計劃終止的分別。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 同表不同產品的員工回贈",
+      "decisions": {
+        "critical-illness-prudential": {
+          "previous_sha256": "a62806e02069dafb9c0ec92214880063c6d0f457ae6cb0f2af43b4a409e29d35",
+          "catalogue_sha256": "86060466330a2a4fc2e6e15df1d4a95cc0f377579a58c2aaa93ee190a7ee73e3",
+          "review_date": "2026-12-28",
+          "note": "特選優惠三組表格逐一補自願醫保10%欄的原文，與危疾定額1,000港元分開。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 意外保系列附約保障",
+      "decisions": {
+        "accident-prudential": {
+          "previous_sha256": "ecb3079542fab1bf2779d1509cd63e244e7d8263e181d1f36d443081c8f03388",
+          "catalogue_sha256": "ddf7738a86b49e80e9553b3ed911d2071ff68c21a7a80a2f9abcf50755d54eff",
+          "review_date": "2026-12-28",
+          "note": "分開三項合計100%、同一意外擇高及暫時性傷殘本身上限，補中英文原文及治療次數註腳。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 家居寶保單與費表",
+      "decisions": {
+        "home-prudential": {
+          "previous_sha256": "de4ea84090cf3374b7cb275eb116ac6e02d0d08555eea3459b4338feed92224e",
+          "catalogue_sha256": "fe06ce04c6064bf6b01f99be7a39da6d25a577e6d6d3e07ac6e0ccb320a2006f",
+          "review_date": "2026-12-28",
+          "note": "重核13個面積級距與自選電器年費；補空置45日的英文本、適用章節和例外，釐清樓宇結構火災自負額及同渠道投保要求。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十二輪 · 寵愛寶投保人及續保",
+      "decisions": {
+        "pet-prudential": {
+          "previous_sha256": "7d9c46db57073599909238966b429b3928fe7f41f0a610b2272ebe06d8d9d750",
+          "catalogue_sha256": "a64e238e5a9328cf3aecfd6b94f1d737872b48d5195cad9ef2be8b7ade362b2a",
+          "review_date": "2026-12-28",
+          "note": "按冊子及申請表補同住主人資格；分開一般續保與已截止的指定健康計劃換領條件，核對託管、自付比例及分項。"
+        }
+      }
     }
   ]
 }

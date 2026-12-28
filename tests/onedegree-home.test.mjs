@@ -15,8 +15,13 @@ test('OneDegree Home: verified owner calculator values, not a sortable tariff or
   const base = [[1086,760],[1458,1020],[1872,1310]];
   const preselected = [[1706,1194],[2078,1454],[2492,1744]];
   for (const [i, tier] of home.plan_tiers.entries()) {
-    const [owner, rents, extras, pets] = premiumExamples(home, tier);
-    const values = (table, prefix) => table.rows.filter(row => row.plan.startsWith(prefix + ' · ')).map(row => {
+    const visible = premiumExamples(home, tier, new Date('2026-12-31T15:59:59Z'));
+    assert.equal(visible.length, 8);
+    const regular = visible.slice(0, 4);
+    const discounts = visible.slice(4);
+    const [owner, rents, extras, pets] = regular;
+    assert.deepEqual(premiumExamples(home, tier, new Date('2026-12-31T16:00:00Z')), regular);
+    const values = (table, prefix) => [...table.rows, ...discounts[regular.indexOf(table)].rows].filter(row => row.plan.startsWith(prefix + ' · ')).map(row => {
       assert.equal(row.tier, tier);
       assert.equal(row.age30, undefined);
       assert.equal(row.age60, undefined);

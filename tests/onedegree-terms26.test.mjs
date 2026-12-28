@@ -28,5 +28,8 @@ test('OneDegree Pet: cash benefit, renewal-age ambiguity and optional FIP treatm
   assert.match(pet.coverage[10].limit, /4歲或以前初保、5歲或以後才升級.*原保障額.*新增額.*未明示/);
   for (const page of [35, 36, 53]) assert.ok(cited(pet, 'coverage[10]', page)?.quote);
   assert.match(pet.coverage[13].limit, /1至11歲.*28天.*GS-441524.*84日.*承保表/);
-  assert.deepEqual(pet.premium_sample.rows.slice(0, 2).map(row => row.noAge), [2942, 2500]);
+  assert.deepEqual(pet.premium_sample.rows.slice(0, 2).map(row => row.noAge), [2942, 273]);
+  const firstYear = pet.premium_trials.find(t => t.scenario.startsWith('2歲') && t.trialOffer);
+  assert.equal(firstYear.trialOffer.validUntil, '2026-12-31');
+  assert.deepEqual(firstYear.rows.slice(0, 2).map(row => row.noAge), [2500, 232]);
 });

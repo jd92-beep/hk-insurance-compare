@@ -8,9 +8,9 @@
       "name": "OneDegree 家居保險",
       "category": "home",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "核對 ODHK-HOME-202608、圖冊及中英報價詳表；改正三計劃、自負額、租客破壞與欠租、停課上課日及結構英文保單除外。另測報價預選，列164個讀數，16組圖像定位及17個排名來源。 Homev8 與現連單頁小冊同檔。中英文直銷、展開報價詳表及新聞稿核對35段，節能表格6段只重對官方索引。匿名重試自住399及500呎、租客和出租500呎，11組預選及逐項取消的66格價格與前次一致。補家電購置時限、已有保修、租金除外、結構費用分限、連續7個上課日及住院職業限制的原文。英文1.1.1適用任何財物，警號例外限住所內家居財物，並補室外財物的用途、實際位置及範圍。",
-      "limits": "官網中英頁純文字請求429，改用瀏覽器核對；節能細則採官方索引，8度界線及疊加說法有差異。41個網頁引文非PDF。格價網500呎原價差35未定因；未結帳，不推定含徵費。",
+      "checked_at": "2026-12-28",
+      "changes": "核對 ODHK-HOME-202608、圖冊及中英報價詳表；改正三計劃、自負額、租客破壞與欠租、停課上課日及結構英文保單除外。另測報價預選，列164個讀數，16組圖像定位及17個排名來源。 Homev8 與現連單頁小冊同檔。中英文直銷、展開報價詳表及新聞稿核對35段，節能表格6段只重對官方索引。匿名重試自住399及500呎、租客和出租500呎，11組預選及逐項取消的66格價格與前次一致。補家電購置時限、已有保修、租金除外、結構費用分限、連續7個上課日及住院職業限制的原文。英文1.1.1適用任何財物，警號例外限住所內家居財物，並補室外財物的用途、實際位置及範圍。 2026-12-28：重核2026-08-05起適用 Homev8、費表及中英報價明細。修正冷凍食品機械故障年限及同一事故最高自負額。164個金額分折前及首年優惠，優惠期滿只保留折前試算。",
+      "limits": "官網中英頁純文字請求429，改用瀏覽器核對；節能細則採官方索引，8度界線及疊加說法有差異。41個網頁引文非PDF。格價網500呎原價差35未定因；未結帳，不推定含徵費。 2026-12-28：官方節能表格維護中，以12月2日檢索的兩語條款對照，8度門檻、折扣併用及實際申請待確認。試算無投保人年齡欄，是否包含徵費未證實。",
       "status": "active",
       "version": "Homev8（ODHK-HOME-202608）：適用於2026年8月5日或以後投保的保單。保額按現連保障表，以實際承保表、批單及英文條款為準。",
       "canonical_product_id": null,
@@ -21,46 +21,86 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "自住業主、沒有寵物｜基本年費（實用面積）",
-          "conditions": "關閉所有自選保障。報價不問業主年齡，各行是獨立試算，並非整段面積通用。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "自住業主、沒有寵物｜基本年費（實用面積） · 折前",
+          "conditions": "關閉所有自選保障。報價不問業主年齡，各行是獨立試算，並非整段面積通用。官網當日顯示的折前整數，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
-          "rows": 78,
-          "sha256": "322497529cb3efbe9b275c30a64bb55496456befa698c3b26d855dec1cffba99"
+          "rows": 39,
+          "sha256": "eb1de717591797a45af815241a8a3e0ad27fd85ec72522d7c779e8e2628c2c0b"
         },
         {
           "field": "premium_trials[0]",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "500呎、沒有寵物｜租戶及出租業主年費",
-          "conditions": "基本指不加選；加購列的是整份計劃合計，不是單項保費。樓宇結構保額100萬。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "500呎、沒有寵物｜租戶及出租業主年費 · 折前",
+          "conditions": "基本指不加選；加購列的是整份計劃合計，不是單項保費。樓宇結構保額100萬。官網當日顯示的折前整數，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
-          "rows": 30,
-          "sha256": "24ad99064980f25ff984ab056e5611aa2fedca95773632376d9a91f5d28e7782"
+          "rows": 15,
+          "sha256": "1bf7a6f7c0a2927156d3e1923bb86d1db353e01988f064dd023015bf6a80f14a"
         },
         {
           "field": "premium_trials[1]",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "自住業主、500呎、沒有寵物｜自選後年費",
-          "conditions": "每行為基本加所列項目後的合計。結構100萬、連太陽能200萬；點選尊尚後見自動勾選家電，請留意開關。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "自住業主、500呎、沒有寵物｜自選後年費 · 折前",
+          "conditions": "每行為基本加所列項目後的合計。結構100萬、連太陽能200萬；點選尊尚後見自動勾選家電，請留意開關。官網當日顯示的折前整數，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
-          "rows": 32,
-          "sha256": "f29c67be43fe9bc17bebbb66d19dbf0cb0fa3df4f68c6300f94f4793f82906f1"
+          "rows": 16,
+          "sha256": "c8b973608e3b10da264a4eff9d60d1be33233d08533e4922b80e2552b2a5936e"
         },
         {
           "field": "premium_trials[2]",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "500呎、有寵物｜寵物加選後年費",
+          "checked_at": "2026-12-28",
+          "scenario": "500呎、有寵物｜寵物加選後年費 · 折前",
+          "conditions": "每行為合計；責任指寵物主人責任、損毀只限指定物品。自住例子連100萬樓宇結構；租戶例子無結構。官網當日顯示的折前整數，是否含徵費未確認，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/home-insurance",
+          "rows": 12,
+          "sha256": "60ff825d5a8e20591a904f1f8c0c2be602de045309dd7321521f0e1609dbce1b"
+        },
+        {
+          "field": "premium_trials[3]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "自住業主、沒有寵物｜基本年費（實用面積） · 首年優惠",
+          "conditions": "關閉所有自選保障。報價不問業主年齡，各行是獨立試算，並非整段面積通用。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/home-insurance",
+          "rows": 39,
+          "sha256": "5b4b62f37575fe76124ad5997c23d582c63d818c7600cc8549f798a6326f3d7e"
+        },
+        {
+          "field": "premium_trials[4]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "500呎、沒有寵物｜租戶及出租業主年費 · 首年優惠",
+          "conditions": "基本指不加選；加購列的是整份計劃合計，不是單項保費。樓宇結構保額100萬。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/home-insurance",
+          "rows": 15,
+          "sha256": "64695840fee2a878fac16d94f1d34a5d0a946810b58c08c637afeb8b2d38e6b4"
+        },
+        {
+          "field": "premium_trials[5]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "自住業主、500呎、沒有寵物｜自選後年費 · 首年優惠",
+          "conditions": "每行為基本加所列項目後的合計。結構100萬、連太陽能200萬；點選尊尚後見自動勾選家電，請留意開關。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/home-insurance",
+          "rows": 16,
+          "sha256": "48e53e936788ae8b612b52e50153a50014809175e32ee08efc79259262462c30"
+        },
+        {
+          "field": "premium_trials[6]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "500呎、有寵物｜寵物加選後年費 · 首年優惠",
           "conditions": "每行為合計；責任指寵物主人責任、損毀只限指定物品。自住例子連100萬樓宇結構；租戶例子無結構。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
-          "rows": 24,
-          "sha256": "42ef75c6765b97e7807b6ccf1fd9149ca27859eaa4f33751ebbb686c7e532368"
+          "rows": 12,
+          "sha256": "8fb34cfc14ebb1c2d1f66fd78e382453cd7e23854b3b811b31fb365b0ca174f1"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "31177dc8046fd95c5a3f9b7c39cd99276caeb065056819119ac7328da076d960",
+      "catalogue_sha256": "a6829b63becc114b78fb72b6a0b36b7078125e1823a072d2deb4016ed6a3f998",
       "field_hashes": {
         "id": "188abdbb65835f9d1ddfee3add8bdfaba7d3d3ba1359f977df55f5e3a0009fdd",
         "category": "58695d278ec15833c2ff83f37fa90b05fc3418ad22a91b5f26851f54c26be52a",
@@ -71,19 +111,19 @@
         "plan_tiers": "2ff4c1fd37b5cf07613457f6323024b87b4f7daf913692763bd1741001e74ea8",
         "premium_range": "78322ed568d5074809604e10641a4abe891726e46f97c0711fc2538959e11a84",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
-        "premium_notes": "1b7bc2f958f6e377edf61a6f4fcff31a16597f0888311d77e55493a3e64a5b9c",
-        "key_terms": "5edadb56e20486756a2e3b9284b51e7d33d44e0321c6c75ad9f8ce4fff682f04",
+        "premium_notes": "4e8eff958caee1c328b5b62718eeccfc7b1f1225020c7a87eb51d8d785d26c83",
+        "key_terms": "aeafd4af0c9f68a387351353053cbfe592eb028be5db3be61cf53732f7f0ac25",
         "exclusions": "710ce5ce96cc3508e0832bbe645b2d6c748a52609b504f00d24300a39d41779f",
         "source_urls": "cbfaa5d910efb762375e4cb3e26145406583f0d9ffd2bd46d363306e0c32812a",
         "documents_found": "3a96de420b699d91444c395f66f4e85a4c4ff56c217307f3923f354a7201a033",
         "official_buy_url": "ecef583c756f828fc905776115b4554aec1d550f4b06fac01057288174278478",
-        "review_notes": "0869e651f335537d859f50a393fb84fb23cb449da6071438ae7393d36b9e88a2",
+        "review_notes": "3e9e6cbf729b13a99aefc74c4d6d44c2c0575af0f9549f79d6100f059bb6c046",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "edd0b2b5dd5d0cf1b9f7fe2b02781f973a75a315e332ee44c6b473096d001e3c",
-        "promo": "6e624018ac5d4786da1bf8143fd0d9d34a88115096d24da3f96b9d0f4a67299b",
+        "promo": "e4b1f0b8843c9234e3e2c6994514377866789f4f81cca73d306a31257a55fa57",
         "note": "37da20b5a8a521bd3063416c034f1c243abdac67538fd3c020a39d397316f8df",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "1cf8e4e95785b0585fa02e0b6530c820d44e9140c14ed41329466e5c4c6293d5"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -96,7 +136,7 @@
           "plan_effective_date": null,
           "version": "ODHK-HOME-202608 · Homev8（中英合訂84頁）",
           "role": "policy",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -140,6 +180,10 @@
             "citations[151]",
             "citations[152]",
             "citations[153]",
+            "citations[156]",
+            "citations[157]",
+            "citations[158]",
+            "citations[159]",
             "citations[1]",
             "citations[20]",
             "citations[22]",
@@ -225,6 +269,8 @@
             "coverage[23]",
             "coverage[24]",
             "coverage[25]",
+            "coverage[26]",
+            "coverage[27]",
             "coverage[2]",
             "coverage[3]",
             "coverage[4]",
@@ -330,11 +376,13 @@
             40,
             41,
             47,
+            48,
             50,
             54,
             56,
             59,
             60,
+            66,
             70,
             83
           ],
@@ -378,7 +426,7 @@
             "coverage[9]": {
               "page": 7,
               "target": "冷凍食品",
-              "record_sha256": "6c843a0ad314933fed3bbd0a63910732c78d876973521bc58c9f5e7f553ed57e"
+              "record_sha256": "3f155bf2217c25a7e5054a49fccb2f661b82354dfe06eeff8911b44719a9394f"
             },
             "coverage[10]": {
               "page": 7,
@@ -428,27 +476,27 @@
             "citations[0]": {
               "page": 6,
               "target": "coverage[0]",
-              "record_sha256": "43c9210b5cb74d61ff8ef22f3472ccfb6801d2ef5d557f325fbe9d299a73abf8"
+              "record_sha256": "6c318327221d782a1edd30658426d75a9af18e0ff115538ff32e70aa99ff340e"
             },
             "citations[1]": {
               "page": 38,
               "target": "coverage[0]",
-              "record_sha256": "a8d2a6f76f32cb059bcd8a801a483f42e58108c5f8889d7a3277977e57d2cda6"
+              "record_sha256": "08b48838944f4c328d533f8f9de738636bb48c0bb9ced039567fab15fb52708d"
             },
             "citations[2]": {
               "page": 26,
               "target": "coverage[0]",
-              "record_sha256": "6d51d02ecf255e373279185f0164ed9e33970d0aea25491d212c4290c7afdfe0"
+              "record_sha256": "88a5ca3676f8acdc1c7a94d86e0906eb18f26438df85b89f32a811f71d17f7b6"
             },
             "citations[3]": {
               "page": 9,
               "target": "coverage[1]",
-              "record_sha256": "d8007052d736df2b6c73a48db3c275be95be13247b092b18aa91c9b5a23d5e73"
+              "record_sha256": "aaecf843ccaf564ccc2710777e467e87aa6afdbf40c3dded4cddd9afff4071df"
             },
             "citations[4]": {
               "page": 9,
               "target": "coverage[1]",
-              "record_sha256": "20b59ac155e4f46f7f43abdd5cf044062e11d5b878a8146fcef414d91f3ff541"
+              "record_sha256": "c66f973bf8cfa293e1f3d0b82c8e326419106a6db232272b88dcfd5b15e0cb08"
             },
             "citations[8]": {
               "page": 38,
@@ -458,22 +506,22 @@
             "citations[20]": {
               "page": 8,
               "target": "coverage[13]",
-              "record_sha256": "ff107438a7961bac0b0ce90400aeb7272d7d6faf0d6dcbf90fea04ad64349713"
+              "record_sha256": "bf4f6bcfc499fa38c570411f9b8a4a853cf852b1db2d3512f032a1cbc7618adc"
             },
             "citations[22]": {
               "page": 15,
               "target": "coverage[17]",
-              "record_sha256": "6b0dc34fca7771ff580e429bf75bdf89438361fa0893acaf5a84f2b34b8d3c0e"
+              "record_sha256": "4dd4dd25ba78d319d4fb812fff0479d119257d3ec28efcb83d452750f83760b3"
             },
             "citations[23]": {
               "page": 15,
               "target": "coverage[17]",
-              "record_sha256": "bcde0f1ae09ff9625408efd58b6bef896b100fed0ea4c1ab794a28e0013d9b9c"
+              "record_sha256": "35c05add59483451ef37dc4c0a72b07628ca8838b7fc8461c9356b4c2a03f7e7"
             },
             "citations[24]": {
               "page": 16,
               "target": "coverage[17]",
-              "record_sha256": "72dec84dbe576a0dcacb5bf53a6b3bc63af73e4dd8bf6d6f18559022e71e66c9"
+              "record_sha256": "adfd0024f7723e3e9fd6a8ffd6d9728c2ac02a460d555031156f670a8b5786af"
             },
             "citations[27]": {
               "page": 40,
@@ -483,27 +531,27 @@
             "citations[28]": {
               "page": 10,
               "target": "coverage[19]",
-              "record_sha256": "b10cfec539a73c9074ba51e169c09759a00e331e3a50c93691c7dca366b97029"
+              "record_sha256": "9113bf9fc69968023d4d7fa07fb6698d1f08cac530eb10d9adc77e6808557e0a"
             },
             "citations[33]": {
               "page": 20,
               "target": "coverage[20]",
-              "record_sha256": "7129cb5addd4ccfb67570a6f2dc46bac1a06166d1f870daa11011cbfb68e4178"
+              "record_sha256": "b147c0b30c7b184833a42f6c9f62bd0de4f5ba2335335e279cab4997a80232b1"
             },
             "citations[36]": {
               "page": 21,
               "target": "coverage[21]",
-              "record_sha256": "10df79c8973effb96f75e2fefb3f3dfb48ac0dfc4bb75a168e15a1789568354d"
+              "record_sha256": "78b06bd7e75019756b766b25b119f4cc5f7f24f6bbefe08daf2d0e556b684965"
             },
             "citations[37]": {
               "page": 21,
               "target": "coverage[21]",
-              "record_sha256": "340101d8a9e719b2d651ad429f9415e4a27105a7f557d2e2932af6053024bed0"
+              "record_sha256": "0db67b6f6e6b5685d619f07bcdbf8aab5367e264613e7a79a9d34ec45cad0a91"
             },
             "citations[38]": {
               "page": 22,
               "target": "coverage[21]",
-              "record_sha256": "e805c03cdb484f9ccbd938b1ecebc1316f088b38cf0a78cf08decb4a49fd853b"
+              "record_sha256": "87b7e739662747aaa2e064320c8426b26ad185aee3245ed20975edddf7fbbbb0"
             },
             "citations[40]": {
               "page": 11,
@@ -518,7 +566,7 @@
             "citations[43]": {
               "page": 17,
               "target": "coverage[23]",
-              "record_sha256": "4852e4989ef21bdf0adcf02c1ca227fbd950be598ee407765a06501d48fa6c4a"
+              "record_sha256": "9bbf3df96c62386d9eecd73f1bd76c2b33856e3d5414022b24de34f2105cfb6b"
             },
             "citations[45]": {
               "page": 18,
@@ -964,6 +1012,26 @@
               "page": 47,
               "target": "coverage[5]",
               "record_sha256": "5483d3a1df095bd3d1dbcad7bf76a765a6d0aefc887d9d756dca3b4c55c409a9"
+            },
+            "citations[156]": {
+              "page": 48,
+              "target": "coverage[9]",
+              "record_sha256": "55ba750dcdd3a310cef85f828cf0b28354fb9799978c1ceda61f0f809323e9b9"
+            },
+            "citations[157]": {
+              "page": 24,
+              "target": "coverage[27]",
+              "record_sha256": "1715a636d7fe975e25db4b2ced9fb22ba9f8810b2220002aa3aaaaf844241fe6"
+            },
+            "citations[158]": {
+              "page": 66,
+              "target": "coverage[27]",
+              "record_sha256": "8d2fbb219ce0a6688208367cf151326350876d9476579b14689e80df49cc1fbf"
+            },
+            "citations[159]": {
+              "page": 66,
+              "target": "coverage[26]",
+              "record_sha256": "d224bbfff255faf92e0a07e228bab5dc534723d8fca2b952f5e40c67bcab9b9f"
             }
           }
         },
@@ -977,7 +1045,7 @@
           "plan_effective_date": null,
           "version": "繁中單頁長圖 · 家居保障表及自負額（含2026家居維修、寵物損毀）",
           "role": "brochure",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[25]",
@@ -1059,27 +1127,27 @@
             "coverage[27]": {
               "page": 1,
               "target": "第三者責任自負額（水損）",
-              "record_sha256": "99bb78eff9d6351b00b4b1f89bdd0c56687f66f0b446999b2a99058dbda19488"
+              "record_sha256": "fd1c2fcd9052b41fdc0b3264ed64f06aff2f37067fe7c3de5255eea8b3b7a58e"
             },
             "citations[25]": {
               "page": 1,
               "target": "coverage[18]",
-              "record_sha256": "bb348b0f2d1064690ca83673ff9696758773fd376c2a501cc27200f395acdc6c"
+              "record_sha256": "009a50ebef72b29a85f6df6c5589be6a3335a9a376cf5a811d745de0ef8f1a9f"
             },
             "citations[31]": {
               "page": 1,
               "target": "coverage[20]",
-              "record_sha256": "a3875f221d67eca9559635a7282369601aff141d7ba91704319c23503a923860"
+              "record_sha256": "c64b87a21659ee57cb21f6adaed564fe0fe4efd71ad1855b48373f34b3653b79"
             },
             "citations[32]": {
               "page": 1,
               "target": "coverage[20]",
-              "record_sha256": "80208965e3a09b74ec2531de80ba78821a3e974f8c7ada6c3b9d4d92046cd36b"
+              "record_sha256": "f8bccbf49d608239d9c17fe68fba8d9244bcc25655fd30bd1e8df00dd25b74c3"
             },
             "citations[35]": {
               "page": 1,
               "target": "coverage[21]",
-              "record_sha256": "cab7cf6aec469eba7d096f4fac5ae42013196b67988d8ed49e63fcda5be51ffe"
+              "record_sha256": "01cfeef05bbd7794632b667f6ce23a3bc11f8edc53336c891252b9f902fd9406"
             },
             "citations[79]": {
               "page": 1,
@@ -1149,6 +1217,8 @@
           "fields": [
             "citations[121]",
             "citations[126]",
+            "citations[154]",
+            "citations[155]",
             "key_terms[36]",
             "key_terms[37]",
             "source_urls[2]"
@@ -1159,12 +1229,22 @@
             "citations[121]": {
               "page": null,
               "target": "key_terms[36]",
-              "record_sha256": "16494f1f444e082d418b3877d3b34c33d35e0b8ff042a29e95c7b2eb5e224b1e"
+              "record_sha256": "537cb157b11bc26669aa34c9768d5028ad6dbcada6fe09954088e13919695b29"
             },
             "citations[126]": {
               "page": null,
               "target": "key_terms[37]",
               "record_sha256": "8c13722bec5513f401ccbce02198234e9feecacf090106cd3b92eeaa91496650"
+            },
+            "citations[154]": {
+              "page": null,
+              "target": "key_terms[36]",
+              "record_sha256": "7c1750a56f6e4cce771622c2769f9a67433b568555f3787db2cc502c30d5f8ec"
+            },
+            "citations[155]": {
+              "page": null,
+              "target": "key_terms[36]",
+              "record_sha256": "14c166cec811bb00fa943475db124a03aebf2b99c77fdcb96c59debd527529e4"
             }
           }
         },
@@ -1178,7 +1258,7 @@
           "plan_effective_date": null,
           "version": "香港家居三計劃 · 報價器／保障詳表／首年7折至2026-12-31",
           "role": "calculator",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[10]",
@@ -1242,6 +1322,10 @@
             "premium_trials[0]",
             "premium_trials[1]",
             "premium_trials[2]",
+            "premium_trials[3]",
+            "premium_trials[4]",
+            "premium_trials[5]",
+            "premium_trials[6]",
             "source_urls[0]"
           ],
           "pages": [],
@@ -1419,7 +1503,7 @@
           "plan_effective_date": null,
           "version": "Hong Kong Home Insurance · View Coverage Details and Excess",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[34]",
@@ -1453,7 +1537,7 @@
           "plan_effective_date": null,
           "version": "2025-06-02 家居保險升級新聞稿",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[125]",
@@ -1477,9 +1561,9 @@
       "name": "寵物CEO Plan®",
       "category": "pet",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "按2026-06-27起PetPolicyv11中英及現行單張，修正四級醫療、診金、影像、危疾、癌症、FIP、腎病及續保／除外。31組官網月年繳另試指定碼，13處圖像及96個PDF點擊驗證，對照MoneySmart及MoneyHero。 重取 PetPolicyv11 及 CEO 中文保障表，指紋一致。26段官網、優惠及報價引文以網頁及匿名試算覆核。已連結四級分項、圖表及文本：與不保病況相關的癌症不賠現金；4歲前後投保及5歲後升級分清原額與新增額，跨齡年期另須確認。補危疾及腎衰竭證明、等候期例外與FIP用藥按承保表。 再試公柴犬及母家貓13週至11個月、2、5、11歲共8組128格，另試指定碼美短貓月繳和年繳，與前次報價相同。",
-      "limits": "公柴犬與母家貓分開試足12檔，非所有品種同價。指定碼與直銷不同；Payable未核、體檢券到期日與換領時程或相衝，不能保證，非所有舊單適用。",
+      "checked_at": "2026-12-28",
+      "changes": "按2026-06-27起PetPolicyv11中英及現行單張，修正四級醫療、診金、影像、危疾、癌症、FIP、腎病及續保／除外。31組官網月年繳另試指定碼，13處圖像及96個PDF點擊驗證，對照MoneySmart及MoneyHero。 重取 PetPolicyv11 及 CEO 中文保障表，指紋一致。26段官網、優惠及報價引文以網頁及匿名試算覆核。已連結四級分項、圖表及文本：與不保病況相關的癌症不賠現金；4歲前後投保及5歲後升級分清原額與新增額，跨齡年期另須確認。補危疾及腎衰竭證明、等候期例外與FIP用藥按承保表。 再試公柴犬及母家貓13週至11個月、2、5、11歲共8組128格，另試指定碼美短貓月繳和年繳，與前次報價相同。 2026-12-28：按現行 v11 及中英文保障表修正取消條件，補充指定檢查、慢性病跨齡升級例子及年中賠償比率。按33個品種、年齡與性別組合各重試年繳和月繳，另試兩組指定碼。35例共列352個數值，優惠期滿保留折前金額。",
+      "limits": "公柴犬與母家貓分開試足12檔，非所有品種同價。指定碼與直銷不同；Payable未核、體檢券到期日與換領時程或相衝，不能保證，非所有舊單適用。 2026-12-28：已申請但未付賠的取消須確認，升級例子不代替承保表。無飼主年齡變項，不用新單推算續保，指定碼體檢券未必及時換領。",
       "status": "active",
       "version": "PetPolicyv11，ODHK-PET-AT-PPV-202606。中英文封面適用日期均為2026年6月27日起投保，中文首頁另有202405舊頁碼標記。",
       "canonical_product_id": null,
@@ -1490,46 +1574,86 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "2歲 · 公柴犬、母家貓／唐貓（分別試算，結果相同）",
-          "conditions": "寵物足歲，不是飼主年齡。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "2歲 · 公柴犬、母家貓／唐貓（分別試算，結果相同） · 折前",
+          "conditions": "寵物足歲，不是飼主年齡。未輸優惠碼，只列主約折前金額。月費並非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
-          "rows": 16,
-          "sha256": "76edc497a322f7e15231e8cfb8ebe145e564df07e6b833e9401a6d0b656472cf"
+          "rows": 8,
+          "sha256": "33c470eb906837cf7b890706a88b6afe434ae7b752bcc339197426f40af5f512"
         },
         {
           "field": "premium_trials[0]",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "其他投保年齡 · 公柴犬、母家貓／唐貓（分別試算，結果相同）",
-          "conditions": "各年齡分別新投保，不是同一寵物的續保價。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "其他投保年齡 · 公柴犬、母家貓／唐貓（分別試算，結果相同） · 折前",
+          "conditions": "各年齡分別新投保，不是同一寵物的續保價。未輸優惠碼，只列主約折前金額。月費並非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
-          "rows": 176,
-          "sha256": "3eb9a0af970774d22bf76f484c02b63f5c907c730dfb950a25d164a588f13f96"
+          "rows": 88,
+          "sha256": "aa826c554680722310f3192bf4759f16a971d8ad2477468d571d182e801dfd4f"
         },
         {
           "field": "premium_trials[1]",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "品種及性別對照 · 每隻單獨投保",
-          "conditions": "不代表所有品種或性別同價。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "品種及性別對照 · 每隻單獨投保 · 折前",
+          "conditions": "不代表所有品種或性別同價。未輸優惠碼，只列主約折前金額。月費並非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
-          "rows": 112,
-          "sha256": "44d6b86bddd5a3c6c6ed1c552f9ae137ec0c17e1b13394fba0dc5a6ff9170097"
+          "rows": 72,
+          "sha256": "d0659e9853c4b5bd9d3fe9beac577519fa55f91e032d6b1ff3e694913f0f2dd0"
         },
         {
           "field": "premium_trials[2]",
           "method": "official-calculator",
-          "checked_at": "2026-12-25",
-          "scenario": "指定碼另試 · 13週至11個月美國短毛貓（母）",
-          "conditions": "只列當日首年折後價，折前見品種對照表。限合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "checked_at": "2026-12-28",
+          "scenario": "2歲 · 公柴犬、母家貓／唐貓（分別試算，結果相同） · 首年85折",
+          "conditions": "寵物足歲，不是飼主年齡。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "rows": 8,
-          "sha256": "a1995f866bf5b83c363dda975d0b398e7194f3386b10fd9f156cdba0420c20f6"
+          "sha256": "56d9e925d801a70c9d797f1dab54d7f0d9ef9c6be276da9d83d3002fa388f8b7"
+        },
+        {
+          "field": "premium_trials[3]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "其他投保年齡 · 公柴犬、母家貓／唐貓（分別試算，結果相同） · 首年85折",
+          "conditions": "各年齡分別新投保，不是同一寵物的續保價。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
+          "rows": 88,
+          "sha256": "f674b66ea5b7fa64c3bf0e8619bd2a314b92bab75ff9e08a6cb0559fd73c696d"
+        },
+        {
+          "field": "premium_trials[4]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "品種及性別對照 · 每隻單獨投保 · 首年85折",
+          "conditions": "不代表所有品種或性別同價。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
+          "rows": 72,
+          "sha256": "1f193214703e8c233e720327b881afce9c1280e396af5a5231a2e125dc3b5293"
+        },
+        {
+          "field": "premium_trials[5]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "指定碼另試 · 13週至11個月美國短毛貓（母）",
+          "conditions": "只列指定渠道首年折後試算，折前見品種對照表。限現時及過去3個月均無有效 OneDegree 寵物保單的合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月繳非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
+          "rows": 8,
+          "sha256": "a24f0f0db78c158901143f322c8194ea5ceb95480b06cddaade250dff5a118a7"
+        },
+        {
+          "field": "premium_trials[6]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "指定碼另試 · 1歲松鼠犬（公）",
+          "conditions": "只列指定渠道首年折後試算，折前見品種對照表。限現時及過去3個月均無有效 OneDegree 寵物保單的合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月繳非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
+          "rows": 8,
+          "sha256": "7c3c548f30dcc315bc7c4337fd1acc8ca25c79d25c88d1c1598b0ac9b854f297"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "ec7957c42e0e2467b669c2984059fc445f091eeef9d5f381b6f9d4a2ce3b34f2",
+      "catalogue_sha256": "66bcfa7ad213836b1dc9bf40181ac98aef230e00dd80bd489b33af7ba413c0ed",
       "field_hashes": {
         "id": "161a7b375de3fab12562850324aa07c2c154c935848d254c232b8f6012a5937d",
         "category": "c01eb6fecad8a8ed59816a2998bb8054816172183445210988dcac60db857f43",
@@ -1540,21 +1664,21 @@
         "plan_tiers": "48329579ff2daf67054653be70b9f5c073506a5e534f69d1895a43710782417e",
         "premium_range": "e08a0f5d870e2b7d93b2ce2641c4f819ee434d864b8dbfbc91ad76e8d2c43707",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
-        "premium_notes": "09add569c57b37e79a9df95f72e5e5edac4ef3a4a3fca5d4d060fc33d530a6d0",
-        "key_terms": "0b8769ae0537bc26f417076f3af96ae3080bc2caf7fde5181c111f5e65421bd8",
+        "premium_notes": "2b2e646bb6956398958ac07e2084e77d7fa8b2a3fec6e0b79e645b155ce49d77",
+        "key_terms": "b61a721d613fb66cea5e6047cda754032f9a8ab25336879b46ddecd50752df33",
         "exclusions": "04bf288d1fdccc9ee51d9147835817376c4714f2dc8c12f30ab50e1bfacadbe2",
         "source_urls": "1bea9385f523d50a052c882a16e62b17e60792412ec31a9af09caedbf5603cea",
         "documents_found": "c05c8e57279e7c6ba6291f3fcd2f2c028dbb4f2eb6a86f9f9a44eb505265f952",
         "official_buy_url": "71b681126271e9fb9f8b22e920ebe35ed917739da6a3f57404b6806fb3f2278b",
-        "review_notes": "5393e56cc6e20652b02ba5e25a8fbb953cb8cb4ea033b00589449a8ccb729cda",
+        "review_notes": "e3ef09d19ec5db56ae320d83e6fd4fc67ab69e22fa17dca9161fb8d1332d9522",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "pdf_file": "781c38803496d196f01bfbf1168639ad59e85cabeada611b3fe3e82221a90203",
         "document_name": "73c994b0e7aeb0ba8a0f116a6a5c18142646e9b43783b42baa75e3aa5f0732e6",
         "source_document_version": "fe6abb44a9f9f1d986df50d35db406c4ca9d23746a26dfd60595f364f7d991ec",
-        "promo": "e5e6cd485c4ffc21ab24345f130d3f8709f8c3a2526f70da2036cb72d17705c7",
+        "promo": "102338a53e598503dfa4fe8049d5285e17c2d64c524ce7fcdf096f2b774e7a33",
         "note": "1a1a554f4499b0a1abe744e4518798baa6bb24be3452866ad0383e8251efae00",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "1cf8e4e95785b0585fa02e0b6530c820d44e9140c14ed41329466e5c4c6293d5"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -1567,7 +1691,7 @@
           "plan_effective_date": null,
           "version": "PetPolicyv11 · ODHK-PET-AT-PPV-202606 (62 pages)",
           "role": "policy",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -1585,6 +1709,10 @@
             "citations[119]",
             "citations[120]",
             "citations[121]",
+            "citations[122]",
+            "citations[123]",
+            "citations[124]",
+            "citations[125]",
             "citations[12]",
             "citations[13]",
             "citations[14]",
@@ -1739,6 +1867,7 @@
             41,
             47,
             53,
+            54,
             59
           ],
           "note": "TC p1 and EN p30 specify purchase from 27 June 2026. TC p1 footer retains 202405. Do not switch to the 48-page LatestPetCEOPlanSamplePolicy.pdf by filename. English governs; check §§1.1–1.7, 2, 4.6, definitions.",
@@ -1771,7 +1900,7 @@
             "coverage[10]": {
               "page": 6,
               "target": "慢性病況（包括癌症醫療）",
-              "record_sha256": "c904d5b6397b74f10d6aac2aad159bc1c94af595b54a19cbbfa326344fd52ac1"
+              "record_sha256": "216f0aad4da656788293db7316c81c3c33ae610443d205a1bae589ce04597bc6"
             },
             "citations[0]": {
               "page": 8,
@@ -1816,7 +1945,7 @@
             "citations[16]": {
               "page": 6,
               "target": "coverage[10]",
-              "record_sha256": "b878e7912babb38cf4a5bc08cc56e44e05cdfea84add2c5c9416a671222e968a"
+              "record_sha256": "b4259e8ef8c1504b3cb680f31918e1345406604a11e99a57bca4234f0bdeeb82"
             },
             "citations[17]": {
               "page": 7,
@@ -2061,7 +2190,7 @@
             "citations[71]": {
               "page": 22,
               "target": "key_terms[15]",
-              "record_sha256": "dd1a955725cb3b8376b6ec1126bd52e4b2c87392d420e907a71486897bd399da"
+              "record_sha256": "b5439ae6a49e46d37b757cb0a19e4e9bb517587fde97f64b564a2af58102e268"
             },
             "citations[72]": {
               "page": 22,
@@ -2227,6 +2356,26 @@
               "page": 41,
               "target": "coverage[13]",
               "record_sha256": "1c6e8c1d70a7dcbaadc77d736f88cfec5667163e12c2eaa3a3dc13c62094e97d"
+            },
+            "citations[122]": {
+              "page": 54,
+              "target": "key_terms[15]",
+              "record_sha256": "4aa1bb24781a42d0ee3b8a68960a3e2f359eb55ab7e31b868f65b6a34008ec6b"
+            },
+            "citations[123]": {
+              "page": 30,
+              "target": "key_terms[15]",
+              "record_sha256": "0bbd1fe95616156f8f0702ce3de56e861f9edb55f6fa921d430948eb4c55ae42"
+            },
+            "citations[124]": {
+              "page": 1,
+              "target": "key_terms[15]",
+              "record_sha256": "97457cd43491065ca54ea4df5b961ee6698d2ba7b464462f4de8c85bbdf9b941"
+            },
+            "citations[125]": {
+              "page": 39,
+              "target": "coverage[9]",
+              "record_sha256": "cae3bb8bbafd4909d0da87670e786811ec47e6933405cc28a2cb36861bfe4514"
             }
           }
         },
@@ -2240,7 +2389,7 @@
           "plan_effective_date": null,
           "version": "寵物CEO Plan® · 四款保障計劃（1頁圖像）",
           "role": "brochure",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[10]",
@@ -2276,7 +2425,7 @@
             "coverage[1]": {
               "page": 1,
               "target": "賠償百分比",
-              "record_sha256": "6fa5edca684f6c4cb5374ee24c04e53690d484c39c3d1eadfe027c4b045e4ca0"
+              "record_sha256": "11982cd7e3fb602bff3260a477e3005e453cb6c97f131f7fcb6fafacfe7d44e3"
             },
             "coverage[2]": {
               "page": 1,
@@ -2291,7 +2440,7 @@
             "coverage[9]": {
               "page": 1,
               "target": "癌症一次性現金保障",
-              "record_sha256": "b8b2bf60e2fc29a6932ff4a743af2c9767aa1c81257faeb021bf63f8f584cb85"
+              "record_sha256": "5e1a356336087e77927046197aab3e3633f960b908023515a23050872f060600"
             },
             "coverage[11]": {
               "page": 1,
@@ -2345,7 +2494,7 @@
           "plan_effective_date": null,
           "version": "香港寵物CEO Plan® · 四計劃即時月／年繳及優惠條款",
           "role": "calculator",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[100]",
@@ -2356,6 +2505,8 @@
             "citations[105]",
             "citations[106]",
             "citations[107]",
+            "citations[128]",
+            "citations[129]",
             "citations[1]",
             "citations[29]",
             "citations[2]",
@@ -2379,6 +2530,10 @@
             "premium_trials[0]",
             "premium_trials[1]",
             "premium_trials[2]",
+            "premium_trials[3]",
+            "premium_trials[4]",
+            "premium_trials[5]",
+            "premium_trials[6]",
             "source_urls[0]"
           ],
           "pages": [],
@@ -2488,6 +2643,16 @@
               "page": null,
               "target": "premium_notes",
               "record_sha256": "599f61f6756afd51075b54fe938f9c903793b1dcbd191837d6777c803e35d776"
+            },
+            "citations[128]": {
+              "page": null,
+              "target": "premium_notes",
+              "record_sha256": "30cbc0889dbbf27769afa73b4445f4125b3c174500fc73b114da95a91a933689"
+            },
+            "citations[129]": {
+              "page": null,
+              "target": "premium_notes",
+              "record_sha256": "7fbc79e50f724e19a6bfbdf482cedb93b07e0b19288c919303b675b33e91ac18"
             }
           }
         },
@@ -2501,7 +2666,7 @@
           "plan_effective_date": null,
           "version": "Pet CEO Plan® · four option comparison",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[1]"
@@ -2519,7 +2684,7 @@
           "plan_effective_date": null,
           "version": "每寵獨立投保",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[40]",
@@ -2546,7 +2711,7 @@
           "plan_effective_date": null,
           "version": "癌症醫療和現金",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[15]",
@@ -2573,7 +2738,7 @@
           "plan_effective_date": null,
           "version": "足歲及續期",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[37]",
@@ -2600,7 +2765,7 @@
           "plan_effective_date": null,
           "version": "保費因素",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[92]",
@@ -2627,13 +2792,22 @@
           "plan_effective_date": null,
           "version": "升級後慢性病保障示例",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "citations[126]",
+            "key_terms[20]",
             "source_urls[7]"
           ],
           "pages": [],
-          "note": "官方網頁索引交叉核對，未載條款生效日。須按適用的批單、保單及當期優惠確認。"
+          "note": "1歲初保全方位、6歲升至尊寵為官網例子，指明慢性病在下年度回復原限額；跨齡個案按保單及承保表核實。",
+          "references": {
+            "citations[126]": {
+              "page": null,
+              "target": "key_terms[20]",
+              "record_sha256": "ba2e64a92b65c317eb271e07d5574ee9937ed364358450eed2a5e70507f32fe0"
+            }
+          }
         },
         {
           "local_path": null,
@@ -2645,13 +2819,22 @@
           "plan_effective_date": null,
           "version": "續保調價",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "citations[127]",
+            "key_terms[21]",
             "source_urls[5]"
           ],
           "pages": [],
-          "note": "官方網頁索引交叉核對，未載條款生效日。須按適用的批單、保單及當期優惠確認。"
+          "note": "官方網頁索引交叉核對，未載條款生效日。須按適用的批單、保單及當期優惠確認。",
+          "references": {
+            "citations[127]": {
+              "page": null,
+              "target": "key_terms[21]",
+              "record_sha256": "87231ca045a3b84b39e8a7d1482074c0678ad1e307468cf73386403a770168fe"
+            }
+          }
         },
         {
           "local_path": null,
@@ -2663,7 +2846,7 @@
           "plan_effective_date": null,
           "version": "Paw Fun 無索償續保",
           "role": "web",
-          "checked_at": "2026-12-25",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "citations[77]",

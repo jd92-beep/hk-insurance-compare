@@ -31,6 +31,17 @@ test('Pet CEO v11: controlling text, chronic upgrade, optional benefits and reco
   assert.match(ref('化療、免疫').quote, /化療.*免疫治療/);
   assert.match(ref('出院起30天').quote, /出院日期的30天內/);
   assert.equal(product.coverage.filter(x => x.item.includes('另購')).length, 3);
+  const cancellation = product.citations.filter(c => c.claim_field === 'key_terms[15]');
+  const supports = (page, phrase) => cancellation.some(c => c.page === page &&
+    c.quote.replace(/\s+/g, '').includes(phrase));
+  assert.ok(supports(54, 'noclaimhasbeenpaid'));
+  assert.ok(supports(30, 'noclaimhasarisen'));
+  assert.ok(supports(22, '無任何索償紀錄'));
+  assert.match(product.key_terms[15], /未獲理賠.*無索償紀錄.*未發生索償.*未獲賠時須先確認/);
+  assert.match(product.coverage[9].limit, /指定診所.*費用由公司承擔/);
+  assert.ok(product.citations.some(c => c.page === 39 && c.quote.replace(/\s+/g, '').includes('Wewillpayforthesetests')));
+  assert.ok(product.citations.some(c => c.url.endsWith('upgrade-the-plan-for-pawfect-care') &&
+    /100,000.*50,000/.test(c.quote)));
   assert.ok(product.coverage.every(r => r.source_url.startsWith('/docs/brochures/')));
 });
 
@@ -40,13 +51,30 @@ test('Pet quotes: annual and monthly displayed values, separate channel, pet age
   assert.equal(product.original_price, undefined);
   const annual = [[2942,2500,273,232],[4051,3443,376,319],[4701,3995,436,370],[5548,4715,514,436]];
   for (const [i, tier] of product.plan_tiers.entries()) {
-    const [two, ages, breeds, promo] = premiumExamples(product, tier);
-    assert.deepEqual(two.rows.map(r => r.noAge), annual[i]);
+    const examples = premiumExamples(product, tier, new Date('2026-12-31T15:59:59Z'));
+    const regular = examples.filter(x => !x.trialOffer);
+    const [two, ages, breeds] = regular;
+    const offers = examples.filter(x => x.trialOffer);
+    const [twoOffer, agesOffer, breedsOffer] = offers;
+    const [promo, hero] = offers.slice(-2);
+    assert.deepEqual(premiumExamples(product, tier, new Date('2026-12-31T16:00:00Z')), regular);
+    assert.equal(offers.length, regular.length + 2);
+    assert.equal(regular.length, 3);
+    for (const example of examples) assert.equal(example.checked, '2026-12-28');
+    assert.equal(hero.rows[0].noAge, [2816,3967,4600,5428][i]);
+    assert.match(hero.rows[0].plan, /MONEYHERO20/);
+    assert.match(promo.rows[0].plan, /MONEYSMART20/);
+    assert.deepEqual(two.rows.flatMap((r, n) => [r.noAge, twoOffer.rows[n].noAge]), annual[i]);
+    assert.equal(agesOffer.rows.length, ages.rows.length);
+    assert.equal(breedsOffer.rows.length, breeds.rows.length);
     assert.equal(new Set(ages.rows.map(r => r.plan.split(' · ')[0])).size, 11);
-    assert.equal(breeds.rows.length, 28);
+    assert.equal(breeds.rows.length, 18);
+    const pom = table => table.rows.filter(r => r.plan.includes('松鼠犬 1歲') && r.plan.includes('年繳')).map(r => r.noAge);
+    assert.deepEqual(pom(breeds), Array(2).fill([3520,4959,5750,6786][i]));
+    assert.deepEqual(pom(breedsOffer), Array(2).fill([2992,4215,4887,5768][i]));
     assert.equal(promo.rows[0].noAge, [2146,2972,3433,4052][i]);
     assert.match(promo.conditions, /體檢券.+未確認/);
-    for (const sample of [two, ages, breeds, promo]) for (const r of sample.rows) {
+    for (const sample of examples) for (const r of sample.rows) {
       assert.ok(r.noAge > 0 && !r.age30 && !r.age60);
       assert.equal(r.tier, tier);
       assert.match(r.plan, /年繳|月繳/);

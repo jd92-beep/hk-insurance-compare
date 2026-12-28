@@ -14,7 +14,8 @@ test('iHelper uses whole terms, including repeated rider cells and a distinct 1-
   const byTier = [[380,688],[568,1028,120,200,250,450,280,500],[750,1350,120,200,250,450,380,660]];
   const refs = new Set();
   for (const [i, name] of p.plan_tiers.entries()) {
-    const [table, ...trials] = premiumExamples(p, name);
+    const [table, ...trials] = premiumExamples(p, name, new Date('2026-12-31T15:59:59Z'));
+    assert.deepEqual(premiumExamples(p, name, new Date('2026-12-31T16:00:00Z')), [table]);
     assert.deepEqual(table.rows.map(r => r.noAge), byTier[i]);
     assert.match(table.source, /Brochure_Sept%202026\.pdf$/);
     const resolve = premiumSourceLinks(p, table);
@@ -33,7 +34,7 @@ test('iHelper uses whole terms, including repeated rider cells and a distinct 1-
 
 test('iHelper quote observations are not tariff-derived discounts or unrestricted age quotes', () => {
   assert.ok(p.premium_trials.every(t => t.source.endsWith('domestichelper-insurance/quote')
-    && t.method === 'official-calculator' && t.checked === '2026-12-25'
+    && t.method === 'official-calculator' && t.checked === '2026-12-28' && t.trialOffer.validUntil === p.promo.valid_until
     && t.rows.length === 14 && t.rows.every(r => !r.age30 && !r.age60)));
   assert.deepEqual(p.premium_trials.map(t => t.rows.map(r => r.noAge)), [
     [285.26,285.26,426.41,563.05,516.5,653.14,614.1,750.73,636.62,848.33,726.71,938.42,824.31,1036.02],
@@ -54,4 +55,19 @@ test('iHelper basic has EC only, accident is Enhanced only, cancer waiting perio
   assert.match(scoped(tiers[2],p.coverage[5]),/香港休假日/);
   assert.match(p.key_terms.join(' '),/90天內開始或出現徵狀/);
   assert.match(p.key_terms.join(' '),/除第六節個人意外/);
+});
+
+test('iHelper records original English limits where the Chinese paraphrase is narrower', () => {
+  assert.match(p.key_terms[6], /工作性質首次影響.*首次感染/);
+  assert.match(p.coverage[8].limit, /期滿後30天.*最早.*24小時/);
+  for (const i of [6, 7]) assert.match(p.coverage[i].limit, /境外起程的遣返或遺體運送/);
+  assert.match(p.exclusions[10], /代攜.*物品或金錢/);
+  for (const [field, page, phrase] of [
+    ['key_terms[6]', 16, 'firstaffectedtheDomesticHelper'],
+    ['exclusions[8]', 18, 'anyrepatriationortransportation'],
+    ['exclusions[10]', 20, 'itemormoneybeingleftbehind'],
+    ['coverage[8]', 19, 'whicheveristhesooner'],
+  ]) {
+    assert.ok(p.citations.some(c => c.claim_field === field && c.page === page && c.quote.replace(/\s/g,'').includes(phrase)));
+  }
 });

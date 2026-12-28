@@ -92,6 +92,25 @@ export function findCoverageHeading(
     const normalized = headingLabel(text);
     return normalized.length >= 3 && labels.has(normalized);
   });
+  // Some benefit tables encode the gap between a row number and its
+  // heading as a standalone ETX glyph. Only recover a signed, whole
+  // heading at the exact start of the verified passage; never match
+  // arbitrary suffixes, neighbouring cells or an unreviewed label.
+  if (expected && !matches.length && !reviewedText?.includes("\n")) {
+    for (const cell of cells) {
+      const i = cell.findIndex(part => part.run === quote.start.run);
+      if (i < 1 || quote.start.offset !== 0) continue;
+      const prefix = literal(cell.slice(0, i).map(part => part.text).join(""));
+      const gap = prefix.indexOf("\u0003");
+      if (gap < 0 || !/^(?:\d{1,3}\.)?$/u.test(prefix.slice(0, gap)) ||
+          prefix.slice(gap) !== "\u0003".repeat(prefix.length - gap)) continue;
+      const title = cell.slice(i);
+      if (literal(title.map(part => part.text).join("")) !== expected ||
+          !title.every(part => part.run >= quote.start.run && (part.run < quote.end.run ||
+            (part.run === quote.end.run && part.text.trimEnd().length <= quote.end.offset)))) continue;
+      matches.push(title);
+    }
+  }
   // A reviewer may explicitly mark the line breaks of a wrapped label.
   // Only join the next left-aligned line, never the neighbouring amount,
   // an intervening label, or just the first line of an unmatched heading.

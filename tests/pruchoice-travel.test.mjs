@@ -53,3 +53,27 @@ test('PRUChoice Travel: governing wording and extensions override ambiguous summ
   assert.match(china[2], /MedPass/);
   assert.ok(p.citations.some(c => c.page === 6 && c.quote.replaceAll(' ','').includes('9seatsorabove')));
 });
+
+test('PRUChoice: applicant and journey rules survive every tier; annual is not one-way', () => {
+  for (const [i, level] of levels.entries()) {
+    const [age, duration, end] = p.key_terms.slice(0, 3).map(value =>
+      scopePlanText(value, level, levels, 'term')?.text ?? '');
+    assert.match(age, /18歲.*71歲/);
+    assert.match(age, i === 2 ? /最高80歲/ : /不設年齡上限/);
+    assert.doesNotMatch(age, i === 2 ? /不設年齡上限/ : /最高80歲/);
+    assert.match(duration, /離開香港入境櫃台前/);
+    assert.match(duration, i === 2 ? /90日.*保險期內/ : /6個月.*180天/);
+    assert.doesNotMatch(duration, i === 2 ? /180天/ : /90日/);
+    assert.match(end, i === 2 ? /不限旅程數目/ : /首次回港.*單段保障.*7天/);
+  }
+});
+
+test('PRUChoice: pet certificate dates and English cancellation threshold have their own links', () => {
+  for (const i of [7, 24]) {
+    assert.match(p.coverage[i].limit, /申請人.*同列.*出發日前生效.*索償事件發生時仍然有效/);
+    assert.ok(p.citations.some(c => c.claim_field === 'coverage[' + i + ']' && c.page === 8 &&
+      /effectivebeforethedeparturedate.*stillinforceatthetime/.test(c.quote.replace(/\s+/g, ''))));
+  }
+  assert.ok(p.citations.some(c => c.claim_field === 'coverage[20]' && c.page === 3 &&
+    c.quote.includes('atleasthalf')));
+});

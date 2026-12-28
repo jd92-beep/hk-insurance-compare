@@ -96,7 +96,7 @@ export function sampleTitle(s: PremiumSample) {
 /** Presentation only: the observation date is not a coverage or tariff date. */
 export function sampleTimeContext(s: PremiumSample) {
   if (s.trialOffer?.deadlineType === "promotion") {
-    return `香港時間查核日試算快照，已計首年優惠。官網列出優惠期至 ${s.trialOffer.validUntil}；適用資格、投保及生效要求以優惠條款為準。`;
+    return `香港時間查核日試算快照，已計當時適用嘅優惠。官網列出優惠期至 ${s.trialOffer.validUntil}；適用資格、投保及生效要求以優惠條款為準。`;
   }
   if (s.trialOffer) return `香港時間查核日試算快照，已計首年優惠。須於 ${s.trialOffer.validUntil} 或之前成功投保及生效，並符合優惠條件。`;
   if (s.groupOfferUntil) return `優惠至 ${s.groupOfferUntil}（香港時間）。金額按所列組合計，並非每人保費或即時報價。`;

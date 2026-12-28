@@ -59,3 +59,16 @@ test('Happy Tails: 63 anonymous quotes, age means pet not owner; hip option is d
   assert.ok([hip,labHip,poodleHip].every(s=>s.rows.every(r=>/[1245]歲|6個月/.test(r.plan)&&r.tier.includes('狗'))));
   assert.equal(premiumExamples(p,'貓計劃').length,1);
 });
+
+test('Happy Tails: separate the veterinary bill calculation and the two limits, with both languages', () => {
+  const refs = i => p.citations.filter(c => c.claim_field === 'key_terms[' + i + ']');
+  assert.match(p.key_terms[12], /先按計劃限額.*再扣.*1,200.*20%.*240.*960.*第3節.*不扣/);
+  assert.ok(refs(12).some(c => c.quote.includes('Co-insurance rate will be applied on this amount')));
+  assert.ok(refs(12).some(c => c.quote.includes('所符合項目合計按照計劃限額確定')));
+  assert.ok(refs(13).some(c => c.page === 2 && c.quote.includes('OVERALL COMPENSATION LIMIT')));
+  assert.match(p.key_terms[13], /第1至3節另有合計上限.*公司網頁/);
+  const dogOnly = p.citations.find(c => c.claim_field === 'coverage[8]' && c.page === 1);
+  assert.ok(dogOnly.quote.includes('狗計劃之自選保障'));
+  assert.ok([p.premium_sample,...p.premium_trials].every(s => s.checked === '2026-12-28'
+    && s.conditions.includes('2026-12-29 生效') && s.conditions.includes('非飼主年齡')));
+});

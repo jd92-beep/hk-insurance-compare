@@ -332,3 +332,30 @@ test('VHIS: a directory certificate badge keeps the discharge restriction withou
   assert.deepEqual(values(p, text + '；F00037：HK$50,000', 'coverage'), values(p, text, 'coverage'));
   assert.ok(values(p, text.replace('S00019：','S00018：'), 'coverage').every(v => !v));
 });
+
+test("每款明列所有計劃共用的獨立段落，揀級別後仍完整顯示", () => {
+  const normalized = s => s.normalize("NFKC").toLowerCase()
+    .replace(/^所有計劃均適用:/, "").replace(/[。\s;.:,]/gu, "");
+  let checked = 0;
+  for (const p of products) {
+    const tiers = comparableTiers(p);
+    if (tiers.length < 2) continue;
+    for (const [rows, field] of [
+      [p.coverage, "coverage"], [p.key_terms, "term"], [p.exclusions, "term"],
+      [[p.premium_notes ?? ""], "premium-note"],
+    ]) {
+      for (const [i, row] of (rows ?? []).entries()) {
+        const claim = row.limit ?? row;
+        // Additional named sections can have their own exceptions that must not leak.
+        if (!/^所有計劃均適用：[^：:]+$/u.test(claim)) continue;
+        for (const tier of tiers) {
+          const scoped = scopePlanText(claim, tier, tiers, field);
+          assert.equal(normalized(scoped?.text ?? ""), normalized(claim),
+            `${p.id} ${field}[${i}] ${tier.name}`);
+          checked++;
+        }
+      }
+    }
+  }
+  assert.ok(checked > 100);
+});

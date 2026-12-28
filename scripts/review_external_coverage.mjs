@@ -1,6 +1,8 @@
 // Input: manually checked { productId: { coverageIndex: [citationIndex, ...] } }.
 // For a new HTML primary use { citations: [...], contentType: 'text/html' };
 // the reviewer must have checked the response MIME and all passages manually.
+// For separately reviewed same-origin pages, additionally pass relatedHtmlPages:
+// the exact ordered URLs [primary, ...citations] (including repeats), all text/html.
 // Do not infer relationships from URLs, page numbers or product names.
 import { readFileSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
@@ -23,13 +25,18 @@ for (const [id, rows] of Object.entries(input)) {
     assert.match(index, /^(0|[1-9]\d*)$/, 'Invalid coverage index');
     const primary = entries.find(e => e.kind === 'coverage' && String(e.index) === index);
     const field = 'coverage[' + index + ']';
-    const group = primary && externalCoverageGroup(p, primary, entries);
+    const related = targets?.relatedHtmlPages;
+    const group = primary && externalCoverageGroup(p, primary, entries, related !== undefined);
     assert.ok(group, id + ' ' + field + ': missing or invalid primary/reference');
     const isHtml = group.stamps[0].startsWith('html:');
     assert.ok(!isHtml || (targets && !Array.isArray(targets) && targets.contentType === 'text/html'),
       'HTML primary requires a manually checked text/html contentType attestation');
     if (isHtml && p.record_status === 'archived') {
       assert.ok(targets.archiveOnly === true, 'An archived index is not proof of current sale or wording');
+    }
+    if (related !== undefined) {
+      assert.deepEqual(related, [primary.url, ...group.references.map(e => e.url)],
+        'Confirm the ordered set of manually reviewed HTML pages');
     }
     const indices = isHtml ? targets.citations : targets;
     assert.ok(Array.isArray(indices), 'Expected an ordered list of citation indices');

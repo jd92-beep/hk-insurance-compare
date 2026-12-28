@@ -38,9 +38,9 @@
 | [滙豐人壽](hsbc-life.md) | 3 / 3 | 3 / 3 | 2026-12-28 | [JSON](hsbc-life.json) |
 | [利寶國際保險](liberty.md) | 3 / 3 | — | 2026-12-28 | [JSON](liberty.json) |
 | [宏利](manulife.md) | 7 / 7 | — | 2026-12-28 | [JSON](manulife.json) |
-| [三井住友保險](msig.md) | 7 / 7 | — | 2026-12-26 | [JSON](msig.json) |
-| [OneDegree 保險](onedegree.md) | 2 / 2 | — | 2026-12-26 | [JSON](onedegree.json) |
-| [保誠保險](prudential.md) | 9 / 9 | — | 2026-12-26 | [JSON](prudential.json) |
+| [三井住友保險](msig.md) | 7 / 7 | — | 2026-12-28 | [JSON](msig.json) |
+| [OneDegree 保險](onedegree.md) | 2 / 2 | — | 2026-12-28 | [JSON](onedegree.json) |
+| [保誠保險](prudential.md) | 9 / 9 | — | 2026-12-28 | [JSON](prudential.json) |
 | [昆士蘭保險](qbe.md) | 3 / 3 | — | 2026-12-26 | [JSON](qbe.json) |
 | [Starr 保險](starr.md) | 3 / 3 | — | 2026-12-26 | [JSON](starr.json) |
 | [永明金融](sun-life.md) | 5 / 5 | — | 2026-12-26 | [JSON](sun-life.json) |

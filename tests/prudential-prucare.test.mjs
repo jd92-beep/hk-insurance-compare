@@ -30,3 +30,15 @@ test('PRUCare: injury amounts are graduated, disability has age and duration gat
   assert.ok(!p.coverage.some(c => /脫臼專項津貼|住院每日現金津貼/.test(c.item)));
   assert.ok(p.exclusions.some(s => s.includes('不適用於恩恤身故保障')));
 });
+
+test('PRUCare: injury ceiling and highest-of rules are not interchangeable', () => {
+  assert.ok(scoped('意外身故保障').every(v => /完全永久傷殘合計上限100%.*同一意外.*意外傷殘多項.*最高一項/.test(v)));
+  const temp = scoped('暫時性傷殘合計限制');
+  assert.deepEqual(temp.slice(0, 2), ['不適用', '不適用']);
+  assert.match(temp[2], /52週.*兩種暫時性保障.*達保額100%.*同一時期同一意外.*三項只賠最高/);
+  const en = p.citations.filter(c => c.claim_field === 'coverage[0]' && c.page === 14 && c.url.includes('-en.pdf'));
+  assert.equal(en.length, 2);
+  assert.match(en[0].quote.replaceAll(/\s/g, ''), /TotalPermanentDisabilityBenefit/);
+  assert.match(en[1].quote.replaceAll(/\s/g, ''), /AccidentalDisablementBenefit/);
+  assert.ok(scoped('物理、職業及脊椎治療').slice(1).every(v => /15次.*不應自行相加/.test(v)));
+});

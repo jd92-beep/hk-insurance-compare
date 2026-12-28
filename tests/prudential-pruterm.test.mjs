@@ -24,3 +24,11 @@ test('PRUTerm HK: no blanket rebate; HKD 4,100 is only the five-year illustratio
   assert.equal(p.quote_method, 'adviser');
   assert.equal(p.promo, undefined);
 });
+
+test('PRUTerm HK: distinguish risk-class reviews from individual pricing and expose the discount example', () => {
+  const i = p.key_terms.findIndex(s => s.includes('並非單獨檢討個別客戶'));
+  assert.ok(p.citations.some(c => c.claim_field === 'key_terms[' + i + ']' && c.page === 9 && c.quote.includes('劃一調整')));
+  const j = p.coverage.findIndex(c => c.item === '保費折扣');
+  assert.ok(scoped('保費折扣').every(s => s.includes('不可按折前總保費直接乘')));
+  assert.ok(p.citations.some(c => c.claim_field === 'coverage[' + j + ']' && c.page === 8 && c.claim_summary.startsWith('條款對照：') && c.quote.includes('1,000港元')));
+});

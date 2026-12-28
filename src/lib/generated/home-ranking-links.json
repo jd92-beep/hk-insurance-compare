@@ -109,16 +109,19 @@
   "home-chubb": {
     "owner": {
       "contents": "3414dcf05c08a2ec",
-      "liability": "602be2b1a00fbc02",
+      "liability": "2987f89850ea63c0",
+      "法律責任": "abe6d6d68723752e",
       "lodging": "65992a7cfa058a8e",
       "每件或每套": "d73ad964b513a300",
       "空置通知": "cfd77a969cc1c8e6"
     },
     "tenant": {
       "contents": "3414dcf05c08a2ec",
-      "liability": "602be2b1a00fbc02",
+      "liability": "2987f89850ea63c0",
+      "法律責任": "abe6d6d68723752e",
       "lodging": "65992a7cfa058a8e",
-      "tenant": "ff38777f5dbe8ae5",
+      "tenant": "3ab1a983c465b3ce",
+      "租客身分": "998c4de5229ae197",
       "每件或每套": "d73ad964b513a300"
     },
     "pet": {
@@ -136,7 +139,8 @@
       "空置限制": "176e325c110c23a9"
     },
     "leaks": {
-      "excess": "5b95214f20e292af"
+      "excess": "886d7910a4415f75",
+      "固定管道": "35377272356ce4d6"
     }
   },
   "home-dah-sing": {
@@ -179,23 +183,27 @@
   "home-fwd": {
     "tenant": {
       "contents": "cf5bba519595303c",
-      "liability": "6bdce0bbb5f68c16",
+      "liability": "a46fd1b554f0886f",
       "lodging": "1ccc3c1c04661640",
-      "tenant": "9f41774b6a786b81"
+      "tenant": "9f41774b6a786b81",
+      "判決限制": "7ae5fa24c459f9be"
     },
     "owner": {
       "contents": "cf5bba519595303c",
-      "liability": "6bdce0bbb5f68c16",
-      "lodging": "1ccc3c1c04661640"
+      "liability": "a46fd1b554f0886f",
+      "lodging": "1ccc3c1c04661640",
+      "判決限制": "7ae5fa24c459f9be"
     },
     "landlord": {
-      "liability": "6bdce0bbb5f68c16",
+      "liability": "a46fd1b554f0886f",
       "出租限制": "87aa8e4fbb5dbc92",
-      "damage": "3d3a977b74f8f115"
+      "damage": "3d3a977b74f8f115",
+      "判決限制": "7ae5fa24c459f9be"
     },
     "pet": {
       "pet-liability": "a4d69c462fa9f727",
-      "pet-damage": "798f121a59837ea9"
+      "pet-damage": "798f121a59837ea9",
+      "判決限制": "7ae5fa24c459f9be"
     },
     "helper": {
       "helper-property": "8459427589637f",

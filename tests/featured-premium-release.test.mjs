@@ -13,7 +13,8 @@ test('homepage renders only a verified published sample, with periods, source an
     const render = p => renderToStaticMarkup(React.createElement(MemoryRouter, null, React.createElement(FeaturedPremium, { product: p })));
     const fwd = data.products.find(p => p.id === 'travel-fwd');
     const html = render(fwd);
-    for (const value of ['單次7日日本', '全年亞洲', 'HK$207', 'HK$1,403', '2026-12-24', '唔係你嘅即時報價', '查保費表']) assert.ok(html.includes(value), value);
+    assert.equal(fwd.premium_sample.checked, '2026-12-28');
+    for (const value of ['單次7日日本', '全年亞洲', 'HK$207', 'HK$1,403', fwd.premium_sample.checked, '唔係你嘅即時報價', '查保費表']) assert.ok(html.includes(value), value);
     assert.ok(html.includes(`href="${fwd.premium_sample.source}"`));
     assert.doesNotMatch(html, /此比較示例未列參考保費/);
     const changed = structuredClone(fwd);

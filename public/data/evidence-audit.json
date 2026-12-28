@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-28",
-  "source_dataset_sha256": "d845fa367328da21d77f771297c09fd09b90175c83c44947ffb6461e6158c20b",
+  "source_dataset_sha256": "937f63c0e4b4f0cae962654f4841701e0b72f8c6695c9205a2ecfe1048804c65",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
@@ -9,10 +9,10 @@
     "pdfs": 1858,
     "coverage_rows": 15501,
     "entry_statuses": {
-      "literal-match": 44144,
-      "no-text": 378,
-      "external-only": 1189,
-      "not-found": 110,
+      "literal-match": 44412,
+      "no-text": 381,
+      "external-only": 1190,
+      "not-found": 128,
       "visual-row-match": 12,
       "missing-source": 6
     },
@@ -72,7 +72,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/en/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltdccce8726a8c466d/625ebd9b102a0b4e934e2f50/MySafe-Accident-Protection-Plan-Policy-Provisions-Standard.pdf",
         "scope": "富衛自心安香港網上渠道；Standard 保單樣本（LBE MSA1 V032022H）。以簽發條款、保單資料頁及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -87,7 +87,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/en/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltf45095a84026097a/FWD_MySafe_EN.pdf",
         "scope": "香港 富衛自心安意外保障計劃；MySafe 產品小冊子（PMH168BE2401）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2390,7 +2390,7 @@
         "source_url": "https://ecommerce.bolttechinsurance.hk/zh-hk/easy-home-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=EHOME10",
         "document_url": "https://bolttechinsurance.hk/policyprovisions/EasyHomeCare/AHEP.2023.08.pdf",
         "scope": "富衛金融代理頁轉往保特 Easy HomeCare 報價頁，該頁「查看保單條款」原檔。中英歧異以英文為準；須參閱承保表及批單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2405,7 +2405,7 @@
         "source_url": "https://ecommerce.bolttechinsurance.hk/zh-hk/domestic-helper-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=FLHPC10D",
         "document_url": "https://bolttechinsurance.hk/policyprovisions/HelperCareInsurance/DD1P.2023.11.pdf",
         "scope": "經富衛的保特保險即時試算頁「查看產品保單條款」所連結。以實際投保之承保表及批單為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2420,7 +2420,7 @@
         "source_url": "https://ecommerce.bolttechinsurance.hk/zh-hk/car-insurance?utm_source=ifwd&pc=FMSPO10",
         "document_url": "https://bolttechinsurance.hk/policyprovisions/MotorSmartPlus/VPBP.2023.04.pdf",
         "scope": "保特富衛網投渠道兩級均連結此樣本。第10條與綜合保險冊子及試算頁第三者財物限額不一致，須核對承保表及批單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2450,7 +2450,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/helper-care-insurance/",
         "document_url": "https://bolttechinsurance.hk/brochure/HelperCare.pdf",
         "scope": "香港 家傭全保（FWD 分銷）；保特家傭全保小冊子 DD1P.B.2024.04。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2465,7 +2465,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/motor-smart-plus/",
         "document_url": "https://bolttechinsurance.hk/brochure/MotorSmartPlus.pdf",
         "scope": "香港 智駕保Plus汽車保險（FWD 分銷）；保特智駕保Plus小冊子 VPFP.B.2024.07。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2510,7 +2510,7 @@
         "source_url": "https://bolttechinsurance.hk/cross_border_motor/",
         "document_url": "https://bolttechinsurance.hk/applicationform/CrossBorderMotor/MOT.HZMB.A.2024.001.pdf",
         "scope": "保特港珠澳大橋廣東省責任保險增訂投保書 MOT.HZMB.A.2024.001；保特下載中心之鰂魚涌地址版本。第2頁分列有責、無責額度。此為增訂投保書，費率座位分類並非港車北上入境資格。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2525,7 +2525,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/motor-smart-plus/",
         "document_url": "https://bolttechinsurance.hk/MotorSmartPlus/EVBenefits",
         "scope": "只供合資格電動車另購，不是兩級標準保障。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -2540,7 +2540,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/motor-smart-plus/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt3881903ee95e58ac/bolttech_Insurance_-_CrossBorderMotor_v20240417.pdf",
         "scope": "屬自選跨境保障，非基本保障。以申請時的批單及兩地適用規則為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4185,7 +4185,7 @@
         "source_url": "https://www.fwd.com.hk/zh/critical-illness/crisis-onemaster-series/",
         "document_url": "https://www.fwd.com.hk/-/media/Files/FWDHK/pdf/protect/health-accident/critical-illness/crisis-onemaster-tc.pdf",
         "scope": "香港 富衛危疾緻尚保系列及自主揀危疾保障計劃；富衛危疾緻尚保及升級版產品冊（PMH206AC2311）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4693,7 +4693,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/easy-home-insurance/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt69eeaee1399741fb/64d4c71657aef9409f41f370/tnc_easyhomecare_ehome10.pdf",
         "scope": "富衛金融代理 EHOME10 首年新保推廣，不代表續保折扣；推廣期另查富衛網頁。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4708,7 +4708,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/ebeyond-medical-employee-benefit/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt8d945f94ff288ca1/EBeyond_Medical_Insurance_Solution_Policy_Provisions_TC.pdf",
         "scope": "香港智．升 A／B／C 條文；不借用智．承專屬項目。頁腳屬樣本版碼，保障表及個別批註以獲發保單為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4723,7 +4723,7 @@
         "source_url": "https://www.fwd.com.hk/zh/medical-cover/ebeyond-medical-insurance-solution/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt339a58bcc314d55f/EBeyond-Medical-Insurance-Solution-TC.pdf",
         "scope": "香港 富衛「智員善」智．升補充醫療計劃；富衛《智員善》智．升保障表及標準保費表（PMH286AC2609／PMH286PTC2607）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4738,7 +4738,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/ebeyond-medical-employee-benefit/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt8ac33224423c4c9a/6ab22c773a3831071c72386f/%E6%99%BA%E5%93%A1%E5%96%84%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E6%96%B9%E6%A1%88_%E8%97%8D%E6%B5%B7%E7%AD%96%E7%95%A52.0%E6%8E%A8%E5%BB%A3%E5%84%AA%E6%83%A0%E5%96%AE%E5%BC%B5_DTC_31Dec.pdf",
         "scope": "香港指定渠道限時推廣；非通用條款或個別批核。第2頁部分文字編碼失真，按版面視讀。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4753,7 +4753,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/vhis-vcare-medical-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltf860ecab4386064d/%E6%9B%B4%E8%A1%9B%E6%82%A8%E9%86%AB%E7%99%82%E8%A8%88%E5%8A%83_-_%E7%94%A2%E5%93%81%E5%AE%A3%E5%82%B3%E5%96%AE%E5%BC%B5.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-02-02，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4768,7 +4768,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vcare-supreme/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt9f04bb0fb25beb9f/vCare_Supreme_Product_Brochure_with_Premium_Schedule_(TC_version).pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-12-16，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4783,7 +4783,7 @@
         "source_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt764bc98c88d4c3b3/69807a4a02f45cd12418cdf5/vPrime-Medical-Plan-Policy-Provisions.pdf",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt7d30ad6ceb1708db/F00045-02-000-05-c.pdf",
         "scope": "富衛中文第69頁與政府同編號危疾豁免保障表「及」和「及／或」用字不同，請核對實際保單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4798,7 +4798,7 @@
         "source_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt764bc98c88d4c3b3/69807a4a02f45cd12418cdf5/vPrime-Medical-Plan-Policy-Provisions.pdf",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blte6974a809afbc3f6/F00045-03-000-05-c.pdf",
         "scope": "富衛中文第69頁與政府同編號危疾豁免保障表「及」和「及／或」用字不同，請核對實際保單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4813,7 +4813,7 @@
         "source_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt764bc98c88d4c3b3/69807a4a02f45cd12418cdf5/vPrime-Medical-Plan-Policy-Provisions.pdf",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/bltb1c32be7ab6a8c9d/F00045-04-000-05-c.pdf",
         "scope": "富衛中文第69頁與政府同編號危疾豁免保障表「及」和「及／或」用字不同，請核對實際保單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4828,7 +4828,7 @@
         "source_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt764bc98c88d4c3b3/69807a4a02f45cd12418cdf5/vPrime-Medical-Plan-Policy-Provisions.pdf",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/bltc6d5a3105cf388cc/F00045-05-000-03-c.pdf",
         "scope": "富衛中文第69頁與政府同編號危疾豁免保障表「及」和「及／或」用字不同，請核對實際保單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4843,7 +4843,7 @@
         "source_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt764bc98c88d4c3b3/69807a4a02f45cd12418cdf5/vPrime-Medical-Plan-Policy-Provisions.pdf",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt39020274e0ba1895/F00045-06-000-03-c.pdf",
         "scope": "富衛中文第69頁與政府同編號危疾豁免保障表「及」和「及／或」用字不同，請核對實際保單。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4858,7 +4858,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/vhis-vprime-medical-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blte891fc0fdfcd5e32/%E5%B0%8A%E8%A1%9B%E6%82%A8%E9%86%AB%E7%99%82%E8%A8%88%E5%8A%83-_%E7%94%A2%E5%93%81%E5%AE%A3%E5%82%B3%E5%96%AE%E5%BC%B5.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-02-02，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4873,7 +4873,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vcansurance/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt3303de083f7f001f/vCANsurance_Product_Brochure_with_Premium_Schedule_(TC_version).pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-12-16，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4888,7 +4888,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vtheone/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/bltbca225ef32a27dca/FWD%20vTheOne_TC.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-12-16，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4903,7 +4903,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vbooster/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt28a0c7ec9f2923b7/vBooster-Medical-Plan-Product-Brochure-TC.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-02-02，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4918,7 +4918,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vprimesignature/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt589dede88f44153c/vPrime_Signature_Medical_Plan_PB_TC_with_premium_schedule_final.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-02-02，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4933,7 +4933,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/vhis-vfamily-medical-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt179a180775b8a506/%E9%86%AB%E5%AE%B6%E4%BF%9D%E9%86%AB%E7%99%82%E8%A8%88%E5%8A%83-%E7%94%A2%E5%93%81%E5%AE%A3%E5%82%B3%E5%96%AE%E5%BC%B5.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-12-16，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4948,7 +4948,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/helper-care-insurance/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt6ae90c77cb63b6db/6a954bc48936818a253dd42f/tnc_helpercare_FLHPC10.pdf",
         "scope": "條文要求FLHPC10-及指定後綴。預填碼與此格式不同，優惠及最終收費須核實。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4963,7 +4963,7 @@
         "source_url": "https://www.fwd.com.hk/en/medical-cover/ebeyond-medical-insurance-solution/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt08b9fb2c2ca1f183/EBeyond-Medical-Insurance-Solution-EN.pdf",
         "scope": "富衛香港智員善 EBeyond 官網所連冊子。只核智．升 EBoost 保障表及同冊 2026-07-06 生效 EBoost 費率，第13至14頁保障，第26至27頁保費。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4978,7 +4978,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/term-life/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt5de7382c12bba9dd/647dc1d1f478a9a7f77f09f8/FWD_MyTerm_Plus_TC_Final.pdf",
         "scope": "香港 富衛定期壽險：自主保升級版、自主保及承譽；富衛自主保（升級版）產品冊（PMH203DC2306）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -4993,7 +4993,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/motor-smart-plus/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt9efe0ab7b6903b70/6a436de09f122137923dbb59/tnc_motorsmartplus_FLMSP10.pdf",
         "scope": "指定新保綜合保險優惠條款，非保費表。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5008,7 +5008,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/term-critical-illness/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt08d1532d1e12ca9f/64d5d3cb5252a0614048d998/MyCover_policy_brochure_TC_202308.pdf",
         "scope": "香港 富衛危疾緻尚保系列及自主揀危疾保障計劃；富衛自主揀危疾保障計劃產品冊（PMH158AC2308）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5023,7 +5023,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/term-critical-illness/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt3ec3c65f59c12234/mycover-sio-policy-provision-tc.pdf",
         "scope": "香港 富衛危疾緻尚保系列及自主揀危疾保障計劃；富衛自主揀保單樣本：標準、升級及二合一（V092021H）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5038,7 +5038,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/en/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blte32110ac62806af5/625ebdca058af94c8ab63819/MySafe-Accident-Protection-Plan-Policy-Provisions-Double.pdf",
         "scope": "富衛自心安香港網上渠道；Double 保單樣本（LBE MSA2 V032022H）。以簽發條款、保單資料頁及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5053,7 +5053,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt9f2d695b068f2911/625f950e8159d551ca3b60f2/MySafe-Accident-Protection-Plan-Policy-Provisions-Standard-TC.pdf",
         "scope": "富衛自心安香港網上渠道；標準計劃保單樣本（LBC MSA1 V032022H）。以簽發條款、保單資料頁及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5068,7 +5068,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt9353dec6b2c3bf98/625f9528b9aa584a4e326db8/MySafe-Accident-Protection-Plan-Policy-Provisions-Double-TC.pdf",
         "scope": "富衛自心安香港網上渠道；更心安計劃保單樣本（LBC MSA2 V032022H）。以簽發條款、保單資料頁及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5083,7 +5083,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mysafe-accident-protection-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltcbbe990518aacbb1/FWD_MySafe_TC.pdf",
         "scope": "香港 富衛自心安意外保障計劃；自心安產品小冊子（PMH168BC2401）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5098,7 +5098,7 @@
         "source_url": "https://www.fwd.com.hk/zh/life-protection/myterm/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt9c2f51f8dc918b05/63670e9d2b6d754895c56062/myterm-pb-tc.pdf",
         "scope": "香港 富衛定期壽險：自主保升級版、自主保及承譽；富衛自主保定期保障計劃及附約（PMH140AC2103）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5113,7 +5113,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/term-life/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt468b090b292ac7ea/647cbeb32ddbd6839717b298/MyTerm_Plus_Standard_Provision_Chi_Final_Clean_Watermark_(combined).pdf",
         "scope": "香港 富衛定期壽險：自主保升級版、自主保及承譽；富衛自主保（升級版）標準條款及享悅人生附約（V052023H）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5128,7 +5128,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/term-life/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt8119833f1fb6eefb/647cbebedaf5431f46cce4c5/MyTerm_Plus_Superior_Provision_Chi_Final_Clean_Watermark_(combined).pdf",
         "scope": "香港 富衛定期壽險：自主保升級版、自主保及承譽；富衛自主保（升級版）特等條款及享悅人生附約（V052023H）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5182,7 +5182,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/mytravel-insurance/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltade5ad140f8deca1/MyTravel_Insurance_brochure.pdf",
         "scope": "HK MyTravel TMT.B.2026.003, current 6-page product brochure",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5251,7 +5251,7 @@
         "source_url": "https://www.fwd.com.hk/zh/life-protection/noble-term/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt002d8a5f64dda932/6367183ad6627030068e29ba/noble-term-product-brochure-tc.pdf",
         "scope": "香港 富衛定期壽險：自主保升級版、自主保及承譽；富衛承譽定期壽險產品冊（PMH139AC2101）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5281,7 +5281,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vcore/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt33b32d06139e046d/vCore_Medical_Plan_PB_TC_with_premium_schedule_final.pdf",
         "scope": "富衛公司一般資料及實際年齡定義；保費表生效日 2026-02-02，保費表與政府雙語表按認可編號逐齡核對，個人核保及徵費另計。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5296,7 +5296,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/vhis-vfamily-medical-plan/en/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltf78000a9a6749f9b/6b2104e22cf17c8aa54d24f3/vFamily_Medical_Plan_-_Policy_provisions_-_Basic_Policy.pdf",
         "scope": "醫療所需的住院例子(iii)英文為cannot，富衛中文作「並不能」，政府中文作「能」。這是例子而非保證理賠。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5311,7 +5311,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/vhis-vfamily-medical-plan/",
         "document_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blte2a20b140f3e838e/6b20f6c25124db03a983c32e/%E9%86%AB%E5%AE%B6%E4%BF%9D%E9%86%AB%E7%99%82%E8%A8%88%E5%8A%83_-_%E4%BF%9D%E5%96%AE%E6%A2%9D%E6%AC%BE_-_%E5%9F%BA%E6%9C%AC%E4%BF%9D%E5%96%AE.pdf",
         "scope": "富衛中文樣本第32頁日症例子與政府同編號中文本不同，不可用作保證住院賠償。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5326,7 +5326,7 @@
         "source_url": "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt764bc98c88d4c3b3/69807a4a02f45cd12418cdf5/vPrime-Medical-Plan-Policy-Provisions.pdf",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt8c00d79426276033/F00045-02-000-05-e.pdf",
         "scope": "HK$16,000自付費版指定危疾豁免表英文寫and/or，與富衛中文同頁對照。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5341,7 +5341,7 @@
         "source_url": "https://www.vhis.gov.hk/en/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-02-000-05-PlanDoc-e.pdf",
         "scope": "HK$16,000自付費版指定危疾豁免表英文寫and/or，與富衛中文同頁對照。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5372,7 +5372,7 @@
         "source_url": "https://www.fwd.com.hk/zh/vhis/vtheone/",
         "document_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt79b8e9c8b6135bc6/Professional-health-assistance-services-vtheone-tc.pdf",
         "scope": "富衛香港至．衛一附選的第三方服務，不屬F00067認可條款。安排、地區、資格及服務費依最新條件。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -5753,7 +5753,7 @@
         "source_url": "https://www.fwd.com.hk/online-insurance/easy-home-insurance/",
         "document_url": "https://bolttechinsurance.hk/brochure/EasyHomeCare.pdf",
         "scope": "香港 易安心家居保（富衛金融分銷／保特保險承保）；保特易安心家居保小冊子 AHEP.B.2024.04（富衛網投）。以實際保單、保障表及批註為準。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9899,7 +9899,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 更衛您醫療計劃 F00015-01-000-03 更衛您醫療計劃，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9914,7 +9914,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00015/F00015-01-000-03-PlanDoc-c.pdf",
         "scope": "香港 更衛您醫療計劃 F00015-01-000-03 更衛您醫療計劃，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -13394,7 +13394,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00032/F00032-01-000-06-StandardPremium-Bilingual.pdf",
         "scope": "香港 更衛您（優越版）醫療計劃 F00032-01-000-06 更衛您（優越版）醫療計劃，認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -13409,7 +13409,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00032/F00032-01-000-06-PlanDoc-c.pdf",
         "scope": "香港 更衛您（優越版）醫療計劃 F00032-01-000-06 更衛您（優越版）醫療計劃，認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16889,7 +16889,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-01-000-05 0 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16904,7 +16904,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-01-000-05-PlanDoc-c.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-01-000-05 0 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16919,7 +16919,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-02-000-05-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-02-000-05 16,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16934,7 +16934,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-02-000-05-PlanDoc-c.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-02-000-05 16,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16949,7 +16949,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-03-000-05-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-03-000-05 25,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16964,7 +16964,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-03-000-05-PlanDoc-c.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-03-000-05 25,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16979,7 +16979,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-04-000-05-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-04-000-05 50,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16994,7 +16994,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-04-000-05-PlanDoc-c.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-04-000-05 50,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -17009,7 +17009,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-05-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-05-000-03 100,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -17024,7 +17024,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-05-000-03-PlanDoc-c.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-05-000-03 100,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -17039,7 +17039,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-06-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-06-000-03 250,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -17054,7 +17054,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00045/F00045-06-000-03-PlanDoc-c.pdf",
         "scope": "香港 尊衛您醫療計劃 F00045-06-000-03 250,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -18299,7 +18299,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-01-000-04-StandardPremium-Bilingual.pdf",
         "scope": "香港 易衛您醫療計劃 F00051-01-000-04 標準，認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -18314,7 +18314,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-01-000-04-PlanDoc-c.pdf",
         "scope": "香港 易衛您醫療計劃 F00051-01-000-04 標準，認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -18329,7 +18329,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-02-000-04-StandardPremium-Bilingual.pdf",
         "scope": "香港 易衛您醫療計劃 F00051-02-000-04 特等，認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -18344,7 +18344,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00051/F00051-02-000-04-PlanDoc-c.pdf",
         "scope": "香港 易衛您醫療計劃 F00051-02-000-04 特等，認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20669,7 +20669,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-01-000-03 標準（0 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20684,7 +20684,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-01-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-01-000-03 標準（0 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20699,7 +20699,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-02-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-02-000-03 標準（25,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20714,7 +20714,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-02-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-02-000-03 標準（25,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20729,7 +20729,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-03-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-03-000-03 標準（40,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20744,7 +20744,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-03-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-03-000-03 標準（40,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20759,7 +20759,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-04-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-04-000-03 標準（80,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20774,7 +20774,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-04-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-04-000-03 標準（80,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20789,7 +20789,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-05-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-05-000-03 標準（120,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20804,7 +20804,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-05-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-05-000-03 標準（120,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20819,7 +20819,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-06-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-06-000-03 標準（250,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20834,7 +20834,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-06-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-06-000-03 標準（250,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20849,7 +20849,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-07-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-07-000-03 標準優越版（0 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20864,7 +20864,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-07-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-07-000-03 標準優越版（0 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20879,7 +20879,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-08-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-08-000-03 標準優越版（25,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20894,7 +20894,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-08-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-08-000-03 標準優越版（25,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20909,7 +20909,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-09-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-09-000-03 標準優越版（40,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20924,7 +20924,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-09-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-09-000-03 標準優越版（40,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20939,7 +20939,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-10-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-10-000-03 標準優越版（80,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20954,7 +20954,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-10-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-10-000-03 標準優越版（80,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20969,7 +20969,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-11-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-11-000-03 標準優越版（120,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20984,7 +20984,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-11-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-11-000-03 標準優越版（120,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20999,7 +20999,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-12-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-12-000-03 標準優越版（250,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21014,7 +21014,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-12-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-12-000-03 標準優越版（250,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21029,7 +21029,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-13-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-13-000-03 特等（0 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21044,7 +21044,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-13-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-13-000-03 特等（0 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21059,7 +21059,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-14-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-14-000-03 特等（25,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21074,7 +21074,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-14-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-14-000-03 特等（25,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21089,7 +21089,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-15-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-15-000-03 特等（40,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21104,7 +21104,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-15-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-15-000-03 特等（40,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21119,7 +21119,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-16-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-16-000-03 特等（80,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21134,7 +21134,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-16-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-16-000-03 特等（80,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21149,7 +21149,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-17-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-17-000-03 特等（120,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21164,7 +21164,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-17-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-17-000-03 特等（120,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21179,7 +21179,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-18-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-18-000-03 特等（250,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21194,7 +21194,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-18-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-18-000-03 特等（250,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21209,7 +21209,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-19-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-19-000-03 優等（0 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21224,7 +21224,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-19-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-19-000-03 優等（0 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21239,7 +21239,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-20-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-20-000-03 優等（25,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21254,7 +21254,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-20-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-20-000-03 優等（25,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21269,7 +21269,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-21-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-21-000-03 優等（40,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21284,7 +21284,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-21-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-21-000-03 優等（40,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21299,7 +21299,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-22-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-22-000-03 優等（80,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21314,7 +21314,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-22-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-22-000-03 優等（80,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21329,7 +21329,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-23-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-23-000-03 優等（120,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21344,7 +21344,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-23-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-23-000-03 優等（120,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21359,7 +21359,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-24-000-03 優等（250,000 港元自付費），認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21374,7 +21374,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-03-PlanDoc-c.pdf",
         "scope": "香港 至．衛一醫療計劃 F00067-24-000-03 優等（250,000 港元自付費），認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21569,7 +21569,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-01-000-02 0 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21584,7 +21584,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-01-000-02 0 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21599,7 +21599,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-02-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-02-000-02 16,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21614,7 +21614,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-02-000-02-PlanDoc-c.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-02-000-02 16,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21629,7 +21629,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-03-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-03-000-02 25,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21644,7 +21644,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-03-000-02-PlanDoc-c.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-03-000-02 25,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21659,7 +21659,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-04-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-04-000-02 50,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21674,7 +21674,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-04-000-02-PlanDoc-c.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-04-000-02 50,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21689,7 +21689,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-05-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-05-000-02 100,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21704,7 +21704,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-05-000-02-PlanDoc-c.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-05-000-02 100,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21719,7 +21719,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-06-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-06-000-02 180,000 港元自付費，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21734,7 +21734,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00069/F00069-06-000-02-PlanDoc-c.pdf",
         "scope": "香港 倍衛您醫療計劃 F00069-06-000-02 180,000 港元自付費，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21749,7 +21749,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-01-000-02 標準（0 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21764,7 +21764,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-01-000-02 標準（0 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21779,7 +21779,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-02-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-02-000-02 標準（16,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21794,7 +21794,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-02-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-02-000-02 標準（16,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21809,7 +21809,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-03-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-03-000-02 標準（25,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21824,7 +21824,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-03-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-03-000-02 標準（25,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21839,7 +21839,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-04-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-04-000-02 標準（50,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21854,7 +21854,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-04-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-04-000-02 標準（50,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21869,7 +21869,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-05-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-05-000-02 標準（100,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21884,7 +21884,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-05-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-05-000-02 標準（100,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21899,7 +21899,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-06-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-06-000-02 標準（250,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21914,7 +21914,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-06-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-06-000-02 標準（250,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21929,7 +21929,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-07-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-07-000-02 特等（0 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21944,7 +21944,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-07-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-07-000-02 特等（0 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21959,7 +21959,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-08-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-08-000-02 特等（16,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21974,7 +21974,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-08-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-08-000-02 特等（16,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -21989,7 +21989,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-09-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-09-000-02 特等（25,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22004,7 +22004,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-09-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-09-000-02 特等（25,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22019,7 +22019,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-10-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-10-000-02 特等（50,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22034,7 +22034,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-10-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-10-000-02 特等（50,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22049,7 +22049,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-11-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-11-000-02 特等（100,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22064,7 +22064,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-11-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-11-000-02 特等（100,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22079,7 +22079,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-12-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-12-000-02 特等（250,000 港元自付費），認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22094,7 +22094,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00070/F00070-12-000-02-PlanDoc-c.pdf",
         "scope": "香港 尊衛您（寰譽版）醫療計劃 F00070-12-000-02 特等（250,000 港元自付費），認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22829,7 +22829,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00072/F00072-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 醫家保醫療計劃 F00072-01-000-02 標準，認可計劃版本於2026年12月16日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -22844,7 +22844,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00072/F00072-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 醫家保醫療計劃 F00072-01-000-02 標準，認可計劃版本於2026年12月16日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26669,7 +26669,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00036/S00036-01-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 確衛您醫療計劃 S00036-01-000-03 ，認可計劃版本於2026年2月2日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26684,7 +26684,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00036/S00036-01-000-03-PlanDoc-c.pdf",
         "scope": "香港 確衛您醫療計劃 S00036-01-000-03 ，認可計劃版本於2026年2月2日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-24"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -48080,9 +48080,9 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt6d8b503a6e2e865f/6a4387571d88ff76ed08cf38/tnc_mytravel_groupdiscount.pdf"
       ],
       "counts": {
-        "literal-match": 145,
+        "literal-match": 174,
         "external-only": 3,
-        "not-found": 26
+        "not-found": 29
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -48504,7 +48504,7 @@
         {
           "kind": "citation",
           "index": 19,
-          "item": "所有計劃均適用：戰爭、內戰、侵略、騷亂、革命、使用軍事力量或政府／軍事奪權不保。",
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
           "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-single.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -49651,6 +49651,294 @@
           "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-zh.pdf#page=24",
           "page": 24,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 147,
+          "item": "現掛雙頁冊：全年費表",
+          "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-current-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 148,
+          "item": "現掛雙頁冊：表價未含徵費",
+          "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-current-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 149,
+          "item": "現掛雙頁冊：年齡、地區與貨幣",
+          "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-current-brochure.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 150,
+          "item": "同行優惠指定平台、期間及折扣率",
+          "source": "/docs/brochures/fwd-mytravel-group-discount-2026.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 151,
+          "item": "承保、徵費及不可合併優惠限制",
+          "source": "/docs/brochures/fwd-mytravel-group-discount-2026.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 152,
+          "item": "同一份保單須多於一名受保人",
+          "source": "/docs/brochures/fwd-mytravel-group-discount-2026.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 153,
+          "item": "所有計劃均適用：富衛現掛雙頁版與單頁價目同為TMT.B.2026.003，前者末頁已更新至鰂魚涌，勿用舊冊上環地址，遞交前應確認最新指示。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-current-brochure.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 154,
+          "item": "所有計劃均適用：富衛現掛雙頁版與單頁價目同為TMT.B.2026.003，前者末頁已更新至鰂魚涌，勿用舊冊上環地址，遞交前應確認最新指示。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-single.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 155,
+          "item": "所有計劃均適用：保單簽發後受保人、離境和屆滿日及目的地等資料不可更改，切勿假設新旅程自動受保。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 156,
+          "item": "所有計劃均適用：旅程期間因不受受保人控制的情況延長至超出保險證書所列期間，可按完成原旅程合理需要自動免費延長最多連續10日。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 157,
+          "item": "所有計劃均適用：同程有多於一份由保特承保的綜合自願旅遊保單，僅採用其中賠償最高的一份。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 158,
+          "item": "所有計劃均適用：全年計劃並非保證續保，公司擬續保時會發通知，按通知交妥保費及文件方續保，條件可能不同。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 159,
+          "item": "所有計劃均適用：單次計劃一經簽發不設退費。全年計劃須書面取消且沒有發生或提出索償，按已受保曆月不超過1、2、3、4個月分別退已繳保費60%、50%、30%、10%，超過4個月不退。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 160,
+          "item": "所有計劃均適用：保特可按最後地址以掛號信提前7日通知取消，可能按比例退還部分保費。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=25",
+          "page": 25,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 161,
+          "item": "所有計劃均適用：索償通知須足以識別受保人，若證明合理地未能依期通知並已盡快通知，不會僅因逾期通知令索償失效。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 162,
+          "item": "所有計劃均適用：公司接獲索償通知後15日內仍未發出索償表格，仍須在交證期限內書面交代損失的發生、性質及程度，所需資料及證明由受保人、索償人或法定代理自費提供。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 163,
+          "item": "所有計劃均適用：一般須於公司須負責的期間終結後60日內交損失證明，未能如期的合理例外仍須盡快補交，最遲不超過損失日起一年。通知及舉證期限受第14條法律最低期限規定限制。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 164,
+          "item": "所有計劃均適用：一般須於公司須負責的期間終結後60日內交損失證明，未能如期的合理例外仍須盡快補交，最遲不超過損失日起一年。通知及舉證期限受第14條法律最低期限規定限制。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 165,
+          "item": "所有計劃均適用：英文條款第13條列，依約提交書面損失證明後60日內不可提起追討保單賠償的訴訟，亦列最遲為規定交證期限起一年。實際法律權利須按適用法律核對。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 166,
+          "item": "所有計劃均適用：死亡賠償付予受保人的遺產，其餘通常付予受保人，緊急醫療運送及遺體運返則按條款直接付服務商。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 167,
+          "item": "所有計劃均適用：意外傷殘的永久性須自意外日起連續維持12個月，期滿時無改善希望。永久完全傷殘須完全無法從事任何業務或有收入工作，原無職業者則須無法履行一般日常職責。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 168,
+          "item": "所有計劃均適用：一般意外事故須在意外後90日內發生，但永久完全傷殘的英文定義另寫自意外日起90日開始，兩處用語不同，起算邊界請向保特確認。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 169,
+          "item": "所有計劃均適用：一般意外事故須在意外後90日內發生，但永久完全傷殘的英文定義另寫自意外日起90日開始，兩處用語不同，起算邊界請向保特確認。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 170,
+          "item": "條款對照：永久、永久完全傷殘與90日事故規定並讀",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 171,
+          "item": "特選計劃：家居物品損失須向香港警方報案及取得報告，第17.2.3條把損失後24小時與旅程後回港並列，起算點未明，請即通知保特確認，勿假設可待回港後才處理；頭等計劃：家居物品損失須向香港警方報案及取得報告，第17.2.3條把損失後24小時與旅程後回港並列，起算點未明，請即通知保特確認，勿假設可待回港後才處理。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 172,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 173,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 174,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 175,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=26",
+          "page": 26,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 176,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=26",
+          "page": 26,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 177,
+          "item": "所有計劃均適用：投保後至離境日前有新的醫療或牙科事件，或整體健康狀況轉差，必須通知保特，否則相關後果可能不保。保特可覆核、撤回或修訂保障，新限制令你不能展開原定旅程時可按第12節提出取消旅程索償，並非保證獲賠。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 178,
+          "item": "所有計劃均適用：投保後至離境日前有新的醫療或牙科事件，或整體健康狀況轉差，必須通知保特，否則相關後果可能不保。保特可覆核、撤回或修訂保障，新限制令你不能展開原定旅程時可按第12節提出取消旅程索償，並非保證獲賠。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=27",
+          "page": 27,
+          "status": "not-found",
           "flags": []
         }
       ]
@@ -65932,9 +66220,9 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt6d8b503a6e2e865f/6a4387571d88ff76ed08cf38/tnc_mytravel_groupdiscount.pdf"
       ],
       "counts": {
-        "literal-match": 170,
+        "literal-match": 175,
         "external-only": 3,
-        "not-found": 6
+        "not-found": 21
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -66356,7 +66644,7 @@
         {
           "kind": "citation",
           "index": 19,
-          "item": "所有計劃均適用：戰爭、內戰、侵略、騷亂、革命、使用軍事力量或政府／軍事奪權不保。",
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
           "source": "/docs/brochures/fwd-mytravel-tmt-b-2026-003-single.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -67548,6 +67836,186 @@
           "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=21",
           "page": 21,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 152,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 153,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=26",
+          "page": 26,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 154,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 155,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=26",
+          "page": 26,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 156,
+          "item": "所有計劃均適用：英文主要不保第1.18項列戰爭、內戰、侵略、起義、革命、使用軍事力量或政府／軍事奪權，中文寫「騷亂」。第1.20項另列收到暴亂或內亂等警告後未採取合理預防措施，須與個別保障如第14節的突發改道原因並讀，不能視為一切騷亂必賠或全不保。中英有異按英文。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=26",
+          "page": 26,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 157,
+          "item": "所有計劃均適用：投保後至離境日前有新的醫療或牙科事件，或整體健康狀況轉差，必須通知保特，否則相關後果可能不保。保特可覆核、撤回或修訂保障，新限制令你不能展開原定旅程時可按第12節提出取消旅程索償，並非保證獲賠。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=27",
+          "page": 27,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 158,
+          "item": "所有計劃均適用：投保後至離境日前有新的醫療或牙科事件，或整體健康狀況轉差，必須通知保特，否則相關後果可能不保。保特可覆核、撤回或修訂保障，新限制令你不能展開原定旅程時可按第12節提出取消旅程索償，並非保證獲賠。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=27",
+          "page": 27,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 159,
+          "item": "所有計劃均適用：入院按金為在外地因傷病無法支付所需按金時的保證或墊款，超過指定金額的部分除非屬第1項受保範圍，否則須自行承擔。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=10",
+          "page": 10,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 160,
+          "item": "特選計劃：現金等因搶劫、爆竊或盜竊直接損失，須於24小時內向當地警方報案並附報告；頭等計劃：現金等因搶劫、爆竊或盜竊直接損失，須於24小時內向當地警方報案並附報告。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=15",
+          "page": 15,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 161,
+          "item": "特選計劃：證件因搶劫、爆竊或盜竊而損失，須在24小時內報警並附報告，必要交通及住宿不得升級；頭等計劃：證件因搶劫、爆竊或盜竊而損失，須在24小時內報警並附報告，必要交通及住宿不得升級。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=15",
+          "page": 15,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 162,
+          "item": "特選計劃：旅程延誤限天災、惡劣天氣、機件故障、騎劫或公共運輸工具僱員罷工等指明原因，延誤須逾連續6小時；頭等計劃：旅程延誤限天災、惡劣天氣、機件故障、騎劫或公共運輸工具僱員罷工等指明原因，延誤須逾連續6小時。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=16",
+          "page": 16,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 163,
+          "item": "特選計劃：中文第11.1項寫抵達目的地後超過連續6小時，英文為至少6小時，以英文為準，恰好6小時請先確認；頭等計劃：中文第11.1項寫抵達目的地後超過連續6小時，英文為至少6小時，以英文為準，恰好6小時請先確認。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=17",
+          "page": 17,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 164,
+          "item": "特選計劃：縮短旅程須因指定原因終止行程並返港，限未使用亦不獲發還的費用；頭等計劃：縮短旅程須因指定原因終止行程並返港，限未使用亦不獲發還的費用。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=19",
+          "page": 19,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 165,
+          "item": "特選計劃：改道限指定突發罷工、暴亂、內亂、天災或惡劣天氣引致，限到達原定目的地所需合理額外交通及住宿；頭等計劃：改道限指定突發罷工、暴亂、內亂、天災或惡劣天氣引致，限到達原定目的地所需合理額外交通及住宿。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=19",
+          "page": 19,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 166,
+          "item": "特選計劃：遭直系親屬或旅伴以外的人偷卡，24小時內報警及通知發卡行，兩者均須書面證明；頭等計劃：遭直系親屬或旅伴以外的人偷卡，24小時內報警及通知發卡行，兩者均須書面證明。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=20",
+          "page": 20,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 167,
+          "item": "特選計劃：家居物品限旅程中香港主要居所被爆竊或火災，須警方書面證明，按折舊或維修費等條件處理；頭等計劃：家居物品限旅程中香港主要居所被爆竊或火災，須警方書面證明，按折舊或維修費等條件處理。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=20",
+          "page": 20,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 168,
+          "item": "特選計劃：缺席活動限突發身故或具合資格醫生證明的指明傷病，受投保後及原定旅程30日期限等規定約束，旅行團原有活動除外；頭等計劃：缺席活動限突發身故或具合資格醫生證明的指明傷病，受投保後及原定旅程30日期限等規定約束，旅行團原有活動除外。",
+          "source": "/docs/brochures/bolttech-mytravel-tmt-2026-003-en.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 169,
+          "item": "特選計劃：運動器材須有承運人或警方書面證明，按維修與更換費較低者，受原購價及每年20%折舊限制；頭等計劃：運動器材須有承運人或警方書面證明，按維修與更換費較低者，受原購價及每年20%折舊限制。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=21",
+          "page": 21,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 170,
+          "item": "特選計劃：旅程延誤的寵物寄養中文寫抵港延誤至少24小時，英文寫超過24小時，以英文為準；頭等計劃：旅程延誤的寵物寄養中文寫抵港延誤至少24小時，英文寫超過24小時，以英文為準。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=22",
+          "page": 22,
+          "status": "not-found",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 171,
+          "item": "所有計劃均適用：COVID-19醫療延伸須有書面測試報告並符合旅遊建議等，條文指第1.8項不適用，惟疫情除外列於第1.7項，適用範圍請向保特核實。",
+          "source": "/docs/brochures/fwd-mytravel-tmt-c-2026-003-202610-zh.pdf#page=8",
+          "page": 8,
+          "status": "not-found",
           "flags": []
         }
       ]
@@ -228374,7 +228842,7 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/bltf78000a9a6749f9b/6b2104e22cf17c8aa54d24f3/vFamily_Medical_Plan_-_Policy_provisions_-_Basic_Policy.pdf"
       ],
       "counts": {
-        "literal-match": 4049
+        "literal-match": 4130
       },
       "reused_quote_claims": 1974,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -268765,6 +269233,735 @@
           "item": "遞交投保申請文件時不察覺及理應不察覺的前提，接下頁年度賠償表。",
           "source": "/docs/brochures/vhis-s00036-01-000-03-zh.pdf#page=25",
           "page": 25,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1959,
+          "item": "醫家保醫療計劃 F00072：子女之家添守護選項須於投保時另選，不屬認可計劃，該選項的保費不符合稅務扣減，亦不享個人或額外無索償保費折扣。",
+          "source": "/docs/brochures/fwd-f00072-pmh260ac2612.pdf#page=44",
+          "page": 44,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1960,
+          "item": "確衛您醫療計劃 S00036：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-s00036-01-000-03-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1961,
+          "item": "更衛您醫療計劃 F00015：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00015-01-000-03-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1962,
+          "item": "更衛您（優越版）醫療計劃 F00032：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00032-01-000-06-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1963,
+          "item": "易衛您醫療計劃 F00051：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00051-01-000-04-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1964,
+          "item": "至．衛一醫療計劃 F00067：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1965,
+          "item": "倍衛您醫療計劃 F00069：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00069-01-000-02-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1966,
+          "item": "尊衛您（寰譽版）醫療計劃 F00070：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00070-01-000-02-zh.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1967,
+          "item": "條款對照：中風復康治療（F00067-01-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1968,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-01-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1969,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-01-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1970,
+          "item": "至．衛一醫療計劃 F00067：第三期臨床試驗藥須經實驗室測試，試驗須獲美國 FDA、歐洲 EMA、中國 NMPA、香港衛生署、澳門衛生局或台灣 TFDA 其中之一批准，用藥地研究倫理委員會亦須批准並經初審認為治療有效。",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1971,
+          "item": "條款對照：中風復康治療（F00067-02-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-02-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1972,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-02-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-02-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1973,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-02-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-02-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1974,
+          "item": "條款對照：中風復康治療（F00067-03-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-03-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1975,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-03-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-03-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1976,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-03-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-03-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1977,
+          "item": "條款對照：中風復康治療（F00067-04-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-04-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1978,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-04-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-04-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1979,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-04-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-04-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1980,
+          "item": "條款對照：中風復康治療（F00067-05-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-05-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1981,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-05-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-05-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1982,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-05-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-05-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1983,
+          "item": "條款對照：中風復康治療（F00067-06-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-06-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1984,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-06-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-06-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1985,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-06-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-06-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1986,
+          "item": "條款對照：中風復康治療（F00067-07-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-07-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1987,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-07-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-07-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1988,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-07-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-07-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1989,
+          "item": "條款對照：中風復康治療（F00067-08-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-08-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1990,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-08-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-08-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1991,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-08-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-08-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1992,
+          "item": "條款對照：中風復康治療（F00067-09-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-09-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1993,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-09-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-09-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1994,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-09-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-09-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1995,
+          "item": "條款對照：中風復康治療（F00067-10-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-10-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1996,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-10-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-10-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1997,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-10-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-10-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1998,
+          "item": "條款對照：中風復康治療（F00067-11-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-11-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 1999,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-11-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-11-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2000,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-11-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-11-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2001,
+          "item": "條款對照：中風復康治療（F00067-12-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-12-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2002,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-12-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-12-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2003,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-12-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-12-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2004,
+          "item": "條款對照：中風復康治療（F00067-13-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-13-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2005,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-13-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-13-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2006,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-13-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-13-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2007,
+          "item": "條款對照：中風復康治療（F00067-14-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-14-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2008,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-14-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-14-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2009,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-14-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-14-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2010,
+          "item": "條款對照：中風復康治療（F00067-15-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-15-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2011,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-15-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-15-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2012,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-15-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-15-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2013,
+          "item": "條款對照：中風復康治療（F00067-16-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-16-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2014,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-16-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-16-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2015,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-16-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-16-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2016,
+          "item": "條款對照：中風復康治療（F00067-17-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-17-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2017,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-17-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-17-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2018,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-17-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-17-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2019,
+          "item": "條款對照：中風復康治療（F00067-18-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-18-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2020,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-18-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-18-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2021,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-18-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-18-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2022,
+          "item": "條款對照：中風復康治療（F00067-19-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-19-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2023,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-19-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-19-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2024,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-19-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-19-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2025,
+          "item": "條款對照：中風復康治療（F00067-20-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-20-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2026,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-20-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-20-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2027,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-20-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-20-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2028,
+          "item": "條款對照：中風復康治療（F00067-21-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-21-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2029,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-21-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-21-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2030,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-21-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-21-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2031,
+          "item": "條款對照：中風復康治療（F00067-22-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-22-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2032,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-22-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-22-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2033,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-22-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-22-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2034,
+          "item": "條款對照：中風復康治療（F00067-23-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-23-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2035,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-23-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-23-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2036,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-23-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-23-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2037,
+          "item": "條款對照：中風復康治療（F00067-24-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-24-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2038,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-24-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-24-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 2039,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-24-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-24-000-03-zh.pdf#page=51",
+          "page": 51,
           "status": "literal-match",
           "flags": []
         }
@@ -340609,7 +341806,7 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00067/F00067-24-000-03-PlanDoc-c.pdf"
       ],
       "counts": {
-        "literal-match": 1802
+        "literal-match": 1876
       },
       "reused_quote_claims": 973,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -358777,6 +359974,672 @@
           "page": 69,
           "status": "literal-match",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 822,
+          "item": "至．衛一醫療計劃 F00067：中英文條款同為正式版本，效力相同，兩者有歧義時須按較有利保單持有人的詮釋處理。",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 823,
+          "item": "條款對照：中風復康治療（F00067-01-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 824,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-01-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 825,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-01-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 826,
+          "item": "至．衛一醫療計劃 F00067：第三期臨床試驗藥須經實驗室測試，試驗須獲美國 FDA、歐洲 EMA、中國 NMPA、香港衛生署、澳門衛生局或台灣 TFDA 其中之一批准，用藥地研究倫理委員會亦須批准並經初審認為治療有效。",
+          "source": "/docs/brochures/vhis-f00067-01-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 827,
+          "item": "條款對照：中風復康治療（F00067-02-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-02-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 828,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-02-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-02-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 829,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-02-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-02-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 830,
+          "item": "條款對照：中風復康治療（F00067-03-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-03-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 831,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-03-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-03-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 832,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-03-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-03-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 833,
+          "item": "條款對照：中風復康治療（F00067-04-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-04-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 834,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-04-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-04-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 835,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-04-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-04-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 836,
+          "item": "條款對照：中風復康治療（F00067-05-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-05-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 837,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-05-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-05-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 838,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-05-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-05-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 839,
+          "item": "條款對照：中風復康治療（F00067-06-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-06-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 840,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-06-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-06-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 841,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-06-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-06-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 842,
+          "item": "條款對照：中風復康治療（F00067-07-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-07-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 843,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-07-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-07-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 844,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-07-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-07-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 845,
+          "item": "條款對照：中風復康治療（F00067-08-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-08-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 846,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-08-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-08-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 847,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-08-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-08-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 848,
+          "item": "條款對照：中風復康治療（F00067-09-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-09-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 849,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-09-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-09-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 850,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-09-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-09-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 851,
+          "item": "條款對照：中風復康治療（F00067-10-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-10-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 852,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-10-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-10-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 853,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-10-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-10-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 854,
+          "item": "條款對照：中風復康治療（F00067-11-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-11-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 855,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-11-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-11-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 856,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-11-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-11-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 857,
+          "item": "條款對照：中風復康治療（F00067-12-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-12-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 858,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-12-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-12-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 859,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-12-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-12-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 860,
+          "item": "條款對照：中風復康治療（F00067-13-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-13-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 861,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-13-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-13-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 862,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-13-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-13-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 863,
+          "item": "條款對照：中風復康治療（F00067-14-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-14-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 864,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-14-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-14-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 865,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-14-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-14-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 866,
+          "item": "條款對照：中風復康治療（F00067-15-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-15-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 867,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-15-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-15-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 868,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-15-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-15-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 869,
+          "item": "條款對照：中風復康治療（F00067-16-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-16-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 870,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-16-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-16-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 871,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-16-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-16-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 872,
+          "item": "條款對照：中風復康治療（F00067-17-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-17-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 873,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-17-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-17-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 874,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-17-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-17-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 875,
+          "item": "條款對照：中風復康治療（F00067-18-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-18-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 876,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-18-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-18-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 877,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-18-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-18-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 878,
+          "item": "條款對照：中風復康治療（F00067-19-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-19-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 879,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-19-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-19-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 880,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-19-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-19-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 881,
+          "item": "條款對照：中風復康治療（F00067-20-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-20-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 882,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-20-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-20-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 883,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-20-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-20-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 884,
+          "item": "條款對照：中風復康治療（F00067-21-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-21-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 885,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-21-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-21-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 886,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-21-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-21-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 887,
+          "item": "條款對照：中風復康治療（F00067-22-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-22-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 888,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-22-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-22-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 889,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-22-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-22-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 890,
+          "item": "條款對照：中風復康治療（F00067-23-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-23-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 891,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-23-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-23-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 892,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-23-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-23-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 893,
+          "item": "條款對照：中風復康治療（F00067-24-000-03） · 復發合併期",
+          "source": "/docs/brochures/vhis-f00067-24-000-03-zh.pdf#page=50",
+          "page": 50,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 894,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-24-000-03） · 癌症分期、評估與住院範圍",
+          "source": "/docs/brochures/vhis-f00067-24-000-03-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 895,
+          "item": "條款對照：第三期臨床試驗藥物賠償（F00067-24-000-03） · 藥物及審批條件",
+          "source": "/docs/brochures/vhis-f00067-24-000-03-zh.pdf#page=51",
+          "page": 51,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -366331,7 +368194,7 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt8ac33224423c4c9a/6ab22c773a3831071c72386f/%E6%99%BA%E5%93%A1%E5%96%84%E9%86%AB%E7%99%82%E4%BF%9D%E9%9A%AA%E6%96%B9%E6%A1%88_%E8%97%8D%E6%B5%B7%E7%AD%96%E7%95%A52.0%E6%8E%A8%E5%BB%A3%E5%84%AA%E6%83%A0%E5%96%AE%E5%BC%B5_DTC_31Dec.pdf"
       ],
       "counts": {
-        "literal-match": 130,
+        "literal-match": 143,
         "not-found": 3
       },
       "reused_quote_claims": 0,
@@ -367339,7 +369202,7 @@
         {
           "kind": "citation",
           "index": 76,
-          "item": "所有計劃均適用：2026年8月8日至12月31日指定渠道安排另設條件：下次生日56歲或以下，僱員最近連續受僱12個月、正常在職、現有團體住院醫保及有效團保卡。子女另須受保於該團保、在認可主流課程連續就讀滿12個月，僱員須先成功投保；只適用合資格者。",
+          "item": "所有計劃均適用：2026年8月8日至12月31日指定渠道安排另設條件：下次生日56歲或以下，僱員最近連續受僱12個月、正常在職及履行職務、現有團體住院醫保及有效團保卡。子女另須受保於該團保、在認可主流課程連續就讀滿12個月，以僱員申請獲批為前提。須通過財務需要分析，保單須於2027年2月28日或之前繕發。",
           "source": "/docs/brochures/fwd-eboost-channel-offer-20261231.pdf#page=2",
           "page": 2,
           "status": "not-found",
@@ -367531,6 +369394,123 @@
           "item": "條款對照：手術室費 · 包括治療室及康復室；個別收費的額外手術用具、儀器及裝置按雜項開支處理",
           "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=29",
           "page": 29,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "條款對照：復康中心定義及連續逗留時間",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "條款對照：復康中心定義及連續逗留時間",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=48",
+          "page": 48,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "條款對照：身故保障的自殺除外限制及退款扣減",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "條款對照：意外身故的事故定義",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=41",
+          "page": 41,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 102,
+          "item": "所有計劃均適用：身故索償時，保單權益人應能提供的文件由其付費。交齊後富衛為核實索償再要求的額外證明等由富衛付費。",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=34",
+          "page": 34,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 103,
+          "item": "所有計劃均適用：如因寬限期滿仍欠費或富衛不再獲授權承保而終止，終止前已因該傷病住院或接受訂明非手術癌症治療，該次合資格費用按終止前一日條款延續至出院、完成治療或終止後第30日，以適用的較早者為準。富衛可扣起欠繳保費。",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 104,
+          "item": "所有計劃均適用：如因寬限期滿仍欠費或富衛不再獲授權承保而終止，終止前已因該傷病住院或接受訂明非手術癌症治療，該次合資格費用按終止前一日條款延續至出院、完成治療或終止後第30日，以適用的較早者為準。富衛可扣起欠繳保費。",
+          "source": "/docs/brochures/fwd-ebeyond-ebms-v072026h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 105,
+          "item": "所有計劃均適用：一般途徑的合資格成員可免健康核保。團保已承保的已有病症，在該合資格團保連續受保滿12個月可延續保障，原有除外限制仍適用。",
+          "source": "/docs/brochures/fwd-ebeyond-eboost-202609-tc.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 106,
+          "item": "所有計劃均適用：2026年8月8日至12月31日指定渠道安排另設條件：下次生日56歲或以下，僱員最近連續受僱12個月、正常在職及履行職務、現有團體住院醫保及有效團保卡。子女另須受保於該團保、在認可主流課程連續就讀滿12個月，以僱員申請獲批為前提。須通過財務需要分析，保單須於2027年2月28日或之前繕發。",
+          "source": "/docs/brochures/fwd-eboost-channel-offer-20261231.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 107,
+          "item": "所有計劃均適用：2026年8月8日至12月31日指定渠道安排另設條件：下次生日56歲或以下，僱員最近連續受僱12個月、正常在職及履行職務、現有團體住院醫保及有效團保卡。子女另須受保於該團保、在認可主流課程連續就讀滿12個月，以僱員申請獲批為前提。須通過財務需要分析，保單須於2027年2月28日或之前繕發。",
+          "source": "/docs/brochures/fwd-eboost-channel-offer-20261231.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 108,
+          "item": "計劃B（標準半私家房）：官方理賠例子：醫療費 HK$220,000，先扣自付 HK$60,000 再乘90%為 HK$144,000。團保已賠 HK$140,000，剩 HK$80,000。兩者取低，智．升賠 HK$80,000。此例另符合降房現金資格，10日共 HK$8,000，並非每宗都有。",
+          "source": "/docs/brochures/fwd-ebeyond-eboost-202609-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 109,
+          "item": "計劃B（標準半私家房）：官方理賠例子：醫療費 HK$220,000，先扣自付 HK$60,000 再乘90%為 HK$144,000。團保已賠 HK$140,000，剩 HK$80,000。兩者取低，智．升賠 HK$80,000。此例另符合降房現金資格，10日共 HK$8,000，並非每宗都有。",
+          "source": "/docs/brochures/fwd-ebeyond-eboost-202609-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 110,
+          "item": "計劃B（標準半私家房）：官方理賠例子：醫療費 HK$220,000，先扣自付 HK$60,000 再乘90%為 HK$144,000。團保已賠 HK$140,000，剩 HK$80,000。兩者取低，智．升賠 HK$80,000。此例另符合降房現金資格，10日共 HK$8,000，並非每宗都有。",
+          "source": "/docs/brochures/fwd-ebeyond-eboost-202609-tc.pdf#page=9",
+          "page": 9,
           "status": "literal-match",
           "flags": []
         }
@@ -389723,7 +391703,7 @@
         "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt002d8a5f64dda932/6367183ad6627030068e29ba/noble-term-product-brochure-tc.pdf"
       ],
       "counts": {
-        "literal-match": 67,
+        "literal-match": 75,
         "no-text": 23,
         "external-only": 2
       },
@@ -389967,7 +391947,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "條款對照：特等同樣適用：保單生效且終結日前身故，按最新基本保額100%扣總欠款，未指定付款方式則一筆過，月繳另須留意該保單年度未繳保費。",
+          "item": "條款對照：特等同樣適用：保單生效且終結日前身故，按最新基本保額扣總欠款，未指定付款方式則一筆過，如非年繳，須扣除身故當個保單年度未繳的保費。",
           "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -390030,7 +392010,7 @@
         {
           "kind": "citation",
           "index": 7,
-          "item": "條款對照：特等同樣適用：終結日係緊接100歲生日前嘅保單週年日，保單生效、被保人在生及按期付費等條件下可免可保證明續保，唔代表保費一直不變。",
+          "item": "條款對照：特等同樣適用：終結日係緊接100歲生日前嘅保單週年日，保單生效、被保人在生及按期付費等條件下可免可保證明續保，每個1年或10年續保期內費率保證不變，但下期續保費率不保證。",
           "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -390057,7 +392037,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "條款對照：特等同樣適用：註冊專業醫生證明非常可能12個月內身故並獲富衛接受，可預支最新保額扣總欠款，每人富衛所有保單合計最多HK$16,000,000，保額及保費相應下調，保額歸零即終止，非額外一筆危疾賠償。",
+          "item": "條款對照：特等同樣適用：註冊專業醫生證明非常可能12個月內身故並獲富衛接受，可預支最新保額扣總欠款，每人富衛所有保單合計最多HK$16,000,000，非年繳須扣除支付預支時該保單年度未繳的保費，保額及保費相應下調，保額歸零即終止，非額外一筆危疾賠償。",
           "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -390102,7 +392082,7 @@
         {
           "kind": "citation",
           "index": 15,
-          "item": "條款對照：特等同樣適用：生效1年後、下次生日55歲或以下，合法註冊結婚、親生子女出生、合法領養子女、於香港買入住宅物業或學士或以上畢業後1年內獲聘全職等事件90日內書面申請及舉證，可免可保證明另付費加購附約，系列每人共限3次，受核保條件、已預支、傷殘或危疾索償等限制。",
+          "item": "條款對照：特等同樣適用：生效1年後、下次生日55歲或以下，合法註冊結婚、親生子女出生、合法領養子女、於香港買入住宅物業或學士或以上畢業後1年內獲聘全職等事件90日內書面申請及舉證，可免可保證明另付費加購附約，系列每人共限3次，另須符合特別條件或加費簽發的核保限制，未曾獲預支身故權益，亦受富衛同一被保人的永久完全傷殘或危疾相關索償限制。",
           "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -390129,7 +392109,7 @@
         {
           "kind": "citation",
           "index": 18,
-          "item": "條款對照：特等同樣適用：緊接70歲生日前嘅保單週年日之前，可書面申請免可保證明轉指定永久性壽險，須仍在生、保單有效、未曾獲預支身故賠償及符合新計劃限額等，保費另定。",
+          "item": "條款對照：特等同樣適用：緊接70歲生日前嘅保單週年日之前，可書面申請免可保證明轉指定永久性壽險，須仍在生、保單有效、未曾獲預支身故賠償及符合新計劃限額等，保費另定，原保單的特別條件或加費條款亦會沿用。",
           "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=14",
           "page": 14,
           "status": "literal-match",
@@ -390555,6 +392535,78 @@
           "item": "條款對照：承譽保障年期 · 最初10／20年保費結構及之後逐年續保",
           "source": "/docs/brochures/fwd-noble-term-pmh139ac2101-tc.pdf#page=4",
           "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "條款對照：本期保證與續保時重新定價的分別",
+          "source": "/docs/brochures/fwd-myterm-plus-standard-policy-v052023h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "條款對照：本期保證與續保時重新定價的分別",
+          "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "條款對照：預支身故權益及未繳保費扣減",
+          "source": "/docs/brochures/fwd-myterm-plus-standard-policy-v052023h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "條款對照：預支身故權益及未繳保費扣減",
+          "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "條款對照：特等：非年繳時的年度未繳保費扣減規則",
+          "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "條款對照：特等：非年繳時的年度未繳保費扣減規則",
+          "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "條款對照：轉換後的條件、保費及部分轉換",
+          "source": "/docs/brochures/fwd-myterm-plus-standard-policy-v052023h-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "條款對照：轉換後的條件、保費及部分轉換",
+          "source": "/docs/brochures/fwd-myterm-plus-superior-policy-v052023h-tc.pdf#page=14",
+          "page": 14,
           "status": "literal-match",
           "flags": []
         }
@@ -399855,7 +401907,7 @@
         "https://www.fwdlife.hk/tc/support-claims/critical-illness/"
       ],
       "counts": {
-        "literal-match": 190,
+        "literal-match": 206,
         "external-only": 9
       },
       "reused_quote_claims": 0,
@@ -400854,7 +402906,7 @@
         {
           "kind": "citation",
           "index": 66,
-          "item": "自主揀升級計劃：癌症、急性心肌梗塞或中風，初確診後存活最少14天，賠現有保額100%一次，連早期等疾病賠償累計至原有保額100%，不與身故同付，另有首90天限制。",
+          "item": "自主揀升級計劃：癌症、急性心肌梗塞或中風，初確診後存活最少14天，賠現有保額100%一次，連早期等疾病賠償累計至原有保額100%，不與身故同付，首90曆日另有限制，完全且直接由意外引起而無其他成因可例外。",
           "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=33",
           "page": 33,
           "status": "literal-match",
@@ -400863,7 +402915,7 @@
         {
           "kind": "citation",
           "index": 67,
-          "item": "自主揀二合一計劃：癌症、急性心肌梗塞或中風，初確診後存活最少14天，賠現有保額100%一次，連早期等疾病賠償累計至原有保額100%，不與身故同付，另有首90天限制。",
+          "item": "自主揀二合一計劃：癌症、急性心肌梗塞或中風，初確診後存活最少14天，賠現有保額100%一次，連早期等疾病賠償累計至原有保額100%，不與身故同付，首90曆日另有限制，完全且直接由意外引起而無其他成因可例外。",
           "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=75",
           "page": 75,
           "status": "literal-match",
@@ -400899,7 +402951,7 @@
         {
           "kind": "citation",
           "index": 71,
-          "item": "自主揀升級計劃：指定器官確診並存活14天，預支原有保額35%，每人定期危疾系列每宗上限HK$400,000且不超過現有保額，可再索償不同器官，左右算同一器官，會減低其後保障和保費。",
+          "item": "自主揀升級計劃：指定器官確診並存活14天，預支原有保額35%，每人定期危疾系列每宗上限HK$400,000且不超過現有保額，可再索償不同器官，左右算同一器官，會減低其後保障和保費，同病多個狀況或同日同一對器官多個狀況，按三大病與此權益只付最高一項，累計以原有保額100%為限。",
           "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=33",
           "page": 33,
           "status": "literal-match",
@@ -400908,7 +402960,7 @@
         {
           "kind": "citation",
           "index": 72,
-          "item": "自主揀二合一計劃：指定器官確診並存活14天，預支原有保額35%，每人定期危疾系列每宗上限HK$400,000且不超過現有保額，可再索償不同器官，左右算同一器官，會減低其後保障和保費。",
+          "item": "自主揀二合一計劃：指定器官確診並存活14天，預支原有保額35%，每人定期危疾系列每宗上限HK$400,000且不超過現有保額，可再索償不同器官，左右算同一器官，會減低其後保障和保費，同病多個狀況或同日同一對器官多個狀況，按三大病與此權益只付最高一項，累計以原有保額100%為限。",
           "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=75",
           "page": 75,
           "status": "literal-match",
@@ -401650,6 +403702,150 @@
           "source": "https://www.fwdlife.hk/tc/support-claims/critical-illness/",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 155,
+          "item": "條款對照：特定危疾的累計及確診年齡限制",
+          "source": "/docs/brochures/critical-illness-fwd-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 156,
+          "item": "條款對照：嚴重疾病的指定限額及年齡限制",
+          "source": "/docs/brochures/critical-illness-fwd-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 157,
+          "item": "條款對照：嚴重疾病的指定限額及年齡限制",
+          "source": "/docs/brochures/critical-illness-fwd-hk.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 158,
+          "item": "條款對照：父母或配偶附約終止、權益人及年齡",
+          "source": "/docs/brochures/critical-illness-fwd-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 159,
+          "item": "條款對照：父母或配偶附約終止、權益人及年齡",
+          "source": "/docs/brochures/critical-illness-fwd-hk.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 160,
+          "item": "條款對照：三個保障級別的90日限制及意外例外",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 161,
+          "item": "條款對照：三個保障級別的90日限制及意外例外",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=33",
+          "page": 33,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 162,
+          "item": "條款對照：三個保障級別的90日限制及意外例外",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=75",
+          "page": 75,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 163,
+          "item": "條款對照：續保期內非保證及續保定價",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 164,
+          "item": "條款對照：續保期內非保證及續保定價",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 165,
+          "item": "條款對照：二合一調整、通知及終止條件",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=73",
+          "page": 73,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 166,
+          "item": "條款對照：跟進門診須已支付相關住院或手術權益",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=78",
+          "page": 78,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 167,
+          "item": "共同條款（自主揀標準計劃、自主揀升級計劃、自主揀二合一計劃）：欠費失效後一年內可書面申請復效，須證明仍符合受保資格及補繳保費連息和欠付徵費，富衛可拒絕或調整條款，獲批亦只由復效日起再生效。",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 168,
+          "item": "共同條款（自主揀標準計劃、自主揀升級計劃、自主揀二合一計劃）：欠費失效後一年內可書面申請復效，須證明仍符合受保資格及補繳保費連息和欠付徵費，富衛可拒絕或調整條款，獲批亦只由復效日起再生效。",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=32",
+          "page": 32,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 169,
+          "item": "共同條款（自主揀標準計劃、自主揀升級計劃、自主揀二合一計劃）：欠費失效後一年內可書面申請復效，須證明仍符合受保資格及補繳保費連息和欠付徵費，富衛可拒絕或調整條款，獲批亦只由復效日起再生效。",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=73",
+          "page": 73,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 170,
+          "item": "共同條款（自主揀標準計劃、自主揀升級計劃、自主揀二合一計劃）：欠費失效後一年內可書面申請復效，須證明仍符合受保資格及補繳保費連息和欠付徵費，富衛可拒絕或調整條款，獲批亦只由復效日起再生效。",
+          "source": "/docs/brochures/fwd-mycover-policy-v092021h-tc.pdf#page=74",
+          "page": 74,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -414902,8 +417098,8 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blte32110ac62806af5/625ebdca058af94c8ab63819/MySafe-Accident-Protection-Plan-Policy-Provisions-Double.pdf"
       ],
       "counts": {
-        "no-text": 48,
-        "literal-match": 22,
+        "no-text": 51,
+        "literal-match": 23,
         "external-only": 5
       },
       "reused_quote_claims": 0,
@@ -415164,7 +417360,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "條款對照：更心安計劃：須純粹因意外而完全及永久不能從事與學歷、訓練或經驗相稱的任何有薪職業或專業，意外時無職業則須不能再擔任日常任何工作。",
+          "item": "條款對照：更心安計劃：須純粹因意外而完全及永久不能從事與學歷、訓練或經驗相稱的任何受薪或營利工作，意外時無職業則須完全及永久無法擔任日常任何工作。",
           "source": "/docs/brochures/fwd-mysafe-msa2-v032022h-tc.pdf#page=27",
           "page": 27,
           "status": "no-text",
@@ -415582,6 +417778,42 @@
           "source": "/docs/brochures/fwd-mysafe-msa2-v032022h-tc.pdf#page=9",
           "page": 9,
           "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "條款對照：更心安計劃：英文第(iv)項明列行人身份，與持牌交通工具的繳費乘客條件分開。",
+          "source": "/docs/brochures/fwd-mysafe-accident-policy.pdf#page=15",
+          "page": 15,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：意外死亡及斷肢表各項須於意外後180日內發生，事故時保單須有效，按表計算並以投保額餘額為限。",
+          "source": "/docs/brochures/fwd-mysafe-msa1-v032022h-tc.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "所有計劃均適用：意外死亡及斷肢表各項須於意外後180日內發生，事故時保單須有效，按表計算並以投保額餘額為限。",
+          "source": "/docs/brochures/fwd-mysafe-msa2-v032022h-tc.pdf#page=8",
+          "page": 8,
+          "status": "no-text",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "所有計劃均適用：保費不隨下次生日年齡遞增，但非保證，索償經驗及續保率等因素可能令保費大幅上調。到期後30天寬限期屆滿仍未付款，保單由首次欠繳到期日起終止。",
+          "source": "/docs/brochures/fwd-mysafe-pmh168bc2401-tc.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -439372,7 +441604,7 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blta5a6898949266ceb/64cb889670c326b1df78768f/tnc_petcare_20pet.pdf"
       ],
       "counts": {
-        "literal-match": 104,
+        "literal-match": 111,
         "external-only": 2
       },
       "reused_quote_claims": 0,
@@ -439516,7 +441748,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "計劃2：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議；計劃3：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議。",
+          "item": "計劃2：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決；計劃3：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決。",
           "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -440329,6 +442561,69 @@
           "item": "所有計劃均適用：保單列明爭議須先仲裁並取得裁決才可訴訟。如公司否認賠償責任，從該日起12個曆月內未按約提交仲裁，按該條文視作放棄索償。",
           "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=11",
           "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "條款對照：按一般條件VII(h)，並非由香港具司法管轄權的法院作出或取得的判決，不適用本保單保障。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "條款對照：按一般條件VII(h)，並非由香港具司法管轄權的法院作出或取得的判決，不適用本保單保障。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "計劃2：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決；計劃3：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：直接或間接涉及列明戰爭、入侵或恐怖行為的責任，以及相關防制行動造成的損失、損害、費用等不保，恐怖行為引致的生化污染、導彈或爆炸品等另有除外。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：直接或間接涉及列明戰爭、入侵或恐怖行為的責任，以及相關防制行動造成的損失、損害、費用等不保，恐怖行為引致的生化污染、導彈或爆炸品等另有除外。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：涉及核能或放射性的直接或間接責任不保。若提供保障會違反適用的制裁、禁令或限制，公司在違法範圍內不提供保障或承擔責任。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：涉及核能或放射性的直接或間接責任不保。若提供保障會違反適用的制裁、禁令或限制，公司在違法範圍內不提供保障或承擔責任。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=8",
+          "page": 8,
           "status": "literal-match",
           "flags": []
         }
@@ -440459,7 +442754,7 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blta5a6898949266ceb/64cb889670c326b1df78768f/tnc_petcare_20pet.pdf"
       ],
       "counts": {
-        "literal-match": 104,
+        "literal-match": 111,
         "external-only": 2
       },
       "reused_quote_claims": 0,
@@ -440603,7 +442898,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "計劃2：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議；計劃3：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議。",
+          "item": "計劃2：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決；計劃3：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決。",
           "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -441416,6 +443711,69 @@
           "item": "所有計劃均適用：保單列明爭議須先仲裁並取得裁決才可訴訟。如公司否認賠償責任，從該日起12個曆月內未按約提交仲裁，按該條文視作放棄索償。",
           "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=11",
           "page": 11,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "條款對照：按一般條件VII(h)，並非由香港具司法管轄權的法院作出或取得的判決，不適用本保單保障。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "條款對照：按一般條件VII(h)，並非由香港具司法管轄權的法院作出或取得的判決，不適用本保單保障。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 97,
+          "item": "計劃2：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決；計劃3：海外延伸只限醫療、第三者及身故服務，旅程最多90日且包括檢疫，非為治療特意安排及不可違反獸醫建議，延伸不涵蓋非由香港有管轄權法院作出或取得的判決。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 98,
+          "item": "所有計劃均適用：直接或間接涉及列明戰爭、入侵或恐怖行為的責任，以及相關防制行動造成的損失、損害、費用等不保，恐怖行為引致的生化污染、導彈或爆炸品等另有除外。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 99,
+          "item": "所有計劃均適用：直接或間接涉及列明戰爭、入侵或恐怖行為的責任，以及相關防制行動造成的損失、損害、費用等不保，恐怖行為引致的生化污染、導彈或爆炸品等另有除外。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 100,
+          "item": "所有計劃均適用：涉及核能或放射性的直接或間接責任不保。若提供保障會違反適用的制裁、禁令或限制，公司在違法範圍內不提供保障或承擔責任。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 101,
+          "item": "所有計劃均適用：涉及核能或放射性的直接或間接責任不保。若提供保障會違反適用的制裁、禁令或限制，公司在違法範圍內不提供保障或承擔責任。",
+          "source": "/docs/brochures/bolttech-pet-care-policy-2023-06.pdf#page=8",
+          "page": 8,
           "status": "literal-match",
           "flags": []
         }
@@ -449715,7 +452073,7 @@
         "https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt69eeaee1399741fb/64d4c71657aef9409f41f370/tnc_easyhomecare_ehome10.pdf"
       ],
       "counts": {
-        "literal-match": 69,
+        "literal-match": 78,
         "external-only": 3
       },
       "reused_quote_claims": 0,
@@ -450048,7 +452406,7 @@
         {
           "kind": "citation",
           "index": 17,
-          "item": "2026年12月24日保特網上試算，實用面積不超過1,000平方呎、樓高至少5層及樓齡不超過35年可出示例。超出面積或樓齡，或樓高不足的測試均未顯示同款報價；不代表所有渠道一律拒保。",
+          "item": "2026年12月28日保特網上試算，實用面積不超過1,000平方呎、樓高至少5層及樓齡不超過35年可出示例。超出面積或樓齡，或樓高不足的測試均未顯示同款報價；不代表所有渠道一律拒保。",
           "source": "https://ecommerce.bolttechinsurance.hk/zh-hk/easy-home-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=EHOME10",
           "page": null,
           "status": "external-only",
@@ -450366,6 +452724,87 @@
           "item": "個人責任另排除罰款、罰金、懲罰性或示範性賠償，以及源自石棉的責任。",
           "source": "/docs/brochures/bolttech-fwd-easy-homecare-ahep-2023-08.pdf#page=7",
           "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 53,
+          "item": "條款對照：裝修期：英文及中文產品冊有異，以保單條款為準。",
+          "source": "/docs/brochures/home-fwd-published-hk.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 54,
+          "item": "條款對照：裝修期：英文及中文產品冊有異，以保單條款為準。",
+          "source": "/docs/brochures/home-fwd-published-hk.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 55,
+          "item": "個人責任項下，保特可就同一事故的索償支付扣除已賠款後的上限或較低的可和解金額而解除後續責任，但付款前已產生或可追討的相關訴訟費用除外。",
+          "source": "/docs/brochures/bolttech-fwd-easy-homecare-ahep-2023-08.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 56,
+          "item": "財物索償的證明、資料及證據由索償人自費提供。人身意外索償的證明及資料亦須自費，按要求接受的醫療檢查則由保特付費。未按要求協助及提供文件，保特可能不賠。",
+          "source": "/docs/brochures/bolttech-fwd-easy-homecare-ahep-2023-08.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "財物索償的證明、資料及證據由索償人自費提供。人身意外索償的證明及資料亦須自費，按要求接受的醫療檢查則由保特付費。未按要求協助及提供文件，保特可能不賠。",
+          "source": "/docs/brochures/bolttech-fwd-easy-homecare-ahep-2023-08.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "責任索償：得悉將有檢控、研訊或死因調查須立即通知。未經同意不可承認責任、提出要約或承諾付款，保特可接管抗辯及和解，須配合提供資料。",
+          "source": "/docs/brochures/bolttech-fwd-easy-homecare-ahep-2023-08.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "無論賠款前後，須按保特要求協助向第三者追討，包括配合行使代位權，相關費用由保特負擔。",
+          "source": "/docs/brochures/bolttech-fwd-easy-homecare-ahep-2023-08.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "EHOME10只限合資格新保首年，投保前12個月持有同款保特產品不適用。簽發後9個月內取消，退款可被扣回折扣而無須事先通知，已付徵費按折前可退保費比例發還。",
+          "source": "/docs/brochures/fwd-easy-homecare-ehome10.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "EHOME10只限合資格新保首年，投保前12個月持有同款保特產品不適用。簽發後9個月內取消，退款可被扣回折扣而無須事先通知，已付徵費按折前可退保費比例發還。",
+          "source": "/docs/brochures/fwd-easy-homecare-ehome10.pdf#page=3",
+          "page": 3,
           "status": "literal-match",
           "flags": []
         }
@@ -451934,7 +454373,7 @@
         "https://bolttechinsurance.hk/applicationform/CrossBorderMotor/MOT.HZMB.A.2024.001.pdf"
       ],
       "counts": {
-        "literal-match": 74,
+        "literal-match": 88,
         "external-only": 3
       },
       "reused_quote_claims": 0,
@@ -452321,7 +454760,7 @@
         {
           "kind": "citation",
           "index": 27,
-          "item": "所有計劃均適用：連續無索償一至五年或以上，按年期續保折扣分別20%、30%、40%、50%、60%，不計額外保障時，折扣40%或以下一次索償即失去，50%或60%一次索償分別降至20%或30%，多次則失去。",
+          "item": "所有計劃均適用：連續無索償一至五年或以上，按年期續保折扣分別20%、30%、40%、50%、60%，不計額外保障時，折扣40%或以下一次索償即失去，50%或60%一次索償分別降至20%或30%，多次則失去。即使主張事故非己方責任，仍按一般規則處理，如有適用的無索償折扣保障另有條件。",
           "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=7",
           "page": 7,
           "status": "literal-match",
@@ -452339,7 +454778,7 @@
         {
           "kind": "citation",
           "index": 29,
-          "item": "所有計劃均適用：受保人可提前七日通知取消，當期無索償並於取消當日或之前交回保險證書才按短期費率表退費，逾八個月不退，保特最少保留HK$515（並非投保起價）。",
+          "item": "所有計劃均適用：受保人提前7日通知取消，當期無索償並於取消當日或之前交回保險證書，才可按已保時長退費。不超過1、2、3、4、5、6及8個月分別退80%、70%、60%、50%、40%、30%及20%，逾8個月不退，保特最少保留HK$515（並非投保起價）。",
           "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -452402,7 +454841,7 @@
         {
           "kind": "citation",
           "index": 36,
-          "item": "另購選項：並非基本保障或每級必定可選，合資格電動車於指定地域使用合規安裝的自有充電器為受保車充電，意外損壞實際維修或更換費每宗最高HK$5,000，每保單年度最多一宗，另有正確使用充電器引致指定損害的第三者法律責任，每宗及每期上限HK$2,000,000，受身故傷害等條件及除外限制，須核對是否已加保。",
+          "item": "另購選項：並非基本保障或每級必定可選。批單所指充電器包括指定地域內由持牌電工安裝的公用或私人充電器。實物損毀只限受保人自有、用作為受保車充電的充電器，意外損壞按實際維修或更換費每宗最高HK$5,000，每保單年度最多一宗。第三者法律責任另計，不應套用自有條件：直接及正確使用充電器為受保車充電，涉及第三者財物損毀或合資格傷亡，每宗及每期最高HK$2,000,000，受家屬及僱員補償等限制，須核對批單。",
           "source": "/docs/brochures/bolttech-motorsmart-plus-ev.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -452628,6 +455067,132 @@
           "kind": "citation",
           "index": 61,
           "item": "增訂投保書的費率適用定義，不能作通行資格。",
+          "source": "/docs/brochures/bolttech-hzmb-a-2024-001-dfe6bfae.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "條款對照：綜合保險：申請人須依租車公司的要求及條件辦理。",
+          "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "所有計劃均適用：連續無索償一至五年或以上，按年期續保折扣分別20%、30%、40%、50%、60%，不計額外保障時，折扣40%或以下一次索償即失去，50%或60%一次索償分別降至20%或30%，多次則失去。即使主張事故非己方責任，仍按一般規則處理，如有適用的無索償折扣保障另有條件。",
+          "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 64,
+          "item": "所有計劃均適用：經保特事先同意將保單權益轉予另一受保人，新受保人無索償期由轉讓日起重算，原受保人可保留原折扣供轉讓後12個月內為一部私家車投保。多車同保則分車計算。",
+          "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 65,
+          "item": "所有計劃均適用：保特可按最後已知地址寄出掛號信，提前7日通知取消，扣除按已保期間比例計算的保費後退回餘額。此安排不同於受保人要求取消。",
+          "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 66,
+          "item": "所有計劃均適用：同一損失、損毀或責任另有保險時，保特最多按比例分擔；第12(a)(ii)條下本來不須承擔的責任不會因此變為受保。",
+          "source": "/docs/brochures/bolttech-fwd-motorsmart-plus-vpbp-2023-04.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 67,
+          "item": "所有計劃均適用：北上另購商業第三者責任不等於本車車損或司乘保障。冊列受保人、駕駛人及本車車上人員傷亡、本車財物，以及受保人或駕駛人及其家庭成員擁有、承租、使用、管理、運輸或代管的財物損失等除外。車上人員責任另選。",
+          "source": "/docs/brochures/bolttech-motorsmart-plus-hzmb-2024.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 68,
+          "item": "所有計劃均適用：北上另購商業第三者責任不等於本車車損或司乘保障。冊列受保人、駕駛人及本車車上人員傷亡、本車財物，以及受保人或駕駛人及其家庭成員擁有、承租、使用、管理、運輸或代管的財物損失等除外。車上人員責任另選。",
+          "source": "/docs/brochures/bolttech-motorsmart-plus-hzmb-2024.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 69,
+          "item": "所有計劃均適用：北上另購商業第三者責任不等於本車車損或司乘保障。冊列受保人、駕駛人及本車車上人員傷亡、本車財物，以及受保人或駕駛人及其家庭成員擁有、承租、使用、管理、運輸或代管的財物損失等除外。車上人員責任另選。",
+          "source": "/docs/brochures/bolttech-motorsmart-plus-hzmb-2024.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "所有計劃均適用：北上延伸另計，並非香港本地保費。按投保書家庭自用全年基礎費，五座或以下及六座或以上，交強險分別HK$1,140及HK$1,320，保險期至少12個月列有八折，商業險不適用此折扣。以最新承保報價及通行資格為準。",
+          "source": "/docs/brochures/bolttech-hzmb-a-2024-001-dfe6bfae.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：北上延伸另計，並非香港本地保費。按投保書家庭自用全年基礎費，五座或以下及六座或以上，交強險分別HK$1,140及HK$1,320，保險期至少12個月列有八折，商業險不適用此折扣。以最新承保報價及通行資格為準。",
+          "source": "/docs/brochures/bolttech-motorsmart-plus-hzmb-2024.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：北上商業險按另購項目計，五座或以下及六座或以上的商業第三者責任全年基礎費分別HK$1,106及HK$1,309。車上人員責任每座限額人民幣1萬元（含司機），兩至八座全年基礎費依次為HK$72、108、144、180、216、252及288。並非本地車保或已核保總價。",
+          "source": "/docs/brochures/bolttech-hzmb-a-2024-001-dfe6bfae.pdf#page=2",
+          "page": 2,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：北上商業險按另購項目計，五座或以下及六座或以上的商業第三者責任全年基礎費分別HK$1,106及HK$1,309。車上人員責任每座限額人民幣1萬元（含司機），兩至八座全年基礎費依次為HK$72、108、144、180、216、252及288。並非本地車保或已核保總價。",
+          "source": "/docs/brochures/bolttech-motorsmart-plus-hzmb-2024.pdf#page=5",
+          "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：北上延伸須配合本地車保到期日。按投保書，不足一年按全年總保費乘日數除以365，少於30天以30天計，最終金額四捨五入至元。",
+          "source": "/docs/brochures/bolttech-hzmb-a-2024-001-dfe6bfae.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 75,
+          "item": "所有計劃均適用：北上延伸須配合本地車保到期日。按投保書，不足一年按全年總保費乘日數除以365，少於30天以30天計，最終金額四捨五入至元。",
           "source": "/docs/brochures/bolttech-hzmb-a-2024-001-dfe6bfae.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -453720,8 +456285,8 @@
         "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm"
       ],
       "counts": {
-        "literal-match": 73,
-        "external-only": 8
+        "literal-match": 77,
+        "external-only": 9
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -454053,7 +456618,7 @@
         {
           "kind": "citation",
           "index": 25,
-          "item": "所有計劃均適用：受保人書面取消且無索償才按短期費率表計退費，保特最少保留HK$500，已受保超過九個月該年不退，兩年期另按年度計。",
+          "item": "所有計劃均適用：受保人書面取消以保險期內未有索償發生為條件，不能單憑未遞表判斷。按該年已受保時長不超過1至9個月分別退90%、80%、70%、60%、50%、40%、30%、20%或10%，超過九個月該年不退，保特最少保留HK$500，另受保單年期及優惠條款限制。",
           "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -454062,7 +456627,7 @@
         {
           "kind": "citation",
           "index": 26,
-          "item": "兩年保單：首年取消按首年短期表加退第二年HK$612，次年取消僅按次年表計，不退首年，另受最低保費及優惠條款限制。",
+          "item": "兩年保單：保險期內未有索償發生且書面取消，首年取消按首年短期表加退第二年HK$612，次年取消僅按次年表計，不退首年，另受最低保費及優惠條款限制。",
           "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -454179,7 +456744,7 @@
         {
           "kind": "citation",
           "index": 39,
-          "item": "所有計劃均適用：第2項另不保非因受保傷患的整容或牙科、一般體檢、境外發生傷病或境外費用及本地家傭等。",
+          "item": "所有計劃均適用：第2項不保整容手術及牙科護理或手術，因保單定義的意外傷害而需要者例外。須由外來、猛烈且可見的突發意外單獨直接引致身體受傷。另不保一般體檢、非治療相關測試、境外傷病或費用及本地家傭。第3項緊急牙科另計。",
           "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -454377,7 +456942,7 @@
         {
           "kind": "citation",
           "index": 61,
-          "item": "所有計劃均適用：僱主必須為外傭投購僱員補償保險。因工意外須在發生後14天內向勞工處處長呈報，死亡個案為7天。如原定期限內不知情，則由知悉起計相應日數。通知保險公司不能取代呈報。",
+          "item": "所有計劃均適用：僱主必須為外傭投購僱員補償保險。發生工傷意外或僱員患上法例指明的職業病，不論是否負補償責任，須在14天內以適用表格向勞工處處長呈報，死亡個案為7天。如原定期限內未獲悉，則由知悉起計相應日數。通知保險公司不能取代呈報。",
           "source": "https://www.fdh.labour.gov.hk/tc/employer_corner.html",
           "page": null,
           "status": "external-only",
@@ -454452,6 +457017,51 @@
           "item": "條款對照：一般條件 · 另有保險及變更通知條號",
           "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=5",
           "page": 5,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 70,
+          "item": "兩年保單：保險期內未有索償發生且書面取消，首年取消按首年短期表加退第二年HK$612，次年取消僅按次年表計，不退首年，另受最低保費及優惠條款限制。",
+          "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 71,
+          "item": "所有計劃均適用：第2項不保整容手術及牙科護理或手術，因保單定義的意外傷害而需要者例外。須由外來、猛烈且可見的突發意外單獨直接引致身體受傷。另不保一般體檢、非治療相關測試、境外傷病或費用及本地家傭。第3項緊急牙科另計。",
+          "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 72,
+          "item": "所有計劃均適用：第2項不保整容手術及牙科護理或手術，因保單定義的意外傷害而需要者例外。須由外來、猛烈且可見的突發意外單獨直接引致身體受傷。另不保一般體檢、非治療相關測試、境外傷病或費用及本地家傭。第3項緊急牙科另計。",
+          "source": "/docs/brochures/bolttech-fwd-helpercare-dd1p-2023-11.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 73,
+          "item": "所有計劃均適用：僱主必須為外傭投購僱員補償保險。發生工傷意外或僱員患上法例指明的職業病，不論是否負補償責任，須在14天內以適用表格向勞工處處長呈報，死亡個案為7天。如原定期限內未獲悉，則由知悉起計相應日數。通知保險公司不能取代呈報。",
+          "source": "https://www.labour.gov.hk/tc/faq/cap282b_whole.htm",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 74,
+          "item": "所有計劃均適用：合資格推廣若在保單簽發後9個月內取消，保特可不另行通知從退款扣回折扣，徵費按折前可退保費比例退還。推廣不適用續保。",
+          "source": "/docs/brochures/fwd-helpercare-flhpc10.pdf#page=3",
+          "page": 3,
           "status": "literal-match",
           "flags": []
         }

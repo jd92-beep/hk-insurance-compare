@@ -58,6 +58,12 @@ python3 -B scripts/diff_policy_register.py pdf docs/maintenance/policies/bolttec
 | `local_path`、`sha256` | 實體檔位於 `public` 下。同步 [來源版本證據](../review/pdf-version-evidence.json)、[引文證據](../../public/data/pdf-reviewed-excerpts.json)、PDF manifest；更換文件須重做頁碼及引用，勿只更新雜湊。 |
 | `review_state`、`limits` | 讀明未證實事項，遇到衝突時保留兩邊來源、版本、可比較條件及處理理由。未能證實時標記限制，不按推算填補，不推斷「不保」。 |
 
+### 家居情境：更改引文後檢查有沒有漏分
+
+同一頁、同一金額，改了摘要或原文也可能令舊連結失效。以「產品 ID → 情境 → 項目」找 [評分依據](../../src/lib/homeRankingEvidence.ts)及[連結表](../../src/lib/generated/home-ranking-links.json)。逐項用 [evidenceEntries](../../src/lib/pdf-evidence.ts) 對照文件、頁碼、級別及條件，確定相同才換成該項的 `reviewKey`（網頁用 `web:` 加 `fingerprint`）。不要只按相近名稱或相同金額自動改鍵。
+
+例如安達「漏水／爆水管」，第 5 頁列自負額，第 9 頁英文限制事故範圍。用 `requires` 連結兩項；缺證據時保留待核，不用零分補數。執行 `node --experimental-strip-types --test tests/home-ranking.test.mjs`，再在手機、桌面從「睇條款、分數同來源」點入兩份引文，檢查實際頁碼與標示。
+
 ### 如何重做匿名報價
 
 以[大新](policies/dah-sing.md)為例：先由公司網站地圖確認「立即報價」可用。HTTP 200 仍可能顯示錯誤頁。只用公開計算器，不登入、不代填個人身份或聯絡資料、不提交投保。

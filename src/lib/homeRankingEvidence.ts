@@ -95,7 +95,7 @@ const prudentialHome = [
 const chubbHome = [
   pdf("contents", "計劃C家居物品每保單年度 HK$1,000,000，唔計 DIY Plan 可選上限。", chubb, 4, 1_000_000),
   pdf("每件或每套", "一般物品每件或每套最高 HK$100,000；指定物品另有較低上限。", chubb, 4),
-  pdf("liability", "計劃C個人責任最高 HK$10,000,000，須對第三者意外傷亡或財物損毀負法律責任。", chubb, 4, 10_000_000),
+  { ...pdf("liability", "計劃C個人責任最高 HK$10,000,000，須對第三者意外傷亡或財物損毀負法律責任。", chubb, 4, 10_000_000), requires: ["法律責任"] },
   pdf("法律責任", "英文冊列第三者意外身故、受傷或財物受損，唔係所有意外自動有賠償。", chubb, 7),
   pdf("lodging", "額外住宿開支最高 HK$20,000；未證實同一口徑每日上限。", chubb, 4),
 ];
@@ -104,10 +104,15 @@ const libertyHome = [
   pdf("liability", "個人責任每年 HK$5,000,000。", liberty, 3, 5_000_000),
   pdf("lodging", "受保事故令住所不宜居住，每年 HK$65,000、每日 HK$1,500。", liberty, 3, 1_500),
 ];
-const easyHomeLiability = pdf("liability", "住戶、業主或個人身份：每宗或同一來源連串事故共用 HK$5,000,000，另受香港判決等條件限制。", fwdTerms, 7, 5_000_000);
+const easyHomeJurisdiction = pdf("判決限制", "原審判決須來自香港有司法管轄權嘅法院，喺香港執行外地判決嘅命令亦唔保。", fwdTerms, 8);
+const easyHomeLiability = {
+  ...pdf("liability", "住戶、業主或個人身份：每宗或同一來源連串事故共用 HK$5,000,000，須符合原審判決條件。", fwdTerms, 7, 5_000_000),
+  requires: ["判決限制"],
+};
 const easyHomeResidents = [
   pdf("contents", "家居財物每年 HK$500,000，一般每件最高 HK$100,000；貴重物品另有分項限額。", fwd, 2, 500_000),
   easyHomeLiability,
+  easyHomeJurisdiction,
   pdf("lodging", "第1節事故令住所唔住得，自住業主或仍須交租嘅租客每日最高 HK$1,000、每期 HK$50,000，屬財物總額以外。", fwdTerms, 4, 1_000),
 ];
 const taipingHistoric = `${docs}china-taiping-icbc-domestic-care-2021-leaflet.pdf`;
@@ -382,7 +387,7 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
       pdf("空置限制", "09/2022 中介存檔：建築物連續空置逾90日屬該節不保，另有逾30日通知條件。", chubbArchive, 18, undefined, true),
     ] },
     leaks: { plan: "我的家居保險 · 計劃C（高樓）", rows: [
-      pdf("excess", "高樓家居物品的受保水損，自負 HK$1,500 或評定損失10%（較高者），例子為 HK$1,500。矮房 HK$2,000 起。", chubb, 5, 1_500),
+      { ...pdf("excess", "高樓家居物品因固定管道爆裂等造成的受保水損，自負 HK$1,500 或評定損失10%（較高者），例子為 HK$1,500。矮房 HK$2,000 起。", chubb, 5, 1_500), requires: ["固定管道"] },
       pdf("固定管道", "中文用「漏水」，英文列固定喉管爆裂，不能由自負額推斷一般滲漏受保。", chubb, 9),
     ] },
   },
@@ -483,16 +488,18 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
   "home-fwd": {
     tenant: { plan: "易安心家居保 · 保特承保（租客）", rows: [
       ...easyHomeResidents,
-      pdf("tenant", "租客責任包括租用樓宇同業主固定裝置，純因租約額外承擔嘅責任除外，唔另加保額。", fwdTerms, 8, 1),
+      { ...pdf("tenant", "租客責任包括租用樓宇同業主固定裝置，純因租約額外承擔嘅責任除外，唔另加保額。", fwdTerms, 8, 1), requires: ["liability", "判決限制"] },
     ] },
     owner: { plan: "易安心家居保 · 保特承保（自住）", rows: easyHomeResidents },
     landlord: { plan: "易安心家居保 · 保特承保（出租）", rows: [
       easyHomeLiability,
+      easyHomeJurisdiction,
       pdf("出租限制", "出租畀其他人時財物只保列明風險。未見獨立租金損失或欠租金額，唔用家居財物額代替。", fwdTerms, 4),
       pdf("damage", "合法身處住所者嘅惡意破壞不保。", fwdTerms, 4, 0),
     ] },
     pet: { plan: "易安心家居保 · 保特承保（家犬貓）", rows: [
-      pdf("pet-liability", "動物責任除外對家犬、家貓有例外，仍受第2節法律責任條件限制，冇獨立保額。", fwdTerms, 7, 1),
+      { ...pdf("pet-liability", "動物責任除外對家犬、家貓有例外，仍受第2節法律責任條件限制，冇獨立保額。", fwdTerms, 7, 1), requires: ["判決限制"] },
+      easyHomeJurisdiction,
       pdf("pet-damage", "家畜造成嘅財物損失列為不可保風險。", fwdTerms, 3, 0),
     ] },
     helper: { plan: "易安心家居保 · 保特承保（同住家傭）", rows: [
@@ -500,7 +507,7 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
       pdf("受僱人士限制", "個人責任不包受僱人士身體受傷，唔好當係家傭僱員補償。", fwdTerms, 7),
     ] },
     leaks: { plan: "易安心家居保 · 保特承保（自住）", rows: [
-      pdf("excess", "受保財物水損每宗自負 HK$1,000；唔係第三者財物自負額。", fwdTerms, 6, 1_000),
+      { ...pdf("excess", "受保財物水損每宗自負 HK$1,000；唔係第三者財物自負額。", fwdTerms, 6, 1_000), requires: ["慢性滲漏"] },
       pdf("慢性滲漏", "逐漸發生嘅原因列為不可保風險。", fwdTerms, 3),
     ] },
   },

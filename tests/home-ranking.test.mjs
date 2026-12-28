@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
 import { HOME_SCENARIOS, homeRankReason, parseHomeScenario, rankHomeProducts } from "../src/lib/homeRanking.ts";
+import { premiumExamples } from "../src/lib/premium-sample.ts";
 import { HOME_EVIDENCE, HOME_REFERENCE_EVIDENCE } from "../src/lib/homeRankingEvidence.ts";
 
 const home = JSON.parse(readFileSync(new URL("../public/data/insurance-data.json", import.meta.url), "utf8"))
@@ -238,6 +239,33 @@ test("every evidence row links an HTTPS official source or an existing bundled P
   }
 });
 
+test("Easy HomeCare scores require the relevant limitation and expire only the promotional quote", () => {
+  const original = home.find(product => product.id === "home-fwd");
+  const samples = time => premiumExamples(original, undefined, new Date(time));
+  const before = samples("2026-12-31T15:59:59Z");
+  assert.equal(before.length, 2);
+  assert.match(before[1].scenario, /EHOME10/);
+  assert.deepEqual(samples("2026-12-31T16:00:00Z"), [before[0]]);
+  for (const [scenario, criterion, limitation, page] of [
+    ["tenant", "tenant", "判決限制", 8],
+    ["tenant", "liability", "判決限制", 8],
+    ["owner", "liability", "判決限制", 8],
+    ["landlord", "liability", "判決限制", 8],
+    ["pet", "pet-liability", "判決限制", 8],
+    ["leaks", "excess", "慢性滲漏", 3],
+  ]) {
+    const p = structuredClone(original);
+    const row = id => rankHomeProducts([p], scenario)[0].rows.find(r => r.evidence?.id === id);
+    assert.ok(row(criterion).points > 0);
+    const evidence = row(limitation).evidence;
+    assert.equal(evidence.page, page);
+    const params = new URL(evidence.evidenceHref, "https://example.invalid").searchParams;
+    assert.equal(params.get("kind"), "citation");
+    p.citations[Number(params.get("entry"))].quote += " changed";
+    assert.equal(row(criterion).points, null);
+  }
+});
+
 test("Easy HomeCare uses current bolttech terms, not the other plan promoted to ineligible homes", () => {
   const p = home.find(x => x.id === "home-fwd");
   assert.equal(p.record_status, "active");
@@ -277,6 +305,46 @@ test("Liberty separates home and optional helper limits, and does not score an u
 });
 
 
+
+test("each registered home ranking source still resolves after a catalogue refresh", () => {
+  const links = JSON.parse(readFileSync(new URL("../src/lib/generated/home-ranking-links.json", import.meta.url), "utf8"));
+  for (const [id, scenarios] of Object.entries(links)) {
+    const product = home.find(p => p.id === id);
+    assert.ok(product, id);
+    for (const [scenario, refs] of Object.entries(scenarios)) {
+      const { rows } = rankHomeProducts([product], scenario)[0];
+      for (const key of Object.keys(refs)) {
+        const row = rows.find(r => r.evidence?.id === key);
+        assert.ok(row?.evidence?.evidenceHref, `${id} / ${scenario} / ${key} has a stale evidence link`);
+      }
+    }
+  }
+});
+
+test("MyHomeGuard only scores the ceiling or excess alongside the English qualifying clause", () => {
+  const product = home.find(p => p.id === "home-chubb");
+  for (const [scenario, id, condition, page, points] of [
+    ["owner", "liability", "法律責任", 7, 17.5],
+    ["tenant", "liability", "法律責任", 7, 15],
+    ["leaks", "excess", "固定管道", 9, 85],
+  ]) {
+    const ranked = item => rankHomeProducts([item], scenario)[0].rows;
+    const metric = item => ranked(item).find(row => row.evidence?.id === id);
+    const clause = ranked(product).find(row => row.evidence?.id === condition).evidence;
+    assert.equal(clause.page, page);
+    assert.equal(metric(product).points, points);
+    const ref = new URLSearchParams(clause.evidenceHref.split("?")[1]);
+    assert.equal(ref.get("kind"), "citation");
+    const changed = structuredClone(product);
+    const source = changed.citations[Number(ref.get("entry"))];
+    assert.match(source.quote, scenario === "leaks" ? /fixed pipe bursting/ : /legally liable/);
+    source.quote += " altered";
+    assert.equal(metric(changed).points, null);
+  }
+  const tenant = rankHomeProducts([product], "tenant")[0];
+  assert.equal(tenant.rows.find(row => row.evidence?.id === "tenant").points, null);
+  assert.equal(tenant.rows.find(row => row.evidence?.id === "租客身分").evidence.page, 8);
+});
 
 test("all scored rows have a bound evidence entry and fail closed when sources disappear", () => {
   for (const scenario of HOME_SCENARIOS) {

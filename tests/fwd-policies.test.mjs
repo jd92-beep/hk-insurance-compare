@@ -156,6 +156,21 @@ test("FWD: verify age offsets, periods, rate selection and renewal cutoff over b
   assert.equal(n, 10800);
 });
 
+test("vFamily: the optional child rider is neither the certified benefit nor a premium discount", () => {
+  const p = get("medical-fwd");
+  const tiers = comparableTiers(p);
+  const rider = p.key_terms.find(t => t.includes("子女之家添守護選項"));
+  assert.match(rider, /投保時另選.*不屬認可計劃.*保費不符合稅務扣減.*不享個人或額外無索償/);
+  assert.deepEqual(
+    tiers.filter(t => scopePlanText(rider, t, tiers, "term")).map(t => t.id),
+    ["f00072"],
+  );
+  const source = p.citations.find(c => c.claim_field === `key_terms[${p.key_terms.indexOf(rider)}]`);
+  assert.equal(source.claim_summary, rider);
+  assert.match(source.quote, /子女之家添守護選項.*並不屬於自願醫保認可產品.*F00072-01-000-02.*並不符合申領稅務扣減/);
+  assert.ok(source.url.endsWith(`#page=${source.page}`));
+});
+
 test("FWD flags contradictory same-edition examples rather than deciding claims", () => {
   const p = get("medical-fwd");
   const disputed = p.citations.filter(c => c.claim_summary.includes("第32頁「醫療所需」"));
@@ -248,8 +263,20 @@ test("vTheOne cross-listing uses the same 24 revision-03 certificates, limits an
     if (!levelOf(row)?.startsWith("F00067-")) return [];
     return [[row.item, a.claim_summary, a.url, a.page, a.quote]];
   });
-  assert.equal(clauses(high).length, 644);
+  assert.equal(clauses(high).length, 716);
   assert.deepEqual(clauses(high), clauses(medical));
+  for (const { cert } of rows) {
+    const terms = clauses(high).filter(([item]) => item.includes(cert));
+    const has = (label, page, excerpt) => terms.some(([item, , , at, quote]) =>
+      item.startsWith(label) && at === page && excerpt.test(quote.replace(/\s/g, "")));
+    const stroke = "中風復康治療", trial = "第三期臨床試驗藥物賠償";
+    assert.ok(has(stroke, 50, /上次中風之確診當日超過一\(1\)年.*不會被視為新的事故/), cert);
+    assert.ok(has(trial, 47, /第三期或第四期.*血液系統.*反應.*住院.*\(a\)至\(h\)/), cert);
+    assert.ok(has(trial, 51, /FDA.*香港衛生署.*其中一家.*研究倫理委員會批准/), cert);
+    const limit = label => high.coverage.find(c => c.item.startsWith(label) && levelOf(c) === cert).limit;
+    assert.match(limit(stroke), /距緊接上次確診超過一年/);
+    assert.match(limit(trial), /之一及用藥地研究倫理委員會.*評估.*住院.*\(a\)–\(h\)/);
+  }
 });
 
 test("vTheOne separates the optional third-party facilities and paid report from contractual claims", () => {
@@ -298,7 +325,21 @@ test("EBoost: only applicable benefits, including the disputed hospice period", 
   const p = get("topup-fwd-supplementary");
   const cover = title => p.coverage.find(c => c.item === title);
   assert.match(cover("每年自付費").limit, /30,000.*60,000.*90,000/);
-  assert.match(cover("復康治療").limit, /10,000.*15,000.*20,000/);
+  assert.match(cover("復康治療").limit, /10,000.*15,000.*20,000.*90日.*不包括醫院.*連續最少6小時/);
+  assert.doesNotMatch(cover("復康治療").limit, /留宿/);
+  assert.ok(p.citations.some(c => c.page === 48 && c.quote.replace(/\s/g, "").includes("不少於連續六(6)小時")));
+  assert.match(cover("身故保障").limit, /13個公曆月內自殺.*不計利息.*欠付.*已賠/);
+  assert.ok(p.citations.some(c => c.page === 12 && /自殺.*退還已繳保費/.test(c.quote.replace(/\s/g, ""))));
+  assert.match(cover("意外身故保障").limit, /暴力、外在及可見因素/);
+  assert.ok(p.key_terms.some(v => /仍欠費或.*不再獲授權.*訂明非手術癌症治療.*30日/.test(v)));
+  const example = p.key_terms.find(v => v.includes("官方理賠例子"));
+  const tiers = comparableTiers(p);
+  assert.deepEqual(tiers.map(t => !!scopePlanText(example, t, tiers, "term")), [false, true, false]);
+  assert.match(example, /220,000.*60,000.*90%.*144,000.*140,000.*取低.*80,000/);
+  for (const tier of tiers) {
+    const notes = scopePlanText(p.premium_notes, tier, tiers, "premium-note");
+    assert.match(notes?.text ?? "", /12月31日.*2027年2月28日.*60歲不符.*無扣優惠/);
+  }
   assert.match(cover("善終服務").limit, /每保單年度.*每保單.*獲發保障表/);
   assert.match(cover("善終服務").quote, /每保單年度150,000港元/);
   assert.ok(!p.coverage.some(c => /公立醫院.*現金|深切治療.*現金/.test(c.item)));
@@ -326,6 +367,13 @@ test("MyTerm: distinguish accidental death, parent benefit and Noble Term across
     ["term-life","term-life","myterm","noble-term"]);
   const s = p.premium_sample;
   assert.equal(s.method, "official-display");
+  const upgraded = label => p.coverage.find(c => c.item === label);
+  assert.match(upgraded("保障年期").limit, /1年或10年.*保證不變.*下期續保費率不保證/);
+  for (const k of ["身故賠償", "額外意外身故權益", "意外身故雙倍賠償", "末期疾病保障"]) {
+    assert.match(upgraded(k).limit, /非年繳.*未繳.*保費/);
+  }
+  assert.match(upgraded("轉換權益").limit, /週年日之前.*特別條件或加費/);
+  assert.match(upgraded("原版預支身故權益").quote, /非常可能於12個月內身故.*保單權益人/);
   assert.match(s.scenario, /18歲.*200,000.*每年續保/);
   assert.deepEqual(s.rows.map(r => [r.tier,r.noAge]), [[tiers[0].name,9.72],[tiers[1].name,11.52]]);
   assert.ok(s.rows.every(r => r.age30 === undefined && r.age60 === undefined));
@@ -349,11 +397,18 @@ test("FWD CI: five choices cannot inherit a different series' ages, claim period
   assert.equal(medical.page, 76);
   assert.match(medical.quote, /500,000港元.*1,000,000港元.*兩\(2\)年/);
   assert.match(fields("二合一癌症、影像及復康").limit, /最少6小時.*超過6小時/);
+  assert.match(fields("保費寬限期").limit, /欠繳到期日終止.*貸款.*連息/);
+  assert.match(fields("主要危疾").limit, /已付達.*100%.*嚴重骨質疏鬆症.*未滿70歲/);
+  assert.match(fields("自主揀原位或早期癌症").limit, /不同器官.*左右算同一器官.*只付最高一項/);
+  assert.match(fields("自主揀續保年期").limit, /續保期內保費亦不保證/);
+  assert.match(fields("二合一升房調整").limit, /任何一天.*50%.*25%/);
+  assert.match(fields("二合一出院後門診及看護").limit, /已賠.*31曆日.*處方藥物和診斷測試/);
   for (const [i,tier] of tiers.entries()) {
     const terms = p.key_terms.map(x => scopePlanText(x,tier,tiers,"term")?.text).filter(Boolean).join(" ");
     assert.match(terms, /2026年10月12日/);
     assert.equal(terms.includes("事件發生後90日內通知"), i < 2);
     assert.equal(terms.includes("30個曆日內書面通知索償"), i >= 2);
+    assert.equal(terms.includes("欠費失效後一年內可書面申請復效"), i >= 2);
   }
   assert.deepEqual(p.premium_sample.rows.map(r => [r.tier,r.noAge]),
     tiers.slice(2).map((t,i) => [t.name,[14.31,15.93,24.57][i]]));
@@ -375,6 +430,11 @@ test("MySafe separates the advance and Double-only benefits and withholds the co
   }
   assert.match(scopePlanText(field("永久完全傷殘權益").limit, tiers[1], tiers).text, /恢復繳費.*已付18期後.*餘額/);
   assert.match(field("雙倍賠償保障").limit, /以行人身份被機動車撞擊或於交通意外受傷/);
+  assert.match(scopePlanText(field("永久完全傷殘權益").limit, tiers[1], tiers).text, /無職業.*永久無法擔任任何日常工作/);
+  assert.match(scopePlanText(field("傷殘保費豁免").limit, tiers[1], tiers).text, /受薪或營利工作.*恢復繳費/);
+  assert.match(scopePlanText(field("雙倍賠償保障").limit, tiers[1], tiers).text, /英文列明行人身份.*勿理解為所有交通意外/);
+  assert.ok(p.citations.some(c => c.claim_field === "coverage[10]" && c.page === 15 && c.quote.includes("while being a pedestrian")));
+  for (const row of p.coverage.slice(2, 6)) assert.match(row.limit, /180日內/);
   assert.match(field("單眼晶體").limit, /50%.*並非單眼永久完全失明的100%/);
   assert.match(field("足腿縮短").limit, /5厘米或以上.*7\.5%/);
   assert.ok(p.citations.some(c => c.claim_field === "coverage[8]" && c.url.endsWith("accident-policy.pdf#page=13") && c.quote.includes("under age 19")));
@@ -404,6 +464,8 @@ test("FWD Pet Care matches its carrier, with selected-tier costs, restrictions a
   for (const [i,t] of tiers.entries()) {
     const text = item => scopePlanText(p.coverage.find(row => row.item === item).limit,t,tiers)?.text;
     assert.match(text("第三者責任"), /每宗自付首HK\$3,000/);
+    assert.match(text("第三者責任"), /香港具司法管轄權的法院/);
+    assert.equal(/非由香港有管轄權法院/.test(text("海外保障") ?? ""), i > 0);
     assert.match(text("獸醫診金"), /共同保險20%/);
     assert.equal(!!scopePlanText(p.exclusions.find(x => x.includes("香港醫院發出的住院證明")),t,tiers,"term"), i > 0);
     if (!i) {
@@ -458,6 +520,17 @@ test("MotorSmart Plus distinguishes the quote from the sample limits and driver 
   assert.match(text("記名司機住院現金"), /香港註冊醫院.*批單/);
   assert.match(text("無索償折扣保障"), /扣除墊底費.*15%.*較低.*轉保/);
   assert.match(text("後備車輛"), /48小時.*48小時.*自付租金20%/);
+  assert.match(text("後備車輛"), /碰撞損毀費.*燃油全數自付.*記名司機.*不負責送車/);
+  assert.match(text("車損與盜竊自負額"), /受保車輛遭偷竊或企圖偷竊/);
+  assert.match(p.key_terms[12], /公用或私人.*自有.*第三者法律責任另計.*2,000,000/);
+  for (const tier of tiers) {
+    const terms = p.key_terms.map(t => scopePlanText(t, tier, tiers, "term")?.text).filter(Boolean);
+    assert.ok(terms.some(t => /主張事故非己方責任.*另有條件/.test(t)));
+    assert.ok(terms.some(t => /逾8個月不退.*515/.test(t)));
+    assert.ok(terms.some(t => /北上另購.*車上人員傷亡.*另選/.test(t)));
+    assert.ok(terms.some(t => /北上.*1,140.*1,320.*商業險不適用/.test(t)));
+    assert.ok(terms.some(t => /北上商業險.*1,106.*1,309.*人民幣1萬元/.test(t)));
+  }
   assert.match(text("車損與盜竊自負額"), /不再併計.*第8\(a\)及\(b\)/);
   assert.match(p.key_terms[13], /有責.*180,000.*無責.*18,000.*另購商業/);
   assert.match(p.key_terms[14], /政府.*最多8座.*9座.*不能/);
@@ -495,6 +568,18 @@ test("HelperCare applies the prerequisites in DD1P and quotes by whole term, not
   assert.deepEqual(p.premium_sample.rows.map(r=>[r.plan,r.age30,r.age60]),[["一年保單",691.48,691.48],["兩年保單",1314.89,1314.89]]);
   assert.deepEqual(p.premium_trials[0].rows.map(r=>[r.age30,r.age60]),[[622.34,622.34],[1183.41,1183.41]]);
   assert.match(p.premium_notes,/FLHPC10D.*格式不同/);
+  assert.ok(p.citations.some(c => c.claim_field === "key_terms[15]" && c.url.startsWith("https://www.labour.gov.hk/") && c.quote.includes("指明的職業病")));
+  for (const tier of tiers) {
+    const terms = p.key_terms.map(t => scopePlanText(t, tier, tiers, "term")?.text).filter(Boolean);
+    assert.ok(terms.some(t => /未有索償發生.*未遞表.*90%.*保留HK\$500/.test(t)));
+    assert.ok(terms.some(t => /指明的職業病.*14天.*7天.*知悉/.test(t)));
+    const exclusions = p.exclusions.map(t => scopePlanText(t, tier, tiers, "term")?.text).filter(Boolean);
+    assert.ok(exclusions.some(t => /整容.*意外傷害.*本地家傭.*緊急牙科/.test(t)));
+  }
+  const at = time => premiumExamples(p, undefined, new Date(time));
+  const before = at("2026-12-31T15:59:59Z");
+  assert.equal(before.length, 2);
+  assert.deepEqual(at("2026-12-31T16:00:00Z"), [before[0]]);
 });
 
 test("Both MyTravel listings resolve current Chinese provisions to the visually reviewed October file, not the old address", () => {
@@ -527,7 +612,7 @@ test("Both MyTravel listings resolve current Chinese provisions to the visually 
     assert.ok(source.exact && source.related?.length === 2);
     assert.ok(new URL(source.href, "https://a.invalid/").searchParams.get("ref") === anchor.fingerprint);
   }
-  assert.equal(unique.size, 19);
+  assert.equal(unique.size, 22);
 });
 
 test("FWD reconstruction is a bounded benefit, not an unconditional allowance for cosmetic surgery", () => {
@@ -560,4 +645,32 @@ test("EBoost: distinguish applications, issue deadlines and the two-page contrac
   assert.ok(clauses.some(c => c.page === 36 && /連續生效滿兩.*毋須健康核保.*計劃1/.test(c.quote)));
   assert.ok(clauses.some(c => c.page === 37 && /相同或較低病房級別.*三十\(30\)日前提出.*不可撤回/.test(c.quote)));
   assert.ok(p.citations.some(c => c.page === 2 && /指定銷售渠道.*保費徵費遞交至富衛/.test(c.quote)));
+});
+
+test("MyTravel issuer and agency: same wording, limited rerouting and health disclosure", () => {
+  const viaAgency = get("travel-fwd"), issuer = get("travel-bolttech");
+  assert.deepEqual(viaAgency.coverage, issuer.coverage);
+  assert.deepEqual(viaAgency.promo, issuer.promo);
+  assert.deepEqual(viaAgency.exclusions[0], issuer.exclusions[0]);
+  assert.deepEqual(viaAgency.premium_sample.rows.map(r => r.noAge), issuer.premium_sample.rows.map(r => r.noAge));
+  for (const record of [viaAgency,issuer]) {
+    const entries = evidenceEntries(record);
+    for (const tier of comparableTiers(record)) {
+      const text = record.key_terms.map(k => scopePlanText(k, tier, comparableTiers(record), 'term')?.text).join(' ');
+      assert.match(text, /醫療或牙科事件.*必須通知保特.*取消旅程/);
+      assert.match(text, /連續維持12個月/);
+      assert.match(text, /提交書面損失證明後60日/);
+      assert.equal(text.includes("起算點未明"), !tier.name.startsWith("經濟"));
+    }
+    assert.match(record.exclusions[0], /起義.*合理預防措施.*改道/);
+    for (const [page,phrase] of [[27, "持續披露責任"], [26, "1.18 戰爭"], [26, "1.20 對政府"]]) {
+      const entry = entries.find(e => e.page === page && e.quote?.includes(phrase));
+      assert.ok(entry?.review?.scan_regions?.length);
+    }
+    assert.ok(entries.some(e => e.page === 27 && e.review && /newmedicalordentalevent/i.test(e.quote.replace(/\s/g,''))));
+  }
+  for (const tier of comparableTiers(viaAgency)) {
+    const note = scopePlanText(viaAgency.premium_notes, tier, comparableTiers(viaAgency), "premium-note");
+    assert.match(note.text, /未計徵費或折扣.*不可疊用.*單人例子不適用/);
+  }
 });

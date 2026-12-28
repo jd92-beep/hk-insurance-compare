@@ -4,6 +4,8 @@ import type { TextContent } from "pdfjs-dist/types/src/display/api";
 const FWD_TC = "f1086931515765b3a8d62a91a7c28c365714f72ed681cd62bee9fd79ef1f9ebf";
 const FWD_EN = "e744c72bdf9aee2670f7ef836defd7a9837cc012a7cde94240dd57c20489fa86";
 
+const FWD_EBOOST_OFFER = "d3f02c7cd4bc8a2e0d276d997fb59b7f557113407028503204ffd4faa8acc59e";
+
 /** Bytes are hashed before PDF.js can transfer their buffer. */
 export async function pdfTextHash(bytes: Uint8Array): Promise<string> {
   if (!globalThis.crypto?.subtle) throw new Error("此瀏覽器未能核對 PDF 文件版本，請使用原檔連結。");
@@ -11,9 +13,15 @@ export async function pdfTextHash(bytes: Uint8Array): Promise<string> {
   return Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
 }
 
-/** The two reviewed editions paint new contact details over stale/unreadable text. */
+/** Only suppress text runs in the exact editions reviewed against the painted pages. */
 function withoutMisleadingText(content: TextContent, hash?: string): TextContent {
   if (hash === FWD_TC) return { ...content, items: [] };
+  // The two-page EBoost offer maps whole phrases to a single repeated
+  // glyph. Preserve the readable runs and use the reviewed visual regions.
+  if (hash === FWD_EBOOST_OFFER) {
+    return { ...content, items: content.items.filter(item =>
+      !("str" in item) || !/^([您請])\1+$/.test(item.str.trim())) };
+  }
   if (hash !== FWD_EN) return content;
   return { ...content, items: content.items.filter(item => {
     if (!("str" in item)) return true;

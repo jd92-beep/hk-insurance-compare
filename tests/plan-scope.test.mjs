@@ -209,25 +209,28 @@ test('Bowtie critical illness: do not extend early or repeated cover, or substit
   assert.ok(!p.premium_range.includes('187') && !p.premium_range.includes('211'));
 });
 
-test("共同條款: keep both the restriction and its exact named tiers in the Chubb contracts", () => {
-  for (const id of ["life-chubb-life", "travel-chubb"]) {
-    const product = get(id);
+test("共同條款: every explicitly shared clause stays complete and limited to its named tiers", () => {
+  for (const product of products) {
+    const id = product.id;
     const tiers = comparableTiers(product);
     const normalize = value => value.normalize("NFKC").replace(/[，。,:：\s]/g, "");
     let verified = 0;
     for (const field of ["coverage", "key_terms", "exclusions"]) {
-      for (const row of product[field]) {
+      for (const row of product[field] ?? []) {
         const claim = row.limit ?? row;
         if (!claim.startsWith("共同條款（")) continue;
         const [names, ...terms] = claim.slice("共同條款（".length).split("）：");
         const scoped = tiers.map(tier => [tier.name, scopePlanText(claim, tier, tiers, field === "coverage" ? "coverage" : "term")]);
         const shown = scoped.filter(([, result]) => result);
-        assert.deepEqual(shown.map(([name]) => name).sort(), names.split("、").sort(), claim);
+        const expected = names.split("、");
+        // Some level names include a descriptive suffix omitted in the clause.
+        const actual = shown.map(([name]) => expected.includes(name) ? name : name.split("（")[0]);
+        assert.deepEqual(actual.sort(), expected.sort(), id + ": " + claim);
         for (const [, result] of shown) assert.equal(normalize(result.text), normalize(terms.join("）：")), claim);
         verified++;
       }
     }
-    assert.ok(verified >= (id === "life-chubb-life" ? 5 : 60), id);
+    if (id === "life-chubb-life" || id === "travel-chubb") assert.ok(verified >= (id === "life-chubb-life" ? 5 : 60), id);
   }
 });
 

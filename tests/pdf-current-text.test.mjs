@@ -66,3 +66,27 @@ test('all signed FWD and Bolttech English excerpts still match with the guarded 
     }
   } finally { await task.destroy(); }
 });
+
+test('EBoost: only the identified offer drops broken glyph runs, leaving usable text and existing highlights', { skip: requiresPrivatePdf }, async () => {
+  const bytes = new Uint8Array(fs.readFileSync('public/docs/brochures/fwd-eboost-channel-offer-20261231.pdf'));
+  const hash = await pdfTextHash(bytes);
+  assert.equal(hash, 'd3f02c7cd4bc8a2e0d276d997fb59b7f557113407028503204ffd4faa8acc59e');
+  const task = getDocument({ data: bytes });
+  try {
+    const pdf = await task.promise;
+    assert.equal(pdf.numPages, 2);
+    for (const [n, count] of [[1, 9], [2, 45]]) {
+      const page = await pdf.getPage(n);
+      const runs = data => data.items.map(x => x.str);
+      const bad = s => /^([您請])\1+$/.test(s.trim());
+      const raw = runs(await page.getTextContent());
+      assert.equal(raw.filter(bad).length, count);
+      assert.deepEqual(runs(await visiblePdfText(pdf, page, 'another edition')), raw);
+      const readable = runs(await visiblePdfText(pdf, page, hash));
+      assert.deepEqual(readable, raw.filter(s => !bad(s)));
+      if (n === 2) assert.match(readable.join(''), /財務需要分析.*2027年2月28日/);
+    }
+  } finally {
+    await task.destroy();
+  }
+});

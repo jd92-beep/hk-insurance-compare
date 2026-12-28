@@ -1,0 +1,729 @@
+{
+  "product": "life-za-insure",
+  "source": "https://insure.za.group/v2/hk/product-detail/223035",
+  "channel": "ZA Insure HK 223035",
+  "currency": "HKD",
+  "notes": "每次在未登入的香港繁中頁面設定選項，未填優惠碼；未提交個人資料或投保。checked 為 UTC。FMAIL 是官網女選項原值；NO／YES 為非吸煙／吸煙；1_n 為 n 年期；2_1_1 年繳、5_1_0.083333 月繳。原圖按 shot 名稱保存於本機核對資料夾。 每個選項改動後等候計算器回應完成及顯示穩定，按年及按月分開讀取。",
+  "prices": [
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$620.00/年",
+      "shot": "direct-30-MALE-NO-10-2",
+      "checked": "2026-12-28T12:01:25.500Z",
+      "value": 620,
+      "screenshot_sha256": "1f9d973fd68f5b71231b2a32a25d859b48aacb0a8e5dd26d84b2168bda9a4b34"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$51.67/月",
+      "shot": "direct-30-MALE-NO-10-5",
+      "checked": "2026-12-28T12:01:28.909Z",
+      "value": 51.67,
+      "screenshot_sha256": "a1b3dd13aadddc6c48fda1c8bf55df13b94a84b7775b3cb7ff1069e85f434dec"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$600.00/年",
+      "shot": "direct-30-MALE-NO-5-2",
+      "checked": "2026-12-28T12:01:33.810Z",
+      "value": 600,
+      "screenshot_sha256": "8813ff768cddb69b6c486452d83dbee7fc4e4aeafa0ac9dd2c4114d6c2f8f127"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$50.00/月",
+      "shot": "direct-30-MALE-NO-5-5",
+      "checked": "2026-12-28T12:01:37.225Z",
+      "value": 50,
+      "screenshot_sha256": "0a5906f435b2fa6449f240d4c3fb10d2297e0e29b3c151ebf4895fa7b4cc582d"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$600.00/年",
+      "shot": "direct-30-MALE-NO-1-2",
+      "checked": "2026-12-28T12:01:42.185Z",
+      "value": 600,
+      "screenshot_sha256": "2e82e6c48ca9f0807b8d29c3a297e4562d09635060f996afa992531529e40439"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$50.00/月",
+      "shot": "direct-30-MALE-NO-1-5",
+      "checked": "2026-12-28T12:01:45.587Z",
+      "value": 50,
+      "screenshot_sha256": "1368bd9903a33dc1bd9fd0acdd954503a58baa48cb6a357a929b28013f74d55a"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$480.00/年",
+      "shot": "direct-30-FMAIL-NO-10-2",
+      "checked": "2026-12-28T12:01:52.049Z",
+      "value": 480,
+      "screenshot_sha256": "7f5c9087378367a733b832b3de83d8cc03937a2a77a8d533b7c4f25ebf28243a"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$40.00/月",
+      "shot": "direct-30-FMAIL-NO-10-5",
+      "checked": "2026-12-28T12:01:55.491Z",
+      "value": 40,
+      "screenshot_sha256": "50fd3efa1eb1a60710f2787314df2a164aec62edb0eb5929a156eb5d2a011040"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$410.00/年",
+      "shot": "direct-30-FMAIL-NO-5-2",
+      "checked": "2026-12-28T12:02:00.431Z",
+      "value": 410,
+      "screenshot_sha256": "c4cf7365b684f213816c57f1cc4bb53ef72c165d3d593ce31c5c9007138d6875"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$34.17/月",
+      "shot": "direct-30-FMAIL-NO-5-5",
+      "checked": "2026-12-28T12:02:03.857Z",
+      "value": 34.17,
+      "screenshot_sha256": "284dce07e5d8aef6c12b3c3a98b8ce1d4684c6011019cedad524b7d9fcb01fcc"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$410.00/年",
+      "shot": "direct-30-FMAIL-NO-1-2",
+      "checked": "2026-12-28T12:02:08.758Z",
+      "value": 410,
+      "screenshot_sha256": "a33dc39e5de4d743c137e3c621e60a25f78ecd6964204f21d6a25efbeb1c9e54"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$34.17/月",
+      "shot": "direct-30-FMAIL-NO-1-5",
+      "checked": "2026-12-28T12:02:12.153Z",
+      "value": 34.17,
+      "screenshot_sha256": "ef725394f6ab1609014309e38c4247ff69e93d1fb799dcb271871f4e37605b88"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$700.00/年",
+      "shot": "direct-30-FMAIL-YES-10-2",
+      "checked": "2026-12-28T12:02:18.641Z",
+      "value": 700,
+      "screenshot_sha256": "4149d9afeb7a3f9bdeb375739df92536a07646016a51fa46b313d354d75a4c32"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$58.33/月",
+      "shot": "direct-30-FMAIL-YES-10-5",
+      "checked": "2026-12-28T12:02:22.043Z",
+      "value": 58.33,
+      "screenshot_sha256": "f0705ed36bbc14316cdeae971ca35b9b1c08f790ecd72eac9debe296267f565e"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$590.00/年",
+      "shot": "direct-30-FMAIL-YES-5-2",
+      "checked": "2026-12-28T12:02:26.965Z",
+      "value": 590,
+      "screenshot_sha256": "237fef69295dcd5369c60c3ee090efd7928d1b63f0e6115e3377a7aac6a7e212"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$49.17/月",
+      "shot": "direct-30-FMAIL-YES-5-5",
+      "checked": "2026-12-28T12:02:30.426Z",
+      "value": 49.17,
+      "screenshot_sha256": "c10a059bb3585a21cbaf3c74a6bb0925356b76b03fee097f801f8c05eaaadd27"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$540.00/年",
+      "shot": "direct-30-FMAIL-YES-1-2",
+      "checked": "2026-12-28T12:02:35.390Z",
+      "value": 540,
+      "screenshot_sha256": "10e695dfb52449f5fd0a6544e3b49636f66da4dc7549b3593e9c7da668c4201c"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$45.00/月",
+      "shot": "direct-30-FMAIL-YES-1-5",
+      "checked": "2026-12-28T12:02:38.784Z",
+      "value": 45,
+      "screenshot_sha256": "3fd9d3ce47cf2757d514db2a3aed0410acafc689d41f4095d15b02095bdc0119"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$910.00/年",
+      "shot": "direct-30-MALE-YES-10-2",
+      "checked": "2026-12-28T12:02:45.201Z",
+      "value": 910,
+      "screenshot_sha256": "7a20cf9cc9e3d7bb8883ffa18dac138e7edaecb1ff74c42764fbd207dcd42320"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$75.83/月",
+      "shot": "direct-30-MALE-YES-10-5",
+      "checked": "2026-12-28T12:02:48.626Z",
+      "value": 75.83,
+      "screenshot_sha256": "ac47770263bd7bbdfd1769c82f4b34a4b83f997eff9c121d7521f5409388dccb"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$830.00/年",
+      "shot": "direct-30-MALE-YES-5-2",
+      "checked": "2026-12-28T12:02:53.513Z",
+      "value": 830,
+      "screenshot_sha256": "7ae4ed95830ca86dcb65f0b5a055ec0426129377b0da73d610ff35bee94de8f9"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$69.17/月",
+      "shot": "direct-30-MALE-YES-5-5",
+      "checked": "2026-12-28T12:02:56.968Z",
+      "value": 69.17,
+      "screenshot_sha256": "9b45ef9f788fa6c5e1247df8e7b82517e84dc6793c12b5c3c201532290a7c380"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$800.00/年",
+      "shot": "direct-30-MALE-YES-1-2",
+      "checked": "2026-12-28T12:03:01.878Z",
+      "value": 800,
+      "screenshot_sha256": "9f1b1e972b2202c2ec9672157c194a3bc595d8997ab3344e2b4a459dae729650"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "30",
+      "cover": "1000000",
+      "price": "HK$66.67/月",
+      "shot": "direct-30-MALE-YES-1-5",
+      "checked": "2026-12-28T12:03:05.275Z",
+      "value": 66.67,
+      "screenshot_sha256": "d2f4b0b7123054b127eed654d75f86852b0825a88d733fb10dda9fc7ef49c09f"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$7,210.00/年",
+      "shot": "direct-60-MALE-NO-10-2",
+      "checked": "2026-12-28T12:03:14.672Z",
+      "value": 7210,
+      "screenshot_sha256": "46aa64ee61ca81caac1757a728038dfc93e3033b623bda410d348396ad5508f0"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$600.83/月",
+      "shot": "direct-60-MALE-NO-10-5",
+      "checked": "2026-12-28T12:03:18.071Z",
+      "value": 600.83,
+      "screenshot_sha256": "24f0a2ee5493c573d06aef2c5a289f8f2d0035e4fcc1738a28ae566f29e343b0"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$6,690.00/年",
+      "shot": "direct-60-MALE-NO-5-2",
+      "checked": "2026-12-28T12:03:22.996Z",
+      "value": 6690,
+      "screenshot_sha256": "3f5525913beccf53679a9e1901fa95d451e6783047ba8eaf9f6226ffc34253dc"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$557.50/月",
+      "shot": "direct-60-MALE-NO-5-5",
+      "checked": "2026-12-28T12:03:26.413Z",
+      "value": 557.5,
+      "screenshot_sha256": "8d5f832e672681cc896a15909f1d3b96f76445dc4904b2d448ad1017e6890576"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$6,560.00/年",
+      "shot": "direct-60-MALE-NO-1-2",
+      "checked": "2026-12-28T12:03:31.310Z",
+      "value": 6560,
+      "screenshot_sha256": "778578a03da29e2101725d7c6c9a309ae41c21e624c9514a94669a960ed92d97"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "NO",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$546.67/月",
+      "shot": "direct-60-MALE-NO-1-5",
+      "checked": "2026-12-28T12:03:34.753Z",
+      "value": 546.67,
+      "screenshot_sha256": "603d0b3ccffa201da447b4a9247ff75536175e25bc03a445ad2934db86393f04"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$5,340.00/年",
+      "shot": "direct-60-FMAIL-NO-10-2",
+      "checked": "2026-12-28T12:03:41.168Z",
+      "value": 5340,
+      "screenshot_sha256": "7641cc53bf0267f8c4b0387854c779ed0f1da1204be0a9558f4369d8c99b3286"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$445.00/月",
+      "shot": "direct-60-FMAIL-NO-10-5",
+      "checked": "2026-12-28T12:03:44.586Z",
+      "value": 445,
+      "screenshot_sha256": "be85fbff8e4559cfa74fadd8631896c16f5bf0046d4c4c8ff6e1bb6186425edd"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$4,220.00/年",
+      "shot": "direct-60-FMAIL-NO-5-2",
+      "checked": "2026-12-28T12:03:49.527Z",
+      "value": 4220,
+      "screenshot_sha256": "448e04b63f5e48c23aae2eaa65ea47d2389e13b069295926fde3f66c9250f65e"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$351.67/月",
+      "shot": "direct-60-FMAIL-NO-5-5",
+      "checked": "2026-12-28T12:03:52.927Z",
+      "value": 351.67,
+      "screenshot_sha256": "555ba7a104b27374dd0aa5268010b421ebba44937d1dfd0c54f7ff33fc6824d8"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$3,680.00/年",
+      "shot": "direct-60-FMAIL-NO-1-2",
+      "checked": "2026-12-28T12:03:57.819Z",
+      "value": 3680,
+      "screenshot_sha256": "dbb98792a4b9362aa6b9eadbd663889f5048edaa5c891ce478d8d3a9f1a45b8f"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "NO",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$306.67/月",
+      "shot": "direct-60-FMAIL-NO-1-5",
+      "checked": "2026-12-28T12:04:01.270Z",
+      "value": 306.67,
+      "screenshot_sha256": "4a1d644ecc88be458394bee89c8b4ce34aab60c8bbd9304971735e63a203a203"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$9,160.00/年",
+      "shot": "direct-60-FMAIL-YES-10-2",
+      "checked": "2026-12-28T12:04:07.733Z",
+      "value": 9160,
+      "screenshot_sha256": "249e21b5bc80da94971e6bca05ca35d96b96a9a1064bd410f196f9cfc35a926c"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$763.33/月",
+      "shot": "direct-60-FMAIL-YES-10-5",
+      "checked": "2026-12-28T12:04:11.137Z",
+      "value": 763.33,
+      "screenshot_sha256": "f783ba9e55d6ee006fe00160ec81c767b867fd6424eb3f3ce3345a3429d8da87"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$6,750.00/年",
+      "shot": "direct-60-FMAIL-YES-5-2",
+      "checked": "2026-12-28T12:04:16.065Z",
+      "value": 6750,
+      "screenshot_sha256": "3883dec611cf456ae38dd6ce389a36480c20804e2e8279b84046fb36ca7b8420"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$562.50/月",
+      "shot": "direct-60-FMAIL-YES-5-5",
+      "checked": "2026-12-28T12:04:19.472Z",
+      "value": 562.5,
+      "screenshot_sha256": "235d302f8817cef6ef60b7576b9e4471babd8c3a6d563b4fe8205cacab969162"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$5,760.00/年",
+      "shot": "direct-60-FMAIL-YES-1-2",
+      "checked": "2026-12-28T12:04:24.394Z",
+      "value": 5760,
+      "screenshot_sha256": "6de3d764d039b3b77c640c967d35a9abd2f42532f9c07ec1d45fc27d8f06fd0c"
+    },
+    {
+      "inputs": [
+        "FMAIL",
+        "YES",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$480.00/月",
+      "shot": "direct-60-FMAIL-YES-1-5",
+      "checked": "2026-12-28T12:04:29.101Z",
+      "value": 480,
+      "screenshot_sha256": "57b7de2161603ff4f9b1c674dce468bb116067445ca4b83caf090c88d65655f2"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_10",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$14,850.00/年",
+      "shot": "direct-60-MALE-YES-10-2",
+      "checked": "2026-12-28T12:04:57.791Z",
+      "value": 14850,
+      "screenshot_sha256": "f23a02e6068b9fdc619649b26f033ba20dee5c710c809d476c92a02253992291"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_10",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$1,237.50/月",
+      "shot": "direct-60-MALE-YES-10-5",
+      "checked": "2026-12-28T12:05:01.706Z",
+      "value": 1237.5,
+      "screenshot_sha256": "0fe3581d733c728790b200f3171fd11573bf4420fb39322eca447892cda7b495"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_5",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$12,880.00/年",
+      "shot": "direct-60-MALE-YES-5-2",
+      "checked": "2026-12-28T12:05:17.596Z",
+      "value": 12880,
+      "screenshot_sha256": "a215d93fa125646902da9e47b3441918fe51a90c0757b643cea2183e899efcc3"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_5",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$1,073.33/月",
+      "shot": "direct-60-MALE-YES-5-5",
+      "checked": "2026-12-28T12:05:21.053Z",
+      "value": 1073.33,
+      "screenshot_sha256": "0cbd7578574b85d3c717556ab07d34348b9023d7cd196b5e082391867983df03"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_1",
+        "2_1_1"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$10,900.00/年",
+      "shot": "direct-60-MALE-YES-1-2",
+      "checked": "2026-12-28T12:05:25.965Z",
+      "value": 10900,
+      "screenshot_sha256": "63adee446a812b67c5c0a6fe438bf375c9081e9221d8591c7b576b9e605d9ada"
+    },
+    {
+      "inputs": [
+        "MALE",
+        "YES",
+        "1_1",
+        "5_1_0.083333"
+      ],
+      "age": "60",
+      "cover": "1000000",
+      "price": "HK$908.33/月",
+      "shot": "direct-60-MALE-YES-1-5",
+      "checked": "2026-12-28T12:05:29.377Z",
+      "value": 908.33,
+      "screenshot_sha256": "b67fd0302f20010c1ebf52a7b37c7acf5f0ea36817e77021736a5d116e36163b"
+    }
+  ]
+}

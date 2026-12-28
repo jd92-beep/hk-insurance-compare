@@ -11,7 +11,7 @@ import { repeatsTravelSample, travelPreview } from "@/lib/travel-plan-rows";
 import { compareEvidence } from "./benefit-sources";
 import { BenefitCell } from './BenefitCells';
 import { QuoteLink, TravelPlanPrices } from './TravelPlanPrices';
-import { purchaseUrl } from '@/lib/product-availability';
+import { pendingIdentity, purchaseUrl } from '@/lib/product-availability';
 import { ExclusionThemesCell, ExclusionsCell, KeyTermsCell, PremiumNotesCell, PremiumRangeCell } from '@/components/compare/cells';
 import EvidenceChip from '@/components/EvidenceChip';
 import { useInsuranceData } from '@/providers/InsuranceDataProvider';
@@ -97,7 +97,7 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
         <div key={product.id} className="border-b border-line p-4 last:border-0">
           <ProductHeading product={product} />
           {!hideUnavailablePremium(product) && !travelPreview(product) && <PremiumExample product={product} />}
-          {!repeatsTravelSample(product) && <PremiumRangeCell product={product} />}
+          {!hideUnavailablePremium(product) && !repeatsTravelSample(product) && <PremiumRangeCell product={product} />}
           <PremiumNotesCell product={product} />
           {product.category !== "travel" && !product.plan_official_urls && purchaseUrl(product) &&
             <div className="mt-2"><QuoteLink product={product} /></div>}
@@ -107,7 +107,7 @@ export default function MobileCompare({ products, onRemove }: { products: Produc
             </Link>}
           <EvidenceChip product={product} generatedAt={generatedAt} className="mt-2" />
           <Link to={`/product/${product.id}`} className="mt-3 inline-flex min-h-11 items-center text-base font-semibold text-jade underline">
-            核對完整條款及來源
+            {pendingIdentity(product) ? "查看待核原因" : "查看產品資料及來源"}
           </Link>
         </div>
       ))}

@@ -100,3 +100,30 @@ test('China Life F00024: the signed 20% cell excludes the next heading only for 
     assert.equal(reviewedQuoteDisplay('III.額外保障', url, page, quote), 'III.額外保障');
   }
 });
+
+test('ZA direct Life: render verified printed amounts, ages and days without changing raw locators', () => {
+  const life = products.find(p => p.id === 'life-za-insure');
+  const table = life.citations.find(c => c.quote.includes('最低保額(以每張保單計算)'));
+  const cooling = life.citations.find(c => c.quote.startsWith('冷靜期您可以在保單送出'));
+  const eligibility = life.citations.find(c => c.quote.startsWith('申請資格擁有香港身份證'));
+  const full = reviewedQuoteDisplay(eligibility.quote, eligibility.url, eligibility.page, eligibility.quote);
+  assert.match(full, /30日內繳付保費/);
+  assert.match(full, /年滿85歲後/);
+  assert.doesNotMatch(full, /[俷-俿\uf0b7]/);
+  for (const { url, page, quote } of [table, cooling]) {
+    assert.match(quote, /俷/);
+    assert.equal(reviewedQuoteDisplay(quote, url, page + 1, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url.replace('life-tc', 'other-tc'), page, quote), quote);
+    assert.equal(reviewedQuoteDisplay(quote, url, page, quote + 'x'), quote);
+    const display = reviewedQuoteDisplay(quote, url, page, quote);
+    assert.doesNotMatch(display, /[俷-俿]/);
+    if (page === 1) {
+      assert.deepEqual(display.match(/港元[\d,]+/g), ['港元100,000','港元10,000,000','港元8,000,000','港元2,000,000','港元1,000,000']);
+      assert.deepEqual(display.match(/\d+‒\d+歲¹/g), ['18‒45歲¹','46‒55歲¹','56‒60歲¹','61‒65歲¹']);
+      assert.match(display, /¹ 上一次生日的已屆年齡$/);
+    } else {
+      assert.match(display, /30日內/);
+      assert.equal(reviewedQuoteDisplay('俺俷日內', url, page, quote), '30日內');
+    }
+  }
+});

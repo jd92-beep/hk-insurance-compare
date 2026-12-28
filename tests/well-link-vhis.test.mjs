@@ -78,3 +78,20 @@ test('Well Link: per-level basic annual cap is not the SMM aggregate; amendments
   assert.ok(rules.every(r=>r.page===4 && r.quote.includes('交付') && r.quote.includes('工作天')));
   assert.match(product.note,/18至60歲.*15日至80歲/);
 });
+
+test('Well Link: per-contract specialist fees and flexi restrictions preserve the standard floor', () => {
+  for (const [i, cert, fee] of [[11, 'S00040-01', '80,000'], [26, 'F00042-01', '80,000'], [60, 'F00042-02', '120,000'], [94, 'F00042-03', '150,000']]) {
+    const c = product.coverage[i];
+    assert.ok(c.limit.includes(cert) && c.limit.includes('HK$' + fee));
+    assert.match(c.limit, /治療期間.*合資格專科門診費.*並非另加限額/);
+    const cited = product.citations.filter(x => x.claim_field === 'coverage[' + i + ']');
+    assert(cited.some(x => x.page === (i === 11 ? 21 : 18) && x.quote.includes('專科醫生門診收費') &&
+      x.url.split('#')[0] === c.source_url.split('#')[0]));
+  }
+  for (const i of [7, 20]) {
+    assert.match(product.key_terms[i], /不得單憑.*重新核保/);
+    assert.match(product.key_terms[i+1], /未按要求披露.*舉證責任/);
+  }
+  for (const i of [22, 23]) assert.match(product.key_terms[i], /不適用於本靈活保單內屬標準計劃/);
+  assert.match(product.note, /不計徵費.*優惠.*文字索引.*2027年1月31日.*減12%.*未核實即時折後價/);
+});

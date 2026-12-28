@@ -88,3 +88,18 @@ test("QBE benefit amounts painted first must belong to a whole physical cell bes
   }
   assert.notEqual(findQuoteHighlights(row, quote, [label, { leadingAmount: "200,000" }], physical(row)).status, "matched");
 });
+
+test("QBE Protector: changing helpers and minimum premium retained on cancellation are form conditions, not add-ons", () => {
+  const terms = p.key_terms.filter(t => /更改表/.test(t));
+  assert.equal(terms.length, 2);
+  for (const tier of tiers) {
+    const [change, cancel] = terms.map(t => scopePlanText(t, tier, tiers, "term").text);
+    assert.match(change, /受僱日期.*治療或手術.*不保證/);
+    assert.match(cancel, /正本.*較遲者.*短期費率.*保留保費 HK\$450/);
+  }
+  const refs = p.citations.filter(c => terms.includes(c.claim_summary));
+  assert.ok(refs.length >= 2);
+  assert.ok(refs.every(c => c.page === 1 && c.url.includes("amendment-request")));
+  assert.ok(refs.some(c => /minimum retained premium.*450/i.test(c.quote)));
+  assert.match(p.coverage.find(c => c.item === "外科手術及住院費用").limit, /每病症.*30,000.*須核對每12個月/);
+});

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "audited_at": "2026-12-28",
-  "source_dataset_sha256": "b40ba498c8d41d394b34c9dc6d9d8a93b33e98a42f06f96320a64e1d323bda9a",
+  "source_dataset_sha256": "4bf292f5ca754fc628daee599a35953925266eed2af5d593f424c224ca0974d7",
   "method": "offline-mirror-literal-audit plus exact visual tariff rows; not semantic or freshness certification",
   "summary": {
     "products": 162,
     "categories": 11,
-    "pdfs": 1862,
+    "pdfs": 1864,
     "coverage_rows": 15506,
     "entry_statuses": {
-      "literal-match": 45047,
+      "literal-match": 45216,
       "no-text": 385,
-      "external-only": 1257,
+      "external-only": 1262,
       "not-found": 132,
       "visual-row-match": 12,
       "missing-source": 6
@@ -3291,7 +3291,7 @@
         "source_url": "https://insure.za.group/v2/hk/product-detail/223035",
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Product%20Brochure%20-%20ZA%20Life-TC.pdf",
         "scope": "香港直銷產品概要；部分數字的 PDF 文字映射失真，已對讀版面、英文表及計數機。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -7172,7 +7172,7 @@
         "source_url": "https://insure.za.group/v2/en/product-detail/223035",
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Life%20Protection.pdf",
         "scope": "直銷英文保單；留意 2.2 扣減項目和 3.2.1 周年日邊界與中文表述有別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -7187,7 +7187,7 @@
         "source_url": "https://insure.za.group/v2/hk/product-detail/223035",
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Life%20Protection-TC.pdf",
         "scope": "香港直銷頁 223035 現連繁體保單，保單及批註優先；勿套用於銀行連結的舊版或全部舊單。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8450,7 +8450,22 @@
         "source_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper",
         "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/domestic-helper/domestic-helper-protector-plan-v2.pdf?rev=d4e381988a7544b58418211a0cfc39ee",
         "scope": "香港個人保險頁「家傭全險計劃」直連版本，非其他渠道三計劃。英文第3、4頁為準；僅屬簡介，核保及索償以實際保單、批單及承保表為準。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
+      }
+    },
+    {
+      "path": "/docs/brochures/qbe-hk-domestic-helper-amendment-request-0725.pdf",
+      "sha256": "acb3a4c91f2c84a5122bca94486acef9cb8364ecfa9b47adf3c63149523927a2",
+      "bytes": 145592,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 1,
+      "pdf_metadata_date": "D:20250723170740+08'00'",
+      "text_pages": 1,
+      "version_evidence": {
+        "source_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper",
+        "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/domestic-helper/domestic-helper-amendment-request-form-0725.pdf?rev=ac0a828478c243f085d4d7d4d061a8e7",
+        "scope": "中英產品頁所連更改表為相同檔案，只用來核對更換家傭申報及取消申請；檔名 0725，PDF 修改日 2025-07-23，不等同保單生效日或完整條款。",
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8495,7 +8510,7 @@
         "source_url": "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh",
         "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/home/home-plus-brochure-final.pdf",
         "scope": "網上新投保的住客及出租業主各三級，英文第4–9頁、中文第12–17頁。水損自負額按英文表及可見印刷核對，非隱藏文字。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8510,7 +8525,7 @@
         "source_url": "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh",
         "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/business-insurance/0926/hk-home-plus-policy-wording.pdf",
         "scope": "香港 QBE 網上新投保入口的英文保單條款，第1–6部分；另看承保表及批註。不是 MIL 續保版。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8525,7 +8540,7 @@
         "source_url": "https://hk-customer.qbe.com/motor/partner/MOTORDIR/lang/ZH",
         "document_url": "https://hk-customer.qbe.com/motor/static/media/QBE_Motor_Supersurance_Brochure.b95db501d4b2f7114de3.pdf",
         "scope": "報價頁連結，製作於2026-01-20。英文第3頁 NCD 六千元與中文第5頁六萬元不符；只作差異對照。現行官網另冊及保單金額均為六萬元，並受較低百分比限制。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8540,7 +8555,7 @@
         "source_url": "https://hk-customer.qbe.com/motor/partner/MOTORDIR/lang/ZH",
         "document_url": "https://hk-customer.qbe.com/motor/static/media/QBE_Motor_Supersurance_Policy_Wording_MVAQMV-Q-2026.a8d05520e8a9d4e59795.pdf",
         "scope": "QBE 香港直銷 MOTORDIR 報價頁三級指向的26頁雙語保單。以英文、個別承保表和適用批註為準，非2304或2403版本。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8582,7 +8597,7 @@
         "source_url": "https://www.qbe.com/hk/zh-hk/personal-insurance",
         "document_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/motor/qbe-motor-supersurance-brochure-1.pdf?rev=-1",
         "scope": "官網個人保險頁現連冊，製作於2026-02-06。第3及5頁 NCD 均為六萬元，條件以保單為準。不把市場價摘要直接等同承保表保額。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8621,7 +8636,7 @@
         "source_url": "https://www.starrinsurance.com.hk/product/travel-insurance/123869",
         "document_url": "https://www.starrinsurance.com.hk/static/products/pdf/Download_Product_Brochure_and_Policy_Specimen_122023_2.pdf",
         "scope": "香港直銷產品123869。32頁，封面 Nov 2022，外遊警示 OTA-112022、新冠 Travelead_COVID-19_122023、主保單 Travelead_AS_012023；英文優先，適用保額和批註以簽發文件為準。非「尊尚保」。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8636,7 +8651,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunhealth-cancer-shield/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SH_CancerShield_PB_TC.pdf",
         "scope": "永明香港 永明癌症護您保計劃1及2，9010242-C/09-2025。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8651,7 +8666,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/critical-medical-care-insurance-plan-ii/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/CMC_C.pdf",
         "scope": "永明香港 永明危疾護您保障計劃 II（含自選危疾多重保 II），9010162-C/09-2025。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8666,7 +8681,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/critical-medical-care-insurance-plan-ii/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/CMCII-Illnesses-TC.pdf",
         "scope": "永明香港 永明危疾護您保障計劃 II 危疾一覽表，官網現連單頁。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8681,7 +8696,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/One_Five_Term_TC.pdf",
         "scope": "永明香港一年及五年定期壽險 II 小冊子；一年／五年及獨立／附約分開，SunPlus 保障另查。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8696,7 +8711,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/sunplus/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunPlus_PB_TC.pdf",
         "scope": "永明香港 SunPlus 小冊子；今輪只核基本 SunPlus 同恩恤保障所列條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8711,7 +8726,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunhealth-lovepromise/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunHealth-LovePromise_PB_TC.pdf",
         "scope": "永明香港 永明危疾家康保險計劃中文小冊子，9010264-C/10-2026。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8726,7 +8741,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunhealth-lovepromise/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Schedule%20of%20Surgical%20Procedures_Chi.pdf",
         "scope": "永明香港 永明危疾家康保險計劃手術列表，現連兩頁手術表。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8741,7 +8756,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-essentialcare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/List%20of%20designated%20hospitals%20in%20mainland%20China.pdf",
         "scope": "永明香港 永明中國內地指定醫院名單，名單截至2026年9月。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8756,7 +8771,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunhealth-lovepromise/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Severe%20Psychiatric%20Illness%20Hospital%20List.pdf",
         "scope": "永明香港 永明嚴重精神病指定醫院名單，02/2021。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8771,7 +8786,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/accident-and-disability/stand-by-you/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_PB_EN.pdf",
         "scope": "同版英文備註釐清非手術復康分項、運動高度及潛水深度界線，非完整保單。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8786,7 +8801,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-advancedcare-supremecare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_ACSC_F_TC.pdf",
         "scope": "永明香港 萬家康卓越／尊尚保險計劃女性版，9010291-C/10-2026。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8801,7 +8816,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-advancedcare-supremecare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_ACSC_M_TC.pdf",
         "scope": "永明香港 萬家康卓越／尊尚保險計劃男性版，9010292-C/10-2026。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8816,7 +8831,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-essentialcare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_EC_TC.pdf",
         "scope": "永明香港 萬家康安心保險計劃，9010290-C/10-2026。只供表列計劃及對應版本核對，保單、適用附表及批註優先。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8831,7 +8846,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Plus_TC.pdf",
         "scope": "投保年齡、年期、主要特點及各繳費方式。標準費表非個人核保結果。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8846,7 +8861,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-Hospital-Definition-c.pdf",
         "scope": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8861,7 +8876,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-VATGST-c.pdf",
         "scope": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8876,7 +8891,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Prestige_TC.pdf",
         "scope": "投保年齡、年期、主要特點及各繳費方式。標準費表非個人核保結果。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8891,7 +8906,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-Hospital-Definition-c.pdf",
         "scope": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8906,7 +8921,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-VATGST-c.pdf",
         "scope": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8921,7 +8936,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-preferred/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_Preferred_TC.pdf",
         "scope": "投保年齡、年期、主要特點及各繳費方式。標準費表非個人核保結果。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8936,7 +8951,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-Hospital-Definition-c.pdf",
         "scope": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8951,7 +8966,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-VATGST-c.pdf",
         "scope": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。本計劃內附稅項補充列保單生效日起，須核對實際批單。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8966,7 +8981,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-plus/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/ClientOffer_TC.pdf",
         "scope": "限第15、20、21頁醫保優惠及一般條件，其他產品或組合另核。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8981,7 +8996,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/WeHealth_TC.pdf",
         "scope": "投保年齡、年期、主要特點及各繳費方式。標準費表非個人核保結果。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -8996,7 +9011,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-Hospital-Definition-c.pdf",
         "scope": "政府獨立補充列2023年2月10日起，醫院可包括符合條件的香港公營及私營醫院，仍有醫護及用途限制。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9011,7 +9026,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-VATGST-c.pdf",
         "scope": "政府獨立補充列2022年2月17日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9026,7 +9041,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunhealth-cancer-shield/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SH_CancerShield_PB_EN.pdf",
         "scope": "永明癌症護您保英文冊 9010242-E/09-2025，對照主要不保酒類等及戰爭用詞，不指定優先語言。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9041,7 +9056,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/critical-illness/critical-medical-care-insurance-plan-ii/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/CMC_E.pdf",
         "scope": "危疾護您保障計劃 II英文冊 9010162-E/09-2025，對照主要不保酒類等及戰爭用詞，不指定優先語言。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9056,7 +9071,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_PB_TC.pdf",
         "scope": "香港永明現行產品頁所連繁中冊子，正式保單及批註另核。冊子印刷頁比 PDF 實體頁少一或兩頁，頁錨以實體數目。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9071,7 +9086,7 @@
         "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/accident-and-disability/stand-by-you/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Schedule%20of%20Surgical%20Procedures.pdf",
         "scope": "香港永明常守護官網同時連出嘅手術分類表，只核分類。能否獲賠另核保單及運動保障條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9101,7 +9116,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunhealth-lovepromise/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunHealth-LovePromise_PB_EN.pdf",
         "scope": "HK SunHealth LovePromise English product brochure",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9125,7 +9140,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/life-insurance/term-life-insurance/sunplus/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunPlus_PB_EN.pdf",
         "scope": "SunPlus 英文冊 9010293-E/09-2026。冷靜期翌日起計、英文付款及徵費措辭，並對照相應產品限制，未指定以哪個版本作準。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9140,7 +9155,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunwell-advancedcare-supremecare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_ACSC_F_EN.pdf",
         "scope": "萬家康卓越及尊尚女版英文冊 9010291-E/10-2026，對照主要不保酒類等及戰爭用詞，不指定優先語言。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9155,7 +9170,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunwell-advancedcare-supremecare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_ACSC_M_EN.pdf",
         "scope": "萬家康卓越及尊尚男版英文冊 9010292-E/10-2026，對照主要不保酒類等及戰爭用詞，不指定優先語言。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9170,7 +9185,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/health/critical-illness/sunwell-essentialcare/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_EC_EN.pdf",
         "scope": "萬家康安心英文冊 9010290-E/10-2026，對照主要不保酒類等及戰爭用詞，不指定優先語言。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -9185,7 +9200,7 @@
         "source_url": "https://www.sunlife.com.hk/en/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/",
         "document_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/One_Five_Term_EN.pdf",
         "scope": "一年／五年定期壽險計劃 II 英文冊 1021833-E/08-2025。冷靜期翌日起計、英文付款及徵費措辭，並對照相應產品限制，未指定以哪個版本作準。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11219,7 +11234,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-01-000-03 計劃 1，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11234,7 +11249,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-01-000-03 計劃 1，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11249,7 +11264,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-001-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-01-001-03 計劃 1M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11264,7 +11279,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-001-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-01-001-03 計劃 1M，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11279,7 +11294,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-02-000-03 計劃 2，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11294,7 +11309,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-000-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-02-000-03 計劃 2，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11309,7 +11324,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-001-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-02-001-03 計劃 2M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11324,7 +11339,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-02-001-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-02-001-03 計劃 2M，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11339,7 +11354,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-03-000-03 計劃 3，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11354,7 +11369,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-000-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-03-000-03 計劃 3，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11369,7 +11384,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-001-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-03-001-03 計劃 3M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11384,7 +11399,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-03-001-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-03-001-03 計劃 3M，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11399,7 +11414,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-04-000-03 計劃 4，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11414,7 +11429,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-000-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-04-000-03 計劃 4，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11429,7 +11444,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-001-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-04-001-03 計劃 4M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11444,7 +11459,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-04-001-03-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-04-001-03 計劃 4M，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11459,7 +11474,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-05-000-01 計劃 X，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11474,7 +11489,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-05-000-01 計劃 X，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11489,7 +11504,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-05-001-01 計劃 XM，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -11504,7 +11519,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」安心醫療計劃 F00020-05-001-01 計劃 XM，認可計劃版本於2026年1月1日生效，條款及保障；只供現有保單續保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -12284,7 +12299,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-01-000-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港稱心醫療保 F00026-01-000-03 計劃一，認可計劃版本於2026年10月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -12299,7 +12314,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-01-000-03-PlanDoc-c.pdf",
         "scope": "香港 永明港稱心醫療保 F00026-01-000-03 計劃一，認可計劃版本於2026年10月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -12314,7 +12329,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-01-001-03-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港稱心醫療保 F00026-01-001-03 計劃二，認可計劃版本於2026年10月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -12329,7 +12344,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00026/F00026-01-001-03-PlanDoc-c.pdf",
         "scope": "香港 永明港稱心醫療保 F00026-01-001-03 計劃二，認可計劃版本於2026年10月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16439,7 +16454,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 立安心自願醫保靈活計劃 F00042-01-000-02 普通房，認可計劃版本於2020年10月30日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16454,7 +16469,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 立安心自願醫保靈活計劃 F00042-01-000-02 普通房，認可計劃版本於2020年10月30日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16469,7 +16484,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-02-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 立安心自願醫保靈活計劃 F00042-02-000-02 半私家房，認可計劃版本於2020年10月30日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16484,7 +16499,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-02-000-02-PlanDoc-c.pdf",
         "scope": "香港 立安心自願醫保靈活計劃 F00042-02-000-02 半私家房，認可計劃版本於2020年10月30日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16499,7 +16514,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-03-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 立安心自願醫保靈活計劃 F00042-03-000-02 標準私家房，認可計劃版本於2020年10月30日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -16514,7 +16529,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-03-000-02-PlanDoc-c.pdf",
         "scope": "香港 立安心自願醫保靈活計劃 F00042-03-000-02 標準私家房，認可計劃版本於2020年10月30日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20249,7 +20264,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-01-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-01-000-01 0 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20264,7 +20279,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-01-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-01-000-01 0 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20279,7 +20294,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-02-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-02-000-01 20,000 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20294,7 +20309,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-02-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-02-000-01 20,000 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20309,7 +20324,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-03-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-03-000-01 50,000 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20324,7 +20339,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-03-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-03-000-01 50,000 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20339,7 +20354,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-04-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-04-000-01 80,000 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20354,7 +20369,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-04-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港卓越醫療保 F00063-04-000-01 80,000 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20489,7 +20504,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-01-000-02 0 港元自付費，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20504,7 +20519,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-01-000-02 0 港元自付費，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20519,7 +20534,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-02-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-02-000-02 15,000 港元自付費，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20534,7 +20549,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-02-000-02-PlanDoc-c.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-02-000-02 15,000 港元自付費，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20549,7 +20564,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-03-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-03-000-02 30,000 港元自付費，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20564,7 +20579,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-03-000-02-PlanDoc-c.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-03-000-02 30,000 港元自付費，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20579,7 +20594,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-04-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-04-000-02 100,000 港元自付費，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20594,7 +20609,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-04-000-02-PlanDoc-c.pdf",
         "scope": "香港 「稅」卓越醫療計劃 F00065-04-000-02 100,000 港元自付費，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20609,7 +20624,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-01-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-01-000-01 0 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20624,7 +20639,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-01-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-01-000-01 0 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20639,7 +20654,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-02-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-02-000-01 20,000 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20654,7 +20669,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-02-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-02-000-01 20,000 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20669,7 +20684,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-03-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-03-000-01 50,000 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20684,7 +20699,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-03-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-03-000-01 50,000 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20699,7 +20714,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-04-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-04-000-01 80,000 港元自付費，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -20714,7 +20729,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00066/F00066-04-000-01-PlanDoc-c.pdf",
         "scope": "香港 永明港無憂醫療保 F00066-04-000-01 80,000 港元自付費，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25199,7 +25214,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-01-000-01 計劃 1，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25214,7 +25229,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-01-000-01 計劃 1，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25229,7 +25244,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-001-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-01-001-01 計劃 1M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25244,7 +25259,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-001-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-01-001-01 計劃 1M，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25259,7 +25274,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-02-000-01 計劃 1+，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25274,7 +25289,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-000-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-02-000-01 計劃 1+，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25289,7 +25304,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-001-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-02-001-01 計劃 1M+，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25304,7 +25319,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-02-001-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-02-001-01 計劃 1M+，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25319,7 +25334,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-03-000-01 計劃 2，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25334,7 +25349,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-000-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-03-000-01 計劃 2，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25349,7 +25364,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-001-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-03-001-01 計劃 2M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25364,7 +25379,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-03-001-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-03-001-01 計劃 2M，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25379,7 +25394,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-000-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-04-000-01 計劃 3，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25394,7 +25409,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-000-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-04-000-01 計劃 3，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25409,7 +25424,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-001-01-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-04-001-01 計劃 3M，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -25424,7 +25439,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-001-01-PlanDoc-c.pdf",
         "scope": "香港 「稅」優選醫療計劃 F00080-04-001-01 計劃 3M，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26144,7 +26159,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 永明港健康醫療保 S00018-01-000-02 ，認可計劃版本於2026年4月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26159,7 +26174,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00018/S00018-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 永明港健康醫療保 S00018-01-000-02 ，認可計劃版本於2026年4月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26384,7 +26399,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 「稅」優惠醫療計劃 S00025-01-000-02 ，認可計劃版本於2026年1月1日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26399,7 +26414,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 「稅」優惠醫療計劃 S00025-01-000-02 ，認可計劃版本於2026年1月1日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26879,7 +26894,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-StandardPremium-Bilingual.pdf",
         "scope": "香港 立安心自願醫保標準計劃 S00040-01-000-02 ，認可計劃版本於2020年10月30日生效，標準保費表（費率日期另見表內明示）；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -26894,7 +26909,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf",
         "scope": "香港 立安心自願醫保標準計劃 S00040-01-000-02 ，認可計劃版本於2020年10月30日生效，條款及保障；只適用於此級別。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27029,7 +27044,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-StandardPremium-c.pdf",
         "scope": "香港 ZA 自願醫保 S00045-01-000-01 ，認可計劃版本於2021年5月21日生效，標準保費表（費率日期另見表內明示）；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27044,7 +27059,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-01-000-01-PlanDoc-c.pdf",
         "scope": "香港 ZA 自願醫保 S00045-01-000-01 ，認可計劃版本於2021年5月21日生效，條款及保障；產品提供者已終止自願醫保註冊，政府停止更新，僅供歷史核對。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27059,7 +27074,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-Hospital-Definition-c.pdf",
         "scope": "香港 S00045 歷史資料。2023-04-01 起，醫院定義納入指定香港公營及持牌私營醫院，護理、人員及機構限制仍適用。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27074,7 +27089,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/standard-plan.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00045/S00045-VATGST-c.pdf",
         "scope": "香港 S00045 歷史資料。2022-03-01 起，合資格費用包括相關增值稅及商品與服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27098,7 +27113,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-Hospital-Definition-c.pdf",
         "scope": "由2023年1月1日起，醫院定義包括合資格香港公私營醫院，仍須符合全天護士護理及醫生駐診等條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27113,7 +27128,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-VATGST-c.pdf",
         "scope": "由2022年3月1日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27128,7 +27143,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-Hospital-Definition-c.pdf",
         "scope": "由2023年1月1日起，醫院定義包括合資格香港公私營醫院，仍須符合全天護士護理及醫生駐診等條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27143,7 +27158,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-VATGST-c.pdf",
         "scope": "由2022年3月1日起，合資格費用可包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27158,7 +27173,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-000-01-PlanDoc-e.pdf",
         "scope": "只供現有保單續保，1至4及M版 -03，X與XM為 -01。中文印 $14.500，英文 $14,500，並列兩本並提示向公司確認。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27173,7 +27188,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-05-001-01-PlanDoc-e.pdf",
         "scope": "只供現有保單續保，1至4及M版 -03，X與XM為 -01。中文印 $14.500，英文 $14,500，並列兩本並提示向公司確認。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27188,7 +27203,7 @@
         "source_url": "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-prestige-medical-plan/",
         "document_url": "https://www.yflife.com/sites/default/files/brochure/VHIS/2026/TVPR-TC.pdf",
         "scope": "按實際年齡，標準年費與政府逐格核對，未計徵費及個別核保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27203,7 +27218,22 @@
         "source_url": "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-primechoice-medical-plan/",
         "document_url": "https://www.yflife.com/sites/default/files/brochure/VHIS/2026/TVPC-TC.pdf",
         "scope": "按實際年齡，標準年費與政府逐格核對，未計徵費及個別核保。六月產品冊與一月標準表基本保費全數相符。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
+      }
+    },
+    {
+      "path": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf",
+      "sha256": "d39602c12e5cc0845c08a88d31c3b7eb5001fb507937ceb54a4b399f35759952",
+      "bytes": 1691665,
+      "latest_version_status": "matches-current-official-link",
+      "pages": 14,
+      "pdf_metadata_date": "D:20261126172944+08'00'",
+      "text_pages": 14,
+      "version_evidence": {
+        "source_url": "https://www.yflife.com/sites/default/files/promotions/YFLife-Current-Customer-Promotions-TC.pdf",
+        "document_url": "https://www.yflife.com/sites/default/files/promotions/YFLife-Current-Customer-Promotions-TC.pdf",
+        "scope": "只適用於香港繕發的合資格新單。按第22條核對2026年第四季指定計劃，網址可能換版；轉換舊單不適用。不是續保保費表。",
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27218,7 +27248,7 @@
         "source_url": "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-medical-plan/",
         "document_url": "https://www.yflife.com/sites/default/files/brochure/VHIS/2026/TVM-TC.pdf",
         "scope": "按實際年齡，標準年費與政府逐格核對，未計徵費及個別核保。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27233,7 +27263,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-Hospital-Definition-c.pdf",
         "scope": "由保單生效日起，醫院定義包括合資格香港公私營醫院，仍須符合24小時護士護理及醫生駐診等條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27248,7 +27278,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-VATGST-c.pdf",
         "scope": "由2022年3月1日起，合資格費用包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27263,7 +27293,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-Hospital-Definition-c.pdf",
         "scope": "由保單生效日起，醫院定義包括合資格香港公私營醫院，仍須符合24小時護士護理及醫生駐診等條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27278,7 +27308,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-VATGST-c.pdf",
         "scope": "由保單生效日起，合資格費用包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27293,7 +27323,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-Hospital-Definition-c.pdf",
         "scope": "由保單生效日起，醫院定義包括合資格香港公私營醫院，仍須符合24小時護士護理及醫生駐診等條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27308,7 +27338,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-VATGST-c.pdf",
         "scope": "由保單生效日起，合資格費用包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27323,7 +27353,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-Hospital-Definition-c.pdf",
         "scope": "由2023年1月1日起，醫院定義包括合資格香港公私營醫院，仍須符合24小時護士護理及醫生駐診等條件。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27338,7 +27368,7 @@
         "source_url": "https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html",
         "document_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-VATGST-c.pdf",
         "scope": "由2022年3月1日起，合資格費用包括相關增值稅及商品服務稅，已退還部分不賠。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27353,7 +27383,7 @@
         "source_url": "https://insure.za.group/v2/en/product-detail/223030",
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Cancer%20Protection.pdf",
         "scope": "與繁體合約對照原位癌、初期癌症、除外條款、身故及終止。第5頁自殺限制兩年。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27368,7 +27398,7 @@
         "source_url": "https://insure.za.group/v2/hk/product-detail/223030",
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Policy%20Provisions%20-%20ZA%20Cancer%20Protection-TC.pdf",
         "scope": "香港眾安人壽直銷 ZA 癌症保 223030 所連 11 頁繁中主約。適用保單資料頁、批註及正式報價另核，ZA Bank 文件分開。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27383,7 +27413,7 @@
         "source_url": "https://insure.za.group/v2/hk/product-detail/223030",
         "document_url": "https://cdn.zaticdn.com/if/zaif-cps-seagull-service/20210120/Product%20Brochure%20-%20ZA%20Cancer_ZH_2895.pdf",
         "scope": "香港眾安人壽直銷 ZA 癌症保 223030 所連繁中概要，投保條件與保額組合按適用承保表。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -27398,7 +27428,7 @@
         "source_url": "https://insure.za.group/v2/en/product-detail/223035",
         "document_url": "https://cdn.zaticdn.com/life/common/website/v2/Product%20Brochure%20-%20ZA%20Life.pdf",
         "scope": "直銷頁對應英文概要；第1頁年齡按上次生日，最高額以每名受保人計。",
-        "checked_at": "2026-12-26"
+        "checked_at": "2026-12-28"
       }
     },
     {
@@ -61672,8 +61702,8 @@
       ],
       "counts": {
         "no-text": 31,
-        "literal-match": 122,
-        "external-only": 12
+        "literal-match": 125,
+        "external-only": 14
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -62320,7 +62350,7 @@
         {
           "kind": "citation",
           "index": 36,
-          "item": "英文正式門檻為超過6小時。",
+          "item": "條款對照：英文列交付延誤或暫時錯置，自實際抵達起計超過6小時；不只限中文所述誤送。",
           "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=18",
           "page": 18,
           "status": "literal-match",
@@ -62482,7 +62512,7 @@
         {
           "kind": "citation",
           "index": 54,
-          "item": "醫療伸延疫苗、年齡、海外治療及覆診較早90日期限。",
+          "item": "條款對照：醫療伸延疫苗、年齡、海外治療及覆診較早90日期限。",
           "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=12",
           "page": 12,
           "status": "literal-match",
@@ -62491,7 +62521,7 @@
         {
           "kind": "citation",
           "index": 55,
-          "item": "醫療總額內。",
+          "item": "條款對照：醫療總額內。",
           "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=12",
           "page": 12,
           "status": "literal-match",
@@ -62581,7 +62611,7 @@
         {
           "kind": "citation",
           "index": 65,
-          "item": "所有計劃均適用：投保人年滿18歲，單次受保人不限年齡，全年新保最高70歲、續保至75歲，家庭包括合法夫婦及其合法子女。",
+          "item": "所有計劃均適用：投保人年滿18歲，單次受保人不限年齡，全年新保最高70歲、續保至75歲。樣本列家庭為合法夫婦及其未滿18歲的合法子女；直銷頁亦列夫婦其中一位和子女，單方同行須按實際投保選項及簽發條款確認。",
           "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=32",
           "page": 32,
           "status": "literal-match",
@@ -63160,6 +63190,51 @@
           "item": "條款對照：所有計劃 · 應賠終止條件及左手比例對調",
           "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=16",
           "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 130,
+          "item": "所有計劃均適用：投保人年滿18歲，單次受保人不限年齡，全年新保最高70歲、續保至75歲。樣本列家庭為合法夫婦及其未滿18歲的合法子女；直銷頁亦列夫婦其中一位和子女，單方同行須按實際投保選項及簽發條款確認。",
+          "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 131,
+          "item": "所有計劃均適用：投保人年滿18歲，單次受保人不限年齡，全年新保最高70歲、續保至75歲。樣本列家庭為合法夫婦及其未滿18歲的合法子女；直銷頁亦列夫婦其中一位和子女，單方同行須按實際投保選項及簽發條款確認。",
+          "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=24",
+          "page": 24,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 132,
+          "item": "所有計劃均適用：投保人年滿18歲，單次受保人不限年齡，全年新保最高70歲、續保至75歲。樣本列家庭為合法夫婦及其未滿18歲的合法子女；直銷頁亦列夫婦其中一位和子女，單方同行須按實際投保選項及簽發條款確認。",
+          "source": "https://www.starrinsurance.com.hk/product/travel-insurance/123869",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "所有計劃均適用：家長或監護人可為單獨旅遊的子女投保，與是否符合家庭組合分開處理。",
+          "source": "https://www.starrinsurance.com.hk/product/travel-insurance/123869",
+          "page": null,
+          "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "所有計劃均適用：索償通知：意外死亡須15天內，其他可能索償事故30天內書面通知。",
+          "source": "/docs/brochures/starr-hk-travel-insurance-policy-specimen-202312.pdf#page=23",
+          "page": 23,
           "status": "literal-match",
           "flags": []
         }
@@ -306512,7 +306587,7 @@
         "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/ClientOffer_TC.pdf"
       ],
       "counts": {
-        "literal-match": 414
+        "literal-match": 437
       },
       "reused_quote_claims": 80,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -309335,7 +309410,7 @@
         {
           "kind": "citation",
           "index": 148,
-          "item": "永明港稱心醫療保 F00026：無索償折扣15%：連續最少3個保單年度無指定住院賠償、持續生效及無復效，續保時調低標準及附加保費，合資格其他保單部分償款有證明可不影響年數。",
+          "item": "永明港稱心醫療保 F00026：連續至少3個保單年度持續生效、未曾復效及沒有指定住院賠償，續保時標準及附加保費可減15%。合資格其他保單已部分賠償並有獲接納證明，可不影響年數。住院按入院所屬保單年度計，後續賠款可令折扣重算，並須按要求退回差額。",
           "source": "/docs/brochures/vhis-f00026-01-000-03-zh.pdf#page=29",
           "page": 29,
           "status": "literal-match",
@@ -309650,7 +309725,7 @@
         {
           "kind": "citation",
           "index": 183,
-          "item": "永明港卓越醫療保 F00063：內地非指定醫院或未事前批准有按標準表及不賠額外保障等限制，同節另列指定醫院按本計劃賠償，須先核對當期名單與批核，勿視作免找數承諾。",
+          "item": "永明港卓越醫療保 F00063：內地就醫，第2(b)節把非指定醫院或未事前獲批列為按標準表賠、指定額外及其他項目不賠的情況；第2(c)節另指名單內醫院按本計劃賠。第2(d)節就名單內三甲醫院普通部或貴賓部（如有）的私人病房明訂例外，按本計劃賠。列入名單唔代表一律免批或免找數，入院前須向永明確認適用條文、批註及批核。",
           "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=41",
           "page": 41,
           "status": "literal-match",
@@ -310010,7 +310085,7 @@
         {
           "kind": "citation",
           "index": 223,
-          "item": "永明港無憂醫療保 F00066：內地非指定醫院或未事前批准有按標準表及不賠額外保障等限制，同節另列指定醫院按本計劃賠償，須先核對當期名單與批核，勿視作免找數承諾。",
+          "item": "永明港無憂醫療保 F00066：內地就醫，第2(a)節指非指定醫院或未事前獲批，按標準表賠，額外保障第1至6節不賠；第2(b)節另指名單內醫院按本計劃賠。兩段文字須一併核對，未列三甲醫院私人病房例外，列入名單唔代表免批或免找數。入院前須向永明確認適用條文、批註及批核。",
           "source": "/docs/brochures/vhis-f00066-01-000-01-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -310402,6 +310477,213 @@
           "page": 37,
           "status": "literal-match",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 267,
+          "item": "條款對照：外科醫生費須可獲賠償，麻醉科醫生費只計相關手術的合資格費用。",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 268,
+          "item": "條款對照：手術室費的賠償先決條件及範圍。",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 269,
+          "item": "條款對照：另收費的額外手術用具、儀器及裝置按第3(b)節。",
+          "source": "/docs/brochures/vhis-s00018-01-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 270,
+          "item": "條款對照：外科醫生費須可獲賠償，麻醉科醫生費只計相關手術的合資格費用。",
+          "source": "/docs/brochures/vhis-f00026-01-000-03-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 271,
+          "item": "條款對照：手術室費的賠償先決條件及範圍。",
+          "source": "/docs/brochures/vhis-f00026-01-000-03-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 272,
+          "item": "條款對照：另收費的額外手術用具、儀器及裝置按第3(b)節。",
+          "source": "/docs/brochures/vhis-f00026-01-000-03-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 273,
+          "item": "條款對照：外科醫生費須可獲賠償，麻醉科醫生費只計相關手術的合資格費用。",
+          "source": "/docs/brochures/vhis-f00026-01-001-03-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 274,
+          "item": "條款對照：手術室費的賠償先決條件及範圍。",
+          "source": "/docs/brochures/vhis-f00026-01-001-03-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 275,
+          "item": "條款對照：另收費的額外手術用具、儀器及裝置按第3(b)節。",
+          "source": "/docs/brochures/vhis-f00026-01-001-03-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 276,
+          "item": "條款對照：外科醫生費須可獲賠償，麻醉科醫生費只計相關手術的合資格費用。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 277,
+          "item": "條款對照：手術室費的賠償先決條件及範圍。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 278,
+          "item": "條款對照：另收費的額外手術用具、儀器及裝置按第3(b)節。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 279,
+          "item": "條款對照：外科醫生費須可獲賠償，麻醉科醫生費只計相關手術的合資格費用。",
+          "source": "/docs/brochures/vhis-f00066-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 280,
+          "item": "條款對照：手術室費的賠償先決條件及範圍。",
+          "source": "/docs/brochures/vhis-f00066-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 281,
+          "item": "條款對照：另收費的額外手術用具、儀器及裝置按第3(b)節。",
+          "source": "/docs/brochures/vhis-f00066-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 282,
+          "item": "永明港稱心醫療保 F00026：連續至少3個保單年度持續生效、未曾復效及沒有指定住院賠償，續保時標準及附加保費可減15%。合資格其他保單已部分賠償並有獲接納證明，可不影響年數。住院按入院所屬保單年度計，後續賠款可令折扣重算，並須按要求退回差額。",
+          "source": "/docs/brochures/vhis-f00026-01-001-03-zh.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 283,
+          "item": "永明港稱心醫療保 F00026：連續至少3個保單年度持續生效、未曾復效及沒有指定住院賠償，續保時標準及附加保費可減15%。合資格其他保單已部分賠償並有獲接納證明，可不影響年數。住院按入院所屬保單年度計，後續賠款可令折扣重算，並須按要求退回差額。",
+          "source": "/docs/brochures/vhis-f00026-01-001-03-zh.pdf#page=29",
+          "page": 29,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 284,
+          "item": "永明港卓越醫療保 F00063：永明內地指定醫院名單（2026年9月）只列部分合資格醫院。指定範圍包括內地所有三級、21個指定城市的所有二甲及指定私家醫院。院名未列而符合資格，永明會於理賠時核實。名單會變，請按就醫時版本查證。",
+          "source": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 285,
+          "item": "永明港卓越醫療保 F00063：永明內地指定醫院名單（2026年9月）只列部分合資格醫院。指定範圍包括內地所有三級、21個指定城市的所有二甲及指定私家醫院。院名未列而符合資格，永明會於理賠時核實。名單會變，請按就醫時版本查證。",
+          "source": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 286,
+          "item": "永明港無憂醫療保 F00066：永明內地指定醫院名單（2026年9月）只列部分合資格醫院。指定範圍包括內地所有三級、21個指定城市的所有二甲及指定私家醫院。院名未列而符合資格，永明會於理賠時核實。名單會變，請按就醫時版本查證。",
+          "source": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 287,
+          "item": "永明港無憂醫療保 F00066：永明內地指定醫院名單（2026年9月）只列部分合資格醫院。指定範圍包括內地所有三級、21個指定城市的所有二甲及指定私家醫院。院名未列而符合資格，永明會於理賠時核實。名單會變，請按就醫時版本查證。",
+          "source": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 288,
+          "item": "條款對照：受保地域以保單對該地區的定義為準。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 289,
+          "item": "條款對照：受保地域以保單對該地區的定義為準。",
+          "source": "/docs/brochures/vhis-f00066-01-000-01-zh.pdf#page=42",
+          "page": 42,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -310440,7 +310722,7 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-Hospital-Definition-c.pdf"
       ],
       "counts": {
-        "literal-match": 316
+        "literal-match": 325
       },
       "reused_quote_claims": 49,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -311797,7 +312079,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "立安心自願醫保標準計劃 S00040：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2、3年按保障限額分別賠25%、50%，第4年起按限額全數賠償。",
+          "item": "立安心自願醫保標準計劃 S00040：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2、3年按保障限額分別賠25%、50%，第4年起按限額全數賠償。公司不得單憑此情況重新核保或終止條款及保障。",
           "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=22",
           "page": 22,
           "status": "literal-match",
@@ -311806,7 +312088,7 @@
         {
           "kind": "citation",
           "index": 23,
-          "item": "立安心自願醫保標準計劃 S00040：已披露病症仍受個別不保規限，已知或理應知道卻未按要求披露的情況可導致保單無效、追討或拒賠。",
+          "item": "立安心自願醫保標準計劃 S00040：已披露病症按條款賠合資格費用，受個別不保規限。未按要求披露的已有病症，如投保前已接受治療或確診，或申請時已察覺或理應察覺病徵，公司可按條款宣告保障無效、追討已付賠償或拒賠，並須負舉證責任。",
           "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=22",
           "page": 22,
           "status": "literal-match",
@@ -312166,7 +312448,7 @@
         {
           "kind": "citation",
           "index": 63,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312175,7 +312457,7 @@
         {
           "kind": "citation",
           "index": 64,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312184,7 +312466,7 @@
         {
           "kind": "citation",
           "index": 65,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312193,7 +312475,7 @@
         {
           "kind": "citation",
           "index": 66,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312202,7 +312484,7 @@
         {
           "kind": "citation",
           "index": 67,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312211,7 +312493,7 @@
         {
           "kind": "citation",
           "index": 68,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312220,7 +312502,7 @@
         {
           "kind": "citation",
           "index": 69,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312229,7 +312511,7 @@
         {
           "kind": "citation",
           "index": 70,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312238,7 +312520,7 @@
         {
           "kind": "citation",
           "index": 71,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312256,7 +312538,7 @@
         {
           "kind": "citation",
           "index": 73,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312427,7 +312709,7 @@
         {
           "kind": "citation",
           "index": 92,
-          "item": "立安心自願醫保靈活計劃 F00042：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2、3年按保障限額分別賠25%、50%，第4年起按限額全數賠償。",
+          "item": "立安心自願醫保靈活計劃 F00042：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2、3年按保障限額分別賠25%、50%，第4年起按限額全數賠償。公司不得單憑此情況重新核保或終止條款及保障。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=19",
           "page": 19,
           "status": "literal-match",
@@ -312436,7 +312718,7 @@
         {
           "kind": "citation",
           "index": 93,
-          "item": "立安心自願醫保靈活計劃 F00042：已披露病症仍受個別不保規限，已知或理應知道卻未按要求披露的情況可導致保單無效、追討或拒賠。",
+          "item": "立安心自願醫保靈活計劃 F00042：已披露病症按條款賠合資格費用，受個別不保規限。未按要求披露的已有病症，如投保前已接受治療或確診，或申請時已察覺或理應察覺病徵，公司可按條款宣告保障無效、追討已付賠償或拒賠，並須負舉證責任。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=19",
           "page": 19,
           "status": "literal-match",
@@ -312463,7 +312745,7 @@
         {
           "kind": "citation",
           "index": 96,
-          "item": "立安心自願醫保靈活計劃 F00042：一般全球適用，精神科須在香港住院，住院後居家看護、門診洗腎和日間手術現金限指定亞太區，標準計劃範圍另依條文。",
+          "item": "立安心自願醫保靈活計劃 F00042：一般全球適用，精神科須在香港住院，住院後居家看護、門診洗腎和日間手術現金限指定亞太區，但這三項的地域限制不適用於本靈活保單內屬標準計劃條款及保障範圍的部分。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=16",
           "page": 16,
           "status": "literal-match",
@@ -312481,7 +312763,7 @@
         {
           "kind": "citation",
           "index": 98,
-          "item": "立安心自願醫保靈活計劃 F00042：額外醫療的升房基數：普通升半私50%、升標準私家或更高25%，半私升標準私家50%、升更高25%，標準私家升更高50%，急症缺房、隔離、非個人喜好等例外。",
+          "item": "立安心自願醫保靈活計劃 F00042：額外醫療的升房基數：普通升半私50%、升標準私家或更高25%，半私升標準私家50%、升更高25%，標準私家升更高50%，急症缺房、隔離、非個人喜好等例外。這項病房級別限制不適用於本靈活保單內屬標準計劃條款及保障範圍的部分。",
           "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=30",
           "page": 30,
           "status": "literal-match",
@@ -312850,7 +313132,7 @@
         {
           "kind": "citation",
           "index": 139,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312859,7 +313141,7 @@
         {
           "kind": "citation",
           "index": 140,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312868,7 +313150,7 @@
         {
           "kind": "citation",
           "index": 141,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312877,7 +313159,7 @@
         {
           "kind": "citation",
           "index": 142,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312886,7 +313168,7 @@
         {
           "kind": "citation",
           "index": 143,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312895,7 +313177,7 @@
         {
           "kind": "citation",
           "index": 144,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312904,7 +313186,7 @@
         {
           "kind": "citation",
           "index": 145,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312913,7 +313195,7 @@
         {
           "kind": "citation",
           "index": 146,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312922,7 +313204,7 @@
         {
           "kind": "citation",
           "index": 147,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -312940,7 +313222,7 @@
         {
           "kind": "citation",
           "index": 149,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313201,7 +313483,7 @@
         {
           "kind": "citation",
           "index": 178,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313210,7 +313492,7 @@
         {
           "kind": "citation",
           "index": 179,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313219,7 +313501,7 @@
         {
           "kind": "citation",
           "index": 180,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313228,7 +313510,7 @@
         {
           "kind": "citation",
           "index": 181,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313237,7 +313519,7 @@
         {
           "kind": "citation",
           "index": 182,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313246,7 +313528,7 @@
         {
           "kind": "citation",
           "index": 183,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313255,7 +313537,7 @@
         {
           "kind": "citation",
           "index": 184,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313264,7 +313546,7 @@
         {
           "kind": "citation",
           "index": 185,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313273,7 +313555,7 @@
         {
           "kind": "citation",
           "index": 186,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313291,7 +313573,7 @@
         {
           "kind": "citation",
           "index": 188,
-          "item": "立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
+          "item": "條款對照：立安心自願醫保靈活計劃 F00042：共用年總額及比率。",
           "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=35",
           "page": 35,
           "status": "literal-match",
@@ -313386,6 +313668,87 @@
           "page": 32,
           "status": "literal-match",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 199,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科醫生門診收費。",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 200,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科醫生門診收費。",
+          "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 201,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科醫生門診收費。",
+          "source": "/docs/brochures/vhis-f00042-02-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 202,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科醫生門診收費。",
+          "source": "/docs/brochures/vhis-f00042-03-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 203,
+          "item": "立安心自願醫保標準計劃 S00040：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2、3年按保障限額分別賠25%、50%，第4年起按限額全數賠償。公司不得單憑此情況重新核保或終止條款及保障。",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 204,
+          "item": "立安心自願醫保標準計劃 S00040：已披露病症按條款賠合資格費用，受個別不保規限。未按要求披露的已有病症，如投保前已接受治療或確診，或申請時已察覺或理應察覺病徵，公司可按條款宣告保障無效、追討已付賠償或拒賠，並須負舉證責任。",
+          "source": "/docs/brochures/vhis-s00040-01-000-02-zh.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 205,
+          "item": "立安心自願醫保靈活計劃 F00042：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2、3年按保障限額分別賠25%、50%，第4年起按限額全數賠償。公司不得單憑此情況重新核保或終止條款及保障。",
+          "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 206,
+          "item": "立安心自願醫保靈活計劃 F00042：已披露病症按條款賠合資格費用，受個別不保規限。未按要求披露的已有病症，如投保前已接受治療或確診，或申請時已察覺或理應察覺病徵，公司可按條款宣告保障無效、追討已付賠償或拒賠，並須負舉證責任。",
+          "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 207,
+          "item": "立安心自願醫保靈活計劃 F00042：一般全球適用，精神科須在香港住院，住院後居家看護、門診洗腎和日間手術現金限指定亞太區，但這三項的地域限制不適用於本靈活保單內屬標準計劃條款及保障範圍的部分。",
+          "source": "/docs/brochures/vhis-f00042-01-000-02-zh.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -313464,10 +313827,11 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-04-001-01-StandardPremium-Bilingual.pdf",
         "https://www.yflife.com/sites/default/files/brochure/VHIS/2026/TVPC-TC.pdf",
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-VATGST-c.pdf",
-        "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-Hospital-Definition-c.pdf"
+        "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-Hospital-Definition-c.pdf",
+        "https://www.yflife.com/sites/default/files/promotions/YFLife-Current-Customer-Promotions-TC.pdf"
       ],
       "counts": {
-        "literal-match": 1146
+        "literal-match": 1226
       },
       "reused_quote_claims": 493,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -319231,7 +319595,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "「稅」優惠醫療計劃 S00025：以較低金額為準。",
+          "item": "條款對照：「稅」優惠醫療計劃 S00025：以較低金額為準。",
           "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
           "status": "literal-match",
@@ -319240,7 +319604,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "「稅」優惠醫療計劃 S00025：以較低金額為準。",
+          "item": "條款對照：「稅」優惠醫療計劃 S00025：以較低金額為準。",
           "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
           "status": "literal-match",
@@ -319249,7 +319613,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "「稅」優惠醫療計劃 S00025：五類指定成像檢測。",
+          "item": "條款對照：「稅」優惠醫療計劃 S00025：五類指定成像檢測。",
           "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
           "status": "literal-match",
@@ -319258,7 +319622,7 @@
         {
           "kind": "citation",
           "index": 7,
-          "item": "「稅」優惠醫療計劃 S00025：五類訂明治療。",
+          "item": "條款對照：「稅」優惠醫療計劃 S00025：五類訂明治療。",
           "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=31",
           "page": 31,
           "status": "literal-match",
@@ -319393,7 +319757,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "「稅」優惠醫療計劃 S00025：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2及3年按保障限額分別賠25%及50%，第4年起按限額全數賠償。",
+          "item": "「稅」優惠醫療計劃 S00025：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2及3年按保障限額分別賠25%及50%，第4年起按限額全數賠償。公司無權單憑這種情況重新核保或終止條款及保障。",
           "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=19",
           "page": 19,
           "status": "literal-match",
@@ -319861,7 +320225,7 @@
         {
           "kind": "citation",
           "index": 74,
-          "item": "「稅」安心醫療計劃 F00020：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。",
+          "item": "「稅」安心醫療計劃 F00020：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。公司無權單憑這種情況重新核保或終止條款及保障。",
           "source": "/docs/brochures/vhis-f00020-01-000-03-zh.pdf#page=19",
           "page": 19,
           "status": "literal-match",
@@ -321220,7 +321584,7 @@
         {
           "kind": "citation",
           "index": 225,
-          "item": "「稅」安心醫療計劃 F00020：英文保障表列每年$14,500，中文標點有異。",
+          "item": "條款對照：「稅」安心醫療計劃 F00020：英文保障表列每年$14,500，中文標點有異。",
           "source": "/docs/brochures/yf-life-f00020-05-000-01-en.pdf#page=46",
           "page": 46,
           "status": "literal-match",
@@ -321382,7 +321746,7 @@
         {
           "kind": "citation",
           "index": 243,
-          "item": "「稅」安心醫療計劃 F00020：英文保障表列每年$14,500，中文標點有異。",
+          "item": "條款對照：「稅」安心醫療計劃 F00020：英文保障表列每年$14,500，中文標點有異。",
           "source": "/docs/brochures/yf-life-f00020-05-001-01-en.pdf#page=46",
           "page": 46,
           "status": "literal-match",
@@ -321877,7 +322241,7 @@
         {
           "kind": "citation",
           "index": 298,
-          "item": "「稅」卓越醫療計劃 F00065：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。",
+          "item": "「稅」卓越醫療計劃 F00065：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。公司無權單憑這種情況重新核保或終止條款及保障。",
           "source": "/docs/brochures/vhis-f00065-01-000-02-zh.pdf#page=20",
           "page": 20,
           "status": "literal-match",
@@ -321949,7 +322313,7 @@
         {
           "kind": "citation",
           "index": 306,
-          "item": "「稅」卓越醫療計劃 F00065：符合連續生效且無相關已付賠償等條件，3／4／5個或以上保單年度的無索償折扣為5%／10%／15%，按上年度所需年費計算，非新單折扣。",
+          "item": "「稅」卓越醫療計劃 F00065：符合連續生效且無相關已付賠償等條件，3／4／5個或以上保單年度的無索償折扣為5%／10%／15%，按上年度所需年費計算，非新單折扣。按入院日或日症服務日歸屬保單年度。補賠往年索償會重算已發折扣，須按要求即時全額退回差額。保單終止時未發折扣作廢。",
           "source": "/docs/brochures/vhis-f00065-01-000-02-zh.pdf#page=38",
           "page": 38,
           "status": "literal-match",
@@ -323146,7 +323510,7 @@
         {
           "kind": "citation",
           "index": 439,
-          "item": "「稅」優選醫療計劃 F00080：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。",
+          "item": "「稅」優選醫療計劃 F00080：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。公司無權單憑這種情況重新核保或終止條款及保障。",
           "source": "/docs/brochures/vhis-f00080-01-000-01-zh.pdf#page=20",
           "page": 20,
           "status": "literal-match",
@@ -323236,7 +323600,7 @@
         {
           "kind": "citation",
           "index": 449,
-          "item": "「稅」優選醫療計劃 F00080：符合連續生效且無相關已付賠償等條件，3／4／5個或以上保單年度的無索償折扣為5%／10%／15%，按上年度所需年費計算，非新單折扣。",
+          "item": "「稅」優選醫療計劃 F00080：符合連續生效且無相關已付賠償等條件，3／4／5個或以上保單年度的無索償折扣為5%／10%／15%，按上年度所需年費計算，非新單折扣。按入院日或日症服務日歸屬保單年度。補賠往年索償會重算已發折扣，須按要求即時全額退回差額。保單終止時未發折扣作廢。",
           "source": "/docs/brochures/vhis-f00080-01-000-01-zh.pdf#page=34",
           "page": 34,
           "status": "literal-match",
@@ -324769,6 +325133,726 @@
           "item": "條款對照：「稅」卓越醫療計劃 F00065：F00065-04-000-02 · 亞洲外急症不超過60天及逗留證明",
           "source": "/docs/brochures/vhis-f00065-04-000-02-zh.pdf#page=40",
           "page": 40,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 620,
+          "item": "「稅」優惠醫療計劃 S00025：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症：首個保單年度不保，第2及3年按保障限額分別賠25%及50%，第4年起按限額全數賠償。公司無權單憑這種情況重新核保或終止條款及保障。",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 621,
+          "item": "「稅」安心醫療計劃 F00020：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。公司無權單憑這種情況重新核保或終止條款及保障。",
+          "source": "/docs/brochures/vhis-f00020-01-000-03-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 622,
+          "item": "「稅」卓越醫療計劃 F00065：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。公司無權單憑這種情況重新核保或終止條款及保障。",
+          "source": "/docs/brochures/vhis-f00065-01-000-02-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 623,
+          "item": "「稅」優選醫療計劃 F00080：保單持有人或受保人在遞交投保申請文件（包括按要求更新或改動資料）時不察覺且理應不察覺的已有病症按本計劃條款賠償合資格費用，不套用標準計劃的分年等候比例。公司無權單憑這種情況重新核保或終止條款及保障。",
+          "source": "/docs/brochures/vhis-f00080-01-000-01-zh.pdf#page=20",
+          "page": 20,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 624,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 625,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-01-000-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 626,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-01-001-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 627,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-02-000-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 628,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-02-001-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 629,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-03-000-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 630,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-03-001-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 631,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-04-000-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 632,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-04-001-03-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 633,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-05-000-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 634,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00020-05-001-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 635,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00065-01-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 636,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00065-02-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 637,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00065-03-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 638,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00065-04-000-02-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 639,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-01-000-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 640,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-01-001-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 641,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-02-000-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 642,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-02-001-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 643,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-03-000-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 644,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-03-001-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 645,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-04-000-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 646,
+          "item": "條款對照：醫院的合資格住宿及膳食費適用時段。",
+          "source": "/docs/brochures/vhis-f00080-04-001-01-zh.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 647,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-s00025-01-000-02-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 648,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-01-000-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 649,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-01-001-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 650,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-02-000-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 651,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-02-001-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 652,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-03-000-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 653,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-03-001-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 654,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-04-000-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 655,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-04-001-03-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 656,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-05-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 657,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00020-05-001-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 658,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00065-01-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 659,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00065-02-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 660,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00065-03-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 661,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00065-04-000-02-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 662,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-01-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 663,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-01-001-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 664,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-02-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 665,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-02-001-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 666,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-03-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 667,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-03-001-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 668,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-04-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 669,
+          "item": "條款對照：接受訂明非手術癌症治療期間的合資格專科門診費。",
+          "source": "/docs/brochures/vhis-f00080-04-001-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 670,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減20%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 671,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減20%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 672,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減20%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 673,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 674,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 675,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 676,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 677,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 678,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 679,
+          "item": "「稅」優惠醫療計劃 S00025：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 680,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減10%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 681,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減10%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 682,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減10%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 683,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 684,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 685,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 686,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 687,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 688,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 689,
+          "item": "「稅」卓越醫療計劃 F00065：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 690,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減20%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 691,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減20%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 692,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季香港優惠，合資格新單首兩個保單年度每期定期保費各減20%，不從標準表預扣。申請須2026年10月1日至2027年1月4日下午5時30分內遞交並由萬通收妥，2027年3月31日或之前獲批，並須按指定期限繳首期保費及徵費。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 693,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 694,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 695,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠不適用於由萬通已繕發的其他產品轉換，或復效時移後生效日期。期內撤回或取消同類申請、取消同類保單或為獲批同類保單減費再投保同類計劃，亦不適用。同類按第22(d)條界定，優惠可更改或取消。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 696,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 697,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 698,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=9",
+          "page": 9,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 699,
+          "item": "「稅」優選醫療計劃 F00080：2026年第四季優惠只計每期到期及應繳的基本及附加保障定期保費，不含徵費。徵費按折後保費計，折扣部分不可作稅務扣減。發放時須保持生效，改保費可重算及追收差額。",
+          "source": "/docs/brochures/yf-life-hk-client-offer-2026q4-1201-tc.pdf#page=10",
+          "page": 10,
           "status": "literal-match",
           "flags": []
         }
@@ -389674,8 +390758,8 @@
         "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/home/home-plus-brochure-final.pdf"
       ],
       "counts": {
-        "literal-match": 176,
-        "external-only": 2
+        "literal-match": 179,
+        "external-only": 3
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -390664,7 +391748,7 @@
         {
           "kind": "citation",
           "index": 64,
-          "item": "所有計劃均適用：住宅需符合混凝土、石或磚及水泥等建築要求，有結構問題不接受，網上限樓齡50年或以下，超齡要另獲公司知悉同意。",
+          "item": "所有計劃均適用：住宅要符合混凝土、石或磚及水泥等建築要求，有結構問題不接受。建築面積達3,001呎或實用面積達2,401呎須另詢。冊子及試算首頁列樓齡50年或以下，超額提示卻列「50年以上」不能網上辦理，剛好50年請先確認；超齡須另獲公司知悉同意。",
           "source": "/docs/brochures/qbe-hk-home-plus-brochure-202609.pdf#page=17",
           "page": 17,
           "status": "literal-match",
@@ -391060,7 +392144,7 @@
         {
           "kind": "citation",
           "index": 108,
-          "item": "住客及業主兩種用途，按建築或實用面積報價。",
+          "item": "網上投保限樓齡50年或以下；租戶或自住業主、出租業主均可按建築或實用面積試算。",
           "source": "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh",
           "page": null,
           "status": "external-only",
@@ -391280,6 +392364,42 @@
           "source": "/docs/brochures/qbe-hk-home-plus-hpkhpq-2026.pdf#page=31",
           "page": 31,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 133,
+          "item": "所有計劃均適用：接納索償後，保額及／或其他限額一般按各部及項目自動恢復至損失前水平，保險公司可按索償金額及剩餘保期加收保費。該次索償用盡該部保額則不恢復；全損、推定全損、全額賠付、第1部事故6、7及12、第4部及第5部事故1(a)(ii)不適用此恢復條款。",
+          "source": "/docs/brochures/qbe-hk-home-plus-hpkhpq-2026.pdf#page=39",
+          "page": 39,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 134,
+          "item": "所有計劃均適用：接納索償後，保額及／或其他限額一般按各部及項目自動恢復至損失前水平，保險公司可按索償金額及剩餘保期加收保費。該次索償用盡該部保額則不恢復；全損、推定全損、全額賠付、第1部事故6、7及12、第4部及第5部事故1(a)(ii)不適用此恢復條款。",
+          "source": "/docs/brochures/qbe-hk-home-plus-hpkhpq-2026.pdf#page=39",
+          "page": 39,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 135,
+          "item": "所有計劃均適用：接納索償後，保額及／或其他限額一般按各部及項目自動恢復至損失前水平，保險公司可按索償金額及剩餘保期加收保費。該次索償用盡該部保額則不恢復；全損、推定全損、全額賠付、第1部事故6、7及12、第4部及第5部事故1(a)(ii)不適用此恢復條款。",
+          "source": "/docs/brochures/qbe-hk-home-plus-hpkhpq-2026.pdf#page=39",
+          "page": 39,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 136,
+          "item": "所有計劃均適用：住宅要符合混凝土、石或磚及水泥等建築要求，有結構問題不接受。建築面積達3,001呎或實用面積達2,401呎須另詢。冊子及試算首頁列樓齡50年或以下，超額提示卻列「50年以上」不能網上辦理，剛好50年請先確認；超齡須另獲公司知悉同意。",
+          "source": "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -399371,7 +400491,7 @@
         "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunPlus_PB_TC.pdf"
       ],
       "counts": {
-        "literal-match": 69
+        "literal-match": 76
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -399739,7 +400859,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "SunPlus：只發電子保單，平台成功傳送便視作送達，須定期查閱。",
+          "item": "SunPlus：只發電子保單，記錄顯示文件成功傳送至 My Sun Life HK App 或網頁帳戶就視作送達。須定期查閱，無法閱覽或有錯立即聯絡永明，電郵或手機號碼更改應盡早通知。",
           "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -399996,6 +401116,69 @@
           "page": 5,
           "status": "literal-match",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "SunPlus：身份證明副本須經顧問核實及遞交（如適用）。如自行網上申請，按平台指示上載證明供核實，唔代表人人可網上投保。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "SunPlus：身份證明副本須經顧問核實及遞交（如適用）。如自行網上申請，按平台指示上載證明供核實，唔代表人人可網上投保。",
+          "source": "/docs/brochures/sunlife-sunplus-en-0926.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "SunPlus：享用 SunPass 服務須同意永明、醫結及參與供應商處理必要個人資料，資料不足可能令供應商無法提供服務。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "SunPlus：永明香港可能因客戶在醫結的 SunPass 平台參與或交易而向醫結收取轉介費。永明指安排不影響服務或產品的條款、質量或價格，詳情可按要求披露。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "SunPlus：永明香港可能因客戶在醫結的 SunPass 平台參與或交易而向醫結收取轉介費。永明指安排不影響服務或產品的條款、質量或價格，詳情可按要求披露。",
+          "source": "/docs/brochures/sunlife-sunplus-en-0926.pdf#page=7",
+          "page": 7,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "SunPlus：只發電子保單，記錄顯示文件成功傳送至 My Sun Life HK App 或網頁帳戶就視作送達。須定期查閱，無法閱覽或有錯立即聯絡永明，電郵或手機號碼更改應盡早通知。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "SunPlus：只發電子保單，記錄顯示文件成功傳送至 My Sun Life HK App 或網頁帳戶就視作送達。須定期查閱，無法閱覽或有錯立即聯絡永明，電郵或手機號碼更改應盡早通知。",
+          "source": "/docs/brochures/sun-life-hk-sunplus-brochure-tc.pdf#page=6",
+          "page": 6,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -400015,7 +401198,8 @@
       ],
       "counts": {
         "not-found": 3,
-        "literal-match": 34
+        "literal-match": 36,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -400140,7 +401324,7 @@
         {
           "kind": "citation",
           "index": 7,
-          "item": "條款對照：每個繳費期內保費不變，期滿自動續保，按當時費率及年齡調整。",
+          "item": "條款對照：保額不變時每個繳費期內保費固定，期滿自動續保，按當時費率及年齡調整。",
           "source": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -400167,7 +401351,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "所有計劃均適用：香港居民須持有香港身份證，並在香港境內購買。",
+          "item": "所有計劃均適用：須為持有香港身份證的香港居民，並在香港境內購買。另見直銷網頁列明的國籍及證件要求。",
           "source": "/docs/brochures/cdn-product_20brochure_20-_20za_20life-tc.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -400329,7 +401513,7 @@
         {
           "kind": "citation",
           "index": 28,
-          "item": "保費每個繳費期內保證維持不變；自動續保時按適用費率及受保人屆時年齡調整。",
+          "item": "保額不變時每個繳費期內保費固定，續保時按當時年齡及適用費率調整。",
           "source": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=6",
           "page": 6,
           "status": "literal-match",
@@ -400351,6 +401535,33 @@
           "source": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=2",
           "page": 2,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 31,
+          "item": "條款對照：減保或按人生階段加保後，按新保額調整保費。",
+          "source": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 32,
+          "item": "條款對照：減保或按人生階段加保後，按新保額調整保費。",
+          "source": "/docs/brochures/life-za-insure-published-tc-hk.pdf#page=3",
+          "page": 3,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 33,
+          "item": "所有計劃均適用：直銷網頁另列國籍及護照要求，持印度、菲律賓或泰國護照須有香港永久性居民身份證，其他申請人亦須核對官網指定名單。",
+          "source": "https://insure.za.group/v2/hk/product-detail/223035",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -413284,7 +414495,7 @@
       ],
       "counts": {
         "not-found": 11,
-        "literal-match": 261
+        "literal-match": 277
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -413796,7 +415007,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "永明危疾家康保險計劃：全單最高比例是各項合資格賠償累計的上限。",
+          "item": "條款對照：永明危疾家康保險計劃：全單最高比例是各項合資格賠償累計的上限。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=23",
           "page": 23,
           "status": "literal-match",
@@ -413805,7 +415016,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "永明危疾家康保險計劃：首10個保單年度適用十年全護，由第11年轉用另一欄。",
+          "item": "條款對照：永明危疾家康保險計劃：首10個保單年度適用十年全護，由第11年轉用另一欄。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=23",
           "page": 23,
           "status": "literal-match",
@@ -413814,7 +415025,7 @@
         {
           "kind": "citation",
           "index": 2,
-          "item": "永明危疾家康保險計劃：首欄按現額150%，其後100%，加特別紅利面值（如有）再與基本計劃已繳保費總額取高。",
+          "item": "條款對照：永明危疾家康保險計劃：首欄按現額150%，其後100%，加特別紅利面值（如有）再與基本計劃已繳保費總額取高。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=23",
           "page": 23,
           "status": "literal-match",
@@ -413823,7 +415034,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "永明危疾家康保險計劃：首10年額外50%適用於危疾、安全網守護及身故，已計在該期間合計比例內。",
+          "item": "條款對照：永明危疾家康保險計劃：首10年額外50%適用於危疾、安全網守護及身故，已計在該期間合計比例內。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -413832,7 +415043,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "永明危疾家康保險計劃：危疾索償獲批後現額、保證現金價值及特別紅利歸零。",
+          "item": "條款對照：永明危疾家康保險計劃：危疾索償獲批後現額、保證現金價值及特別紅利歸零。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -413841,7 +415052,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "永明危疾家康保險計劃：首欄按現額150%，其後100%，加特別紅利面值（如有）再與基本計劃已繳保費總額取高。",
+          "item": "條款對照：永明危疾家康保險計劃：首欄按現額150%，其後100%，加特別紅利面值（如有）再與基本計劃已繳保費總額取高。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=23",
           "page": 23,
           "status": "literal-match",
@@ -413850,7 +415061,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "永明危疾家康保險計劃：首10年額外50%適用於危疾、安全網守護及身故，已計在該期間合計比例內。",
+          "item": "條款對照：永明危疾家康保險計劃：首10年額外50%適用於危疾、安全網守護及身故，已計在該期間合計比例內。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -413859,7 +415070,7 @@
         {
           "kind": "citation",
           "index": 7,
-          "item": "永明危疾家康保險計劃：須屬手術表所列並符合保障條件。",
+          "item": "條款對照：永明危疾家康保險計劃：須屬手術表所列並符合保障條件。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=14",
           "page": 14,
           "status": "literal-match",
@@ -413868,7 +415079,7 @@
         {
           "kind": "citation",
           "index": 8,
-          "item": "永明危疾家康保險計劃：官網現連手術表列明的食道、胃部等手術。",
+          "item": "條款對照：永明危疾家康保險計劃：官網現連手術表列明的食道、胃部等手術。",
           "source": "/docs/brochures/sun-life-lovepromise-surgery-tc.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -413877,7 +415088,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "永明危疾家康保險計劃：手術表另列指定泌尿系統手術。",
+          "item": "條款對照：永明危疾家康保險計劃：手術表另列指定泌尿系統手術。",
           "source": "/docs/brochures/sun-life-lovepromise-surgery-tc.pdf#page=2",
           "page": 2,
           "status": "literal-match",
@@ -413886,7 +415097,7 @@
         {
           "kind": "citation",
           "index": 10,
-          "item": "永明危疾家康保險計劃：首欄按現額150%，其後100%，加特別紅利面值（如有）再與基本計劃已繳保費總額取高。",
+          "item": "條款對照：永明危疾家康保險計劃：首欄按現額150%，其後100%，加特別紅利面值（如有）再與基本計劃已繳保費總額取高。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=23",
           "page": 23,
           "status": "literal-match",
@@ -413895,7 +415106,7 @@
         {
           "kind": "citation",
           "index": 11,
-          "item": "永明危疾家康保險計劃：首10年額外50%適用於危疾、安全網守護及身故，已計在該期間合計比例內。",
+          "item": "條款對照：永明危疾家康保險計劃：首10年額外50%適用於危疾、安全網守護及身故，已計在該期間合計比例內。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -413904,7 +415115,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "永明危疾家康保險計劃：現額須大於零，留存款及貸款連息另計。",
+          "item": "條款對照：永明危疾家康保險計劃：現額須大於零，留存款及貸款連息另計。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -413976,7 +415187,7 @@
         {
           "kind": "citation",
           "index": 20,
-          "item": "永明危疾家康保險計劃：按癌症、心臟病、中風分設上限。",
+          "item": "條款對照：永明危疾家康保險計劃：按癌症、心臟病、中風分設上限。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=24",
           "page": 24,
           "status": "literal-match",
@@ -413985,7 +415196,7 @@
         {
           "kind": "citation",
           "index": 21,
-          "item": "永明危疾家康保險計劃：至85歲。",
+          "item": "條款對照：永明危疾家康保險計劃：至85歲。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -413994,7 +415205,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "永明危疾家康保險計劃：首次危疾已屬三大危疾的額外上限為原額600%。",
+          "item": "條款對照：永明危疾家康保險計劃：首次危疾已屬三大危疾的額外上限為原額600%。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -414003,7 +415214,7 @@
         {
           "kind": "citation",
           "index": 23,
-          "item": "永明危疾家康保險計劃：原額100%基準及因早期或兒童賠償產生差額的處理，上限700%須另看註腳。",
+          "item": "條款對照：永明危疾家康保險計劃：原額100%基準及因早期或兒童賠償產生差額的處理，上限700%須另看註腳。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=10",
           "page": 10,
           "status": "literal-match",
@@ -414012,7 +415223,7 @@
         {
           "kind": "citation",
           "index": 24,
-          "item": "永明危疾家康保險計劃：指定癌症另付50%，保障至100歲，只賠一次。",
+          "item": "條款對照：永明危疾家康保險計劃：指定癌症另付50%，保障至100歲，只賠一次。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -414021,7 +415232,7 @@
         {
           "kind": "citation",
           "index": 25,
-          "item": "永明危疾家康保險計劃：額外50%有每人跨單上限。",
+          "item": "條款對照：永明危疾家康保險計劃：額外50%有每人跨單上限。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=13",
           "page": 13,
           "status": "literal-match",
@@ -414093,7 +415304,7 @@
         {
           "kind": "citation",
           "index": 33,
-          "item": "永明危疾家康保險計劃：失去獨立生活能力至65歲，職業感染 HIV 由18歲起，意外脊椎骨折65至85歲，嚴重骨質疏鬆併骨折至70歲。",
+          "item": "條款對照：永明危疾家康保險計劃：失去獨立生活能力至65歲，職業感染 HIV 由18歲起，意外脊椎骨折65至85歲，嚴重骨質疏鬆併骨折至70歲。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -414102,7 +415313,7 @@
         {
           "kind": "citation",
           "index": 34,
-          "item": "永明危疾家康保險計劃：附約須額外保費，受各自條款約束。",
+          "item": "條款對照：永明危疾家康保險計劃：附約須額外保費，受各自條款約束。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=14",
           "page": 14,
           "status": "literal-match",
@@ -414120,7 +415331,7 @@
         {
           "kind": "citation",
           "index": 36,
-          "item": "永明危疾家康保險計劃：須遵守永明當時規則。",
+          "item": "條款對照：永明危疾家康保險計劃：須遵守永明當時規則。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=16",
           "page": 16,
           "status": "literal-match",
@@ -414129,7 +415340,7 @@
         {
           "kind": "citation",
           "index": 37,
-          "item": "永明危疾家康保險計劃：受保人父母或配偶身故須先符合條件。",
+          "item": "條款對照：永明危疾家康保險計劃：受保人父母或配偶身故須先符合條件。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=8",
           "page": 8,
           "status": "literal-match",
@@ -414336,7 +415547,7 @@
         {
           "kind": "citation",
           "index": 60,
-          "item": "永明危疾家康保險計劃：基本保障除身故外，HIV 及相關疾病（危疾定義所列除外）、戰爭、叛亂、內戰及類似行動所致不賠。",
+          "item": "永明危疾家康保險計劃：基本保障除身故外，HIV 及相關疾病（危疾定義所列除外）、戰爭、內戰及類似行動所致不賠。另中英文小冊第31頁第5項分別用「暴動」及 insurrection，實際範圍以適用保單為準。",
           "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=31",
           "page": 31,
           "status": "literal-match",
@@ -414354,7 +415565,7 @@
         {
           "kind": "citation",
           "index": 62,
-          "item": "萬家康卓越保險計劃：現額為原額扣已付早期及兒童保障，首次以未先賠安全網為前提；萬家康尊尚保險計劃：現額為原額扣已付早期及兒童保障，首次以未先賠安全網為前提。",
+          "item": "條款對照：萬家康卓越保險計劃：現額為原額扣已付早期及兒童保障，首次以未先賠安全網為前提；萬家康尊尚保險計劃：現額為原額扣已付早期及兒童保障，首次以未先賠安全網為前提。",
           "source": "/docs/brochures/sun-life-sunwell-advanced-supreme-m-1026-tc.pdf#page=11",
           "page": 11,
           "status": "literal-match",
@@ -414480,7 +415691,7 @@
         {
           "kind": "citation",
           "index": 76,
-          "item": "萬家康卓越保險計劃：保障期及病種年齡限制；萬家康尊尚保險計劃：保障期及病種年齡限制。",
+          "item": "條款對照：萬家康卓越保險計劃：保障期及病種年齡限制；萬家康尊尚保險計劃：保障期及病種年齡限制。",
           "source": "/docs/brochures/sun-life-sunwell-advanced-supreme-m-1026-tc.pdf#page=33",
           "page": 33,
           "status": "literal-match",
@@ -414741,7 +415952,7 @@
         {
           "kind": "citation",
           "index": 105,
-          "item": "萬家康尊尚保險計劃：須於85歲前確診並已獲賠償。",
+          "item": "條款對照：萬家康尊尚保險計劃：須於85歲前確診並已獲賠償。",
           "source": "/docs/brochures/sun-life-sunwell-advanced-supreme-m-1026-tc.pdf#page=22",
           "page": 22,
           "status": "literal-match",
@@ -414750,7 +415961,7 @@
         {
           "kind": "citation",
           "index": 106,
-          "item": "萬家康尊尚保險計劃：按病種區分百分比。",
+          "item": "條款對照：萬家康尊尚保險計劃：按病種區分百分比。",
           "source": "/docs/brochures/sun-life-sunwell-advanced-supreme-m-1026-tc.pdf#page=22",
           "page": 22,
           "status": "literal-match",
@@ -414930,7 +416141,7 @@
         {
           "kind": "citation",
           "index": 126,
-          "item": "萬家康安心保險計劃：後續索償及男女加護至85歲，保額還原至70歲。",
+          "item": "條款對照：萬家康安心保險計劃：後續索償及男女加護至85歲，保額還原至70歲。",
           "source": "/docs/brochures/sun-life-sunwell-essential-1026-tc.pdf#page=19",
           "page": 19,
           "status": "literal-match",
@@ -415074,7 +416285,7 @@
         {
           "kind": "citation",
           "index": 142,
-          "item": "危疾護您保障計劃II：另核永明單頁分組表，第一組為癌症及轉移性腦腫瘤。",
+          "item": "條款對照：危疾護您保障計劃II：另核永明單頁分組表，第一組為癌症及轉移性腦腫瘤。",
           "source": "/docs/brochures/sun-life-cmc-ii-illnesses-tc.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -415083,7 +416294,7 @@
         {
           "kind": "citation",
           "index": 143,
-          "item": "危疾護您保障計劃II：末期疾病不在危疾多重保 II 之內。",
+          "item": "條款對照：危疾護您保障計劃II：末期疾病不在危疾多重保 II 之內。",
           "source": "/docs/brochures/sun-life-cmc-ii-illnesses-tc.pdf#page=1",
           "page": 1,
           "status": "literal-match",
@@ -415137,7 +416348,7 @@
         {
           "kind": "citation",
           "index": 149,
-          "item": "危疾護您保障計劃II：人生階段40%只限符合指定兩次賠償條件及每次限額。",
+          "item": "條款對照：危疾護您保障計劃II：人生階段40%只限符合指定兩次賠償條件及每次限額。",
           "source": "/docs/brochures/sun-life-cmc-ii-0925-tc.pdf#page=7",
           "page": 7,
           "status": "literal-match",
@@ -415146,7 +416357,7 @@
         {
           "kind": "citation",
           "index": 150,
-          "item": "危疾護您保障計劃II：每次須屬不同組別，組別1例外，須符合等候及生存條件。",
+          "item": "條款對照：危疾護您保障計劃II：每次須屬不同組別，組別1例外，須符合等候及生存條件。",
           "source": "/docs/brochures/sun-life-cmc-ii-0925-tc.pdf#page=9",
           "page": 9,
           "status": "literal-match",
@@ -415734,6 +416945,150 @@
           "item": "永明癌症護您保：英文冊酒類、HIV、戰爭及核事故等，請對照實際合約。",
           "source": "/docs/brochures/sunlife-cancer-shield-en-0925.pdf#page=10",
           "page": 10,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 216,
+          "item": "條款對照：另為新生嬰兒購買獨立危疾保單的保證可保選項及限額。",
+          "source": "/docs/brochures/sunlife-sunhealth-lovepromise-pb-en-current.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 217,
+          "item": "條款對照：每月津貼以確診受保癌症為條件，與早期的一次性保障分開。",
+          "source": "/docs/brochures/sun-life-cancer-shield-0925-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 218,
+          "item": "永明危疾家康保險計劃：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，家康基本計劃首年年度化保費回贈8%（計額外保費，不計附約保費及徵費）。須保持生效及繳清到期保費，未預繳於2027年6月入帳抵日後保費，預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=12",
+          "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 219,
+          "item": "永明危疾家康保險計劃：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，家康基本計劃首年年度化保費回贈8%（計額外保費，不計附約保費及徵費）。須保持生效及繳清到期保費，未預繳於2027年6月入帳抵日後保費，預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 220,
+          "item": "永明危疾家康保險計劃：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，家康基本計劃首年年度化保費回贈8%（計額外保費，不計附約保費及徵費）。須保持生效及繳清到期保費，未預繳於2027年6月入帳抵日後保費，預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 221,
+          "item": "永明危疾家康保險計劃：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，家康基本計劃首年年度化保費回贈8%（計額外保費，不計附約保費及徵費）。須保持生效及繳清到期保費，未預繳於2027年6月入帳抵日後保費，預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 222,
+          "item": "永明危疾家康保險計劃：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，家康基本計劃首年年度化保費回贈8%（計額外保費，不計附約保費及徵費）。須保持生效及繳清到期保費，未預繳於2027年6月入帳抵日後保費，預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 223,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，萬家康基本回贈1個月（年費除12，含額外保費，不計附約保費及徵費），保持生效及繳清到期保費，一般2027年6月入帳抵日後保費，繕發時預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=13",
+          "page": 13,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 224,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，萬家康基本回贈1個月（年費除12，含額外保費，不計附約保費及徵費），保持生效及繳清到期保費，一般2027年6月入帳抵日後保費，繕發時預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 225,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，萬家康基本回贈1個月（年費除12，含額外保費，不計附約保費及徵費），保持生效及繳清到期保費，一般2027年6月入帳抵日後保費，繕發時預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 226,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，萬家康基本回贈1個月（年費除12，含額外保費，不計附約保費及徵費），保持生效及繳清到期保費，一般2027年6月入帳抵日後保費，繕發時預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 227,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年10月1日至12月31日合資格申請，2027年2月28日或之前繕發，萬家康基本回贈1個月（年費除12，含額外保費，不計附約保費及徵費），保持生效及繳清到期保費，一般2027年6月入帳抵日後保費，繕發時預繳按淨額，首周年日或之前終止可扣回。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 228,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年第四季萬家康合資格加碼分兩組，指定危疾附約一組、指定醫療或儲蓄計劃一組，每組加1個月共最多加2個月，須同一主權人在推廣期內投保，附約或醫療最遲2027年2月28日繕發，儲蓄則最遲2027年1月31日繕發。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=21",
+          "page": 21,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 229,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年第四季萬家康合資格加碼分兩組，指定危疾附約一組、指定醫療或儲蓄計劃一組，每組加1個月共最多加2個月，須同一主權人在推廣期內投保，附約或醫療最遲2027年2月28日繕發，儲蓄則最遲2027年1月31日繕發。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 230,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年第四季萬家康家庭優惠，主權人另為符合可保權益的直系親屬投保合資格保單，受保人須不同並於2027年2月28日或之前繕發，僅年費最高一份另加1個月，同額取首份，每位主權人限一次。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 231,
+          "item": "共同條款（萬家康卓越保險計劃、萬家康尊尚保險計劃、萬家康安心保險計劃）：2026年第四季萬家康家庭優惠，主權人另為符合可保權益的直系親屬投保合資格保單，受保人須不同並於2027年2月28日或之前繕發，僅年費最高一份另加1個月，同額取首份，每位主權人限一次。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
           "status": "literal-match",
           "flags": []
         }
@@ -435130,7 +436485,7 @@
         "https://hk-customer.qbe.com/motor/static/media/QBE_Motor_Supersurance_Brochure.b95db501d4b2f7114de3.pdf"
       ],
       "counts": {
-        "literal-match": 67,
+        "literal-match": 71,
         "external-only": 16
       },
       "reused_quote_claims": 0,
@@ -435346,7 +436701,7 @@
         {
           "kind": "citation",
           "index": 0,
-          "item": "同一事件多名受償人合計。",
+          "item": "條款對照：同一事件多名受償人合計。",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=17",
           "page": 17,
           "status": "literal-match",
@@ -435373,7 +436728,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "產品冊列可提高財損責任額。",
+          "item": "條款對照：產品冊列可提高財損責任額。",
           "source": "/docs/brochures/qbe-qbe-motor-supersurance-brochure-1.pdf#page=4",
           "page": 4,
           "status": "literal-match",
@@ -435382,7 +436737,7 @@
         {
           "kind": "citation",
           "index": 4,
-          "item": "小冊子列綜合保障才可選，三保不適用。",
+          "item": "條款對照：小冊子列綜合保障才可選，三保不適用。",
           "source": "/docs/brochures/qbe-qbe-motor-supersurance-brochure-1.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -435400,7 +436755,7 @@
         {
           "kind": "citation",
           "index": 6,
-          "item": "綜合為第一至三部分，第三者法律責任只保第二部分。",
+          "item": "條款對照：綜合為第一至三部分，第三者法律責任只保第二部分。",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -435454,7 +436809,7 @@
         {
           "kind": "citation",
           "index": 12,
-          "item": "永久完全傷殘定義及醫療證明。",
+          "item": "條款對照：永久完全傷殘定義及醫療證明。",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=20",
           "page": 20,
           "status": "literal-match",
@@ -435499,7 +436854,7 @@
         {
           "kind": "citation",
           "index": 17,
-          "item": "第20條只在承保表指明時適用。",
+          "item": "條款對照：第20條只在承保表指明時適用。",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=21",
           "page": 21,
           "status": "literal-match",
@@ -435517,7 +436872,7 @@
         {
           "kind": "citation",
           "index": 19,
-          "item": "基本地區為香港，須看保障地域批註。",
+          "item": "條款對照：基本地區為香港，須看保障地域批註。",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -435553,7 +436908,7 @@
         {
           "kind": "citation",
           "index": 23,
-          "item": "所有計劃均適用：承保表列明受保車輛，受保司機須符合持牌和授權規定，保單連同承保表、備忘及批單一併閱讀。",
+          "item": "所有計劃均適用：承保表列明受保車輛，受保司機須符合持牌和授權規定，保單連同承保表、備忘及批單一併閱讀。一般地域為香港，另包括經香港領海以船運送受保車輛及附帶裝卸。",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=15",
           "page": 15,
           "status": "literal-match",
@@ -435880,6 +437235,42 @@
           "item": "條款對照：尊貴計劃、尊尚計劃 · 拖車服務及暫停限制（英文）",
           "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=12",
           "page": 12,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：第三者責任涵蓋涉及受保車輛裝卸貨物的合資格意外，為裝卸而搬至或搬離車輛的情況限公路或大道範圍。並非貨運保險；索取彌償者或其家人擁有、代管或控制的財產等除外，另受車輛用途等限制。",
+          "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=16",
+          "page": 16,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 61,
+          "item": "所有計劃均適用：第三者責任涵蓋涉及受保車輛裝卸貨物的合資格意外，為裝卸而搬至或搬離車輛的情況限公路或大道範圍。並非貨運保險；索取彌償者或其家人擁有、代管或控制的財產等除外，另受車輛用途等限制。",
+          "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 62,
+          "item": "所有計劃均適用：第三者責任涵蓋涉及受保車輛裝卸貨物的合資格意外，為裝卸而搬至或搬離車輛的情況限公路或大道範圍。並非貨運保險；索取彌償者或其家人擁有、代管或控制的財產等除外，另受車輛用途等限制。",
+          "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=17",
+          "page": 17,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 63,
+          "item": "所有計劃均適用：承保表列明受保車輛，受保司機須符合持牌和授權規定，保單連同承保表、備忘及批單一併閱讀。一般地域為香港，另包括經香港領海以船運送受保車輛及附帶裝卸。",
+          "source": "/docs/brochures/qbe-hk-motor-supersurance-mvaqmv-2026.pdf#page=4",
+          "page": 4,
           "status": "literal-match",
           "flags": []
         }
@@ -442418,10 +443809,11 @@
       "source_candidates": [
         "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper",
         "https://www.qbe.com/hk/en/personal-insurance/domestic-helper",
-        "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/domestic-helper/domestic-helper-protector-plan-v2.pdf?rev=d4e381988a7544b58418211a0cfc39ee"
+        "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/domestic-helper/domestic-helper-protector-plan-v2.pdf?rev=d4e381988a7544b58418211a0cfc39ee",
+        "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/domestic-helper/domestic-helper-amendment-request-form-0725.pdf?rev=ac0a828478c243f085d4d7d4d061a8e7"
       ],
       "counts": {
-        "literal-match": 50,
+        "literal-match": 53,
         "external-only": 4
       },
       "reused_quote_claims": 0,
@@ -442538,7 +443930,7 @@
         {
           "kind": "citation",
           "index": 1,
-          "item": "新保單每位家傭分別計算，續保例外。",
+          "item": "條款對照：新保單每位家傭分別計算，續保例外。",
           "source": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -442556,7 +443948,7 @@
         {
           "kind": "citation",
           "index": 3,
-          "item": "新保單每位家傭分別計算，續保例外。",
+          "item": "條款對照：新保單每位家傭分別計算，續保例外。",
           "source": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -442574,7 +443966,7 @@
         {
           "kind": "citation",
           "index": 5,
-          "item": "新保單每位家傭分別計算，續保例外。",
+          "item": "條款對照：新保單每位家傭分別計算，續保例外。",
           "source": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -442610,7 +444002,7 @@
         {
           "kind": "citation",
           "index": 9,
-          "item": "新保單每位家傭分別計算，續保例外。",
+          "item": "條款對照：新保單每位家傭分別計算，續保例外。",
           "source": "/docs/brochures/qbe-domestic-helper-protector-plan-v2.pdf#page=3",
           "page": 3,
           "status": "literal-match",
@@ -442911,6 +444303,33 @@
           "source": "https://www.qbe.com/hk/en/personal-insurance/domestic-helper",
           "page": null,
           "status": "external-only",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 43,
+          "item": "所有計劃均適用：申請更換家傭，更改表要求填報新家傭資料、受僱日期及僱主是否知悉可能需要治療或手術的病症，答是須提供詳情。表格本身不保證自動轉保或豁免等候期。",
+          "source": "/docs/brochures/qbe-hk-domestic-helper-amendment-request-0725.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 44,
+          "item": "所有計劃均適用：按官網更改表，取消保單須連同保單正本提交，以申請的更改生效日或公司收到正本之日較遲者為準。中途取消按短期費率計，每張保單最少保留保費 HK$450，並非保證按比例退款。",
+          "source": "/docs/brochures/qbe-hk-domestic-helper-amendment-request-0725.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 45,
+          "item": "所有計劃均適用：按官網更改表，取消保單須連同保單正本提交，以申請的更改生效日或公司收到正本之日較遲者為準。中途取消按短期費率計，每張保單最少保留保費 HK$450，並非保證按比例退款。",
+          "source": "/docs/brochures/qbe-hk-domestic-helper-amendment-request-0725.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
           "flags": []
         }
       ]
@@ -466001,7 +467420,8 @@
       ],
       "counts": {
         "not-found": 4,
-        "literal-match": 61
+        "literal-match": 64,
+        "external-only": 1
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -466549,7 +467969,7 @@
         {
           "kind": "citation",
           "index": 52,
-          "item": "每個保費繳付期內保費固定，期滿續保按適用費率及屆時年齡重訂。",
+          "item": "保額不變時每個保費繳付期內保費固定，期滿續保按適用費率及屆時年齡重訂。",
           "source": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=5",
           "page": 5,
           "status": "literal-match",
@@ -466589,6 +468009,42 @@
           "source": "/docs/brochures/za-cancer-223030-wording-en-20251127t.pdf#page=2",
           "page": 2,
           "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 57,
+          "item": "條款對照：癌症及原位癌或初期癌症條款中的「您」指保單持有人。",
+          "source": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 58,
+          "item": "條款對照：癌症及原位癌或初期癌症條款中的「您」指保單持有人。",
+          "source": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=8",
+          "page": 8,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 59,
+          "item": "條款對照：保額改動按批註生效，按新保額調整保費。",
+          "source": "/docs/brochures/za-hk-cancer-protection-policy-tc.pdf#page=4",
+          "page": 4,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 60,
+          "item": "所有計劃均適用：直銷網頁另列國籍及護照要求，持印度、菲律賓或泰國護照須有香港永久性居民身份證，其他申請人亦須核對官網指定名單。",
+          "source": "https://insure.za.group/v2/hk/product-detail/223030",
+          "page": null,
+          "status": "external-only",
           "flags": []
         }
       ]
@@ -468041,7 +469497,7 @@
         "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/ClientOffer_EN.pdf"
       ],
       "counts": {
-        "literal-match": 131
+        "literal-match": 141
       },
       "reused_quote_claims": 0,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -468427,7 +469883,7 @@
         {
           "kind": "citation",
           "index": 22,
-          "item": "所有計劃均適用：意外住院及深切治療現金各每宗意外最多90日，PHEIC 每宗疾病最多90日，各類別內若其後每次在上次出院90日內再住院，不論原因合併計限額。",
+          "item": "所有計劃均適用：意外住院與深切治療現金各每宗意外最多90日，PHEIC 住院現金每宗 PHEIC 疾病最多90日。因一次或多次意外而多次住院，或因一次或多次患上 PHEIC 疾病而多次住院，兩類分開計。如同類其後每次均在上次出院後90日內入院，該組不論每次原因按同一宗計。",
           "source": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=18",
           "page": 18,
           "status": "literal-match",
@@ -469224,6 +470680,96 @@
           "page": 17,
           "status": "literal-match",
           "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 111,
+          "item": "條款對照：另有指定脫臼及內傷，按骨折限額的比例計算。",
+          "source": "/docs/brochures/sunlife-hk-stand-by-you-brochure-tc.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 112,
+          "item": "所有計劃均適用：常守護2026年10月1日至12月31日合資格投保，須2027年2月28日或之前繕發。年繳或月繳基本回贈為首年年度化保費10%（含額外保費，不計附約保費和徵費），並非即時減價。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=14",
+          "page": 14,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 113,
+          "item": "所有計劃均適用：常守護2026年10月1日至12月31日合資格投保，須2027年2月28日或之前繕發。年繳或月繳基本回贈為首年年度化保費10%（含額外保費，不計附約保費和徵費），並非即時減價。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 114,
+          "item": "所有計劃均適用：常守護2026年10月1日至12月31日合資格投保，須2027年2月28日或之前繕發。年繳或月繳基本回贈為首年年度化保費10%（含額外保費，不計附約保費和徵費），並非即時減價。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 115,
+          "item": "所有計劃均適用：常守護2026年第四季家庭回贈：同一主權人額外為1、2或至少3位合資格家人投保，每份可分別加5%、10%或15%，連基本最多25%。須符合第80條關係及可保利益要求，或須出示證明。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=22",
+          "page": 22,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 116,
+          "item": "所有計劃均適用：常守護2026年第四季家庭回贈：同一主權人額外為1、2或至少3位合資格家人投保，每份可分別加5%、10%或15%，連基本最多25%。須符合第80條關係及可保利益要求，或須出示證明。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=23",
+          "page": 23,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 117,
+          "item": "所有計劃均適用：常守護2026年第四季回贈須保持保單有效及繳清到期保費，一般2027年6月記帳抵日後保費，不能兌現。首周年日或之前終止可扣回基本回贈，另有兩年內終止或退保追討保費折扣的條文，須按優惠細則核對。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 118,
+          "item": "所有計劃均適用：常守護2026年第四季回贈須保持保單有效及繳清到期保費，一般2027年6月記帳抵日後保費，不能兌現。首周年日或之前終止可扣回基本回贈，另有兩年內終止或退保追討保費折扣的條文，須按優惠細則核對。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 119,
+          "item": "所有計劃均適用：常守護2026年第四季回贈須保持保單有效及繳清到期保費，一般2027年6月記帳抵日後保費，不能兌現。首周年日或之前終止可扣回基本回贈，另有兩年內終止或退保追討保費折扣的條文，須按優惠細則核對。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 120,
+          "item": "所有計劃均適用：常守護2026年第四季回贈須保持保單有效及繳清到期保費，一般2027年6月記帳抵日後保費，不能兌現。首周年日或之前終止可扣回基本回贈，另有兩年內終止或退保追討保費折扣的條文，須按優惠細則核對。",
+          "source": "/docs/brochures/sun-life-vhis-rebate-q4-2026.pdf#page=15",
+          "page": 15,
+          "status": "literal-match",
+          "flags": []
         }
       ]
     },
@@ -469272,10 +470818,11 @@
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-03-000-01-StandardPremium-Bilingual.pdf",
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-03-000-01-PlanDoc-c.pdf",
         "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-04-000-01-StandardPremium-Bilingual.pdf",
-        "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-04-000-01-PlanDoc-c.pdf"
+        "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00063/F00063-04-000-01-PlanDoc-c.pdf",
+        "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/List%20of%20designated%20hospitals%20in%20mainland%20China.pdf"
       ],
       "counts": {
-        "literal-match": 138
+        "literal-match": 144
       },
       "reused_quote_claims": 11,
       "next_action": "核對官方現行產品／計劃級別、文件版次與生效日期；重新映射逐條保障，不以下載日或文字命中冒認核實。",
@@ -470295,7 +471842,7 @@
         {
           "kind": "citation",
           "index": 63,
-          "item": "永明港卓越醫療保 F00063：內地非指定醫院或未事前批准有按標準表及不賠額外保障等限制，同節另列指定醫院按本計劃賠償，須先核對當期名單與批核，勿視作免找數承諾。",
+          "item": "永明港卓越醫療保 F00063：內地就醫，第2(b)節把非指定醫院或未事前獲批列為按標準表賠、指定額外及其他項目不賠的情況；第2(c)節另指名單內醫院按本計劃賠。第2(d)節就名單內三甲醫院普通部或貴賓部（如有）的私人病房明訂例外，按本計劃賠。列入名單唔代表一律免批或免找數，入院前須向永明確認適用條文、批註及批核。",
           "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=41",
           "page": 41,
           "status": "literal-match",
@@ -470541,6 +472088,60 @@
           "item": "永明港卓越醫療保 F00063：F00063-02-000-01 · 心肌病變致心衰的專科定義",
           "source": "/docs/brochures/vhis-f00063-02-000-01-zh.pdf#page=37",
           "page": 37,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 91,
+          "item": "條款對照：受保地域以保單對該地區的定義為準。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=47",
+          "page": 47,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 92,
+          "item": "條款對照：外科醫生費須可獲賠償，麻醉科醫生費只計相關手術的合資格費用。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 93,
+          "item": "條款對照：手術室費的賠償先決條件及範圍。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=18",
+          "page": 18,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 94,
+          "item": "條款對照：另收費的額外手術用具、儀器及裝置按第3(b)節。",
+          "source": "/docs/brochures/vhis-f00063-01-000-01-zh.pdf#page=19",
+          "page": 19,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 95,
+          "item": "永明港卓越醫療保 F00063：永明內地指定醫院名單（2026年9月）只列部分合資格醫院。指定範圍包括內地所有三級、21個指定城市的所有二甲及指定私家醫院。院名未列而符合資格，永明會於理賠時核實。名單會變，請按就醫時版本查證。",
+          "source": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf#page=1",
+          "page": 1,
+          "status": "literal-match",
+          "flags": []
+        },
+        {
+          "kind": "citation",
+          "index": 96,
+          "item": "永明港卓越醫療保 F00063：永明內地指定醫院名單（2026年9月）只列部分合資格醫院。指定範圍包括內地所有三級、21個指定城市的所有二甲及指定私家醫院。院名未列而符合資格，永明會於理賠時核實。名單會變，請按就醫時版本查證。",
+          "source": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf#page=1",
+          "page": 1,
           "status": "literal-match",
           "flags": []
         }

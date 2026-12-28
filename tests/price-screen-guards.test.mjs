@@ -10,7 +10,7 @@ const get=id=>structuredClone(products.find(p=>p.id===id));
 test('six ZA cards bind context to the correct exact dated annual trial',()=>{
  for(const id of ['life-za-insure','critical-illness-za-insure']){
   const p=get(id);const cards=flattenProductsForPriceSort([p]);assert.equal(cards.length,3);
-  for(const c of cards){assert.ok(c.numericPrice);assert.equal(c.priceObservation.checked,'2026-12-26');assert.match(c.priceObservation.scenario,/年繳.*上次生日年齡/);assert.match(c.priceObservation.conditions,/未明示是否含徵費/);}
+  for(const c of cards){assert.ok(c.numericPrice);assert.equal(c.priceObservation.checked,p.premium_sample.checked);assert.equal(c.priceObservation.checked,'2026-12-28');assert.match(c.priceObservation.scenario,/年繳.*上次生日年齡/);assert.match(c.priceObservation.conditions,/未明示是否含徵費/);}
  }
 });
 

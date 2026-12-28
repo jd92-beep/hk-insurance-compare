@@ -25,7 +25,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "ZA 癌症保概要 英文 FAQ / 舊連結，PDF 建立 2020-04-29",
     "sha256": "4f01e13fb3ac09b153506e954ab1a3502ad3c97fc5fc82c74e416d8a792ee9e9",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://insure.za.group/v2/en/product-detail/223030",
     "pages": [
       1,
@@ -39,7 +39,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "舊版 搜尋索引的早期官網文件，PDF 建立 2020-04-17",
     "sha256": "4b0561600012fae3fa09f54fe486b8e2a1cef61cdf52d15c880c5616f2ab239a",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://cdn.za.group/life/backend/public-file/info/zh-hant/Policy%20Provisions%20-%20ZA%20%E7%99%8C%E7%97%87%E4%BF%9D.pdf",
     "pages": [
       6
@@ -51,7 +51,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "舊版 銀行連結 1566，PDF 建立 2020-04-17",
     "sha256": "4b0561600012fae3fa09f54fe486b8e2a1cef61cdf52d15c880c5616f2ab239a",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://app.za.group/hk/banca/detail/291004",
     "pages": [
       6
@@ -63,7 +63,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "ZA 癌症保概要 繁中 FAQ / 2815，PDF 建立 2021-01-13",
     "sha256": "55055e765c7f7d3c449985ff0158e85f9fc1f371b34705b8a04c9753c19f1a8e",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://insure.za.group/v2/hk/product-detail/223030",
     "pages": [
       1,
@@ -77,7 +77,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "ZA 癌症保概要 英文主頁 / 2896，PDF 建立 2021-01-20",
     "sha256": "58c641a027421d3b2d0f6d6c12a64831921981d7eeac55f28485514adca5200f",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://insure.za.group/v2/en/product-detail/223030",
     "pages": [
       1,
@@ -91,7 +91,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "ZA 癌症保概要 銀行代理 / 3021，PDF 建立 2021-01-25",
     "sha256": "53a07e3d72463614e67aac2f94b06482a9059ea01e366c8b8d7a39c7064bd272",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://app.za.group/hk/banca/detail/291004",
     "pages": [
       1,
@@ -105,7 +105,7 @@
     "cross_check_for": "critical-illness-za-insure",
     "version": "ZA 癌症保概要 銀行 FAQ / 3032，PDF 建立 2021-01-25",
     "sha256": "53a07e3d72463614e67aac2f94b06482a9059ea01e366c8b8d7a39c7064bd272",
-    "checked_at": "2026-12-26",
+    "checked_at": "2026-12-28",
     "source_url": "https://app.za.group/hk/banca/detail/291004",
     "pages": [
       1,
@@ -120,14 +120,14 @@
     "effective_date": null,
     "note": "保單及主冊另有舊FAQ文件，按版本分開。",
     "sha256": null,
-    "checked_at": "2026-12-26"
+    "checked_at": "2026-12-28"
   },
   "https://insure.za.group/v2/hk/product-detail/223030": {
     "role": "calculator",
-    "version": "ZA Insure 223030 香港直銷｜2026-12-26 匿名保費及資格核對",
+    "version": "ZA Insure 223030 香港直銷｜2026-12-28 匿名保費及資格核對",
     "effective_date": null,
-    "note": "HK$100萬，男女30及60歲、兩個吸煙選項、1/5/10年，年繳月繳各自實測。另測網頁示例、年齡分界及銀行四價。見 docs/review/2026-12-26-za-cancer.md。",
+    "note": "2026-12-28：30、60歲共48組全部重試，見 docs/review/2026-12-28-za-cancer-quotes.json。12月26日其餘核對紀錄：HK$100萬，男女30及60歲、兩個吸煙選項、1/5/10年，年繳月繳各自實測。另測網頁示例、年齡分界及銀行四價。見 docs/review/2026-12-26-za-cancer.md。",
     "sha256": null,
-    "checked_at": "2026-12-26"
+    "checked_at": "2026-12-28"
   }
 }

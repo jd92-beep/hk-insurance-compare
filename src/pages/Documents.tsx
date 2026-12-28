@@ -1,6 +1,7 @@
 import { officialOnly } from "@/lib/pdf-delivery";
 import { officialPdfSource } from "@/lib/pdf-sources";
 import { archiveLandingPage } from "@/lib/issuer-page";
+import { pendingIdentity } from "@/lib/product-availability";
 import { reviewedQuoteDisplay } from "@/lib/reviewed-quote-display";
 import HarbourBanner from "@/components/HarbourBanner";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -146,6 +147,7 @@ export default function Documents() {
   }, [products, search]);
 
   const entries = useMemo(() => (product ? evidenceEntries(product) : []), [product]);
+  const missingPolicy = product && pendingIdentity(product) && entries.length === 0;
   const resolved = resolveEvidenceFromEntries(entries, params);
   const topic = params.get("topic");
   const claim = params.get("claim");
@@ -313,7 +315,7 @@ export default function Documents() {
                   {!selectedInsurer && <option value="" disabled>請選擇保險公司</option>}
                   {availableInsurers.map((ins) => (
                     <option key={ins.insurer} value={ins.insurer}>
-                      {ins.insurer_zh} ({ins.insurer}) · {ins.count} 份產品
+                      {ins.insurer_zh} ({ins.insurer}) · {ins.count} 項記錄
                     </option>
                   ))}
                 </select>
@@ -328,7 +330,7 @@ export default function Documents() {
                   </span>
                   {categoryProductsForInsurer.length === 1 && (
                     <span className="rounded bg-jade-wash px-1.5 py-0.5 text-[10px] font-bold text-jade flex items-center gap-1">
-                      <Check size={10} /> 自動選中唯一產品
+                      <Check size={10} /> 已自動選取
                     </span>
                   )}
                 </div>
@@ -352,7 +354,7 @@ export default function Documents() {
                       {categoryProductsForInsurer[0].product_name_zh}
                     </p>
                     <p className="text-[11px] text-ink-faint mt-0.5">
-                      該公司於此類別僅有此綜合計劃，已為您自動載入。
+                      本站喺呢個篩選範圍只收錄咗一項記錄。
                     </p>
                   </div>
                 ) : (
@@ -392,7 +394,12 @@ export default function Documents() {
                   {selected.limit && <p className="mt-0.5 text-sm leading-snug text-ink-soft">{selected.limit}</p>}
                 </>
               )}
-              {pending && (
+              {missingPolicy && (
+                <p role="note" className="mt-3 rounded-lg bg-amber/10 p-3 text-sm text-ink" data-unconfirmed-policy>
+                  產品身份待核，未能配對香港保單，暫無原文可供標示。呢個狀態唔代表產品已停售。
+                </p>
+              )}
+              {pending && !missingPolicy && (
                 <div className="mt-3 rounded-lg border border-line p-3" data-pending-evidence>
                   {knownClaim && <h2 className="font-bold text-ink">{claim}</h2>}
                   <p className="mt-1 text-sm text-ink-soft">呢項原文位置仍待核對。可以從產品來源清單開文件，再查相應條款。</p>
@@ -451,7 +458,7 @@ export default function Documents() {
               搵唔到連結指定嘅產品。請重新選擇，本站不會自動打開另一款產品代替。
             </p>
           )}
-          {product && params.has("entry") && !pending && !selected && (
+          {product && !missingPolicy && params.has("entry") && !pending && !selected && (
             <p role="alert" className="p-6 text-sm text-ink-soft">
               {resolved.status === "changed"
                 ? "引用內容已經改變。為免連錯條款，請從左方重新選擇。"

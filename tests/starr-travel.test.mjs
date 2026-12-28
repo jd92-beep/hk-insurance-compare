@@ -76,3 +76,17 @@ test("TraveLead: claim notice is separate from proof, with both conflicting tran
   assert.match(p.coverage[10].limit, /經濟客位.*酒店.*7晚.*不包飲食/);
   assert.match(p.coverage[11].limit, /傷病身故.*經濟客位.*酒店.*5晚.*不包飲食/);
 });
+
+test("TraveLead: use English delay trigger and distinguish family eligibility from a trip by an unaccompanied child", () => {
+  for (const i of [1, 2]) {
+    assert.match(read("行李延誤", i), /延誤或暫時錯置.*實際抵達.*超過6小時/);
+    assert.doesNotMatch(read("行李延誤", i), /才送達/);
+  }
+  const family = p.citations.filter(c => c.claim_summary.includes("單方同行"));
+  assert.ok(family.some(c => c.page === 20 && /aged below/i.test(c.quote)));
+  assert.ok(family.some(c => c.page === 24 && /legal couple/i.test(c.quote)));
+  assert.ok(family.some(c => !c.page && c.quote.includes("其中一位")));
+  assert.ok(p.citations.some(c => c.page === 23 && /accidental death.*fifteen/i.test(c.quote)));
+  const [year, month, day] = p.premium_sample.checked.split("-");
+  assert.ok(p.premium_notes.includes(year + "年" + Number(month) + "月" + Number(day) + "日"));
+});

@@ -8,9 +8,9 @@
       "name": "常守護意外保障計劃",
       "category": "accident",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "常守護四級按人生階段重核，補齊20項保障、復康豁免與骨折計算、各主要不保及推廣條件。12格保費覆核；30／60歲各四個價錢桌面及手機按入核對，119項PDF定位。 官網中英頁同列12月31日推廣期限，現連7份PDF重取一致，保費12格及年齡分組已核對。無索償獎賞歸零的應付與已提出、境外曆年及潛水海拔界線分列；補齊燒傷面積門檻、居家看護、心理服務及每次90日內再住院合併規則，四級共用額表頭改完整。",
-      "limits": "未有完整保單或匿名試算。現行表未逐格指明繳款週期，未以歷史例或10Life首年價當作現時年繳報價。注意潛水／海拔界線的雙語差別。 保費表仍未逐格明示年或月繳，昔日推廣例子並非現行費率確認。未取得完整保單，索償被拒或撤回會否令無索償獎賞失效須書面核實。",
+      "checked_at": "2026-12-28",
+      "changes": "常守護四級按人生階段重核，補齊20項保障、復康豁免與骨折計算、各主要不保及推廣條件。12格保費覆核；30／60歲各四個價錢桌面及手機按入核對，119項PDF定位。 官網中英頁同列12月31日推廣期限，現連7份PDF重取一致，保費12格及年齡分組已核對。無索償獎賞歸零的應付與已提出、境外曆年及潛水海拔界線分列；補齊燒傷面積門檻、居家看護、心理服務及每次90日內再住院合併規則，四級共用額表頭改完整。 2026-12-28：分開意外及指定疾病多次住院的90日合併規則，列明骨折保障所含指定脫臼及內傷、第四季回贈資格與期限，重核四級三組表列保費。",
+      "limits": "未有完整保單或匿名試算。現行表未逐格指明繳款週期，未以歷史例或10Life首年價當作現時年繳報價。注意潛水／海拔界線的雙語差別。 保費表仍未逐格明示年或月繳，昔日推廣例子並非現行費率確認。未取得完整保單，索償被拒或撤回會否令無索償獎賞失效須書面核實。 2026-12-28：官冊表內未標明繳費週期，舊例與比較站不能取代同版本個人報價；18至70歲是成年保費組別，不是所有投保年齡。小冊及手術表不等同完整合約。",
       "status": "active",
       "version": "9010295-C/E/08-2025；官網手術分類表；2026年第4季客戶優惠",
       "canonical_product_id": null,
@@ -21,16 +21,16 @@
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "30歲與60歲同屬18至70歲組別｜小冊子表列金額（繳付週期待確認）",
           "conditions": "可年繳或月繳，但現行表格只寫「保費」。未當作月費或已核實年費，不預扣回贈。保費非保證，實際金額、繳付週期及徵費須向永明确認。",
           "source": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/Stand-by-you_PB_TC.pdf",
           "rows": 4,
-          "sha256": "c8cbbb272f0582b24dacba59ff7887b9846bbad0f0a799524d81745657fe54c3"
+          "sha256": "c2fe59105a5e427cefa95ab2a13c11198821a1c8eb829670d31bf6532b3f77d3"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "2bc83e8792210242d4d2a9e6e5477681db584367c0a5c60c518426bdd74569a2",
+      "catalogue_sha256": "722909ed2c41847c33aaf90188cc3758df3a2993d2ef9acfbc43d33a9c7c14fd",
       "field_hashes": {
         "id": "591a81a6a32e8a6d6b739d4ef8001e619c0b96340dee5cc22b40851ebfd86678",
         "category": "a623e75c0b285e80e214a72a6d273ff31f775e85f1cd1072f7686e358198e3ae",
@@ -40,17 +40,17 @@
         "plan_tiers": "ef60f053bdf6bb797072579b8fad0e4d3f24181f175bdbabe7bfe60a995e1f23",
         "premium_range": "8ab15a13bf4c8473bb9d3a18033d3d651e79e40941bda06ef4ecf5d5537bfca0",
         "premium_notes": "b822e4a04b7429f7c27f34a85a5a1cc0451c64838f8d9763edba9c8b42f41568",
-        "key_terms": "96ae7bdfbd9ef0860db6a5209d438ddbae91415decae3532a186b7aa6d5e859a",
+        "key_terms": "9a7927597c1b3d6f17ffeb3970c1b486d54af2e221304f116758f5a05e960a18",
         "exclusions": "707b7f342f7a1c278f69ea6f919c77b182c302f1f821bf3c7df3e398b6762915",
         "documents_found": "178ce9a628944a4fd2923cbca07d723e5e98cf3289716b95e8039e7779ee30e6",
         "source_urls": "e195cb765840f12823fd15be88df750b0fc162c0199ae33451139444987b5a34",
         "insurer_zh": "3e3de80fd8b143cc42080c26f03d6c213981dc2927ebf9d3bdfe6b55dc3a2768",
-        "review_notes": "7ba6665bf9f4c5601a464f2fda7aa157082aa0f11d61148b1a67b8dacfebcea3",
+        "review_notes": "3912f55fe1ca7d362b0a1ecd25048c9289e946810191c6ce612cf5709446151f",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "official_buy_url": "9de296baef3ffe41923e607d61d7171abf9ef34225c25bb2a8f9214934ed89fb",
         "source_document_version": "64777046558d4c662b5552780a6d7bb648a668ea8998a5284eb8fb59039481c3",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "premium_example_basis": "4fc93a0bfc29b0043c9089700b36b18a910dd38d49fb8e408d13ba74a8e2c44c",
         "note": "e62c8b4b6b4e4708ebbfe9c97ae6846e30115a9e7dbe1cda0236ee4b5dd4c004",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
@@ -66,7 +66,7 @@
           "plan_effective_date": null,
           "version": "9010295-E/08-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[108]",
@@ -126,7 +126,7 @@
           "plan_effective_date": null,
           "version": "9010295-C/08-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -139,6 +139,7 @@
             "citations[106]",
             "citations[107]",
             "citations[10]",
+            "citations[111]",
             "citations[11]",
             "citations[13]",
             "citations[14]",
@@ -349,7 +350,7 @@
             "coverage[7]": {
               "page": 12,
               "target": "意外住院現金",
-              "record_sha256": "b4b1288df2b18f1afa3665939c68ed178770e2488aea8b0ac03d3ff2c8677b0f"
+              "record_sha256": "881955dcefdf1265f3f168ccf718525cf35f507706fd6fba6ec1dedbf3931c4c"
             },
             "coverage[8]": {
               "page": 12,
@@ -369,7 +370,7 @@
             "coverage[11]": {
               "page": 13,
               "target": "指定疾病每日住院現金",
-              "record_sha256": "ff7fa530018318ca31659a5e03adc9fb1cab83c52839c5191115e73c2ee0787c"
+              "record_sha256": "30730bfebab6a3733d65b583e5faa8a94565470b928009873bd7b0163d308baa"
             },
             "coverage[12]": {
               "page": 13,
@@ -399,12 +400,12 @@
             "coverage[17]": {
               "page": 13,
               "target": "樂齡｜骨折保障",
-              "record_sha256": "0b1e68999334716c4b276b4aef894454f7db08a97b271e5cfc02d0b9a12d930d"
+              "record_sha256": "01b0cf8d0951d09f884ea97743895289cb3e70d87dd67d497d1f695b740e9b3a"
             },
             "coverage[18]": {
               "page": 13,
               "target": "樂齡｜深切治療現金",
-              "record_sha256": "674d7497242dc9b69270e33a11ec3d10b0d579e20b1c98b433575f80476a915b"
+              "record_sha256": "4c93597e738b4ea57ad4ef66ece674d3a8b0dd34713780f7a4a866d02502e859"
             },
             "coverage[19]": {
               "page": 13,
@@ -519,7 +520,7 @@
             "citations[22]": {
               "page": 18,
               "target": "key_terms[7]",
-              "record_sha256": "2b88b8ec9286886ee352320c4295515044e9251708ee9e3c872cf6540c96dc10"
+              "record_sha256": "a1b64f7930e6249e97dae460e212618ad9d5a21bbc452359912cf0f1c38cba1a"
             },
             "citations[23]": {
               "page": 10,
@@ -890,6 +891,11 @@
               "page": 10,
               "target": "coverage[16]",
               "record_sha256": "b0a581de555db8df175e672679d08fb86a28d4f34241e6ef9c7406a5b4b653b7"
+            },
+            "citations[111]": {
+              "page": 15,
+              "target": "coverage[17]",
+              "record_sha256": "8369dd7b20e2802d556efb9d56d48bda840c333b87251e87c328c3ae65d17445"
             }
           }
         },
@@ -903,7 +909,7 @@
           "plan_effective_date": null,
           "version": "2026 Q4 英文客戶優惠",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check",
@@ -927,9 +933,18 @@
           "plan_effective_date": null,
           "version": "永明客戶優惠 2026 Q4",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
+            "citations[112]",
+            "citations[113]",
+            "citations[114]",
+            "citations[115]",
+            "citations[116]",
+            "citations[117]",
+            "citations[118]",
+            "citations[119]",
+            "citations[120]",
             "citations[86]",
             "citations[87]",
             "citations[88]",
@@ -939,6 +954,9 @@
             "citations[92]",
             "citations[93]",
             "citations[94]",
+            "key_terms[31]",
+            "key_terms[32]",
+            "key_terms[33]",
             "premium_notes",
             "source_urls[5]"
           ],
@@ -994,6 +1012,51 @@
               "page": 15,
               "target": "premium_notes",
               "record_sha256": "15bdee7a9f74db6a9e5c6ea2b8c76dc9aa1a0869df956b73a14438c967fe80cb"
+            },
+            "citations[112]": {
+              "page": 14,
+              "target": "key_terms[31]",
+              "record_sha256": "e5c8a27ddf64abc9e050345feacd598357f7674ffcf08c8f7a6f6e29e2cf0bdf"
+            },
+            "citations[113]": {
+              "page": 22,
+              "target": "key_terms[31]",
+              "record_sha256": "21ea8e4edc9cc78e1ed0b7a6a7c3f170ca359a90b2b9cfca63e69a16b0fb3587"
+            },
+            "citations[114]": {
+              "page": 22,
+              "target": "key_terms[31]",
+              "record_sha256": "31c4618af39caceeb2a6dbfc62ceae4f33431de1c084fa86a0777d1dc8e6afe1"
+            },
+            "citations[115]": {
+              "page": 22,
+              "target": "key_terms[32]",
+              "record_sha256": "e8b6331c472ba453901584036305a1921d9973a5fe98a8189619087ad69bb481"
+            },
+            "citations[116]": {
+              "page": 23,
+              "target": "key_terms[32]",
+              "record_sha256": "46cb390be5934a9f171aef8f7f5164794267d2f430c2ddd8eb1b2986119ddf15"
+            },
+            "citations[117]": {
+              "page": 15,
+              "target": "key_terms[33]",
+              "record_sha256": "68e7c5e2dc0d7eb7b971d3c29b6285ce37959a98202946c988eea4c5f4f19480"
+            },
+            "citations[118]": {
+              "page": 15,
+              "target": "key_terms[33]",
+              "record_sha256": "b14b81121533790a93b0c086d5f35a745db0905ba22c4b0359c6819297ce078f"
+            },
+            "citations[119]": {
+              "page": 15,
+              "target": "key_terms[33]",
+              "record_sha256": "249005666c53025f843a8cfcd93531181ddc3a5afff41c113e0fb178143a573f"
+            },
+            "citations[120]": {
+              "page": 15,
+              "target": "key_terms[33]",
+              "record_sha256": "66b117f8a236bbb725665a199550c36a302f9f679ff0f9161b60c93ee0a8894e"
             }
           }
         },
@@ -1007,7 +1070,7 @@
           "plan_effective_date": null,
           "version": "2024-11 至 2025-03 常守護舊優惠（英）",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -1028,7 +1091,7 @@
           "plan_effective_date": null,
           "version": "2024-11 至 2025-03 常守護舊優惠",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -1049,7 +1112,7 @@
           "plan_effective_date": null,
           "version": "官網現連手術分類表（30頁）",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[33]",
@@ -1078,7 +1141,7 @@
           "plan_effective_date": null,
           "version": "常守護英文產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[3]"
@@ -1096,7 +1159,7 @@
           "plan_effective_date": null,
           "version": "常守護中文產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "official_buy_url",
@@ -1112,29 +1175,34 @@
       "name": "永明危疾家康保險計劃、萬家康、危疾護您保障計劃 II 及永明癌症護您保",
       "category": "critical-illness",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "永明香港現連六款危疾／癌症產品拆成七個選項，核對雙語、兩性、手術及疾病表、推廣條款。家康保癌症上限歸回第9項；尊尚四個30歲年繳個案定位原頁。260個原文定位含11個人工覆核標題，56項比較。 再次核對21份官網連結PDF，補齊家康兒童及骨折年齡、癌症治療兩段及父母相連資格；萬家康個別病種上限、福寶保證明時限、男女加護條件及4個30歲非吸煙25年繳個案。加入五份英文冊對照酒類、暴動等用字差異，並明列危疾護您年齡及癌症護您津貼全付後保單終止。",
-      "limits": "未取得每款完整核保合約或60歲即時報價。10Life計算口徑與原冊未完全一致，以原冊分項及適用條件為準。",
+      "checked_at": "2026-12-28",
+      "changes": "永明香港現連六款危疾／癌症產品拆成七個選項，核對雙語、兩性、手術及疾病表、推廣條款。家康保癌症上限歸回第9項；尊尚四個30歲年繳個案定位原頁。260個原文定位含11個人工覆核標題，56項比較。 再次核對21份官網連結PDF，補齊家康兒童及骨折年齡、癌症治療兩段及父母相連資格；萬家康個別病種上限、福寶保證明時限、男女加護條件及4個30歲非吸煙25年繳個案。加入五份英文冊對照酒類、暴動等用字差異，並明列危疾護您年齡及癌症護您津貼全付後保單終止。 2026-12-28：逐級指向五個產品入口，補家康為新生嬰兒增購、除外條款中英異文及癌症護您每月津貼觸發條件；分列第四季家康及萬家康回贈期限和前提，重核尊尚四個示例。",
+      "limits": "未取得每款完整核保合約或60歲即時報價。10Life計算口徑與原冊未完全一致，以原冊分項及適用條件為準。 2026-12-28：小冊非完整合約，未取得同口徑匿名30及60歲報價；10Life家康950%構成未明，不與全單多項條件合計混用。回贈不預扣。",
       "status": "active",
       "version": "家康及萬家康採2026年10月冊，11月1日更名；危疾護您 II 及癌症護您採官網現連2025年9月冊。各計劃及附約分列，非同一份合約。",
       "canonical_product_id": null,
       "official_urls": [
-        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/"
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/critical-medical-care-insurance-plan-ii/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunhealth-cancer-shield/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunhealth-lovepromise/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-advancedcare-supremecare/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-essentialcare/"
       ],
       "premium_examples": [
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "萬家康尊尚｜非吸煙、25年繳，每年總保費（美元）",
           "conditions": "只屬尊尚男女版小冊子個案，非個人報價。兩組首次賠償示例相同，惟加購危疾加護的一組其後保障以較低基本額計，附約不重複給付。不預扣回贈，實際保費及徵費須另核。",
           "source": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunWell_ACSC_M_TC.pdf",
           "rows": 4,
-          "sha256": "336a7eeb8bb733d554abeec54d5f6ec86cf1bf86f90e41d411ea9065451ff686"
+          "sha256": "ec4fc72a58f9ad3ca036b4345a4ea4ad0f4118f1e57b44edc59ca99b831dbc7f"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "b184572e48bced23958ef3e77e9f131dd7eef4827e02831c1183df896f8fc559",
+      "catalogue_sha256": "6273c3b20284415caf916f07f35faa4c7de21c60cdd5751c670a8ed090545163",
       "field_hashes": {
         "id": "008a606ce307121547c6a5aa6d26441e34688b714257c8d470ea81b982e5b214",
         "category": "a358dd5792537dbf932989bf30eddbf29c13e6cde731091cd6762d1ec7de8a93",
@@ -1146,19 +1214,20 @@
         "premium_range": "d0e929c131bf869a3fc00cd1c45687f4a72385c68cd7218575902d764dadb255",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "premium_notes": "ea90ad4fd39b385bb295df7deb6bf3bc6aa7e97516edb8f61309e7b90aef5422",
-        "key_terms": "87d417d18e39e63e7659f310db7cd31a3de56317d2edcc158ef273d419c1ae03",
-        "exclusions": "562cf569887d4d9cd9cddb059f6c30d524b81e1ed081821e5d7b904229fb2081",
+        "key_terms": "06a8cb79b7530d49a62b55ec36f48dad579dcd59b9e640c3b8f38e54f181cb28",
+        "exclusions": "f1218426c9a1974e1ec21695d94f0f4a72dcd652101c37231ff096e4a0a33622",
         "source_urls": "7ec186b92c57666f2fbffdcd539b1065e2625523f11dc08a9374ed0ca286c8e8",
         "documents_found": "d6711c93dc061837b7b09a9000ea1e98915d1d08e410d1a32c1202f32b5b0f79",
         "official_buy_url": "793ed6d2d4a9cfbaa16730fdf448ececab6e1585a62ae30215ae91a52686b708",
-        "review_notes": "c12e894206a4eabdb71c60f64a6cb802db58da0af74ce723cb3b84fa0f319f2e",
+        "review_notes": "82f0014acfdccefc466282b0c38a900257ee30730564a80c9fd141c32231ea69",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "957cb3a7a66bd7b8026703cae29bc01422458865a63f461e56f78fdc60a88cd0",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "product_type": "ce4b4accb04cf0820fb9e38c010954fd77eb69290a753648f45e112df732d302",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "note": "1dce5c1cf6c2da1ebc124d400b467de770affb4a52a494aaaa13ed52bd1cb3c5",
-        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "plan_official_urls": "03a01a389148eb65044e0426f19213cd840ca3fdfee3a5cb6929cfc56bd60452"
       },
       "documents": [
         {
@@ -1171,7 +1240,7 @@
           "plan_effective_date": null,
           "version": "9010162-C/09-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[144]",
@@ -1298,12 +1367,12 @@
             "citations[149]": {
               "page": 7,
               "target": "coverage[46]",
-              "record_sha256": "bdaafbd4c2b9ec8627e4c3b3205984cbab314331944606003f9fbf26d1dfed64"
+              "record_sha256": "960b5d01008c61d0ea655a8f2b9d3fdc7c1ac348a5adf1a5e8906f34a7dccfa0"
             },
             "citations[150]": {
               "page": 9,
               "target": "coverage[48]",
-              "record_sha256": "9bd4410f7480105708cf7a5a24bbf4d319c842d9c42619329ed2e4df4a85cb14"
+              "record_sha256": "73cf77d2bf5d6810cce8fed9f0410f0c65cfb096466cbcad157a3fabb929bc6d"
             },
             "citations[151]": {
               "page": 9,
@@ -1402,7 +1471,7 @@
           "plan_effective_date": null,
           "version": "9010162-E/09-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[213]",
@@ -1445,7 +1514,7 @@
           "plan_effective_date": null,
           "version": "9010242-E/09-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[215]",
@@ -1479,7 +1548,7 @@
           "plan_effective_date": null,
           "version": "9010242-C/09-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[168]",
@@ -1498,6 +1567,7 @@
             "citations[181]",
             "citations[182]",
             "citations[183]",
+            "citations[217]",
             "coverage[49]",
             "coverage[50]",
             "coverage[51]",
@@ -1540,7 +1610,7 @@
             "coverage[51]": {
               "page": 9,
               "target": "癌症護您｜每月生活津貼",
-              "record_sha256": "b2140290d98f3795722369bba1d9e42e4969a3f918df237a8abf6225e395229e"
+              "record_sha256": "7591743a93fe81349918ad0cd4d24dda32d890d255ffb081b649eb062b05c3d4"
             },
             "coverage[52]": {
               "page": 9,
@@ -1641,6 +1711,11 @@
               "page": 10,
               "target": "premium_notes",
               "record_sha256": "3b2f3f3a08d73de54ee82c86faf7b1c0ab12108ef6ef20e6ac68049f3170b287"
+            },
+            "citations[217]": {
+              "page": 4,
+              "target": "coverage[51]",
+              "record_sha256": "6234aca21213ee28c8f0df3ed5b1545e6d9d83dc13fe87ecd4b907f237a984bb"
             }
           }
         },
@@ -1654,7 +1729,7 @@
           "plan_effective_date": null,
           "version": "9010264-E/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -1670,6 +1745,7 @@
             "citations[19]",
             "citations[1]",
             "citations[20]",
+            "citations[216]",
             "citations[21]",
             "citations[22]",
             "citations[23]",
@@ -1786,7 +1862,7 @@
             "coverage[13]": {
               "page": 16,
               "target": "保證可增購選項",
-              "record_sha256": "8ff8832b335749dfc0e218c849902317eb19120358a62bd7f476b679ebbe4cb4"
+              "record_sha256": "2c43eea7dee693a89a4affdd0cba2b64e6e47d0ac16d3452e4bc8975b708f65a"
             },
             "coverage[14]": {
               "page": 8,
@@ -1796,57 +1872,57 @@
             "citations[0]": {
               "page": 23,
               "target": "coverage[0]",
-              "record_sha256": "1d4e5e16e76f5b85906d4f4e55e5c57caf131bff08822bed9cd71cc426f227ca"
+              "record_sha256": "1243ba0c59883fe14131461db484bed7e8fea5ae8a0df6c96b0d434cf74a8844"
             },
             "citations[1]": {
               "page": 23,
               "target": "coverage[0]",
-              "record_sha256": "5e6d8caed3b9de848183899a7844ffcdff7feb523b8c278fab6f0872cf4e4561"
+              "record_sha256": "27340c190b2f6c7b73a75a814c29010435d9bf2a621e0f5e1606d0a3da05117e"
             },
             "citations[2]": {
               "page": 23,
               "target": "coverage[1]",
-              "record_sha256": "43bcb565fdb51d27fc9bb79bd89f3df9476e4d7bcfa3a16789eb7190bbc506b8"
+              "record_sha256": "9d91d62eaec9c249a44749d757ae878d6dcf0b24f887a98dc3a01bfd62d6a817"
             },
             "citations[3]": {
               "page": 15,
               "target": "coverage[1]",
-              "record_sha256": "a4a344dbac25f59962440ac021a4b05e11a4aeb94b17d89416ce2f66c439119e"
+              "record_sha256": "b281e4c808e7679b83436fd1643309ff02673dcd2664c9451e484f7cb691b1d5"
             },
             "citations[4]": {
               "page": 9,
               "target": "coverage[1]",
-              "record_sha256": "eed8cfb6135fbb67cdada069eaf213c92e2f06969e4cd80637930c3946821966"
+              "record_sha256": "4d276d7a2af18e36cbdd38a6c8854c1d2748199518f5b0c82a027c7041465cac"
             },
             "citations[5]": {
               "page": 23,
               "target": "coverage[2]",
-              "record_sha256": "b70eea293441e3b8a3115b4e6d049afd9935fc77821c0f2a4132a90ede38844d"
+              "record_sha256": "910d1cfe26ca44209078624c93a9eed8c9190ace1f5c291b46e0cd5957bdac70"
             },
             "citations[6]": {
               "page": 15,
               "target": "coverage[2]",
-              "record_sha256": "651413b0c212887cdb5ef47481828cb843d734c383ab08875de5f1d1f52dc0a1"
+              "record_sha256": "3d4866c4db1b1984282bd9193d3af760528c9f56c849764cd07d965fc3ebd7a7"
             },
             "citations[7]": {
               "page": 14,
               "target": "coverage[2]",
-              "record_sha256": "df704dad0a66e0cb29f286e9ab587530768bcc99be1522fb76666528839c12b1"
+              "record_sha256": "80db367bbe40a3240d0eeb56b28a62955428d07643f6973e327e9f6940bf671f"
             },
             "citations[10]": {
               "page": 23,
               "target": "coverage[3]",
-              "record_sha256": "509367a34428084251a8998682d53fcd5f5676d99f33eedfcd453135a966f03c"
+              "record_sha256": "8d639ad58aee4a48e1a399f1af7b3733dcdb8a1de4e98ddd98f62199b28254c2"
             },
             "citations[11]": {
               "page": 15,
               "target": "coverage[3]",
-              "record_sha256": "11848ca028e5878f648052de1e6dffe87fd033c0164afaec2533369561eb1289"
+              "record_sha256": "83ba3653f9d12ab7878bc0f3d1d3e723a03067cdcee5d5d742f0f6415bb98489"
             },
             "citations[12]": {
               "page": 15,
               "target": "coverage[3]",
-              "record_sha256": "4de219d9bf857c8079a79842f069ead16fbfca8bd71c9e4ac38a2823b8f2ae54"
+              "record_sha256": "796a82a4cf10172c06da69024225621bf41fcb787330a2eb73256c7d3ce0d305"
             },
             "citations[13]": {
               "page": 23,
@@ -1886,32 +1962,32 @@
             "citations[20]": {
               "page": 24,
               "target": "coverage[6]",
-              "record_sha256": "2d22845ece19653fbad838f85f9325b70156e6eb44bc8f92c8e9c3563ba3b50f"
+              "record_sha256": "f13bc2a3b595ab14138a9cc7923fc4702cf99b227bbe09a93022eb237126b106"
             },
             "citations[21]": {
               "page": 21,
               "target": "coverage[6]",
-              "record_sha256": "46d68bb0c3ec775747d93ea040b5b8c2e036ac12c1112e623247df31d2b3c6a6"
+              "record_sha256": "51ff2ab7f31e707bd022b6752d55af1b467f0d072fad01f4c1756cd442338043"
             },
             "citations[22]": {
               "page": 10,
               "target": "coverage[6]",
-              "record_sha256": "238917d1385a8283c48afe80be4c4d78962126a52f27057d95e4178cc9340a05"
+              "record_sha256": "bc5106d4d6db106928fcb3a86bc71901a6550ebe1b47ecf80d3f3e02f0070dae"
             },
             "citations[23]": {
               "page": 10,
               "target": "coverage[6]",
-              "record_sha256": "bc370b6773ff02d5da78a801d8d2c4d189249bac0b4271e05ab3b53db0e05d82"
+              "record_sha256": "0b6d3655fe31a0844d2ffb62cb53a533f8211f7e50b183669f4d35d213364de2"
             },
             "citations[24]": {
               "page": 13,
               "target": "coverage[7]",
-              "record_sha256": "baa91cc6d323d7499c9459d918ddf2eac0d7eb3b6faf5a97cb653324fd94a1f7"
+              "record_sha256": "b8bec9eef53a3a0e92bc4ac2db5df0ca35ec6f84870947429613d62e917db202"
             },
             "citations[25]": {
               "page": 13,
               "target": "coverage[8]",
-              "record_sha256": "c5023483f6f5b96472f0a163a2d5277ce479646f82a34d3af2ec547c31470f4f"
+              "record_sha256": "09f62003b8992437b79514488ea0a1fd913cef130f8ee8d01dd00ea6d47aa5ea"
             },
             "citations[26]": {
               "page": 24,
@@ -1951,12 +2027,12 @@
             "citations[33]": {
               "page": 21,
               "target": "coverage[11]",
-              "record_sha256": "d4f9bc82790001a57ef27b1bbabb7ce732b68dbb858db143e80d4743808074ac"
+              "record_sha256": "e46e98b350fbf390a649daca5ee9b3b2ef411d995065aa664ef5a4b0731eb19a"
             },
             "citations[34]": {
               "page": 14,
               "target": "coverage[12]",
-              "record_sha256": "4fbdec5caa29116ad98f7048e4665a7ffed5c0a6ffe5bea108297713e218d19a"
+              "record_sha256": "2de90ef58a4efd03ac34e99b3322b5d54d4f944d99630089d7df9bc4927bff6a"
             },
             "citations[35]": {
               "page": 21,
@@ -1966,12 +2042,12 @@
             "citations[36]": {
               "page": 16,
               "target": "coverage[13]",
-              "record_sha256": "267ebb7bbf28ee2d9a101af4e882a175f2cfd5db9e6baf94c833dded974822d0"
+              "record_sha256": "f843577bdbe73fbcc32e7cf008fae1cdbe9b14b7e60fd82a589034023d317144"
             },
             "citations[37]": {
               "page": 8,
               "target": "coverage[14]",
-              "record_sha256": "919e65c770f00e52adc5afb4b495aab6aa742f80102d59fad40982e482baef1b"
+              "record_sha256": "d291b52c3bb8b6217caf8733907bc179dcc356947301a61ba0df8451053ac374"
             },
             "citations[38]": {
               "page": 9,
@@ -2076,7 +2152,12 @@
             "citations[60]": {
               "page": 31,
               "target": "exclusions[2]",
-              "record_sha256": "9ab2c085997ef75ba1e703c25731f6c31cdde39cee28231fed55748234132201"
+              "record_sha256": "f70e81fb75a12a4b085f53252c909dd0dda32c0373c0bfd8df28c11762481563"
+            },
+            "citations[216]": {
+              "page": 16,
+              "target": "coverage[13]",
+              "record_sha256": "eb8cee7d87886b8fecfcc7fdfece899d5da7004330b414a7b28aed1e8317530b"
             }
           }
         },
@@ -2090,7 +2171,7 @@
           "plan_effective_date": null,
           "version": "9010264-C/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "coverage[0]",
@@ -2179,7 +2260,7 @@
           "plan_effective_date": null,
           "version": "9010291-E/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[209]",
@@ -2221,7 +2302,7 @@
           "plan_effective_date": null,
           "version": "9010291-C/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[101]",
@@ -2296,7 +2377,7 @@
           "plan_effective_date": null,
           "version": "9010292-E/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[207]",
@@ -2338,7 +2419,7 @@
           "plan_effective_date": null,
           "version": "9010292-C/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[100]",
@@ -2569,7 +2650,7 @@
             "citations[62]": {
               "page": 11,
               "target": "coverage[17]",
-              "record_sha256": "d12628d17997b0b95ccc662c812ebc3805871e0c44790020c917c75ed2303787"
+              "record_sha256": "04b2790809b2a89a7d6b30bea1652a321d27133ce3176296eb7f987b1df0a708"
             },
             "citations[63]": {
               "page": 12,
@@ -2639,7 +2720,7 @@
             "citations[76]": {
               "page": 33,
               "target": "coverage[25]",
-              "record_sha256": "da430c17800add400101dc19e1d346e6af8cb7cb062b5b5ca2c871acaa874581"
+              "record_sha256": "60e47cf018061f7f0c3716658aa568e77f6e7f2f1c8ab74bc8fc6cc7efafad6e"
             },
             "citations[77]": {
               "page": 36,
@@ -2774,12 +2855,12 @@
             "citations[105]": {
               "page": 22,
               "target": "coverage[32]",
-              "record_sha256": "71a9cf6fecebebb6eba6f4fd9b1e93808c335af83bc57e1e4be14ebb7b580817"
+              "record_sha256": "b19b91a43b33978182476cd458d4837d5bc99ab93db9931afbac51adb9ee7f21"
             },
             "citations[106]": {
               "page": 22,
               "target": "coverage[32]",
-              "record_sha256": "91b361d092bd3932635be906506f4f7df005aa3ee4caa9a9ddca2a6fbf2f69be"
+              "record_sha256": "fbc273479944f250ba9f67f3b56d2062e99af74031243e719f2988526cb803f1"
             },
             "citations[107]": {
               "page": 23,
@@ -2843,7 +2924,7 @@
           "plan_effective_date": null,
           "version": "9010290-E/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[211]",
@@ -2885,7 +2966,7 @@
           "plan_effective_date": null,
           "version": "9010290-C/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[119]",
@@ -3040,7 +3121,7 @@
             "citations[126]": {
               "page": 19,
               "target": "coverage[40]",
-              "record_sha256": "d655bfd1a16a5d03f3b6782ed4d0453a62a3276e78cde6514bf498ad9444296b"
+              "record_sha256": "5a1251aea2a1c7fe2e6ae1a9c9af4ef3946b5ce3c482438e58199a229fdc0559"
             },
             "citations[127]": {
               "page": 21,
@@ -3129,7 +3210,7 @@
           "plan_effective_date": null,
           "version": "永明客戶優惠 2026 Q4",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[184]",
@@ -3150,8 +3231,26 @@
             "citations[199]",
             "citations[200]",
             "citations[201]",
+            "citations[218]",
+            "citations[219]",
+            "citations[220]",
+            "citations[221]",
+            "citations[222]",
+            "citations[223]",
+            "citations[224]",
+            "citations[225]",
+            "citations[226]",
+            "citations[227]",
+            "citations[228]",
+            "citations[229]",
+            "citations[230]",
+            "citations[231]",
             "key_terms[57]",
             "key_terms[58]",
+            "key_terms[59]",
+            "key_terms[60]",
+            "key_terms[61]",
+            "key_terms[62]",
             "premium_notes",
             "source_urls[30]"
           ],
@@ -3253,6 +3352,76 @@
               "page": 15,
               "target": "premium_notes",
               "record_sha256": "e0c3f630b8e5b12fd0aec800f51e8a0a6347018d723dfe65305e477edc566c19"
+            },
+            "citations[218]": {
+              "page": 12,
+              "target": "key_terms[59]",
+              "record_sha256": "ba40da4b92710a6a127450c74151d3505db1ec5b2c284d148d56a85ea6c16c41"
+            },
+            "citations[219]": {
+              "page": 21,
+              "target": "key_terms[59]",
+              "record_sha256": "8a87ace9673197a65609fd7a004ddb39d95e29e7eda7486aef92fbcefe053361"
+            },
+            "citations[220]": {
+              "page": 21,
+              "target": "key_terms[59]",
+              "record_sha256": "dff86730eba771c59a0e52afa70cd56e3514a1e54a65718e8251121ec7c39e4d"
+            },
+            "citations[221]": {
+              "page": 15,
+              "target": "key_terms[59]",
+              "record_sha256": "6db42db9edfdf1897fdfa33bbc1b27120235eaf9a772e1416f1c9c12b45e1ed1"
+            },
+            "citations[222]": {
+              "page": 15,
+              "target": "key_terms[59]",
+              "record_sha256": "1723ebcd19f34829b5f920d5d0cd882c57a7cc80cebbdbeab81409fc13f010ad"
+            },
+            "citations[223]": {
+              "page": 13,
+              "target": "key_terms[60]",
+              "record_sha256": "260151b7956cf67c698618a6c782459515dd0df5fe6952f75b7e3f8931c4d439"
+            },
+            "citations[224]": {
+              "page": 21,
+              "target": "key_terms[60]",
+              "record_sha256": "72a546ba2aaf5d9b77dc7af436bbd1c7af6e526c76c23816ecac3905b136655f"
+            },
+            "citations[225]": {
+              "page": 22,
+              "target": "key_terms[60]",
+              "record_sha256": "b4958a40c89d9ef3367a2c8225e839e7405e93813f84691552335c8490f477bf"
+            },
+            "citations[226]": {
+              "page": 15,
+              "target": "key_terms[60]",
+              "record_sha256": "21b21897db6264575e49bff582cae5e4dd064766c9e7b7ace2a74d1c1bb0393a"
+            },
+            "citations[227]": {
+              "page": 15,
+              "target": "key_terms[60]",
+              "record_sha256": "930b8c03681af3ac4365974057271056dc771d89bd71153ec5d9a72a172be35a"
+            },
+            "citations[228]": {
+              "page": 21,
+              "target": "key_terms[61]",
+              "record_sha256": "1cfd21cbba8c814fce0c67094ca1d3a493bc0f6be643a0b50c7214f5a8ce28ba"
+            },
+            "citations[229]": {
+              "page": 22,
+              "target": "key_terms[61]",
+              "record_sha256": "0e411695f099e8ea3025e79caa97e699291816bd5b8fd8cbfc4c4326b5770dc3"
+            },
+            "citations[230]": {
+              "page": 22,
+              "target": "key_terms[62]",
+              "record_sha256": "c51782fbb30f62eb49337cfb14994ba4f2e52562bcb555dc957e7ee592b7f354"
+            },
+            "citations[231]": {
+              "page": 22,
+              "target": "key_terms[62]",
+              "record_sha256": "eb8d111265e576f73ebd4bac86853a8d49703f8e82c4ddf2d8e58c31cd57c1cf"
             }
           }
         },
@@ -3266,7 +3435,7 @@
           "plan_effective_date": null,
           "version": "官網英文危疾表",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check",
@@ -3287,7 +3456,7 @@
           "plan_effective_date": null,
           "version": "官網現連單頁",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[142]",
@@ -3303,12 +3472,12 @@
             "citations[142]": {
               "page": 1,
               "target": "coverage[42]",
-              "record_sha256": "4b22f1233137eddd94aa4d90e04fb3fabaf9739b6d3d0b0104a41203036347ef"
+              "record_sha256": "b7b5b46efe2df5c767d52bf0873f41dde5b5ba333c98d62e2755bb3c572b6a1f"
             },
             "citations[143]": {
               "page": 1,
               "target": "coverage[42]",
-              "record_sha256": "4b7047f6d35b09bcc90a0911b7927c4edc67061b43b330d9838388e24a684b88"
+              "record_sha256": "319e13b46229f16473470fc4d92855cc7b61199cabef401c8d831d628048290c"
             }
           }
         },
@@ -3322,7 +3491,7 @@
           "plan_effective_date": null,
           "version": "名單截至2026年9月",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[135]",
@@ -3351,7 +3520,7 @@
           "plan_effective_date": null,
           "version": "手術分類表（30頁，未列生效日）",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check",
@@ -3372,7 +3541,7 @@
           "plan_effective_date": null,
           "version": "現連兩頁手術表",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[8]",
@@ -3389,12 +3558,12 @@
             "citations[8]": {
               "page": 1,
               "target": "coverage[2]",
-              "record_sha256": "75918706dc939c633effe7bde7a9740fe62c835e38b6ab2f5dcf4f9f7df3a84d"
+              "record_sha256": "2304abbc32721fa4e4f76e0bf5b896d305ab7aa1d88bf5fe127d30c7d2bb26e9"
             },
             "citations[9]": {
               "page": 2,
               "target": "coverage[2]",
-              "record_sha256": "599e640ad5807656d26762893cb2bc914bdf961d5718b2b126839576bc648b86"
+              "record_sha256": "95eec7b7b5e07142aed9e24ed48d3c52d5819eeed92c7d76611bc1a08a908bd5"
             }
           }
         },
@@ -3408,7 +3577,7 @@
           "plan_effective_date": null,
           "version": "02/2021",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[43]",
@@ -3443,7 +3612,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[6]"
@@ -3461,7 +3630,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[10]"
@@ -3479,7 +3648,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[11]"
@@ -3497,7 +3666,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[7]"
@@ -3515,7 +3684,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[8]"
@@ -3533,7 +3702,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[9]"
@@ -3551,7 +3720,7 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "official_buy_url",
@@ -3570,9 +3739,10 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.危疾護您保障計劃II",
             "source_urls[4]"
           ],
           "pages": [],
@@ -3588,9 +3758,11 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.永明癌症護您保計劃1",
+            "plan_official_urls.永明癌症護您保計劃2",
             "source_urls[5]"
           ],
           "pages": [],
@@ -3606,9 +3778,10 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.永明危疾家康保險計劃",
             "source_urls[1]"
           ],
           "pages": [],
@@ -3624,9 +3797,11 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.萬家康卓越保險計劃",
+            "plan_official_urls.萬家康尊尚保險計劃",
             "source_urls[2]"
           ],
           "pages": [],
@@ -3642,9 +3817,10 @@
           "plan_effective_date": null,
           "version": "永明香港現連產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.萬家康安心保險計劃",
             "source_urls[3]"
           ],
           "pages": [],
@@ -3657,9 +3833,9 @@
       "name": "永明港卓越醫療保（自願醫保靈活計劃 F00063）",
       "category": "high-end-medical",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "與永明港卓越 F00063 系列對齊，47項保障、四級保費與個別限制，30／60歲官網八個年費再核。逐項檢查124個PDF定位及按價卡、認可級別表，避免高自付保費連至零自付條款。 與自願醫保 F00063 逐項對照47項保障、21條重點、14組不保和91個引用，19個來源中16份PDF與前輪同檔，30／60歲四級實測8個年費相符。指定癌症保費豁免的兩種起算表述、指定重疾混合住院、心衰六個月和90日證明、投保前病症及受益人規則均已同步。",
-      "limits": "與自願醫保頁同一計劃，限額不可相加。全數賠償受合資格費用、地域、醫院、房級、分項、自付及總限額所限，年費未計徵費、折扣及個別核保；舊單按適用條款。 同次住院自付費豁免有指定情況，不能以第三方個案推斷非指定傷病免自付。",
+      "checked_at": "2026-12-28",
+      "changes": "與永明港卓越 F00063 系列對齊，47項保障、四級保費與個別限制，30／60歲官網八個年費再核。逐項檢查124個PDF定位及按價卡、認可級別表，避免高自付保費連至零自付條款。 與自願醫保 F00063 逐項對照47項保障、21條重點、14組不保和91個引用，19個來源中16份PDF與前輪同檔，30／60歲四級實測8個年費相符。指定癌症保費豁免的兩種起算表述、指定重疾混合住院、心衰六個月和90日證明、投保前病症及受益人規則均已同步。 2026-12-28：依同一認可合約，與自願醫保入口逐字對照47項保障、22項條件及14項不保，補明亞洲範圍、手術室及麻醉費先決條件、內地醫院名單適用限制與三甲例外。核對四檔自付費及30、60歲試算。",
+      "limits": "與自願醫保頁同一計劃，限額不可相加。全數賠償受合資格費用、地域、醫院、房級、分項、自付及總限額所限，年費未計徵費、折扣及個別核保；舊單按適用條款。 同次住院自付費豁免有指定情況，不能以第三方個案推斷非指定傷病免自付。 2026-12-28：屬相同產品的另一分類，不當作另一份保障或獨立報價。名單並不盡列，亦不等於免找數網絡。",
       "status": "active",
       "version": "F00063 費表2026-04-01、9010265/04-2026，以保單與補充文件為準",
       "canonical_product_id": null,
@@ -3670,9 +3846,9 @@
       "certifications": {
         "F00063": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-26",
-          "changes": "永明港卓越醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。四個自付級別。亞洲外及內地醫院、房級、年度抵扣另有規定。",
-          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。",
+          "checked_at": "2026-12-28",
+          "changes": "永明港卓越醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。四個自付級別。亞洲外及內地醫院、房級、年度抵扣另有規定。 2026-12-28：重取名冊、條款及費率 PDF。核對484個年繳年齡列；0至99歲桌面及手機共800處顯示，原文及費表共896次開啟。 政府雙語費表與永明中英文簡介四系列年、半年、月繳共4,704個費率逐格一致。另核對官網試算30、60歲共28格。",
+          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。 保費按已屆年齡，未計徵費和個人核保加費。港稱心產品專頁與政府名冊採用 -03，總覽舊編號不作報價依據。",
           "registry_sha256": "8883b053f6351528268bf89a099a653fafe624b1e2dc625e58b22ae6516c77c0",
           "plan_name": "永明港卓越醫療保",
           "registry_status": "active",
@@ -3682,7 +3858,7 @@
           "issuer_page": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/"
         }
       },
-      "catalogue_sha256": "3f6123715e55545f22064938f88eebb9f6f4b85ee6ea1678ccdd6a78b692cd3f",
+      "catalogue_sha256": "d31963611a20ddffc248a02565519d4135c145317210cfa22fcd3f7726503547",
       "field_hashes": {
         "id": "c731fc54cc97b13cf0d51e2f3234b20f2778ed8e7cb734dfa884501bfe2a053c",
         "category": "37675d31461afad1ea2a4d77fea086d7477f68e44bd612d5c9ada788c3f1f4c9",
@@ -3692,20 +3868,20 @@
         "plan_tiers": "941e60c4849bb16fe41fa8d734a03c26fa081620a7b5470da4b4ee9a9d2c8838",
         "premium_range": "f5c7a0a6fbf782eafc2f2a3023e90c36fb109b62f9385df8f8bf1b480997cebf",
         "premium_notes": "7ffc736de06973785ec75153b682c25b3dae2c21f8977034601fffd8cd5cf8fc",
-        "key_terms": "88c31d5652442627b4cbfbc09e1ff334f683495a4ba526dfbc07e22a225f84d2",
+        "key_terms": "2e1113977670a9b3ef2d16ab881de419dbe560c5cfebb9cbc5f080a4f8bba1f5",
         "exclusions": "a29083982cbdbb824d4651788e97297904217d422ba721970ba5682f27ce6cdf",
-        "documents_found": "401ca48d71df9b3cfbbb069f60be213a162c8c6c895277716ddce9a9dcc2f215",
-        "source_urls": "269859f5e89f0adae190ac7a51229bded88a27876b60b2cfdccb8302794220b3",
+        "documents_found": "612ee9f51b82b86ff1f16d327f04f9bdfdb335398ebad2a5cc09aaa0bb30f5e1",
+        "source_urls": "f3f9eba2ba52ed2a4a66f2c6da541afc72f99526f9cfaa65d56b78784ab6ff1c",
         "insurer_zh": "3e3de80fd8b143cc42080c26f03d6c213981dc2927ebf9d3bdfe6b55dc3a2768",
         "official_buy_url": "acd82a9ad76968b1180f6d66df1ba8966b7cf58b40de2bcee6e566e9ee8b6a82",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "512aa29646d65cb74645624e6cfbb86690ca419b524b016dd714b5b6fbb70a84",
+        "review_notes": "d4f5159c83821282126f30ecb6e3ed33784f33c1f434c1961cc4b5b03cfd0f8d",
         "plan_official_urls": "29c952b491419bf8e6256a443a56e8904597fcfa9756a5d0e62e4b937637b66c",
         "source_document_version": "c483636e2ebd7997be0dfc9fbdc693abf8247f4af0d4382c6da5fa678270906e",
         "note": "da6f4177bbff13c9ffcf4195ac3b23867dfe84d635c4c8dc8843be65d8405846",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -3718,7 +3894,7 @@
           "plan_effective_date": null,
           "version": "醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[45]",
@@ -3759,7 +3935,7 @@
           "plan_effective_date": null,
           "version": "稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[44]",
@@ -3800,7 +3976,7 @@
           "plan_effective_date": null,
           "version": "永明港卓越醫療保 9010265/04-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[32]",
@@ -3829,7 +4005,7 @@
           "plan_effective_date": null,
           "version": "永明客戶優惠 2026 Q4",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[71]",
@@ -3890,7 +4066,7 @@
           "plan_effective_date": null,
           "version": "永明港卓越醫療保 產品及即時標準保費",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "official_buy_url",
@@ -3899,6 +4075,41 @@
           ],
           "pages": [],
           "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。匿名30及60歲計算結果相符。"
+        },
+        {
+          "local_path": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf",
+          "official_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/List%20of%20designated%20hospitals%20in%20mainland%20China.pdf",
+          "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-essentialcare/",
+          "sha256": "5f57299deea102cfd962b7b3e349f04bf5df69736c0acda86b4b222cc3a469fc",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "version": "名單截至2026年9月",
+          "role": "other",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link",
+          "fields": [
+            "citations[95]",
+            "citations[96]",
+            "key_terms[21]",
+            "source_urls[15]"
+          ],
+          "pages": [
+            1
+          ],
+          "note": "永明中國內地指定醫院名單，版本標識或編印年月不等同保單生效日。",
+          "references": {
+            "citations[95]": {
+              "page": 1,
+              "target": "key_terms[21]",
+              "record_sha256": "b191727114c51108c99540a05d497290b687093d6eb91610b9c7ce1ae884950b"
+            },
+            "citations[96]": {
+              "page": 1,
+              "target": "key_terms[21]",
+              "record_sha256": "6f956ea3fcac84fe0e2b833a493f1ec09dcebe75ec18749548e2976f8bff75e0"
+            }
+          }
         },
         {
           "local_path": null,
@@ -3910,7 +4121,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Prestige official documents",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[1]"
@@ -3946,7 +4157,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-01-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[10]",
@@ -4007,6 +4218,10 @@
             "citations[78]",
             "citations[7]",
             "citations[8]",
+            "citations[91]",
+            "citations[92]",
+            "citations[93]",
+            "citations[94]",
             "citations[9]",
             "coverage[0]",
             "coverage[10]",
@@ -4088,6 +4303,7 @@
             12,
             13,
             15,
+            18,
             19,
             20,
             21,
@@ -4132,7 +4348,7 @@
             "coverage[3]": {
               "page": 45,
               "target": "保障地域及病房（港卓越）",
-              "record_sha256": "95ad67a2498273bc5208a4a25944abd0f9fa679c7217ac7d1ed9035f9e00a0f5"
+              "record_sha256": "c71ab062693492a62bb6d8f26049bf785cafd76a17d0e989d5c1f85456869ddc"
             },
             "coverage[4]": {
               "page": 45,
@@ -4172,12 +4388,12 @@
             "coverage[11]": {
               "page": 45,
               "target": "麻醉科醫生費（港卓越）",
-              "record_sha256": "658eadc43110de7f7ee80970d6a4e462643225166f558c689b8fcd24c0013ad0"
+              "record_sha256": "73954b7773c4c84f5d7ce165f9683a6e478c205e01c7c224a3dfdf387aa606a8"
             },
             "coverage[12]": {
               "page": 45,
               "target": "手術室費（港卓越）",
-              "record_sha256": "be4016880d8bfb36a40b845ad202ff3a12f9c084988b532e461ef42d99c5cfeb"
+              "record_sha256": "c835232a82d5a4c7347de3a4a74325afd3052fd14fc637b0d4a2e87d3bb7a8bd"
             },
             "coverage[13]": {
               "page": 45,
@@ -4537,7 +4753,7 @@
             "citations[63]": {
               "page": 41,
               "target": "key_terms[13]",
-              "record_sha256": "0af00fe2fc54a796855144a8a9352742c21f17cf685f8fb7e37750a410a7b9dd"
+              "record_sha256": "57c5efc8990034b4b3aa7662d5f98a8e76b1d28a6a82664ae6b9292434921413"
             },
             "citations[64]": {
               "page": 42,
@@ -4583,6 +4799,26 @@
               "page": 35,
               "target": "key_terms[20]",
               "record_sha256": "e16b482fc3c286c1d968f6db42f4b26d6332996f7eb271bea8b6ceeb7a55866b"
+            },
+            "citations[91]": {
+              "page": 47,
+              "target": "coverage[3]",
+              "record_sha256": "7ad4c945d31c69900f5140ad50a80f83867f773dc783cdfd51d5029b4275d4f9"
+            },
+            "citations[92]": {
+              "page": 18,
+              "target": "coverage[11]",
+              "record_sha256": "4b5b45ecb5471354e5f296f3b561119a0a944fcb3741a293d8e71887dd2d32da"
+            },
+            "citations[93]": {
+              "page": 18,
+              "target": "coverage[12]",
+              "record_sha256": "7d38c1c46fb8a60b5146eeba3ca5a0bd5cb506e5c3e672cff49fc820ad0938be"
+            },
+            "citations[94]": {
+              "page": 19,
+              "target": "coverage[12]",
+              "record_sha256": "7a074f2566faedf524d50168b1959bc4b1f34e8f676b3651bb7f15ea7e45d209"
             }
           }
         },
@@ -4596,7 +4832,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-01-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -4642,7 +4878,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-02-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[25]",
@@ -4741,7 +4977,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-02-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[23]",
@@ -4787,7 +5023,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-03-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[28]",
@@ -4867,7 +5103,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-03-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[26]",
@@ -4913,7 +5149,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-04-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[31]",
@@ -4993,7 +5229,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-04-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[29]",
@@ -5036,29 +5272,31 @@
       "name": "一年／五年定期壽險計劃 II 及 SunPlus 定期壽險計劃",
       "category": "life",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "一年／五年定壽 II 與 SunPlus 三款分列，實核中英文冊。定壽獨立與附加最低額分開，65歲前可部分轉換。SunPlus 為特選客戶及直系親屬，年費 HK$198 旁是註腳3，身故 HK$5,000 並非附加給付，五類除外及服務限制分列。 重讀官網四冊同檔，加入兩份英文冊定位。SunPlus 不保第3項的有毒液體與致醉酒類、第5項的暴動與 insurrection 不能等同；兩款定壽及 SunPlus 加強冷靜期翌日起計、付款、徵費、續期及寬限，定壽五年續保增費預期和周年調整權並列。",
-      "limits": "SunPlus 非保證年費與續保，未計徵費。定壽 II 須顧問報價，五年續保後不變與周年調整權並列，未取得完整合約及同版公開30／60歲費率，10Life 平均與逐年值有疑不採。 定期 II 未見可重現的同版官網30或60歲計算器，10Life 平均與逐年資料不一致，未當作報價。SunPlus 只限指定資格，198為非保證年費，不以冊子翻譯取代完整合約。",
+      "checked_at": "2026-12-28",
+      "changes": "一年／五年定壽 II 與 SunPlus 三款分列，實核中英文冊。定壽獨立與附加最低額分開，65歲前可部分轉換。SunPlus 為特選客戶及直系親屬，年費 HK$198 旁是註腳3，身故 HK$5,000 並非附加給付，五類除外及服務限制分列。 重讀官網四冊同檔，加入兩份英文冊定位。SunPlus 不保第3項的有毒液體與致醉酒類、第5項的暴動與 insurrection 不能等同；兩款定壽及 SunPlus 加強冷靜期翌日起計、付款、徵費、續期及寬限，定壽五年續保增費預期和周年調整權並列。 2026-12-28：分開一年、五年定壽II與SunPlus的官網資料入口；重核SunPlus年繳HK$198限特選資格及非保證，補身份證明、電子文件送達與SunPass第三方資料及轉介費條件。",
+      "limits": "SunPlus 非保證年費與續保，未計徵費。定壽 II 須顧問報價，五年續保後不變與周年調整權並列，未取得完整合約及同版公開30／60歲費率，10Life 平均與逐年值有疑不採。 定期 II 未見可重現的同版官網30或60歲計算器，10Life 平均與逐年資料不一致，未當作報價。SunPlus 只限指定資格，198為非保證年費，不以冊子翻譯取代完整合約。 2026-12-28：一年／五年公開冊未列30及60歲標準保費，無匿名試算；比較站個別展示口徑未明，不借作官價。顧問查詢並非公開投保，SunPlus另有自行網上申請的驗證說明。",
       "status": "active",
       "version": "永明香港官網現連：一年／五年定期壽險 II 2025年8月、SunPlus 2026年9月中英文小冊子，非保單生效日。",
       "canonical_product_id": null,
       "official_urls": [
-        "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/"
+        "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/one-five-year-term-plan-ii/",
+        "https://www.sunlife.com.hk/zh-hant/insurance/life-insurance/term-life-insurance/sunplus/"
       ],
       "premium_examples": [
         {
           "field": "premium_sample",
           "method": "published-table",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "SunPlus 每年保費｜定額，不按歲數分價",
           "conditions": "只限特選客戶及其直系親屬。受保人須為合資格香港居民，投保年齡15日至65歲。非保證，不含徵費、附加保費及折扣，不適用於一年或五年定期壽險 II。",
           "source": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/SunPlus_PB_TC.pdf",
           "rows": 1,
-          "sha256": "a7fad1781462bc70eb558314c8949bf737061a3a8d87af06ad76e68d5ea065fd"
+          "sha256": "310499f1f1d46af24212aa2a46bfccdcc2d350f6c5b7849077c00ea3e4d4147c"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "0b596b74cc45e4b9c94bcbf9e735c88ff348b69317d0d1f972b713db5c34853e",
+      "catalogue_sha256": "79fe60a88015dcffbc1f5df2cf11ec2acc12eaaf6c127130db1bf5b27da1d739",
       "field_hashes": {
         "id": "3e6b458a6d0413d4c2cccc135ea1a2726066b286897ae7409eee879f10005353",
         "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
@@ -5071,19 +5309,20 @@
         "premium_range": "840aac0d36388683088518912649ae168d701a6d276dcc9c66ae353b68b6e041",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "premium_notes": "b6e263cafd11368b9605042c0a41c21ecd56ba6961180802dad120c13e65f8d6",
-        "key_terms": "89397568587a9ca3939453662e48b970cd202241ae47bd290d58b948108f6440",
+        "key_terms": "292321a2a5eb575f230fa8efb3d13e2920d43c71d527efc78924bb41b151b9ed",
         "exclusions": "6a8cc6faa78266d8f98ac75c169e42d5fc17d98da2c6a51d1ae1c8e6f55f3af8",
         "source_urls": "1640e3aa37fdb521ee2ec21ffe3bfbf89dd2fa96f3b5e8bd643ec841d5ed684c",
         "documents_found": "1313c62853a650d9730a947d9b6882972d4768eda7e5e317bbd94e663d966be9",
         "official_buy_url": "aae78db8071a7f0719411371c02e1bb64ce3415d16bece7e97a7484f6e8d04e7",
-        "review_notes": "6c9bc72565ed72a74e88689380767287b8b48d4d6c9cdb56c331aad835c28bd2",
+        "review_notes": "6cea9c9f1f56735cc1b863247f78db67c0f496f35adf833ed099e5fa86bda6a9",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "378265eba29fa26c60665c5156fc3436fc145d535e282bf01aa5a8e14caabf45",
         "quote_method": "34cbbc9220891459c89dce81388f2942c146d7b5da30aa1355cca8185d5e6c6c",
         "premium_example_basis": "c3afcc2a23bb3dacc5b9cbfae18c849abd035253fe565021ee45ba059dee1c4f",
         "note": "99f17209fad225bcd7f8754b022be4a2642670dfbec6b8b2a33a786e6bf407ba",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
+        "plan_official_urls": "3ad1195fe001f25e37c358942532dff51814606f6afded14ed8f2675b3095af7"
       },
       "documents": [
         {
@@ -5096,7 +5335,7 @@
           "plan_effective_date": null,
           "version": "1021833-E/08-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[56]",
@@ -5130,7 +5369,7 @@
           "plan_effective_date": null,
           "version": "1021833-C/08-2025",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[13]",
@@ -5351,18 +5590,22 @@
           "plan_effective_date": null,
           "version": "9010293-E/09-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[52]",
             "citations[53]",
             "citations[54]",
             "citations[55]",
+            "citations[58]",
+            "citations[61]",
             "cross-check",
             "exclusions[3]",
             "exclusions[4]",
             "exclusions[5]",
             "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[20]",
             "source_urls[6]"
           ],
           "pages": [
@@ -5392,6 +5635,16 @@
               "page": 7,
               "target": "exclusions[5]",
               "record_sha256": "8402590d4b201e3eac58f5e611fa3f6a2ed44a728ac18fba228b6614715fbde9"
+            },
+            "citations[58]": {
+              "page": 6,
+              "target": "key_terms[18]",
+              "record_sha256": "1c44a68ebfebeb646ea35cfa7d8cd43aa126ffd6446df34fca6898db6e90a62d"
+            },
+            "citations[61]": {
+              "page": 7,
+              "target": "key_terms[20]",
+              "record_sha256": "b80ca306c255e7e014b551adb8cae140244de69aaf4045c3602986494ccc17a7"
             }
           }
         },
@@ -5405,7 +5658,7 @@
           "plan_effective_date": null,
           "version": "9010293-C/09-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -5435,6 +5688,11 @@
             "citations[42]",
             "citations[43]",
             "citations[44]",
+            "citations[57]",
+            "citations[59]",
+            "citations[60]",
+            "citations[62]",
+            "citations[63]",
             "citations[9]",
             "coverage[11]",
             "coverage[1]",
@@ -5454,6 +5712,9 @@
             "key_terms[15]",
             "key_terms[16]",
             "key_terms[17]",
+            "key_terms[18]",
+            "key_terms[19]",
+            "key_terms[20]",
             "key_terms[7]",
             "key_terms[8]",
             "key_terms[9]",
@@ -5478,7 +5739,7 @@
             "coverage[4]": {
               "page": 6,
               "target": "SunPlus 投保資格",
-              "record_sha256": "7c0573c7430c5d3e922fb269ad3c866e7d632046faea8cac49247aee94763f09"
+              "record_sha256": "9179c9bced2a86bc7ae7afe5acbf308a4940cbfac9eef09892b8c53a71f7c85f"
             },
             "coverage[5]": {
               "page": 2,
@@ -5558,7 +5819,7 @@
             "citations[28]": {
               "page": 6,
               "target": "key_terms[10]",
-              "record_sha256": "b4ebdebc6902619498dd119b5474080f7a10f259525c7dc930f2ea48bfe3c43e"
+              "record_sha256": "de1ebc041e8dadcc42004602a3ccc59b9b850052b140f97a7196c9fda539a76f"
             },
             "citations[29]": {
               "page": 6,
@@ -5634,6 +5895,31 @@
               "page": 6,
               "target": "coverage[7]",
               "record_sha256": "f8d2c9eede721f4e3aea09ca4e20f313551cdb75902b806249e948556756491d"
+            },
+            "citations[57]": {
+              "page": 6,
+              "target": "key_terms[18]",
+              "record_sha256": "e29a9f77e45b24f804439ebba3ae9913c24df067e10c20139d6fa2918157a5b5"
+            },
+            "citations[59]": {
+              "page": 7,
+              "target": "key_terms[19]",
+              "record_sha256": "52c844dec5a08864badf6529b5d56ba2e989b3e4ad7d97eda89544353a64b3d2"
+            },
+            "citations[60]": {
+              "page": 7,
+              "target": "key_terms[20]",
+              "record_sha256": "6a3fd0826c480df88c8fe62bb0c2a8b0c564ef14465179d932df6775a108421b"
+            },
+            "citations[62]": {
+              "page": 6,
+              "target": "key_terms[10]",
+              "record_sha256": "21afb98d516e79efb8d9a234f61e11a8eb18e049479bbbea9226dde5650c65bd"
+            },
+            "citations[63]": {
+              "page": 6,
+              "target": "key_terms[10]",
+              "record_sha256": "da27e562ca12d9b64e2b2bfbb88250d11eeb6605fb4620340fc839a1700378b1"
             }
           }
         },
@@ -5647,7 +5933,7 @@
           "plan_effective_date": null,
           "version": "香港一年及五年定期壽險 II 產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[3]"
@@ -5665,7 +5951,7 @@
           "plan_effective_date": null,
           "version": "香港 SunPlus 產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[4]"
@@ -5683,7 +5969,7 @@
           "plan_effective_date": null,
           "version": "香港定壽分類頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "official_buy_url",
@@ -5702,9 +5988,11 @@
           "plan_effective_date": null,
           "version": "香港一年及五年定期壽險 II 產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.一年定期壽險計劃II",
+            "plan_official_urls.五年定期壽險計劃II",
             "source_urls[1]"
           ],
           "pages": [],
@@ -5720,9 +6008,10 @@
           "plan_effective_date": null,
           "version": "香港 SunPlus 產品頁",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "plan_official_urls.SunPlus",
             "source_urls[2]"
           ],
           "pages": [],
@@ -5735,9 +6024,9 @@
       "name": "永明港健康醫療保（S00018）／永明港稱心醫療保（F00026）／永明港卓越醫療保（F00063）／永明港無憂醫療保（F00066）",
       "category": "medical",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "四款永明自願醫保11個完整編號，認可文件及中英樣本按適用範圍交叉核對，4,704個政府年、半年及月繳價格與公司兩語小冊子吻合，12次30／60歲試算28個官網年費相符。剔除非本系列計劃。 逐一重對永明四個認可產品11項編號、費表與條款。港稱心兩級以政府及獨立產品頁 -03 為準；修正病房重複標籤、20%共付後再計升房、洗腎首90天、復康及居家看護條件，補齊醫療疏忽、身故受款及14天受益人條文；區別標準與靈活計劃未知病症等候期。 卓越及無憂的指定癌症豁免保費，保障表與補充條款的36個月起算日用字有別，已並列。 港卓越三個非零自付選項逐份補充同次住院混合傷病及心肌病變致心衰六個月、90日的確認限制，列明懷孕併發症300日包括生效日。",
-      "limits": "港稱心單項頁和政府採 -03，總覽仍舊 -02。港無憂稅項獨立與內附補充日期基準不同，舊單須核實批單。費表不含徵費及個別核保，回贈非即減。 港稱心總覽與搜尋舊文件仍可能連至 -02；按實際保單認可編號及批註核實。2026年第4季回贈有期限及繕發條件，並非即時折扣。",
+      "checked_at": "2026-12-28",
+      "changes": "四款永明自願醫保11個完整編號，認可文件及中英樣本按適用範圍交叉核對，4,704個政府年、半年及月繳價格與公司兩語小冊子吻合，12次30／60歲試算28個官網年費相符。剔除非本系列計劃。 逐一重對永明四個認可產品11項編號、費表與條款。港稱心兩級以政府及獨立產品頁 -03 為準；修正病房重複標籤、20%共付後再計升房、洗腎首90天、復康及居家看護條件，補齊醫療疏忽、身故受款及14天受益人條文；區別標準與靈活計劃未知病症等候期。 卓越及無憂的指定癌症豁免保費，保障表與補充條款的36個月起算日用字有別，已並列。 港卓越三個非零自付選項逐份補充同次住院混合傷病及心肌病變致心衰六個月、90日的確認限制，列明懷孕併發症300日包括生效日。 2026-12-28：重新核對認可編號、11份費表及中英文簡介年繳、半年繳、月繳合計4,704個費率，另與永明30及60歲28個年費結果比較。區分手術室費、器材費及麻醉費先決條件；港卓越及港無憂分列內地醫院、批核與房級條文，港稱心補明住院所屬年度及折扣退回條件。 2026-12-28：補充兩款保障表的地域定義及原文，港卓越的亞洲明列澳洲及新西蘭，港無憂為大中華。",
+      "limits": "港稱心單項頁和政府採 -03，總覽仍舊 -02。港無憂稅項獨立與內附補充日期基準不同，舊單須核實批單。費表不含徵費及個別核保，回贈非即減。 港稱心總覽與搜尋舊文件仍可能連至 -02；按實際保單認可編號及批註核實。2026年第4季回贈有期限及繕發條件，並非即時折扣。 2026-12-28：永明總覽港稱心仍見 -02，以政府及產品專頁的 -03 為準。內地醫院名單並非盡列，入榜不推定免批或免找數，港卓越三甲私人病房例外不外推港無憂。 2026-12-28：保單定義並不等於全部地理範圍，個別項目仍有香港住院等額外限制。",
       "status": "active",
       "version": "S00018 費表2026-04-01、9010249/04-2026，以保單與補充文件為準；F00026 費表2026-10-01、9010250/10-2026，現行尾碼 -03，總覽舊碼 -02 不套用；F00063 費表2026-04-01、9010265/04-2026，以保單與補充文件為準；F00066 費表2026-04-01、9010266/04-2026，以保單與補充文件為準",
       "canonical_product_id": null,
@@ -5752,9 +6041,9 @@
       "certifications": {
         "F00026": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-26",
-          "changes": "永明港稱心醫療保 2026年10月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。政府與產品頁均為 -03，總覽仍舊碼 -02，計劃二額外保障計入年度總額。",
-          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。",
+          "checked_at": "2026-12-28",
+          "changes": "永明港稱心醫療保 2026年10月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。政府與產品頁均為 -03，總覽仍舊碼 -02，計劃二額外保障計入年度總額。 2026-12-28：重取名冊、條款及費率 PDF。核對200個年繳年齡列；0至99歲桌面及手機共400處顯示，原文及費表共444次開啟。 政府雙語費表與永明中英文簡介四系列年、半年、月繳共4,704個費率逐格一致。另核對官網試算30、60歲共28格。",
+          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。 保費按已屆年齡，未計徵費和個人核保加費。港稱心產品專頁與政府名冊採用 -03，總覽舊編號不作報價依據。",
           "registry_sha256": "29ff138116cd616da54942ebe0e4b611cfbc156ec905a0c9d2966a5fd0856434",
           "plan_name": "永明港稱心醫療保",
           "registry_status": "active",
@@ -5765,9 +6054,9 @@
         },
         "F00063": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-26",
-          "changes": "永明港卓越醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。四個自付級別。亞洲外及內地醫院、房級、年度抵扣另有規定。",
-          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。",
+          "checked_at": "2026-12-28",
+          "changes": "永明港卓越醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。四個自付級別。亞洲外及內地醫院、房級、年度抵扣另有規定。 2026-12-28：重取名冊、條款及費率 PDF。核對484個年繳年齡列；0至99歲桌面及手機共800處顯示，原文及費表共896次開啟。 政府雙語費表與永明中英文簡介四系列年、半年、月繳共4,704個費率逐格一致。另核對官網試算30、60歲共28格。",
+          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。 保費按已屆年齡，未計徵費和個人核保加費。港稱心產品專頁與政府名冊採用 -03，總覽舊編號不作報價依據。",
           "registry_sha256": "8883b053f6351528268bf89a099a653fafe624b1e2dc625e58b22ae6516c77c0",
           "plan_name": "永明港卓越醫療保",
           "registry_status": "active",
@@ -5778,9 +6067,9 @@
         },
         "F00066": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-26",
-          "changes": "永明港無憂醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。四個自付級別。稅項政府獨立補充及內附起算基準不同，按實際保單核對。",
-          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。",
+          "checked_at": "2026-12-28",
+          "changes": "永明港無憂醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。四個自付級別。稅項政府獨立補充及內附起算基準不同，按實際保單核對。 2026-12-28：重取名冊、條款及費率 PDF。核對484個年繳年齡列；0至99歲桌面及手機共800處顯示，原文及費表共896次開啟。 政府雙語費表與永明中英文簡介四系列年、半年、月繳共4,704個費率逐格一致。另核對官網試算30、60歲共28格。",
+          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。 保費按已屆年齡，未計徵費和個人核保加費。港稱心產品專頁與政府名冊採用 -03，總覽舊編號不作報價依據。",
           "registry_sha256": "753829e6738f9e46a488cfb724d8c4cd0e7f1bbdf8cb126134b9f1515b631d01",
           "plan_name": "永明港無憂醫療保",
           "registry_status": "active",
@@ -5791,9 +6080,9 @@
         },
         "S00018": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-26",
-          "changes": "永明港健康醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。政府男女一覽各100格與公司相符，不混入日間手術現金作年度總額。",
-          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。",
+          "checked_at": "2026-12-28",
+          "changes": "永明港健康醫療保 2026年4月1日。按完整編號核對政府、香港永明中英文件及兩項補充，年繳、半年繳與月繳按實際年齡。政府男女一覽各100格與公司相符，不混入日間手術現金作年度總額。 2026-12-28：重取名冊、條款及費率 PDF。核對100個年繳年齡列；0至99歲桌面及手機共200處顯示，原文及費表共222次開啟。 政府雙語費表與永明中英文簡介四系列年、半年、月繳共4,704個費率逐格一致。另核對官網試算30、60歲共28格。",
+          "limits": "15日至80歲新投保，81歲起只供續保。費表未含個別核保及徵費，不先扣回贈。版本日期須分辨費表和適用批單。 保費按已屆年齡，未計徵費和個人核保加費。港稱心產品專頁與政府名冊採用 -03，總覽舊編號不作報價依據。",
           "registry_sha256": "73dc38c8323ee568444d6875da4deaba6954b302aa6d8c1d0172956060b582b9",
           "plan_name": "永明港健康醫療保",
           "registry_status": "active",
@@ -5803,7 +6092,7 @@
           "issuer_page": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth/"
         }
       },
-      "catalogue_sha256": "0f65bd99d048259a00907e25b83e31bcae95ed70e37b3d65b6f68b82c64ec36b",
+      "catalogue_sha256": "bf67fbc39cd9e0d6ff620e9f4d22651efdd887c79b1498b4b6dae553d3d372e9",
       "field_hashes": {
         "id": "62f4307a154c0903ac4584a576292c39713fda8b605dce0affc3de7a543d02af",
         "category": "b41d81e22da55c3af6d162d92f1a4e5cef4fc257fe534c49686e294365a04b6c",
@@ -5815,18 +6104,18 @@
         "premium_range": "5f22ad6810292705a1b7db07b7ef89068a7ccd4d9706b6219aa814837acc80a6",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "premium_notes": "0999ce63a573abb5817186694891809ace79013764f110536b9470889cbe5845",
-        "key_terms": "5ed9610118b2424ca10fd1c430fcc542b988af5fa54b3070b340a3ed999d1f29",
+        "key_terms": "bd9b0692907e79feb8a99c0be6bf846fd43bc626c63e58d9094c3ac70ec1c522",
         "exclusions": "c442bfb8655e2da050d0b11469cea037a6f1adbd8e3db735bff3296f7e981903",
         "source_urls": "3c5e519e1120a09fc364df148d36dbb48e315d2bb0064d6f0cd9962c49a3c3fa",
-        "documents_found": "e50e08fde14a3cec5e774fa7f2c74f91b4b6c76bd3aa986e677b77f1eb9eb3cb",
+        "documents_found": "4b20ad458cb33e14e56be331d2d2d852349e37b1f2ec8db27d6f06c99c45ce9c",
         "official_buy_url": "dfaa3e6808eb1639bdb11edc0a99590ad4a43394b023d601a198d8e932c9c034",
-        "review_notes": "c80de99e13924b82381a20fe29937a28b9d13d6b24eeed1f28cbb0767f2fe696",
+        "review_notes": "08bd9898994b9e70031e8a600fdd132e415d9b1eaf0f36930505f16696d657f9",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "plan_official_urls": "5c243d6a02d3aef3a4702b66ef2f7ee6737f69450d496437783a5ec5aecefd5d",
         "note": "7a7757f8c103647a777716dfd9a102e6677a32f30ad5acf679c37eff33179589",
         "source_document_version": "7ff0a0b8e50ac5c68a4f51c444c6a005a69326ba39de8b0aeedc170cd458d6ec",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -5839,7 +6128,7 @@
           "plan_effective_date": null,
           "version": "S00018 永明英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -5857,7 +6146,7 @@
           "plan_effective_date": null,
           "version": "S00018 永明中文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -5875,7 +6164,7 @@
           "plan_effective_date": null,
           "version": "F00066 永明英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -5893,7 +6182,7 @@
           "plan_effective_date": null,
           "version": "F00066 永明中文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -5911,7 +6200,7 @@
           "plan_effective_date": null,
           "version": "F00066-01-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -5929,7 +6218,7 @@
           "plan_effective_date": null,
           "version": "F00066-01-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -5947,7 +6236,7 @@
           "plan_effective_date": null,
           "version": "F00066-02-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -5965,7 +6254,7 @@
           "plan_effective_date": null,
           "version": "F00066-02-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -5983,7 +6272,7 @@
           "plan_effective_date": null,
           "version": "F00066-03-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6001,7 +6290,7 @@
           "plan_effective_date": null,
           "version": "F00066-03-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6019,7 +6308,7 @@
           "plan_effective_date": null,
           "version": "F00066-04-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6037,7 +6326,7 @@
           "plan_effective_date": null,
           "version": "F00066-04-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6055,7 +6344,7 @@
           "plan_effective_date": null,
           "version": "F00063-01-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6073,7 +6362,7 @@
           "plan_effective_date": null,
           "version": "F00063-01-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6091,7 +6380,7 @@
           "plan_effective_date": null,
           "version": "F00063-02-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6109,7 +6398,7 @@
           "plan_effective_date": null,
           "version": "F00063-02-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6127,7 +6416,7 @@
           "plan_effective_date": null,
           "version": "F00063-03-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6145,7 +6434,7 @@
           "plan_effective_date": null,
           "version": "F00063-03-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6163,7 +6452,7 @@
           "plan_effective_date": null,
           "version": "F00063-04-000-01 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6181,7 +6470,7 @@
           "plan_effective_date": null,
           "version": "F00063-04-000-01 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6199,7 +6488,7 @@
           "plan_effective_date": null,
           "version": "F00063 永明英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6217,7 +6506,7 @@
           "plan_effective_date": null,
           "version": "F00063 永明中文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6235,7 +6524,7 @@
           "plan_effective_date": null,
           "version": "S00018 永明中文稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6253,7 +6542,7 @@
           "plan_effective_date": null,
           "version": "S00018 永明英文稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6271,7 +6560,7 @@
           "plan_effective_date": null,
           "version": "F00026-01-000-03 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6289,7 +6578,7 @@
           "plan_effective_date": null,
           "version": "F00026-01-000-03 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6307,7 +6596,7 @@
           "plan_effective_date": null,
           "version": "F00026-01-001-03 永明英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6325,7 +6614,7 @@
           "plan_effective_date": null,
           "version": "F00026-01-001-03 永明中本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6343,7 +6632,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 永明中保障及手術表",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6361,7 +6650,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 永明英保障及手術表",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6379,7 +6668,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 永明中補充甲",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6397,7 +6686,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 永明英補充甲",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6415,7 +6704,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 永明中條款",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6433,7 +6722,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 永明英條款",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6451,7 +6740,7 @@
           "plan_effective_date": null,
           "version": "F00026-01-000-03 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6469,7 +6758,7 @@
           "plan_effective_date": null,
           "version": "F00026-01-001-03 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6487,7 +6776,7 @@
           "plan_effective_date": null,
           "version": "醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[132]",
@@ -6524,7 +6813,7 @@
           "plan_effective_date": null,
           "version": "F00026 政府英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6542,7 +6831,7 @@
           "plan_effective_date": null,
           "version": "稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[131]",
@@ -6579,7 +6868,7 @@
           "plan_effective_date": null,
           "version": "F00026 政府英文稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -6597,7 +6886,7 @@
           "plan_effective_date": null,
           "version": "F00063-01-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6615,7 +6904,7 @@
           "plan_effective_date": null,
           "version": "F00063-02-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6633,7 +6922,7 @@
           "plan_effective_date": null,
           "version": "F00063-03-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6651,7 +6940,7 @@
           "plan_effective_date": null,
           "version": "F00063-04-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6669,7 +6958,7 @@
           "plan_effective_date": null,
           "version": "醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[165]",
@@ -6710,7 +6999,7 @@
           "plan_effective_date": null,
           "version": "F00063 政府英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6728,7 +7017,7 @@
           "plan_effective_date": null,
           "version": "稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[164]",
@@ -6769,7 +7058,7 @@
           "plan_effective_date": null,
           "version": "F00063 政府英文稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -6787,7 +7076,7 @@
           "plan_effective_date": null,
           "version": "F00066-01-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6805,7 +7094,7 @@
           "plan_effective_date": null,
           "version": "F00066-02-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6823,7 +7112,7 @@
           "plan_effective_date": null,
           "version": "F00066-03-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6841,7 +7130,7 @@
           "plan_effective_date": null,
           "version": "F00066-04-000-01 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6859,7 +7148,7 @@
           "plan_effective_date": null,
           "version": "醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[205]",
@@ -6900,7 +7189,7 @@
           "plan_effective_date": null,
           "version": "F00066 政府英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6918,7 +7207,7 @@
           "plan_effective_date": null,
           "version": "稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[203]",
@@ -6959,7 +7248,7 @@
           "plan_effective_date": null,
           "version": "F00066 政府英文稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -6977,7 +7266,7 @@
           "plan_effective_date": null,
           "version": "S00018-01-000-02 政府英本",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -6995,7 +7284,7 @@
           "plan_effective_date": null,
           "version": "醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[102]",
@@ -7028,7 +7317,7 @@
           "plan_effective_date": null,
           "version": "S00018 政府英文醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -7046,7 +7335,7 @@
           "plan_effective_date": null,
           "version": "稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[101]",
@@ -7079,7 +7368,7 @@
           "plan_effective_date": null,
           "version": "S00018 政府英文稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -7097,7 +7386,7 @@
           "plan_effective_date": null,
           "version": "WeHealth EN 2026-04-01",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00018"
@@ -7115,7 +7404,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Plus EN 2026-10-01",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00026"
@@ -7133,7 +7422,7 @@
           "plan_effective_date": null,
           "version": "永明港稱心醫療保 9010250/10-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[118]",
@@ -7162,7 +7451,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Preferred EN 2026-04-01",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00066"
@@ -7180,7 +7469,7 @@
           "plan_effective_date": null,
           "version": "永明港無憂醫療保 9010266/04-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[191]",
@@ -7209,7 +7498,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Prestige EN 2026-04-01",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.F00063"
@@ -7227,7 +7516,7 @@
           "plan_effective_date": null,
           "version": "永明港卓越醫療保 9010265/04-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[152]",
@@ -7256,7 +7545,7 @@
           "plan_effective_date": null,
           "version": "永明港健康醫療保 9010249/04-2026",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[89]",
@@ -7285,7 +7574,7 @@
           "plan_effective_date": null,
           "version": "永明客戶優惠 2026 Q4",
           "role": "promotion",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[230]",
@@ -7420,7 +7709,7 @@
           "plan_effective_date": null,
           "version": "永明港稱心醫療保 產品及即時標準保費",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "plan_official_urls.F00026",
@@ -7439,7 +7728,7 @@
           "plan_effective_date": null,
           "version": "永明港無憂醫療保 產品及即時標準保費",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "plan_official_urls.F00066",
@@ -7458,7 +7747,7 @@
           "plan_effective_date": null,
           "version": "永明港卓越醫療保 產品及即時標準保費",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "plan_official_urls.F00063",
@@ -7477,7 +7766,7 @@
           "plan_effective_date": null,
           "version": "永明港健康醫療保 產品及即時標準保費",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "plan_official_urls.S00018",
@@ -7487,23 +7776,53 @@
           "note": "新保實際年齡15日至80歲，年度費率自2026-04-01，年、半年、月三表與政府逐格核對。匿名30及60歲計算結果相符。"
         },
         {
-          "local_path": null,
+          "local_path": "/docs/brochures/sun-life-mainland-hospitals-0926.pdf",
           "official_url": "https://www.sunlife.com.hk/content/dam/sunlife/regional/hong-kong/documents/List%20of%20designated%20hospitals%20in%20mainland%20China.pdf",
-          "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/voluntary-health-insurance-scheme/wehealth-prestige/",
+          "source_url": "https://www.sunlife.com.hk/zh-hant/insurance/health/critical-illness/sunwell-essentialcare/",
           "sha256": "5f57299deea102cfd962b7b3e349f04bf5df69736c0acda86b4b222cc3a469fc",
           "cert": null,
           "effective_date": null,
           "plan_effective_date": null,
-          "version": "內地指定醫院名單 2026-09",
+          "version": "名單截至2026年9月",
           "role": "other",
-          "checked_at": "2026-12-26",
-          "source_status": "official-comparison-only",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link",
           "fields": [
+            "citations[284]",
+            "citations[285]",
+            "citations[286]",
+            "citations[287]",
             "cross-check",
+            "key_terms[70]",
+            "key_terms[71]",
             "source_urls[10]"
           ],
-          "pages": [],
-          "note": "服務網絡不等於受保範圍，須按服務當日核對。"
+          "pages": [
+            1
+          ],
+          "note": "永明中國內地指定醫院名單，版本標識或編印年月不等同保單生效日。",
+          "references": {
+            "citations[284]": {
+              "page": 1,
+              "target": "key_terms[70]",
+              "record_sha256": "4c0fc38951cd59c9b8ae3e11cf3d82b06e7777e728992e6cfe65c1b8ddbe502e"
+            },
+            "citations[285]": {
+              "page": 1,
+              "target": "key_terms[70]",
+              "record_sha256": "cdc17341b8ee072f7bcd1682116b911a5ae6ff9452b77a75bc86068acdca8158"
+            },
+            "citations[286]": {
+              "page": 1,
+              "target": "key_terms[71]",
+              "record_sha256": "b927104478140691d6a71217834f2cd137c3f02336f3cddc6db36df50763c7a1"
+            },
+            "citations[287]": {
+              "page": 1,
+              "target": "key_terms[71]",
+              "record_sha256": "c8f3a44b9fab2841770f85ffeba70b4cbd80179a5832ccd16da55e00e9380f3d"
+            }
+          }
         },
         {
           "local_path": null,
@@ -7515,7 +7834,7 @@
           "plan_effective_date": null,
           "version": "內地陪診服務名單",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check",
@@ -7534,7 +7853,7 @@
           "plan_effective_date": null,
           "version": "免找數網絡名單 2026-05",
           "role": "other",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check",
@@ -7553,7 +7872,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Plus official documents",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[5]"
@@ -7571,7 +7890,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Preferred official documents",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[9]"
@@ -7589,7 +7908,7 @@
           "plan_effective_date": null,
           "version": "WeHealth Prestige official documents",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[7]"
@@ -7607,7 +7926,7 @@
           "plan_effective_date": null,
           "version": "WeHealth official documents",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[3]"
@@ -7625,7 +7944,7 @@
           "plan_effective_date": null,
           "version": "香港永明自願醫保",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "official_buy_url",
@@ -7662,7 +7981,7 @@
           "plan_effective_date": "2026-10-01",
           "version": "F00026-01-000-03",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[10]",
@@ -7709,6 +8028,9 @@
             "citations[21]",
             "citations[248]",
             "citations[252]",
+            "citations[270]",
+            "citations[271]",
+            "citations[272]",
             "citations[9]",
             "coverage[17]",
             "coverage[18]",
@@ -7774,6 +8096,7 @@
             13,
             15,
             16,
+            18,
             19,
             20,
             21,
@@ -7835,12 +8158,12 @@
             "coverage[25]": {
               "page": 37,
               "target": "麻醉科醫生費（港稱心計劃一）",
-              "record_sha256": "9d0e24e289dab9613fa6ab70ef5bb80c825f2b1584dc8529422ddd4eda8dbd08"
+              "record_sha256": "bdfd977969a3f5dafc28d183b0b8b9787c3db460bddba8c4752de76b3f2932c7"
             },
             "coverage[26]": {
               "page": 37,
               "target": "手術室費（港稱心計劃一）",
-              "record_sha256": "58da7dd9fb75cecfd75c22b5f0540c8ec98ae2185df2a5ad0711aeea269411dc"
+              "record_sha256": "5a60e7db00e218ecd6d0d70a88a0d6959f5c42f58fd24b716d410b62c14a12b3"
             },
             "coverage[27]": {
               "page": 37,
@@ -8110,7 +8433,7 @@
             "citations[148]": {
               "page": 29,
               "target": "key_terms[24]",
-              "record_sha256": "682ab849f9dc8f40a0688e0d3827bdcb3b26a035dcd1c4b18de4721d091eea87"
+              "record_sha256": "28d724936e6a4476aafbc2ad1f17846e5a72ffbea21bc45088761107895519e2"
             },
             "citations[149]": {
               "page": 29,
@@ -8136,6 +8459,21 @@
               "page": 33,
               "target": "key_terms[67]",
               "record_sha256": "b1e307cdb00256c6c3dbaa24edf735cad9248d3c09d591469494cb495097f1d1"
+            },
+            "citations[270]": {
+              "page": 18,
+              "target": "coverage[25]",
+              "record_sha256": "9b007d8be499a50f0869419e1cb6bf723a25ebb4aebedc1203633ebd8834a4f9"
+            },
+            "citations[271]": {
+              "page": 18,
+              "target": "coverage[26]",
+              "record_sha256": "e5203f42d4e205397a4d2d4eb8f243ef2e5557ae960d7d369dcf4875e7328d49"
+            },
+            "citations[272]": {
+              "page": 18,
+              "target": "coverage[26]",
+              "record_sha256": "4c5bb528ebc00b8bb8318a39ed40f8e5cdc37cdb8642b4f5abf53ecf2084fd31"
             }
           }
         },
@@ -8149,7 +8487,7 @@
           "plan_effective_date": "2026-10-01",
           "version": "F00026-01-000-03",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[7]",
@@ -8195,7 +8533,7 @@
           "plan_effective_date": "2026-10-01",
           "version": "F00026-01-001-03",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[130]",
@@ -8203,7 +8541,12 @@
             "citations[24]",
             "citations[25]",
             "citations[26]",
+            "citations[273]",
+            "citations[274]",
+            "citations[275]",
             "citations[27]",
+            "citations[282]",
+            "citations[283]",
             "citations[28]",
             "citations[29]",
             "citations[30]",
@@ -8241,6 +8584,7 @@
             "coverage[64]",
             "coverage[65]",
             "key_terms[20]",
+            "key_terms[24]",
             "source_urls[21]",
             "vhis-plans.json:F00026-01-001-03.plan_doc_url",
             "vhis-wording.json:F00026-01-001-03",
@@ -8248,6 +8592,8 @@
             "vhis-wording.json:F00026-01-001-03.clauses[1]"
           ],
           "pages": [
+            18,
+            29,
             30,
             31,
             32,
@@ -8305,12 +8651,12 @@
             "coverage[49]": {
               "page": 37,
               "target": "麻醉科醫生費（港稱心計劃二）",
-              "record_sha256": "d3bcd0775a51d8789d17433a47af591b4ec9ad91aa2e40b7e877a6ea83588fe4"
+              "record_sha256": "43efd3fdaf5cfcb5e61cb10bfde89d630ae0c930b9b9497e75a4f59905600c17"
             },
             "coverage[50]": {
               "page": 37,
               "target": "手術室費（港稱心計劃二）",
-              "record_sha256": "97e24d3046a11e16303c25840e059bc8b4c9de93b08db8cef67cfb5fb0ddd905"
+              "record_sha256": "6524db6ab8f737978b08fa08b4a73fdecabddcfff02e612a12f5157262393689"
             },
             "coverage[51]": {
               "page": 37,
@@ -8471,6 +8817,31 @@
               "page": 34,
               "target": "coverage[63]",
               "record_sha256": "2e2afbfd617d13649ad32a674c9281d94f8cdd921c4feb1aa1596f8b4eacea2c"
+            },
+            "citations[273]": {
+              "page": 18,
+              "target": "coverage[49]",
+              "record_sha256": "701b44829b0e90a1774625b6b82effa99ac963c1f75414f76d395de924aff898"
+            },
+            "citations[274]": {
+              "page": 18,
+              "target": "coverage[50]",
+              "record_sha256": "31798f122b83f3d2ac57c714ee516064b43bc80cc6d4ab4558d0940f1b18f581"
+            },
+            "citations[275]": {
+              "page": 18,
+              "target": "coverage[50]",
+              "record_sha256": "5937ddc5813a3056da10bb64e884b3ab04f665e92e5d71ec12796764f21a51cc"
+            },
+            "citations[282]": {
+              "page": 29,
+              "target": "key_terms[24]",
+              "record_sha256": "49fb483147fe373ae37a42a496fd62f35b2849bf3246a304b41d0812e2814ee8"
+            },
+            "citations[283]": {
+              "page": 29,
+              "target": "key_terms[24]",
+              "record_sha256": "c70abb983d6c4486f7ba0f1e6aa432820d6490eb4e5ed77e0598c22fd1df2bc2"
             }
           }
         },
@@ -8484,7 +8855,7 @@
           "plan_effective_date": "2026-10-01",
           "version": "F00026-01-001-03",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[22]",
@@ -8530,7 +8901,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-01-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[153]",
@@ -8571,6 +8942,10 @@
             "citations[190]",
             "citations[250]",
             "citations[253]",
+            "citations[276]",
+            "citations[277]",
+            "citations[278]",
+            "citations[288]",
             "citations[41]",
             "citations[42]",
             "citations[43]",
@@ -8672,6 +9047,7 @@
             12,
             13,
             15,
+            18,
             19,
             20,
             21,
@@ -8716,7 +9092,7 @@
             "coverage[69]": {
               "page": 45,
               "target": "保障地域及病房（港卓越）",
-              "record_sha256": "95ad67a2498273bc5208a4a25944abd0f9fa679c7217ac7d1ed9035f9e00a0f5"
+              "record_sha256": "c71ab062693492a62bb6d8f26049bf785cafd76a17d0e989d5c1f85456869ddc"
             },
             "coverage[70]": {
               "page": 45,
@@ -8756,12 +9132,12 @@
             "coverage[77]": {
               "page": 45,
               "target": "麻醉科醫生費（港卓越）",
-              "record_sha256": "658eadc43110de7f7ee80970d6a4e462643225166f558c689b8fcd24c0013ad0"
+              "record_sha256": "73954b7773c4c84f5d7ce165f9683a6e478c205e01c7c224a3dfdf387aa606a8"
             },
             "coverage[78]": {
               "page": 45,
               "target": "手術室費（港卓越）",
-              "record_sha256": "be4016880d8bfb36a40b845ad202ff3a12f9c084988b532e461ef42d99c5cfeb"
+              "record_sha256": "c835232a82d5a4c7347de3a4a74325afd3052fd14fc637b0d4a2e87d3bb7a8bd"
             },
             "coverage[79]": {
               "page": 45,
@@ -9121,7 +9497,7 @@
             "citations[183]": {
               "page": 41,
               "target": "key_terms[39]",
-              "record_sha256": "065972c4c9716bdd2dcd036e58466fc56314e6283fc1e1c95fa7a968aa47cc97"
+              "record_sha256": "8c9d1d07e6d8af2a12078fe4e40e00fc064813751928be41550d4662d625d865"
             },
             "citations[184]": {
               "page": 42,
@@ -9167,6 +9543,26 @@
               "page": 35,
               "target": "key_terms[68]",
               "record_sha256": "8f412c4bb15a397faeb7509d9fea76eb59fdfdd5c1cea3d3caacdee088794677"
+            },
+            "citations[276]": {
+              "page": 18,
+              "target": "coverage[77]",
+              "record_sha256": "0789ca76b2ebffd655eeb7d139b736911d24f219b3479c8823bd227dad5b1e48"
+            },
+            "citations[277]": {
+              "page": 18,
+              "target": "coverage[78]",
+              "record_sha256": "2912c674627894c4456e102556b1e329422bdbf61d9b11a9300747aeffad35b9"
+            },
+            "citations[278]": {
+              "page": 19,
+              "target": "coverage[78]",
+              "record_sha256": "bbe2e11f6762fd94ea640d9e1abedcee6dbc4bfa1c1ad10795b0dbc0480114ad"
+            },
+            "citations[288]": {
+              "page": 47,
+              "target": "coverage[69]",
+              "record_sha256": "c6edb4c2f197ccaf23fd23732ca74bae378533d52f4b38c337236ba82de0f00b"
             }
           }
         },
@@ -9180,7 +9576,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-01-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[39]",
@@ -9226,7 +9622,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-02-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[255]",
@@ -9325,7 +9721,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-02-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[62]",
@@ -9371,7 +9767,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-03-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[258]",
@@ -9451,7 +9847,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-03-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[65]",
@@ -9497,7 +9893,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-04-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[261]",
@@ -9577,7 +9973,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00063-04-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[68]",
@@ -9623,7 +10019,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-01-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[192]",
@@ -9663,6 +10059,10 @@
             "citations[228]",
             "citations[229]",
             "citations[254]",
+            "citations[279]",
+            "citations[280]",
+            "citations[281]",
+            "citations[289]",
             "citations[73]",
             "citations[74]",
             "citations[75]",
@@ -9743,6 +10143,7 @@
             12,
             13,
             15,
+            18,
             19,
             20,
             21,
@@ -9782,7 +10183,7 @@
             "coverage[116]": {
               "page": 40,
               "target": "保障地域及病房（港無憂）",
-              "record_sha256": "189f9a45d3aeee9190713d0a712df00ee22122e3631d1d4ef0831c97e0f3c945"
+              "record_sha256": "1445adc2b6ae4c659740ba25fb75fb5f965ed4d59581da6a958f08a95028a6fb"
             },
             "coverage[117]": {
               "page": 40,
@@ -9822,12 +10223,12 @@
             "coverage[124]": {
               "page": 40,
               "target": "麻醉科醫生費（港無憂）",
-              "record_sha256": "9df728227671cba474691ba0628f717214d1cef987a15fcd2e148526769daa6c"
+              "record_sha256": "8d58c5e8a67521df22e916540d9f77d90a661534acdd57412d9135d6f9b45b6e"
             },
             "coverage[125]": {
               "page": 40,
               "target": "手術室費（港無憂）",
-              "record_sha256": "ceeb30ce4919377c9a7ace397c5c6a6b720ed942e50c05961c484979222fbecc"
+              "record_sha256": "faaca8cac4ac75b5810bca897f291a24276623dbecfb7b341cf2aead528dcc46"
             },
             "coverage[126]": {
               "page": 40,
@@ -10087,7 +10488,7 @@
             "citations[223]": {
               "page": 35,
               "target": "key_terms[58]",
-              "record_sha256": "eb084b3ff6b6773504dabf689aa8b77173b60fc391b66082eb70a9db75306659"
+              "record_sha256": "404e488c19e78e2f710d6f28d98a5974925d7beefafd5d9273b56b62897316a2"
             },
             "citations[224]": {
               "page": 35,
@@ -10123,6 +10524,26 @@
               "page": 32,
               "target": "key_terms[69]",
               "record_sha256": "48373c0d168f06083b15f7b8de2dbdd74e368f8a18ec31fd7a3d04db22150ce1"
+            },
+            "citations[279]": {
+              "page": 18,
+              "target": "coverage[124]",
+              "record_sha256": "dc8db40a80dda74d9cb87685d7f7a0e99385b8478cdafdacd98922751b74ffbd"
+            },
+            "citations[280]": {
+              "page": 18,
+              "target": "coverage[125]",
+              "record_sha256": "d415fe27c09c742ba93e9fc120a9078f14a965345a7c7bbb6e9a28700382a098"
+            },
+            "citations[281]": {
+              "page": 18,
+              "target": "coverage[125]",
+              "record_sha256": "5a79d3d7648cb1a14c2e507bc6889e329e69a076d1402bf29ca5b22acf4dff46"
+            },
+            "citations[289]": {
+              "page": 42,
+              "target": "coverage[116]",
+              "record_sha256": "b320e664ce9845c03bd93ee1d1bade4781b6d53a26a5050038a722d872f0f941"
             }
           }
         },
@@ -10136,7 +10557,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-01-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[71]",
@@ -10182,7 +10603,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-02-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "coverage[138]",
@@ -10230,7 +10651,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-02-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[83]",
@@ -10276,7 +10697,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-03-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "coverage[141]",
@@ -10324,7 +10745,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-03-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[85]",
@@ -10370,7 +10791,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-04-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "coverage[144]",
@@ -10418,7 +10839,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "F00066-04-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[87]",
@@ -10464,7 +10885,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "S00018-01-000-02",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[100]",
@@ -10484,6 +10905,9 @@
             "citations[116]",
             "citations[117]",
             "citations[251]",
+            "citations[267]",
+            "citations[268]",
+            "citations[269]",
             "citations[2]",
             "citations[3]",
             "citations[4]",
@@ -10554,6 +10978,7 @@
             13,
             15,
             16,
+            18,
             19,
             20,
             21,
@@ -10609,12 +11034,12 @@
             "coverage[8]": {
               "page": 30,
               "target": "麻醉科醫生費（港健康）",
-              "record_sha256": "b6e90dcf9e6048034ad99bbfff9d0d0af55fca3c6158c18940bb05cf9b95d6ac"
+              "record_sha256": "fa2873c423a20fe0cc51b0c068ecb1b500ca28e900bbe0faf6888451e7c86e37"
             },
             "coverage[9]": {
               "page": 30,
               "target": "手術室費（港健康）",
-              "record_sha256": "277c6ab408e7dc150f1b5439921040e7592bb5d628770a1b3601a96e03c23ec0"
+              "record_sha256": "e9b93c47fc5d42b622ecb4a6da7061f669184755c68c821f292fb300cb62fd97"
             },
             "coverage[10]": {
               "page": 30,
@@ -10810,6 +11235,21 @@
               "page": 29,
               "target": "key_terms[66]",
               "record_sha256": "3d21b8f5eb000536977ed0c9b9e7dd0fe291faaafa09c6dfc14d14ea8144e2a2"
+            },
+            "citations[267]": {
+              "page": 18,
+              "target": "coverage[8]",
+              "record_sha256": "ffd77615eb9889ff35d7632bc61ed47963775a2a1978eb71e2206f14f804898c"
+            },
+            "citations[268]": {
+              "page": 18,
+              "target": "coverage[9]",
+              "record_sha256": "0e97182fde9f2c198e79d0a3dfa037d88bc6778e6901dd48853dbf522f42feda"
+            },
+            "citations[269]": {
+              "page": 18,
+              "target": "coverage[9]",
+              "record_sha256": "a0e0f9682448575af12b757c7bd8e087ffa1870d0f32698d667ae9154c77d315"
             }
           }
         },
@@ -10823,7 +11263,7 @@
           "plan_effective_date": "2026-04-01",
           "version": "S00018-01-000-02",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",

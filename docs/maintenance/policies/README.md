@@ -41,10 +41,10 @@
 | [三井住友保險](msig.md) | 7 / 7 | — | 2026-12-28 | [JSON](msig.json) |
 | [OneDegree 保險](onedegree.md) | 2 / 2 | — | 2026-12-28 | [JSON](onedegree.json) |
 | [保誠保險](prudential.md) | 9 / 9 | — | 2026-12-28 | [JSON](prudential.json) |
-| [昆士蘭保險](qbe.md) | 3 / 3 | — | 2026-12-26 | [JSON](qbe.json) |
-| [Starr 保險](starr.md) | 3 / 3 | — | 2026-12-26 | [JSON](starr.json) |
-| [永明金融](sun-life.md) | 5 / 5 | — | 2026-12-26 | [JSON](sun-life.json) |
-| [立橋人壽](well-link-life.md) | 1 / 1 | — | 2026-12-26 | [JSON](well-link-life.json) |
-| [萬通保險](yf-life.md) | 1 / 1 | — | 2026-12-26 | [JSON](yf-life.json) |
-| [眾安人壽](za-insure.md) | 2 / 2 | 1 / 1 | 2026-12-26 | [JSON](za-insure.json) |
+| [昆士蘭保險](qbe.md) | 3 / 3 | — | 2026-12-28 | [JSON](qbe.json) |
+| [Starr 保險](starr.md) | 3 / 3 | — | 2026-12-28 | [JSON](starr.json) |
+| [永明金融](sun-life.md) | 5 / 5 | — | 2026-12-28 | [JSON](sun-life.json) |
+| [立橋人壽](well-link-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](well-link-life.json) |
+| [萬通保險](yf-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](yf-life.json) |
+| [眾安人壽](za-insure.md) | 2 / 2 | 1 / 1 | 2026-12-28 | [JSON](za-insure.json) |
 | [蘇黎世保險](zurich.md) | 10 / 10 | — | 2026-12-26 | [JSON](zurich.json) |

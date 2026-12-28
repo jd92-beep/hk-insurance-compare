@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { displayWithReviewedSpacing, reviewedQuoteDisplay } from '../src/lib/reviewed-quote-display.ts';
 import { pdfDisplayFingerprint } from '../src/lib/pdf-fingerprint.ts';
-import { detectQuoteSpacing } from '../scripts/build_pdf_display_spacing.mjs';
+import { detectQuoteSpacing, spacingAfterScannedTitle } from '../scripts/build_pdf_display_spacing.mjs';
 import { readFileSync } from 'node:fs';
 import { PDF_DOCUMENT_HASHES } from '../src/lib/generated/pdf-manifest.ts';
 import { evidenceEntries } from '../src/lib/pdf-evidence.ts';
@@ -101,5 +101,27 @@ test('TRS01 display restores the critical refund qualifier without changing the 
     assert.match(value, expected);
     assert.equal(value.replaceAll(' ', ''), quote.replaceAll(' ', ''));
     assert.equal(reviewedQuoteDisplay(quote, url, page + 1, quote), quote);
+  }
+});
+
+test('ZA Cancer: keep the verified title separate from the literal body and its amount', () => {
+  const products = JSON.parse(readFileSync('public/data/insurance-data.json')).products;
+  const p = products.find(item => item.id === 'critical-illness-za-insure');
+  const entries = evidenceEntries(p);
+  for (const [index, title, amount] of [[1, '2.4原位癌或初期癌症保障', '300,000'], [3, '2.2恩恤身故賠償', '5,000']]) {
+    const entry = entries.find(e => e.kind === 'coverage' && e.index === index);
+    const source = entry.url.split('#')[0], hash = PDF_DOCUMENT_HASHES[source];
+    const body = [{str:entry.quote.slice(title.length)}];
+    const check = (row, items = body, sha = hash) => spacingAfterScannedTitle(row, source, sha, items);
+    assert.deepEqual(check(entry), [3, title.length, entry.quote.indexOf('港元') + 2]);
+    assert.equal(check(entry, body, '0'.repeat(64)), null);
+    assert.equal(check({...entry, review:{}}), null);
+    assert.equal(check({...entry, page:99}), null);
+    assert.equal(check(entry, []), null);
+    assert.equal(check(entry, body.concat(body)), null);
+    const display = reviewedQuoteDisplay(entry.quote, entry.url, entry.page, entry.quote);
+    assert.ok(display.startsWith(title.slice(0, 3) + ' ' + title.slice(3) + ' '));
+    assert.ok(display.includes('港元 ' + amount));
+    assert.equal(display.replaceAll(' ', ''), entry.quote);
   }
 });

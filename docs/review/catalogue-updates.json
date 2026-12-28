@@ -2196,6 +2196,210 @@
           "note": "按冊子及申請表補同住主人資格；分開一般續保與已截止的指定健康計劃換領條件，核對託管、自付比例及分項。"
         }
       }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 家居綜合保險",
+      "decisions": {
+        "home-qbe": {
+          "previous_sha256": "587465657fd31b8035e6e067f492b8b3fcd4662ffdf34df7e73967d1077784eb",
+          "catalogue_sha256": "2d8d25edf8d6fd71c198d37ca7ed640959af9f8056a60c6a79d23994d407c9e6",
+          "review_date": "2026-12-28",
+          "note": "補回索償後保額恢復、可加費及不適用項目，分開全損終止；核對住客、出租業主及兩種面積的七段費率。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 網上受理界線",
+      "decisions": {
+        "home-qbe": {
+          "previous_sha256": "2d8d25edf8d6fd71c198d37ca7ed640959af9f8056a60c6a79d23994d407c9e6",
+          "catalogue_sha256": "c673e607de6419c935b54398af134cfb1562a79760671b9e556641e999ad774e",
+          "review_date": "2026-12-28",
+          "note": "補列超出網上受理面積的提示；樓齡剛好50年在冊子及試算提示的字眼不同，不保證網上受理。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 汽車超級保險",
+      "decisions": {
+        "motor-qbe": {
+          "previous_sha256": "39e8105440ae12d973396c37ee020f88686b71e5c3615657d3eae1438c495cc2",
+          "catalogue_sha256": "3934612cd44d67c537e8e1ce9085d5dd52fe2d68edb4f74335ef867a8177e62e",
+          "review_date": "2026-12-28",
+          "note": "說明香港地域及船運裝卸、廣東自車損毀選項，以及第三者裝卸責任與財物管控除外。核對保單限額、兩份簡介及網上車款示例。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 家傭全險",
+      "decisions": {
+        "domestic-helper-qbe": {
+          "previous_sha256": "7e69424898f7d84a543a077624f2c4981fbe5f32f04a2c7b8278b8574d3c9717",
+          "catalogue_sha256": "1111e41cb9f2f8135fa4187e114cd2341c13da717611bb7e3efc053bc9dc1297",
+          "review_date": "2026-12-28",
+          "note": "核對中英現連簡介和六項表價，補更換家傭申報與取消短期費率，提示年度合計、傷殘及忠誠保障時限須按保單核對。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 卓悅遊直銷",
+      "decisions": {
+        "travel-starr": {
+          "previous_sha256": "85b77420ab57cf5af6359bb4681c2e0be32baa2728d6b6508b8e46dcb9813d9a",
+          "catalogue_sha256": "47237ab425ed4a6d35858c0b24645e0808985be0be7d03f58665dad784e5253a",
+          "review_date": "2026-12-28",
+          "note": "按英文保單修正行李延誤門檻，補家庭投保與兒童年齡、意外死亡通知期限原文，重試單次及全年九組報價。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · Starr 香港家傭保障身份重查",
+      "decisions": {
+        "domestic-helper-starr": {
+          "previous_sha256": "3e203d61d3caea0c843e7e5ed3d9193b282a6b70b1e9a90a411de0ee3a2941eb",
+          "catalogue_sha256": "cc325de8778782b94cdaf8a12a5d01fb161e92e165199ae225cfaef0a2c76441",
+          "review_date": "2026-12-28",
+          "note": "舊「家家傭」網址仍然失效。重查香港官網、會員名冊及代理一年／兩年報價，未能配對 Starr 香港家傭保單，保留待核，唔引用其他公司嘅價格。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · Starr 香港家居保障身份重查",
+      "decisions": {
+        "home-starr": {
+          "previous_sha256": "29a2801f5e3ffc536d79e8b295444c788e85896d3fa432906422d9f71391d271",
+          "catalogue_sha256": "a70ecef0d1bdfab15505ef3f0b95703bcbba0cee2c98eda5032591f572e8c2aa",
+          "review_date": "2026-12-28",
+          "note": "原「泰安心」連結失效。香港經紀列有 Starr 家居保險類別，但查唔到相符保單；自住、出租及租客試算只列其他承保人，唔引用其他公司或地區嘅價錢，暫不排名。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 永明四款自願醫保11項編號",
+      "decisions": {
+        "medical-sun-life": {
+          "previous_sha256": "0f65bd99d048259a00907e25b83e31bcae95ed70e37b3d65b6f68b82c64ec36b",
+          "catalogue_sha256": "7f8f4c765934be918541b2752e705c92e8561b1cccfd28c5b7e35d456ffdd0fc",
+          "review_date": "2026-12-28",
+          "note": "重新核對認可編號、11份費表及中英文簡介年繳、半年繳、月繳合計4,704個費率，另與永明30及60歲28個年費結果比較。區分手術室費、器材費及麻醉費先決條件；港卓越及港無憂分列內地醫院、批核與房級條文，港稱心補明住院所屬年度及折扣退回條件。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 永明保障地域",
+      "decisions": {
+        "medical-sun-life": {
+          "previous_sha256": "7f8f4c765934be918541b2752e705c92e8561b1cccfd28c5b7e35d456ffdd0fc",
+          "catalogue_sha256": "bf67fbc39cd9e0d6ff620e9f4d22651efdd887c79b1498b4b6dae553d3d372e9",
+          "review_date": "2026-12-28",
+          "note": "補充兩款保障表的地域定義及原文，港卓越的亞洲明列澳洲及新西蘭，港無憂為大中華。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 港卓越高端醫療分類",
+      "decisions": {
+        "high-end-sun-life-prestige": {
+          "previous_sha256": "3f6123715e55545f22064938f88eebb9f6f4b85ee6ea1678ccdd6a78b692cd3f",
+          "catalogue_sha256": "d31963611a20ddffc248a02565519d4135c145317210cfa22fcd3f7726503547",
+          "review_date": "2026-12-28",
+          "note": "依同一認可合約，與自願醫保入口逐字對照47項保障、22項條件及14項不保，補明亞洲範圍、手術室及麻醉費先決條件、內地醫院名單適用限制與三甲例外。核對四檔自付費及30、60歲試算。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 永明定期壽險",
+      "decisions": {
+        "life-sun-life": {
+          "previous_sha256": "0b596b74cc45e4b9c94bcbf9e735c88ff348b69317d0d1f972b713db5c34853e",
+          "catalogue_sha256": "79fe60a88015dcffbc1f5df2cf11ec2acc12eaaf6c127130db1bf5b27da1d739",
+          "review_date": "2026-12-28",
+          "note": "分開一年、五年定壽II與SunPlus的官網資料入口；重核SunPlus年繳HK$198限特選資格及非保證，補身份證明、電子文件送達與SunPass第三方資料及轉介費條件。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 永明危疾",
+      "decisions": {
+        "critical-illness-sun-life": {
+          "previous_sha256": "b184572e48bced23958ef3e77e9f131dd7eef4827e02831c1183df896f8fc559",
+          "catalogue_sha256": "6273c3b20284415caf916f07f35faa4c7de21c60cdd5751c670a8ed090545163",
+          "review_date": "2026-12-28",
+          "note": "逐級指向五個產品入口，補家康為新生嬰兒增購、除外條款中英異文及癌症護您每月津貼觸發條件；分列第四季家康及萬家康回贈期限和前提，重核尊尚四個示例。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 永明常守護",
+      "decisions": {
+        "accident-sun-life": {
+          "previous_sha256": "2bc83e8792210242d4d2a9e6e5477681db584367c0a5c60c518426bdd74569a2",
+          "catalogue_sha256": "722909ed2c41847c33aaf90188cc3758df3a2993d2ef9acfbc43d33a9c7c14fd",
+          "review_date": "2026-12-28",
+          "note": "分開意外及指定疾病多次住院的90日合併規則，列明骨折保障所含指定脫臼及內傷、第四季回贈資格與期限，重核四級三組表列保費。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 立橋人壽",
+      "decisions": {
+        "medical-well-link-life": {
+          "previous_sha256": "9af28b62677c98582a5210883e4d23ddc1dad6e9ed25db64f0afd014a7b86ca8",
+          "catalogue_sha256": "44d86ca20b86190ed4fd6c4fb055a461fd4821a7acb91ed393b201f059213467",
+          "review_date": "2026-12-28",
+          "note": "重核標準及靈活三房級條款、補充與年／月費表；補癌症治療期間專科門診、已有病症的舉證及核保限制、靈活計劃內標準保障的地域及病房例外。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 萬通保險",
+      "decisions": {
+        "medical-yf-life": {
+          "previous_sha256": "553a212e2c1060bac6d8b8df899c6896e7fdd632aedabe5d5abae681183ea205",
+          "catalogue_sha256": "6dd16e58efa71a221d9357df49f463d7ef4e88d6905414cfb9124f128bd0c6bb",
+          "review_date": "2026-12-28",
+          "note": "重核23個認可級別的條款、附表及全齡年費；逐級補房膳與癌症治療期間相關費用、已有病症的保障及無索償折扣追溯限制。按香港12月1日版列明三系列有條件限時優惠，未預扣。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · ZA 人壽保 223035",
+      "decisions": {
+        "life-za-insure": {
+          "previous_sha256": "0f99eb8a49d92e9b025ae566c97721b42f8522934f8319a89df8dd52d89b9efb",
+          "catalogue_sha256": "1b735ebbbe04b1d6eb6d9760125cf2b0e91e03c6de9b24e6b292c1e5b65cfe4e",
+          "review_date": "2026-12-28",
+          "note": "重試30及60歲各24組、18歲各年期及網站案例。補充保額改動後重新計費、投保國籍及護照資格，核對申請資格與購買地區的兩段原文標示，修正中文概要抽取數字的顯示。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "第二十三輪 · 眾安人壽 ZA 癌症保 223030",
+      "decisions": {
+        "critical-illness-za-insure": {
+          "previous_sha256": "891ef27ba3abf9ddcbb2c11999c9e5c472f87f8cdbe55fd7e1f1a661fe8fbf8a",
+          "catalogue_sha256": "88f803fd309faac39ae319ecd1c4e211be6d81813e2f0375ca72fc869689aa6a",
+          "review_date": "2026-12-28",
+          "note": "明列癌症及原位癌或初期癌症給付對象、減保重新計費及直銷投保資格。核對兩份條款、主頁及其他渠道版本、四個章節標題、30及60歲共48次獨立試算與18歲各年期，另對45歲非吸煙女性10年期年費。"
+        }
+      }
     }
   ]
 }

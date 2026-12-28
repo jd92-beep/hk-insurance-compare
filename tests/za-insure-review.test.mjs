@@ -9,7 +9,8 @@ const { products } = read('public/data/insurance-data.json');
 
 for (const [type, code] of [['life', '223035'], ['cancer', '223030']]) {
   test('ZA ' + type + ': preserve each calculator input independently, including monthly estimates', () => {
-    const evidence = read('docs/review/2026-12-26-za-' + type + '-quotes.json');
+    const date = '2026-12-28';
+    const evidence = read('docs/review/' + date + '-za-' + type + '-quotes.json');
     const product = products.find(p => p.id === evidence.product);
     assert.equal(evidence.source, 'https://insure.za.group/v2/hk/product-detail/' + code);
     assert.equal(evidence.prices.length, 48);
@@ -19,7 +20,7 @@ for (const [type, code] of [['life', '223035'], ['cancer', '223030']]) {
     for (const sample of samples) {
       assert.equal(sample.method, 'official-calculator');
       assert.equal(sample.source, evidence.source);
-      assert.equal(sample.checked, '2026-12-26');
+      assert.equal(sample.checked, date);
       assert.equal(sample.currency, 'HKD');
       assert.match(sample.scenario, /1,000,000/);
       assert.equal(sample.rows.length, 12);
@@ -38,6 +39,7 @@ for (const [type, code] of [['life', '223035'], ['cancer', '223030']]) {
           assert.equal(row['age' + age], quote.value);
           assert.equal(Number(quote.price.split('/')[0].replace(/HK\$|,/g, '')), quote.value);
           assert.match(quote.screenshot_sha256, /^[0-9a-f]{64}$/);
+          assert.equal(new Date(Date.parse(quote.checked) + 8 * 3600000).toISOString().slice(0, 10), sample.checked);
           seen.add(quote.shot);
         }
       }
@@ -88,4 +90,26 @@ test('ZA life: do not attach an English grace period to proof of claim', () => {
     assert.match(en[0].quote.replaceAll(/\s/g, ''), pattern);
     assert.equal(en[0].claim_summary, product.key_terms[index]);
   }
+});
+
+test('ZA life: a fixed premium during a term does not imply free extra cover', () => {
+  const p = products.find(p => p.id === 'life-za-insure');
+  const index = p.coverage.findIndex(row => row.item === '續保及保費');
+  assert.match(p.coverage[index].limit, /固定.*減保.*加保.*按新保額調整/);
+  const amounts = p.citations.filter(c => c.claim_field === 'coverage[' + index + ']' && c.page === 3);
+  assert.equal(amounts.length, 2);
+  for (const row of amounts) assert.match(row.quote.replaceAll(/\s/g, ''), /新保額進行調整/);
+  const faq = p.citations.find(c => c.url === p.official_buy_url && /非永久性居民/.test(c.quote));
+  assert.match(faq.claim_summary, /印度.*菲律賓.*泰國.*永久/);
+});
+
+test('ZA Cancer: the policyholder and death beneficiary are not interchangeable', () => {
+  const p = products.find(p => p.id === 'critical-illness-za-insure');
+  assert.match(p.coverage[0].limit, /向保單持有人賠償/);
+  assert.match(p.coverage[1].limit, /向保單持有人預支/);
+  assert.match(p.coverage[3].limit, /付受益人/);
+  assert.match(p.coverage[6].limit, /減保後按新保額調整/);
+  for (const i of [0,1]) assert.ok(p.citations.some(c => c.page === 8 &&
+    c.claim_field === 'coverage[' + i + ']' && c.quote.replaceAll(/\s/g, '').includes('指保單持有人')));
+  assert.ok(p.citations.some(c => c.url === p.official_buy_url && /永久性居民/.test(c.quote)));
 });

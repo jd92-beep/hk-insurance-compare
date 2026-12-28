@@ -99,6 +99,27 @@ export function detectQuoteSpacing(quote, items, prose = false) {
   }
   return [...new Set(offsets)].sort((a, b) => a - b);
 }
+// In these signed ZA entries the bold title is a reviewed region and has
+// no selectable glyphs. Use the visually checked title only on that edition,
+// and require the complete rest of the sentence to match exactly once.
+const scannedTitles = new Map([
+  ['c1e12d25149489d8', '2.4原位癌或初期癌症保障'],
+  ['8b925bcc5f77dbb6', '2.2恩恤身故賠償'],
+]);
+export function spacingAfterScannedTitle(entry, source, sha, items) {
+  if (entry.kind !== 'coverage' || entry.review?.scan_regions?.length !== 1 ||
+      source !== '/docs/brochures/za-hk-cancer-protection-policy-tc.pdf' ||
+      sha !== 'd8a923b6834ae7f9e1be66c0f875a5f01a18a1c0bfb44c72ad0e5c82c8a58a41') return null;
+  const title = scannedTitles.get(pdfDisplayFingerprint(source, sha, entry.page, entry.quote));
+  if (!title || !entry.quote.startsWith(title)) return null;
+  const body = entry.quote.slice(title.length);
+  const offsets = detectQuoteSpacing(body, items);
+  if (offsets === null) return null;
+  const amount = body.indexOf('港元');
+  const split = [3, title.length, ...offsets.map(offset => offset + title.length)];
+  if (amount >= 0 && /^港元\d/u.test(body.slice(amount))) split.push(title.length + amount + 2);
+  return [...new Set(split)].sort((a, b) => a - b);
+}
 export async function buildPdfDisplaySpacing({ products, ids }) {
   const docs = new Map(), stats = { unresolved: [], products: 0, signedEntries: 0, prefiltered: 0, files: 0, pages: 0, unmatched: 0, records: 0, boundaries: 0 };
   for (const product of products) {
@@ -133,7 +154,8 @@ export async function buildPdfDisplaySpacing({ products, ids }) {
         const items = content.items.filter(item => 'str' in item);
         stats.pages++;
         for (const entry of rows) {
-          const offsets = detectQuoteSpacing(entry.quote, items, proseSources.has(source));
+          const offsets = detectQuoteSpacing(entry.quote, items, proseSources.has(source)) ??
+            spacingAfterScannedTitle(entry, source, expected, items);
           if (offsets === null) {
             // Multiple hits or a non-literal text layer: keep the source as-is.
             stats.unmatched++;

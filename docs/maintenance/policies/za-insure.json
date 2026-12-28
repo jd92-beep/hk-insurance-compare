@@ -8,9 +8,9 @@
       "name": "眾安人壽「ZA 癌症保」",
       "category": "critical-illness",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "ZA 癌症保 223030：中英文合約、產品概要、銀行及舊版對照，補兩年自殺限制、三類癌症定義及預支扣減、60日症狀、索償、復效及終止。30/60歲48個直銷試算及銀行4價、10Life同額覆核。63個引文及8個比較項目實點，見 docs/review/2026-12-26-za-cancer.md。 核對直銷2895概要與現連主約，修正概要官方原檔指向，補香港境內購買、惡性組織證據、60日中英措辭、既有疾病定義、內地醫院名單變動、受益人、不可異議及自動續保定價。",
-      "limits": "銀行舊文件列一年；直銷現連保單兩年，不以檔案日期推斷適用起日。冷靜期、終止觸發及中英定義、除外字眼不盡相同，須按個人保單釐清。試算未用優惠碼，徵費及核保另核，非保證續保價。",
+      "checked_at": "2026-12-28",
+      "changes": "ZA 癌症保 223030：中英文合約、產品概要、銀行及舊版對照，補兩年自殺限制、三類癌症定義及預支扣減、60日症狀、索償、復效及終止。30/60歲48個直銷試算及銀行4價、10Life同額覆核。63個引文及8個比較項目實點，見 docs/review/2026-12-26-za-cancer.md。 核對直銷2895概要與現連主約，修正概要官方原檔指向，補香港境內購買、惡性組織證據、60日中英措辭、既有疾病定義、內地醫院名單變動、受益人、不可異議及自動續保定價。 2026-12-28：明列癌症及原位癌或初期癌症給付對象、減保重新計費及直銷投保資格。核對兩份條款、主頁及其他渠道版本、四個章節標題、30及60歲共48次獨立試算與18歲各年期，另對45歲非吸煙女性10年期年費。",
+      "limits": "銀行舊文件列一年；直銷現連保單兩年，不以檔案日期推斷適用起日。冷靜期、終止觸發及中英定義、除外字眼不盡相同，須按個人保單釐清。試算未用優惠碼，徵費及核保另核，非保證續保價。 2026-12-28：銀行舊版自殺條件及一般醫院問答不代替直銷合約；未見可套用於所有人的現行折扣，實付金額以核保及徵費為準。",
       "status": "active",
       "version": "直銷頁 223030｜中英文保單 PDF 建立 2025-12-19（英文標題 20251127T），主頁概要 2895，未明示換版生效日",
       "canonical_product_id": null,
@@ -21,26 +21,26 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "ZA 直銷 · 年繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
           "conditions": "直接選擇年繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
           "source": "https://insure.za.group/v2/hk/product-detail/223030",
           "rows": 12,
-          "sha256": "bc7d4374e961d794fbd23a0311440264efb7342bb9ad06648c36ae3613507177"
+          "sha256": "09f7db222e132ef9e4c6d2609aa85fd7b8b049e94be1f97392b2d4e47c8a10c6"
         },
         {
           "field": "premium_trials[0]",
           "method": "official-calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "ZA 直銷 · 月繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
           "conditions": "直接選擇月繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
           "source": "https://insure.za.group/v2/hk/product-detail/223030",
           "rows": 12,
-          "sha256": "411c414b2270750ae8d641b1497eca13211f0b99a56253d0ef361a5e4eebe30d"
+          "sha256": "6c23ba2faa8cd97d61b1842345b9fd045a4cd6a3f4f7def2479b75b4f1bb71b2"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "891ef27ba3abf9ddcbb2c11999c9e5c472f87f8cdbe55fd7e1f1a661fe8fbf8a",
+      "catalogue_sha256": "88f803fd309faac39ae319ecd1c4e211be6d81813e2f0375ca72fc869689aa6a",
       "field_hashes": {
         "id": "18d0196bde3da4198eb262aea4e22e16b13d103b09adc5ba146b9beb80e29132",
         "category": "a358dd5792537dbf932989bf30eddbf29c13e6cde731091cd6762d1ec7de8a93",
@@ -49,18 +49,18 @@
         "product_name_zh": "1608f99ddc946c1a79536b59b53a1bfb88f8790b03921a1c845b4925ebaefefb",
         "plan_tiers": "8d65c6a08c5a6cea40a3523372245daa997187ccbce650f85a2abe28879e32c8",
         "premium_range": "8f7b374217d7cf3020ad053d4af5c7220a8cd5a471e5e0c5c4cab3126787cf94",
-        "premium_notes": "996fe660be790a8a11f575e78c1a460a272e9165dc935a03d02717e8f7a82dfb",
-        "key_terms": "376bde7be46f95c1cf73985b3d026d97301b5c4fb8ff721e95b1bbf730365295",
+        "premium_notes": "5c402db85e27c1d1c378aa7da79fd211d28670c150f4e62e4ab60991c5c2a8b3",
+        "key_terms": "4192648d0cfae4bdfbf94b31452d16da3f64ff4735b0e0fbba8c8db2b3aa7a76",
         "exclusions": "cc91e3d83a88e0b9e50018c0b18352c94380e5436c2ed46f8941b63037891e99",
         "documents_found": "7e1be2a38ea0ede2d53842cc57f8ce7d2335277a0229fd63b33d53a2b14714f8",
         "source_urls": "530c7b494a2b037df3c08a7d91ba20829fe841e37c8d2be9709b80ad945c5f9a",
         "insurer_zh": "417cdf67e1ed78c9db3600b7d92058b4a19e26e5f200b2654bbdc3e355990b10",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "review_notes": "99c00a05c826ee75efe854988a7a47a40862edb8e47f90f5ee34d22b4c8f5a1d",
+        "review_notes": "f64aff11fe1beca78fb9b3597db5e268e348e1bbf90503a5239df704e8c0dc57",
         "official_buy_url": "ba1f0e107f639f04fb8349eed5a51a9def524546aea115e9766310466f6f1f58",
         "source_document_version": "2494961ede4aeadeb2928daa64a39fe87b9172dff20a22f7b6873990408f6c16",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737",
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c",
         "product_type": "95f07af22553c250619b877ad8d4f32482b66abd829e84bb714be943da6a2a32",
         "premium_example_basis": "9ce38668c569ba8534fab603b32b3e5373737880097f49a4cfbd71dcc4ff00e3",
         "note": "8e1ad8edfd9c58ac42404b3a6bda89e7ec654faf62f6436c4171bd49fc917be0",
@@ -77,7 +77,7 @@
           "plan_effective_date": null,
           "version": "舊版 搜尋索引的早期官網文件，PDF 建立 2020-04-17",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -97,7 +97,7 @@
           "plan_effective_date": null,
           "version": "舊版 銀行連結 1566，PDF 建立 2020-04-17",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -117,7 +117,7 @@
           "plan_effective_date": null,
           "version": "ZA 癌症保 223030 繁中 11頁；PDF 建立 2025-12-19",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[12]",
@@ -155,6 +155,9 @@
             "citations[51]",
             "citations[52]",
             "citations[55]",
+            "citations[57]",
+            "citations[58]",
+            "citations[59]",
             "citations[8]",
             "citations[9]",
             "coverage[0]",
@@ -207,12 +210,12 @@
             "coverage[0]": {
               "page": 3,
               "target": "癌症保障",
-              "record_sha256": "e25f7d607d7fdaf878f08dfcad8cc9b3ee1fcb20b24eb90278e87c1060a58ba5"
+              "record_sha256": "8b945da0f19a653330b23af1c4ece1ad2845ceda95d78c12faa639020e5e9b0f"
             },
             "coverage[1]": {
               "page": 3,
               "target": "原位癌或初期癌症",
-              "record_sha256": "dbd9968525d3adb1a463f0cc78cf7ce55c5b7355c90e55cd8e5881a1d4484ecc"
+              "record_sha256": "30904f3ff2ccb4eb4871c854111c3a38d91cd11bf7158a4854fe829f9c4be215"
             },
             "coverage[2]": {
               "page": 3,
@@ -407,12 +410,27 @@
             "citations[52]": {
               "page": 5,
               "target": "premium_notes",
-              "record_sha256": "026830df73955e6788d160bf69f2eee7822961d2572e626696e0c387bdc4fce1"
+              "record_sha256": "1e22d55fce94b59c00f0000de06a8381c861b72c89460d895015945bc50ea409"
             },
             "citations[55]": {
               "page": 2,
               "target": "key_terms[18]",
               "record_sha256": "2afe7e295f599e4e28a65c28acc457b79e1050471838fcb039f57f814822edca"
+            },
+            "citations[57]": {
+              "page": 8,
+              "target": "coverage[0]",
+              "record_sha256": "551697a92363bcc2fbc5f6b5b13bebb2b7f733d014559d1cb700b6c0871026f9"
+            },
+            "citations[58]": {
+              "page": 8,
+              "target": "coverage[1]",
+              "record_sha256": "594256224da338f3c7a497cbcd681315e55718d7dd1e575a7655c8fb2687112b"
+            },
+            "citations[59]": {
+              "page": 4,
+              "target": "coverage[6]",
+              "record_sha256": "d3ab369249d3264b31cac7ec8105a9edea81bc174f7833ddabf26de3c9bbe018"
             }
           }
         },
@@ -426,7 +444,7 @@
           "plan_effective_date": null,
           "version": "ZA Cancer Protection 英文 20251127T 10頁；PDF 建立 2025-12-19",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[16]",
@@ -524,7 +542,7 @@
           "plan_effective_date": null,
           "version": "ZA 癌症保概要 英文 FAQ / 舊連結，PDF 建立 2020-04-29",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -546,7 +564,7 @@
           "plan_effective_date": null,
           "version": "ZA 癌症保概要 繁中 FAQ / 2815，PDF 建立 2021-01-13",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -568,7 +586,7 @@
           "plan_effective_date": null,
           "version": "ZA 癌症保概要 英文主頁 / 2896，PDF 建立 2021-01-20",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -590,7 +608,7 @@
           "plan_effective_date": null,
           "version": "香港直銷主頁產品概要 ZH_2895；PDF 建立 2021-01-20",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -635,7 +653,7 @@
             "coverage[6]": {
               "page": 1,
               "target": "續保及保費",
-              "record_sha256": "8bfa9923e688303ffe101f479b72b93219e86fbe1d2434ef76938deccd13b3a1"
+              "record_sha256": "ce37c11a34b7fd07c80533c615609d3bb7a53eec64e1f04cb78421458f3d4e33"
             },
             "citations[0]": {
               "page": 2,
@@ -699,7 +717,7 @@
           "plan_effective_date": null,
           "version": "ZA 癌症保概要 銀行代理 / 3021，PDF 建立 2021-01-25",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -721,7 +739,7 @@
           "plan_effective_date": null,
           "version": "ZA 癌症保概要 銀行 FAQ / 3032，PDF 建立 2021-01-25",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -741,18 +759,27 @@
           "cert": null,
           "effective_date": null,
           "plan_effective_date": null,
-          "version": "ZA Insure 223030 香港直銷｜2026-12-26 匿名保費及資格核對",
+          "version": "ZA Insure 223030 香港直銷｜2026-12-28 匿名保費及資格核對",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "citations[60]",
+            "key_terms[19]",
             "official_buy_url",
             "premium_sample",
             "premium_trials[0]",
             "source_urls[0]"
           ],
           "pages": [],
-          "note": "HK$100萬，男女30及60歲、兩個吸煙選項、1/5/10年，年繳月繳各自實測。另測網頁示例、年齡分界及銀行四價。見 docs/review/2026-12-26-za-cancer.md。"
+          "note": "2026-12-28：30、60歲共48組全部重試，見 docs/review/2026-12-28-za-cancer-quotes.json。12月26日其餘核對紀錄：HK$100萬，男女30及60歲、兩個吸煙選項、1/5/10年，年繳月繳各自實測。另測網頁示例、年齡分界及銀行四價。見 docs/review/2026-12-26-za-cancer.md。",
+          "references": {
+            "citations[60]": {
+              "page": null,
+              "target": "key_terms[19]",
+              "record_sha256": "afcae72664c59b6a311336caf70071996f539a54b2e2c0df6133d833690713a4"
+            }
+          }
         },
         {
           "local_path": null,
@@ -764,7 +791,7 @@
           "plan_effective_date": null,
           "version": "ZA Cancer Protection HK EN 223030",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[1]"
@@ -779,9 +806,9 @@
       "name": "ZA 人壽保",
       "category": "life",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "ZA 人壽保：按 223035 現連中英保單及概要校正身故、保額年齡分層、加減保、寬限復效、續保及自殺限制。48個30/60歲直銷試算已在手機及桌面八個表面核對，另核銀行四價、10Life逐年20價及36個原文點擊。詳見 docs/review/2026-12-26-za-life.md。 修正寬限期英文原文誤連至索償證明，重配中英文索償證據，補明無指定受益人、兩年不可異議例外、欠款差異及自動續保重新定價。",
-      "limits": "直銷自殺限制兩年，銀行所連舊文件及10Life仍一年，不能推定舊單或銀行新單版本；文件建立日期非生效日。扣款、加保周年日及冷靜期起算有文字差異，按個人合約確認。試算未用優惠碼，徵費口徑待核，不是核保後或未來續保價。",
+      "checked_at": "2026-12-28",
+      "changes": "ZA 人壽保：按 223035 現連中英保單及概要校正身故、保額年齡分層、加減保、寬限復效、續保及自殺限制。48個30/60歲直銷試算已在手機及桌面八個表面核對，另核銀行四價、10Life逐年20價及36個原文點擊。詳見 docs/review/2026-12-26-za-life.md。 修正寬限期英文原文誤連至索償證明，重配中英文索償證據，補明無指定受益人、兩年不可異議例外、欠款差異及自動續保重新定價。 2026-12-28：重試30及60歲各24組、18歲各年期及網站案例。補充保額改動後重新計費、投保國籍及護照資格，核對申請資格與購買地區的兩段原文標示，修正中文概要抽取數字的顯示。",
+      "limits": "直銷自殺限制兩年，銀行所連舊文件及10Life仍一年，不能推定舊單或銀行新單版本；文件建立日期非生效日。扣款、加保周年日及冷靜期起算有文字差異，按個人合約確認。試算未用優惠碼，徵費口徑待核，不是核保後或未來續保價。 2026-12-28：銀行文件及部分平台用一年自殺限制，直銷現連兩年。投保及保單起日須核對適用版本；試算不代表個別核保結果或完整費率表。",
       "status": "active",
       "version": "ZA Insure 223035｜直銷頁現連中英文保單及產品概要，英文條款及兩冊標題 20251127T，未註明適用起日",
       "canonical_product_id": null,
@@ -792,26 +819,26 @@
         {
           "field": "premium_sample",
           "method": "official-calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "ZA 直銷 · 年繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
           "conditions": "直接選擇年繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
           "source": "https://insure.za.group/v2/hk/product-detail/223035",
           "rows": 12,
-          "sha256": "0f16dd74749bd7bc71432e60fe04d198fada56c1650ef93ad20feba96acbfc58"
+          "sha256": "f44ae84cd2a2ae46198ac7b4fb7477ae51462639dcb8b0f65a483b7092dbed2b"
         },
         {
           "field": "premium_trials[0]",
           "method": "official-calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "scenario": "ZA 直銷 · 月繳預估保費｜保額 HK$1,000,000，按上次生日年齡。",
           "conditions": "直接選擇月繳，未輸入優惠碼。頁面未明示是否含徵費，實際保費視核保結果而定，續保重新定價。",
           "source": "https://insure.za.group/v2/hk/product-detail/223035",
           "rows": 12,
-          "sha256": "c74f6599cb916a446c11acf49f96b5b9632d0644ad409c6741f393babcc57663"
+          "sha256": "0a687c83cd27cd96b23a1838a3765b10ede27efe92c4cc136bef1e05866b9098"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "0f99eb8a49d92e9b025ae566c97721b42f8522934f8319a89df8dd52d89b9efb",
+      "catalogue_sha256": "1b735ebbbe04b1d6eb6d9760125cf2b0e91e03c6de9b24e6b292c1e5b65cfe4e",
       "field_hashes": {
         "id": "5daccb60b29a7971009b499b9c3f27348024ad62efc90c9d7f9fe201a0e18fdf",
         "category": "633836d01096ff547c7e101e10abf4bf3d4d9b83f5928231f5ad40ca1a388887",
@@ -823,19 +850,19 @@
         "plan_tiers": "8d65c6a08c5a6cea40a3523372245daa997187ccbce650f85a2abe28879e32c8",
         "premium_range": "a986ca8edd128027810350d12ae640c269bf242489dcb094454862f64a4f4cb5",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "3db4d91037bc5293b3c122bc2890b7a1b9824177cfff4dcd11cf586c7a4b949b",
-        "key_terms": "fde95d56a7fb3932761426c2f7ddd34d6c462651587af3bcfc1d45dfcab3de71",
+        "premium_notes": "0bd9b1953b9b590f94010a60facc17564deb4358336e8a0807618da362966eb2",
+        "key_terms": "b31d1acdc2db01a38de22137dfa3ace70deb757e666d2d4e241505392b1855a2",
         "exclusions": "2e2d7f1e5ebb0926292dc510e10b0dc0166515c173c9a05efeea9a5358df6366",
         "source_urls": "61352b73d8853894c1a6d2d24c297d58dc125fc6615995987e05a69d2e12a53b",
         "documents_found": "7b362d263c6d7979c6d8eb54ccd266225023700ab5af3c5c53a6fd4d24ffd8cb",
         "official_buy_url": "8ea0338606812d5ae1f5227c01f2e32781f80483f6ace582e4d7198c395427eb",
-        "review_notes": "9ca2f57a53b887513313ce15e83cf409fc43ae610b3c5c69f72a1861dcc72717",
+        "review_notes": "5df781f5a13a1c4ebfb0bbcda453e298f943df46be9bcc87921f234faa52c185",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "c3fc39585d6daec4c5be875949aaa28f708cd293d989ad0ec2b76e2ed6c264c8",
         "premium_example_basis": "9ce38668c569ba8534fab603b32b3e5373737880097f49a4cfbd71dcc4ff00e3",
         "note": "c0bf53a33b3dd438d9029c5782f0d795fa1fcd8136df88c4347697fff472d053",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -848,7 +875,7 @@
           "plan_effective_date": null,
           "version": "銀行頁 291006 所連舊條款｜PDF 建立 2020-04-17",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -868,7 +895,7 @@
           "plan_effective_date": null,
           "version": "ZA 人壽保｜繁中，直銷頁 223035 現連本；PDF 建立 2025-12-19",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[11]",
@@ -885,6 +912,8 @@
             "citations[26]",
             "citations[28]",
             "citations[30]",
+            "citations[31]",
+            "citations[32]",
             "citations[4]",
             "citations[7]",
             "citations[8]",
@@ -941,7 +970,7 @@
             "citations[7]": {
               "page": 6,
               "target": "coverage[4]",
-              "record_sha256": "8185714960111298cd7ac3d5f1efe3c9bd13fa38f3fbe1a336ea922e2d18ccbe"
+              "record_sha256": "e055654939618cf69a8bc821ea1e689a3438705a5178bc2539e109b2be11b5f3"
             },
             "citations[8]": {
               "page": 6,
@@ -1011,12 +1040,22 @@
             "citations[28]": {
               "page": 6,
               "target": "premium_notes",
-              "record_sha256": "857f6638557271c877220a3ab2ea362083c38cc8c3b0e606ab136e8867ec7344"
+              "record_sha256": "be68ff827f06a99556a9d3be20b9c842e4057be33e0aa9adb6426378089b6972"
             },
             "citations[30]": {
               "page": 2,
               "target": "key_terms[16]",
               "record_sha256": "464dce4d1218841c85d6b37961a6b75c900dfc2d15bb459672b5c01f41d1ac62"
+            },
+            "citations[31]": {
+              "page": 3,
+              "target": "coverage[4]",
+              "record_sha256": "ed0fa85fe9f97441a9848848961c9669e95972eeb3494de621f1e0f455eeef61"
+            },
+            "citations[32]": {
+              "page": 3,
+              "target": "coverage[4]",
+              "record_sha256": "429317384b4bd02404d1844cf77886d7258c700002553b9384a0fb058aca5090"
             }
           }
         },
@@ -1030,7 +1069,7 @@
           "plan_effective_date": null,
           "version": "ZA Life Protection EN（標題 20251127T；PDF 建立 2025-12-19）",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[14]",
@@ -1090,7 +1129,7 @@
           "plan_effective_date": null,
           "version": "銀行頁常見問題另連產品小冊子｜PDF 建立 2020-04-29",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -1110,7 +1149,7 @@
           "plan_effective_date": null,
           "version": "銀行頁 291006 產品宣傳冊｜PDF 建立 2021-01-25",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "cross-check"
@@ -1130,7 +1169,7 @@
           "plan_effective_date": null,
           "version": "ZA 人壽保 ZH 20251127T（PDF 建立 2025-12-19）",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[10]",
@@ -1168,7 +1207,7 @@
             "citations[10]": {
               "page": 3,
               "target": "key_terms[1]",
-              "record_sha256": "1296f714a7065cedc87e3f8f29a6aa46391de44dfde0b861e3181553fe4c74be"
+              "record_sha256": "7a3587bb4b8907addd641aa6daa71c1f6002f255747cc5a796d93697cbeab062"
             },
             "citations[22]": {
               "page": 4,
@@ -1197,7 +1236,7 @@
           "plan_effective_date": null,
           "version": "ZA Life EN 20251127T（PDF 建立 2025-12-19）",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[0]",
@@ -1228,7 +1267,7 @@
             "coverage[4]": {
               "page": 1,
               "target": "續保及保費",
-              "record_sha256": "aba81906159b81c5337329bece6d1464d962d7ba4e0d1c3ae87fb0976424bbdd"
+              "record_sha256": "69f89eadabc99a905d8419524b7a49300ffa84e62c877d37ec631e47223ce0f3"
             },
             "citations[0]": {
               "page": 2,
@@ -1255,18 +1294,27 @@
           "cert": null,
           "effective_date": null,
           "plan_effective_date": null,
-          "version": "香港直銷 223035｜2026-12-26 匿名試算",
+          "version": "香港直銷 223035｜2026-12-28 匿名試算",
           "role": "calculator",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
+            "citations[33]",
+            "key_terms[17]",
             "official_buy_url",
             "premium_sample",
             "premium_trials[0]",
             "source_urls[0]"
           ],
           "pages": [],
-          "note": "1/5/10年期，HK$100萬，30/60歲男女各兩吸煙選項，月、年分別實測。另查上限、預設、最低例及20個年齡。見 docs/review/2026-12-26-za-life.md。"
+          "note": "2026-12-28：30、60歲共48組全部重試，見 docs/review/2026-12-28-za-life-quotes.json。12月26日其餘核對紀錄：1/5/10年期，HK$100萬，30/60歲男女各兩吸煙選項，月、年分別實測。另查上限、預設、最低例及20個年齡。見 docs/review/2026-12-26-za-life.md。",
+          "references": {
+            "citations[33]": {
+              "page": null,
+              "target": "key_terms[17]",
+              "record_sha256": "1cec6d007194aaaefdc80a99137c4e2f2d0ad6ff7788986b7cd0ac442f31d750"
+            }
+          }
         },
         {
           "local_path": null,
@@ -1278,7 +1326,7 @@
           "plan_effective_date": null,
           "version": "ZA Insure HK EN 223035",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "external",
           "fields": [
             "source_urls[1]"
@@ -1293,8 +1341,8 @@
       "name": "ZA 自願醫保",
       "category": "medical-registry",
       "review_state": "registry-reviewed-with-disclosures",
-      "checked_at": "2026-12-26",
-      "changes": "按政府及 ZA 撤銷註冊通知保留歷史查閱，新增 2022 稅項、2023 醫院定義及 19 個條款原文定位；通知第 7 題的公司續保表與政府存檔相同。中英逐格覆核 100 個年齡、男女 200 個年費，桌面及手機實點 244 次，含全部年齡。見 docs/review/2026-12-26-za-vhis.md。",
+      "checked_at": "2026-12-28",
+      "changes": "按政府及 ZA 撤銷註冊通知保留歷史查閱，新增 2022 稅項、2023 醫院定義及 19 個條款原文定位；通知第 7 題的公司續保表與政府存檔相同。中英逐格覆核 100 個年齡、男女 200 個年費，桌面及手機實點 244 次，含全部年齡。見 docs/review/2026-12-26-za-vhis.md。 2026-12-28：再查政府名冊、公司撤銷通知及第7題連結，官網通知正文一致。政府及公司中英文歷史費表各100個年齡、200個年費值相同，按中文第54歲和英文第61歲的分頁核對，桌面及手機實點244處；費表僅供歷史查閱，不作新售或現行續保報價。",
       "limits": "2026-07-17 政府停更，只供現有保單續保。公司未列費表生效日；22 歲舊宣傳案例並不符合標準表，未採用；個別續保金額及批註須另核。",
       "registry_sha256": "faf5f744c2fd1fc0f329b72a27b76944ad23dbcbb07064509385598a258c9edf",
       "plan_name": "ZA 自願醫保",
@@ -1313,8 +1361,8 @@
       "certifications": {
         "S00045": {
           "review_state": "registry-reviewed-with-disclosures",
-          "checked_at": "2026-12-26",
-          "changes": "按政府及 ZA 撤銷註冊通知保留歷史查閱，新增 2022 稅項、2023 醫院定義及 19 個條款原文定位；通知第 7 題的公司續保表與政府存檔相同。中英逐格覆核 100 個年齡、男女 200 個年費，桌面及手機實點 244 次，含全部年齡。見 docs/review/2026-12-26-za-vhis.md。",
+          "checked_at": "2026-12-28",
+          "changes": "按政府及 ZA 撤銷註冊通知保留歷史查閱，新增 2022 稅項、2023 醫院定義及 19 個條款原文定位；通知第 7 題的公司續保表與政府存檔相同。中英逐格覆核 100 個年齡、男女 200 個年費，桌面及手機實點 244 次，含全部年齡。見 docs/review/2026-12-26-za-vhis.md。 2026-12-28：再查政府名冊、公司撤銷通知及第7題連結，官網通知正文一致。政府及公司中英文歷史費表各100個年齡、200個年費值相同，按中文第54歲和英文第61歲的分頁核對，桌面及手機實點244處；費表僅供歷史查閱，不作新售或現行續保報價。",
           "limits": "2026-07-17 政府停更，只供現有保單續保。公司未列費表生效日；22 歲舊宣傳案例並不符合標準表，未採用；個別續保金額及批註須另核。",
           "registry_sha256": "faf5f744c2fd1fc0f329b72a27b76944ad23dbcbb07064509385598a258c9edf",
           "plan_name": "ZA 自願醫保",
@@ -1338,7 +1386,7 @@
           "plan_effective_date": null,
           "version": "ZA 自願醫保 ZH 20230309",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1364,7 +1412,7 @@
           "plan_effective_date": null,
           "version": "ZA VHIS EN 20230309",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1390,7 +1438,7 @@
           "plan_effective_date": null,
           "version": "S00045 EN",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1413,7 +1461,7 @@
           "plan_effective_date": null,
           "version": "醫院定義補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "vhis-supplements.json:S00045-01-000-01"
@@ -1436,7 +1484,7 @@
           "plan_effective_date": null,
           "version": "2023-04-01 Hospital",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1456,7 +1504,7 @@
           "plan_effective_date": null,
           "version": "稅項補充",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "vhis-supplements.json:S00045-01-000-01"
@@ -1479,7 +1527,7 @@
           "plan_effective_date": null,
           "version": "2022-03-01 VAT / GST",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1499,7 +1547,7 @@
           "plan_effective_date": null,
           "version": "S00045 歷史費表 TC",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1520,7 +1568,7 @@
           "plan_effective_date": null,
           "version": "S00045 歷史費表 EN",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1541,7 +1589,7 @@
           "plan_effective_date": null,
           "version": "S00045 歷史費表 EN",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1562,7 +1610,7 @@
           "plan_effective_date": null,
           "version": "ZA VHIS EN Banca 202405",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1585,7 +1633,7 @@
           "plan_effective_date": null,
           "version": "VS1-001-TC 銀行版 202405",
           "role": "brochure",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1602,13 +1650,13 @@
           "local_path": null,
           "official_url": "https://cdn.zaticdn.com/if/ipage/prd/data/agreement/zh_HK/1002538.html",
           "source_url": "https://bank.za.group/agreement/html/zh_HK/1002538",
-          "sha256": "b3fd0a651f6f130671256eb68937e07b253e55c9de14439b4da8a55e5b32f811",
+          "sha256": "bf8b434318b18d017846056cfb8cb64574633f4bd6fe692f08fe849f484aa8dc",
           "cert": null,
           "effective_date": null,
           "plan_effective_date": null,
           "version": "ZA 自願醫保更新通知 1002538",
           "role": "web",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "official-comparison-only",
           "fields": [
             "certifications.S00045"
@@ -1626,7 +1674,7 @@
           "plan_effective_date": "2021-05-21",
           "version": "S00045-01-000-01",
           "role": "policy",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "vhis-plans.json:S00045-01-000-01.plan_doc_url",
@@ -1679,7 +1727,7 @@
           "plan_effective_date": "2021-05-21",
           "version": "S00045-01-000-01",
           "role": "premium",
-          "checked_at": "2026-12-26",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "vhis-anchors/S00045.json:S00045-01-000-01",

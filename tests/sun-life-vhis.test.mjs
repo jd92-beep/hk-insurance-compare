@@ -94,7 +94,11 @@ test('Prestige in the high-end directory keeps the same clauses and directly lin
   assert.equal(p.coverage.length, 47);
   assert.equal(p.exclusions.length, 14);
   assert.deepEqual(p.key_terms, product.key_terms.filter(t => t.startsWith('永明港卓越醫療保 F00063：')));
-  assert.equal(p.key_terms.length, 21);
+  assert.equal(p.key_terms.length, 22);
+  assert.match(p.coverage[3].limit, /澳洲、新西蘭/);
+  assert.match(p.key_terms[21], /只列部分合資格醫院/);
+  assert.ok(p.citations.some(c => c.claim_field === 'key_terms[21]' && c.page === 1 && /mainland-hospitals/.test(c.url)));
+  assert.deepEqual(p.exclusions, product.exclusions.filter(x => x.startsWith('永明港卓越醫療保 F00063：')));
   assert.match(p.key_terms[20], /同時或在受保人死亡後14天內死亡.*先於受保人身故處理/);
   assert.ok(p.citations.some(c => c.claim_field === 'key_terms[20]' && c.page === 35 &&
     /vhis-f00063-01-000-01-zh\.pdf#page=35$/.test(c.url) &&
@@ -127,4 +131,35 @@ test('Prestige in the high-end directory keeps the same clauses and directly lin
   assert.equal(wordingAnchor('F00063-01-000-01', item.pricePlanSource, undefined, 30), null);
   const price = premiumAnchor(proofs('F00063'),item.priceCertificate,item.priceSource,30);
   assert.equal(n(price.rates[0]),item.numericPrice);
+});
+
+test('Sun Life: distinguish approval, designated hospital eligibility and the Prestige exception', () => {
+  for (const code of ['F00063', 'F00066']) {
+    const terms = product.key_terms.filter(item => item.includes(code + '：'));
+    const condition = terms.find(item => item.includes('內地就醫'));
+    assert.match(condition, /未事前獲批.*標準表.*名單內醫院按本計劃賠/);
+    if (code === 'F00063') assert.match(condition, /第2\(d\)節.*普通部或貴賓部.*明訂例外/);
+    else assert.match(condition, /未列三甲醫院私人病房例外/);
+    const list = terms.find(item => item.includes('只列部分合資格醫院'));
+    assert.match(list, /理賠時核實/);
+    const source = product.citations.find(c => c.claim_summary === list && c.quote.includes('核實該醫院資格'));
+    assert.equal(source.page, 1);
+    assert.match(source.url, /sun-life-mainland-hospitals-.*\.pdf#page=1$/);
+  }
+});
+
+test('Sun Life: theatre and anaesthesia fees require a payable surgeon fee; separately charged devices are not theatre fees', () => {
+  const matched = product.coverage.filter(c => /^(手術室費|麻醉科醫生費)/.test(c.item));
+  assert.equal(matched.length, 10);
+  for (const row of matched) {
+    const key = 'coverage[' + product.coverage.indexOf(row) + ']';
+    const quotes = product.citations.filter(c => c.claim_field === key).map(c => c.quote).join('').replace(/\s/g, '');
+    assert.match(row.limit, /須外科醫生費可獲賠償/);
+    assert.match(quotes, /外科醫生費可獲賠償/);
+    if (row.item.startsWith('手術室費')) {
+      assert.match(row.limit, /按雜項開支處理/);
+      assert.match(quotes, /額外手術用具/);
+    }
+    if (/F00026|S00018/.test(row.limit)) assert.match(row.limit, /上限.*35%/);
+  }
 });

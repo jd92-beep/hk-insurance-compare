@@ -6,6 +6,7 @@ import { premiumExamples } from "../src/lib/premium-sample.ts";
 import { premiumSourceLinks } from "../src/lib/premium-source-links.ts";
 import { rankHomeProducts } from "../src/lib/homeRanking.ts";
 import { evidenceEntries } from "../src/lib/pdf-evidence.ts";
+import { externalCoverageReferences } from "../src/lib/external-coverage.ts";
 
 const p = JSON.parse(readFileSync(new URL("../public/data/insurance-data.json", import.meta.url))).products.find(row => row.id === "home-qbe");
 const tiers = comparableTiers(p);
@@ -72,4 +73,32 @@ test("QBE Home Plus: no landlord pet/helper cover, separate daily limit and temp
   stale.coverage[4].limit = 'unknown';
   assert.equal(rankHomeProducts([stale], "owner")[0].rows.find(row => row.evidence?.id === "lodging").points, null);
   assert.equal(rank("landlord").rows.find(row=>row.evidence?.id==="default").points,15);
+});
+
+test("QBE Home Plus: a partial claim may restore limits at extra cost; section exhaustion and excluded events are separate", () => {
+  const i = p.key_terms.findIndex(t => t.includes("恢復至損失前水平"));
+  assert.notEqual(i, -1);
+  for (const tier of tiers) {
+    const term = scopePlanText(p.key_terms[i], tier, tiers, "term");
+    assert.match(term.text, /可按索償金額及剩餘保期加收保費.*用盡該部保額則不恢復.*全損.*第1部事故6、7及12.*第4部.*第5部/);
+  }
+  const sources = p.citations.filter(c => c.claim_field === "key_terms[" + i + "]");
+  assert.ok(sources.every(c => c.page === 39 && c.url.includes("hpkhpq")));
+  const quotes = sources.map(c => c.quote).join("").replace(/\s/g, "");
+  assert.match(quotes, /automaticallyreinstate.*fullyexhausted.*additionalPremium.*constructivetotalloss.*Events6,7and12.*Section4.*Section5/i);
+  assert.ok(p.citations.some(c => c.url === p.official_buy_url && c.quote.includes("樓齡50年") && c.claim_summary.includes("樓齡50年")));
+});
+
+test("QBE's online limits remain web evidence, not a policy cap or a promise of acceptance", () => {
+  const entries = evidenceEntries(p);
+  const primary = entries.find(e => e.kind === "coverage" && e.item === "自選指定個人貴重物品");
+  const extra = externalCoverageReferences(p, primary, entries);
+  assert.equal(extra.length, 1);
+  assert.equal(extra[0].url, p.official_buy_url);
+  assert.equal(extra[0].page, null);
+  assert.match(extra[0].quote, /網上申請.*600,000/);
+  const age = p.citations.find(c => c.quote.includes("2,401 平方呎"));
+  assert.equal(age.url, p.official_buy_url);
+  assert.match(age.claim_summary, /50年或以下.*50年以上.*剛好50年請先確認/);
+  assert.ok(p.citations.some(c => c.claim_field === age.claim_field && c.page === 17));
 });

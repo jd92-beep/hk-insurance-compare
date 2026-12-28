@@ -3,6 +3,29 @@ import { PDF_DOCUMENT_HASHES } from "./generated/pdf-manifest.ts";
 import spacing from "./generated/pdf-display-spacing.json" with { type: "json" };
 import { pdfDisplayFingerprint } from "./pdf-fingerprint.ts";
 
+// ZA uses an embedded font that extracts the printed digits as CJK glyphs.
+// Only correct verified excerpts for this precise file and page; PDF.js must
+// still match the unmodified, signed quotation, even for a partial excerpt.
+const ZA_CANCER = "/docs/brochures/za-hk-cancer-protection-summary-tc.pdf";
+const ZA_CANCER_SHA = "afb94bdc4008dc3e24a2e3232a7a3e6b54cac35f20fac2763a572a5970eb733d";
+const ZA_LIFE = "/docs/brochures/cdn-product_20brochure_20-_20za_20life-tc.pdf";
+const ZA_LIFE_SHA = "153292c2ac7634e9b49f42f6b4a01a42275f9b61e18b0eb90171276615ef296c";
+const ZA_LIFE_ROWS: Readonly<Record<string, number>> = {
+  "7ec2c32521126629": 1, // per-policy minimum, four per-person age bands
+  "d7adae825aa6a20f": 3, // original full excerpt includes grace period and age at termination
+  "eb1ed624f0052f9": 4, // cooling-off period
+  "1df12a413bc74c2": 1, // a bullet between two premium clauses
+};
+
+function zaLifeDisplay(text: string, page: number, raw: string): string {
+  if (ZA_LIFE_ROWS[pdfDisplayFingerprint(ZA_LIFE, ZA_LIFE_SHA, page, raw)] !== page ||
+      !raw.includes(text) || raw.indexOf(text) !== raw.lastIndexOf(text)) return text;
+  return text.replace(/歲俸:/gu, "歲¹：").replace(/俸上一次生日/gu, "¹ 上一次生日")
+    .replace(/[俷-俽俿]/gu, char => String(char.charCodeAt(0) - 0x4ff7))
+    .replace(/[\uf09f\uf0b7]/gu, "\n• ")
+    .replace(/(?=最高保額|(?:18|46|56|61)‒\d\d歲|¹ 上一次生日)/gu, "\n").trimStart();
+}
+
 const AVO_HOME = "/docs/brochures/avo-home-hom-o-policy-zh.pdf";
 const AVO_HOME_SHA = "d61d46f7a73d0cf1f8b6054a9940ee020ea644b924885f99b465f86124b8c194";
 // The same extracted glyph 閱 means three different things on these pages.
@@ -63,6 +86,13 @@ export function displayWithReviewedSpacing(text: string, source: string | undefi
 }
 
 export function reviewedQuoteDisplay(text: string, source: string | undefined, page: number | null | undefined, rawQuote: string): string {
+  if (page === 1 && (source === ZA_CANCER || source === ZA_CANCER + "#page=1") &&
+      PDF_DOCUMENT_HASHES[ZA_CANCER] === ZA_CANCER_SHA && rawQuote.includes(text) &&
+      pdfDisplayFingerprint(ZA_CANCER, ZA_CANCER_SHA, page, rawQuote) === "45278ca1d8b3f546") {
+    return text.replace("\uf09f", "\n• ");
+  }
+  if (page && (source === ZA_LIFE || source === ZA_LIFE + "#page=" + page) && PDF_DOCUMENT_HASHES[ZA_LIFE] === ZA_LIFE_SHA &&
+      /[俷-俽俿\uf09f\uf0b7]/u.test(rawQuote)) return zaLifeDisplay(text, page, rawQuote);
   // The signed F00024 locator extends into heading III for uniqueness.
   // Display the same coinsurance cell as its reviewed highlight, not the next heading.
   const healthPartner = "/docs/brochures/vhis-f00024-01-000-03-zh.pdf";

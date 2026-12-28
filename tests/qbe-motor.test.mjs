@@ -73,3 +73,17 @@ test("MOTORDIR: bilingual limits and service conditions stay with the applicable
     assert.match(entry.review.source, /MVAQMV-Q-2026/);
   }
 });
+
+test("MOTORDIR: sea transit in Hong Kong is not a cross-border liability option; loading is not cargo cover", () => {
+  for (const tier of tiers) {
+    const terms = p.key_terms.map(s => scopePlanText(s, tier, tiers, "term")?.text);
+    assert.ok(terms.some(s => s?.includes("香港領海")));
+    assert.ok(terms.some(s => /裝卸貨物.*公路或大道.*並非貨運保險.*除外/.test(s)));
+  }
+  assert.equal(read("廣東省", 0), "不包括");
+  for (const i of [1, 2]) assert.match(read("廣東省", i), /自選.*香港.*批註.*不代表跨境第三者責任/);
+  const refs = p.citations.filter(c => c.claim_summary.includes("並非貨運保險"));
+  assert.deepEqual(refs.map(c => c.page), [16, 17, 17]);
+  assert.match(refs[1].quote, /裝卸貨物/);
+  assert.match(refs[2].quote, /信託.*保管或管控/);
+});

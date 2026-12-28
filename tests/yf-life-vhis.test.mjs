@@ -157,3 +157,39 @@ test('medical accident: review both onset deadline and disability duration for e
       c.quote.includes('無間斷地持續六') && c.url.split('#')[0] === row.source_url.split('#')[0]));
   }
 });
+
+test('YF Life: all 23 levels retain their own day-service room and cancer consultation clauses', () => {
+  for (const [prefix, part] of [['病房及膳食（', '合資格住宿及膳食費'], ['訂明非手術癌症治療（', '合資格專科門診費']]) {
+    const sources = new Set();
+    product.coverage.forEach((c, i) => {
+      if (!c.item.startsWith(prefix)) return;
+      const source = c.source_url.split('#')[0];
+      sources.add(source);
+      assert(c.limit.includes(part), c.item);
+      const fee = part.includes('專科');
+      assert(product.citations.some(x => x.claim_field === 'coverage[' + i + ']' && x.url.split('#')[0] === source &&
+        x.page === (fee ? (c.item.includes('S00025') ? 18 : 19) : 17) &&
+        x.quote.includes(fee ? '專科醫生門診收費' : '醫院就其住宿及膳食')), c.item);
+    });
+    assert.equal(sources.size, 23);
+  }
+  for (const i of [27,44,66]) assert.match(product.key_terms[i], /重算.*即時.*退回差額/);
+  for (const i of [7,22,39,60]) assert.match(product.key_terms[i], /無權單憑.*重新核保/);
+});
+
+test('YF Life: 2026 Q4 offer percentages do not cross tiers or apply to renewal-only plans', async () => {
+  const { comparableTiers, scopePlanText } = await import('../src/lib/plan-scope.ts');
+  const tiers = comparableTiers(product);
+  assert.equal(tiers.length, 4);
+  for (const [i, tier] of tiers.entries()) {
+    const terms = product.key_terms.map(s => scopePlanText(s,tier,tiers,'term')?.text)
+      .filter(s => s?.includes('2026年第四季')).join(' ');
+    if (i === 1) assert.equal(terms, '');
+    else {
+      const rate = i === 2 ? 10 : 20;
+      assert(terms.includes('各減' + rate + '%') && !terms.includes('各減' + (30-rate) + '%'));
+      assert.match(terms, /2027年1月4日下午5時30分.*2027年3月31日.*繳首期保費及徵費/);
+      assert.match(terms, /轉換.*移後生效日期.*同類計劃/);
+    }
+  }
+});

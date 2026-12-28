@@ -166,3 +166,28 @@ test("secondary policy copy uses its own pages, not the companion official broch
     assert.deepEqual(check({...record,document_url:other,comparison_link:{...link,url:other}}), {});
   }
 });
+
+test("Chubb: a verified MyHomeGuard comparison PDF is neither a current policy nor an issuer source", () => {
+  const key = "/docs/brochures/chubb-hk-mhg-wording-092022-distributor.pdf";
+  const companion = "/docs/brochures/chubb-mhg-brochure-2022-revamp.pdf";
+  const sha = "85a602a5746814fbd0b3f89644ed8e2d2e8591052e2bddf399ef48a01758f5a1";
+  const source = "https://www.chubb.com/content/dam/chubb-sites/chubb-com/hk-en/personal/home-insurance/documents/pdf/mhg-brochure-2022-revamp-agent-version_20220928.pdf";
+  const url = "https://www.sunflowervip.com/uploads/20221102/fe1c86713bab9ecfd8a61868d555b0c9.pdf";
+  const check = (copy, official, matching = true) => {
+    const link = { sha256:sha, source:official, url:copy, checked_at:"2026-12-28" };
+    const records = {
+      [key]:make({ sha256:sha, status:"distributor-copy-checked-against-issuer", source_url:official, document_url:copy, checked_at:link.checked_at, comparison_link:link }),
+      ...(matching ? { [companion]:make({ document_url:official }) } : {}),
+    };
+    return buildComparisonCopies(buildIndex({[key]:sha,[companion]:a},records),records);
+  };
+  assert.equal(officialPdfSource(key), null);
+  assert.equal(check(url, source)[key]?.url, url);
+  assert.equal(comparisonPdfCopy(key, 8, sha)?.url, url + '#page=8');
+  assert.equal(comparisonPdfCopy(key + '#page=6', 8, sha), null);
+  assert.equal(comparisonPdfCopy(key, 8, b), null);
+  assert.deepEqual(check(url, source, false), {});
+  assert.deepEqual(check(url, source.replace('agent-version', 'unrelated')), {});
+  for (const other of [url + '?copy=1', url.replace('20221102', '20221103'), url.replace('.com', '.com.example.org')])
+    assert.deepEqual(check(other, source), {});
+});

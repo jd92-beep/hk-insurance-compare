@@ -107,6 +107,12 @@ function comparisonHost(doc, source) {
     return publisher === 'www.allianz-travel.com.hk' &&
       /^\/moneyhero\/strapi-uploads\/[A-Za-z0-9_-]+\.pdf$/i.test(doc.pathname);
   }
+  if (publisher === 'www.chubb.com') {
+    // Only the reviewed MyHomeGuard pair: this is the distributor's
+    // September 2022 specimen, not the policy for a new application.
+    return source.href === 'https://www.chubb.com/content/dam/chubb-sites/chubb-com/hk-en/personal/home-insurance/documents/pdf/mhg-brochure-2022-revamp-agent-version_20220928.pdf' &&
+      doc.href === 'https://www.sunflowervip.com/uploads/20221102/fe1c86713bab9ecfd8a61868d555b0c9.pdf';
+  }
   if (publisher === 'www.bupaglobal.com') {
     return ['docs.navigator-insurance.com', 'www.insudoc.com'].includes(doc.hostname) && /^\/dl\/\d+\.pdf$/.test(doc.pathname);
   }

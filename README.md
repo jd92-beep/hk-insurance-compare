@@ -31,7 +31,7 @@ npm run preview
 
 ## 保單及資料覆核
 
-[覆核輪次及進度](docs/maintenance/review-rounds.md) · [第十八輪保泰、保柏、中國人壽（海外）及中國太平保險覆核](docs/review/2026-12-28-round-18.md) · [資料分檔及發佈排查](docs/maintenance/catalogue-delivery.md) · [第二輪結果及限制](docs/review/2026-12-26-round-2.md) · [逐間保險公司覆核](docs/review/2026-12-19-sequential-audit.md) · [按公司查保單及日期](docs/maintenance/policies/README.md) · [更新及版本比對方法](docs/maintenance/policy-register.md) · [收費、轉介及贊助披露](docs/maintenance/operator-disclosure.md)。
+[覆核輪次及進度](docs/maintenance/review-rounds.md) · [第十九輪中國太平人壽、周大福人壽、安達、安達人壽、信諾、大新及 DirectAsia覆核](docs/review/2026-12-28-round-19.md) · [資料分檔及發佈排查](docs/maintenance/catalogue-delivery.md) · [第二輪結果及限制](docs/review/2026-12-26-round-2.md) · [逐間保險公司覆核](docs/review/2026-12-19-sequential-audit.md) · [按公司查保單及日期](docs/maintenance/policies/README.md) · [更新及版本比對方法](docs/maintenance/policy-register.md) · [收費、轉介及贊助披露](docs/maintenance/operator-disclosure.md)。
 
 維護者有完整、獲准用於核對的私有原件時，按索引放入本機 `public/docs/brochures/`（Git 忽略），使用 `npm run dev`。請勿把這個資料夾加入 Git 或複製到公開部署。索引的本機路徑是核查鍵，不代表網站提供檔案。使用 Python 3.12、PyMuPDF 1.26.7 及 lockfile 指定版本。每次先查官方產品、銷售狀態與實際適用條款，更新頁碼／逐字引文及驗證畫面；不能只更改日期或指紋。
 

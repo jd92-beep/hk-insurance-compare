@@ -308,3 +308,24 @@ test('Every labelled Avo household limit, term and exclusion keeps the full cond
     assert.equal(values(p, '出租業主計劃：只限承按人；' + other + ' HK$20,000')[2], '只限承按人');
   }
 });
+
+test('VHIS: a renewal-only directory label does not detach the certificate’s exclusions', () => {
+  const p = get('medical-chow-tai-fook-life');
+  const head = '「樂康保」醫療保障計劃 F00021：';
+  const limit = '合資格雜費；不包括(i)訂明診斷成像';
+  const rows = values(p, head + limit, 'coverage');
+  assert.deepEqual(rows, [null, '合資格雜費。不包括(i)訂明診斷成像', null, null, null]);
+  for (const extra of ['HK$50,000', '每次 HK$500', '不適用於 F00037-01-000-03']) {
+    assert.deepEqual(values(p, head + limit + '；' + extra, 'coverage'), rows);
+  }
+  assert.ok(values(p, head.replace('F00021', 'F00064') + limit, 'coverage').every(v => !v));
+  assert.equal(values(p, head + '年繳HK$500；HK$600', 'premium')[1], '年繳HK$500');
+});
+
+test('VHIS: a directory certificate badge keeps the discharge restriction without a second plan', () => {
+  const p = get('medical-dah-sing');
+  const text = p.coverage[3].limit;
+  assert.match(values(p, text, 'coverage')[0], /麻醉及氧氣等.*藥物限供其後4星期/);
+  assert.deepEqual(values(p, text + '；F00037：HK$50,000', 'coverage'), values(p, text, 'coverage'));
+  assert.ok(values(p, text.replace('S00019：','S00018：'), 'coverage').every(v => !v));
+});

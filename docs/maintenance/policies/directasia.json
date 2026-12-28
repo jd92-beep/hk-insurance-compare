@@ -8,9 +8,9 @@
       "name": "DirectAsia 私家車保險（香港舊品牌）",
       "category": "motor",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-24",
-      "changes": "香港舊承保人改為豐亞保險（香港）有限公司。公司註冊處2013及2017原件以編號1381337連起，釐清2016-08-31香港公司出售及2017-06-01改名立橋，唔代表牌照撤銷。修正減少動態模式下橫向PDF文字層定位偏差。",
-      "limits": "封存香港舊品牌。已核對兩份公司名單，保監局名冊及年報另按官方索引查閱，並非香港歷史車保條款。未取回原保單、附表或費率，不採用新加坡同名計劃或立橋現售價。",
+      "checked_at": "2026-12-28",
+      "changes": "香港舊承保人改為豐亞保險（香港）有限公司。公司註冊處2013及2017原件以編號1381337連起，釐清2016-08-31香港公司出售及2017-06-01改名立橋，唔代表牌照撤銷。修正減少動態模式下橫向PDF文字層定位偏差。 2026-12-28：重新核對公司註冊處兩份名單，分清2013年更名、2016年出售及2017年再更名。保監局授權類別不證明特定車保仍在售。",
+      "limits": "封存香港舊品牌。已核對兩份公司名單，保監局名冊及年報另按官方索引查閱，並非香港歷史車保條款。未取回原保單、附表或費率，不採用新加坡同名計劃或立橋現售價。 2026-12-28：兩份名單重新下載雜湊相符。保監局三份資料以公開索引對照，未重取當年保單或費率，保持封存及禁用報價。",
       "status": "archived",
       "version": "未取得香港舊私家車保單。公司名單日期只供識別歷史承保人。",
       "canonical_product_id": null,
@@ -20,7 +20,7 @@
       ],
       "premium_examples": [],
       "certifications": {},
-      "catalogue_sha256": "3151b7c44383341c54567da4a96696caa2385228c59855e767554ec63a3dcc77",
+      "catalogue_sha256": "03fffb20f3c6a924b10fa4f3a6fdebab40db53b7a86551cf1583886fdc30cb41",
       "field_hashes": {
         "id": "bb78ce04e81caa962e0f42bbe6f2447b2e36a53f8bb1b0caa0459bfeb4c94521",
         "category": "a2a729a161e62a2abe07c8706516055962d8a6b234e8d45c1f17657a76ef69b7",
@@ -37,11 +37,11 @@
         "insurer_zh": "c113c65d7a752b0647696de6d2909f9c44b1ca5f9f46a4fdaf074af415f5b7ed",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "record_status": "755fa0b108c82d33e224d3866283218cc2acb6d675e2111fe650ffa5f2c7ec58",
-        "review_notes": "933021970cef6a00e61c1b5aa1c028d18375dfe21be8166f8b1127993fd060a3",
+        "review_notes": "6488aec1d38ae3be20f8578debcb676694deb572e4436953dfd272a98cf043c7",
         "source_document_version": "e461cab30b670314c6c4853e3ee5afcff7d1e498339776be0ef3f28e060e379a",
         "note": "b40bd2df25380bd8d514efd8fa6363ae83f3a91e94b3acf36e4e2ba2e4dc5dc7",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "2555481c39ab507c460d2dd94ce43839b4aa27481cd0bafeb34db453b4ae9803"
+        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
       },
       "documents": [
         {
@@ -54,7 +54,7 @@
           "plan_effective_date": null,
           "version": "公司註冊處週報 2013-01-07 · 634",
           "role": "other",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "coverage[0]",
@@ -68,7 +68,7 @@
             "coverage[0]": {
               "page": 57,
               "target": "香港歷史承保人",
-              "record_sha256": "5cdf18a1e59e8677c8f1aea9972f7605cc1e4ae00a1108eafd62665efee11a8d"
+              "record_sha256": "a964679690dc76709c12d33241b14aec509e9350bffc5e2b5466b41cc9955e4a"
             }
           }
         },
@@ -82,7 +82,7 @@
           "plan_effective_date": null,
           "version": "公司註冊處週報 2017-06-05 · 2037",
           "role": "other",
-          "checked_at": "2026-12-24",
+          "checked_at": "2026-12-28",
           "source_status": "matches-current-official-link",
           "fields": [
             "citations[2]",

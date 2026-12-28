@@ -124,3 +124,27 @@ test('Cigna: all annual/monthly age and smoking selections agree with published 
     }
   }
 });
+
+test("Cigna: referral and upgrade conditions stay attached to the applicable contracts", () => {
+  const rows = vhisLevelRows(product);
+  assert.equal(rows.length, 10);
+  assert.equal(product.exclusions.filter(s => s.includes("尚未經當地認可機構批准")).length, 3);
+  assert.ok(product.key_terms.some(s => s.includes("每名受保人在信諾自願醫保系列只可投保一份")));
+  for (const { cert } of rows) {
+    const find = label => product.coverage.find(c => c.item === label + "（" + cert + "）");
+    const specialist = find("專科醫生費");
+    const imaging = find("訂明診斷成像檢測");
+    assert.match(specialist.limit, /住院期間.*主診註冊醫生書面建議.*另一名專科醫生/);
+    assert.match(imaging.limit, /主診註冊醫生書面建議.*住院期間或日症設施/);
+    for (const c of [specialist, imaging]) {
+      const field = "coverage[" + product.coverage.indexOf(c) + "]";
+      assert.ok(product.citations.some(s =>
+        s.claim_field === field && s.quote.includes("主診註冊醫生的書面建議") &&
+        s.url.split("#")[0] === c.source_url.split("#")[0]), cert);
+    }
+    if (!cert.startsWith("F00016")) continue;
+    const upgrade = find("較高級別病房");
+    assert.match(upgrade.limit, /醫院或主診註冊醫生簽署.*無相等房級/);
+    assert.equal(find("每年保障限額").limit.match(/港元自付費/g)?.length, 1);
+  }
+});

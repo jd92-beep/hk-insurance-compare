@@ -21,6 +21,7 @@ test("Hong Kong DirectAsia: one company number across two names, not a new polic
   assert.match(docs[1].quote, /138133701-06-2017.*立橋保險有限公司/);
   assert.ok(entries.some(e => externalPageCue(e)?.phrase === "Motor Vehicle Liability"));
   assert.match(p.note, /並非車保條款/);
+  assert.match(p.coverage[0].limit, /1381337.*2013年1月4日改名.*不是車保生效日/);
 });
 
 test("Historical brand must never quote new Well Link or Singapore vehicle premiums", () => {

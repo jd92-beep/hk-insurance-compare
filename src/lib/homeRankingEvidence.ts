@@ -55,7 +55,9 @@ const hsbcHome = [
 const dahHome = [
   pdf("contents", "每年 HK$1,200,000；一般家居財物每件／每組 HK$120,000。", dah, 12, 1_200_000),
   pdf("liability", "業主或住客法律責任每年 HK$12,000,000，連伸延及相關法律費用共用。", dah, 12, 12_000_000),
-  pdf("lodging", "每年 HK$60,000，每日 HK$2,000；指定受保事故令居所不宜住，同次意外不能兼取租金損失。", dah, 12, 2_000),
+  { ...pdf("lodging", "臨時居所每年 HK$60,000，每日 HK$2,000。", dah, 12, 2_000),
+    requires: ["住宿條件"] },
+  pdf("住宿條件", "因受保意外致居所損毀並經公司判斷不宜住，按實際必需合理開支賠償。同一意外不能兼取租金損失。", dah, 14),
 ];
 const msigHome = [
   pdf("contents", "每年 HK$1,000,000，普通家居財物每件／套／系列 HK$100,000。", msig, 4, 1_000_000),
@@ -93,7 +95,8 @@ const prudentialHome = [
 const chubbHome = [
   pdf("contents", "計劃C家居物品每保單年度 HK$1,000,000，唔計 DIY Plan 可選上限。", chubb, 4, 1_000_000),
   pdf("每件或每套", "一般物品每件或每套最高 HK$100,000；指定物品另有較低上限。", chubb, 4),
-  pdf("liability", "個人責任 HK$10,000,000。", chubb, 4, 10_000_000),
+  pdf("liability", "計劃C個人責任最高 HK$10,000,000，須對第三者意外傷亡或財物損毀負法律責任。", chubb, 4, 10_000_000),
+  pdf("法律責任", "英文冊列第三者意外身故、受傷或財物受損，唔係所有意外自動有賠償。", chubb, 7),
   pdf("lodging", "額外住宿開支最高 HK$20,000；未證實同一口徑每日上限。", chubb, 4),
 ];
 const libertyHome = [
@@ -243,8 +246,11 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
       pdf("僱員受傷", "第二節不保僱員身體損傷，不能當作家傭僱員補償。", dah, 17),
     ] },
     landlord: { plan: "樂加家 · 計劃C（出租業主）", rows: [
-      pdf("rent-loss", "已有付租租客，按受保意外後修復期間嘅租金損失，每年最高 HK$60,000、每日 HK$2,000；唔係欠租保障。", dah, 12, 60_000),
-      pdf("damage", "付租租客蓄意破壞家居財物且被起訴，每年 HK$60,000，每件／組 HK$6,000；唔計自選樓宇。", dah, 12, 60_000),
+      { ...pdf("rent-loss", "租金損失每年最高 HK$60,000、每日 HK$2,000。", dah, 12, 60_000),
+        requires: ["租金條件"] },
+      pdf("租金條件", "受保意外時須有付租租客居住，賠修復期間嘅租金損失，唔保欠租。同一意外不能兼取臨時住宿費。", dah, 14),
+      { ...pdf("damage", "租客蓄意破壞家居財物每年 HK$60,000，每件／組 HK$6,000；唔計自選樓宇。", dah, 12, 60_000),
+        requires: ["起訴條件"] },
       pdf("liability", "業主或住客每年 HK$12,000,000，連伸延及相關法律費用共用。", dah, 12, 12_000_000),
       pdf("起訴條件", "付租租客須已在法庭被起訴，公共空間內嘅家居財物除外。", dah, 14),
       pdf("出租限制", "居所或部分出租嘅盜竊損失另有除外，唔等於租客蓄意破壞。", dah, 16),
@@ -359,6 +365,7 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
     tenant: { plan: "我的家居保險 · 計劃C（租客）", rows: [
       ...chubbHome,
       pdf("tenant", "小冊子明確列明適用於租客；未核到業主裝置財物或租客對業主責任嘅指定保障。", chubb, 2),
+      pdf("租客身分", "09/2022 中介存檔：受保人定義排除與投保業主訂立租約嘅租客。唔好假設業主保單連租客一齊保，須核對現行條款。", chubbArchive, 8),
     ] },
     pet: { plan: "我的家居保險 · 計劃C", rows: [
       pdf("動物引致損失", "小冊子將家居或野生動物引致嘅損失列入主要不保，唔等於所有寵物相關保障均不保。", chubb, 5),
@@ -375,7 +382,8 @@ export const HOME_EVIDENCE: Readonly<Record<string, Partial<Record<HomeScenarioI
       pdf("空置限制", "09/2022 中介存檔：建築物連續空置逾90日屬該節不保，另有逾30日通知條件。", chubbArchive, 18, undefined, true),
     ] },
     leaks: { plan: "我的家居保險 · 計劃C（高樓）", rows: [
-      pdf("excess", "高樓家居物品固定管道漏水等，自負 HK$1,500 或評定損失10%（較高者），例子為 HK$1,500。矮房 HK$2,000 起。", chubb, 5, 1_500),
+      pdf("excess", "高樓家居物品的受保水損，自負 HK$1,500 或評定損失10%（較高者），例子為 HK$1,500。矮房 HK$2,000 起。", chubb, 5, 1_500),
+      pdf("固定管道", "中文用「漏水」，英文列固定喉管爆裂，不能由自負額推斷一般滲漏受保。", chubb, 9),
     ] },
   },
   "home-liberty": {

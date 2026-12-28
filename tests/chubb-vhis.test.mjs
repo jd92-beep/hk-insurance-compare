@@ -10,7 +10,7 @@ import { findQuoteHighlights, evidenceEntries, resolveEvidenceFromEntries } from
 import { chubbPolicyReferences } from '../src/lib/chubb-policy-notes.ts';
 import { vhisLevelRows } from '../src/lib/vhis-levels.ts';
 import { flattenProductsForPriceSort, extractItemPrice } from '../src/lib/price-sorting.ts';
-import { comparableTiers } from '../src/lib/plan-scope.ts';
+import { comparableTiers, scopePlanText } from '../src/lib/plan-scope.ts';
 import { flexiAt, standardAt } from '../src/lib/vhis-premium.ts';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
@@ -283,4 +283,35 @@ test('Chubb home-care notice exposes six exact links and fails closed when a sou
     assert.doesNotMatch(fallback, /同等效力/);
     incomplete.delete('homeCare'); assert.equal(render(incomplete),'');
   } finally { await vite.close(); }
+});
+
+test('Chubb Life: annual fallback rows retain the amount and exceptions when only F00056 is selected', () => {
+  const tiers = comparableTiers(product);
+  const selected = tiers.find(t => t.code === 'F00056');
+  const rows = product.coverage.filter(c => c.item.startsWith('標準計劃後備：'));
+  assert.equal(rows.length, 8 * 12);
+  for (const row of rows) {
+    const scoped = scopePlanText(row.limit, selected, tiers, 'coverage')?.text;
+    const normalize = text => text.normalize('NFKC').replace(/[。;\s]/gu, '');
+    assert.ok(scoped, row.item);
+    assert.equal(normalize(scoped), normalize(row.limit.slice(row.limit.indexOf('：') + 1)), row.item);
+    assert.match(scoped, /標準計劃後備限額.*三級甲等.*無對等病房/);
+  }
+});
+
+test('Chubb Life: transfer, underwriting and per-visit conditions have matching plan sources', () => {
+  for (const [code, page] of [['F00075', 55], ['F00082', 48]]) {
+    for (const [condition, expected] of [[/轉換計劃.*首30日.*第31日/, page], [/分層保障.*無法明確分攤/, page + 1]]) {
+      const i = product.key_terms.findIndex(t => t.includes(code) && condition.test(t));
+      assert.ok(i >= 0, code);
+      assert.ok(product.citations.some(c => c.claim_field === 'key_terms['+i+']' && c.page === expected &&
+        c.url.includes(code.toLowerCase())), code + ':' + expected);
+    }
+  }
+  const nurses = product.coverage.filter(c => /^額外：(居家|私家)看護費保障/.test(c.item));
+  assert.equal(nurses.length, 24);
+  for (const row of nurses) assert.match(row.limit, /每日最多賠一次.*同次多名護士.*最高的一次/);
+  const specialists = product.coverage.filter(c => c.item.includes('專科醫生費'));
+  assert.equal(specialists.length, 70);
+  for (const row of specialists) assert.match(row.limit, /主診註冊醫生書面建議/);
 });

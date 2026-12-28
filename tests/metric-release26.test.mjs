@@ -66,3 +66,13 @@ test('mixed headings need same-row context and exclusions remain blocking', () =
   for(const [tag,item,limit] of [['pet-care-cover','寵物保障','意外身故一次金'],['overbooked-flight','超額預訂','酒店超額預訂'],['home-burglary-while-away','家居物品保障','火災損毀']]) assert.equal(match(tag,item,limit),0,tag);
   const cross=p('travel','寵物保障','意外身故');cross.coverage.push({item:'酒店住宿',limit:'受保延誤'});assert.equal(checkProductMatch(cross,['pet-care-cover'],'travel').matchedCount,0);
 });
+
+test('a travel burglary vacancy threshold is not a blanket exclusion and does not hide one', () => {
+  const limit = 'HK$5,000。旅程期間無人居住的香港主要住所遭爆竊，須報警。由出發時或之前起空置超過30日不保。';
+  const check = value => match('home-burglary-while-away','家居物品保障',value);
+  assert.equal(check(limit), 1);
+  assert.equal(check(limit + '不保爆竊。'), 0);
+  assert.equal(check(limit + '爆竊未核實。'), 0);
+  assert.equal(check('家居爆竊不保。由出發時或之前起空置超過30日不保。'), 0);
+  assert.equal(check(limit.replace('超過30日','')), 0);
+});

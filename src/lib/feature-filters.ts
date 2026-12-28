@@ -1932,7 +1932,19 @@ export function matchSingleFeature(product: Product, tag: FeatureFilterTag): { m
     const scopedTerms = tag.id === "overbooked-flight" ? ["超額預訂", "超額訂票", "超賣"]
       : tag.id === "home-burglary-while-away" ? ["爆竊", "入屋盜竊"]
       : ["寵物", "毛孩"];
-    return assessFeature({ ...product, coverage: product.coverage?.filter(row => scope(text(row))),
+    const rows = product.coverage?.filter(row => scope(text(row)));
+    // This tag finds burglary provisions, not eligibility for a particular
+    // absence. A separate duration cut-off is not a denial of the benefit.
+    // Match only an explicit, priced unoccupied-home clause; preserve all
+    // other negatives, missing evidence and the full displayed conditions.
+    const coverage = tag.id !== "home-burglary-while-away" ? rows : rows?.map(row => {
+      if (!/HK\$[1-9][\d,]*/.test(row.limit) ||
+          !/旅程期間無人居住的香港主要住所遭爆竊/.test(row.limit)) return row;
+      return { ...row, limit: row.limit.replace(
+        /。由出發時或之前起空置超過([1-9]\d*)日不保(?=[，。]|$)/u, "。空置日數限制$1日",
+      ) };
+    });
+    return assessFeature({ ...product, coverage,
       key_terms: product.key_terms?.filter(scope) }, [...tag.keywords, ...scopedTerms]);
   }
   if (product.category === "critical-illness" && tag.id === "loss-of-independent-existence") {

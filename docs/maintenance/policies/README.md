@@ -23,13 +23,13 @@
 | [保柏](bupa.md) | 3 / 3 | — | 2026-12-28 | [JSON](bupa.json) |
 | [中國人壽（海外）](china-life-overseas.md) | 2 / 2 | — | 2026-12-28 | [JSON](china-life-overseas.json) |
 | [中國太平](china-taiping.md) | 5 / 5 | — | 2026-12-28 | [JSON](china-taiping.json) |
-| [中國太平人壽（香港）](china-taiping-life.md) | 1 / 1 | — | 2026-12-26 | [JSON](china-taiping-life.json) |
-| [周大福人壽](chow-tai-fook-life.md) | 1 / 1 | — | 2026-12-26 | [JSON](chow-tai-fook-life.json) |
-| [安達保險](chubb.md) | 2 / 2 | — | 2026-12-26 | [JSON](chubb.json) |
-| [安達人壽保險香港](chubb-life.md) | 4 / 4 | 1 / 1 | 2026-12-26 | [JSON](chubb-life.json) |
-| [信諾](cigna.md) | 3 / 3 | — | 2026-12-26 | [JSON](cigna.json) |
-| [大新保險](dah-sing.md) | 7 / 7 | — | 2026-12-26 | [JSON](dah-sing.json) |
-| [豐亞保險](directasia.md) | 1 / 1 | — | 2026-12-24 | [JSON](directasia.json) |
+| [中國太平人壽（香港）](china-taiping-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](china-taiping-life.json) |
+| [周大福人壽](chow-tai-fook-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](chow-tai-fook-life.json) |
+| [安達保險](chubb.md) | 2 / 2 | — | 2026-12-28 | [JSON](chubb.json) |
+| [安達人壽保險香港](chubb-life.md) | 4 / 4 | 1 / 1 | 2026-12-28 | [JSON](chubb-life.json) |
+| [信諾](cigna.md) | 3 / 3 | — | 2026-12-28 | [JSON](cigna.json) |
+| [大新保險](dah-sing.md) | 7 / 7 | — | 2026-12-28 | [JSON](dah-sing.json) |
+| [豐亞保險](directasia.md) | 1 / 1 | — | 2026-12-28 | [JSON](directasia.json) |
 | [富衛保險](fwd.md) | 11 / 11 | — | 2026-12-28 | [JSON](fwd.json) |
 | [忠意保險](generali.md) | 5 / 5 | — | 2026-12-26 | [JSON](generali.json) |
 | [恒生銀行](hang-seng.md) | 1 / 1 | — | 2026-12-26 | [JSON](hang-seng.json) |

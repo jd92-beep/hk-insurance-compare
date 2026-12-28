@@ -52,7 +52,16 @@ function labelMap(tiers: readonly PlanTierItem[]) {
     // from a registered tier, never a foreign or unqualified duplicate name.
     if (tier.isVhis && tier.code) {
       const officialName = tier.fullName.split(/[：:]/, 1)[0].trim();
-      if (officialName) names.push(`${officialName} ${tier.code}`);
+      if (officialName) {
+        names.push(`${officialName} ${tier.code}`);
+        // The directory can append renewal status to a registered title.
+        // A clause without that badge must still name the same certificate.
+        const title = normalize(officialName)
+          .replace(/\(只供現有保單續保\)$/, "")
+          .replace(/\(認可編號\s*([SF]\d{5})\)$/, (suffix, code: string) => code === tier.code ? "" : suffix)
+          .trim();
+        if (title && title !== normalize(officialName)) names.push(`${title} ${tier.code}`);
+      }
     }
     const alias = tier.name.match(/^(?:Plan\s*|計劃\s*)([A-Z]|\d{1,2})\b/i);
     if (alias) {

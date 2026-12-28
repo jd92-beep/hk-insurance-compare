@@ -11,6 +11,28 @@ const home = JSON.parse(readFileSync(new URL("../public/data/insurance-data.json
 const blue = home.find(product => product.id === "home-blue-cross");
 const hsbc = home.find(product => product.id === "home-hsbc");
 
+test("HomeSure needs both the allowance and the eligibility clause before scoring", () => {
+  const plan = home.find(product => product.id === "home-dah-sing");
+  for (const [role, metric, condition, field] of [
+    ["tenant", "lodging", "住宿條件", "key_terms[6]"],
+    ["owner", "lodging", "住宿條件", "key_terms[6]"],
+    ["landlord", "rent-loss", "租金條件", "key_terms[6]"],
+    ["landlord", "damage", "起訴條件", "key_terms[7]"],
+  ]) {
+    const rank = product => rankHomeProducts([product], role)[0].rows;
+    const measure = rows => rows.find(row => row.evidence?.id === metric);
+    const rows = rank(plan);
+    const rule = rows.find(row => row.evidence?.id === condition);
+    assert.equal(measure(rows).evidence.page, 12);
+    assert.ok(measure(rows).points > 0);
+    assert.equal(rule.evidence.page, 14);
+    assert.match(rule.evidence.evidenceHref, /ref=/);
+    const stale = structuredClone(plan);
+    stale.citations.find(c => c.claim_field === field).quote += " altered";
+    assert.equal(measure(rank(stale)).points, null);
+  }
+});
+
 test("tenant shortlist uses one contract and plan per product, with role-specific evidence", () => {
   const results = rankHomeProducts(home, "tenant");
   const [first, second] = results;

@@ -161,7 +161,18 @@ test("JourneySure: the COVID endorsement modifies the exclusion; unverified pric
     sample.rows.every(row => !("age30" in row || "age60" in row)) &&
     sample.conditions.includes("未填優惠碼")));
   assert.equal(p.promo.valid_until, "2026-12-31");
-  assert.match(p.promo.conditions, /分行.*熱線.*流動理財/);
+  assert.match(p.promo.conditions, /分行.*熱線.*流動理財.*銀行網頁/);
+  assert.match(p.coverage[16].limit, /事故發生起24小時.*發現即報、3日內書面/);
+  assert.match(p.key_terms[8], /收到公司提供.*中文.*原期限後180日/);
+  assert.match(p.coverage[33].limit, /繩索.*5,000米.*歧義/);
+  for (const i of [8, 9]) assert.match(p.coverage[i].limit, /未滿18或超過75歲.*50%/);
+  for (const [index, page, wording] of [
+    [16, 7, /fromtheoccurrenceoftheincident/],
+    [33, 11, /ropesorguidesataltitudelimitgreaterthan/],
+    [28, 10, /entrytoorexitfrom/],
+  ]) {
+    assert.ok(p.citations.some(c => c.claim_field === 'coverage[' + index + ']' && c.page === page && wording.test(c.quote.replace(/\s/g, ""))));
+  }
   assert.equal(p.promo.code, undefined);
   assert.match(p.key_terms.join(" "), /英文用 from，方向有歧義/);
   assert.match(p.coverage.find(c => c.item === "縮短行程保障").limit, /直接回港.*二選一/);
@@ -184,6 +195,16 @@ test("HomeSure: schedule limits, pet sublimits and premium rows follow their own
   assert.match(row("自選寵物醫療費用").limit, /3,500（每年總額，包括X光/);
   assert.match(row("：X光及化驗").limit, /2,000.*1,000/);
   assert.match(p.key_terms.join(" "), /付租租客已在法庭被起訴/);
+  assert.match(p.key_terms[46], /adjusted loss.*xii.*xiii/);
+  assert.match(p.exclusions[9], /受保財產實物損毀/);
+  for (const [index, tier] of comparableTiers(p).entries()) {
+    const terms = scopePlanText(p.key_terms[4], tier, comparableTiers(p), "term").text;
+    const price = scopePlanText(p.premium_notes, tier, comparableTiers(p), "premium-note").text;
+    assert.match(terms, /家庭成員合資格財物/);
+    assert.equal(terms.includes("不保貴重財物"), index === 0);
+    assert.match(price, /另購樓宇每年/);
+    assert.equal(price.includes("寵物醫療另購"), index !== 0);
+  }
   assert.match(p.exclusions.join(" "), /首14日/);
   assert.deepEqual(p.premium_sample.rows.map(x => x.noAge), [530,680,1080]);
   assert.deepEqual(p.premium_trials[0].rows.map(x => x.noAge), [371,476,756]);
@@ -224,7 +245,15 @@ test("MaidSure: four insured groups, six comprehensive-only extras, 7 separate w
     return [box.x, box.y].join(":");
   });
   assert.equal(new Set(priceBoxes).size, 7);
-  assert.equal(entries.filter(e => externalPageCue(e)).length, 34);
+  const cues = entries.filter(e => externalPageCue(e));
+  assert.equal(cues.length, 43);
+  for (const [page, phrase] of [[12,"受保人在香港受僱工作期間"],[10,"政府根據融資協議所支付的賠款"],[14,"本公司可七（7）天前郵遞"],[13,"年齡已超逾六十六（66）歲"]]) {
+    assert.ok(cues.some(e => e.quote === phrase && e.page === page));
+  }
+  assert.match(p.coverage[2].limit, /每次住院.*每宗事故/);
+  assert.match(p.coverage[5].limit, /服務中斷.*每日房膳費/);
+  assert.match(p.coverage[10].limit, /患病（中文寫感染疾病）/);
+  assert.ok(p.key_terms.some(k => /拒絕日起12個曆月.*仲裁/.test(k)));
   assert.equal(promoDisplay(p, new Date("2026-12-31T16:00:00Z")).present, false);
 });
 
@@ -253,6 +282,14 @@ test("PET042026: all 16 headings, summary versus detailed renewal limits, and en
   assert.ok(p.key_terms.some(t => /14歲自動終止/.test(t)));
   assert.ok(p.key_terms.some(t => /5%.*10%.*15%/.test(t)));
   assert.ok(p.exclusions.some(t => /雙側性/.test(t)));
+  assert.ok(limits(1).every(x => /首次入院所屬保險期/.test(x)));
+  assert.ok(limits(2).every(x => /第1c節不重複/.test(x)));
+  assert.ok(limits(4).every(x => /與手術有關/.test(x)));
+  assert.ok(limits(9).every(x => /香港牌照.*疫苗/.test(x)));
+  assert.ok(limits(10).every(x => /獸醫證明.*最近合適/.test(x)));
+  assert.ok(p.exclusions.some(t => /流行病.*須呈報/.test(t)));
+  assert.ok(p.key_terms.some(t => /補件.*60日/.test(t)));
+  assert.ok(p.key_terms.some(t => /身份證.*18歲/.test(t)));
   assert.equal(p.premium_available, false);
   assert.equal(p.premium_sample, undefined);
   assert.equal(promoDisplay(p, new Date("2026-12-31T16:00:00Z")).present, false);

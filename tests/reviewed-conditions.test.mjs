@@ -262,3 +262,70 @@ test('AXA Premier burns: the schedule does not settle inconsistent Chinese and E
   assert.match(row.limit, /燒傷.*不一.*核實/);
   assert.match(p.key_terms[4], /意外受傷或患病/);
 });
+
+test('Taiping Life: the benefit table alone does not establish cardiac day-surgery eligibility', () => {
+  const product = get('medical-china-taiping-life');
+  const cardiac = product.coverage.filter(row => row.item.startsWith('額外：心臟康復惠益'));
+  assert.equal(cardiac.length, 6);
+  for (const row of cardiac) {
+    assert.equal(row.page, 43);
+    assert.match(row.limit, /日間手術後90日.*心臟病住院並已出院.*單做日間手術.*先確認/);
+    const { entry } = paired(product, row.item, /心臟病住院及出院/);
+    assert.equal(entry.page, 33);
+    assert.equal(entry.url.split('#')[0], row.source_url.split('#')[0]);
+    assert.match(entry.quote.replace(/\s/g, ''), /因心臟病住院並在出院後.*註冊醫生以書面建議/);
+  }
+  const lasik = product.exclusions.findIndex(x => x.includes('F00062') && x.includes('LASIK'));
+  assert.ok(lasik >= 0);
+  const excluded = product.citations.filter(c => c.claim_field === 'exclusions[' + lasik + ']');
+  assert.equal(new Set(excluded.map(c => c.url)).size, 6);
+  assert.ok(excluded.every(c => c.page === 18 && c.quote.includes('LASIK')));
+  const excess = product.coverage.filter(row => row.item.startsWith('額外：超額醫療保障') && row.limit.includes('共同保險20%'));
+  assert.equal(excess.length, 3);
+  for (const row of excess) {
+    assert.match(row.limit, row.item.includes('計劃1') ? /基本180日.*基本40日/ : /基本180日.*基本90日/);
+    const { entry } = paired(product, row.item, /分項限額與啟動日數/);
+    assert.equal(entry.page, 30);
+    assert.match(entry.quote, /超出日數限額/);
+  }
+});
+
+test('CTF Life: ChampCare annual, lifetime, deductible and sharing PDF rows stay separate', () => {
+  const p = get('medical-chow-tai-fook-life');
+  for (const title of ['每年保障限額', '終身保障限額', '自付費', '保障分擔額']) {
+    const rows = p.coverage.filter(r => r.item.startsWith(title + '（') && r.item.includes('F00077'));
+    assert.equal(rows.length, 14);
+    for (const r of rows) {
+      const shared = /自付費|分擔額/.test(title);
+      assert.equal(r.page, 43);
+      assert.match(r.quote.replace(/\s/g, ''), new RegExp(title));
+      assert.doesNotMatch(r.quote, /其他保障中的|[IⅠ] *\) *基本保障/);
+      if (title !== '終身保障限額') assert.doesNotMatch(r.quote, /終身保障限額/);
+      const { entry } = paired(p, r.item, /及適用項目（同一表列）/);
+      assert.equal(entry.url, r.source_url);
+      assert.equal(entry.quote.includes('其他保障'), !shared);
+      if (shared) {
+        const exception = paired(p, r.item, /其他保障不扣/).entry;
+        assert.equal(exception.page, 38);
+        assert.match(exception.quote.replace(/\s/g, ''), /保障分擔額不適用/);
+      }
+    }
+  }
+});
+
+test('CTF Life: psychiatric inpatient eligibility, overseas exceptions and full payment exclusions', () => {
+  const p = get('medical-chow-tai-fook-life');
+  const rows = p.coverage.filter(r => r.item.includes('精神科治療（'));
+  assert.equal(rows.length, 33);
+  for (const row of rows) {
+    assert.match(row.limit, /專科醫生建議在香港住院/);
+    assert.equal(paired(p, row.item, /混合治療歸項/).entry.page, 18);
+  }
+  assert.ok(p.key_terms.some(v => /F00077.*已有病症.*級別1至5.*地域以外.*非急症.*標準計劃/.test(v)));
+  const cash = p.coverage.filter(r => r.item.includes('F00064') && /全數賠償，則不給付/.test(r.limit));
+  assert.equal(cash.length, 6);
+  for (const r of cash) {
+    const field = 'coverage[' + p.coverage.indexOf(r) + ']';
+    assert.ok(p.citations.some(c => c.claim_field === field && c.page === 39 && c.quote.replace(/\s/g, '').includes('全數')));
+  }
+});

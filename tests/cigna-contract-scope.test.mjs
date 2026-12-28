@@ -17,6 +17,11 @@ test("HK CGHO: flag two different Gold source conflicts, not a blended limit or 
   assert.match(rehab.limit, /金計劃：[^；]*60日[^；]*10,000[^；]*15,000[^；]*確認/);
   assert.match(field(p, "緊急醫療運送").limit, /另購/);
   assert.match(field(p, "產科保障").limit, /24個月/);
+  assert.match(field(p, "牙科保障").limit, /不足12個月.*50%/);
+  assert.match(field(p, "先天性疾病").limit, /顯現.*確診/);
+  assert.match(field(p, "保障地域外急症").limit, /24小時.*合理可行/);
+  assert.match(field(p, "肥胖症手術").limit, /銀計劃：不保.*金計劃：賠70%.*白金計劃：賠80%.*BMI至少40/);
+  assert.match(field(p, "不育檢查").limit, /白金計劃：另購.*10,000.*最多四次/);
   assert.ok(p.key_terms.some(t => /住院或日症.*減付20%.*急症.*48小時/.test(t)));
   assert.ok(!p.exclusions.includes("未獲批核之非急症治療"));
   const evidence = evidenceEntries(p).filter(e => e.kind === "coverage");
@@ -34,6 +39,8 @@ test("Cigna Plus: separate surgeon-based caps, age-100 renewal conditions and co
   }
   assert.match(field(p,"賠償例子").quote, /\$600,000\$42,000\$8,000\$494,334/);
   assert.match(field(p,"地域賠償比例").limit, /較高者.*90%.*50%.*房級/);
+  assert.match(field(p,"賠償例子").limit, /85,382\.85.*未交代尾數/);
+  assert.ok(p.exclusions.some(t => /可按法例或其他醫保獲賠.*未能.*獲償的部分除外/.test(t)));
   assert.ok(p.exclusions.some(t => t.includes("所有器官移植")));
   assert.ok(p.key_terms.some(t => t.includes("仍提供本計劃") && t.includes("100歲")));
   assert.ok(p.key_terms.some(t => t.includes("不適用信諾免找數")));

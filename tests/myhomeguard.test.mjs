@@ -37,3 +37,15 @@ test("MyHomeGuard: mixed benefits retain each level, common conditions and the a
   assert.match(home.coverage.find(c => c.item.includes("家庭盜竊")).limit, /5,000.*家傭/);
   assert.match(home.coverage.find(c => c.item.includes("租金損失")).limit, /另購.*不是欠租/);
 });
+
+test("MyHomeGuard: show discrepancies rather than promising cover from the more generous wording", () => {
+  assert.match(home.key_terms[1], /年滿18歲.*超過18歲.*先確認/);
+  assert.match(home.coverage[13].limit, /損失或損毀.*意外損毀.*遺失須確認/);
+  assert.match(home.coverage[17].limit, /依法負責.*疏忽/);
+  const has = (field, page, test) => home.citations.some(c =>
+    c.claim_field === field && c.page === page && test.test(c.quote.replace(/\s/g, "")));
+  assert.ok(has("key_terms[1]", 9, /over18yearsofage/));
+  assert.ok(has("key_terms[18]", 7, /Coveraccidentaldamageto/));
+  assert.ok(has("key_terms[3]", 9, /fixedpipebursting/));
+  assert.ok(home.key_terms.some(t => /中介存檔.*租客.*並不代表.*業主保單/.test(t)));
+});

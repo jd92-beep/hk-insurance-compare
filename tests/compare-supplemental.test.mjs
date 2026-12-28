@@ -51,13 +51,17 @@ test('A signed local table keeps its own numeric links alongside a separately ch
   const refs = product => coverageSupplementLinks(product).get(0) ?? [];
   const ids = links => links.map(link => Number(new URL(link.href,'https://test.invalid').searchParams.get('entry')));
   const links = refs(pa);
-  assert.deepEqual(ids(links.filter(x => x.external)), [4, 5]);
+  assert.deepEqual(ids(links.filter(x => x.external)), [4, 5, 59, 60]);
   assert.deepEqual(ids(links.filter(x => !x.external)), [1, 55]);
-  assert.equal([...coverageSupplementLinks(pa).values()].flat().filter(x => x.external).length, 13);
+  assert.equal([...coverageSupplementLinks(pa).values()].flat().filter(x => x.external).length, 19);
+  assert.match(pa.citations[59].quote, /永久性.*十二/);
+  assert.match(pa.citations[60].quote, /剩餘保險期.*不予退還/);
   for (const change of [
     p => p.citations[4].quote += ' changed',
     p => p.citations[4].claim_field = 'coverage[1]',
     p => p.citations[5].page++,
+    p => p.citations[59].quote += ' changed',
+    p => p.citations[60].page++,
     p => p.coverage[0].limit += ' changed',
     p => p.plan_tiers.reverse(),
     p => p.source_document_version += ' new',

@@ -109,3 +109,39 @@ test("TravelWell: a repeated table label must not redirect a claim to an earlier
     if (i === 7) assert.doesNotMatch(e.quote, /1,200,000|Injury/);
   }
 });
+
+test("TravelWell: 367 positions retain the ordered amounts, unavailable cells and shared restrictions", () => {
+  const tiers = comparableTiers(chubb);
+  const compact = value => value.normalize("NFKC").replace(/[\s。]/gu, "").toLowerCase();
+  let checked = 0;
+  for (const [index, row] of chubb.coverage.entries()) {
+    const [base, condition] = row.limit.split("；適用條件：");
+    const names = index < 45 ? chubb.plan_tiers.slice(0,3) :
+      index < 96 || index >= 138 ? chubb.plan_tiers.slice(3,5) : chubb.plan_tiers.slice(5);
+    const cells = base.split("；").map(c => c.split(" "));
+    assert.deepEqual(cells.map(([name]) => name), names, row.item);
+    const expected = cells.map(([, value]) =>
+      value.replace("HK$", "").replace("不適用", "Not Applicable").replace("無上限", "Unlimited")).join("");
+    assert.ok(compact(row.quote).endsWith(compact(expected)), row.item);
+    for (const [name, value] of cells) {
+      const entry = scopePlanText(row.limit, tiers.find(t => t.name === name), tiers);
+      assert.ok(entry?.text.startsWith(value), row.item + " " + name);
+      if (condition) assert.equal(compact(entry.text).includes(compact(condition)), value !== "不適用", row.item);
+      checked++;
+    }
+  }
+  assert.equal(checked, 367);
+});
+
+test("TravelWell: medical sublimits, burn scale and cruise aggregate stay on their own policy pages", () => {
+  for (const [i, page, term] of [[4,40,"B(a)"], [49,40,"B(a)"], [100,34,"B(a)"],
+    [21,42,"燒傷表"], [66,42,"燒傷表"], [116,36,"燒傷表"], [90,49,"總責任"], [139,49,"總責任"]]) {
+    const row = chubb.coverage[i];
+    assert.ok(chubb.citations.some(c => c.claim_field === "coverage[" + i + "]" &&
+      c.page === page && c.url.split("#")[0] === row.source_url.split("#")[0] &&
+      c.quote.replace(/\s/g, "").includes(term)), row.item);
+  }
+  for (const index of [0, 2]) assert.match(chubb.premium_trials[index].conditions, /已過.*歷史/);
+  const grouped = compareBenefits([chubb]).find(b => b.key === "medical").tiers[0];
+  assert.equal(grouped.notes.filter(n => n.includes("共用此上限")).length, 3);
+});

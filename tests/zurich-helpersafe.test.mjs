@@ -58,3 +58,13 @@ test("Helpersafe: day off, insured relatives, layered additional cover and waiti
   assert.match(p.key_terms.join(" "), /生效日起90日.*以英文第2頁為準/);
   assert.ok(p.citations.some(c => c.page === 5 && c.quote.includes("isdeemedtobedeleted")));
 });
+
+test("Helpersafe: fraud deadlines, medical return, employer duties and annual promo unit stay distinct", () => {
+  const at = i => scopePlanText(p.coverage[i].limit, tiers[0], tiers)?.text;
+  assert.match(at(1), /在保期內發生.*15天內.*死亡、被解僱或合約期滿後15天內揭發.*揭發後24小時內報警/);
+  assert.match(at(13), /香港合資格西醫.*定期航班.*救護車費.*原居國最接近安葬地點的機場/);
+  const obligation = p.key_terms.findIndex(s => /外傭自願因私人理由離港期間除外/.test(s));
+  assert.ok(obligation >= 0);
+  assert.ok(p.citations.some(c => c.claim_field === `key_terms[${obligation}]` && c.url === "https://www.fdh.labour.gov.hk/tc/employer_corner.html"));
+  assert.ok(p.citations.some(c => /兩年計劃.*每年.*699\.50.*不是整期/.test(c.claim_summary)));
+});

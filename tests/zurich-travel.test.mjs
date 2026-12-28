@@ -74,3 +74,29 @@ test('the policy narrows the cruise extension and does not promise cancellation 
   assert.ok(p.exclusions.some(s=>/中國合法居民.*身份證/.test(s)));
   assert.ok(p.key_terms.some(s=>/只有長者陪同/.test(s)));
 });
+
+test('Get “Z” Go+ distinguishes delayed diagnosis from an unconditional follow-up entitlement', () => {
+  const index = p.coverage.findIndex(r => r.item === '回港覆診醫療費用');
+  const coverage = p.coverage[index];
+  const entry = evidenceEntries(p).find(r => r.kind === 'coverage' && r.index === index);
+  assert.deepEqual(entry.review.coverage_heading.split('\n'), [
+    '• 因「意外」引致之「覆診」費用', '• 因「疾病」引致之「覆診」費用',
+  ]);
+  assert.ok(!p.citations.some(r => r.claim_summary.startsWith('條款對照：條款對照：')));
+  assert.match(coverage.limit, /3個月.*100%.*10%.*回港後10日.*未明言豁免.*大流行病/);
+  const proof = p.citations.filter(r => r.claim_field === 'coverage[' + index + ']');
+  assert.ok(proof.some(r => r.page === 5 && /within10days/i.test(r.quote.replace(/\s/g,''))));
+  assert.ok(proof.some(r => r.page === 21 && /十日內才確診/.test(r.quote)));
+  for (const level of levels) {
+    assert.match(scopePlanText(coverage.limit,level,levels,'coverage').text,/10日.*未明言豁免/);
+  }
+});
+
+test('domestic partner qualification is backed by both wordings, including the language difference', () => {
+  const i = p.key_terms.findIndex(r => r.includes('同居伴侶須'));
+  assert.match(p.key_terms[i], /18歲.*3年.*住址證明.*室友.*未婚.*英文為準/);
+  const rows = p.citations.filter(r => r.claim_field === 'key_terms[' + i + ']');
+  assert.ok(rows.some(r => r.page === 16 && r.quote.includes('未婚')));
+  assert.ok(rows.some(r => r.page === 1 && /atleastthreeyears/i.test(r.quote.replace(/\s/g,''))));
+  assert.ok(rows.some(r => r.page === 1 && r.quote.replace(/\s/g,'').includes('18to75')));
+});

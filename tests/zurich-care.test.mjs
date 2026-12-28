@@ -84,12 +84,27 @@ test("Zurich Care: one-year suicide clause and separate notice and proof clocks 
   for (const [i, file, page] of [[0, ncb, 57], [1, pure, 58]]) {
     assert.match(benefit(p.coverage[7].item, i), /即時書面通知.*較後日起1年內自殺.*無息退保費.*預支/);
     assert.match(benefit("早期危疾或深切治療預支", i), /付予保單持有人.*次序由公司決定/);
-    assert.match(term(i), /T值小於\s*-2\.5.*股骨、手腕或椎骨骨折3次/);
+    assert.match(term(i), /T值小於\s*-2\.5.*股骨、手腕或椎骨骨折至少3次/);
     assert.match(term(i), /90日文件期限.*由索償人負責.*指定檢驗費由公司負責/);
     assert.ok(has(file, page + 2, "7.15自殺"));
     for (const phrase of ["6.1索償通知", "i.身故索償", "ii.危疾索償", "iii.深切治療索償", "iv.癌症藥物賠償索償"]) {
       assert.ok(entries.some(e => e.review && e.url.split("#")[0].endsWith(file) &&
         e.page === page && e.quote?.startsWith(phrase)), file + " " + phrase);
+    }
+  }
+});
+
+test("Zurich Care: definition thresholds, equipment and ICU exclusions are supported in both contracts", () => {
+  for (const [i, file] of [[0, ncb], [1, pure]]) {
+    const terms = term(i);
+    assert.match(terms, /即使使用專用設備仍完全不能完成至少3項.*全程.*連續最少6個月.*無復原希望/);
+    assert.match(terms, /6項日常生活活動.*洗澡.*更衣.*進食.*如廁.*椅子.*另一個房間/);
+    assert.match(priced(i), /保額 HK\$100,000.*25\/35\/45歲/);
+    const condition = scopePlanText(p.exclusions[4], tiers[i], tiers, "term")?.text;
+    assert.match(condition, /代孕.*不育.*人工輔助生殖.*絕育.*主要為物理治療.*primarily/);
+    for (const [page, words] of [[22, "three(3)ormoreosteoporoticfractures"], [24, "evenwiththeaidofspecialequipment"], [8, "Stayprimarilyforphysiotherapy"], [36 + i, "自行進食已預備好之食物"]]) {
+      assert.ok(entries.some(e => e.review && e.url.split("#")[0].endsWith(file)
+        && e.page === page && e.quote?.replace(/\s+/gu, "").includes(words)), words);
     }
   }
 });

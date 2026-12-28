@@ -26,6 +26,17 @@ export function htmlPage(entry?: EvidenceEntry): string | undefined {
   } catch { return; }
 }
 
+// An insurer may describe a benefit on its website and list its exclusions
+// only in the wording. The PDF review already binds the policy version,
+// tiers and claim field. Bind the complete HTML row too, never its URL alone.
+export function htmlCoverageKey(product: Product, entry: EvidenceEntry): string | undefined {
+  const url = htmlPage(entry);
+  if (!url || entry.kind !== "coverage" || !entry.fingerprint || product.record_status !== "active" ||
+      !product.source_urls?.includes(url) || !product.source_document_version?.trim() ||
+      !product.plan_tiers?.length) return;
+  return "html:" + entry.fingerprint;
+}
+
 function primaryProof(row: EvidenceEntry): { stamp: string; html?: string } | undefined {
   if (row.url.startsWith("/docs/") && row.review && row.reviewKey) return { stamp: "pdf:" + row.reviewKey };
   if (externalPageCue(row)) return { stamp: row.fingerprint };

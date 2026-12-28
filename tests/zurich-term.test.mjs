@@ -58,3 +58,21 @@ test("30-year-old monthly banner is not a guaranteed annual premium or a price f
   assert.doesNotMatch(byPeriod.slice(1).join(" "), /5\.40/);
   assert.ok(entries.some(e => e.review && e.page === 1 && e.quote?.includes("DS-EG-DTL-35P") && e.quote.includes("65折")));
 });
+
+test("Zurich Term Life: termination uses the anniversary and bilingual qualifications have separate anchors", () => {
+  for (let i = 0; i < tiers.length; i++) {
+    assert.match(benefit("末期疾病保障", i), /81歲生日.*如當日是保單週年日則當日終止,否則於緊接該生日後的首個保單週年日終止/);
+    assert.match(benefit("身故賠償支付選項", i), /遺產\(estate\).*中譯稱付予其遺產繼承人/);
+  }
+  assert.match(p.key_terms[5], /未指定比例則平均分配.*英文列為持有人的遺產/);
+  for (const [field, page, part] of [
+    ["coverage[1]", 3, "samedateineachsubsequentyear"],
+    ["coverage[2]", 5, "respectiveestate"],
+    ["key_terms[5]", 5, "nonominatedorsurviving"],
+    ["key_terms[6]", 8, "daysafterthedeath"],
+    ["key_terms[6]", 8, "daysaftertheDiagnosisdate"],
+    ["key_terms[8]", 6, "daysafterthepremiumduedate"],
+  ]) {
+    assert.ok(p.citations.some(c => c.claim_field === field && c.page === page && c.quote.replace(/\s+/gu, "").includes(part)), field + ": " + part);
+  }
+});

@@ -41,7 +41,7 @@ export interface ReviewedExcerpt {
   /** Index in a visually verified, space-separated row: next-birthday age followed by monthly prices. */
   scan_rate_cell?: number;
   coverage_heading?: string;
-  /** Exact review key of the benefit qualified by a separate document. */
+  /** Exact PDF review key or a manually paired "html:" benefit fingerprint. */
   related_coverage?: string;
   /** Visually confirmed age at the left of a quoted premium row. */
   premium_age?: string;

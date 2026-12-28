@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
+import { coverageSupplementLinks } from "../src/components/product/citation/clause-source.ts";
 import { evidenceEntries } from "../src/lib/pdf-evidence.ts";
 import { extractItemPrice } from "../src/lib/price-sorting.ts";
 
@@ -60,4 +61,47 @@ test("Breezy Care: distinguish accident limits, shared annual totals and hospita
   assert.match(benefit("近親探望", 0), /超過3天/);
   const clauses = p.citations.filter(c => c.quote.includes("over3consecutivedays"));
   assert.deepEqual(clauses.map(c => c.page), [11, 12]);
+});
+
+test("Breezy Care: annual leave in both contracts, not just any leave; the controlling definition differs", () => {
+  for (const [item, tier] of [["家長或配偶休假津貼｜個人", 1], ["家長或配偶休假津貼｜家庭及大家庭", 3]]) {
+    const i = p.coverage.findIndex(c => c.item === item);
+    const clauses = p.citations.filter(c => c.claim_field === "coverage[" + i + "]");
+    assert.match(benefit(item, tier), /年假.*18歲.*3年.*未明列未婚/);
+    assert.ok(clauses.some(c => c.page === 10 && c.quote.replace(/\s/g, "").includes("takentheannualleave")));
+    assert.ok(clauses.some(c => c.page === 2 && c.quote.replace(/\s/g, "").includes("atleast3years")));
+    assert.ok(clauses.every(c => c.url.split("#")[0] === p.coverage[i].source_url.split("#")[0]));
+  }
+  assert.match(p.key_terms[0], /通常居港.*未滿18歲/);
+  assert.match(p.key_terms[23], /支柱限額.*全職.*並把.*家庭開支/);
+  assert.match(benefit("死亡與傷殘賠償比例", 1), /連續至少12個月.*無好轉希望/);
+});
+
+test("A reviewed amateur sports webpage points to the exact individual and family policy exclusions", () => {
+  const i = p.coverage.findIndex(c => c.item === "業餘運動");
+  const row = entries.find(e => e.kind === "coverage" && e.index === i);
+  assert.equal(row.page, null);
+  assert.equal(row.review, undefined);
+  const links = coverageSupplementLinks(p).get(i);
+  assert.deepEqual(links.map(link => link.page), [26,28]);
+  for (const { href } of links) {
+    const params = new URL(href, "https://example.com").searchParams;
+    const exclusion = entries.find(e => e.kind === "citation" && e.index === Number(params.get("entry")));
+    assert.equal(exclusion.review.related_coverage, "html:" + row.fingerprint);
+    assert.match(exclusion.quote, /職業體育/);
+    assert.equal(exclusion.fingerprint, params.get("ref"));
+  }
+  for (const mutate of [
+    product => { product.coverage[i].quote += "不同版本"; },
+    product => { product.coverage[i].source_url += "?different"; },
+    product => { product.coverage[i].limit += "不同條件"; },
+    product => { product.record_status = "archived"; },
+    product => { product.plan_tiers.reverse(); },
+    product => { product.source_document_version += "-other"; },
+    product => { product.source_urls = []; },
+  ]) {
+    const copy = structuredClone(p);
+    mutate(copy);
+    assert.equal(coverageSupplementLinks(copy).get(i), undefined);
+  }
 });

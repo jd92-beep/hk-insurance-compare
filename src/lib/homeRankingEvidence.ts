@@ -74,7 +74,7 @@ const bocHome = [
 const zurichHome = [
   web("contents", "綜合計劃建築面積1,501平方呎或以上，家居財物 HK$1,250,000；唔合併自選增加保額。", zurichWeb, 1_250_000),
   pdf("liability", "綜合計劃法律責任每宗意外及每個保險期合計 HK$10,000,000。", zurichPolicy, 19, 10_000_000),
-  pdf("lodging", "臨時住宿及膳食每宗意外合計 HK$50,000，並非每日上限。", zurichPolicy, 18),
+  pdf("lodging", "第1節受保事故令住所不宜居住，香港另覓同類居所及／或膳食的必要合理費用，至原住所可再次居住為止。每宗意外合計 HK$50,000，並非每日上限。", zurichPolicy, 18),
 ];
 const odHome = [
   pdf("contents", "尊尚計劃家居財物最高 HK$1,200,000；一般每件最高 HK$100,000，分項另有限額。", odGuide, 1, 1_200_000),

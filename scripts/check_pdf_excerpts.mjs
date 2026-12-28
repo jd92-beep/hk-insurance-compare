@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { htmlCoverageKey } from '../src/lib/external-coverage.ts';
 import { visiblePdfText } from '../src/lib/pdf-visible-text.ts';
 import { mirroredPdfHash } from '../src/lib/pdf-integrity.ts';
 import { premiumAnchor } from '../src/lib/vhis-premium-anchors.ts';
@@ -790,10 +791,12 @@ if (process.argv[2] === '--ref') {
       }
       if (review.related_coverage !== undefined) {
         const rows = entries.get(id);
-        const parent = rows.find(row => row.kind === 'coverage' && row.reviewKey === review.related_coverage);
-        const claim = products.find(product => product.id === id)?.citations?.[entry.index];
+        const product = products.find(product => product.id === id);
+        const parent = rows.find(row => row.kind === 'coverage' &&
+          (row.review ? row.reviewKey : htmlCoverageKey(product, row)) === review.related_coverage);
+        const claim = product.citations?.[entry.index];
         assert.ok(entry.kind === 'citation' && entry.item.startsWith('條款對照：') &&
-          parent?.review && claim?.claim_field === `coverage[${parent.index}]` &&
+          parent && claim?.claim_field === `coverage[${parent.index}]` &&
           entry.url.split('#')[0] !== parent.url.split('#')[0],
           `${id} ${key} 補充文件必須對應已核實嘅保障及另一份已核實文件`);
       }

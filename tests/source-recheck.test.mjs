@@ -807,3 +807,37 @@ test("SmartHelper keeps employment duties separate from reimbursable amounts for
   ]);
   assert.match(p.premium_sample.conditions, /未拆分.*兩年金額為整期/);
 });
+
+test("Breezy Householder: temporary removal is not a new-home move and building cover is opt-in", () => {
+  const p = product("home-zurich");
+  const benefit = name => p.coverage.find(v => v.item === name);
+  const hasPage = (name, page, re) => p.citations.some(c =>
+    c.claim_field === "coverage[" + p.coverage.indexOf(benefit(name)) + "]" &&
+    c.page === page && re.test(c.quote.replace(/\s/g, "")));
+  const temporary = "清理碎礫及暫時搬離";
+  assert.match(benefit(temporary).limit, /中文.*香港.*英文.*其他場所.*確認/);
+  assert.ok(hasPage(temporary, 2, /toanyotherpremisesandwhileintransit/));
+  assert.ok(hasPage(temporary, 10, /香港境內運輸途中/));
+  assert.match(benefit("搬遷新居及室內裝修").limit, /專業搬運公司運送途中/);
+  assert.match(benefit("臨時居所及膳食費用").limit, /及／或膳食費.*適宜居住.*50,000.*非每日/);
+  assert.ok(hasPage("樓宇意外損毀", 9, /額外保費/));
+  assert.ok(hasPage("全球個人物品", 1, /additionalpremium/));
+  assert.ok(hasPage("樓宇意外損毀", 8, /SolarPVSystemorelectricvehiclecharger/));
+  assert.match(benefit("樓宇意外損毀").limit, /基本計劃：不適用.*綜合計劃：第5節自選.*若不修理或重建.*太陽能光伏系統/);
+});
+
+test("Zurich: a scoped comprehensive quote retains actual-cost and no-rebuild qualifications", () => {
+  for (const [id, name, re] of [
+    ["home-zurich", "樓宇意外損毀", /若不修理或重建.*太陽能光伏系統.*不當作一般家居財物/],
+    ["motor-zurich", "汽車個人意外保障", /同一宗事故的總限額須按附表/],
+  ]) {
+    const p = product(id);
+    const tiers = comparableTiers(p);
+    const limit = p.coverage.find(v => v.item === name).limit;
+    assert.equal(scopePlanText(limit, tiers[0], tiers).text, "不適用");
+    assert.match(scopePlanText(limit, tiers[1], tiers).text, re);
+  }
+  const car = product("motor-zurich");
+  const tiers = comparableTiers(car);
+  assert.match(scopePlanText(car.key_terms[4], tiers[1], tiers, "term").text, /第8\(e\).*自負額不適用/);
+});

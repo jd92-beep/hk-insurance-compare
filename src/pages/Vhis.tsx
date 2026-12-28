@@ -388,8 +388,10 @@ function FlexiPlanRows({ plan, levels, premiums, onOpen, productLink, age }: {
   return levels.map(({ level, rate }, index) => {
     const schedule = level.status === "withdrawn" ? undefined : premiums?.flexi[level.cert_no];
     const tier = level.level_zh || level.level_en;
-    const newForm = rate?.formPrices?.find(row => !row.renewal && row.amounts.length === 4);
-    const currentForm = rate?.policyRates ?? newForm?.amounts;
+    // A two-column entry band is male/female. A two-column policyRates
+    // schedule is basic/rider. Never mix earlier-entry renewals into a new quote.
+    const newForm = level.status === "active" ? rate?.formPrices?.find(row => !row.renewal) : undefined;
+    const currentForm = rate?.policyRates ?? (newForm?.amounts.length === 4 ? newForm.amounts : undefined);
     return (
       <tr key={level.cert_no} className={cn("border-t hover:bg-paper-2", index === 0 && "bg-paper-2/30")}>
         <th scope="row" className={cn(CELL, "pl-7 text-left sm:pl-9")}>
@@ -410,8 +412,14 @@ function FlexiPlanRows({ plan, levels, premiums, onOpen, productLink, age }: {
             <>
               {rate.riderOnly && age <= (schedule?.new_application_ages?.[1] ?? 80) && <strong className="block text-xs text-amber">新單只供附加，不作獨立保費排序</strong>}
               {currentForm ? <>
-                {newForm && <strong className="block text-xs text-jade">新投保 · 生效時 {newForm.start}–{newForm.end} 歲</strong>}
+                {newForm && <strong className="block text-xs text-jade">新投保 · 生效時 <span className="whitespace-nowrap">{newForm.start}–{newForm.end} 歲</span></strong>}
                 <SplitFormRates amounts={currentForm} currency={rate.currency} />
+              </> : newForm ? <>
+                <strong className="block text-xs text-jade">新投保 · 生效時 <span className="whitespace-nowrap">{newForm.start}–{newForm.end} 歲</span></strong>
+                <div className="flex flex-wrap gap-x-2 text-sm tabular-nums">
+                  <span className="whitespace-nowrap">男 <strong>{money(newForm.amounts[0], rate.currency)}</strong></span>
+                  <span className="whitespace-nowrap">女 <strong>{money(newForm.amounts[1], rate.currency)}</strong></span>
+                </div>
               </> : schedule?.smoking_columns ? <div className="grid w-max grid-cols-[auto_auto] gap-x-2 text-sm tabular-nums">
                 <span className="text-ink-soft">非吸煙者</span><strong>{money(rate.min, rate.currency)}</strong>
                 {age >= 18 && rate.max !== rate.min && <>
@@ -431,8 +439,8 @@ function FlexiPlanRows({ plan, levels, premiums, onOpen, productLink, age }: {
                   ))}
                 </ul>
               )}
-              {!currentForm && rate.formPrices && rate.formPrices.length > 1 && rate.laterEntryMinimum != null &&
-                <p className="mt-0.5 text-xs font-semibold text-ink">以上包括舊單續保；新投保 {money(rate.laterEntryMinimum, rate.currency)} 起</p>}
+              {!currentForm && newForm && rate.formPrices && rate.formPrices.length > 1 &&
+                <p className="mt-0.5 text-xs font-semibold text-ink">較早投保嘅續保費請展開下表。</p>}
               <EntryFormBreakdown rows={rate.formPrices} currency={rate.currency} />
               {rate.laterEntryMinimum != null && schedule?.later_entry && (
                 <p className="mt-0.5 text-xs text-ink-soft">

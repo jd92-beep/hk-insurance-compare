@@ -1,5 +1,5 @@
 import { evidenceEntries, evidenceHref, isTierRow, pendingEvidenceHref, sourceTarget, type EvidenceEntry } from "../../../lib/pdf-evidence.ts";
-import { externalCoverageReferences } from "../../../lib/external-coverage.ts";
+import { externalCoverageReferences, htmlCoverageKey } from "../../../lib/external-coverage.ts";
 import type { Product } from "../../../types/insurance.ts";
 
 import reviewedClauses from "../../../lib/generated/reviewed-clause-links.json" with { type: "json" };
@@ -100,8 +100,9 @@ export function coverageSupplementLinks(product: Product, entries = evidenceEntr
       // number in *different* files. Never infer a pair from that number,
       // a product name, or a shared coverage index.
       const bound = primary.get(pos);
-      if (!explicit || !bound?.review || !bound.reviewKey ||
-          source.review.related_coverage !== bound.reviewKey || !hasExactLocation(bound)) continue;
+      if (!explicit || !bound || !source.review.related_coverage) continue;
+      const expected = bound.review && hasExactLocation(bound) ? bound.reviewKey : htmlCoverageKey(product, bound);
+      if (source.review.related_coverage !== expected) continue;
     }
     const list = supplements.get(pos) ?? [];
     list.push({ href: evidenceHref(product.id, source), page: source.page, summary: source.item });

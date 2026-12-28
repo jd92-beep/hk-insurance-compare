@@ -46,3 +46,21 @@ test("Zurich section 20: amounts, deductibles and referral-only services are not
     assert.match(rule.url, /info-zpp-002-07-2022/);
   }
 });
+
+test("ZPP: verify the precise excess exception, renewal boundary and hire-car timing against English clauses", () => {
+  const refs = key => p.citations.filter(c => c.claim_field === key);
+  const contains = (name, page, re) => {
+    const i = p.coverage.findIndex(c => c.item === name);
+    return refs("coverage[" + i + "]").some(c => c.page === page && re.test(c.quote.replace(/\s/g, "")));
+  };
+  assert.match(p.key_terms[4], /第8\(e\).*獨立.*一般及附加自負額不適用/);
+  assert.ok(refs("key_terms[4]").some(c => c.page === 2 && c.quote.replace(/\s/g, "").includes("arisesindependently")));
+  assert.ok(contains("無賠償折扣保障", 6, /doesnotexceedHKD50,000/));
+  assert.match(benefit("汽車個人意外保障", 1), /第3節第15項.*不能假定/);
+  assert.match(benefit("醫療費用", 1), /附表彌償限額.*不能直接/);
+  const car = "臨時代用汽車／的士費";
+  assert.match(benefit(car, 1), /公司決定代車.*拖車由保險公司安排.*發現失竊後48小時/);
+  assert.ok(contains(car, 6, /hoursaftersuchdiscovery/));
+  assert.ok(contains(car, 7, /fromthedatethecarwasstolen/));
+  assert.doesNotMatch(benefit(car, 0), /自付租金|登記.*拖車/);
+});

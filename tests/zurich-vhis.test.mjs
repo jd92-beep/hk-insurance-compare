@@ -5,6 +5,7 @@ import { premiumAnchor } from '../src/lib/vhis-premium-anchors.ts';
 import { wordingAnchor, wordingClauses, wordingSupplements } from '../src/lib/vhis-wording.ts';
 import { standardPremiumAgeNote } from '../src/components/product/vhis-utils.ts';
 import { comparableTiers, scopePlanText } from '../src/lib/plan-scope.ts';
+import { lowerFlexiPremium } from '../src/components/vhis/vhis-listing-sort.ts';
 import { standardAt, flexiAt } from '../src/lib/vhis-premium.ts';
 
 const read = f => JSON.parse(readFileSync(f));
@@ -102,5 +103,28 @@ test('Zurich: keep the two similarly named Flexi plans separate in every scoped 
     assert.ok(exclusions.every(t => t.includes(code)));
     assert.equal(scoped.some(c => c.item.startsWith('附加醫療保障')), code === 'F00044');
     assert.equal(scoped.some(c => c.item.startsWith('善終服務保障')), code === 'F00036');
+  }
+});
+
+test('Zurich Flexi: show and rank a new applicant by the correct male/female pair, never a lower renewal price', () => {
+  const levels = registry.flexi_products.filter(r => ['F00036','F00044'].includes(r.cert_base)).flatMap(r => r.levels);
+  assert.equal(levels.length, 12);
+  for (const { cert_no: cert } of levels) {
+    for (let age = 0; age <= 99; age++) {
+      const rate = flexiAt(grid, cert, age);
+      const eligible = rate.formPrices.filter(row => !row.renewal);
+      assert.equal(rate.policyRates, undefined);
+      assert.equal(eligible.length, age <= 80 ? 1 : 0);
+      if (age > 80) {
+        assert.equal(lowerFlexiPremium(rate), null);
+        continue;
+      }
+      const band = grid.flexi[cert].form_bands[age < 65 ? 0 : 1];
+      const pair = band.rates[age - band.start];
+      assert.equal(pair.length, 2);
+      assert.deepEqual(eligible[0].amounts, pair);
+      assert.equal(lowerFlexiPremium(rate).value, Math.min(...pair));
+      if (age >= 65) assert.equal(rate.formPrices[0].renewal, true);
+    }
   }
 });

@@ -122,7 +122,7 @@
 | 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/domestic-helper) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：official_buy_url、premium_sample、source_urls[0]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.fdh.labour.gov.hk/tc/employer_corner.html) | 文件版本：勞工處外籍家庭傭工僱主專區 · 醫療安排<br>文件生效：未列明<br>法定及合約責任有別於保險賠償額。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[103]、citations[104]、key_terms[17]、key_terms[18] 等 5 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.labour.gov.hk/tc/faq/cap282b_whole.htm) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[106]、key_terms[19]、source_urls[7]<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm) | 文件版本：勞工處｜強制僱員補償投保<br>文件生效：未列明<br>以每宗事故及僱員人數劃分，不是每位僱員的固定賠償。 | 查閱：2026-12-26<br>外部來源 | 欄位：citations[102]、key_terms[17]、source_urls[5]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.labour.gov.hk/tc/news/employers_must_take_out_employees_compensation_insurance.htm) | 文件版本：勞工處｜強制僱員補償投保<br>文件生效：未列明<br>以每宗事故及僱員人數劃分，不是每位僱員的固定賠償。 | 查閱：2026-12-28<br>外部來源 | 欄位：citations[102]、key_terms[17]、source_urls[5]<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](axa.json) · [返回一覽](#一眼查版本)
 

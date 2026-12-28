@@ -47,4 +47,4 @@
 | [立橋人壽](well-link-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](well-link-life.json) |
 | [萬通保險](yf-life.md) | 1 / 1 | — | 2026-12-28 | [JSON](yf-life.json) |
 | [眾安人壽](za-insure.md) | 2 / 2 | 1 / 1 | 2026-12-28 | [JSON](za-insure.json) |
-| [蘇黎世保險](zurich.md) | 10 / 10 | — | 2026-12-26 | [JSON](zurich.json) |
+| [蘇黎世保險](zurich.md) | 10 / 10 | — | 2026-12-28 | [JSON](zurich.json) |

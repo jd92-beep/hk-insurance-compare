@@ -5,12 +5,13 @@ import { premiumSample } from "../src/lib/premium-sample.ts";
 import { premiumSourceLinks } from "../src/lib/premium-source-links.ts";
 import { resolveEvidence, reviewedFragments } from "../src/lib/pdf-evidence.ts";
 import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
-import { extractItemPrice } from "../src/lib/price-sorting.ts";
+import { extractItemPrice, flattenProductsForPriceSort } from "../src/lib/price-sorting.ts";
 
 const product = JSON.parse(readFileSync("public/data/insurance-data.json")).products.find(p => p.id === "topup-bupa-carepro");
 const tiers = comparableTiers(product);
 
-test("VTop: never project itemised limits, deductibles or riders onto an ineligible tier", () => {
+test("VTop: never project itemised limits, deductibles or riders onto an ineligible tier", t => {
+  t.mock.timers.enable({ apis: ["Date"], now: Date.parse("2026-12-29T08:00:00Z") });
   assert.equal(tiers.length, 6);
   const caps = [681000,344000,204200,600000,300000,150000];
   for (const [i, tier] of tiers.entries()) {
@@ -35,6 +36,23 @@ test("VTop: never project itemised limits, deductibles or riders onto an ineligi
       const expected = term.startsWith("所有計劃") || term.split("：")[0].includes("計劃"+(i+1));
       assert.equal(!!scopePlanText(term,tier,tiers,"term"),expected,tier.name+' '+term);
     }
+  }
+});
+
+test("VTop: stop ranking the 2026 snapshot at HK New Year without treating edition date as a rate switch", t => {
+  const sort = () => flattenProductsForPriceSort([product], { categoryId: product.category });
+  t.mock.timers.enable({ apis: ["Date"], now: Date.parse("2026-12-31T15:59:59.999Z") });
+  assert.deepEqual(sort().map(p => p.numericPrice), [14436,7805,4155,9548,2975,2127]);
+  t.mock.timers.tick(1);
+  assert.equal(extractItemPrice(product).numericPrice, null);
+  const items = sort();
+  assert.equal(items.length, 6);
+  for (const [i, item] of items.entries()) {
+    assert.equal(item.numericPrice, null);
+    assert.equal(item.isQuoteOnly, false);
+    assert.match(item.priceDisplay, /2026版.*暫不作價格排序/);
+    const sample = premiumSample(product, tiers[i].name);
+    assert.deepEqual(sample.rows.map(r => r.plan.slice(0,4)).sort(), ["2026","2026","2027","2027"]);
   }
 });
 

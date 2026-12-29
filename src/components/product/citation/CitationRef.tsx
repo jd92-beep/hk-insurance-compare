@@ -10,7 +10,7 @@ const MAX_TOOLTIP_DOCS = 3;
 
 /**
  * 內文引文標記（subtle inline ref）：section 標題旁嘅 jade 細字「[N]」，
- * N = 呢個 section 有幾多條官方出處。
+ * N = 呢個 section 有幾多條資料出處。
  * hover / focus 顯示 tooltip（文件名 + 頁碼），click 平滑捲到頁尾第一條對應引文卡。
  * 設計克制：每個 section 只出現一次，唔會逐行加標記。
  */
@@ -25,13 +25,9 @@ export default function CitationRef({
 
   const first = entries[0];
   // tooltip 文件列表：按 文件+頁碼 去重，最多列 3 行
-  const docLines: string[] = [];
-  for (const e of entries) {
-    const line = `${e.citation.document} · ${pageLabel(e.citation.page)}`;
-    if (!docLines.includes(line)) docLines.push(line);
-    if (docLines.length >= MAX_TOOLTIP_DOCS) break;
-  }
-  const moreDocs = entries.length - docLines.length;
+  const documents = new Set(entries.map(({ citation }) => `${citation.document} · ${pageLabel(citation.page)}`));
+  const docLines = Array.from(documents).slice(0, MAX_TOOLTIP_DOCS);
+  const moreDocs = documents.size - docLines.length;
 
   return (
     <span className={cn("group/citref relative inline-flex", className)}>
@@ -39,7 +35,7 @@ export default function CitationRef({
         type="button"
         onClick={() => scrollToCitation(first.num)}
         className="inline-flex translate-y-[-2px] items-baseline gap-[2px] rounded-full px-1.5 py-[1px] font-grotesk text-[11px] font-bold leading-[1.4] text-jade transition-colors duration-300 hover:bg-jade-wash focus-visible:bg-jade-wash focus-visible:outline-none"
-        aria-label={`${entries.length} 條官方出處，撳去頁尾資料出處`}
+        aria-label={`${entries.length} 條資料出處，撳去頁尾核對`}
       >
         <span className="inline-block h-[5px] w-[5px] self-center rounded-full bg-jade" aria-hidden="true" />
         [{entries.length}]
@@ -51,7 +47,7 @@ export default function CitationRef({
         className="pointer-events-none absolute left-1/2 top-full z-30 mt-2 w-max max-w-[280px] -translate-x-1/2 rounded-[10px] bg-ink px-3.5 py-3 text-left opacity-0 shadow-lift transition-all duration-300 group-hover/citref:opacity-100 group-focus-within/citref:opacity-100"
       >
         <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-jade-wash/70">
-          {entries.length} 條官方出處
+          {entries.length} 條資料出處
         </span>
         {docLines.map((line) => (
           <span key={line} className="mt-1.5 block text-[12px] leading-[1.6] text-paper">

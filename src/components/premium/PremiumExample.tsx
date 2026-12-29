@@ -3,27 +3,39 @@ import type { PremiumSample, Product } from "@/types/insurance";
 import { useState } from "react";
 import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { Link } from "react-router";
-import { evidenceEntries, evidenceHref } from "@/lib/pdf-evidence";
-import { premiumSourceLinks } from "@/lib/premium-source-links";
+import { evidenceHref } from "@/lib/pdf-evidence";
+import { premiumSourceLinks, trialOfferReferences } from "@/lib/premium-source-links";
 import { matchesTravelPeriod, travelTariffPeriods } from "@/lib/travel-plan-rows";
-import { premiumExamples, sampleAmount, sampleColumns, sampleTimeContext, sampleTitle } from "@/lib/premium-sample";
+import { historicalTrials, premiumExamples, sampleAmount, sampleColumns, sampleTimeContext, sampleTitle } from "@/lib/premium-sample";
 
-export default function PremiumExample({ product, tier }: { product: Product; tier?: string }) {
+export default function PremiumExample({ product, tier, showHistory = false }: {
+  product: Product; tier?: string; showHistory?: boolean;
+}) {
   const now = usePolicyDate();
-  return <>{premiumExamples(product, tier, now).map((sample, i) =>
-    <ExampleTable key={[product.id, tier, i].join(":")} product={product} sample={sample} tier={tier} />
-  )}</>;
+  const history = showHistory ? historicalTrials(product, tier, now) : [];
+  return <>
+    {premiumExamples(product, tier, now).map((sample, i) =>
+      <ExampleTable key={[product.id, tier, sample.scenario, i].join(":")} product={product} sample={sample} tier={tier} />
+    )}
+    {history.length > 0 && <details className="my-3 text-sm">
+      <summary className="min-h-11 cursor-pointer py-2.5 font-semibold text-jade">
+        {history.every(sample => sample.method === "official-display") ? "查閱歷史網頁標價" : "查閱歷史試算"}（優惠期限未確認，不作現價比較）
+      </summary>
+      {history.map(sample =>
+        <ExampleTable key={sample.scenario} product={product} sample={sample} tier={tier} />
+      )}
+    </details>}
+  </>;
 }
 
 function ExampleTable({ product, sample, tier }: { product: Product; sample: PremiumSample; tier?: string }) {
   const [period, setPeriod] = useState("");
-  const offerProofs = sample.trialOffer ? evidenceEntries(product).filter(entry =>
-    entry.kind === "citation" && entry.review?.source === sample.trialOffer?.source &&
-    product.citations?.[entry.index]?.claim_field === "promo") : [];
+  const offerProofs = trialOfferReferences(product, sample);
   const offerLink = !offerProofs.length && sample.trialOffer && publicSourceLink(sample.trialOffer.source);
   const periods = product.category === "travel" && sample.rows.some(row => row.tariffOnly)
     ? travelTariffPeriods(sample.rows.map(row => row.plan)) : [];
   const rows = period ? sample.rows.filter(r => matchesTravelPeriod(r.plan, period)) : sample.rows;
+  const offerSources = [...new Set(rows.flatMap(row => row.tableOffer?.source ?? []))];
   const byAge = sample.rows[0].noAge === undefined;
   const columns = sampleColumns(sample);
   const sourceFor = premiumSourceLinks(product, sample);
@@ -47,7 +59,9 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
     return plans.length <= 3 ? plans.join("／") : `${names[0]}等 ${names.length} 項`;
   };
   return (
-    <section data-premium-example={sample.method} className="my-3 min-w-0 rounded-xl border border-line bg-paper p-3 text-sm text-ink">
+    <section data-premium-example={sample.observationOnly ? undefined : sample.method}
+      data-historical-premium-example={sample.observationOnly ? sample.method : undefined}
+      className="my-3 min-w-0 rounded-xl border border-line bg-paper p-3 text-sm text-ink">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3">
         <strong>{sampleTitle(sample)}</strong>
         <time className="tabular-nums text-ink-soft" dateTime={sample.checked}>{sample.checked}</time>
@@ -76,7 +90,9 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
         </tr></thead>
         <tbody>{rows.map(r => (
           <tr className="border-t border-line" key={r.plan}>
-            <th scope="row" className="min-w-16 break-words py-2 pr-1 text-left font-medium">{r.plan}</th>
+            <th scope="row" className="min-w-16 break-words py-2 pr-1 text-left font-medium">{r.plan}
+              {r.tableOffer && <span className="block text-xs text-ink-soft">優惠至 {r.tableOffer.validUntil}（香港時間）</span>}
+            </th>
             {columns.map(column => {
               const link = sourceFor(r, column);
               const amount = sampleAmount(sample, r[column]);
@@ -96,6 +112,11 @@ function ExampleTable({ product, sample, tier }: { product: Product; sample: Pre
       </table>
       </div>
       <p className="mt-1 text-ink-soft">{sample.conditions}</p>
+      {offerSources.map(url => {
+        const source = publicSourceLink(url);
+        return source && <a key={url} href={source.url} target="_blank" rel="noopener noreferrer"
+          className="block w-fit py-1.5 font-semibold text-jade underline">核對表列折扣期及資格 ↗</a>;
+      })}
       {offerLink && <a className="block w-fit py-1.5 font-semibold text-jade underline"
         href={offerLink.url} target="_blank" rel="noopener noreferrer">核對官網優惠期及資格 ↗</a>}
       {offerProofs.length > 0 && <details className="mt-2">

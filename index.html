@@ -20,7 +20,9 @@
       }
       .boot-notice { max-width: 34rem; margin: 15vh auto; padding: 1.5rem; line-height: 1.7;
         visibility: hidden; animation: boot-timeout 0s 1.5s forwards; }
-      .boot-notice a { display:inline-block; padding: .75rem 0; color:#075f56; }
+      .boot-notice button { padding: .75rem 1rem; border: 0; border-radius: .6rem; font: inherit;
+        color: white; background: #075f56; cursor: pointer; }
+      .boot-notice[data-failed] { animation: none; visibility: visible; }
       @keyframes boot-timeout { to { visibility: visible; } }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,9 +36,22 @@
         <strong>保險明選</strong>
         <p>正在載入網頁。如果等咗一陣都未開到，請檢查網絡再重新載入。</p>
         <noscript>比較工具需要啟用 JavaScript。</noscript>
-        <a href="">重新載入網頁</a>
+        <button type="button" hidden>重新載入網頁</button>
       </main>
     </div>
+    <script>
+      // Keep deep links intact even if a deployment briefly serves a stale entry point.
+      const retryBoot = document.querySelector(".boot-notice button");
+      retryBoot.hidden = false;
+      retryBoot.addEventListener("click", () => window.location.reload());
+      window.addEventListener("error", (event) => {
+        if (!(event.target instanceof HTMLScriptElement) || event.target.type !== "module") return;
+        const notice = document.querySelector(".boot-notice");
+        if (!notice) return;
+        notice.dataset.failed = "true";
+        notice.querySelector("p").textContent = "網頁檔案暫時載入唔到。請稍等一陣，再重新載入呢一頁。";
+      }, true);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

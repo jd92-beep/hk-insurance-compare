@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "checked_hk": "2026-12-29",
+  "build": "20261229.01",
+  "catalogue_sha256": "ea98c5abe601a848b4c8cf3a53974c272d44546c88a31b7de2a28bfe8de04e4b",
+  "version_index": "../review/pdf-version-evidence.json",
+  "version_index_sha256": "7ea7c18773487ca9c92e2c6887f830be17b2feab7c32763d5bccd69f9a054c9a",
+  "scope_status": "matches-current-official-link",
+  "method": "核對指定快照版本索引內 status 符合 scope_status 嘅 document_url，按完整網址去重。除 unconfirmed 外，所有範圍內網址於當日下載或循官方轉址後取得 PDF，SHA-256 同該索引嘅 sha256 一致。若版本索引指紋已變，請先查回此 build 嘅 Git 版本，勿將結論沿用至新增文件。",
+  "limits": "同檔不等於當日仍適用、仍在售或個人實收。索引文字可能過時、缺字或出現不同版本；matched_text_markers 只係同址擷取文字與本機舊檔共同可讀嘅識別碼、日期或名稱，唔代替整份核證。indexed_at 係索引提供嘅擷取日期，唔係生效日。deferred 係同主機先前拒絕或未傳回 PDF 後暫停，唔表示該網址都曾回覆 403。product_ids 只計現有公司文件登記中直接對應嘅產品。",
+  "hash_method": "URL 升序（ASCII），每行用 document_url + TAB + sha256 + LF，UTF-8 SHA-256。matched_set 排除 unconfirmed 的網址。",
+  "vhis": {
+    "inputs": {
+      "standard-plans.csv": {
+        "url": "https://www.vhis.gov.hk/public/data/standard-plans.csv",
+        "sha256": "5808c9f4ae539795bb23aad1a06e0a430dd30700ea36102c9216ab3f608a9cbf",
+        "bytes": 30694,
+        "time": "2026-12-29T04:39:44+00:00"
+      },
+      "flexi-plans.csv": {
+        "url": "https://www.vhis.gov.hk/public/data/flexi-plans.csv",
+        "sha256": "f226d1a8bb2e632932acbcd9d90815a0008e875aef18e2c705fae5ff44a2685f",
+        "bytes": 483348,
+        "time": "2026-12-29T04:39:44+00:00"
+      },
+      "premium-male.xlsx": {
+        "url": "https://www.vhis.gov.hk/doc/en/information_centre/Standard_Plan_Premium_Summary_Male.xlsx",
+        "sha256": "39de32b4d80f01c5d20b83d906d269403579b42e3674f536b2a62c09d2d8e2b9",
+        "bytes": 48510,
+        "time": "2026-12-29T04:39:46+00:00"
+      },
+      "premium-female.xlsx": {
+        "url": "https://www.vhis.gov.hk/doc/en/information_centre/Standard_Plan_Premium_Summary_Female.xlsx",
+        "sha256": "497cd452725a0515df98fa7071b01789fc816ee1359d5ddb32345694747ccd78",
+        "bytes": 50524,
+        "time": "2026-12-29T04:39:46+00:00"
+      },
+      "standard-plans.json": {
+        "url": "https://www.vhis.gov.hk/public/data/standard-plans.json",
+        "sha256": "093d50563518fc27e53dbdd3eb24a5501b4ee4b8ee7d21b7414fa11910bb85b9",
+        "bytes": 89685,
+        "time": "2026-12-29T04:39:47+00:00"
+      },
+      "flexi-plans.json": {
+        "url": "https://www.vhis.gov.hk/public/data/flexi-plans.json",
+        "sha256": "dfeb423a6832500eaab615371eac92df61878aad196d3c32ed2f7ff967ffa9f5",
+        "bytes": 764079,
+        "time": "2026-12-29T04:39:48+00:00"
+      }
+    },
+    "certificates": 579,
+    "standard": 33,
+    "flexi": 546,
+    "active": 521,
+    "renewal_only": 51,
+    "withdrawn": 7,
+    "core_file_urls": 1158,
+    "supplement_or_english_urls": 74,
+    "registry_comparison": "兩份名冊逐級核對；完整認可編號、日期、開放／續保／撤回狀態、公司及文件網址。"
+  },
+  "pdf_check": {
+    "version_paths": 1809,
+    "urls": 1787,
+    "all_set_sha256": "c531511205479d819100c592c44ba4373b149aacd317f9a4eee13c46b9b630f1",
+    "matched": 1754,
+    "matched_set_sha256": "06a54726332e9c914a97ba71255314cbd1ba1c98130381dc63d14b00c95cae3b",
+    "government_vhis": 1232,
+    "other_sources": 555,
+    "other_matched": 522,
+    "other_via_redirect": 27,
+    "other_browser_download": 17,
+    "unconfirmed_by_reason": {
+      "http-403": 9,
+      "non-pdf": 3,
+      "deferred-after-non-pdf": 3,
+      "deferred-after-403": 18
+    },
+    "indexed_text_only": 30
+  },
+  "unconfirmed": [
+    {
+      "path": "/docs/brochures/ia-register-bowtie-2613802.pdf",
+      "document_url": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
+      "prior_sha256": "bd2a5e6b81f60195a6ab30e19d21069167682e211227e797746cb4dba31b0f02",
+      "product_ids": [
+        "motor-bowtie",
+        "pet-bowtie"
+      ],
+      "prior_edition": [
+        "保監局登記冊 2613802"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2025-11-24",
+      "matched_text_markers": [
+        "2613802"
+      ],
+      "note": "登記編號只識別公司，唔係車保或寵保條款。"
+    },
+    {
+      "path": "/docs/brochures/bupa-mybasic-policy-2023.pdf",
+      "document_url": "https://www.bupa.com.hk/-/media/files/pdf/mybasicpolicy.pdf",
+      "prior_sha256": "becfe0a521c3add85f1063a2b5d6491785b7d02617db11a19187ab1c6dc1cecc",
+      "product_ids": [
+        "medical-bupa"
+      ],
+      "prior_edition": [
+        "2023-01-01版"
+      ],
+      "reason": "non-pdf",
+      "indexed_at": "2026-12-26",
+      "matched_text_markers": [
+        "1 January 2023 Edition"
+      ],
+      "note": "部分頁面中文字碼不完整，只核對可讀版本標記及樣本。"
+    },
+    {
+      "path": "/docs/brochures/topup-bupa-carepro-current-hk.pdf",
+      "document_url": "https://www.bupa.com.hk/-/media/files/pdf/by-product/vtop/vtop-brochure.pdf",
+      "prior_sha256": "0d41efb728e5eb14eda7c503ac2955033f01cc3782228af500fd7c75efd38698",
+      "product_ids": [
+        "topup-bupa-carepro"
+      ],
+      "prior_edition": [
+        "MP328/8/0127 · 保障表及保費表 2027-01-01 版"
+      ],
+      "reason": "non-pdf",
+      "indexed_at": "2026-12-25",
+      "matched_text_markers": [
+        "MP328/8/0127",
+        "1 January 2027"
+      ],
+      "note": "報價頁與產品頁分別連兩版；同址亦見較早快取。版次日不代表每份保單嘅切換日。"
+    },
+    {
+      "path": "/docs/brochures/topup-bupa-carepro-wording-hk.pdf",
+      "document_url": "https://www.bupa.com.hk/-/media/files/pdf/by-product/vtop/vtop-contract.pdf",
+      "prior_sha256": "f0f0cc35b27ff084d6f665a85bfd950683d8d7803fbe1c405888a9e1e575627d",
+      "product_ids": [
+        "topup-bupa-carepro"
+      ],
+      "prior_edition": [
+        "2025-01-01 版 · Bupa VTop Health Insurance Scheme"
+      ],
+      "reason": "non-pdf",
+      "indexed_at": "2026-11-25",
+      "matched_text_markers": [
+        "1 January 2025 Edition"
+      ]
+    },
+    {
+      "path": "/docs/brochures/topup-bupa-vtop-sob-2026.pdf",
+      "document_url": "https://www.bupa.com.hk/-/media/files/pdf/by-product/vtop/vtop-sob.pdf",
+      "prior_sha256": "fec56aec5fda85d653179ba5405020b63238e33c85c0e6223366f38abf6935cd",
+      "product_ids": [
+        "topup-bupa-carepro"
+      ],
+      "prior_edition": [
+        "MP328/7/0126、MP331/6/0126 · 2026-01-01 版"
+      ],
+      "reason": "deferred-after-non-pdf",
+      "indexed_at": "2026-12-29",
+      "matched_text_markers": [
+        "MP328/7/0126",
+        "MP331/6/0126"
+      ],
+      "note": "報價頁 2026 版與產品頁 2027 版分列；不以網頁日期推定客戶適用費率。"
+    },
+    {
+      "path": "/docs/brochures/topup-bupa-vtop-application-0925.pdf",
+      "document_url": "https://www.bupa.com.hk/-/media/files/pdf/by-product/vtop/vtop-app-form.pdf",
+      "prior_sha256": "f7f3b51afbcf4a688f5d5d551bed3e6adaf18722625b11adbf59cdd73c6e7eeb",
+      "product_ids": [
+        "topup-bupa-carepro"
+      ],
+      "prior_edition": [
+        "MP326/13/0925"
+      ],
+      "reason": "deferred-after-non-pdf",
+      "indexed_at": "2026-12-01",
+      "matched_text_markers": [
+        "MP326/13/0925"
+      ]
+    },
+    {
+      "path": "/docs/brochures/topup-bupa-vtop-terms-dec2026.pdf",
+      "document_url": "https://www.bupa.com.hk/-/media/files/pdf/VTop-offer-Jun-Aug-Tnc",
+      "prior_sha256": "1651264120b13cbc120507a7ea12728c16f171fee143f7dc2f1c6a9965f33559",
+      "product_ids": [
+        "topup-bupa-carepro"
+      ],
+      "prior_edition": [
+        "保柏易增值 2026年12月推廣及指定超市券"
+      ],
+      "reason": "deferred-after-non-pdf",
+      "indexed_at": "2026-12-27",
+      "matched_text_markers": [
+        "31 December 2026"
+      ],
+      "note": "索引同址另見舊優惠。按已留存活動文件所載申請、生效及禮券條件分開查，不納入標準價格。"
+    },
+    {
+      "path": "/docs/brochures/dahsing-wmd_gi_journeysure.pdf",
+      "document_url": "https://dahsing.com/pdf/wm/WMD_GI_JourneySure.pdf",
+      "prior_sha256": "0d24417c01a5932f8fb83ec2e6376693e3ef2b04d95d4cfc84f05b1d6de739b6",
+      "product_ids": [
+        "travel-dah-sing"
+      ],
+      "prior_edition": [
+        "202604VJS1A"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2026-12-03",
+      "matched_text_markers": [
+        "202604VJS1A"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dahsing-wmd_gi_homesure.pdf",
+      "document_url": "https://dahsing.com/pdf/wm/WMD_GI_HomeSure.pdf",
+      "prior_sha256": "8b16f6b36a39dbe5039372c0e77f394e3c8d4f82167e1b04e977e0926b74577a",
+      "product_ids": [
+        "home-dah-sing"
+      ],
+      "prior_edition": [
+        "202303VHS1B · 大新銀行版"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-15",
+      "matched_text_markers": [
+        "202303VHS1B"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dah-sing-hk-maidsure-brochure-tc.pdf",
+      "document_url": "https://dahsing.com/pdf/wm/WMD_GI_MaidSure.pdf",
+      "prior_sha256": "31c0019057bf5a83decca0d7c5cff5ce65906b055805e8bce61cef2cfb2f140b",
+      "product_ids": [
+        "domestic-helper-dah-sing"
+      ],
+      "prior_edition": [
+        "202205MaidSure1B"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-03",
+      "matched_text_markers": [
+        "202205MaidSure1B"
+      ],
+      "note": "銀行渠道。另一網址有相同既存指紋，唔係兩份獨立條款。文字層只涵蓋部分內容。"
+    },
+    {
+      "path": "/docs/brochures/dah-sing-petsure-pet042026.pdf",
+      "document_url": "https://dahsing.com/pdf/wm/WMD_GI_PetSure_provision.pdf",
+      "prior_sha256": "317c9cdc31ea622d4148fa96a5a5be62ed2ce9e17e850cb496ba6dd82067fe55",
+      "product_ids": [
+        "pet-dah-sing"
+      ],
+      "prior_edition": [
+        "PET042026"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-17",
+      "matched_text_markers": [
+        "PET042026"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dah-sing-journeysure-tp-tr4c012025.pdf",
+      "document_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/TP/policy_wordings.pdf",
+      "prior_sha256": "6c94bea936f88f528bba3b25a228396c14f1af3429dbd1acca6b798c0ade70cf",
+      "product_ids": [
+        "travel-dah-sing"
+      ],
+      "prior_edition": [
+        "JourneySure TR4C012025 · 30頁"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2026-11-22",
+      "matched_text_markers": [
+        "TR4C012025"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dah-sing-vhis-s00019-proposal-mev112025-a.pdf",
+      "document_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/Z47FUHJ9/%E5%A4%A7%E6%96%B0%E4%BF%9D%E9%9A%AA%E3%80%8C%E5%B0%9A%E8%AD%B7%E5%BA%B7%E3%80%8D%E8%87%AA%E9%A1%98%E9%86%AB%E4%BF%9D%E6%A8%99%E6%BA%96%E8%A8%88%E5%8A%83%E6%8A%95%E4%BF%9D%E7%94%B3%E8%AB%8B%E8%A1%A8%E6%A0%BC.pdf",
+      "prior_sha256": "033f9632640e882a88cd1eaaadebdbb1583d0f3040e1f72d9c415cb75abdbf5b",
+      "product_ids": [
+        "medical-dah-sing"
+      ],
+      "prior_edition": [
+        "MEV112025_A · 空白申請書"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-29",
+      "matched_text_markers": [
+        "MEV112025_A"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dah-sing-vhis-s00019-mev2025-tc.pdf",
+      "document_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/QPT08FT2/%E5%A4%A7%E6%96%B0%E4%BF%9D%E9%9A%AA%E3%80%8C%E5%B0%9A%E8%AD%B7%E5%BA%B7%E3%80%8D%E8%87%AA%E9%A1%98%E9%86%AB%E4%BF%9D%E6%A8%99%E6%BA%96%E8%A8%88%E5%8A%83%E7%94%A2%E5%93%81%E5%96%AE%E5%BC%B5.pdf",
+      "prior_sha256": "b858cab584baadf249bb0be0f9e30e3ec2320610c0c8e973e2b7abb52c9e7391",
+      "product_ids": [
+        "medical-dah-sing"
+      ],
+      "prior_edition": [
+        "MEV2025 · 中文"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-29",
+      "matched_text_markers": [
+        "MEV2025"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dah-sing-homesure-ps-hms092024.pdf",
+      "document_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/PS/policy_wordings.pdf",
+      "prior_sha256": "79a0a1eb4a78425d545856dfe01e9856ede5f59b934d4c1e9efe402ade421618",
+      "product_ids": [
+        "home-dah-sing"
+      ],
+      "prior_edition": [
+        "HMS092024 · 21頁雙語保單及批註"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-14",
+      "matched_text_markers": [
+        "HMS092024"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dahsinginsurance-policy_wordings.pdf",
+      "document_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/MO/policy_wordings.pdf",
+      "prior_sha256": "031a9576db74332a133022a583105f2fe7f521820c84a30ddf26c5ffbc484ce0",
+      "product_ids": [
+        "motor-dah-sing"
+      ],
+      "prior_edition": [
+        "私家車保單 PMV032024 · 13頁"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-11-21",
+      "matched_text_markers": [
+        "PMV032024"
+      ]
+    },
+    {
+      "path": "/docs/brochures/dah-sing-vhis-s00019-mev2025-en.pdf",
+      "document_url": "https://www.dahsinginsurance.com/b2c/api/fileCenter/file/T7PVS0AR/T7PVS0AR.pdf",
+      "prior_sha256": "58bbb41f7daa57b9f6f35df67b44f9f1b98e8b93e885fc13fdeae2a92d0ed656",
+      "product_ids": [
+        "medical-dah-sing"
+      ],
+      "prior_edition": [
+        "MEV2025 · English"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-09-21",
+      "matched_text_markers": [
+        "MEV2025"
+      ]
+    },
+    {
+      "path": "/docs/brochures/accident-dah-sing-bank-zh-hk.pdf",
+      "document_url": "https://www.dahsing.com/pdf/wm/WMD_GI_Personal_Protector_tc.pdf",
+      "prior_sha256": "67fdb3246dd74bbda963d471c85f952ef576ddb01616ce5fef71a7c46250b956",
+      "product_ids": [
+        "accident-dah-sing"
+      ],
+      "prior_edition": [
+        "心意保 · 繁中 702-001 TC B v3"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2026-09-21",
+      "matched_text_markers": [
+        "心意保"
+      ],
+      "note": "只對到產品字樣，未核實完整印碼。"
+    },
+    {
+      "path": "/docs/brochures/dahsing-wmd_gi_maidsure.pdf",
+      "document_url": "https://www.dahsing.com/pdf/wm/WMD_GI_MaidSure.pdf",
+      "prior_sha256": "31c0019057bf5a83decca0d7c5cff5ce65906b055805e8bce61cef2cfb2f140b",
+      "product_ids": [],
+      "prior_edition": [],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-17",
+      "matched_text_markers": [
+        "202205MaidSure1B"
+      ],
+      "note": "銀行渠道備存登記。與 dah-sing-hk-maidsure-brochure-tc.pdf 既存指紋相同，不作額外條款。"
+    },
+    {
+      "path": "/docs/brochures/generali-hk-bravo-travel-protector-btj-202505.pdf",
+      "document_url": "https://www.generali.com.hk/file-library/2397afd2-6099-45e9-b657-59e9889a1ad1/.pdf",
+      "prior_sha256": "86ef4fad30ab252c4461d9a03b389d3777eff8f7c6ac7de4cb6145724ee810c2",
+      "product_ids": [
+        "travel-generali"
+      ],
+      "prior_edition": [
+        "BTJ/202505"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2026-08-14",
+      "matched_text_markers": [
+        "BTJ/202505"
+      ]
+    },
+    {
+      "path": "/docs/brochures/generali-hk-lionguardian-plusone-202610-entc.pdf",
+      "document_url": "https://www.generali.com.hk//file-library/6b64b86f-1184-4791-8472-bc0f990e37f6/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+      "prior_sha256": "5fbb39dcdbaad4ea9c4932c1a77c838a0c6c6f7a58efd340f5f0e150dced7b34",
+      "product_ids": [
+        "critical-illness-generali"
+      ],
+      "prior_edition": [
+        "RL/LGPIP/ENTC/OCT26"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-11",
+      "matched_text_markers": [
+        "RL/LGPIP/ENTC/OCT26"
+      ]
+    },
+    {
+      "path": "/docs/brochures/generali-hk-lionguardian-plusone-psychiatric-hospitals-202610.pdf",
+      "document_url": "https://www.generali.com.hk//file-library/cad77e7f-fcac-49db-bc24-59870941dcbb/LionGuardianPlusOneInsurancePlan-DesignatedHospitalsforSeverePsychiatricIllnessFlyer_ENTC_OCT26.pdf",
+      "prior_sha256": "3e49ef9158d02253f64975dda7e4cf7ce06c084d645024477097d423694ae7da",
+      "product_ids": [
+        "critical-illness-generali"
+      ],
+      "prior_edition": [
+        "RL/DHF/LGPIP/ENTC/OCT26"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-11",
+      "matched_text_markers": [
+        "RL/DHF/LGPIP/ENTC/OCT26"
+      ]
+    },
+    {
+      "path": "/docs/brochures/generali-hk-customer-promotion-q4-2026-entc.pdf",
+      "document_url": "https://www.generali.com.hk//file-library/4db86e36-9ae3-446c-9b0d-f84acd2a86cf/2026Q4Customerpromotionoffer_ENTC.pdf",
+      "prior_sha256": "08901744a4a6ff6a187dc46ee0a79781789674b8b0aa19601f25e300901036fd",
+      "product_ids": [
+        "critical-illness-generali"
+      ],
+      "prior_edition": [
+        "RL/PF/ENTC/OCT26"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-09",
+      "matched_text_markers": [
+        "RL/PF/ENTC/OCT26"
+      ]
+    },
+    {
+      "path": "/docs/brochures/generali-hk-lionmaster-202610-entc.pdf",
+      "document_url": "https://www.generali.com.hk//file-library/1e700424-6f88-4851-863d-a1cce7c5549e/LionMasterInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+      "prior_sha256": "7052d39bfa8f3fa52520baf54ff5c3a87d968cfaf25c650c0d0cdd7f92edb92a",
+      "product_ids": [
+        "life-generali"
+      ],
+      "prior_edition": [
+        "RL/LMIP/ENTC/OCT26"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-12-11",
+      "matched_text_markers": [
+        "RL/LMIP/ENTC/OCT"
+      ],
+      "note": "字碼問題只對到印碼前段；不可據此確認年份或完整費表。"
+    },
+    {
+      "path": "/docs/brochures/generali-hk-bravo-travel-brochure-en-aug24.pdf",
+      "document_url": "https://cms.generali.com.hk/file-library/b144044a-864d-4189-a217-59bb17ead69b/BravoTravelProtector_brochure_0824_Eng_final.pdf",
+      "prior_sha256": "b64aa0845236ace9bcf2e22e2216c07165c047dd2169bcc9fea900f6345ec85b",
+      "product_ids": [
+        "travel-generali"
+      ],
+      "prior_edition": [
+        "AH/BTJ/EN/AUG24"
+      ],
+      "reason": "http-403",
+      "indexed_at": null,
+      "matched_text_markers": [],
+      "note": "另有同名英文單張索引線索，未取得同址完整檔核對。中文單張另計，兩者均非主約。"
+    },
+    {
+      "path": "/docs/brochures/generali-hk-domestic-helper-dhip-202407.pdf",
+      "document_url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf",
+      "prior_sha256": "c43653225a369d5a63a204d52f37c06f0c24f0147062d70138284d8056375ed7",
+      "product_ids": [
+        "domestic-helper-generali"
+      ],
+      "prior_edition": [
+        "DHIP / 202407"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": null,
+      "matched_text_markers": [],
+      "note": "另有中介副本同印碼線索，未據此確認官網原件或新單適用性。"
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-dbs-manumaster-tc-202601.pdf",
+      "document_url": "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuMaster_MM_Leaflet_DBS_C.pdf",
+      "prior_sha256": "4ca525921a849d4008b66913a7b3aebac9a1f9340a7d3838b86e654692ba96d2",
+      "product_ids": [
+        "high-end-manulife-supreme"
+      ],
+      "prior_edition": [
+        "DBS_MM_C (1/2026)｜星展香港客戶版產品單張及年費表"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2026-08-22",
+      "matched_text_markers": [
+        "DBS_MM_C (1/2026)"
+      ]
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-manumaster-adviser-tc-202602.pdf",
+      "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/manumaster-product-brochure.pdf",
+      "prior_sha256": "3c0cca046b2190dbb0a4b2e1049b5677f17c52fce6d9eed64b73954fe1ef95be",
+      "product_ids": [
+        "high-end-manulife-supreme"
+      ],
+      "prior_edition": [
+        "MKTPP39C (02/2026)｜宏利顧問版"
+      ],
+      "reason": "http-403",
+      "indexed_at": "2026-11-21",
+      "matched_text_markers": [
+        "MKTPP39C (02/2026)"
+      ]
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-manuterm-brochure-zh.pdf",
+      "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/life/manu-term.pdf",
+      "prior_sha256": "5301917031946f223942ff62ca2b2aff10bdc284b8a62ce456171086c3a24a0d",
+      "product_ids": [
+        "life-manulife"
+      ],
+      "prior_edition": [
+        "MKTPP41C (02/2026)｜基本計劃及附加保障"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-11-10",
+      "matched_text_markers": [
+        "MKTPP41C (02/2026)"
+      ]
+    },
+    {
+      "path": "/docs/brochures/critical-illness-manulife-2-hk.pdf",
+      "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/en/documents/products/health/incomeguard-critical-illness-protector.pdf",
+      "prior_sha256": "fee36c2548ad8f382633b51281a2769c2df03c51ff02a6708c13b46dc989c258",
+      "product_ids": [
+        "critical-illness-manulife"
+      ],
+      "prior_edition": [
+        "MKTPP190E (11/2026)｜IncomeGuard Critical Illness Insurance Plan"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-11-10",
+      "matched_text_markers": [
+        "MKTPP190E (11/2026)"
+      ]
+    },
+    {
+      "path": "/docs/brochures/manulife-hk-thankful-care-brochure-zh.pdf",
+      "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/thankful-care.pdf",
+      "prior_sha256": "12feb8128480449d111b1465c3f2ff78bf93f73e06c771219180266bbb6cfcca",
+      "product_ids": [
+        "accident-manulife-thankful-care"
+      ],
+      "prior_edition": [
+        "MKTPP207C (04/2026)｜相伴無憂個人意外保險計劃"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-09-09",
+      "matched_text_markers": [
+        "MKTPP207C (04/2026)"
+      ]
+    },
+    {
+      "path": "/docs/brochures/accident-manulife-take-care-1-hk.pdf",
+      "document_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/take-care-2-benefit.pdf",
+      "prior_sha256": "1b49f911ecf6a89fa35caf630c7c7271177ee769ac06afcce9da7f5c26ba6b61",
+      "product_ids": [
+        "accident-manulife-take-care"
+      ],
+      "prior_edition": [
+        "MKTPP112C (02/2026)｜附加保障2"
+      ],
+      "reason": "deferred-after-403",
+      "indexed_at": "2026-11-10",
+      "matched_text_markers": [
+        "MKTPP112C (02/2026)"
+      ]
+    },
+    {
+      "path": "/docs/brochures/travel-asia-insurance-hk.pdf",
+      "document_url": "https://www.ocbc.com.hk/iwov-resources/hk/ocbc/personal/pdf/Superior_Travel-Policy_Jacket.pdf",
+      "prior_sha256": "cf24630d6cbafc646f27ec7801b01a6de4e0f30b9ddd99ccb8b048962319abd5",
+      "product_ids": [],
+      "prior_edition": [],
+      "reason": "http-403",
+      "indexed_at": null,
+      "matched_text_markers": [],
+      "note": "銀行渠道舊檔，主目錄已無直接引用。銀行網頁年齡表述不一致，不套用至直銷版本。"
+    }
+  ]
+}

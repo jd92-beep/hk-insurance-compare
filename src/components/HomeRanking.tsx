@@ -21,10 +21,12 @@ export function HomeRankingSummary({ scenario, results }: {
         {`${comparable} 款有可計分資料${partial ? `（${partial} 款部分待核）` : ""} · ${results.length - comparable} 款未計分`}
       </p>
       <p className="mt-1 leading-relaxed">{description}</p>
+      {partial > 0 && <p className="mt-1 leading-relaxed">
+        暫按已核實項目排位。待核唔代表不保，資料較少嘅計劃可能排後；補齊後名次可以改變。
+      </p>}
       {reason && <p className="mt-1 font-semibold leading-relaxed text-jade">{reason}</p>}
       {leaders.length > 1 && <p className="mt-1 font-semibold leading-relaxed text-jade">
-        {leaders.map(row => row.product.insurer_zh).join("、")}同得 {leaders[0].score} 分，並列首位。
-        {leaders.some(row => row.pendingPoints) && "待核項目可能改變次序。"}
+        {leaders.map(row => row.product.insurer_zh).join("、")}同得 {leaders[0].score} 分，{partial ? "暫時並列首位" : "並列首位"}。
       </p>}
       {unscored.length > 0 && <details className="mt-1">
         <summary className="min-h-11 cursor-pointer py-2.5 font-bold text-ink">點解有 {unscored.length} 款未計分？</summary>
@@ -79,6 +81,9 @@ export function HomeRankingCard({ result, showBadge = false }: { result?: HomeRa
           </span>
         )}
       </p>
+      {result.score !== null && result.pendingPoints > 0 && <p className="mt-1 text-xs leading-relaxed text-ink-soft">
+        按現有證據得 {result.score} 分；待核項目若全取滿分，最多 {Math.min(100, Math.round((result.score + result.pendingPoints) * 10) / 10)} 分。
+      </p>}
       <p className="mt-0.5 text-xs leading-relaxed text-ink-soft">{result.plan || "未核到可用作此情境比較嘅條款；唔代表不保。"}</p>
       {highlights.length > 0 && (
         <ul aria-label="評分要點" className="mt-2 space-y-0.5 text-xs leading-relaxed text-ink-soft">

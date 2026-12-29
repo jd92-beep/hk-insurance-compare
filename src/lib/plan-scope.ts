@@ -185,6 +185,10 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
       // the definition pointer, never a new age-band payout or a free price.
       const ageBoundaryNote = field === "coverage" && /^適用條件:/.test(chunks.at(-1) ?? "") &&
         /^\d{1,3}(?:及|與)\d{1,3}歲分界見年齡定義(?:,須核對[中英]文保單)?$/.test(sentence);
+      // Another cause under an explicit eligibility heading still qualifies
+      // the same loss. Never promote an unrelated "另一計劃" or a new payout.
+      const alternativeCause = field === "coverage" && /^適用條件:/.test(chunks.at(-1) ?? "") &&
+        /^另一原因為/.test(sentence) && !/[$\d]|港[幣元]|計劃|級別|自選|另購|[金限]額/.test(sentence);
       const renewalAges = /^\d{1,3}(?:至|–|-)\d{1,3}歲只供續保/.test(sentence) ||
         // An age-based request window qualifies the preceding deductible
         // rule. Do not generalise this to arbitrary number-leading amounts.
@@ -196,7 +200,7 @@ function scopeClauses(text: string, labels: ReadonlyMap<string, string | null>, 
         ? sentence.replace("按標準計劃處理", "按此處理") : sentence;
       if (paragraph && !heading && !named &&
           !(qualified && (/[SF]\d{5}|計劃\s*[\dA-Z]/i.test(sentence) || valueLead.test(sentence))) &&
-          (diseaseCount || renewalAges || ageBoundaryNote || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
+          (diseaseCount || renewalAges || ageBoundaryNote || alternativeCause || !/^(?:HK\$|US\$|HKD|USD|[$\d]|港[幣元]|另(?:一|有)|其他(?:計劃|級別)|自選(?:計劃|保障))/i.test(sentence)) &&
           !(/^只(?:限|適用)/.test(sentence) && [...labels.keys()].some(label =>
             label.length > 1 && sentence.toLowerCase().includes(label))) &&
           !sentence.includes(":") && !legendAtStart(sentence, labels, field) &&
@@ -346,8 +350,12 @@ export function scopePlanText(text: string, tier: PlanTierItem, tiers: readonly 
     }
     // Preserve an immediately following, explicitly worded restriction. Do
     // not infer a new plan, free-standing amount or optional product from it.
-    if (conditionContinuation && last === "tier" && !foreignQualifier &&
-        restrictionLead.test(chunk) &&
+    // A named exclusion can explain whose warranty takes precedence
+    // after a semicolon. It must qualify that same tier, not a new benefit.
+    const warrantyExclusion = field === "term" && /不替代現有保養$/.test(parts.at(-1) ?? "") &&
+      /保修優先.*保修期內不納入此項$/.test(chunk) && !/[$\d]|港[幣元]|計劃|級別/.test(chunk);
+    if (last === "tier" && !foreignQualifier &&
+        ((conditionContinuation && restrictionLead.test(chunk)) || warrantyExclusion) &&
         !chunk.includes(":") && !/(?:其他|另(?:有|設|購)|自選)(?:計劃|級別|保障)/.test(chunk) &&
         ![...labels.keys()].some(label => label.length > 1 && chunk.toLowerCase().includes(label))) {
       parts.push(chunk);

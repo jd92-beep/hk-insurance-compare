@@ -46,7 +46,7 @@ export function TravelShortlist({ products, priorities }: { products: Product[];
   const params = writePriorities(new URLSearchParams(), priorities);
   params.set("ids", candidates.map(({ product }) => product.id).join(","));
   return (
-    <section aria-label="值得比較嘅旅保計劃" className="mt-4 rounded-card border border-jade/40 bg-paper px-4 py-4 shadow-sm sm:p-6">
+    <section aria-label="按你關心嘅保障比較" className="mt-4 rounded-card border border-jade/40 bg-paper px-4 py-4 shadow-sm sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="font-serif text-xl font-bold text-ink sm:text-2xl">按你關心嘅保障比較</h2>
         {topics.length > 1

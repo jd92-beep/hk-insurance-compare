@@ -47,6 +47,21 @@ test('the downloaded comparison uses actual sample ages, not the renewal-only ag
  assert.match(out,/30歲 HK\$48／55歲 HK\$63/);
  assert.doesNotMatch(out,/60歲 HK\$/);
 });
+test('archived links identify their historical scope on each row; no legacy fee is presented for new sales', () => {
+  const products=JSON.parse(readFileSync('public/data/insurance-data.json')).products;
+  const item=products.find(p=>p.id==='domestic-helper-cntaiping');
+  const out=comparisonBrief([item], options).content;
+  assert.match(out, /歷史記錄：唔提供新投保費/);
+  assert.doesNotMatch(out,/網站保費參考文字|保費備註：/);
+  assert.equal(out.split('[歷史來源（版本另核）]').length-1,
+    item.coverage.filter(c => c.source_url?.startsWith('https://') ||
+      (c.source_url?.startsWith('/docs/') && officialPdfSource(c.source_url) &&
+       !officialPdfSource(c.source_url).sourcePageOnly && !officialPdfSource(c.source_url).historical)).length);
+  assert.doesNotMatch(out, /\[原來源\]/);
+  const legacy=comparisonBrief(products.filter(p=>['pet-allianz','topup-bowtie-combat'].includes(p.id)),options);
+  assert.match(legacy.content,/含身份待核或重複記錄/);
+});
+
 test('service records and uncertain identities do not leak hypothetical tariffs into the brief', () => {
   for (const restriction of [{service_only: true}, {identity_unconfirmed: true}]) {
     const p = { ...fixture, ...restriction, premium_available: true, premium_range: 'HK$987,654', premium_notes: 'HK$456,789' };
@@ -94,7 +109,8 @@ test("portable briefs use reviewed public sources, retain centre links, and supp
         assert.doesNotMatch(row, /\[原來源\]/);
       } else {
         checked.mapped++;
-        const label = origin.historical ? "官方歷史原檔" : "原來源";
+        const label = origin.historical ? "官方歷史原檔"
+          : (p.id === 'travel-aig' || ['archived','discontinued'].includes(p.record_status)) ? "歷史來源（版本另核）" : "原來源";
         assert.ok(row.includes(`[${label}](${url})`), p.id + ":" + i);
       }
     }

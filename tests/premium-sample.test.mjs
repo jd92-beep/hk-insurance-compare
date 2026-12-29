@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { premiumExamples, premiumSample, sampleAmount, sampleColumns, sampleTitle, validPremiumSample } from "../src/lib/premium-sample.ts";
+import { historicalTrials, premiumExamples, premiumSample, sampleAmount, sampleColumns, sampleTitle, validPremiumSample } from "../src/lib/premium-sample.ts";
 import { comparisonBrief } from "../src/lib/comparison-export.ts";
 import { parseInsuranceData } from "../src/lib/data-integrity.ts";
 import { productRevision } from "../src/lib/saved-comparisons.ts";
@@ -17,18 +17,22 @@ const example = asia.premium_sample;
 
 test("BOCGI: a separate direct quote cannot replace the BOCHK tariff or leak into building-only cover", () => {
   const p = structuredClone(parseInsuranceData(raw).products.find(x => x.id === "home-boc-group-insurance"));
-  const [bank, direct] = premiumExamples(p);
+  const [bank] = premiumExamples(p);
+  const [direct] = historicalTrials(p);
+  assert.deepEqual(premiumExamples(p), [bank]);
   assert.equal(bank.method, "published-table");
   assert.equal(bank.rows.length, 30);
   assert.equal(direct.method, "official-calculator");
   assert.equal(direct.source, "https://www.bocgins.com/house/");
   assert.deepEqual(direct.rows.map(r => r.noAge), [581.4, 678.3, 872.1]);
   assert.equal(premiumExamples(p, "獨立樓宇").length, 1);
-  assert.equal(premiumExamples(p, "計劃2")[1].rows[0].noAge, 678.3);
+  assert.deepEqual(historicalTrials(p, "獨立樓宇"), []);
+  assert.equal(historicalTrials(p, "計劃2")[0].rows[0].noAge, 678.3);
   const revision = productRevision(p);
   p.premium_trials[0].source = "https://example.invalid/";
   assert.notEqual(productRevision(p), revision);
   assert.deepEqual(premiumExamples(p), [bank]);
+  assert.deepEqual(historicalTrials(p), []);
   assert.throws(() => parseInsuranceData({ ...raw, products: [p] }), /試算/);
 });
 

@@ -51,7 +51,7 @@
 | 其他文件<br>— | [官方文件](https://www.bowtie.com.hk/assets/product/touch-wood-protector/Bowtie+Touch+Wood+Protector+-+Schedule+of+Surgical+Procedures+%28Chinese%29.pdf)<br>[來源頁](https://www.bowtie.com.hk/zh/insurance/accidental) | 文件版本：手術表（中文）<br>文件生效：未列明<br>官網主要下載區另列的25頁分類表。FAQ 連結的02版不是本次主約。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[43]、citations[44]、citations[84]、citations[85] 等 8 項，詳見 JSON<br>頁：7、21 |
 | 其他文件<br>— | [官方文件](https://www.bowtie.com.hk/assets/product/touch-wood-protector/Risks-and-Exclusions-Touchwood-Protector-03.pdf)<br>[來源頁](https://www.bowtie.com.hk/zh/insurance/accidental) | 文件版本：主要風險及不保事項 03<br>文件生效：未列明<br>轉至不受保職業的後果與主約5.5.2寫法不同，須向保泰核實。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[41]、key_terms[27]、source_urls[5]<br>頁：2 |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/accidental) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[46]、citations[47]、citations[48]、key_terms[32] 等 10 項，詳見 JSON<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[7]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_trials[0].trialOffer、source_urls[7]<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](bowtie.json) · [返回一覽](#一眼查版本)
 
@@ -94,7 +94,7 @@
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/en/insurance/critical-illness) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[42]、key_terms[17]、source_urls[2]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/updates/launch-of-bowtie-critical-illness-meet-or-better-off-claims-mechanism-tc) | 文件版本：較有利危疾定義安排<br>文件生效：2026-09-01<br>生效日明載。適用三款現有生效及當日起新生效保單；保留其他條件，不代表全份合約同日改版。 | 查閱：未列明<br>外部來源 | 欄位：citations[70]、key_terms[42]、source_urls[1]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/critical-illness) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[125]、citations[126]、citations[127]、citations[128] 等 22 項，詳見 JSON<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[16]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_trials[0].trialOffer、source_urls[16]<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](bowtie.json) · [返回一覽](#一眼查版本)
 
@@ -131,7 +131,7 @@
 | 條款<br>— | [官方文件](https://www.bowtie.com.hk/assets/product/ghk-rider/Bowtie+GHK+Rider+-+Policy-Provision-03-ZH.pdf)<br>[來源頁](https://www.bowtie.com.hk/zh/insurance/vhis/hospital-rider) | 文件版本：GHK 03 ZH（檔名標記）<br>文件生效：未列明<br>港怡醫院醫療健康組合。另購，非認可主約。「03」來自官方下載檔名，非生效日期。以個人保單資料頁及批單為準。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[405]、citations[62]、citations[63]、citations[64] 等 10 項，詳見 JSON<br>頁：9、10、12、13 |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/vhis/bowtie-pink) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[28]、citations[29]、citations[59]、key_terms[14] 等 11 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/vhis/hospital-rider) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[3]<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[30]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_trials[0].trialOffer、source_urls[30]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/services/how-to-claim) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[60]、citations[61]、key_terms[19]、key_terms[20] 等 5 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：source_urls[1]<br>頁：— |
 | 條款<br>F00060-01-000-07<br>半私家房 - 0港元自付費 | [官方文件](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00060/F00060-01-000-07-PlanDoc-c.pdf)<br>[來源頁](https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html) | 認可版本生效：2026-03-23 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[0]、citations[10]、citations[11]、citations[12] 等 118 項，詳見 JSON<br>頁：6、7、15、19 等 22 項，詳見 JSON |
@@ -197,7 +197,7 @@
 | 其他文件<br>— | [官方文件](https://www.bowtie.com.hk/assets/product/term-life/Risks-and-Exclusions-Term-Life-06-ZH.pdf)<br>[來源頁](https://www.bowtie.com.hk/zh/insurance/term-life) | 文件版本：一年期主要風險 06 ZH<br>文件生效：未列明<br>主要風險及不保事項，非完整保單。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[53]、key_terms[33]、source_urls[4]<br>頁：1 |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/blog/en/bowtie-story/change-of-suicide-exclusion-clause/) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[62]、key_terms[42]、source_urls[1]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/term-life) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[110]、citations[111]、citations[112]、citations[113] 等 33 項，詳見 JSON<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[12]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_trials[0].trialOffer、source_urls[12]<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](bowtie.json) · [返回一覽](#一眼查版本)
 
@@ -238,7 +238,7 @@
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/vhis/bowtie-pink) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[98]、citations[99]、key_terms[43]、key_terms[44] 等 8 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/vhis/flexi) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[61]、citations[62]、key_terms[28]、plan_official_urls.F00031 等 6 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/insurance/vhis/standard) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[27]、key_terms[13]、plan_official_urls.S00023、premium_sample 等 6 項，詳見 JSON<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[35]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.bowtie.com.hk/zh/offer) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_trials[0].trialOffer、premium_trials[2].trialOffer、source_urls[35]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.vhis.gov.hk/tc/consumer_corner/list-plans.html) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：source_urls[1]<br>頁：— |
 | 條款<br>F00031-01-000-08<br>基本計劃 | [官方文件](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00031/F00031-01-000-08-PlanDoc-c.pdf)<br>[來源頁](https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html) | 認可版本生效：2026-03-23 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[138]、citations[139]、citations[140]、citations[141] 等 120 項，詳見 JSON<br>頁：6、7、15、19 等 20 項，詳見 JSON |
 | 保費表（月繳）<br>F00031-01-000-08<br>基本計劃 | [官方文件](https://www.vhis.gov.hk/doc/certifiedplan/fp/F00031/F00031-01-000-08-StandardPremium-Bilingual.pdf)<br>[來源頁](https://www.vhis.gov.hk/tc/consumer_corner/flexi-plan.html) | 保費生效：2025-12-29<br>認可版本生效：2026-03-23 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[63]、citations[64]、citations[65]、citations[66] 等 11 項，詳見 JSON<br>頁：1、2、3 |

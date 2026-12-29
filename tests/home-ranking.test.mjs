@@ -41,11 +41,14 @@ test("tenant shortlist uses one contract and plan per product, with role-specifi
   assert.match(homeRankReason(results), /高 20 分.*財物總上限.*13.3 分/);
   assert.equal(homeRankReason([first]), null);
   assert.match(first.plan, /家居至專寶\+ · 計劃1.*租客/);
-  assert.equal(first.badge, "已核實項目首位");
+  assert.equal(first.badge, "已核項目暫列首位");
   assert.equal(first.rows.find(row => row.evidence?.id === "contents").evidence.value, 3_000_000);
   assert.equal(second.product.id, hsbc.id);
   assert.match(second.plan, /計劃4.*租客/);
-  assert.equal(second.badge, "已核實項目次位");
+  assert.equal(second.badge, "已核項目暫列次位");
+  const complete = rankHomeProducts([blue, hsbc], "tenant");
+  assert.ok(complete.every(row => !row.pendingPoints));
+  assert.deepEqual(complete.map(row => row.badge), ["已核實項目首位", "已核實項目次位"]);
   assert.match(second.rows.find(row => row.evidence?.id === "tenant").evidence.text, /業主固定裝置/);
   assert.equal(second.score, second.rows.reduce((total, row) => total + row.points, 0));
 });

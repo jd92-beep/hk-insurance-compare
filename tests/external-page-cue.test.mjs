@@ -71,6 +71,20 @@ test("Blue 109 retains age limits, early termination and both versions of the pa
   assert.ok(rows.some(e => e.page === 15 && e.quote.includes("Age of eight")));
 });
 
+test("PAP032024 page cues use the linked edition, not wording taken from the short PA.pdf path", () => {
+  const p = products.find(row => row.id === "accident-dah-sing");
+  const refs = evidenceEntries(p).filter(e => e.kind === "citation" && e.document.includes("PAP032024"));
+  const translation = refs.find(e => e.page === 13 && e.quote.includes("如與英文原文"));
+  const passenger = refs.find(e => e.page === 11 && e.quote.includes("有牌照運載公眾"));
+  assert.equal(translation.quote, "如與英文原文有任何歧異，概以英文為準");
+  assert.equal(passenger.quote, "有牌照運載公眾而非承包或供私人使用");
+  for (const e of [translation, passenger]) {
+    assert.match(decodeURIComponent(e.url), /心意保.*2023年8月1日.*2023年11月1日/);
+    assert.ok(e.quote.includes(externalPageCue(e).phrase));
+    assert.equal(e.review, undefined);
+  }
+});
+
 test("PA1 double indemnity qualifies the accident date in the policy, not an automatic deadline for death", () => {
   const p = products.find(p => p.id === "accident-blue");
   assert.match(p.coverage[4].limit, /180日.*30日內發生意外.*概要則以身故情況/);
@@ -89,7 +103,19 @@ test("PA1 distinguishes the two summary clauses and the contract's diagnosis dat
   assert.match(p.coverage[5].limit, /加保生效起30日內確診.*之前保障期保額2%.*第2頁.*等候期.*第5頁.*提出索償時間/);
   assert.match(p.coverage[8].limit, /流行性腮腺炎（Mumps）.*鼠疫（Plague）.*文字擷取結果不一致.*不能據此推斷腦膜炎也受保/);
   assert.ok(!p.citations.some(c => c.quote.includes("流行性腦膜炎")));
-  const cn = evidenceEntries(p).find(e => e.kind === "citation" && e.index === 36);
+  const entries = evidenceEntries(p).filter(e => e.kind !== "source" && e.page);
+  const clause = entries.find(e => e.quote === "上一個保單保障期的保障額的百分之二");
+  assert.match(clause.item, /第7\.2\(a\)條加保.*生效起30日內確診指定傳染病.*之前保障期保額2%/);
+  assert.equal(externalPageCue(clause)?.phrase, clause.quote);
+  assert.match(clause.url, /PersonalAccident-PolicyProvision-SC\.pdf#page=3$/);
+  assert.equal(clause.review, undefined);
+  const stale = new URLSearchParams({ product: p.id, kind: clause.kind, entry: String(clause.index), ref: "3f4130cf3e4e0e0f" });
+  assert.deepEqual(resolveEvidence(p, stale), { status: "changed" });
+  const summary = entries.find(e => e.quote === "limited to 2% of the Sum Assured before the increase");
+  assert.match(summary.item, /加保生效起30日內提出.*索償.*加保前保額2%.*主約.*確診日期/);
+  assert.equal(summary.page, 5);
+  assert.ok(externalPageCue(summary));
+  const cn = entries.find(e => e.kind === "citation" && e.index === 36);
   assert.match(cn.url, /PersonalAccident-PolicyProvision-SC\.pdf#page=3$/);
   assert.equal(externalPageCue(cn)?.phrase, "2.7 傳染疾病賠償");
   assert.equal(externalPageCue(cn)?.asOf, "2026-12-27");
@@ -104,7 +130,6 @@ test("PA1 distinguishes the two summary clauses and the contract's diagnosis dat
   assert.match(p.key_terms[10], /送出保單.*送達/);
   assert.match(p.exclusions[3], /無酬.*無保障應付/);
   assert.match(p.exclusions[4], /簽發.*復效.*增加保額.*最遲/);
-  const entries = evidenceEntries(p).filter(e => e.kind !== "source" && e.page);
   assert.equal(entries.length, 121);
   assert.ok(entries.every(e => !e.review && externalPageCue(e)));
   for (const [part, page] of [["reinstatement date or an increase", 2],

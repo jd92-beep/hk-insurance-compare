@@ -45,8 +45,9 @@ test('every changed product traces back to the frozen round-two snapshot without
     assert.ok(audit.changes && audit.limits && audit.checked_at <= cutoff, product.id);
     if (product.identity_unconfirmed) {
       assert.ok(!product.last_verified_at && !product.premium_available, product.id);
-    } else if (product.last_verified_at) {
-      assert.ok(product.last_verified_at <= cutoff, product.id);
+    } else {
+      assert.equal(product.last_verified_at, audit.checked_at, product.id);
+      assert.equal(audit.checked_at, decision.review_date, product.id);
     }
   }
   assert.equal(data.products.filter(p => p.last_verified_at === '2026-09-18').length, 0);
@@ -148,7 +149,11 @@ test('second opinion service: certification exclusion is not an exclusion from t
   const terms = product.key_terms.filter(t => t.includes('美國專科醫生網絡第二醫療意見'));
   assert.equal(terms.length, 2);
   for (const t of terms) {
-    assert.match(t, /不屬自願醫保認可計劃保障/);
+    assert.match(t, /單張曾列.*不屬自願醫保認可計劃保障.*未能確認現時是否仍由該網絡提供.*服務費/);
+    const claim = product.citations.find(c => c.claim_field === 'key_terms[' + product.key_terms.indexOf(t) + ']'
+      && c.quote.includes('美國著名專科醫生網絡'));
+    assert.equal(claim.claim_summary, t);
+    assert.equal(claim.page, t.includes('F00041') ? 15 : 14);
     assert.doesNotMatch(t, /非合約/);
   }
   const sample = product.key_terms.findIndex(t => t.includes('F00041-10-000-01') && t.includes('第二醫療意見補充文件'));

@@ -6,7 +6,7 @@ const products=JSON.parse(readFileSync('public/data/insurance-data.json')).produ
 const get=id=>products.find(p=>p.id===id);
 
 test('sample time context separates snapshot, public tariff and illustrated example',()=>{
-  const trial=premiumSample(get('travel-chubb'));
+  const trial=premiumSample(get('travel-chubb'),undefined,new Date('2026-12-29T12:00:00Z'));
   const tariff=premiumSample(get('travel-fwd'));
   const illustration={...tariff,illustration:true};
   const display=premiumSample(get('life-fwd'));
@@ -17,7 +17,8 @@ test('sample time context separates snapshot, public tariff and illustrated exam
   assert.match(sampleTimeContext(display),/現時金額及條件可能不同/);
 });
 
-test('rendered trial and table preserve example dates, amounts, sources and limits',async()=>{
+test('rendered trial and table preserve example dates, amounts, sources and limits',async(t)=>{
+  t.mock.timers.enable({apis:['Date'],now:Date.parse('2026-12-29T12:00:00Z')});
   const [{createServer},{default:React},{renderToStaticMarkup},{MemoryRouter}]=await Promise.all([
     import('vite'),import('react'),import('react-dom/server'),import('react-router')]);
   const vite=await createServer({server:{middlewareMode:true,hmr:false,ws:false},appType:'custom',logLevel:'error'});

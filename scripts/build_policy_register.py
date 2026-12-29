@@ -360,11 +360,33 @@ class Register:
                 continue
             field = "premium_sample" if not i else f"premium_trials[{i-1}]"
             bind(sample["source"], field)
+            # A calculator timestamp is not an offer deadline. Keep both, and
+            # index the exact affected rows so future edits can find them.
+            qualifiers = {}
+            if sample.get("observationOnly"):
+                qualifiers["observation_only"] = True
+            if "groupOfferUntil" in sample:
+                qualifiers["group_offer_until"] = iso(sample["groupOfferUntil"])
+            if "trialOffer" in sample:
+                offer = sample["trialOffer"]
+                bind(offer["source"], field + ".trialOffer")
+                qualifiers["trial_offer"] = dict(valid_until=iso(offer["validUntil"]),
+                                                 deadline_type=offer.get("deadlineType", "issue-and-effective"),
+                                                 source=offer["source"])
+                if "evidence" in offer:
+                    qualifiers["trial_offer"]["evidence"] = offer["evidence"]
             for j, row in enumerate(sample["rows"]):
-                bind(row.get("source"), f"{field}.rows[{j}]")
+                row_field = f"{field}.rows[{j}]"
+                bind(row.get("source"), row_field)
+                if "tableOffer" in row:
+                    offer = row["tableOffer"]
+                    bind(offer["source"], row_field + ".tableOffer")
+                    qualifiers.setdefault("table_offers", []).append(dict(
+                        field=row_field, plan=row["plan"], valid_until=iso(offer["validUntil"]), source=offer["source"]))
             examples.append(dict(field=field, method=sample["method"], checked_at=iso(sample["checked"]),
                                  scenario=sample["scenario"], conditions=sample["conditions"],
-                                 source=sample["source"], rows=len(sample["rows"]), sha256=fingerprint(sample)))
+                                 source=sample["source"], rows=len(sample["rows"]), sha256=fingerprint(sample),
+                                 **qualifiers))
         policy_ids = {d["cert"] for d in docs.values() if d["role"] == "policy" and d["cert"]}
         for d in docs.values():
             if "supplement_for" in d:

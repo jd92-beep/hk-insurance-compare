@@ -36,6 +36,7 @@ import { useIsMobile } from "@/hooks/use-mobile";
 import { getInsurerColor } from "@/lib/insurer-colors";
 import { CATEGORY_META } from "@/lib/categories";
 import { cn } from "@/lib/utils";
+import { canOfferComparison } from "@/lib/product-availability";
 
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as [number, number, number, number];
 
@@ -212,6 +213,7 @@ export default function Compare() {
   const addFromPicker = (id: string) => {
     if (compare.items.includes(id) || compare.items.length >= COMPARE_LIMIT) return;
     const chosen = directory?.products.find(product => product.id === id);
+    if (!chosen || !canOfferComparison(chosen)) return;
     compare.add(id);
     setPickerStatus(`已加入${chosen?.product_name_zh || chosen?.product_name || "產品"}，現有 ${compare.items.length + 1} 份產品。`);
   };
@@ -297,7 +299,11 @@ export default function Compare() {
   return (
     <>
       <p role="status" aria-live="polite" className="sr-only">{pickerStatus}</p>
-      <ComparisonHeader count={products.length} notice={notice} />
+      <ComparisonHeader count={products.length} notice={[
+        notice,
+        products.some(p => !canOfferComparison(p))
+          ? "呢份比較含有身份待核或重複記錄，只供翻查舊資料，唔代表可投保。" : "",
+      ].filter(Boolean).join(" ")} />
       <div className="site-container-wide pb-24">
         <div className="flex flex-wrap items-center gap-2 py-5">
           <CompareShareButton priorities={products.some(p => p.category === "travel") ? priorities : emptyPriorities} ids={products.map(product => product.id)} className="inline-flex min-h-11 items-center gap-2 rounded-[10px] border px-4 text-sm font-bold text-ink transition-colors hover:bg-paper-3" />

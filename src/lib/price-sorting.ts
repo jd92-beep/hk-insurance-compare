@@ -4,6 +4,8 @@ import { deriveKeyFacts, extractCertEntries, standardPremiumBasis } from "../com
 import { comparableTiers, scopePlanText } from "./plan-scope.ts";
 import { isReferenceOnlyProduct, pendingIdentity, pendingPremium } from "./product-availability.ts";
 import { premiumExamples } from "./premium-sample.ts";
+import { hongKongDate } from "./calendar-date.ts";
+import { bankTravelRates } from "./travel-plan-rows.ts";
 import reviewedVhisExamples from "./generated/vhis-price-examples.json" with { type: "json" };
 
 export interface FlatProductItem {
@@ -158,6 +160,15 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
       if (!product.premium_example_basis.includes(tier.name) || /附加契約|另付主約/.test(tier.name + display))
         return { numericPrice: null, priceDisplay: display, isQuoteOnly: false };
     }
+    // VTop's quote page and brochure carry different editions. The new
+    // edition date is a review boundary, not a proven customer rate switch.
+    if (product.id === "topup-bupa-carepro" && product.premium_example_basis.includes("2026年1月版") &&
+        hongKongDate() >= "2027-01-01") {
+      return {
+        numericPrice: null, isQuoteOnly: false,
+        priceDisplay: display + "。兩版費表嘅適用日期未確定，暫不作價格排序。請向保柏確認。",
+      };
+    }
     // A one-year and two-year tariff names the whole term, not a
     // recurring instalment. Sort by the first term, never by the sum.
     const example = display.match(/年繳\s*HK\$((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?![\d.萬億]|,\d{3})/)
@@ -195,7 +206,12 @@ export function extractItemPrice(product: Product, tier?: PlanTierItem): {
   if (tier && product.plan_tiers.length > 1) {
     const scoped = scopePlanText(range, tier, comparableTiers(product), "premium");
     const parsed = scoped ? parseAmountFromText(scoped.text) : null;
-    if (parsed) return { numericPrice: parsed.amount, priceDisplay: withCommonPremiumConditions(scoped!.text, range), isQuoteOnly: false, priceBasis: parsed.basis, priceSortNote: parsed.note };
+    if (parsed && scoped) {
+      const building = product.category === "home" && tier.name === "獨立樓宇";
+      return { numericPrice: parsed.amount, priceDisplay: withCommonPremiumConditions(scoped.text, range),
+        isQuoteOnly: false, priceBasis: building ? "獨立樓宇 · " + parsed.basis : parsed.basis,
+        priceSortNote: building ? parsed.note + "；只保樓宇，唔係家居財物保費" : parsed.note };
+    }
     if (scoped) return { numericPrice: null, priceDisplay: withCommonPremiumConditions(scoped.text, range) + "（期間或條件未能可靠比較，請查保費表）", isQuoteOnly: false };
     return quoteOnly;
   }
@@ -245,7 +261,7 @@ export interface FlattenPriceSortOptions {
  */
 export function isTravelTierPureAnnual(tier: PlanTierItem): boolean {
   const text = `${tier.name} ${tier.fullName || ""}`;
-  const hasAnnual = /全年|annual|每年/i.test(text);
+  const hasAnnual = /全年|annual|每年/i.test(text) || tier.name.endsWith("多程");
   const hasSingle = /單次|single|只限單次/i.test(text);
   return hasAnnual && !hasSingle;
 }
@@ -256,7 +272,7 @@ export function isTravelTierPureAnnual(tier: PlanTierItem): boolean {
 export function isTravelTierPureSingle(tier: PlanTierItem): boolean {
   const text = `${tier.name} ${tier.fullName || ""}`;
   const hasSingle = /單次|single|只限單次/i.test(text);
-  const hasAnnual = /全年|annual|每年/i.test(text);
+  const hasAnnual = /全年|annual|每年/i.test(text) || tier.name.endsWith("多程");
   return hasSingle && !hasAnnual;
 }
 
@@ -295,6 +311,16 @@ function tierSample(range: string, tier: PlanTierItem | undefined, annual: boole
 }
 
 function explicitTravelTierPrice(product: Product, annual: boolean, tier?: PlanTierItem): TravelPrice | undefined {
+  if (product.id === "travel-hsbc" || product.id === "travel-hang-seng") {
+    const rates = bankTravelRates(product);
+    if (!rates) return quoteOnly;
+    // Different destinations are not interchangeable. Without a named tier
+    // don't create a product-wide "from" figure by picking one of them.
+    const rate = tier && rates.get(tier.name);
+    return rate && rate.annual === annual
+      ? { numericPrice: rate.amount, priceDisplay: rate.display, isQuoteOnly: false, priceBasis: rate.basis }
+      : quoteOnly;
+  }
   const tiers = comparableTiers(product);
   const candidates = tier ? [tier] : tiers;
   const samples: TravelPrice[] = [];

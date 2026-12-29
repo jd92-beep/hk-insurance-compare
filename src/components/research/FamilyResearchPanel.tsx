@@ -44,7 +44,7 @@ export default function FamilyResearchPanel() {
         </Link>
       </div>
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-soft">
-        整理比較前準備事項；資料只存本機。請勿輸入身份證／病歷。非報價、非適合度評分。
+        稱呼、年齡組別、備註同勾選只暫存喺呢一頁，重新整理或離開就會清除。請勿輸入身份證號碼或病歷。呢度唔提供報價或適合度評分。
       </p>
 
       <div className="mt-6 grid grid-cols-1 gap-4 fold:grid-cols-2 lg:grid-cols-4">

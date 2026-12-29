@@ -2556,6 +2556,174 @@
           "note": "重核回贈及非回贈兩份合約、產品概要、內地指定醫院名單與三份推廣條款。補至少3次指定骨折、專用設備與永久不能獨立生活的條件、6項日常生活活動，分清深切治療除外及中英用詞。"
         }
       }
+    },
+    {
+      "snapshot_date": "2026-12-28",
+      "scope": "對齊四個產品的資料覆核日與已簽署的逐項紀錄；沒有改動保單、費率、樣本或其日期。",
+      "decisions": {
+        "medical-aia": {
+          "previous_sha256": "1e022f54f9d5d210c1b01bb188b6c5b639da84c7e7ea3739b73837abb040c9d6",
+          "catalogue_sha256": "6930f8db7dcc56f9334b59d41bb0680e738df0f8cd18b63eec72d8e714a4d469",
+          "review_date": "2026-12-27",
+          "note": "頁尾『本產品資料覆核』按已記錄的 12 月 27 日核對日顯示。保費採集、原件、發行與生效日期不變。"
+        },
+        "life-blue": {
+          "previous_sha256": "bf3b39b94a07ecfde6fe92a3019645dc8c02135611045140b6da5c5d4ac5d3fb",
+          "catalogue_sha256": "b668c86c13d373a7bebd8462ef49f85e7df90bcf85a66d67324ea027c80ba5a7",
+          "review_date": "2026-12-27",
+          "note": "頁尾『本產品資料覆核』按已記錄的 12 月 27 日核對日顯示。保費採集、原件、發行與生效日期不變。"
+        },
+        "critical-illness-blue": {
+          "previous_sha256": "9bc7345ef888b48ba2d3ff83fe1c085f9c3c1838deded27a39f7cb4afae9c8da",
+          "catalogue_sha256": "e49257d29af7ed5a0a48933b5934aac1a8e44eb93eb17c9e0e8a891c48f8761f",
+          "review_date": "2026-12-27",
+          "note": "頁尾『本產品資料覆核』按已記錄的 12 月 27 日核對日顯示。保費採集、原件、發行與生效日期不變。"
+        },
+        "accident-blue": {
+          "previous_sha256": "679cf881a39be130d32699b4dff78cb9e71d758083cb1e14805996fe191c5267",
+          "catalogue_sha256": "b262440406d7e69a98a16a6d8e3aa8bf933f658cba58b819797e89bda7b9175a",
+          "review_date": "2026-12-27",
+          "note": "頁尾『本產品資料覆核』按已記錄的 12 月 27 日核對日顯示。保費採集、原件、發行與生效日期不變。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "scope": "對應實測保費、優惠有效期及來源；保留原試算日期、每筆金額及表格定位，不據折扣反推標準保費。",
+      "decisions": {
+        "travel-chubb": {
+          "previous_sha256": "34c2f4379962be14b9a8454cc95e7af05b23331681578f87a9a633a4ee9a62f8",
+          "catalogue_sha256": "2565b3a9a2d503df81b496e537dfe897f1a25933a18c0bf9e2089d8b543f4f21",
+          "review_date": "2026-12-29",
+          "note": "對照安達 TravelWell 直銷頁，12月26日單次及全年試算只對應12月10至29日優惠。屆滿後不再用作保費例子，不推算折前價格。"
+        },
+        "travel-hsbc": {
+          "previous_sha256": "01d9254f183b997d58e6f2cc3fd36bc989a094e29bf6612b49cc0dd4ca247a73",
+          "catalogue_sha256": "41f8e0b706ff2f1d716cd1f57f887cbddee65216a68f8bc343c3c9c4291f09d1",
+          "review_date": "2026-12-29",
+          "note": "對照冬季優惠條款第3至4頁及官網代碼，分開無碼自動折扣與冬季碼。無碼期限未獨立確認，只供產品頁回看。冬季碼申請至2027年2月15日，須於3月14日或前成功簽發，不取代未折費表。"
+        },
+        "travel-hang-seng": {
+          "previous_sha256": "f6a41b5e0ce9c7f0ecd2ae77fdec9f2d82d89c8517255493c85f923aa2374af1",
+          "catalogue_sha256": "fadeab4d67d68351718a673c30a3d67994afb51160012a972d19706854207c79",
+          "review_date": "2026-12-29",
+          "note": "重讀恒生單次旅程優惠的繁簡中及英文細則，適用期為10月1至12月31日。分開原價、銀行75折整元表價及安達折後試算，屆滿保留原價，不將獨立回贈當即時折扣。"
+        },
+        "pet-onedegree": {
+          "previous_sha256": "66bcfa7ad213836b1dc9bf40181ac98aef230e00dd80bd489b33af7ba413c0ed",
+          "catalogue_sha256": "cab32a2983ec9717c863ab11d714a4e1d328b0dfe0e722b248b0fc5c88da56c7",
+          "review_date": "2026-12-29",
+          "note": "分清官網一般自動85折與輸入 MONEYSMART20 或 MONEYHERO20 後的指定碼8折。逐一覆查12月28日試算頁的各碼細則，不合併或重複打折。"
+        },
+        "pet-bolttech": {
+          "previous_sha256": "a2b27d8eac8d4802693f9d284d6683ee9dcfcb60ee478f37a41e62eff060db30",
+          "catalogue_sha256": "b81be7e5824dc487a4dd4c2b57a52599f48f7804b8391b8ba0858d955aedc98a",
+          "review_date": "2026-12-29",
+          "note": "20PET 的12月31日優惠期限取自富衛產品公告；細則另列資格及取消安排，未據此推定須於優惠截止日前生效。"
+        },
+        "pet-fwd": {
+          "previous_sha256": "b0857f966fc1b27b5b02e36ad74d65ce92dff0852fdf45e1a58c0ba7508a4c96",
+          "catalogue_sha256": "a897201ee3a0ebd18acccc3ed82f70ff23853f6cd4e6d8cc94a8a39f02cbb7d2",
+          "review_date": "2026-12-29",
+          "note": "20PET 的12月31日優惠期限取自富衛產品公告；細則另列資格及取消安排，未據此推定須於優惠截止日前生效。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "scope": "按同渠道優惠文件、官網標價及原有試算分開期限。保留原有實測日期及金額，另列當時畫面明示嘅折前金額，唔以折數反推或當即時報價。",
+      "decisions": {
+        "home-axa": {
+          "previous_sha256": "2dd23b088a52d002802776f9e891cdc5fb055cc93f3534feca088fbd76d767f3",
+          "catalogue_sha256": "456d5276d1bd7ce47af27741830f3b560c51476be2974657d20b801d5982eb6a",
+          "review_date": "2026-12-29",
+          "note": "覆查12月27日安盛直接投保頁所列優惠限期至2027年2月9日，同頁折前金額未含徵費；與七折連徵費總額分開，非按折數推算。"
+        },
+        "accident-axa": {
+          "previous_sha256": "0e7a0e5be7630157a79719545b55cacda1bffae2ebd9675fc26b1aeeabd071f7",
+          "catalogue_sha256": "074d8abb8e6a76dd7d409347a6d585e3ca9f3b43b46bf2736025de3c392e3542",
+          "review_date": "2026-12-29",
+          "note": "按安盛直銷頁註5，2027年2月9日網上優惠限期只用於基本個人及共享試算；另列簡易未折一人年費，不把共享兩人總額當每人價格。"
+        },
+        "domestic-helper-axa": {
+          "previous_sha256": "647674d36baeea7d3db2c49d694e2d1e103784218ccd7671ba521eebf31f83c8",
+          "catalogue_sha256": "4efbea96e5a1f87542a56776955b7fc43dc4af37a2465343fc16b9d606c99109",
+          "review_date": "2026-12-29",
+          "note": "未見安盛直銷家傭限時優惠的確定截止日。保留12月27日官方標示的一年、兩年折後總額作歷史查閱，不帶入當前比較，不套用銀行渠道條件。"
+        },
+        "home-hsbc": {
+          "previous_sha256": "33d3cb31f7e01db92dd22c4561187705db4323dd6cc6e64ed609dc89b784e501",
+          "catalogue_sha256": "75671e8ae52fa0904a859be776c16fa34539da2fdd2e281ae2f1c134daa9f8e4",
+          "review_date": "2026-12-29",
+          "note": "按滙豐細則第1、3頁分開首年年繳折扣、指定住用禮券與不享此年繳優惠的月繳試算。保留未折費表及每筆實測，不以網頁例子或折上折計算取代畫面。"
+        },
+        "domestic-helper-hsbc": {
+          "previous_sha256": "a54a0747e945e7352b6d78bd79b425785bc748e2ba7ecc561efb272d716d44d1",
+          "catalogue_sha256": "5f543957b52fb49d50a902f8dd51ccadf1f3d3e59f7f55c7ec9afc5e67ca202d",
+          "review_date": "2026-12-29",
+          "note": "核對滙豐家傭優惠第1、3頁，將一年及陪月與外傭兩年方案分開。保留整段保期試算，另列9筆畫面明示嘅折前主計劃保費，唔以合計金額倒推；保留60歲外傭新保限制。"
+        },
+        "travel-dah-sing": {
+          "previous_sha256": "c423b7fbe95a30c71a73d10836afc40356a87bf2160cf20641e5a376b4bbba24",
+          "catalogue_sha256": "ab977bdf71d1e259f8c88feb0c9da1f10315465287b430e27aada489de843abd",
+          "review_date": "2026-12-29",
+          "note": "大新保險直銷和大新銀行優惠不共用期限。依同次官網記錄列出4個情境、8筆明示原價；無碼自動七折只供歷史查閱，唔按折後金額倒推。"
+        },
+        "home-dah-sing": {
+          "previous_sha256": "e77b1e2efe473f816111b1e6d9b888dd138fced8219297bb2cb87bf9da345a0f",
+          "catalogue_sha256": "b79d7428d6c3de9351439baf4cb8e5ccc9d3b875de99a2ff889c073d856c9416",
+          "review_date": "2026-12-29",
+          "note": "保留未折基本保費表。保險公司直銷七折唔等於大新銀行指定渠道優惠。未核實無碼試算優惠截止日，只作有日期的歷史查閱。"
+        },
+        "home-boc-group-insurance": {
+          "previous_sha256": "4aef9d19a2e48b9c2a5747d828718ee222251c68020ed3ebbf4a28c67568e0c5",
+          "catalogue_sha256": "dc6176eb4097280e071da395d51ec4fe87801fa125721dc849efe0e10f95db9a",
+          "review_date": "2026-12-29",
+          "note": "保留未折基本保費表。保險公司直銷85折同銀行或指定渠道分開。未核實無碼試算優惠截止日，只作有日期的歷史查閱。"
+        },
+        "domestic-helper-boc-group-insurance": {
+          "previous_sha256": "f537247a8ab96fc3a053f027d9fa1224f3c608a4da39a8f15062b031998e4312",
+          "catalogue_sha256": "1fb7ec4f447971230cac52915dfc438b2bc2994d804308e64e9908d920f10935",
+          "review_date": "2026-12-29",
+          "note": "保留未折基本保費表。保險公司直銷85折同銀行或指定渠道分開。未核實無碼試算優惠截止日，只作有日期的歷史查閱。"
+        },
+        "domestic-helper-blue-cross": {
+          "previous_sha256": "8fec3d933d9ee86d09ef5b38e34788e083df2672965af4519c6a77ce04682018",
+          "catalogue_sha256": "e67a42c09ccca5d73bd1ff416636e811d3ba7107753d63c0e366f731c259436f",
+          "review_date": "2026-12-29",
+          "note": "原價與無碼A九折、B及C六五折試算分開。無碼優惠未見獨立截止日，只作歷史查閱，不套用至醒會或其他指定碼期限。"
+        },
+        "travel-hsbc": {
+          "previous_sha256": "41f8e0b706ff2f1d716cd1f57f887cbddee65216a68f8bc343c3c9c4291f09d1",
+          "catalogue_sha256": "fae45a7d71bed8ab062e0502ce5db43797ba4aeb0a27b0a7a900ce0c03a56201",
+          "review_date": "2026-12-29",
+          "note": "冬季碼試算直接連至第3頁相應優惠及出單要求，不把第1頁的週五快閃當成相同優惠。"
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-29",
+      "scope": "按中英文主約、產品概要或官網索引，補足個別外部引文摘要的條件及適用限制。不改試算或原檔核對日期。",
+      "decisions": {
+        "medical-manulife": {
+          "previous_sha256": "7082c918afbd4296628e583aa7da5eabae1659eeccd873156ff727d7a36dd464",
+          "catalogue_sha256": "63b8ba101fbcc7a10db5f8314bc076b4f2dd03ccf508b3226943f695fee62c8c",
+          "review_date": "2026-12-29",
+          "note": "F00041、F00071 分開產品單張曾列的美國第二醫療意見轉介與實際服務資格。官網另有癌症支援，未證實兩者是同一服務、已取代或仍可透過原網絡使用。保留補充文件及收費限制。"
+        },
+        "accident-dah-sing": {
+          "previous_sha256": "ebb9e18576653fcacd7e8757e17108f080444ad93004a5a12d8ede825408f850",
+          "catalogue_sha256": "104f391acc6bbfe87bcb7e900ff52a9e0bcc0bd589b805bc4fbe72f54f68bca2",
+          "review_date": "2026-12-29",
+          "note": "大新「心意保」PAP032024：以收錄長網址第11、13頁索引更正公共交通及中英文差異的定位文字。另一路徑 PA.pdf 第13頁的索引略有異文，未能以原頁圖像核實，並非賠償條件變動。"
+        },
+        "accident-blue": {
+          "previous_sha256": "b262440406d7e69a98a16a6d8e3aa8bf933f658cba58b819797e89bda7b9175a",
+          "catalogue_sha256": "fe7b271990adeb6581bbe929a9ef3311e377ed773b5c4c3ad5ae2a57cc852514",
+          "review_date": "2026-12-29",
+          "note": "單獨開啟 PA1 第2.7條時，補明指定傳染病加保生效起30日內確診的上限，區分概要第5頁提交索償的說法。中英文只核對索引段落，保留中文病名讀法差異。"
+        }
+      }
     }
   ]
 }

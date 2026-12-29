@@ -54,8 +54,13 @@ test('ResidenceSurance: all 86 tariff links isolate one matching monthly or annu
   assert.equal(s.rows.find(r=>r.plan.includes('526–750')&&r.plan.includes('年繳')&&r.tier===tiers[3].name).noAge,2780);
 });
 test('AXA quote UI versus old HSBC reference: actual first year and levy are not a mortgage discount or voucher',()=>{
-  const [trial]=p.premium_trials;
-  assert.equal(trial.method,'official-calculator');
+  const [annual, monthly] = p.premium_trials;
+  assert.ok([annual, monthly].every(s => s.method === 'official-calculator'));
+  assert.equal(annual.rows.length, 14);
+  assert.equal(monthly.rows.length, 10);
+  assert.ok(monthly.rows.every(r => r.plan.includes('每月')));
+  assert.ok(annual.rows.every(r => r.plan.includes('首年年繳')));
+  const trial = { rows: [...annual.rows, ...monthly.rows] };
   assert.equal(trial.rows.length,24);
   const subset=(role,duration)=>trial.rows.filter(r=>r.plan.startsWith(role)&&r.plan.includes(duration)).map(r=>r.noAge);
   assert.deepEqual(subset('自住','≤375'),[504.5,665.67,1065.06,1527.53]);
@@ -76,7 +81,9 @@ test('ResidenceSurance: the medical waiting period differs; keep both issued tex
   assert.ok(refs.some(c=>c.quote.includes('within14days') && c.page===13));
   assert.ok(refs.some(c=>c.quote.includes('四星期') && c.url.startsWith('https://www.axa.com.hk/')));
   assert.match(p.coverage[21].limit,/多份.*最高一份.*相加/);
-  assert.match(p.premium_notes,/連徵費HK\$504\.50.*576.*540.*英文例子為HK\$504/);
+  assert.match(p.premium_notes,/中文註腳.*折後參考價有出入/);
+  assert.match(p.premium_trials[0].conditions,/連徵費HK\$504\.50.*576.*540.*英文例子為HK\$504/);
+  assert.doesNotMatch(p.premium_trials[1].conditions,/504\.50/);
 });
 
 test('ResidenceSurance: match each identical 5,000 cell to its own row, never the 100m employee liability or another medical row',()=>{

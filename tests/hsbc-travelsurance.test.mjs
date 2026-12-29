@@ -46,13 +46,19 @@ test('TravelSurance: region, trip type and conditions match the named plan',()=>
   assert.match(p.key_terms.join(''),/31天.*60天/);
 });
 test('TravelSurance: observed first-year adult pricing distinct from rate sheet and public winter code',()=>{
-  const [trial]=p.premium_trials;
-  assert.equal(trial.source,'https://insurance.hsbc.com.hk/travel-pws');
-  assert.deepEqual(trial.rows.map(r=>r.noAge),[980.98,951.55,210.16,168.13,287.59,230.07,332.68,266.15,454.35,363.48,1669.07,1619,2147.65,2083.21]);
-  for(const [j,row] of trial.rows.entries()) {
-    assert.equal(row.tier,tiers[Math.floor(j/2)].name);
-    assert.match(row.plan,j%2?/WINTER/:/無碼/);
-    assert.equal(row.age30??row.age60,undefined);
+  const [noCode,winter]=p.premium_trials;
+  assert.equal(noCode.observationOnly,true);
+  assert.equal(noCode.trialOffer,undefined);
+  assert.equal(winter.trialOffer.validUntil,'2027-02-15');
+  assert.deepEqual(noCode.rows.map(r=>r.noAge),[980.98,210.16,287.59,332.68,454.35,1669.07,2147.65]);
+  assert.deepEqual(winter.rows.map(r=>r.noAge),[951.55,168.13,230.07,266.15,363.48,1619,2083.21]);
+  for(const trial of [noCode,winter]) {
+    assert.equal(trial.source,'https://insurance.hsbc.com.hk/travel-pws');
+    for (const [j,row] of trial.rows.entries()) {
+      assert.equal(row.tier,tiers[j].name);
+      assert.match(row.plan,trial===winter?/WINTER/:/無碼/);
+      assert.equal(row.age30??row.age60,undefined);
+    }
   }
   assert.equal(promoDisplay(p,new Date('2026-12-27T15:59Z')).present,false); // The new check wasn't available then.
   assert.equal(promoDisplay(p,new Date('2026-12-28T14:00Z')).present,true);

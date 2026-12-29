@@ -11,7 +11,7 @@
 | 產品／認可編號 | 條款或認可版本生效 | 費率生效 | 覆核日 | 狀態 |
 | --- | --- | --- | --- | --- |
 | [個人意外保險](#policy-accident-blue-cross)<br>條款版本：PAH/01/2024 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
-| [家傭至專寶](#policy-domestic-helper-blue-cross)<br>條款版本：MaidSafe (04/2024)<br>小冊子版本：MD152_LAB/03.2024 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
+| [家傭至專寶](#policy-domestic-helper-blue-cross)<br>條款版本：MaidSafe (04/2024)<br>小冊子版本：MD152_LAB/03.2024 | 未列明 | — | 2026-12-29 | 已覆核，見限制 |
 | [家居至專寶 / 家居至專寶+](#policy-home-blue-cross)<br>條款版本：HMS2601、HomeSafe (04/2024)<br>小冊子版本：MD231_DAP/09.2026、MD147w/09.2026 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
 | [F00014 · 「只衛您」靈活自願醫保計劃](#policy-medical-blue-cross) | 2026-01-01 | 2026-01-01 | 2026-12-27 | 只供續保<br>名冊已覆核，見限制 |
 | [F00043 · 「只衛您」超卓靈活自願醫保計劃](#policy-medical-blue-cross) | 2026-01-01 | 2026-01-01 | 2026-12-27 | 按級別：名冊在列／只供續保<br>名冊已覆核，見限制 |
@@ -57,14 +57,14 @@
 ## 家傭至專寶
 
 - 產品 ID：`domestic-helper-blue-cross` · 類別：domestic-helper
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-28
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-29
 - 產品版本：MaidSafe 04/2024 香港保單及 MD152/03.2024 單張，嚴重疾病自選項目按單張，須另核對個別附加批單。
 - 官方產品頁：[來源 1](https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Application)
 - [premium_sample](https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Application) · 2026-12-28 · 海外全職家傭、一般家務，未登入、無優惠碼。列出網上推廣價（A為9折、B及C為65折）；2年為整段保期總額。（14 行；假設詳見 JSON）
 
 **本次變更**
 
-- 僱主責任按每宗事故、誠信須香港法院定罪、第三者責任不保住所內事件。補償、等候期、既有傷病及恐怖活動批單分列。16個匿名年期／附加組合核對原價、會員及推廣價，各有畫面，產品列海外14組，計劃A本地2組同價。 誠信損失發生及揭發兩個24小時時限分列。補連續住院首3日、等候期後續住院、轉保及自選等候、牙科除外、取消和自付額引文。 逐級連結住院手術自負額、個人責任自負額及自選醫生費賠付比例。 按第2頁實際兩個自選保障範圍分段；藍鑽石只標本身的說明及額外住院手術表，不標中間抽出的千足金段落。 2026-12-28：三計劃14個一般網上推廣試算逐一相符。細分家庭傭工更換、同一傷病、地域、退費、補件期限、索償受領人、爭議安排及各級自選保費。 2026-12-28：分級查看亦完整保留保障限制及續句，避免整段只在全產品總覽出現。
+- 僱主責任按每宗事故、誠信須香港法院定罪、第三者責任不保住所內事件。補償、等候期、既有傷病及恐怖活動批單分列。16個匿名年期／附加組合核對原價、會員及推廣價，各有畫面，產品列海外14組，計劃A本地2組同價。 誠信損失發生及揭發兩個24小時時限分列。補連續住院首3日、等候期後續住院、轉保及自選等候、牙科除外、取消和自付額引文。 逐級連結住院手術自負額、個人責任自負額及自選醫生費賠付比例。 按第2頁實際兩個自選保障範圍分段；藍鑽石只標本身的說明及額外住院手術表，不標中間抽出的千足金段落。 2026-12-28：三計劃14個一般網上推廣試算逐一相符。細分家庭傭工更換、同一傷病、地域、退費、補件期限、索償受領人、爭議安排及各級自選保費。 2026-12-28：分級查看亦完整保留保障限制及續句，避免整段只在全產品總覽出現。 2026-12-29：原價與無碼A九折、B及C六五折試算分開。無碼優惠未見獨立截止日，只作歷史查閱，不套用至醒會或其他指定碼期限。
 
 **限制及待確認**
 
@@ -148,7 +148,7 @@
 | 小冊子<br>— | [官方文件](https://ap.bluecross.com.hk/Routing/document/leaflet/vhis_standard/ch)<br>[來源頁](https://www.bluecross.com.hk/ch/CareForYou-VHIS-Standard/Information) | 文件版本：MD193_DAP, HEB/01.2026<br>文件生效：未列明<br>第1頁標2026年1月生效，未列日期；保費表見第23–26頁。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[22]、citations[533]、key_terms[10]、key_terms[95] 等 5 項，詳見 JSON<br>頁：8 |
 | 小冊子<br>— | [官方文件](https://ap.bluecross.com.hk/shared/leaflets/VHIS_Dynasty_Brochure.pdf)<br>[來源頁](https://www.bluecross.com.hk/ch/Dynasty-VHIS/Information) | 文件版本：MD201_DAP, HEB/01.2026<br>文件生效：未列明<br>第1頁標2026年1月生效，未列日期；保費表附於冊末。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[126]、citations[535]、key_terms[59]、key_terms[97] 等 5 項，詳見 JSON<br>頁：18 |
 | 小冊子<br>— | [官方文件](https://ap.bluecross.com.hk/shared/leaflets/VHIS_Super_Flexi_Brochure.pdf)<br>[來源頁](https://www.bluecross.com.hk/ch/CareForYou-VHIS-Super-Flexi/Information) | 文件版本：MD196_DAP, HEB/01.2026<br>文件生效：未列明<br>第1頁標2026年1月生效，未列日期；保費表附於冊末。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[534]、citations[91]、key_terms[42]、key_terms[96] 等 5 項，詳見 JSON<br>頁：13 |
-| 優惠條款<br>— | [官方文件](https://www.bluecross.com.hk/ch/ePromotion/IMPromotionTnC/Latest/)<br>[來源頁](https://www.bluecross.com.hk/ch/Dynasty-VHIS/Information) | 文件版本：2026-07-01 – 2026-12-31<br>文件生效：未列明<br>此日期為推廣期，非保單生效日期。Latest 連結會變動，首次查核 SHA-256 只識別本次條文。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[522]、citations[523]、citations[524]、citations[525] 等 7 項，詳見 JSON<br>頁：1、2 |
+| 優惠條款<br>— | [官方文件](https://www.bluecross.com.hk/ch/ePromotion/IMPromotionTnC/Latest/)<br>[來源頁](https://www.bluecross.com.hk/ch/Dynasty-VHIS/Information) | 文件版本：2026-07-01 – 2026-12-31<br>文件生效：未列明<br>此日期為推廣期，非保單生效日期。Latest 連結會變動，首次查核 SHA-256 只識別本次條文。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[522]、citations[523]、citations[524]、citations[525] 等 8 項，詳見 JSON<br>頁：1、2 |
 | 其他文件<br>— | [官方文件](https://ap.bluecross.com.hk/shared/tncs/VHISLYS_TnC_CFS_Chi.pdf)<br>[來源頁](https://www.bluecross.com.hk/ch/VHIS/love-yourself-vhis/Information) | 文件版本：未列明<br>文件生效：未列明<br>第1頁起為免付賬醫療及緊急援助服務補充文件，非認可主約；未列文件生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[399]、citations[400]、key_terms[88]、key_terms[89] 等 5 項，詳見 JSON<br>頁：4 |
 | 網頁<br>— | [外部來源](https://www.bluecross.com.hk/ch/CareForYou-VHIS-Flexi/Information) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：plan_official_urls.F00014、source_urls[5]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.bluecross.com.hk/ch/CareForYou-VHIS-Standard/Information) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：plan_official_urls.S00032、source_urls[4]<br>頁：— |

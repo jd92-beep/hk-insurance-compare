@@ -2,6 +2,20 @@ import type { Product, PremiumSample } from "../types/insurance.ts";
 import type { SampleColumn } from "./premium-sample.ts";
 import { evidenceEntries, evidenceHref, reviewedFragments } from "./pdf-evidence.ts";
 
+/** The same PDF can cover one-year, two-year and flash promotions. Don't
+ * substitute another extract merely because its document URL matches. */
+export function trialOfferReferences(product: Product, sample: PremiumSample) {
+  const offer = sample.trialOffer;
+  if (!offer) return [];
+  return evidenceEntries(product).filter(entry => {
+    if (entry.kind !== "citation" || !entry.page || entry.review?.source !== offer.source) return false;
+    const field = product.citations?.[entry.index]?.claim_field;
+    return offer.evidence
+      ? entry.reviewKey === offer.evidence && (field === "promo" || field === "premium_notes")
+      : field === "promo";
+  });
+}
+
 /** Only a version-bound tariff row can be an internal source. Calculator
  * observations stay on the calculator route, even when the prices agree. */
 export function premiumSourceLinks(product: Product, sample: PremiumSample) {

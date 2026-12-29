@@ -1,8 +1,9 @@
 import { AIA_RENEWAL_CONFLICT as renewal, AIA_DEDUCTIBLE_CONFLICT as deductible } from "./vhis-aia-conflicts.ts";
 import type { Product } from "../types/insurance";
-import { premiumExamples, sampleAmount, sampleColumns, sampleTitle } from "./premium-sample.ts";
+import { canOfferComparison, isReferenceOnlyProduct } from "./product-availability.ts";
+import { premiumExamples, sampleAmount, sampleColumns, sampleTimeContext, sampleTitle } from "./premium-sample.ts";
 import { publicSourceLink } from "./public-source-link.ts";
-import { premiumSourceLinks } from "./premium-source-links.ts";
+import { premiumSourceLinks, trialOfferReferences } from "./premium-source-links.ts";
 import { illustrationParts, premiumLines } from "./premium-lines.ts";
 import { evidenceHref, sourceTarget } from "./pdf-evidence.ts";
 import { hideUnavailablePremium, recordStateLabel } from "./record-state-label.ts";
@@ -62,12 +63,15 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
     "**本檔不是報價、投保建議、核保結果或保單原文。未核實官方最新適用版本。**",
     "以下是網站摘要及來源入口；來源存在、文字吻合或文件雜湊一致，均不等於保障主張或版本已獲確認。病房、地區、計劃級別、自負額、期間及例外必須分開核對。優惠有效期並未由此匯出功能驗證。",
     "",`[重新開啟目前產品比較](${compare.href})`,""];
+  if (products.some(p => !canOfferComparison(p)))
+    lines.push("**含身份待核或重複記錄，只供翻查舊資料，唔代表可投保。**", "");
   if(new Set(products.map(p=>p.category)).size>1)lines.push("**注意：所選產品屬不同保險類別，不可按同一保額或保費直接排名。**","");
   for(const [index,p] of products.entries()){
     const { entries: allEntries, clauses } = productEvidence(p);
     const entries = new Map(allEntries.filter(e => e.kind === "coverage").map(e => [e.index, e]));
     const status = recordStateLabel(p);
-    const hidePrice = hideUnavailablePremium(p);
+    const referenceOnly = isReferenceOnlyProduct(p);
+    const hidePrice = hideUnavailablePremium(p) || referenceOnly;
     const extraLinks = (refs?: { href: string }[]) => (refs ?? []).map((ref, i) =>
       ` · [補充原文 ${i + 1}](${new URL(ref.href, base).href})`).join("");
     const clauseLine = (text: string, source: ClauseSource) =>
@@ -83,12 +87,18 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
         renewal.sources.map(s => `[${s.code} AIA 契約下載頁](${s.url})`).join(" · "), "",
         `**${deductible.cert} 自付費差異：** [認可條款第 44 頁](${deductible.approved})及[AIA 英文頁](${deductible.en})列指定項目每保單年度 US$3,125，[AIA 中文頁](${deductible.zh})列 US$3,150（${deductible.checked} 查閱）。這是自付費，不是保費，請向 AIA 確認。`, "",
       ] : []),
-      ...(hidePrice ? ["未有可核實嘅新投保費。"] : [
+      ...(referenceOnly ? ["歷史記錄：唔提供新投保費；保障及條款只供對照舊資料。"] : hidePrice ? ["未有可核實嘅新投保費。"] : [
         `網站保費參考文字（非即時同條件報價）：${referencePremium(p, p.premium_range, base)}`, `保費備註：${referencePremium(p, p.premium_notes, base)}`,
       ]), "",
     );
     for (const sample of hidePrice ? [] : premiumExamples(p, undefined, new Date(options.exportedAt))) {
       lines.push(sampleTitle(sample) + "（" + sample.checked + "，非即時報價）：" + briefText(sample.scenario), "");
+      lines.push(briefText(sampleTimeContext(sample)), "");
+      if (sample.trialOffer) {
+        const refs = sample.trialOffer.evidence ? trialOfferReferences(p, sample) : [];
+        lines.push("優惠資料來源：" + briefText(sample.trialOffer.source),
+          ...refs.map(e => `[優惠條款第 ${e.page} 頁](${new URL(evidenceHref(p.id, e), base).href})`), "");
+      }
       const columns = sampleColumns(sample);
       const sourceFor = premiumSourceLinks(p, sample);
       for (const r of sample.rows) {
@@ -102,6 +112,7 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
           return ` · [核對${when}第${ref.page}頁](${new URL(ref.href, base).href})`;
         }).join("");
         lines.push("- " + briefText(r.plan) + "：" + price + tariffLinks +
+          (r.tableOffer ? "（優惠至 " + r.tableOffer.validUntil + "，香港時間）來源：" + briefText(r.tableOffer.source) : "") +
           (r.source && r.source !== sample.source ? "，來源：" + briefText(r.source) : ""));
       }
       lines.push("", briefText(sample.conditions), "來源：" + briefText(sample.source), "");
@@ -112,7 +123,7 @@ export function comparisonBrief(products: Product[], options: BriefOptions): {fi
       const entry = entries.get(i);
       const source = portableSource(row.source_url, row.page);
       const reference = source
-        ? `[${source.historical ? "官方歷史原檔" : source.pageOnly ? "來源頁（版本另核）" : "原來源"}](${source.href})`
+        ? `[${source.historical ? "官方歷史原檔" : source.pageOnly ? "來源頁（版本另核）" : referenceOnly ? "歷史來源（版本另核）" : "原來源"}](${source.href})`
         : "未有可直接核對的公開原檔";
       const link = entry
         ? `[PDF中心／來源核對](${new URL(evidenceHref(p.id, entry), base).href}) · ${reference}`

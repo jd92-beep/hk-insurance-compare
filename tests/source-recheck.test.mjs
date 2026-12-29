@@ -10,7 +10,7 @@ import { purchaseUrl, isReferenceOnlyProduct } from "../src/lib/product-availabi
 import { quotePathway } from "../src/lib/quote-pathway.ts";
 import { coverageSupplementLinks } from "../src/components/product/citation/clause-source.ts";
 import { compareBenefits } from "../src/components/compare/benefit-sources.ts";
-import { premiumSample } from "../src/lib/premium-sample.ts";
+import { historicalTrials, premiumExamples, premiumSample } from "../src/lib/premium-sample.ts";
 import { promoDisplay } from "../src/lib/premium-display.ts";
 import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
 
@@ -21,10 +21,11 @@ test("SmartProtect Plus separates annual tariffs and real totals including the l
   const p = product("accident-axa");
   const tiers = comparableTiers(p);
   assert.deepEqual(tiers.map(t => extractItemPrice(p, t).numericPrice), [365, 1218, null]);
-  assert.deepEqual(tiers.map(t => premiumSample(p, t.name).rows[0].noAge), [365.37, 1097.30, 1740.54]);
+  const annual = t => premiumExamples(p, t.name, new Date('2026-12-29T00:00Z')).find(s => s.scenario.includes("年繳"));
+  assert.deepEqual(tiers.map(t => annual(t).rows[0].noAge), [365.37, 1097.30, 1740.54]);
   assert.match(p.premium_sample.scenario, /18–65歲/);
-  assert.match(p.premium_sample.conditions, /共享.*2位/);
-  assert.match(premiumSample(p, tiers[2].name).source, /coverage=share$/);
+  assert.match(annual(tiers[2]).conditions, /共享.*2位/);
+  assert.match(annual(tiers[2]).source, /coverage=share$/);
   assert.match(p.official_buy_url, /smart-protect-plus/);
 });
 
@@ -243,7 +244,9 @@ test("lower tiers cannot inherit another tier's benefit", () => {
   assert.match(limits("個人責任")[2], /200,000.*住所內/);
   const waiting = helper.key_terms.find(t => t.includes("相同保障轉保"));
   assert.deepEqual(tiers.map(t => !!scopePlanText(waiting, t, tiers, "term")), [false, true, true]);
-  assert.deepEqual(tiers.map(t => premiumSample(helper, t.name).rows[0].noAge), [315, 422.5, 487.5]);
+  const date = new Date('2026-12-29T00:00Z');
+  assert.deepEqual(premiumExamples(helper, undefined, date), []);
+  assert.deepEqual(tiers.map(t => historicalTrials(helper, t.name, date)[0].rows[0].noAge), [315, 422.5, 487.5]);
 });
 
 test("AXA: newborn cutoffs are BabyPro only; paid, payable and anniversary are different triggers", () => {
@@ -742,9 +745,9 @@ test("SmartProtect Plus keeps accident location, per-person sublimits and shared
     assert.ok(entries.some(e => e.kind === "citation" && e.review && e.page === page &&
       p.citations[e.index].claim_field === field && e.quote.replace(/\s/g, "").includes(fragment)), field);
   }
-  assert.equal(p.premium_trials[0].rows[0].noAge, 91.44);
-  assert.match(p.premium_trials[0].scenario, /月繳連徵費/);
-  assert.match(p.premium_trials[0].conditions, /不能乘12/);
+  const monthly = p.premium_trials.find(s => s.scenario.includes("月繳連徵費"));
+  assert.equal(monthly.rows[0].noAge, 91.44);
+  assert.match(monthly.conditions, /不能乘12/);
   assert.ok(p.key_terms.some(t => t.includes("持有人身故時整份保單立即終止")));
 });
 

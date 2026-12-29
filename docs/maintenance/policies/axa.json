@@ -8,8 +8,8 @@
       "name": "「卓越」豐盛守護樂",
       "category": "accident",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-27",
-      "changes": "直銷 N-H797b、C-H807b 及官網 FAQ。核對年假、受虐、昏迷、意外醫療及自選保障，補充第7.2節中英分歧及英文優先原文。完成3個官網匿名預覽，核對原價、折扣與徵費。 核對第30頁運動附加25%並另連第24頁第8.1至8.4節的非職業運動人身意外、診斷、醫療、責任及器材損壞觸發，列明地區及受傷要求。 2026-12-27：補正食物中毒地點、共享每日分項限額、雙倍賠償、受虐輔導及終止等條件，標明傷殘表第7項英文欄空白。重試三組年繳及一組月繳，與未扣優惠的直銷年費分列。",
+      "checked_at": "2026-12-29",
+      "changes": "直銷 N-H797b、C-H807b 及官網 FAQ。核對年假、受虐、昏迷、意外醫療及自選保障，補充第7.2節中英分歧及英文優先原文。完成3個官網匿名預覽，核對原價、折扣與徵費。 核對第30頁運動附加25%並另連第24頁第8.1至8.4節的非職業運動人身意外、診斷、醫療、責任及器材損壞觸發，列明地區及受傷要求。 2026-12-27：補正食物中毒地點、共享每日分項限額、雙倍賠償、受虐輔導及終止等條件，標明傷殘表第7項英文欄空白。重試三組年繳及一組月繳，與未扣優惠的直銷年費分列。 2026-12-29：按安盛直銷頁註5，2027年2月9日網上優惠限期只用於基本個人及共享試算；另列簡易未折一人年費，不把共享兩人總額當每人價格。",
       "limits": "年齡僅選18至65歲組，非逐歲獨立定價。共享為兩位合計，季節折扣不保證延續。住院剛好5日須查詢；每日200按保單表而非宣傳推算。第7.2節不足6期轉為永久完全傷殘，依英文版及承保表，並非按月即付。 2026-12-27：英文傷殘表第7項空白、住院剛好5日及獨立子女網上資格須向安盛核對。MoneySmart 簡易折扣非安盛官網優惠證據，不能把共享單人費率當整單售價。",
       "status": "active",
       "version": "APP0523O_V1（N-H797b）、APP-B-0625（C-H807b）",
@@ -22,25 +22,45 @@
           "field": "premium_sample",
           "method": "official-calculator",
           "checked_at": "2026-12-27",
-          "scenario": "年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購",
-          "conditions": "30歲和60歲同屬一個報價組別，官網不逐歲計。個人為本人1位，共享為本人和伴侶共2位的總額。基本已扣當次季節優惠10%，簡易無折扣。",
+          "scenario": "簡易｜年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購",
+          "conditions": "個人保障1位。官網按組別報價，30歲與60歲同組。簡易計劃不享基本計劃嘅網上折扣。",
           "source": "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual",
-          "rows": 3,
-          "sha256": "b9ef88f3ecc3d3fc61c46f981a68d8277f26ec157bccfcb8fff93007fbe9fc6f"
+          "rows": 1,
+          "sha256": "c4d6634128ff4193f1d40e5f6d473c99fecbb9e807fb578baa62e2ef1aa8e8de"
         },
         {
           "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-27",
+          "scenario": "基本｜年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購",
+          "conditions": "30歲和60歲同屬一個報價組別，官網不逐歲計。個人為本人1位，共享為本人和伴侶共2位的總額。基本已扣當次季節優惠10%，簡易無折扣。直銷頁註5限期內網上成功投保及其後續保。",
+          "source": "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual",
+          "rows": 2,
+          "sha256": "067a195c673a817c4437d5b2b4de0b06f1ed039ccc6cb8cbdc2d71dd2f65305f",
+          "trial_offer": {
+            "valid_until": "2027-02-09",
+            "deadline_type": "promotion",
+            "source": "https://www.axa.com.hk/zh/smart-protect-plus"
+          }
+        },
+        {
+          "field": "premium_trials[1]",
           "method": "official-calculator",
           "checked_at": "2026-12-27",
           "scenario": "月繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 1人不加購",
           "conditions": "基本計劃，已扣當次季節優惠10%。官網顯示的每月參考額，12期金額可能因分攤及徵費而異，不能乘12當確實年費。",
           "source": "https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual",
           "rows": 1,
-          "sha256": "e2aa14ea8ed39d033b56856f789f6d07853a2664948351605a29434f2c8f0d92"
+          "sha256": "88f43be8151adfc02e58ce6745c12617fa9597ab9b069541e73c5e949196c5cc",
+          "trial_offer": {
+            "valid_until": "2027-02-09",
+            "deadline_type": "promotion",
+            "source": "https://www.axa.com.hk/zh/smart-protect-plus"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "0e7a0e5be7630157a79719545b55cacda1bffae2ebd9675fc26b1aeeabd071f7",
+      "catalogue_sha256": "074d8abb8e6a76dd7d409347a6d585e3ca9f3b43b46bf2736025de3c392e3542",
       "field_hashes": {
         "id": "5f14b75f3298ed90c55a6cbf9f78358f8ae7d99bb8ccdf3f6fc0d9c6e019b978",
         "category": "a623e75c0b285e80e214a72a6d273ff31f775e85f1cd1072f7686e358198e3ae",
@@ -57,13 +77,13 @@
         "source_urls": "495ae174625c9757fbb2001c9cbdef56d946f2ac54ef4e0bdb08d6aa9d76bf92",
         "documents_found": "c3332bb509dddad1e812b07d18a5c0407224cd1aa213fba21a2d29b7d457140b",
         "official_buy_url": "e43ee50503708a19be77e789c9e364e1091c50e10ce93f1eeaafb0ed5f9bf453",
-        "review_notes": "34158a4a463f9b6e5edcdb99580440a96f92540b09f1042e905a03a390099de5",
+        "review_notes": "dced8a80b00098ac9429f600c5e4b9e3e73af50e5a0b9eb47962ff8020c2c22a",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "note": "ca77d549da1986426e950753d874d265b9ca5e112d9eaf90a3f4e4db8b665eb7",
         "source_document_version": "faf9f28cfa844c2193265779ec226172f1d462d6aac7c81207d4c4382c7f717d",
         "premium_example_basis": "710f1ef74a7adda5411522366fba87b5a614aa90f546bd0e37272bfa4bcb30b7",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -1352,6 +1372,7 @@
           "fields": [
             "premium_sample",
             "premium_trials[0]",
+            "premium_trials[1]",
             "source_urls[4]"
           ],
           "pages": [],
@@ -1370,7 +1391,7 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
-            "premium_sample.rows[2]",
+            "premium_trials[0].rows[1]",
             "source_urls[5]"
           ],
           "pages": [],
@@ -1400,6 +1421,8 @@
             "key_terms[34]",
             "official_buy_url",
             "premium_notes",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
             "source_urls[0]"
           ],
           "pages": [],
@@ -2743,8 +2766,8 @@
       "name": "安盛「卓越」豐盛優傭樂（外傭綜合計劃）",
       "category": "domestic-helper",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-27",
-      "changes": "按保單中英版本及直銷說明書核對外傭綜合計劃共13節，分列1年、2年總價，修正換傭、既有病症、門診、家中意外限制。 補英文優先、外傭工作、補聘、家傭的個人法律責任及自選10項醫療。 分級檢查：顯示附加醫療60歲的冊子與保單年齡差異及非保證續保。 兩年期補標第二個保單年度，連結保障表及保單定義；家傭過失第三者責任並列英文保單與冊子用詞差異。 2026-12-27：逐項對讀中英文保單及直銷冊子，核實兩個直銷總額。補住院時數、醫療人員資格、遣返、個人意外賠償及受款人、責任除外、退款與申報期限。另列勞工處僱主責任。",
+      "checked_at": "2026-12-29",
+      "changes": "按保單中英版本及直銷說明書核對外傭綜合計劃共13節，分列1年、2年總價，修正換傭、既有病症、門診、家中意外限制。 補英文優先、外傭工作、補聘、家傭的個人法律責任及自選10項醫療。 分級檢查：顯示附加醫療60歲的冊子與保單年齡差異及非保證續保。 兩年期補標第二個保單年度，連結保障表及保單定義；家傭過失第三者責任並列英文保單與冊子用詞差異。 2026-12-27：逐項對讀中英文保單及直銷冊子，核實兩個直銷總額。補住院時數、醫療人員資格、遣返、個人意外賠償及受款人、責任除外、退款與申報期限。另列勞工處僱主責任。 2026-12-29：未見安盛直銷家傭限時優惠的確定截止日。保留12月27日官方標示的一年、兩年折後總額作歷史查閱，不帶入當前比較，不套用銀行渠道條件。",
       "limits": "危疾附加冊子於續保段落列18至59歲，保單寫18至60歲未單列時點；指定心臟手術與心臟病除外並列，個別情況需向安盛確認。職務、責任、補聘均以英文為準。官網展示價不是年齡試算；個人化報價先要求身份及聯絡資料。 2026-12-27：普通法及門診人員範圍的冊子與條款用字不同，跨保單年度、60歲附加保障及指定手術與心臟病除外須向安盛確認。直銷展示並非按齡核保報價，未拆收費或列明優惠終止日。",
       "status": "active",
       "version": "SDR0523D_V1（N-H849）及直銷產品說明書（2023年6月、9月）",
@@ -2761,11 +2784,12 @@
           "conditions": "中英文直銷頁顯示總額，未拆分徵費及收費。頁面未問受保人年齡，不是30歲或60歲個別報價。兩年金額為整期，不是年費。",
           "source": "https://www.axa.com.hk/zh/domestic-helper",
           "rows": 2,
-          "sha256": "9dad885084b069e9430f4419a581c73368849d05ce04efcd8a76af30edcc46a5"
+          "sha256": "7344ebe93fb41e147edcbdacb2daeb4d0b7dc0d1a2cc0b41d0a30c19fe8d290b",
+          "observation_only": true
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "647674d36baeea7d3db2c49d694e2d1e103784218ccd7671ba521eebf31f83c8",
+      "catalogue_sha256": "4efbea96e5a1f87542a56776955b7fc43dc4af37a2465343fc16b9d606c99109",
       "field_hashes": {
         "id": "a665dd70a8c02aa703eac526a73d1591777241735a096285c96c4b53baeafda2",
         "category": "b5bdc620073c10947402b8d11f1f3af37475bfc3fde95b4f6860410392cddb13",
@@ -2774,20 +2798,20 @@
         "product_name": "d314e74761075a663d7f0bbffcc774c580d2135afafe911da9bdab5aba0c4de8",
         "product_name_zh": "206750d68af0a5f973925857d189805795ae61a9fed61e5d24279e44faaeffd4",
         "plan_tiers": "b827253acf6559da6f515d03a885dc7c93f957ea3c4b689af0b07186dd051ba0",
-        "premium_range": "b264a329b6783946444e7a45ac77e35bdad6cffd303477e6ea933895fdf73b8d",
-        "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "3b088ffdced0d241f56e98508a81933964f6fe6ed7a3402f175d6c152ef76864",
+        "premium_range": "9bde6957a2e18dd377cd8f5877b3025c01854236fbd14728ae9e50668f00794f",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "premium_notes": "128dc4f8978b99cba20e4c9b74214c2ed0d7471433e4784a8f96c0552dc56f90",
         "key_terms": "9ee800fc4cdac7787d9884bba33a0e9d3cadf8c66eba970349898efa7eec3230",
         "exclusions": "9ca65aebac424935b8a2eff19f73bb10878db81cff84a27e439b4097054f5749",
         "source_urls": "4be2d1a8f159d722652eb96f4f9fa4dcbc418c83544a84686cea131d6d3d7a74",
         "documents_found": "1967c7b6ad502cb123b516352571bb34b6535a36d73bff9ed717996c6bf298d8",
-        "review_notes": "a166fafec0025c3256a964ae533594b6f946dcae44b6fc4a0869d3296a13c386",
+        "review_notes": "4b509bb3e30ff9fce0186d81f3cab31fc812b8b5a920ace6eb44a91da36e6305",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "note": "def20594eb7ff7f3486e0e720a290722da9b9ff5468d19632c6be419fb0c6add",
         "official_buy_url": "5f5c03ee507669f800c351ab37af145401c9a5d07bbd7c2ce3299d0efe811436",
         "source_document_version": "b1ef3467fb66aa150ae33d60749651716e689f1d552fdc2a41411710ff803574",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -4143,8 +4167,8 @@
       "name": "「卓越」豐盛優居樂家居保險",
       "category": "home",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-27",
-      "changes": "SHZ0523D V1 直銷公寓／獨立屋、A–D 責任、租金、住宿、家傭、漏水及自選保障逐條核對。6組網上試算，14條情境證據綁定相符保單，73項 PDF 實測；地點及身份見 quote-review.md。 另由基本責任直達升級限額，並連至兩項升級取代原限額及投保條件。 2026-12-27：由動態入口核對 SHZ0523D V1、直銷說明書及網上使用條款，六次重算自住、租客及出租七折連徵費總額。標出門鎖中英差異及住宿觸發用語；補租客家電、租金損失、每對／每套、樓宇空置及通知時限等。",
+      "checked_at": "2026-12-29",
+      "changes": "SHZ0523D V1 直銷公寓／獨立屋、A–D 責任、租金、住宿、家傭、漏水及自選保障逐條核對。6組網上試算，14條情境證據綁定相符保單，73項 PDF 實測；地點及身份見 quote-review.md。 另由基本責任直達升級限額，並連至兩項升級取代原限額及投保條件。 2026-12-27：由動態入口核對 SHZ0523D V1、直銷說明書及網上使用條款，六次重算自住、租客及出租七折連徵費總額。標出門鎖中英差異及住宿觸發用語；補租客家電、租金損失、每對／每套、樓宇空置及通知時限等。 2026-12-29：覆查12月27日安盛直接投保頁所列優惠限期至2027年2月9日，同頁折前金額未含徵費；與七折連徵費總額分開，非按折數推算。",
       "limits": "代銷、不同渠道及個別批單不共用；推廣折扣並非固定保費。沒有另列可得分的寵物專屬賠償，不能把一般除外推斷為所有寵物事故不保。 2026-12-27：以英文保單優先條款處理鎖具差異；第1.2節正文與保額表的住宿觸發描述仍須核實。比較站未提供相同承保表，勿混用水損自負額。",
       "status": "active",
       "version": "安盛香港直銷 SHZ0523D V1（N-H717），以英文保單表為準",
@@ -4157,15 +4181,30 @@
           "field": "premium_sample",
           "method": "official-calculator",
           "checked_at": "2026-12-27",
-          "scenario": "2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下",
-          "conditions": "所列係限時七折後總額，已包徵費。未加購自選保障，無天台、花園或泳池。自住同租客分別試算，結果相同。其他物業或時段保費可不同。",
+          "scenario": "折前金額｜2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下",
+          "conditions": "官網同一試算頁明列的折前保費，未加徵費。自住或租客用A、B；出租用C、D。沒有天台、花園、泳池或自選保障。其他條件要重新報價。",
           "source": "https://www.axa.com.hk/zh/home-insurance-protection/",
           "rows": 4,
-          "sha256": "1ca7c0eeebc16908dc7f8dcc8fc2949e1de33886405120f9ee6fa54278ac39fa"
+          "sha256": "8e24214dd0593b9ce7f9ec346416f7f84fc4cefb6e66c56b379e73ab9b426886"
+        },
+        {
+          "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-27",
+          "scenario": "七折連徵費｜2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下",
+          "conditions": "所列係限時七折後總額，已包徵費。未加購自選保障，無天台、花園或泳池。自住同租客分別試算，結果相同。其他物業或時段保費可不同。直銷頁列推廣期內網上成功投保及其後續保適用；續保保費未必相同。",
+          "source": "https://www.axa.com.hk/zh/home-insurance-protection/",
+          "rows": 4,
+          "sha256": "0f2e046dcf1f7fc148549eb9738373052e6b11fd0950430152bdcf50cedf0872",
+          "trial_offer": {
+            "valid_until": "2027-02-09",
+            "deadline_type": "promotion",
+            "source": "https://www.axa.com.hk/zh/home-insurance-protection/"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "2dd23b088a52d002802776f9e891cdc5fb055cc93f3534feca088fbd76d767f3",
+      "catalogue_sha256": "456d5276d1bd7ce47af27741830f3b560c51476be2974657d20b801d5982eb6a",
       "field_hashes": {
         "id": "4273cb12f7013dffa76ac2e82fa6fb368757c80b9c73c865d63d7765d380037f",
         "category": "58695d278ec15833c2ff83f37fa90b05fc3418ad22a91b5f26851f54c26be52a",
@@ -4176,18 +4215,18 @@
         "plan_tiers": "4fb46f8c20cb32b2c4a006291cd8f8a0b882c4bfd62b8e529ea30c784d70c011",
         "premium_range": "df949d35ce558631dc9bcfeef1afe7347c5b4cece93bb2ec4a7aef11f9d745b1",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
-        "premium_notes": "dccae0a8f80e4963bb36e753a4acc72beee4a2968339ca71ec807699de073917",
+        "premium_notes": "3ae4c11c8c30920342da1d49a65aca2941d649b2811665898ef3ab1c05a21077",
         "key_terms": "9289c5d90bda92d6e6d44f5cc374f8187756ed8b1734b9a3f5614fc8239c6527",
         "exclusions": "e706df121609977f83745921214992225d0357385b989c48427dd4dc3367820d",
         "source_urls": "939cc32856199f7401240c4ac9e44e7bb40adbe51858edc7f523f0d7d9f8d378",
         "documents_found": "c71b96327ccd9e925690be6dc58215bdebd3216b6e30e1923e582e8e520dce12",
         "official_buy_url": "fdb9b9c5d89dc0d1fb72b73f60be5efcefc999acdc35d65c2d0370ca2c136720",
-        "review_notes": "2ac4f13f848aec44d19870b803e046003ec42fa2d3431b77506dbad67261c567",
+        "review_notes": "7c7ddb7397147aa4c635391b6110f7301599930b1925f9e4addb2696d23722a8",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "8b9875565829cbf5628b5f4f2d423bbd525a9344e6fdac292a8fc77a7be01764",
         "note": "698fe0b8731ce9101d9738aa29aace02a5dab5a2aaa9257ea56f73fd184eca9f",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -5091,6 +5130,8 @@
           "fields": [
             "official_buy_url",
             "premium_sample",
+            "premium_trials[0]",
+            "premium_trials[0].trialOffer",
             "source_urls[0]"
           ],
           "pages": [],

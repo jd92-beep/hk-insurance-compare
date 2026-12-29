@@ -8,8 +8,8 @@
       "name": "旅遊綜合保障計劃（單次旅程保障）｜安達承保",
       "category": "travel",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-28",
-      "changes": "恒生銀行分銷、安達承保。按最新單次04/2026正文及保障表A–O分26行，校正警示雙時限、L超過10小時、B共用總額、F手機及運送通知、PHEIC，並統一首頁及級別選擇的醫療列。5組個人原價與折後表格逐格綁定，另實測6種行程。 重取4份恒生官檔與鏡像雜湊一致，現行第四季指定折扣與另一回贈分開。經恒生轉安達重做6格成年組試算，澳門級別與四地價錢逐格一致。I節紅黑警示發出及生效時點、恐襲天災持續條件提升至摘要，連至英中段落；J節及F、L通知和賠付限制分列。 2026-12-28：補醫療、覆診及傷殘設施期限、取消旅程兩種傷病證明及陪審傳召條件，分開季度折扣與另行回贈。 2026-12-28：恢復單次旅程標題與標準及基本兩級橫向對照，保留通知、首筆費用起計 12 個月及共同上限限制。",
+      "checked_at": "2026-12-29",
+      "changes": "恒生銀行分銷、安達承保。按最新單次04/2026正文及保障表A–O分26行，校正警示雙時限、L超過10小時、B共用總額、F手機及運送通知、PHEIC，並統一首頁及級別選擇的醫療列。5組個人原價與折後表格逐格綁定，另實測6種行程。 重取4份恒生官檔與鏡像雜湊一致，現行第四季指定折扣與另一回贈分開。經恒生轉安達重做6格成年組試算，澳門級別與四地價錢逐格一致。I節紅黑警示發出及生效時點、恐襲天災持續條件提升至摘要，連至英中段落；J節及F、L通知和賠付限制分列。 2026-12-28：補醫療、覆診及傷殘設施期限、取消旅程兩種傷病證明及陪審傳召條件，分開季度折扣與另行回贈。 2026-12-28：恢復單次旅程標題與標準及基本兩級橫向對照，保留通知、首筆費用起計 12 個月及共同上限限制。 2026-12-29：重讀恒生單次旅程優惠的繁簡中及英文細則，適用期為10月1至12月31日。分開原價、銀行75折整元表價及安達折後試算，屆滿保留原價，不將獨立回贈當即時折扣。",
       "limits": "英文A(b)(2)與A節疾病除外併列，患病安恤金須向安達確認。4條網頁佐證無PDF；恒生轉安達自動折扣為匿名成人組別試算，不核定個人資格，非逐歲定價；折後整元與實價分開。 2026-12-28：重查四份官方檔案。28日重試時安達報價頁報錯，保留26日六組報價日期及整元費表差異。",
       "status": "active",
       "version": "安達單次旅程保障 04/2026 編印（英文為準）；恒生單次保費表及2026年第四季優惠分列",
@@ -22,25 +22,62 @@
           "field": "premium_sample",
           "method": "published-table",
           "checked_at": "2026-12-28",
-          "scenario": "單次個人保費表｜原價與2026年第四季75折示例（整元）",
-          "conditions": "含徵費，折扣須另符合資格。地區3分是否包括美加；亞洲包括日本、內地及澳門等指定地區。基本計劃最長5天。此表非即時價，折扣額取整可與官網試算相差數角。",
+          "scenario": "單次個人保費表｜按地區及旅程日數（整元）",
+          "conditions": "含徵費。地區3分是否包括美加；亞洲包括日本、內地及澳門等指定地區。基本計劃最長5天。折扣另須符合資格，銀行取整的表價可與試算相差數角；回贈另計，不假設可以疊加。",
           "source": "https://www.hangseng.com/content/dam/wpb/hase/rwd/personal/insurance-and-mpf/pdfs/planpremium_travelsure_tc.pdf",
           "rows": 10,
-          "sha256": "5e6a26f521e7a95e0e35f165c9d2a9fa9c41a289fe7b61fc166da64a63b47e19"
+          "sha256": "97f3570bfb0316944745ac2a841f27c1c7c682314a93f3f210174424a28fe283",
+          "table_offers": [
+            {
+              "field": "premium_sample.rows[1]",
+              "plan": "基本計劃 · 內地及澳門3日 · 75折表列",
+              "valid_until": "2026-12-31",
+              "source": "https://www.hangseng.com/cms/emkt/pmo/grp01/p29/chi/tnc2.html?view=d2g"
+            },
+            {
+              "field": "premium_sample.rows[3]",
+              "plan": "標準計劃 · 亞洲3日 · 75折表列",
+              "valid_until": "2026-12-31",
+              "source": "https://www.hangseng.com/cms/emkt/pmo/grp01/p29/chi/tnc2.html?view=d2g"
+            },
+            {
+              "field": "premium_sample.rows[5]",
+              "plan": "標準計劃 · 亞洲7日 · 75折表列",
+              "valid_until": "2026-12-31",
+              "source": "https://www.hangseng.com/cms/emkt/pmo/grp01/p29/chi/tnc2.html?view=d2g"
+            },
+            {
+              "field": "premium_sample.rows[7]",
+              "plan": "標準計劃 · 全球（不含美加）7日 · 75折表列",
+              "valid_until": "2026-12-31",
+              "source": "https://www.hangseng.com/cms/emkt/pmo/grp01/p29/chi/tnc2.html?view=d2g"
+            },
+            {
+              "field": "premium_sample.rows[9]",
+              "plan": "標準計劃 · 全球（含美加）7日 · 75折表列",
+              "valid_until": "2026-12-31",
+              "source": "https://www.hangseng.com/cms/emkt/pmo/grp01/p29/chi/tnc2.html?view=d2g"
+            }
+          ]
         },
         {
           "field": "premium_trials[0]",
           "method": "official-calculator",
           "checked_at": "2026-12-26",
-          "scenario": "恒生轉安達即時試算｜香港2027年1月10日出發，3天至12日、7天至16日",
+          "scenario": "恒生轉安達試算快照｜香港2027年1月10日出發，3天至12日、7天至16日",
           "conditions": "自己或配偶一名（試算18至120歲同一欄，30及60歲均在內，並無逐歲輸入），無子女或同行親友。未填優惠碼，畫面自動75折、已含徵費，未扣另行回贈，非已確認優惠資格或成交價。",
           "source": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/travel-ins/travelsure/",
           "rows": 6,
-          "sha256": "92461a35dc2f29ecaea24fe5f9c2b6dd4d27109eb67ea8f166e2860e59cfde35"
+          "sha256": "f5ef4c617701c7096d48f9155b06d7ccd834ccec9891086953c39e8ffe80c8e9",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.hangseng.com/cms/emkt/pmo/grp01/p29/chi/tnc2.html?view=d2g"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "f6a41b5e0ce9c7f0ecd2ae77fdec9f2d82d89c8517255493c85f923aa2374af1",
+      "catalogue_sha256": "fadeab4d67d68351718a673c30a3d67994afb51160012a972d19706854207c79",
       "field_hashes": {
         "id": "c54c09792b52792d2c5c1aaa6891ad6b8cdc28131509c5e1dcce90d867edb1cf",
         "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
@@ -51,14 +88,14 @@
         "plan_tiers": "b45d3bac91a211d0fb67c44ee512899d52b222c1e8bc1e37f03a4c68097215f7",
         "premium_range": "186b63c24d7130159a6e95ef7bf2c97711deed7ad7ece3053dc6836aa3a71625",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "eedf1a571e3f667cf83d863a93309e8cf0f240719bc83a9e029cdb8790dacf23",
+        "premium_notes": "4f58bae4586850e114827af0347680f3cfd2d473ebd7d4cce7da9d27211986e3",
         "key_terms": "10dff9308359ccc7666233235ec978909c18a2b98a0d648a6b673db1b3ea5fad",
         "exclusions": "7d62704ce7d70a2159e84d1842b21c30a777296ffb5bf1b532eff91c6675c6b2",
         "source_urls": "715c67e3286412b6d96e91f6e9034bd0181bbcb18a749f04d24e7413ad6d13f5",
         "documents_found": "83787f1ab6ddc8fe44418ec1b23bf1af3c3c5faa0be25b96e0c696d3da261462",
         "trip_type": "0fff5f85e4fa1de522cb860c8f414693642420ddf27f55e3f9975a17728b7469",
         "destination_scope": "2a5766e4e36a9f5b79db4eb2beb09d6d7c58691c6be02fa9ff2cdae70915562f",
-        "review_notes": "86bf14c631f244422c716e08f42ded844fab6543ac1518a00dbd078d614b8f2a",
+        "review_notes": "6f4fe3d3d65e933ee406d56f210ed730979f3649181b60fa3ea381c065450e2b",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "45691f2c8166f2562401ed47f01317af173ccbdd4a35c7edfef4f28013e00a55",
         "official_buy_url": "83c2a906c4c266fa55e87fd26318e5104aa60ff826ecd4cc66514b19ee37d962",
@@ -67,7 +104,7 @@
         "promo": "d07ef95d31aefe7fd959c66d5056840f0a7a689e36bcfcf4b54c54f496178141",
         "note": "f318b6ab0fe9f6da0391674e547dfdee159c8535856186ae35da215f7ea2861a",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -1123,6 +1160,12 @@
             "citations[111]",
             "citations[142]",
             "key_terms[19]",
+            "premium_sample.rows[1].tableOffer",
+            "premium_sample.rows[3].tableOffer",
+            "premium_sample.rows[5].tableOffer",
+            "premium_sample.rows[7].tableOffer",
+            "premium_sample.rows[9].tableOffer",
+            "premium_trials[0].trialOffer",
             "promo",
             "source_urls[3]"
           ],

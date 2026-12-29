@@ -487,7 +487,9 @@ test("Pet Care: claims, replacement and promotional clawback stay attached to bo
     const after = at("2026-12-31T16:00:00Z");
     assert.equal(before.length, 3);
     assert.match(before[1].scenario, /20PET/);
-    assert.match(before[1].trialOffer.source, /tnc_petcare_20pet\.pdf$/);
+    assert.equal(before[1].trialOffer.source, "https://www.fwd.com.hk/online-insurance/pets-insurance/");
+    assert.equal(before[1].trialOffer.deadlineType, "promotion");
+    assert.ok(p.source_urls.some(url => url.endsWith("/tnc_petcare_20pet.pdf")));
     assert.deepEqual(after, [before[0], before[2]]);
     assert.match(after[1].scenario, /松鼠狗/);
     assert.deepEqual(after[1].rows.map(row => row.noAge), [1411.41, 3697.69, 6857.85]);

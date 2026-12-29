@@ -73,6 +73,24 @@ python3 -B scripts/diff_policy_register.py pdf docs/maintenance/policies/bolttec
 - `home-dah-sing`：核對樓齡分檔、建築／實用面積、物業類別及保安。保留 `premium_sample` 的未折表價及 PDF 格位；將有日期的直購試算放在 `premium_trials`。實收有否包括徵費、折扣是否自動套用要分清。不要再扣一次銀行渠道優惠。
 - 勿把即時例子、最低不退款額或廣告當作一般起價。歷史補資料腳本會略過已有覆核紀錄的產品；更新已覆核保單請改有來源的欄位及相應例子，不要重播舊優惠碼。
 
+### 試算和優惠到期後的處理
+
+在公司 JSON 找出產品及保費例子的 `field`（主目錄內的欄位路徑）。按 `checked_at`、`source`、`scenario`、`conditions` 和頁碼回查，先確定渠道、對象、保單年期、計價單位及附加保障相同。
+
+| 公司登記 | 主目錄 | 何時更新 |
+| --- | --- | --- |
+| `trial_offer` | `trialOffer` | 整組試算含限期優惠。以香港時間計至 `validUntil` 當日完結。分開推廣截止及投保／生效要求；同一份文件有多個優惠時須核對具體段落及 `evidence`。 |
+| `table_offers` | `rows[i].tableOffer` | 只有指定表格行有期限。到期時移除優惠行，保留有獨立來源的原價。不可把整張表刪除，亦不要從折扣反推原價。 |
+| `observation_only` | `observationOnly` | 有日期的網頁標價或折後試算未確認適用期。只在詳情頁作歷史記錄，不當作現價、排序依據或匯出比較價。 |
+
+更改後用 [優惠期限測試](../../tests/release-tariff-expiry.test.mjs) 和 [跨日瀏覽器測試](../../tests/release-boundaries.browser.mjs) 核對截止日前後，留意已開啟的頁面、比較、匯出及最低價。費表年份不同於個別新單／續保生效日，不能見新年份便自動切換。
+
+### 由失效網址或新版 PDF 找回要改的項目
+
+1. 原有失聯連結先查 [67 條對照表](../review/2026-12-29-source-67.md) 或 [JSON](legacy-sources-67.json)。按編號查 `exact_current_fields`；`product_lookup` 的文件只是查證起點，不是替代保單。
+2. 用 [第 25 輪原件比對](official-sources-2026-12-29.json) 的 `version_index_sha256` 確認所配對的 [文件清單](../review/pdf-version-evidence.json)。同網址換檔也要比 SHA-256；`unconfirmed` 列上次指紋、產品、拒絕／暫緩原因及只供搜尋的文字。不同快照不要套用舊結論。
+3. 對新舊檔核對保險人、編號、控制碼、適用日期、文字版本、實體頁次及表格行列。單靠搜尋摘要或跳轉成功不能更新核證日。如只修正外部頁的摘要，亦要核對原句與頁碼，重建相應定位鍵並測試舊連結不會指錯條款。詳情見 [全站驗收](../review/2026-12-29-round-25.md)。
+
 ## 第二輪之後如何保留版本差異
 
 - 以 [第二輪快照](../review/2026-12-26-round-2.json) 為歷史基準。產品內容真有改變才在 [catalogue-updates.json](../review/catalogue-updates.json) 的 `updates` 末尾加一筆，記 `snapshot_date`、`scope`，及 `decisions[產品 ID]` 的 `previous_sha256`、`catalogue_sha256`、`review_date`、`note`。前值取該產品最後一次已核對指紋，若未改過才取基準。保留舊紀錄，不把未覆核產品一併改日期。

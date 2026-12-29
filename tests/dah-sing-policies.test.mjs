@@ -152,11 +152,13 @@ test("JourneySure: the COVID endorsement modifies the exclusion; unverified pric
   assert.equal(p.premium_available, false); // Not a tariff suitable for ranking.
   assert.equal(p.premium_sample.method, "official-calculator");
   assert.equal(p.premium_sample.source, p.official_buy_url);
-  assert.deepEqual(p.premium_sample.rows.map(r => r.noAge), [165.9,270.2]);
-  assert.deepEqual(p.premium_trials[1].rows.map(r => r.noAge), [133,205.1]);
+  assert.deepEqual(p.premium_sample.rows.map(r => r.noAge), [237,386]);
+  assert.deepEqual(p.premium_trials[1].rows.map(r => r.noAge), [190,293]);
   assert.match(p.premium_trials[2].scenario, /2成人、2子女，合計/);
   assert.deepEqual(p.premium_trials[2].rows.map(r => r.noAge), p.premium_sample.rows.map(r => 2 * r.noAge));
-  assert.deepEqual(p.premium_trials[0].rows.map(r => r.noAge), [1225,1750]);
+  assert.deepEqual(p.premium_trials[0].rows.map(r => r.noAge), [1750,2500]);
+  const history = p.premium_trials.filter(t => t.observationOnly);
+  assert.deepEqual(history.map(s => s.rows.map(r => r.noAge)), [[165.9,270.2],[1225,1750],[133,205.1],[331.8,540.4]]);
   assert.ok([p.premium_sample, ...p.premium_trials].every(sample =>
     sample.rows.every(row => !("age30" in row || "age60" in row)) &&
     sample.conditions.includes("未填優惠碼")));

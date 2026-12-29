@@ -66,7 +66,12 @@
           "conditions": "關閉所有自選保障。報價不問業主年齡，各行是獨立試算，並非整段面積通用。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
           "rows": 39,
-          "sha256": "5b4b62f37575fe76124ad5997c23d582c63d818c7600cc8549f798a6326f3d7e"
+          "sha256": "5b4b62f37575fe76124ad5997c23d582c63d818c7600cc8549f798a6326f3d7e",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/home-insurance"
+          }
         },
         {
           "field": "premium_trials[4]",
@@ -76,7 +81,12 @@
           "conditions": "基本指不加選；加購列的是整份計劃合計，不是單項保費。樓宇結構保額100萬。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
           "rows": 15,
-          "sha256": "64695840fee2a878fac16d94f1d34a5d0a946810b58c08c637afeb8b2d38e6b4"
+          "sha256": "64695840fee2a878fac16d94f1d34a5d0a946810b58c08c637afeb8b2d38e6b4",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/home-insurance"
+          }
         },
         {
           "field": "premium_trials[5]",
@@ -86,7 +96,12 @@
           "conditions": "每行為基本加所列項目後的合計。結構100萬、連太陽能200萬；點選尊尚後見自動勾選家電，請留意開關。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
           "rows": 16,
-          "sha256": "48e53e936788ae8b612b52e50153a50014809175e32ee08efc79259262462c30"
+          "sha256": "48e53e936788ae8b612b52e50153a50014809175e32ee08efc79259262462c30",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/home-insurance"
+          }
         },
         {
           "field": "premium_trials[6]",
@@ -96,7 +111,12 @@
           "conditions": "每行為合計；責任指寵物主人責任、損毀只限指定物品。自住例子連100萬樓宇結構；租戶例子無結構。未輸優惠碼，首年7折限合資格新客至2026-12-31。按頁面整數抄錄，是否含徵費未確認，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/home-insurance",
           "rows": 12,
-          "sha256": "8fb34cfc14ebb1c2d1f66fd78e382453cd7e23854b3b811b31fb365b0ca174f1"
+          "sha256": "8fb34cfc14ebb1c2d1f66fd78e382453cd7e23854b3b811b31fb365b0ca174f1",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/home-insurance"
+          }
         }
       ],
       "certifications": {},
@@ -1323,9 +1343,13 @@
             "premium_trials[1]",
             "premium_trials[2]",
             "premium_trials[3]",
+            "premium_trials[3].trialOffer",
             "premium_trials[4]",
+            "premium_trials[4].trialOffer",
             "premium_trials[5]",
+            "premium_trials[5].trialOffer",
             "premium_trials[6]",
+            "premium_trials[6].trialOffer",
             "source_urls[0]"
           ],
           "pages": [],
@@ -1561,8 +1585,8 @@
       "name": "寵物CEO Plan®",
       "category": "pet",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-28",
-      "changes": "按2026-06-27起PetPolicyv11中英及現行單張，修正四級醫療、診金、影像、危疾、癌症、FIP、腎病及續保／除外。31組官網月年繳另試指定碼，13處圖像及96個PDF點擊驗證，對照MoneySmart及MoneyHero。 重取 PetPolicyv11 及 CEO 中文保障表，指紋一致。26段官網、優惠及報價引文以網頁及匿名試算覆核。已連結四級分項、圖表及文本：與不保病況相關的癌症不賠現金；4歲前後投保及5歲後升級分清原額與新增額，跨齡年期另須確認。補危疾及腎衰竭證明、等候期例外與FIP用藥按承保表。 再試公柴犬及母家貓13週至11個月、2、5、11歲共8組128格，另試指定碼美短貓月繳和年繳，與前次報價相同。 2026-12-28：按現行 v11 及中英文保障表修正取消條件，補充指定檢查、慢性病跨齡升級例子及年中賠償比率。按33個品種、年齡與性別組合各重試年繳和月繳，另試兩組指定碼。35例共列352個數值，優惠期滿保留折前金額。",
+      "checked_at": "2026-12-29",
+      "changes": "按2026-06-27起PetPolicyv11中英及現行單張，修正四級醫療、診金、影像、危疾、癌症、FIP、腎病及續保／除外。31組官網月年繳另試指定碼，13處圖像及96個PDF點擊驗證，對照MoneySmart及MoneyHero。 重取 PetPolicyv11 及 CEO 中文保障表，指紋一致。26段官網、優惠及報價引文以網頁及匿名試算覆核。已連結四級分項、圖表及文本：與不保病況相關的癌症不賠現金；4歲前後投保及5歲後升級分清原額與新增額，跨齡年期另須確認。補危疾及腎衰竭證明、等候期例外與FIP用藥按承保表。 再試公柴犬及母家貓13週至11個月、2、5、11歲共8組128格，另試指定碼美短貓月繳和年繳，與前次報價相同。 2026-12-28：按現行 v11 及中英文保障表修正取消條件，補充指定檢查、慢性病跨齡升級例子及年中賠償比率。按33個品種、年齡與性別組合各重試年繳和月繳，另試兩組指定碼。35例共列352個數值，優惠期滿保留折前金額。 2026-12-29：分清官網一般自動85折與輸入 MONEYSMART20 或 MONEYHERO20 後的指定碼8折。逐一覆查12月28日試算頁的各碼細則，不合併或重複打折。",
       "limits": "公柴犬與母家貓分開試足12檔，非所有品種同價。指定碼與直銷不同；Payable未核、體檢券到期日與換領時程或相衝，不能保證，非所有舊單適用。 2026-12-28：已申請但未付賠的取消須確認，升級例子不代替承保表。無飼主年齡變項，不用新單推算續保，指定碼體檢券未必及時換領。",
       "status": "active",
       "version": "PetPolicyv11，ODHK-PET-AT-PPV-202606。中英文封面適用日期均為2026年6月27日起投保，中文首頁另有202405舊頁碼標記。",
@@ -1609,7 +1633,12 @@
           "conditions": "寵物足歲，不是飼主年齡。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "rows": 8,
-          "sha256": "56d9e925d801a70c9d797f1dab54d7f0d9ef9c6be276da9d83d3002fa388f8b7"
+          "sha256": "56d9e925d801a70c9d797f1dab54d7f0d9ef9c6be276da9d83d3002fa388f8b7",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/pet-insurance"
+          }
         },
         {
           "field": "premium_trials[3]",
@@ -1619,7 +1648,12 @@
           "conditions": "各年齡分別新投保，不是同一寵物的續保價。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "rows": 88,
-          "sha256": "f674b66ea5b7fa64c3bf0e8619bd2a314b92bab75ff9e08a6cb0559fd73c696d"
+          "sha256": "f674b66ea5b7fa64c3bf0e8619bd2a314b92bab75ff9e08a6cb0559fd73c696d",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/pet-insurance"
+          }
         },
         {
           "field": "premium_trials[4]",
@@ -1629,31 +1663,46 @@
           "conditions": "不代表所有品種或性別同價。未輸優惠碼，85折為當日合資格首年優惠，至2026-12-31。只計主約，月費非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "rows": 72,
-          "sha256": "1f193214703e8c233e720327b881afce9c1280e396af5a5231a2e125dc3b5293"
+          "sha256": "1f193214703e8c233e720327b881afce9c1280e396af5a5231a2e125dc3b5293",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/pet-insurance"
+          }
         },
         {
           "field": "premium_trials[5]",
           "method": "official-calculator",
           "checked_at": "2026-12-28",
           "scenario": "指定碼另試 · 13週至11個月美國短毛貓（母）",
-          "conditions": "只列指定渠道首年折後試算，折前見品種對照表。限現時及過去3個月均無有效 OneDegree 寵物保單的合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月繳非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "conditions": "官網輸入MONEYSMART20後，請打開該碼的優惠條款及細則核對8折及體檢安排，並非一般頁底的自動85折。折前見品種對照表。限現時及過去3個月均無有效 OneDegree 寵物保單的合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月繳非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "rows": 8,
-          "sha256": "a24f0f0db78c158901143f322c8194ea5ceb95480b06cddaade250dff5a118a7"
+          "sha256": "fa11a1942c36e20446862787c14bc05e0c16210025c0b892d9be7a70a24e0240",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/pet-insurance"
+          }
         },
         {
           "field": "premium_trials[6]",
           "method": "official-calculator",
           "checked_at": "2026-12-28",
           "scenario": "指定碼另試 · 1歲松鼠犬（公）",
-          "conditions": "只列指定渠道首年折後試算，折前見品種對照表。限現時及過去3個月均無有效 OneDegree 寵物保單的合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月繳非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
+          "conditions": "官網輸入MONEYHERO20後，請打開該碼的優惠條款及細則核對8折及體檢安排，並非一般頁底的自動85折。折前見品種對照表。限現時及過去3個月均無有效 OneDegree 寵物保單的合資格新客，推廣及體檢券均列2026-12-31屆滿，換領信可需4個月，未確認屆時能否換領，勿計入節省金額。不疊加優惠。只計主約，月繳非年費平均，未確認徵費。整數按官網顯示，實付以結帳為準。",
           "source": "https://www.onedegree.hk/zh-hk/pet-insurance",
           "rows": 8,
-          "sha256": "7c3c548f30dcc315bc7c4337fd1acc8ca25c79d25c88d1c1598b0ac9b854f297"
+          "sha256": "8fef7eb81006b1f85e04c51364cce7bade31f55b7065b6d7390b5f382cc800e4",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.onedegree.hk/zh-hk/pet-insurance"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "66bcfa7ad213836b1dc9bf40181ac98aef230e00dd80bd489b33af7ba413c0ed",
+      "catalogue_sha256": "cab32a2983ec9717c863ab11d714a4e1d328b0dfe0e722b248b0fc5c88da56c7",
       "field_hashes": {
         "id": "161a7b375de3fab12562850324aa07c2c154c935848d254c232b8f6012a5937d",
         "category": "c01eb6fecad8a8ed59816a2998bb8054816172183445210988dcac60db857f43",
@@ -1670,7 +1719,7 @@
         "source_urls": "1bea9385f523d50a052c882a16e62b17e60792412ec31a9af09caedbf5603cea",
         "documents_found": "c05c8e57279e7c6ba6291f3fcd2f2c028dbb4f2eb6a86f9f9a44eb505265f952",
         "official_buy_url": "71b681126271e9fb9f8b22e920ebe35ed917739da6a3f57404b6806fb3f2278b",
-        "review_notes": "e3ef09d19ec5db56ae320d83e6fd4fc67ab69e22fa17dca9161fb8d1332d9522",
+        "review_notes": "7ba16f8e5bf179b775ed32cbc31b3711f806c207ccbf0bbfa0b5e5472518babf",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "pdf_file": "781c38803496d196f01bfbf1168639ad59e85cabeada611b3fe3e82221a90203",
         "document_name": "73c994b0e7aeb0ba8a0f116a6a5c18142646e9b43783b42baa75e3aa5f0732e6",
@@ -1678,7 +1727,7 @@
         "promo": "102338a53e598503dfa4fe8049d5285e17c2d64c524ce7fcdf096f2b774e7a33",
         "note": "1a1a554f4499b0a1abe744e4518798baa6bb24be3452866ad0383e8251efae00",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -2530,10 +2579,15 @@
             "premium_trials[0]",
             "premium_trials[1]",
             "premium_trials[2]",
+            "premium_trials[2].trialOffer",
             "premium_trials[3]",
+            "premium_trials[3].trialOffer",
             "premium_trials[4]",
+            "premium_trials[4].trialOffer",
             "premium_trials[5]",
+            "premium_trials[5].trialOffer",
             "premium_trials[6]",
+            "premium_trials[6].trialOffer",
             "source_urls[0]"
           ],
           "pages": [],

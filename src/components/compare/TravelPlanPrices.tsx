@@ -1,3 +1,4 @@
+import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { publicSourceLink } from "@/lib/public-source-link";
 import { hideUnavailablePremium } from "@/lib/record-state-label";
 import { ArrowUpRight } from "lucide-react";
@@ -22,10 +23,11 @@ export function QuoteLink({ product }: { product: Product }) {
 }
 
 export function TravelPlanPrices({ product }: { product: Product }) {
+  const now = usePolicyDate();
   if (hideUnavailablePremium(product)) return <PlanTiersCell product={product} />;
   const sample = travelPlanRows(product);
   if (!sample) return <PlanTiersCell product={product} />;
-  const preview = travelPreview(product);
+  const preview = travelPreview(product, now);
   if (preview && (preview.method === "published-table" || product.premium_trials?.length)) return <div data-plan-schedule={product.id}>
     <PremiumExample product={product} />
     <div className="flex flex-wrap items-center gap-x-4">

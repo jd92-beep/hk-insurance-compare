@@ -8,8 +8,8 @@
       "name": "滙豐「家傭超卓綜合保險」｜安盛承保",
       "category": "domestic-helper",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-28",
-      "changes": "重讀安盛SEP0822中英文、FAQ、冬季及年度優惠，與滙豐同語言原檔相同。按外傭基本／全面、兼職、陪月拆17行及自負額，醫院年度全面35,000。實際核13個保期月薪及自選方案含徵費試算，補保障、限制及優惠原文，82次PDF檢查。 核對安盛、滙豐中英文保單、優惠及常見問題五份原檔。10Life 同名全面一年頁列住院每年30,000，現行中英文保障表及官網均為35,000，採官方，無法斷言第三方版本。擴展基本／全面手術欄、50,000兩欄、補聘自負期、發現期限及兩份心臟病除外原文，兩年外傭以外優惠不推算至2027年。 以12月26日起保重試外傭、兼職、陪月13個方案，逐一與畫面總保費及徵費吻合。 2026-12-28：重試四類一共13個折後連徵費價格，更新生效日。補個人財物、家中意外賠償終止及僱員補償恐襲付款限制。",
+      "checked_at": "2026-12-29",
+      "changes": "重讀安盛SEP0822中英文、FAQ、冬季及年度優惠，與滙豐同語言原檔相同。按外傭基本／全面、兼職、陪月拆17行及自負額，醫院年度全面35,000。實際核13個保期月薪及自選方案含徵費試算，補保障、限制及優惠原文，82次PDF檢查。 核對安盛、滙豐中英文保單、優惠及常見問題五份原檔。10Life 同名全面一年頁列住院每年30,000，現行中英文保障表及官網均為35,000，採官方，無法斷言第三方版本。擴展基本／全面手術欄、50,000兩欄、補聘自負期、發現期限及兩份心臟病除外原文，兩年外傭以外優惠不推算至2027年。 以12月26日起保重試外傭、兼職、陪月13個方案，逐一與畫面總保費及徵費吻合。 2026-12-28：重試四類一共13個折後連徵費價格，更新生效日。補個人財物、家中意外賠償終止及僱員補償恐襲付款限制。 2026-12-29：核對滙豐家傭優惠第1、3頁，將一年及陪月與外傭兩年方案分開。保留整段保期試算，另列9筆畫面明示嘅折前主計劃保費，唔以合計金額倒推；保留60歲外傭新保限制。",
       "limits": "外傭不接受60歲新保；試算無逐歲輸入。第7項兩年服務、65歲邊界、雙倍及附加醫療與除外文字不能推定理賠。條款只有兩年外傭優惠明列至2027年2月15日。 2026-12-28：新保60歲不符合外傭資格，續保另計。優惠第1及3頁日期不同，另列一年期及陪月簽發期限。保留重疾、行劫及年齡條款疑義。",
       "status": "active",
       "version": "安盛 SEP0822-C（J/A822c）及 SEP0822-E（J/A822a），中英保單未另列統一生效日",
@@ -22,15 +22,47 @@
           "field": "premium_sample",
           "method": "official-calculator",
           "checked_at": "2026-12-28",
-          "scenario": "一名家傭｜2026年12月28日起，整段所示保期總額",
-          "conditions": "官網自動優惠，無推廣碼，連保費徵費。不是續保報價，外傭另列加選嚴重疾病後總額。網站不按歲數輸入：外傭新保18至59歲（包括30歲，60歲不適用），本地兼職及陪月18至64歲（包括30及60歲）。",
+          "scenario": "折前金額｜一名家傭｜2026年12月28日起，整段所示保期總額",
+          "conditions": "滙豐轉安盛報價頁逐項列出嘅折前主計劃保費；未加選嚴重疾病，未另加畫面列示之保費徵費，唔係實付總額。外傭新保18至59歲（60歲不適用），本地兼職及陪月18至64歲。畫面按計劃、保期及適用月薪組別試算，不按實歲分價。",
           "source": "https://www.axa.com.hk/zh/helpershield",
-          "rows": 13,
-          "sha256": "cf2c9ef478c14190dea25616a09b4b04111999b532a3d74be0ae7fafee283103"
+          "rows": 9,
+          "sha256": "e3ae7411d64b1f330ab3c3be7a4c1c396c998442b8b68fc4b4cd06daa90e950e"
+        },
+        {
+          "field": "premium_trials[0]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "一年或陪月三個月｜一名家傭｜2026年12月28日起，整段所示保期總額",
+          "conditions": "無推廣碼，按畫面自動折後連保費徵費總額，並非續保報價或獲批保證。按條款第3頁：本地兼職一年、陪月三個月、外傭一年八折，須於2027年1月31日或之前簽發。加選嚴重疾病為當次合計，唔代表所有收費均有折扣。外傭新保18至59歲，60歲不適用。本地兼職及陪月18至64歲。",
+          "source": "https://www.axa.com.hk/zh/helpershield",
+          "rows": 9,
+          "sha256": "87305a396a5041baf52edf5950e33ffe598b936469567b8acdc0d0e987d89fd2",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/products/home/helper/helpershield-insurance-terms-and-conditions.pdf",
+            "evidence": "db7412b48a6bbafe"
+          }
+        },
+        {
+          "field": "premium_trials[1]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "外傭兩年｜一名家傭｜2026年12月28日起，整段所示保期總額",
+          "conditions": "無推廣碼，按畫面自動折後連保費徵費總額，並非續保報價或獲批保證。外傭新保18至59歲，60歲不適用。兩年基本或全面按第1頁七五折條件，須於2027年3月14日或之前簽發、5月14日或之前生效。加選嚴重疾病為當次合計，不推論加選項目有相同優惠或保證獲贈禮券。",
+          "source": "https://www.axa.com.hk/zh/helpershield",
+          "rows": 4,
+          "sha256": "0a9295da9cd294f822d40e72ca876eae38cc1f80f2b165f0bea6759e7e9a2a4c",
+          "trial_offer": {
+            "valid_until": "2027-02-15",
+            "deadline_type": "promotion",
+            "source": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/products/home/helper/helpershield-insurance-terms-and-conditions.pdf",
+            "evidence": "81d492086eb63d9d"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "a54a0747e945e7352b6d78bd79b425785bc748e2ba7ecc561efb272d716d44d1",
+      "catalogue_sha256": "5f543957b52fb49d50a902f8dd51ccadf1f3d3e59f7f55c7ec9afc5e67ca202d",
       "field_hashes": {
         "id": "bd563a69b073e927884eb1f688a3a4052f39718d3a4e2d0ce5613db2d999e0f1",
         "category": "b5bdc620073c10947402b8d11f1f3af37475bfc3fde95b4f6860410392cddb13",
@@ -38,16 +70,16 @@
         "product_name": "dbd6c229821b92f8c3b578d61c98f1178d7e8e73cb1b30fe326beb5c71571382",
         "product_name_zh": "5ac52f8f315d648f9cd1e22cae0bb0b3901320e862f929eaf888c9a943d83c18",
         "plan_tiers": "22c969d42efa62f8f64f2b8a1ac85458f51521900e2a4f34a719364b7838d95f",
-        "premium_range": "309e1174e13242d362bd7cffaffb4cc0d30e2fef8a6ff48cd26317e0c40ddc57",
-        "premium_notes": "1e1dbd9d9842eb4348517aad2351f4e150769ef049fc37d47c0998054def6bb4",
+        "premium_range": "2cc708f4e043b37f44edda8520f5576bb40b27e8011f713c46fdc5c03bb5e1b0",
+        "premium_notes": "7372ae4e54c38d4f20ad2052aa56ed82bb645148fa82908dc56d14940a5e6ea9",
         "key_terms": "ef0dbbab4cec55b39f4345c2d715cbc44784f893b1155f24c27ac502c085eb14",
         "exclusions": "d2b1c3bc0ea0c6aa0b747d49c8ee086d4c2c333c772bdd7990124cbaae6b63f8",
         "documents_found": "e67ebd79022ba1dab22c7c6aca277bdfd53f8ac57f25e6fb7eec68b660bcf3e5",
         "source_urls": "a3189b93f6948c20bcedfcee38ea54fa37a31fa92f16bd0f8c3f9a37112eb725",
         "insurer_zh": "db6b5072b12e91223a9642e113633fe96eebca4258ebae9116416f942b6b367e",
-        "review_notes": "868e2ca775abb1abba5ddd429485f7178ff5dc6eec3a2f537ab456e122cf583d",
+        "review_notes": "4107134f1660cb945be2d11a669da816eb15da332461232bc5129aa4bde1af62",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
-        "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
         "official_buy_url": "a85e36012b371df4327df7ee474d537be49d7c5b33a428ff24f92a396ba8daef",
         "source_document_version": "6843c1ba5cf420d242bd96fa426a2745d57103703b72b0194db81606a610b4fd",
         "document_name": "4b7f68f538198ea0bbdad8c68b9df1b6487441d5a07710d4b00ad4e67fb12ae1",
@@ -55,7 +87,7 @@
         "promo": "7facc91501103b3232bb949d55e8429a00155f191a3fc3b5b933c7802af6713e",
         "note": "43f7d90ec77c93f731d8391406e036b0f51f0b1011d3050774f8ea64f798d7bf",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -807,6 +839,8 @@
             "citations[63]",
             "citations[65]",
             "premium_notes",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
             "promo",
             "source_urls[7]"
           ],
@@ -854,6 +888,8 @@
           "fields": [
             "official_buy_url",
             "premium_sample",
+            "premium_trials[0]",
+            "premium_trials[1]",
             "source_urls[0]"
           ],
           "pages": [],
@@ -1003,8 +1039,8 @@
       "name": "滙豐「家居超卓萬全保」｜安盛承保",
       "category": "home",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-28",
-      "changes": "用SHN1023中英文、SHN0326費表及最新聲明重寫六級別31項，分開臨時住宿成因、租客負責的裝置、出租租金損失與欠租、自負額與自選保障，家居情境卡同步補適用限制。安盛及滙豐六組文件62頁正規化文字逐頁相同，86個價表格及24個匿名報價例子已核對，204次原文點擊通過。 核對滙豐、安盛中英文保單及小冊子等原件：兩家六份對應PDF共62頁一致。自選家傭疾病等候期保單中英文列14天，網上報價頁寫四星期，明示差異。安盛中英文首年保費例子不同，分列滙豐八折例子。區分家居財物及第三者水損自負額、多份同保單的責任上限；按列名和實際座標核對三格重複5,000，唔再標到其他保障。 重新實報自住、租客及出租各級別共24項，剔除仍載入的零值及殘留報價，核對保費連徵費及每個方案，分清滙豐問答及兩種語言註腳。 2026-12-28：補傳染病除外及家庭傭工例外；說明節能換機額外成本條件、出租盜竊中英文分歧及欠租總限額。重核86個表價及24個分身分、面積及繳付方式的試算例子。",
+      "checked_at": "2026-12-29",
+      "changes": "用SHN1023中英文、SHN0326費表及最新聲明重寫六級別31項，分開臨時住宿成因、租客負責的裝置、出租租金損失與欠租、自負額與自選保障，家居情境卡同步補適用限制。安盛及滙豐六組文件62頁正規化文字逐頁相同，86個價表格及24個匿名報價例子已核對，204次原文點擊通過。 核對滙豐、安盛中英文保單及小冊子等原件：兩家六份對應PDF共62頁一致。自選家傭疾病等候期保單中英文列14天，網上報價頁寫四星期，明示差異。安盛中英文首年保費例子不同，分列滙豐八折例子。區分家居財物及第三者水損自負額、多份同保單的責任上限；按列名和實際座標核對三格重複5,000，唔再標到其他保障。 重新實報自住、租客及出租各級別共24項，剔除仍載入的零值及殘留報價，核對保費連徵費及每個方案，分清滙豐問答及兩種語言註腳。 2026-12-28：補傳染病除外及家庭傭工例外；說明節能換機額外成本條件、出租盜竊中英文分歧及欠租總限額。重核86個表價及24個分身分、面積及繳付方式的試算例子。 2026-12-29：按滙豐細則第1、3頁分開首年年繳折扣、指定住用禮券與不享此年繳優惠的月繳試算。保留未折費表及每筆實測，不以網頁例子或折上折計算取代畫面。",
       "limits": "新保須另核對樓齡、持卡資格及租出物業盜竊條文。住用計劃1最細面積示例舊參考576、中文註腳540與官網試算不一，按當日720折後504連徵費504.50列示，非承保或續保保證。 2026-12-28：計劃1最小面積官網例子仍有衝突。以安盛計算器穩定後的首年年繳及每月分列；沒有把首兩月扣款當成每月。",
       "status": "active",
       "version": "SHN1023/J/C (J/A182c) 及 SHN1023/J/E (J/A182a)，保費冊 SHN0326/S/CO (J/A181b)，文件版號並非個別保單生效日",
@@ -1027,15 +1063,31 @@
           "field": "premium_trials[0]",
           "method": "official-calculator",
           "checked_at": "2026-12-28",
-          "scenario": "安盛網上試算｜2026年12月28日起，按身分及面積，連徵費",
-          "conditions": "526至750呎按自住、住戶或租客、出租分別試算，另列375呎或以下自住年繳。無推廣碼、不加保，首年年繳畫面自動七折，月繳未見此折扣，核准即扣首兩個月。18歲或以上，試算不設逐歲輸入，30及60歲均可參照，非承保或續保承諾。",
+          "scenario": "首年年繳｜安盛網上試算｜2026年12月28日起，按身分及面積，連徵費",
+          "conditions": "526至750呎按自住、住戶或租客、出租試算，另列375呎或以下自住。無碼、不加保。畫面已計首年七折。第3頁年繳快閃優惠經滙豐申請至2027年2月15日、3月14日或之前簽發。中文條款寫八折再八七折，稱合共七折，未自行重算。禮券另限合資格住用計劃2至4及指定生效日。試算不保證資格。2026年12月28日試算：住用計劃1、375呎或以下，年繳標準HK$720，七折HK$504，連徵費HK$504.50。滙豐租客問答表列HK$576（相當於八折）；滙豐及安盛中文註腳寫七折HK$540，均與試算不符。安盛英文例子為HK$504，未計徵費。",
           "source": "https://www.axa.com.hk/en/residencesurance",
-          "rows": 24,
-          "sha256": "4fd4c9c2b1140bb2a70d62c3e136ec058af495879a83e299b37fdec53d72c934"
+          "rows": 14,
+          "sha256": "1b1a98fbdfc83a40447806528a7d90f6477cc8ca22941de9a2f63918b7938c3d",
+          "trial_offer": {
+            "valid_until": "2027-02-15",
+            "deadline_type": "promotion",
+            "source": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/products/residencesurance-terms-and-conditions.pdf",
+            "evidence": "724821d0b9061b18"
+          }
+        },
+        {
+          "field": "premium_trials[1]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "每月｜安盛網上試算｜2026年12月28日起，按身分及面積，連徵費",
+          "conditions": "526至750呎，按自住、住戶或租客、出租分列。無碼、不加保。未見年繳折扣，核准即扣首兩個月。18歲或以上，未按30及60歲分列，非承保或續保承諾。",
+          "source": "https://www.axa.com.hk/en/residencesurance",
+          "rows": 10,
+          "sha256": "10aadb931ea00cede0fe8e74195631494811217c7e88c31729bcf9bbbff352e6"
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "33d3cb31f7e01db92dd22c4561187705db4323dd6cc6e64ed609dc89b784e501",
+      "catalogue_sha256": "75671e8ae52fa0904a859be776c16fa34539da2fdd2e281ae2f1c134daa9f8e4",
       "field_hashes": {
         "id": "4d8ff8b6588e67270a89c30a156264fffc77a69c3a35553233397c085cef4b62",
         "category": "58695d278ec15833c2ff83f37fa90b05fc3418ad22a91b5f26851f54c26be52a",
@@ -1044,13 +1096,13 @@
         "product_name_zh": "9c06a8a21993f746741161a808fea3cfc1f74c772239ee690193bb598f33cb82",
         "plan_tiers": "8eda9924db8d91fb79c9a28a10c2f6f2bf96dde8497ee1cfc4d802f39fadbcf6",
         "premium_range": "0330357d4c41e4a08e9daefb322b44845bddd7c6e854a39ab5ce2145b4f9e5fa",
-        "premium_notes": "2aa69ffd3dbf472e41677eeeb385d627c3028789b5db8a9301a67b5a8f9651a4",
+        "premium_notes": "ef2fbb16cba7407b275549b610beade1a585b2d07a6c50122d112b080aad97e8",
         "key_terms": "3df2ede35d59042ec350c9ce06499b9920c70475e56d757ff74b767f58b5ca32",
         "exclusions": "83004ae34e53984719f1d7e7b6cfb6c3c24dc8ab16b5720ce9f4d80fe6148205",
         "documents_found": "c4143a91ebf16f73ac5b14b30ecd768d5e4d07887184dfe575431d2ae15862e9",
         "source_urls": "5e6364f76fb4cc96182ece21af552c87788ef4043bfa57dfd49f2f8c0aa341de",
         "insurer_zh": "db6b5072b12e91223a9642e113633fe96eebca4258ebae9116416f942b6b367e",
-        "review_notes": "9defd9021890820dafa65cd95004183126a269bcb67ab9d99f840efff0f28924",
+        "review_notes": "3ff80e52ec545bf6c3ecde4ec740d091b88661224e3758b84931a8104beef0f3",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
         "source_document_version": "4245612683add38c467cbb6e48f94a9b9a6ddb346896fb9cec606d776f6b7e4c",
@@ -1060,7 +1112,7 @@
         "promo": "1436a6acc7ac411e68bf29fca1b166f2dd2066ee2748cbee107593ab37758642",
         "note": "66cf1baefff4c98b603bd89da221cd385aeeef05bf5cb2ccfa5ef4cd0da3300c",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -2608,6 +2660,7 @@
             "citations[171]",
             "citations[173]",
             "citations[174]",
+            "premium_trials[0].trialOffer",
             "promo",
             "source_urls[9]"
           ],
@@ -2811,6 +2864,7 @@
           "source_status": "external",
           "fields": [
             "premium_trials[0]",
+            "premium_trials[1]",
             "source_urls[12]"
           ],
           "pages": [],
@@ -2881,8 +2935,8 @@
       "name": "滙豐「旅遊萬全保」｜安盛承保",
       "category": "travel",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-28",
-      "changes": "安盛承保、滙豐分銷的STQ0624中文及英文保單，將單次及多程按地區拆成7種組合，補5B手機、按金卡、延誤、警示、9至11項互斥、投保人及索償期限。7個基本費表格另列官網無碼及冬季碼共14個含徵費試算。 重取STQ0624中英文保單、保障保費表及推廣條款，四份指紋相同。分開行李報案和一般通知的附加引文，修正10B及外遊警示共用25,000／50,000欄，補5B、內地按金、英文高鐵金額和行李6小時兩種表述。 補中英文保單第7頁只適用個人意外表第2項的完全殘廢起算門檻（30日內開始，持續12個月），不推及身故；行李海外目的地與最終目的地並列第6項例外。 12月26日再用滙豐試算一名成人七組無碼／優惠碼共14個列價，連同環球多程的醫療卡加購列價均吻合，沒有勾選買卡或將成人列價當逐歲核保。 2026-12-28：校正信用卡賠償及9A、9B與9C互斥條件，補第2至4項強制防疫限制。逐級重試網上未用碼及冬季碼。",
+      "checked_at": "2026-12-29",
+      "changes": "安盛承保、滙豐分銷的STQ0624中文及英文保單，將單次及多程按地區拆成7種組合，補5B手機、按金卡、延誤、警示、9至11項互斥、投保人及索償期限。7個基本費表格另列官網無碼及冬季碼共14個含徵費試算。 重取STQ0624中英文保單、保障保費表及推廣條款，四份指紋相同。分開行李報案和一般通知的附加引文，修正10B及外遊警示共用25,000／50,000欄，補5B、內地按金、英文高鐵金額和行李6小時兩種表述。 補中英文保單第7頁只適用個人意外表第2項的完全殘廢起算門檻（30日內開始，持續12個月），不推及身故；行李海外目的地與最終目的地並列第6項例外。 12月26日再用滙豐試算一名成人七組無碼／優惠碼共14個列價，連同環球多程的醫療卡加購列價均吻合，沒有勾選買卡或將成人列價當逐歲核保。 2026-12-28：校正信用卡賠償及9A、9B與9C互斥條件，補第2至4項強制防疫限制。逐級重試網上未用碼及冬季碼。 2026-12-29：對照冬季優惠條款第3至4頁及官網代碼，分開無碼自動折扣與冬季碼。無碼期限未獨立確認，只供產品頁回看。冬季碼申請至2027年2月15日，須於3月14日或前成功簽發，不取代未折費表。 2026-12-29：冬季碼試算直接連至第3頁相應優惠及出單要求，不把第1頁的週五快閃當成相同優惠。",
       "limits": "英文表p10寫行李延誤超過6小時、p16詳文寫至少6小時，邊界需安盛確認。18歲以上同一成人欄（含18歲、30和60歲），非個別出單；僅測單人及首年，未測週五或續保。網頁5條另核。 2026-12-28：旅程中購物雜項與手續費中英文表述不同，不承諾手續費受保。30及60同屬一名成人，以畫面報價為例，未提交申請。",
       "status": "active",
       "version": "STQ0624 香港旅遊萬全保，適用於2024年6月23日或以後投保之保單",
@@ -2905,15 +2959,32 @@
           "field": "premium_trials[0]",
           "method": "official-calculator",
           "checked_at": "2026-12-28",
-          "scenario": "滙豐即時試算｜單次2027年1月10至16日，多程同日起至2028年1月9日",
-          "conditions": "一名成人，無小童。試算只選18歲或以上成人（30及60歲同組），沒有按實歲另報。畫面列價，徵費以付款明細為準。無碼單次85折、多程首年7折，冬季碼另列實測價，不再打折。優惠有期限及資格限制，非續保或成交保證。大灣區含中國醫療卡，環球多程未選卡，另列加購價（無碼另加HK$210.21，WINTERM另加HK$203.90）。",
+          "scenario": "無碼試算快照｜單次2027年1月10至16日，多程同日起至2028年1月9日",
+          "conditions": "一名成人，無小童。試算只選18歲或以上成人（30及60歲同組），沒有按實歲另報。畫面列價，徵費以付款明細為準。大灣區含中國醫療卡，環球多程未選卡。當日無碼單次85折、多程首年7折，未能獨立確認此自動折扣的有效期。環球多程當日加購中國醫療卡另加HK$210.21。",
           "source": "https://insurance.hsbc.com.hk/travel-pws",
-          "rows": 14,
-          "sha256": "9d0112d7ad4f714d8d66c349bc33fbf255466ee4dae2a2a30aebb7a7d84cf4c1"
+          "rows": 7,
+          "sha256": "77038022a224f33da6c3840afd43ac72e0d94c2cfde624204e09f8d4c654d653",
+          "observation_only": true
+        },
+        {
+          "field": "premium_trials[1]",
+          "method": "official-calculator",
+          "checked_at": "2026-12-28",
+          "scenario": "冬季碼試算快照｜單次2027年1月10至16日，多程同日起至2028年1月9日",
+          "conditions": "一名成人，無小童。試算只選18歲或以上成人（30及60歲同組），沒有按實歲另報。畫面列價，徵費以付款明細為準。大灣區含中國醫療卡，環球多程未選卡。單次WINTER、環球多程WINTERM、大灣區WINTERG，按已有折扣計，表內金額不可再扣。多程只列首年，WINTERM當日加購中國醫療卡另加HK$203.90。須經指定渠道申請，並於2027年3月14日或之前成功簽發。週五快閃另有規定。",
+          "source": "https://insurance.hsbc.com.hk/travel-pws",
+          "rows": 7,
+          "sha256": "86ac176a0375d923971686f33f35be66fe80a0f67c377658b29145677d484612",
+          "trial_offer": {
+            "valid_until": "2027-02-15",
+            "deadline_type": "promotion",
+            "source": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/insurance/products/travel-terms-and-conditions.pdf",
+            "evidence": "5a8b78a412e45342"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "01d9254f183b997d58e6f2cc3fd36bc989a094e29bf6612b49cc0dd4ca247a73",
+      "catalogue_sha256": "fae45a7d71bed8ab062e0502ce5db43797ba4aeb0a27b0a7a900ce0c03a56201",
       "field_hashes": {
         "id": "d33de1d98e5962f2ad845a3c3ec9f5c06c894d5c92b04cf2e56ddae247081797",
         "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
@@ -2924,7 +2995,7 @@
         "plan_tiers": "eeaee008381014cf95042c5351ac23eac0dd54b6a72c6ce144ee67716af29be0",
         "premium_range": "1ff3a664ddd6acff0b97920a1dab8ee38b12e0c9dbafd2e79c8e8a5141dd997b",
         "premium_available": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "premium_notes": "9d115b82db1585895c9ff3b8de7aa648e3b24203d612f755519f3a1499307514",
+        "premium_notes": "09302b71a409d5049a449ea3c71228835f8890c5432216063ec592a9de5dad01",
         "key_terms": "c2bd4d992ceb3bb1bf67009894640dde80815ca1fda36bbaace67cde11fd4b8c",
         "exclusions": "6ab70ebc31aff1c64f17ac596461599535334d95116973a31218dc51cee659a3",
         "source_urls": "f53aabad5c46fe2a0d653c4ff035c1fce2c61381fa90eb5c1f7b71b2b93ed4c8",
@@ -2932,7 +3003,7 @@
         "trip_type": "6a4adbca11192a326f61110cda055762eb10de529ff037da568d56e23724242d",
         "destination_scope": "2a5766e4e36a9f5b79db4eb2beb09d6d7c58691c6be02fa9ff2cdae70915562f",
         "official_buy_url": "5a35000a76ee1fdab146164cd8344af71ad13b7cce7a232b2141cc4beba0e088",
-        "review_notes": "4787c345b20985910b8534b979a3c02b7a502374db5aa1769b9df4f90f357968",
+        "review_notes": "2e46f26e348c1c98d57369ab26d67b7f506d7115e8cfa3fb9fe89856a8cd8852",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "cb6e7dada6f1379de66266bdc5ef3b2c588f53370de76f613f01641efd86df23",
         "document_name": "6376f8dc6b6a9f2e133b4edb7a56d0bf986f28b13926c48f96eafcd1ef9f930d",
@@ -2940,7 +3011,7 @@
         "promo": "114b5697e0f9f01c3045a9e028ba222f720e427af6b6681048b8c9d1af728053",
         "note": "e1774beef58d766ae8e25b5dcf82e53b4d577d3a31ef3d817614d230ceaadb92",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -3932,6 +4003,7 @@
             "citations[106]",
             "citations[85]",
             "key_terms[18]",
+            "premium_trials[1].trialOffer",
             "promo",
             "source_urls[6]"
           ],
@@ -3990,6 +4062,7 @@
           "fields": [
             "official_buy_url",
             "premium_trials[0]",
+            "premium_trials[1]",
             "source_urls[0]"
           ],
           "pages": [],

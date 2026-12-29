@@ -1375,8 +1375,8 @@
       "name": "安達旅遊保險 TravelWell（單次／全年）",
       "category": "travel",
       "review_state": "reviewed-with-disclosures",
-      "checked_at": "2026-12-28",
-      "changes": "追蹤 TravelWell 香港專用報價，修正混用其他產品及環球郵輪上限；8個級別、140項保障，逐級列明延誤擇一、A(c)額外20%及限制。核對08/2025 HKTPS、HKTPA及261個PDF定位，官網試算日本、澳門、英國、郵輪與全年連徵費優惠價。 官網再取HKTPS及HKTPA與08/2025鏡像逐檔一致。分清全年A(d)正文及異文表格，補F至H節各級24小時通報起點、書面報告、折舊及授權修理、合併限額、同事故行李延誤及外地補證限制。 2026-12-26 安達TravelWell官方匿名試算14組，重新按級別對應34個費額。單次日本／澳門／英國、郵輪及全年均為當日折後連徵費，30／60只代表同一組別，不當作即時定價。 全年保單重複投保第22頁：不承擔保障的一份無息退費，不把這句誤作缺漏提示。重驗三個全年計劃及單次分頁隔離。 單次、郵輪及全年三張承保表的140行均固定至該行項目與限額，補明B醫療、D住院現金、F個人財物及O家居的列標，分開傷病覆診(i)／(ii)，不再採用相機分項、頁面總標或別行作定位。 2026-12-28：核對8個級別140行共367個限額及適用狀態。補充醫療合計、救援通知、燒傷比例、返港再住院、證件、取消及縮短、延誤互斥、車保、爆竊及郵輪合計限制。",
+      "checked_at": "2026-12-29",
+      "changes": "追蹤 TravelWell 香港專用報價，修正混用其他產品及環球郵輪上限；8個級別、140項保障，逐級列明延誤擇一、A(c)額外20%及限制。核對08/2025 HKTPS、HKTPA及261個PDF定位，官網試算日本、澳門、英國、郵輪與全年連徵費優惠價。 官網再取HKTPS及HKTPA與08/2025鏡像逐檔一致。分清全年A(d)正文及異文表格，補F至H節各級24小時通報起點、書面報告、折舊及授權修理、合併限額、同事故行李延誤及外地補證限制。 2026-12-26 安達TravelWell官方匿名試算14組，重新按級別對應34個費額。單次日本／澳門／英國、郵輪及全年均為當日折後連徵費，30／60只代表同一組別，不當作即時定價。 全年保單重複投保第22頁：不承擔保障的一份無息退費，不把這句誤作缺漏提示。重驗三個全年計劃及單次分頁隔離。 單次、郵輪及全年三張承保表的140行均固定至該行項目與限額，補明B醫療、D住院現金、F個人財物及O家居的列標，分開傷病覆診(i)／(ii)，不再採用相機分項、頁面總標或別行作定位。 2026-12-28：核對8個級別140行共367個限額及適用狀態。補充醫療合計、救援通知、燒傷比例、返港再住院、證件、取消及縮短、延誤互斥、車保、爆竊及郵輪合計限制。 2026-12-29：對照安達 TravelWell 直銷頁，12月26日單次及全年試算只對應12月10至29日優惠。屆滿後不再用作保費例子，不推算折前價格。",
       "limits": "全年A(d)第3頁表列未滿18歲或超過75歲，第9頁正文只列未滿18歲。明示超過75歲不可假定受保，須安達書面確認。單次0–64及全年18–64歲各用同一報價組別，非兩次獨立歲數輸入；未採用舊冊、其他渠道或過期禮券。 2026-12-28：全年A(d)年齡及郵輪Q節合計限制需安達確認。官方報價頁本次未載入，保留12月26日14組共34行匿名折後試算，未以新日期覆蓋，全年例子的起保日已過。",
       "status": "active",
       "version": "安達香港 TravelWell 單次 HKTPS、全年 HKTPA 均為08/2025印行；個別保障期按保單資料頁及批單。",
@@ -1393,7 +1393,12 @@
           "conditions": "30及60歲同屬一個報價組別，非分別輸入年齡。試算當日單次8折，適用推廣期為2026年12月10日至29日，金額已折扣並包括徵費，非保證價格。",
           "source": "https://buy.chubbtravelinsurance.com/travelwellhk",
           "rows": 18,
-          "sha256": "d5bd1bd4ca581e252a7ec03a550116c7b356b21a66ee25ae1544e6dcd4bf9459"
+          "sha256": "1f4917c35c9939c3318f94c9adcd9b0fdce9ed1f995acc6de0aa33b270b5572e",
+          "trial_offer": {
+            "valid_until": "2026-12-29",
+            "deadline_type": "promotion",
+            "source": "https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html"
+          }
         },
         {
           "field": "premium_trials[0]",
@@ -1403,7 +1408,12 @@
           "conditions": "30及60歲同屬一個報價組別，非分別輸入年齡。試算當日全年9折，適用推廣期為2026年12月10日至29日，金額已折扣並包括徵費，非保證價格。此起保日已過，只作歷史參考。",
           "source": "https://buy.chubbtravelinsurance.com/travelwellhk",
           "rows": 3,
-          "sha256": "7fe76290454fb222eeecff5b93207207d4efe0aaf24a9378fe9fdfc4d253ffe1"
+          "sha256": "aa2f4377f5cec90fa3e5dfdf110eb65f3359fcb0721ec651580c282427e65c0d",
+          "trial_offer": {
+            "valid_until": "2026-12-29",
+            "deadline_type": "promotion",
+            "source": "https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -1413,7 +1423,12 @@
           "conditions": "試算當日單次8折，適用推廣期為2026年12月10日至29日，金額已折扣並包括徵費，非保證價格。",
           "source": "https://buy.chubbtravelinsurance.com/travelwellhk",
           "rows": 10,
-          "sha256": "285500cf0fece8e8a3a4eb9111c211cd6f5435f2bade8e39b02813a029712dda"
+          "sha256": "190fef3b4a8817f7cd47c515da26657c693c6a1dc3f1ca5374cdbd4fddcba4f8",
+          "trial_offer": {
+            "valid_until": "2026-12-29",
+            "deadline_type": "promotion",
+            "source": "https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html"
+          }
         },
         {
           "field": "premium_trials[2]",
@@ -1423,11 +1438,16 @@
           "conditions": "試算當日全年9折，適用推廣期為2026年12月10日至29日，金額已折扣並包括徵費，非保證價格。此起保日已過，只作歷史參考。",
           "source": "https://buy.chubbtravelinsurance.com/travelwellhk",
           "rows": 3,
-          "sha256": "96c101d8cab3e865dd85ca0cb6860d0468cc19825182f328652fd911ec73e181"
+          "sha256": "e33f970716bc6a067783f131dddf90ed38d66c0db2756249f9bf7615745fa3be",
+          "trial_offer": {
+            "valid_until": "2026-12-29",
+            "deadline_type": "promotion",
+            "source": "https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html"
+          }
         }
       ],
       "certifications": {},
-      "catalogue_sha256": "34c2f4379962be14b9a8454cc95e7af05b23331681578f87a9a633a4ee9a62f8",
+      "catalogue_sha256": "2565b3a9a2d503df81b496e537dfe897f1a25933a18c0bf9e2089d8b543f4f21",
       "field_hashes": {
         "id": "d6a80fb7d6886d04cd814265993520cc64125d75e9f1d542c91e40d82197ddde",
         "category": "25db593a98a3eed671b300e600cbb331a4219cf1624c56b9b4ab4e6cfe493642",
@@ -1438,7 +1458,7 @@
         "plan_tiers": "5e4b181a262cf8fb563b00fe6250ab61329e764a4cebd1afc53db4470ce8baa3",
         "premium_range": "9c4e202f8bc8bae4cdae6bbbc95e5464424c06830e816ba9541bd98f9cf52d0c",
         "premium_available": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
-        "premium_notes": "269ed25ba1f9d08e189d16f0d82f51fba9e612619ae03a0bb88d1c15d016416f",
+        "premium_notes": "3b4f575613a8c86c68da0758cf027016ba5d185176b5acd44c6cbf9779d992d4",
         "key_terms": "ce9c01538966636e9a2291526d92f454397a1d52d097cb3ec8817ec32394620b",
         "exclusions": "8acf3e7936ae367c634ccc866938733c6c0f2b899f77e6adc85792f6a325fc80",
         "source_urls": "c578b6778ec00f43b5d413ae1d80caf346a10725e46ef573a7cf3ae6bcc80e2a",
@@ -1446,12 +1466,12 @@
         "trip_type": "6a4adbca11192a326f61110cda055762eb10de529ff037da568d56e23724242d",
         "destination_scope": "d053d7d6bc8cca65832c208fe14a23f7c709f06dd5f503ad2ee6ed4bf76c450c",
         "official_buy_url": "51824b0fa452cae2fe74e7aa85207665b868eb0caa687cedc42d2ecdf668b20f",
-        "review_notes": "034f35b13e9f7760074082650aa28bf1f51c2a97a51e6a0bb8d3e2930a58ae40",
+        "review_notes": "26ab787b8076932a337bbb3a6079044b2d45da3b10a21999919e997a38574358",
         "record_status": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
         "source_document_version": "eb4b43e315c234fc2bdbdd5350f5f617d784e4ca3012fafe72ab032b36d26e7d",
         "note": "95c794f53174096f6ab2123a7cf4b8bc87ffb983b2a1c8c75d183c4c0ab17cc5",
         "show_scope_note": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
-        "last_verified_at": "92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+        "last_verified_at": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
       },
       "documents": [
         {
@@ -4940,6 +4960,10 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "premium_sample.trialOffer",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
+            "premium_trials[2].trialOffer",
             "source_urls[1]"
           ],
           "pages": [],

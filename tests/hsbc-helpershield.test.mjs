@@ -28,7 +28,13 @@ test('HelperShield: AXA schedule changes by employment and level; no clinical bi
 });
 
 test('HelperShield: levy-inclusive totals keep optional rider and wage band separate; no synthetic 60-year-old foreign helper',()=>{
-  const {rows,method,conditions,checked}=p.premium_sample;
+  const {method,conditions,checked}=p.premium_sample;
+  assert.deepEqual(p.premium_sample.rows.map(r=>r.noAge), [759,1453,1221,2341,431,887,1219,1650,2069]);
+  const [short, two] = p.premium_trials;
+  assert.equal(short.rows.length, 9);
+  assert.equal(two.rows.length, 4);
+  assert.ok(two.rows.every(r=>r.plan.includes('2年')));
+  const rows = [...short.rows.slice(0,2), ...two.rows.slice(0,2), ...short.rows.slice(2,4), ...two.rows.slice(2), ...short.rows.slice(4)];
   assert.equal(method,'official-calculator');
   assert.equal(checked,'2026-12-28');
   assert.match(conditions,/60歲不適用/);

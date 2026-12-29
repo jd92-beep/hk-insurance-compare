@@ -49,6 +49,24 @@ test('OneDegree Home: keep exclusions and tier-specific amounts after filtering'
   }
 });
 
+test('OneDegree Home: retain both spoilage causes and the optional warranty exclusion only on eligible tiers', () => {
+  assert.equal(tiers.length, 3);
+  for (const [i, tier] of tiers.entries()) {
+    const food = limit('冷凍食品', i);
+    assert.match(food, /佔用者.*未滿5年.*剛好5年須核實.*供電意外故障.*蓄意.*溫度變化.*重置成本/);
+    assert.deepEqual(food.match(/HK\$[\d,]+/g), [['HK$3,000', 'HK$4,500', 'HK$6,000'][i]]);
+    const warranty = scopePlanText(home.exclusions[8], tier, tiers, 'term');
+    if (tier.name === '尊尚計劃') assert.match(warranty.text, /家電自選.*保養.*製造商.*保修優先.*保修期內不納入此項/);
+    else assert.equal(warranty, null);
+  }
+  for (const foreign of ['另一原因為尊尚計劃保障', '另一原因為HK$4,500', '另一計劃提供其他保障']) {
+    const sample = '標準計劃：HK$100；適用條件：受保住所。' + foreign;
+    assert.doesNotMatch(scopePlanText(sample, tiers[0], tiers).text, /另一/);
+  }
+  assert.equal(scopePlanText('標準計劃：不替代現有保養；尊尚計劃：保修優先，保修期內不納入此項',
+    tiers[0], tiers, 'term').text, '不替代現有保養');
+});
+
 test('OneDegree Home: tie home ranking to evidence and never use pet daily lodging for a person', () => {
   for (const scenario of ['tenant','owner','landlord','leaks','pet','helper']) {
     const [result] = rankHomeProducts([home], scenario);

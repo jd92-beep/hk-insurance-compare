@@ -8,6 +8,7 @@ import { comparableTiers, scopePlanText } from "../src/lib/plan-scope.ts";
 import { travelPreview } from "../src/lib/travel-plan-rows.ts";
 import { purchaseUrl } from "../src/lib/product-availability.ts";
 
+const offerDay = new Date("2026-12-29T15:59:59Z");
 const chubb = JSON.parse(readFileSync("public/data/insurance-data.json")).products.find(p => p.id === "travel-chubb");
 
 test("TravelWell: annual, cruise and ordinary benefits keep their own names, amounts and PDF links", () => {
@@ -39,7 +40,7 @@ test("TravelWell: selecting a plan never imports another contract's conditions o
     assert.equal(included.length, i < 3 ? 45 : i < 5 ? 53 : 42);
     const applicable = chubb.key_terms.map(text => scopePlanText(text, t, tiers, "term")?.text).join(" ");
     assert.equal(applicable.includes("超過75歲切勿按表假定受保"), i >= 5);
-    const samples = premiumExamples(chubb, t.fullName);
+    const samples = premiumExamples(chubb, t.fullName, offerDay);
     assert.equal(samples.length, 2);
     assert.ok(samples.every(s => s.rows.every(row => row.tier === t.fullName)));
     assert.equal(samples[0].rows[0].age30, [211.2,151.2,83.2,489.6,342.4,3492,2857.50,1467][i]);
@@ -47,15 +48,15 @@ test("TravelWell: selecting a plan never imports another contract's conditions o
     assert.equal(samples[1].rows[0].noAge, [275.2,196,108,636.8,445.6,4540.5,3717,1908][i]);
   }
   assert.equal(purchaseUrl(chubb), "https://buy.chubbtravelinsurance.com/travelwellhk");
-  assert.equal(travelPreview(chubb).method, "official-calculator");
-  assert.equal(travelPreview({ ...chubb, plan_tiers: [...chubb.plan_tiers, "未知計劃"] }), null);
+  assert.equal(travelPreview(chubb, offerDay).method, "official-calculator");
+  assert.equal(travelPreview({ ...chubb, plan_tiers: [...chubb.plan_tiers, "未知計劃"] }, offerDay), null);
   const changed = structuredClone(chubb);
   changed.premium_trials[0].source = "https://example.invalid/";
-  assert.equal(travelPreview(changed), null);
+  assert.equal(travelPreview(changed, offerDay), null);
 });
 
 test("TravelWell: all 34 refreshed prices retain trip length, traveller band and promotion basis", () => {
-  const samples = premiumExamples(chubb);
+  const samples = premiumExamples(chubb, undefined, offerDay);
   assert.equal(samples.length, 4);
   for (const [i, s] of samples.entries()) {
     assert.equal(s.checked, "2026-12-26");

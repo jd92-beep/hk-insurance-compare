@@ -36,7 +36,12 @@
           "conditions": "試算預填 END2026，官網列2026年12月30日前首年75折、次年9折，僅展示當時首年畫面金額，不保證適用。新保年齡上限55歲，故不列60歲新單。未計徵費、職業加費或個別核保。",
           "source": "https://www.bowtie.com.hk/zh/insurance/accidental",
           "rows": 2,
-          "sha256": "5b284cf1671bc436bf4a0070edc259bd10cbaab662ce376590051180058124a5"
+          "sha256": "5b284cf1671bc436bf4a0070edc259bd10cbaab662ce376590051180058124a5",
+          "trial_offer": {
+            "valid_until": "2026-12-30",
+            "deadline_type": "promotion",
+            "source": "https://www.bowtie.com.hk/zh/offer"
+          }
         }
       ],
       "certifications": {},
@@ -976,6 +981,7 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "premium_trials[0].trialOffer",
             "source_urls[7]"
           ],
           "pages": [],
@@ -1016,7 +1022,12 @@
           "conditions": "試算當時新客預填 END2026，官網列2026年12月30日前首年75折、次年9折，表內只列首年，金額依計算機顯示，不保證適用。未計徵費或個人核保調整，不保證續保價格。",
           "source": "https://www.bowtie.com.hk/zh/insurance/critical-illness",
           "rows": 12,
-          "sha256": "5a374454f6be72e234e514d971ae94bf8bee92d6ed0fe3889cae81143a07d48e"
+          "sha256": "5a374454f6be72e234e514d971ae94bf8bee92d6ed0fe3889cae81143a07d48e",
+          "trial_offer": {
+            "valid_until": "2026-12-30",
+            "deadline_type": "promotion",
+            "source": "https://www.bowtie.com.hk/zh/offer"
+          }
         }
       ],
       "certifications": {},
@@ -2404,6 +2415,7 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "premium_trials[0].trialOffer",
             "source_urls[16]"
           ],
           "pages": [],
@@ -2444,7 +2456,12 @@
           "conditions": "無附加醫健組合，未計徵費或個人核保。試算畫面當時列2026年12月30日前新客戶首年6折，按畫面整數記錄；不代表符合優惠資格、續保價或實收。",
           "source": "https://www.bowtie.com.hk/zh/insurance/vhis/bowtie-pink",
           "rows": 12,
-          "sha256": "c118da8154a2b4c4a3792072eeeefbcdfb2811074849a542dacfa7c826296c33"
+          "sha256": "c118da8154a2b4c4a3792072eeeefbcdfb2811074849a542dacfa7c826296c33",
+          "trial_offer": {
+            "valid_until": "2026-12-30",
+            "deadline_type": "promotion",
+            "source": "https://www.bowtie.com.hk/zh/offer"
+          }
         }
       ],
       "certifications": {
@@ -2682,6 +2699,7 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "premium_trials[0].trialOffer",
             "source_urls[30]"
           ],
           "pages": [],
@@ -7899,7 +7917,12 @@
           "conditions": "試算當時預填 END2026，2026年12月30日前首年5折，照錄畫面整元，不保證適用，不包括附約。未計徵費、個人加費及日後續保調整。",
           "source": "https://www.bowtie.com.hk/zh/insurance/term-life",
           "rows": 4,
-          "sha256": "0e3d00dc788deb033f85075cceff0b989b3291bb4492e5c5685108fa2fe9ca87"
+          "sha256": "0e3d00dc788deb033f85075cceff0b989b3291bb4492e5c5685108fa2fe9ca87",
+          "trial_offer": {
+            "valid_until": "2026-12-30",
+            "deadline_type": "promotion",
+            "source": "https://www.bowtie.com.hk/zh/offer"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -9093,6 +9116,7 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "premium_trials[0].trialOffer",
             "source_urls[12]"
           ],
           "pages": [],
@@ -9136,7 +9160,12 @@
           "conditions": "無附加醫健組合，未計徵費或個人核保。試算畫面當時列2026年12月30日前新客戶首年6折，按畫面整數記錄；不代表符合優惠資格、續保價或實收。",
           "source": "https://www.bowtie.com.hk/zh/insurance/vhis/standard",
           "rows": 3,
-          "sha256": "00b2e5ed688bb2e712566934dc9ef3ab80aa35360781f20953102a809ee64178"
+          "sha256": "00b2e5ed688bb2e712566934dc9ef3ab80aa35360781f20953102a809ee64178",
+          "trial_offer": {
+            "valid_until": "2026-12-30",
+            "deadline_type": "promotion",
+            "source": "https://www.bowtie.com.hk/zh/offer"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -9156,7 +9185,12 @@
           "conditions": "無附加醫健組合，未計徵費或個人核保。試算畫面當時列2026年12月30日前新客戶首年6折，按畫面整數記錄；不代表符合優惠資格、續保價或實收。",
           "source": "https://www.bowtie.com.hk/zh/insurance/vhis/bowtie-pink",
           "rows": 12,
-          "sha256": "c118da8154a2b4c4a3792072eeeefbcdfb2811074849a542dacfa7c826296c33"
+          "sha256": "c118da8154a2b4c4a3792072eeeefbcdfb2811074849a542dacfa7c826296c33",
+          "trial_offer": {
+            "valid_until": "2026-12-30",
+            "deadline_type": "promotion",
+            "source": "https://www.bowtie.com.hk/zh/offer"
+          }
         }
       ],
       "certifications": {
@@ -9360,6 +9394,8 @@
           "checked_at": null,
           "source_status": "external",
           "fields": [
+            "premium_trials[0].trialOffer",
+            "premium_trials[2].trialOffer",
             "source_urls[35]"
           ],
           "pages": [],

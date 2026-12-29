@@ -10,11 +10,11 @@
 
 | 產品／認可編號 | 條款或認可版本生效 | 費率生效 | 覆核日 | 狀態 |
 | --- | --- | --- | --- | --- |
-| [「卓越」豐盛守護樂](#policy-accident-axa)<br>條款版本：APP0523O_V1 (N-H797b)<br>小冊子版本：APP-B-0625 (C-H807b) | 未列明 | — | 2026-12-27 | 已覆核，見限制 |
+| [「卓越」豐盛守護樂](#policy-accident-axa)<br>條款版本：APP0523O_V1 (N-H797b)<br>小冊子版本：APP-B-0625 (C-H807b) | 未列明 | — | 2026-12-29 | 已覆核，見限制 |
 | [「愛唯守危疾保險（升級版）」／「愛唯守危疾保險（升級版）– 愛寶保」](#policy-critical-illness-axa)<br>小冊子版本：LPPM 907-2611C、LPPM 907-2611E | — | — | 2026-12-27 | 已覆核，見限制 |
-| [安盛「卓越」豐盛優傭樂（外傭綜合計劃）](#policy-domestic-helper-axa)<br>條款版本：SDR0523D_V1(N-H849)<br>小冊子版本：SDR0623D-B (C-H862c) | 未列明 | — | 2026-12-27 | 已覆核，見限制 |
+| [安盛「卓越」豐盛優傭樂（外傭綜合計劃）](#policy-domestic-helper-axa)<br>條款版本：SDR0523D_V1(N-H849)<br>小冊子版本：SDR0623D-B (C-H862c) | 未列明 | — | 2026-12-29 | 已覆核，見限制 |
 | [AXA安盛「寰宇特選醫療計劃」（原版）](#policy-high-end-axa-global-elite) | — | — | 2026-12-27 | 已核對保單服務；新投保狀態未核實 |
-| [「卓越」豐盛優居樂家居保險](#policy-home-axa)<br>條款版本：SHZ0523D_V1 (N-H717)<br>小冊子版本：SHZ-B-0920D-C (C-H726c) | 未列明 | — | 2026-12-27 | 已覆核，見限制 |
+| [「卓越」豐盛優居樂家居保險](#policy-home-axa)<br>條款版本：SHZ0523D_V1 (N-H717)<br>小冊子版本：SHZ-B-0920D-C (C-H726c) | 未列明 | — | 2026-12-29 | 已覆核，見限制 |
 | [真智精選定期保險 / 真智定期保險](#policy-life-axa)<br>小冊子版本：LPPM 377-RDC | — | — | 2026-12-27 | 已覆核，見限制 |
 | [F00017 · 真智安心醫療保障](#policy-medical-axa) | 2026-07-02 | 2026-07-02 | 2026-12-27 | 名冊在列<br>名冊已覆核，見限制 |
 | [F00018 · 真智安心醫療保障](#policy-medical-axa) | 2026-07-02 | 2026-07-02 | 2026-12-27 | 名冊在列<br>名冊已覆核，見限制 |
@@ -31,15 +31,16 @@
 ## 「卓越」豐盛守護樂
 
 - 產品 ID：`accident-axa` · 類別：accident
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-27
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-29
 - 產品版本：APP0523O_V1（N-H797b）、APP-B-0625（C-H807b）
 - 官方產品頁：[來源 1](https://www.axa.com.hk/zh/smart-protect-plus)
-- [premium_sample](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) · 2026-12-27 · 年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購（3 行；假設詳見 JSON）
-- [premium_trials[0]](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) · 2026-12-27 · 月繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 1人不加購（1 行；假設詳見 JSON）
+- [premium_sample](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) · 2026-12-27 · 簡易｜年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購（1 行；假設詳見 JSON）
+- [premium_trials[0]](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) · 2026-12-27 · 基本｜年繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 不加購（2 行；假設詳見 JSON）
+- [premium_trials[1]](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) · 2026-12-27 · 月繳連徵費 · 2026年12月27日至2027年12月26日 · 18–65歲職業第1類室內非體力工作 · 1人不加購（1 行；假設詳見 JSON）
 
 **本次變更**
 
-- 直銷 N-H797b、C-H807b 及官網 FAQ。核對年假、受虐、昏迷、意外醫療及自選保障，補充第7.2節中英分歧及英文優先原文。完成3個官網匿名預覽，核對原價、折扣與徵費。 核對第30頁運動附加25%並另連第24頁第8.1至8.4節的非職業運動人身意外、診斷、醫療、責任及器材損壞觸發，列明地區及受傷要求。 2026-12-27：補正食物中毒地點、共享每日分項限額、雙倍賠償、受虐輔導及終止等條件，標明傷殘表第7項英文欄空白。重試三組年繳及一組月繳，與未扣優惠的直銷年費分列。
+- 直銷 N-H797b、C-H807b 及官網 FAQ。核對年假、受虐、昏迷、意外醫療及自選保障，補充第7.2節中英分歧及英文優先原文。完成3個官網匿名預覽，核對原價、折扣與徵費。 核對第30頁運動附加25%並另連第24頁第8.1至8.4節的非職業運動人身意外、診斷、醫療、責任及器材損壞觸發，列明地區及受傷要求。 2026-12-27：補正食物中毒地點、共享每日分項限額、雙倍賠償、受虐輔導及終止等條件，標明傷殘表第7項英文欄空白。重試三組年繳及一組月繳，與未扣優惠的直銷年費分列。 2026-12-29：按安盛直銷頁註5，2027年2月9日網上優惠限期只用於基本個人及共享試算；另列簡易未折一人年費，不把共享兩人總額當每人價格。
 
 **限制及待確認**
 
@@ -52,9 +53,9 @@
 | 條款<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbw8rpReVYa4d5n_H797bAPP-SmartProtectPlus-Policy-DirectOnline--APP0523O_V1-N-H797b-.pdf)<br>[來源頁](https://www.axa.com.hk/en/smart-protect-plus) | 文件版本：APP0523O_V1 (N-H797b)<br>文件生效：未列明<br>第2頁文件代碼 APP0523O_V1 (N-H797b)；代碼不等於生效日期。 個人保單及批註可能不同。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[0]、citations[100]、citations[101]、citations[102] 等 233 項，詳見 JSON<br>頁：2、3、4、5 等 26 項，詳見 JSON |
 | 條款<br>— | [外部來源](https://www.axa.com.hk/zh/pdf?smartprotect-plus-policy-wording-b2c) | 文件版本：APP0523O_V1 (N-H797b)<br>文件生效：未列明<br>第2頁文件代碼 APP0523O_V1 (N-H797b)；代碼不等於生效日期。 個人保單及批註可能不同。 已存來源快照與本地鏡像雜湊相同。 | 查閱：未列明<br>外部來源 | 欄位：source_urls[1]<br>頁：— |
 | 小冊子<br>— | [官方文件](https://www.axa.com.hk/zh/pdf?smartprotect-plus-product-brochure-direct-zh)<br>[來源頁](https://www.axa.com.hk/zh/smart-protect-plus) | 文件版本：APP-B-0625 (C-H807b)<br>文件生效：未列明<br>第14頁文件代碼 APP-B-0625 (C-H807b)；代碼不等於生效日期。 產品簡介並非完整保單。 第14頁印有2025年6月，屬印製月份，非保單生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[103]、citations[104]、citations[105]、citations[168] 等 23 項，詳見 JSON<br>頁：2、4、8、10 等 6 項，詳見 JSON |
-| 網頁<br>— | [外部來源](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：premium_sample、premium_trials[0]、source_urls[4]<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=share) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：premium_sample.rows[2]、source_urls[5]<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/smart-protect-plus) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：citations[64]、citations[65]、citations[66]、citations[67] 等 12 項，詳見 JSON<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=individual) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：premium_sample、premium_trials[0]、premium_trials[1]、source_urls[4]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.axa.com.hk/en/journey/smart-protect-plus?coverage=share) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：premium_trials[0].rows[1]、source_urls[5]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/smart-protect-plus) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：citations[64]、citations[65]、citations[66]、citations[67] 等 14 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/smart-protect-plus-application-eligibility) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[173]、citations[174]、citations[175]、key_terms[55] 等 5 項，詳見 JSON<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](axa.json) · [返回一覽](#一眼查版本)
@@ -98,14 +99,14 @@
 ## 安盛「卓越」豐盛優傭樂（外傭綜合計劃）
 
 - 產品 ID：`domestic-helper-axa` · 類別：domestic-helper
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-27
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-29
 - 產品版本：SDR0523D_V1（N-H849）及直銷產品說明書（2023年6月、9月）
 - 官方產品頁：[來源 1](https://www.axa.com.hk/zh/domestic-helper)
 - [premium_sample](https://www.axa.com.hk/zh/domestic-helper) · 2026-12-27 · 外籍家傭綜合計劃官網直銷，未選自選附加保障；網頁標示限時20%優惠。（2 行；假設詳見 JSON）
 
 **本次變更**
 
-- 按保單中英版本及直銷說明書核對外傭綜合計劃共13節，分列1年、2年總價，修正換傭、既有病症、門診、家中意外限制。 補英文優先、外傭工作、補聘、家傭的個人法律責任及自選10項醫療。 分級檢查：顯示附加醫療60歲的冊子與保單年齡差異及非保證續保。 兩年期補標第二個保單年度，連結保障表及保單定義；家傭過失第三者責任並列英文保單與冊子用詞差異。 2026-12-27：逐項對讀中英文保單及直銷冊子，核實兩個直銷總額。補住院時數、醫療人員資格、遣返、個人意外賠償及受款人、責任除外、退款與申報期限。另列勞工處僱主責任。
+- 按保單中英版本及直銷說明書核對外傭綜合計劃共13節，分列1年、2年總價，修正換傭、既有病症、門診、家中意外限制。 補英文優先、外傭工作、補聘、家傭的個人法律責任及自選10項醫療。 分級檢查：顯示附加醫療60歲的冊子與保單年齡差異及非保證續保。 兩年期補標第二個保單年度，連結保障表及保單定義；家傭過失第三者責任並列英文保單與冊子用詞差異。 2026-12-27：逐項對讀中英文保單及直銷冊子，核實兩個直銷總額。補住院時數、醫療人員資格、遣返、個人意外賠償及受款人、責任除外、退款與申報期限。另列勞工處僱主責任。 2026-12-29：未見安盛直銷家傭限時優惠的確定截止日。保留12月27日官方標示的一年、兩年折後總額作歷史查閱，不帶入當前比較，不套用銀行渠道條件。
 
 **限制及待確認**
 
@@ -163,14 +164,15 @@
 ## 「卓越」豐盛優居樂家居保險
 
 - 產品 ID：`home-axa` · 類別：home
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-27
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-29
 - 產品版本：安盛香港直銷 SHZ0523D V1（N-H717），以英文保單表為準
 - 官方產品頁：[來源 1](https://www.axa.com.hk/zh/home-insurance-protection/)
-- [premium_sample](https://www.axa.com.hk/zh/home-insurance-protection/) · 2026-12-27 · 2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下（4 行；假設詳見 JSON）
+- [premium_sample](https://www.axa.com.hk/zh/home-insurance-protection/) · 2026-12-27 · 折前金額｜2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下（4 行；假設詳見 JSON）
+- [premium_trials[0]](https://www.axa.com.hk/zh/home-insurance-protection/) · 2026-12-27 · 七折連徵費｜2027年1月11日起一年 · 九龍灣私人樓宇 · 2015年落成 · 實用面積400平方呎或以下（4 行；假設詳見 JSON）
 
 **本次變更**
 
-- SHZ0523D V1 直銷公寓／獨立屋、A–D 責任、租金、住宿、家傭、漏水及自選保障逐條核對。6組網上試算，14條情境證據綁定相符保單，73項 PDF 實測；地點及身份見 quote-review.md。 另由基本責任直達升級限額，並連至兩項升級取代原限額及投保條件。 2026-12-27：由動態入口核對 SHZ0523D V1、直銷說明書及網上使用條款，六次重算自住、租客及出租七折連徵費總額。標出門鎖中英差異及住宿觸發用語；補租客家電、租金損失、每對／每套、樓宇空置及通知時限等。
+- SHZ0523D V1 直銷公寓／獨立屋、A–D 責任、租金、住宿、家傭、漏水及自選保障逐條核對。6組網上試算，14條情境證據綁定相符保單，73項 PDF 實測；地點及身份見 quote-review.md。 另由基本責任直達升級限額，並連至兩項升級取代原限額及投保條件。 2026-12-27：由動態入口核對 SHZ0523D V1、直銷說明書及網上使用條款，六次重算自住、租客及出租七折連徵費總額。標出門鎖中英差異及住宿觸發用語；補租客家電、租金損失、每對／每套、樓宇空置及通知時限等。 2026-12-29：覆查12月27日安盛直接投保頁所列優惠限期至2027年2月9日，同頁折前金額未含徵費；與七折連徵費總額分開，非按折數推算。
 
 **限制及待確認**
 
@@ -183,7 +185,7 @@
 | 條款<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbxQLpReVYa4d6d_H717SHZ-SmartHomePlus-Policy-Direct--SHZ0523D-V1-N-H717-.pdf)<br>[來源頁](https://www.axa.com.hk/zh/home-insurance-protection) | 文件版本：SHZ0523D_V1 (N-H717)<br>文件生效：未列明<br>第22頁文件代碼 SHZ0523D_V1 (N-H717)；代碼不等於生效日期。 個人保單及批註可能不同。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[0]、citations[10]、citations[11]、citations[12] 等 165 項，詳見 JSON<br>頁：2、3、4、5 等 18 項，詳見 JSON |
 | 小冊子<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv07pReVYa4d3c_H726cSHZ-SmartHomePlus-Brochure-Direct--Chi--SHZ-B-0920D-C-C-H726c-.pdf)<br>[來源頁](https://www.axa.com.hk/zh/home-insurance-protection/) | 文件版本：SHZ-B-0920D-C (C-H726c)<br>文件生效：未列明<br>第9頁文件代碼 SHZ-B-0920D-C (C-H726c)；代碼不等於生效日期。 產品簡介並非完整保單。 第9頁印有2019年12月，屬印製月份，非保單生效日。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[38]、key_terms[10]、source_urls[2]<br>頁：2 |
 | 其他文件<br>— | [官方文件](https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRbv4rpReVYa4d3r_SmartHomePlus_TermsOfUse_Direct_ZH.pdf)<br>[來源頁](https://www.axa.com.hk/zh/home-insurance-protection/) | 文件版本：SHZ1019D-TOU-C (P-H733c)<br>文件生效：未列明<br>使用條款第2頁編號；只適用直銷網上程式，非保單生效日期。 | 查閱：2026-12-27<br>核對時與官網相符 | 欄位：citations[94]、key_terms[23]、source_urls[3]<br>頁：2 |
-| 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/home-insurance-protection/) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：official_buy_url、premium_sample、source_urls[0]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.axa.com.hk/zh/home-insurance-protection/) | 文件版本：未列明<br>文件生效：未列明<br>網頁來源內容可變；未證實文件版本或生效日期，須以適用保單及當時資料為準。 | 查閱：未列明<br>外部來源 | 欄位：official_buy_url、premium_sample、premium_trials[0]、premium_trials[0].trialOffer 等 5 項，詳見 JSON<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](axa.json) · [返回一覽](#一眼查版本)
 

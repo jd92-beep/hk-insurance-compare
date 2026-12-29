@@ -21,8 +21,21 @@ export function locateSelection(host: HTMLElement, showPrice: boolean) {
   const target = right - left <= host.clientWidth - 16 ? { left, right } : end;
   const dx = target.right > box.left + host.clientWidth - 8 ? target.right - box.left - host.clientWidth + 8
     : Math.min(0, target.left - box.left - 8);
+  // At the top of a narrow drawer, centring a fully visible price can
+  // slice through the accessible transcript toggle. Keep both visible.
+  // Never change the horizontal correction or skip a necessary jump.
+  const dyInReader = middle - box.top - host.clientHeight / 2;
+  const transcript = host.querySelector<HTMLElement>("[data-pdf-a11y-selection] summary");
+  // Check the actual scroll destination, not the requested delta. A short
+  // page may clamp the requested centre to a 50–60px scroll that clips
+  // the toggle. Account for browser scroll anchoring during PDF paint too.
+  const currentY = host.scrollTop;
+  const targetY = Math.min(currentY + dyInReader, host.scrollHeight - host.clientHeight);
+  const keepHeader = transcript && targetY > 0 &&
+    targetY < transcript.getBoundingClientRect().bottom - box.top + currentY + 8 &&
+    top + currentY >= box.top + 8 && bottom + currentY <= box.top + host.clientHeight - 8;
   host.scrollBy({
-    top: middle - box.top - host.clientHeight / 2,
+    top: keepHeader ? -currentY : dyInReader,
     left: dx, behavior: "instant",
   });
 

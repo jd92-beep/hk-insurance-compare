@@ -1,3 +1,4 @@
+import { usePolicyDate } from "@/hooks/use-policy-calendar";
 import { FEATURED_TRAVEL_IDS } from "@/lib/catalogue-release";
 import { documentCount } from "@/lib/catalogue-sort";
 import { featuredMatrix } from "@/lib/featured-lines";
@@ -24,7 +25,7 @@ function pickFeatured(travel: Product[]): Product[] {
 
 export function FeaturedPremium({ product }: { product: Product }) {
   const sample = travelPlanRows(product);
-  const preview = travelPreview(product);
+  const preview = travelPreview(product, usePolicyDate());
   const published = !sample?.source && preview?.method === "published-table";
   return <>
     <QuoteLink product={product} />

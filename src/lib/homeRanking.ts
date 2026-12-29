@@ -156,14 +156,15 @@ export function rankHomeProducts(products: readonly Product[], scenario: HomeSce
     a.product.id.localeCompare(b.product.id));
   const comparable = scored.filter(row => row.score !== null);
   if (comparable.length < 2) return scored;
+  const partial = comparable.some(row => row.pendingPoints > 0);
   let firstWithScore = 0;
   comparable.forEach((row, index) => {
     if (row.score !== comparable[firstWithScore].score) firstWithScore = index;
     row.rank = firstWithScore + 1;
     row.tied = firstWithScore < index || comparable[index + 1]?.score === row.score;
     if (!row.tied) {
-      if (row.rank === 1) row.badge = "已核實項目首位";
-      if (row.rank === 2 && comparable[0].badge) row.badge = "已核實項目次位";
+      if (row.rank === 1) row.badge = partial ? "已核項目暫列首位" : "已核實項目首位";
+      if (row.rank === 2 && comparable[0].badge) row.badge = partial ? "已核項目暫列次位" : "已核實項目次位";
     }
   });
   return scored;

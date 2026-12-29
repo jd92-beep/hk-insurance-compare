@@ -1,0 +1,4976 @@
+{
+  "schema_version": 2,
+  "title": "67 條歷史來源維護對照",
+  "compiled_at": "2026-12-29",
+  "scope": "按舊清單編號。direct_observation：12月28日 UTC 重取。recheck：本輪 12月29日重新取用。網址、導覽及索引不是合約。product_lookup 的 anchors 是回查入口，非同一份保單；實際效力、批註、級別及版本差異須逐份查核。歷史／待核記錄不作現售保單。第 12、13 條含渠道或推廣參數，只記原網址雜湊。",
+  "catalogue_sha256": "ea98c5abe601a848b4c8cf3a53974c272d44546c88a31b7de2a28bfe8de04e4b",
+  "entries": [
+    {
+      "number": 1,
+      "legacy_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf",
+      "affected_product_ids": [
+        "home-blue-cross"
+      ],
+      "exact_current_fields": {
+        "home-blue-cross": [
+          "source_urls[4]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:56 UTC",
+        "result": "HTTP 200，取得 PDF，指紋與既存對照檔相同；僅證明位元相同。",
+        "http_status": 200,
+        "format": "pdf",
+        "sha256": "8cb8c33d830c655977ba03fa956f794482c2864f655698d5e2aca790f272002c"
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "home-blue-cross",
+          "version": "MD231_DAP/09.2026",
+          "role": "brochure",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "家居至專寶+：用 HMS2601；唔好將計劃 1–6 當 A–D。",
+      "navigation": [
+        "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf"
+      ],
+      "recheck": {
+        "result": "pdf-match",
+        "time": "2026-12-29T05:33:32+00:00",
+        "status": 200,
+        "bytes": 724712,
+        "sha256": "8cb8c33d830c655977ba03fa956f794482c2864f655698d5e2aca790f272002c",
+        "initial_error": "SSLError"
+      }
+    },
+    {
+      "number": 2,
+      "legacy_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafe_Protection_Insurance_Direct_Leaflet.pdf",
+      "affected_product_ids": [
+        "home-blue-cross"
+      ],
+      "exact_current_fields": {
+        "home-blue-cross": [
+          "source_urls[3]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:00 UTC",
+        "result": "HTTP 200，取得 PDF，指紋與既存對照檔相同；僅證明位元相同。",
+        "http_status": 200,
+        "format": "pdf",
+        "sha256": "24db48278a50d195f86bc6b009c59dbae301aba44bd8e277b665c01d92f13bd2"
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "home-blue-cross",
+          "version": "MD147w/09.2026",
+          "role": "brochure",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "家居至專寶：用直銷 A–D 表，另查 04/2024 條款及批註。",
+      "navigation": [
+        "https://ap.bluecross.com.hk/shared/leaflets/HomeSafe_Protection_Insurance_Direct_Leaflet.pdf",
+        "https://www.bluecross.com.hk/ch/HomeSafe-Protection-Insurance/Application"
+      ],
+      "recheck": {
+        "result": "pdf-match",
+        "time": "2026-12-29T05:33:36+00:00",
+        "status": 200,
+        "bytes": 633527,
+        "sha256": "24db48278a50d195f86bc6b009c59dbae301aba44bd8e277b665c01d92f13bd2",
+        "initial_error": "SSLError"
+      }
+    },
+    {
+      "number": 3,
+      "legacy_url": "https://ap.bluecross.com.hk/shared/leaflets/LovePet_Leaflet.pdf",
+      "affected_product_ids": [
+        "pet-blue-cross"
+      ],
+      "exact_current_fields": {
+        "pet-blue-cross": [
+          "source_urls[2]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:21 UTC",
+        "result": "HTTP 200，取得 PDF，指紋與既存對照檔相同；僅證明位元相同。",
+        "http_status": 200,
+        "format": "pdf",
+        "sha256": "fa5ac10d95b19d8552f002d8498113422ff90ab0f8651ea4fbdab372d99ec785"
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "pet-blue-cross",
+          "version": "MD195_DAP/11.2025",
+          "role": "brochure",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "愛寵物：按寵物種類、年齡、計劃及續保條件查表。",
+      "navigation": [
+        "https://ap.bluecross.com.hk/shared/leaflets/LovePet_Leaflet.pdf",
+        "https://www.bluecross.com.hk/ch/lovepet/Application"
+      ],
+      "recheck": {
+        "result": "pdf-match",
+        "time": "2026-12-29T05:34:11+00:00",
+        "status": 200,
+        "bytes": 594719,
+        "sha256": "fa5ac10d95b19d8552f002d8498113422ff90ab0f8651ea4fbdab372d99ec785",
+        "initial_error": "SSLError"
+      }
+    },
+    {
+      "number": 4,
+      "legacy_url": "https://ap.bluecross.com.hk/shared/leaflets/MaidSafe_Insurance_Leaflet.pdf",
+      "affected_product_ids": [
+        "domestic-helper-blue-cross"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-blue-cross": [
+          "source_urls[2]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:15 UTC",
+        "result": "HTTP 200，取得 PDF，指紋與既存對照檔相同；僅證明位元相同。",
+        "http_status": 200,
+        "format": "pdf",
+        "sha256": "b07908008a3ed93fd266a4268fd249ab34872c5cfd2a953b50a5794defd33823"
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-blue-cross",
+          "version": "MD152_LAB/03.2024",
+          "role": "brochure",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "家傭至專寶：單張同主約印期不同，醫療同僱主責任分開查。",
+      "navigation": [
+        "https://ap.bluecross.com.hk/shared/leaflets/MaidSafe_Insurance_Leaflet.pdf",
+        "https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Application"
+      ],
+      "recheck": {
+        "result": "pdf-match",
+        "time": "2026-12-29T05:33:59+00:00",
+        "status": 200,
+        "bytes": 1289666,
+        "sha256": "b07908008a3ed93fd266a4268fd249ab34872c5cfd2a953b50a5794defd33823",
+        "initial_error": "SSLError"
+      }
+    },
+    {
+      "number": 5,
+      "legacy_url": "https://ap.bluecross.com.hk/shared/leaflets/Personal_Accident_Leaflet_Chi.pdf",
+      "affected_product_ids": [
+        "accident-blue-cross"
+      ],
+      "exact_current_fields": {
+        "accident-blue-cross": [
+          "source_urls[2]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:09 UTC",
+        "result": "HTTP 200，取得 PDF，指紋與既存對照檔相同；僅證明位元相同。",
+        "http_status": 200,
+        "format": "pdf",
+        "sha256": "f652b974dcca9eea2284e4d78c137ce4b1303d3873973b7080b2c82bc8184840"
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-blue-cross",
+          "version": null,
+          "role": "brochure",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "核對四個級別及年齡限制，未見單張版號不推算生效日。",
+      "navigation": [
+        "https://ap.bluecross.com.hk/shared/leaflets/Personal_Accident_Leaflet_Chi.pdf",
+        "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/Application"
+      ],
+      "recheck": {
+        "result": "pdf-match",
+        "time": "2026-12-29T05:33:51+00:00",
+        "status": 200,
+        "bytes": 309236,
+        "sha256": "f652b974dcca9eea2284e4d78c137ce4b1303d3873973b7080b2c82bc8184840",
+        "initial_error": "SSLError"
+      }
+    },
+    {
+      "number": 6,
+      "legacy_url": "https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf",
+      "affected_product_ids": [
+        "travel-blue-cross"
+      ],
+      "exact_current_fields": {
+        "travel-blue-cross": [
+          "source_urls[3]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:40 UTC",
+        "result": "HTTP 200，取得 PDF，指紋與既存對照檔相同；僅證明位元相同。",
+        "http_status": 200,
+        "format": "pdf",
+        "sha256": "45d54540f8e9fc1ed6dcb92790784f39c160f8bdb59de7e9c4cd4a0eba778ae8"
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-blue-cross",
+          "version": "MD156_DAP/11.2024",
+          "role": "brochure",
+          "checked_at": "2026-12-27",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "智在遊保費、行李及阻礙分頁；另讀批註與目的地限制。",
+      "navigation": [
+        "https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf",
+        "https://www.bluecross.com.hk/ch/Travel-Smart/Application"
+      ],
+      "recheck": {
+        "result": "pdf-match",
+        "time": "2026-12-29T05:33:03+00:00",
+        "status": 200,
+        "bytes": 1144048,
+        "sha256": "45d54540f8e9fc1ed6dcb92790784f39c160f8bdb59de7e9c4cd4a0eba778ae8",
+        "initial_error": "SSLError"
+      }
+    },
+    {
+      "number": 7,
+      "legacy_url": "https://axa-prod.s3.amazonaws.com/axahk%2Fe59e663e-02e8-4eaf-b602-17f509934fd0_imotor-policy_en.pdf",
+      "affected_product_ids": [
+        "motor-axa"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:19 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊 S3 連結改查現行私家車主約、用途及選擇性保障。",
+      "navigation": [
+        "https://www.axa.com.hk/zh/car-insurance-protection"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:55+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 8,
+      "legacy_url": "https://b2c.cntaiping.com.hk/v20/motor/0851-prp",
+      "affected_product_ids": [
+        "motor-china-taiping"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:56 UTC",
+        "result": "連線未完成（非 HTTP 狀態）。",
+        "http_status": null,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "車保入口未通；樣本與中介資料未能證明適用日期。",
+      "navigation": [
+        "https://www.hk.cntaiping.com/product/110763.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:56+00:00",
+        "error": "ReadTimeout",
+        "result": "connection-error"
+      }
+    },
+    {
+      "number": 9,
+      "legacy_url": "https://bravo.generali.com.hk/ipa1?lang=zh",
+      "affected_product_ids": [
+        "accident-generali"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:24 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "Bravo 轉到通知頁，非報價；IPZ/202407 對照檔來自中介。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:57+00:00",
+        "status": 302,
+        "location": "https://www.generali.com.hk/EN_US/campaign/bravo-notice",
+        "result": "redirect",
+        "destination_status": 403
+      }
+    },
+    {
+      "number": 10,
+      "legacy_url": "https://buy.zurich.com.hk",
+      "affected_product_ids": [
+        "home-zurich",
+        "domestic-helper-zurich"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:57 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "通用商店不可當證據；分兩個產品查，詳見逐項對照表。",
+      "navigation": [
+        "https://www.zurich.com.hk/zh-hk/products/home/breezy-home-insurance-plan-householder",
+        "https://www.zurich.com.hk/zh-hk/products/home/helpersafe-insurance-plan",
+        "https://www.zurich.com.hk/en/products/home/helpersafe-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:57+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 11,
+      "legacy_url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf",
+      "affected_product_ids": [
+        "domestic-helper-generali"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-generali": [
+          "source_urls[8]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:11 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-generali",
+          "version": "DHIP / 202407",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "家庭僱傭查 DHIP/202407；單張中介副本唔當官方原檔。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:57+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 12,
+      "legacy_url": null,
+      "affected_product_ids": [
+        "critical-illness-zurich-care"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 14:00:01 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊 eShop 有渠道參數；NCB 與 Pure 同印碼但合約不同。",
+      "navigation": [
+        "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan"
+      ],
+      "legacy_url_sha256": "eac863bca7e84573fcb8c107de85b39682ed004ac9c795ddd272f8f95142ebb1",
+      "recheck": {
+        "result": "not-replayed",
+        "reason": "舊網址附渠道及優惠碼，查公司無參數產品頁與實際文件。"
+      }
+    },
+    {
+      "number": 13,
+      "legacy_url": null,
+      "affected_product_ids": [
+        "life-zurich-term"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:59 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊 eShop 有渠道參數；改查網售版中英文保單。唔沿用舊促銷。",
+      "navigation": [
+        "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan"
+      ],
+      "legacy_url_sha256": "8ef89016349af3b20779360a50365a6f089764c5bb52273c13c327ce8bec6807",
+      "recheck": {
+        "result": "not-replayed",
+        "reason": "舊網址附渠道及優惠碼，查公司無參數產品頁與實際文件。"
+      }
+    },
+    {
+      "number": 14,
+      "legacy_url": "https://gi.zurich.com.hk/resources/generic/TravelResources/zh/hk/TravelCare-leaflet-Chinese.pdf",
+      "affected_product_ids": [
+        "travel-zurich"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:53 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊冊「暢遊樂」係另一產品。只按「易起行+」及適用附表。",
+      "navigation": [
+        "https://www.zurich.com.hk/zh-hk/products/travel/getzgoplus",
+        "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:58+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 15,
+      "legacy_url": "https://life.hk.cntaiping.com/product/vhis/",
+      "affected_product_ids": [
+        "medical-china-taiping-life"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:05 UTC",
+        "result": "連線未完成（非 HTTP 狀態）。",
+        "http_status": null,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "太平人壽與中國太平香港分開查，標準、靈活逐認可編號核對。",
+      "navigation": [
+        "https://tplhk.cntaiping.com/products/105340.html",
+        "https://tplhk.cntaiping.com/products/105341.html",
+        "https://tplhk.cntaiping.com/upload/cms/tplhk/202309/12161922isv5.pdf"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:58+00:00",
+        "error": "ConnectionError",
+        "result": "connection-error"
+      }
+    },
+    {
+      "number": 16,
+      "legacy_url": "https://www.allianz-travel.com.hk/",
+      "affected_product_ids": [
+        "travel-allianz"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:13 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "品牌首頁轉往英文頁；直銷條款與個別報價分開查。",
+      "navigation": [
+        "https://www.personal.allianz.com.hk/tc/travel-insurance-quote"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:58+00:00",
+        "status": 301,
+        "location": "https://www.allianz-travel.com.hk/en_HK.html",
+        "result": "redirect",
+        "destination_status": 200
+      }
+    },
+    {
+      "number": 17,
+      "legacy_url": "https://www.allianz-travel.com.hk/zh_HK/policy-wording.html",
+      "affected_product_ids": [
+        "travel-allianz"
+      ],
+      "exact_current_fields": {
+        "travel-allianz": [
+          "source_urls[6]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:15 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-allianz",
+          "version": null,
+          "role": "web",
+          "checked_at": "2026-12-27",
+          "source_status": "external"
+        }
+      ],
+      "action": "保單條款索引已可讀，按直銷 AZTI2.1A 合約版本核對。",
+      "navigation": [
+        "https://www.personal.allianz.com.hk/tc/travel-insurance-quote"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:58+00:00",
+        "status": 200,
+        "bytes": 45415,
+        "chars": 589,
+        "sha256": "be0b7ffd84287e44af1b2208bf793e42f5447c03f51fe3dc811bce2d4489f9a9",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 18,
+      "legacy_url": "https://www.allianz-travel.com.hk/zh_HK/products/annual-trip.html",
+      "affected_product_ids": [
+        "travel-allianz"
+      ],
+      "exact_current_fields": {
+        "travel-allianz": [
+          "source_urls[1]",
+          "citations[43].url",
+          "citations[48].url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:16 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-allianz",
+          "version": null,
+          "role": "web",
+          "checked_at": "2026-12-27",
+          "source_status": "external"
+        }
+      ],
+      "action": "全年計劃頁已可讀，另核每次行程上限及保險期。",
+      "navigation": [
+        "https://www.personal.allianz.com.hk/tc/travel-insurance-quote"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:59+00:00",
+        "status": 200,
+        "bytes": 146944,
+        "chars": 7807,
+        "sha256": "b588c8b859587b8b780c813b0de828aaf5b608b7afd86689b4c6921a79961538",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 19,
+      "legacy_url": "https://www.allianz-travel.com.hk/zh_HK/products/single-trip.html",
+      "affected_product_ids": [
+        "travel-allianz"
+      ],
+      "exact_current_fields": {
+        "travel-allianz": [
+          "source_urls[0]",
+          "citations[42].url",
+          "citations[49].url",
+          "citations[78].url",
+          "citations[83].url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:17 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-allianz",
+          "version": null,
+          "role": "web",
+          "checked_at": "2026-12-27",
+          "source_status": "external"
+        }
+      ],
+      "action": "單次計劃頁已可讀，不混入全年或其他渠道費率。",
+      "navigation": [
+        "https://www.personal.allianz.com.hk/tc/travel-insurance-quote"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:59+00:00",
+        "status": 200,
+        "bytes": 131911,
+        "chars": 7492,
+        "sha256": "3b0073a59d16497a0c6c7fee8329b4526882556776706999c3a91f4b4c8bffb3",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 20,
+      "legacy_url": "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan",
+      "affected_product_ids": [
+        "critical-illness-blue"
+      ],
+      "exact_current_fields": {
+        "critical-illness-blue": [
+          "coverage[5].source_url",
+          "source_urls[0]",
+          "citations[19].url",
+          "citations[35].url",
+          "citations[134].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:26 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-blue",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "Blue 危疾英文產品頁配合同款保單；只核外部文字。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:36:59+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 21,
+      "legacy_url": "https://www.blue.com.hk/en/wecare-personal-accident-protection-plan-1",
+      "affected_product_ids": [
+        "accident-blue"
+      ],
+      "exact_current_fields": {
+        "accident-blue": [
+          "source_urls[3]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:31 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-blue",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "Blue 意外 PA1 英文產品頁；不把示例當成個人報價。",
+      "navigation": [
+        "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:00+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 22,
+      "legacy_url": "https://www.blue.com.hk/en/wecare-term-life-protection-plan-3",
+      "affected_product_ids": [
+        "life-blue"
+      ],
+      "exact_current_fields": {
+        "life-blue": [
+          "coverage[5].source_url",
+          "coverage[6].source_url",
+          "source_urls[0]",
+          "citations[0].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:21 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "life-blue",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "Blue 定期人壽 TL3 英文產品頁；按相同繳費期及保額比較。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-term-life-protection-plan-3"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:01+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 23,
+      "legacy_url": "https://www.blue.com.hk/hk/wecare-109-refundable-critical-illness-insurance-plan",
+      "affected_product_ids": [
+        "critical-illness-blue"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:27 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊中文危疾連結未能證實正文；對照英文概要及條款。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:01+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 24,
+      "legacy_url": "https://www.blue.com.hk/hk/wecare-term-life-protection-plan-3",
+      "affected_product_ids": [
+        "life-blue"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:22 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊中文定壽頁非獨立證據；查同版英文摘要和保單。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-term-life-protection-plan-3"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:02+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 25,
+      "legacy_url": "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html",
+      "affected_product_ids": [
+        "accident-blue"
+      ],
+      "exact_current_fields": {
+        "accident-blue": [
+          "source_urls[2]",
+          "citations[37].url",
+          "citations[38].url",
+          "citations[39].url",
+          "citations[75].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:33 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-blue",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "意外中文 CMS 索引只供中譯；以相同編號主約為準。",
+      "navigation": [
+        "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:02+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 26,
+      "legacy_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf",
+      "affected_product_ids": [
+        "accident-blue"
+      ],
+      "exact_current_fields": {
+        "accident-blue": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:34 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-blue",
+          "version": "TA3.PP.01",
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "意外 PA1 英文條款；頁碼為外部查找提示，非站內 PDF 標示。",
+      "navigation": [
+        "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:03+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 27,
+      "legacy_url": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
+      "affected_product_ids": [
+        "critical-illness-blue"
+      ],
+      "exact_current_fields": {
+        "critical-illness-blue": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:29 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-blue",
+          "version": "BBNRCR00-PSEN-20261112",
+          "role": "brochure",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "危疾概要；受保定義、賠付和限制仍要查主約。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:04+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 28,
+      "legacy_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf",
+      "affected_product_ids": [
+        "life-blue"
+      ],
+      "exact_current_fields": {
+        "life-blue": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:23 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "life-blue",
+          "version": "BBNTLR31-PSEN-260519",
+          "role": "brochure",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "定壽 TL3 概要；不要用宣傳示例推算不同吸煙習慣或保額。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-term-life-protection-plan-3"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:04+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 29,
+      "legacy_url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf",
+      "affected_product_ids": [
+        "accident-blue"
+      ],
+      "exact_current_fields": {
+        "accident-blue": [
+          "source_urls[0]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:35 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-blue",
+          "version": "TA3.PS.01",
+          "role": "brochure",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "意外 PA1 概要；需連同獨立條款查閱。",
+      "navigation": [
+        "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:05+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 30,
+      "legacy_url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf",
+      "affected_product_ids": [
+        "critical-illness-blue"
+      ],
+      "exact_current_fields": {
+        "critical-illness-blue": [
+          "source_urls[2]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:30 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-blue",
+          "version": "BBNRCR00-PPEN-260707",
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "危疾英文樣本條款；核對診斷與等候期定義。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:05+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 31,
+      "legacy_url": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf",
+      "affected_product_ids": [
+        "life-blue"
+      ],
+      "exact_current_fields": {
+        "life-blue": [
+          "source_urls[2]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:25 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "life-blue",
+          "version": "BBNTLR31-PPEN-260519",
+          "role": "policy",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "定壽英文條款；留意續保及除外責任。",
+      "navigation": [
+        "https://www.blue.com.hk/en/wecare-term-life-protection-plan-3"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:06+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 32,
+      "legacy_url": "https://www.bluecross.com.hk/ch/HomeInsurance/HomeSafe-Protection-Plus-Online/Information",
+      "affected_product_ids": [
+        "home-blue-cross"
+      ],
+      "exact_current_fields": {
+        "home-blue-cross": [
+          "source_urls[2]",
+          "premium_sample.rows[4].source",
+          "premium_sample.rows[5].source",
+          "premium_sample.rows[6].source",
+          "premium_sample.rows[7].source",
+          "premium_sample.rows[8].source",
+          "premium_sample.rows[9].source"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:03 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "home-blue-cross",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "家居至專寶+ 官網，分開查加購、基本保障及受保身份。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/HomeInsurance/HomeSafe-Protection-Plus-Online/Information"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:07+00:00",
+        "status": 200,
+        "bytes": 768316,
+        "chars": 7025,
+        "sha256": "3999177e49a60d9a925e9dfcc1402651d4c62bfe76ce4ea4ef8247218bb281b3",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 33,
+      "legacy_url": "https://www.bluecross.com.hk/ch/HomeSafe-Protection-Insurance/Information",
+      "affected_product_ids": [
+        "home-blue-cross"
+      ],
+      "exact_current_fields": {
+        "home-blue-cross": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:06 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "home-blue-cross",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "家居至專寶官網；唔跟「+」版本合併。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/HomeSafe-Protection-Insurance/Information",
+        "https://www.bluecross.com.hk/ch/HomeSafe-Protection-Insurance/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:08+00:00",
+        "status": 200,
+        "bytes": 545027,
+        "chars": 4065,
+        "sha256": "7564a011ada4aaa02cfcd3c147de699f1fc242406118b33d528816698311ddca",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 34,
+      "legacy_url": "https://www.bluecross.com.hk/ch/LovePet/Application",
+      "affected_product_ids": [
+        "pet-blue-cross"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:23 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "寵物舊入口有正文；保單仲要按投保日期及計劃核對。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/LovePet/Application",
+        "https://www.bluecross.com.hk/ch/lovepet/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:09+00:00",
+        "status": 200,
+        "bytes": 596377,
+        "chars": 4803,
+        "sha256": "e9039d509e2fa917ca04131911fb9b05c4b280f701b2c03f2a4fa950b71b3ed4",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 35,
+      "legacy_url": "https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Information",
+      "affected_product_ids": [
+        "domestic-helper-blue-cross"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-blue-cross": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:18 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-blue-cross",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "家傭產品頁有正文，保單先界定醫療項目及限額。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Information",
+        "https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:09+00:00",
+        "status": 200,
+        "bytes": 538878,
+        "chars": 3862,
+        "sha256": "20cdc1fbf9fa4ff5daafe9d0c9cb012966d61468c0766c8d98cf4d9a8cbd1098",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 36,
+      "legacy_url": "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/Application",
+      "affected_product_ids": [
+        "accident-blue-cross"
+      ],
+      "exact_current_fields": {
+        "accident-blue-cross": [
+          "source_urls[0]",
+          "citations[16].url",
+          "citations[17].url",
+          "citations[62].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:12 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-blue-cross",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "個人意外頁有正文；按級別對照保額。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:10+00:00",
+        "status": 200,
+        "bytes": 553081,
+        "chars": 4334,
+        "sha256": "9bf65761e6644b8dca7384d248d120b58591399e81b8dda8668881f28ecb8216",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 37,
+      "legacy_url": "https://www.bluecross.com.hk/ch/SmartGo-Travel/info",
+      "affected_product_ids": [
+        "travel-blue-cross"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:42 UTC",
+        "result": "HTTP 404，未取得實質內容；不代表產品停售。",
+        "http_status": 404,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "「智易Go」唔係「智在遊」；舊路徑 404 不代表產品停售。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/Travel-Smart/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:10+00:00",
+        "status": 404,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 38,
+      "legacy_url": "https://www.bluecross.com.hk/ch/Travel-Smart/Application",
+      "affected_product_ids": [
+        "travel-blue-cross"
+      ],
+      "exact_current_fields": {
+        "travel-blue-cross": [
+          "source_urls[0]",
+          "citations[40].url",
+          "citations[41].url",
+          "citations[82].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:45 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-blue-cross",
+          "version": null,
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "「智在遊」產品資料；核對單次、多次及全年。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/Travel-Smart/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:11+00:00",
+        "status": 200,
+        "bytes": 1084027,
+        "chars": 12770,
+        "sha256": "6e5a9d9a4d972ac53369580381a66b57ca88bcdbece3023d73c7795d020e423f",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 39,
+      "legacy_url": "https://www.bluecross.com.hk/ch/VHIS/Information",
+      "affected_product_ids": [
+        "medical-blue-cross"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:53 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "官方產品頁不取代政府 S00032 及各靈活級別文件。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/VHIS/Information",
+        "https://www.bluecross.com.hk/ch/CareForYou-VHIS-Flexi/Information",
+        "https://www.bluecross.com.hk/ch/CareForYou-VHIS-Standard/Information",
+        "https://www.bluecross.com.hk/ch/CareForYou-VHIS-Super-Flexi/Information",
+        "https://www.bluecross.com.hk/ch/Dynasty-VHIS/Information",
+        "https://www.bluecross.com.hk/ch/VHIS/Comparison/InformationCompare",
+        "https://www.bluecross.com.hk/ch/VHIS/love-yourself-vhis/Information"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:14+00:00",
+        "status": 200,
+        "bytes": 889519,
+        "chars": 11350,
+        "sha256": "f7ecc6929dbc0d33b39de7e8df87038104b0ceb4d4680e69e03c929cf83cc413",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 40,
+      "legacy_url": "https://www.bluecross.com.hk/ch/downloads/NewOthers",
+      "affected_product_ids": [
+        "travel-blue-cross"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:48 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "下載目錄只作導覽，應查具版本的條款、單張及批註。",
+      "navigation": [
+        "https://www.bluecross.com.hk/ch/downloads/NewOthers",
+        "https://www.bluecross.com.hk/ch/Travel-Smart/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:16+00:00",
+        "status": 200,
+        "bytes": 566895,
+        "chars": 4646,
+        "sha256": "fc7b4d41d946199ec7a12279a75caf5f60eaf2bbeeb10677da8e2c56f9c7af23",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 41,
+      "legacy_url": "https://www.bluecross.com.hk/en/Travel-Smart/BenefitSchedule",
+      "affected_product_ids": [
+        "travel-blue-cross"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:57:51 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "英文表與中文計劃級別逐項配對，勿忽略年齡折減。",
+      "navigation": [
+        "https://www.bluecross.com.hk/en/Travel-Smart/BenefitSchedule",
+        "https://www.bluecross.com.hk/ch/Travel-Smart/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:18+00:00",
+        "status": 200,
+        "bytes": 133766,
+        "chars": 35195,
+        "sha256": "22a41a21506245852f81d38b7d71a639c811220d391e3b7a1323c13ddc9008bb",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 42,
+      "legacy_url": "https://www.bluecross.com.hk/en/smartProDrive/Information",
+      "affected_product_ids": [
+        "motor-blue-cross"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:27 UTC",
+        "result": "HTTP 200，取得網頁；網頁／入口不等於完整合約或可完成投保。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "智駕樂按承保用途核主約；附加電動車保障與基本保障分開。",
+      "navigation": [
+        "https://www.bluecross.com.hk/en/smartProDrive/Information",
+        "https://www.bluecross.com.hk/ch/SmartProDrive-Insurance/Application"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:20+00:00",
+        "status": 200,
+        "bytes": 552540,
+        "chars": 11200,
+        "sha256": "05b3877afda4c425ef8420215f57a98853214f8dd0c62d14242412b37d4fd64b",
+        "result": "html-text"
+      }
+    },
+    {
+      "number": 43,
+      "legacy_url": "https://www.generali.com.hk//file-library/1e700424-6f88-4851-863d-a1cce7c5549e/LionMasterInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+      "affected_product_ids": [
+        "life-generali"
+      ],
+      "exact_current_fields": {
+        "life-generali": [
+          "source_urls[4]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:21 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "life-generali",
+          "version": "RL/LMIP/ENTC/OCT26",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "壽險產品冊只證明所列示例及條件，唔等於已取得個人報價。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:23+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 44,
+      "legacy_url": "https://www.generali.com.hk//file-library/4db86e36-9ae3-446c-9b0d-f84acd2a86cf/2026Q4Customerpromotionoffer_ENTC.pdf",
+      "affected_product_ids": [
+        "critical-illness-generali"
+      ],
+      "exact_current_fields": {
+        "critical-illness-generali": [
+          "source_urls[4]",
+          "promo.source_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:15 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-generali",
+          "version": "RL/PF/ENTC/OCT26",
+          "role": "promotion",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "活動細則第2至4頁：申請至2026-12-31，最遲2027-02-28簽發。唔係即時扣減或保單條款。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:24+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 45,
+      "legacy_url": "https://www.generali.com.hk//file-library/6b64b86f-1184-4791-8472-bc0f990e37f6/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+      "affected_product_ids": [
+        "critical-illness-generali"
+      ],
+      "exact_current_fields": {
+        "critical-illness-generali": [
+          "source_urls[2]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:16 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-generali",
+          "version": "RL/LGPIP/ENTC/OCT26",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "危疾產品冊；按計劃、定義、保障年期核，不套用推廣折扣。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:25+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 46,
+      "legacy_url": "https://www.generali.com.hk//file-library/cad77e7f-fcac-49db-bc24-59870941dcbb/LionGuardianPlusOneInsurancePlan-DesignatedHospitalsforSeverePsychiatricIllnessFlyer_ENTC_OCT26.pdf",
+      "affected_product_ids": [
+        "critical-illness-generali"
+      ],
+      "exact_current_fields": {
+        "critical-illness-generali": [
+          "source_urls[3]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:18 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-generali",
+          "version": "RL/DHF/LGPIP/ENTC/OCT26",
+          "role": "other",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "跨頁宣傳資料唔取代危疾定義、次數及賠償間隔。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:26+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 47,
+      "legacy_url": "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan",
+      "affected_product_ids": [
+        "accident-generali"
+      ],
+      "exact_current_fields": {
+        "accident-generali": [
+          "source_urls[0]",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:25 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "accident-generali",
+          "version": "Generali Personal Accident Insurance Plan",
+          "role": "web",
+          "checked_at": "2026-12-24",
+          "source_status": "external"
+        }
+      ],
+      "action": "個人意外產品頁；中介託管文件及官網對照嘅身分分開標。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:26+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 48,
+      "legacy_url": "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone",
+      "affected_product_ids": [
+        "critical-illness-generali"
+      ],
+      "exact_current_fields": {
+        "critical-illness-generali": [
+          "source_urls[0]",
+          "citations[48].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:19 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "critical-illness-generali",
+          "version": "加愛無限保險計劃｜2026 Q4",
+          "role": "web",
+          "checked_at": "2026-12-24",
+          "source_status": "external"
+        }
+      ],
+      "action": "危疾官網；回贈並非現金保費或即時折扣。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:26+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 49,
+      "legacy_url": "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance",
+      "affected_product_ids": [
+        "domestic-helper-generali"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-generali": [
+          "source_urls[0]",
+          "citations[2].url",
+          "citations[47].url",
+          "citations[48].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:12 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-generali",
+          "version": "家庭僱傭保險",
+          "role": "web",
+          "checked_at": "2026-12-24",
+          "source_status": "external"
+        }
+      ],
+      "action": "家庭僱傭頁配合同款主約，獨立看住院與僱主責任。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:27+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 50,
+      "legacy_url": "https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan",
+      "affected_product_ids": [
+        "life-generali"
+      ],
+      "exact_current_fields": {
+        "life-generali": [
+          "source_urls[0]",
+          "citations[0].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:22 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "life-generali",
+          "version": "香港智勝產品頁（繁中）",
+          "role": "web",
+          "checked_at": "2026-12-24",
+          "source_status": "external"
+        }
+      ],
+      "action": "定壽產品頁；保證保費期唔等於保障期或最高續保年齡。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:28+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 51,
+      "legacy_url": "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector",
+      "affected_product_ids": [
+        "travel-generali"
+      ],
+      "exact_current_fields": {
+        "travel-generali": [
+          "source_urls[0]",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:06 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-generali",
+          "version": "Bravo Travel Protector",
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "Bravo 旅遊頁；先分清計劃、地區及單次／全年。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:28+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 52,
+      "legacy_url": "https://www.generali.com.hk/file-library/2397afd2-6099-45e9-b657-59e9889a1ad1/.pdf",
+      "affected_product_ids": [
+        "travel-generali"
+      ],
+      "exact_current_fields": {
+        "travel-generali": [
+          "source_urls[4]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:08 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-generali",
+          "version": "BTJ/202505",
+          "role": "policy",
+          "checked_at": "2026-12-24",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "旅行保單 BTJ/202505；單張不取代索償限期及不保事項。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:29+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 53,
+      "legacy_url": "https://www.generali.com.hk/file-library/bdeabf49-4310-4efa-8165-434aa674db26/domestic-helper-product-brochure-en-tc.pdf",
+      "affected_product_ids": [
+        "domestic-helper-generali"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-generali": [
+          "source_urls[4]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:14 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-generali",
+          "version": "20190930_Domestic_Helper_final",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "external"
+        }
+      ],
+      "action": "家傭單張為中介對照；驗 DHIP 條款，未證實整份同版。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:29+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 54,
+      "legacy_url": "https://www.generali.com.hk/file-library/ef32648f-e3c9-4aff-9f2e-a00f7bd0a515/BravoTravelProtector_brochure_0824_Chi_final.pdf",
+      "affected_product_ids": [
+        "travel-generali"
+      ],
+      "exact_current_fields": {
+        "travel-generali": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:09 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "travel-generali",
+          "version": "AH/BTJ/CH/AUG24",
+          "role": "brochure",
+          "checked_at": "2026-12-24",
+          "source_status": "external"
+        }
+      ],
+      "action": "旅保中文單張；英文冊和條款分開記錄，注意印期不同。",
+      "navigation": [
+        "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:30+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 55,
+      "legacy_url": "https://www.hk.cntaiping.com/product/110849.html",
+      "affected_product_ids": [
+        "home-china-taiping"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:36 UTC",
+        "result": "HTTP 200，但只返回維護外殼，沒有產品正文。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "維護頁。居安心同工銀銀行渠道歷史文件分開，唔拼接兩份限額。",
+      "navigation": [
+        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
+        "https://www.cntaiping.com/upload/cms/hk/202406/13154033o5ao.pdf"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:31+00:00",
+        "status": 200,
+        "bytes": 645,
+        "chars": 44,
+        "sha256": "e9e10aacf31d3f35e8bc124b50e52483553473b76b5f68b957fc770f07dc4c51",
+        "result": "maintenance-shell"
+      }
+    },
+    {
+      "number": 56,
+      "legacy_url": "https://www.hk.cntaiping.com/product/110851.html",
+      "affected_product_ids": [
+        "motor-china-taiping"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:00 UTC",
+        "result": "HTTP 200，但只返回維護外殼，沒有產品正文。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "維護頁。中介樣本版本未證實，唔當實際承保表。",
+      "navigation": [
+        "https://www.hk.cntaiping.com/product/110763.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:32+00:00",
+        "status": 200,
+        "bytes": 645,
+        "chars": 44,
+        "sha256": "e9e10aacf31d3f35e8bc124b50e52483553473b76b5f68b957fc770f07dc4c51",
+        "result": "maintenance-shell"
+      }
+    },
+    {
+      "number": 57,
+      "legacy_url": "https://www.hk.cntaiping.com/product/110856.html",
+      "affected_product_ids": [
+        "domestic-helper-cntaiping"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-cntaiping": [
+          "source_urls[0]",
+          "citations[0].url",
+          "citations[1].url",
+          "citations[2].url",
+          "citations[7].url",
+          "citations[8].url",
+          "citations[9].url",
+          "citations[10].url",
+          "citations[11].url",
+          "citations[12].url",
+          "citations[22].url",
+          "citations[23].url",
+          "citations[36].url",
+          "citations[37].url",
+          "citations[38].url",
+          "citations[39].url",
+          "citations[40].url",
+          "citations[41].url",
+          "citations[42].url",
+          "coverage[0].source_url",
+          "coverage[1].source_url",
+          "coverage[2].source_url",
+          "coverage[3].source_url",
+          "coverage[4].source_url",
+          "coverage[5].source_url",
+          "coverage[6].source_url",
+          "coverage[7].source_url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:03 UTC",
+        "result": "HTTP 200，但只返回維護外殼，沒有產品正文。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-cntaiping",
+          "version": "2026-11-28 產品頁索引，未見保單生效日期",
+          "role": "web",
+          "checked_at": null,
+          "source_status": "external"
+        }
+      ],
+      "action": "維護頁。工銀樣本唔代表同渠道現行合約；28 個舊欄位只供歷史對照。",
+      "navigation": [
+        "https://www.hk.cntaiping.com/product/110856.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:32+00:00",
+        "status": 200,
+        "bytes": 645,
+        "chars": 44,
+        "sha256": "e9e10aacf31d3f35e8bc124b50e52483553473b76b5f68b957fc770f07dc4c51",
+        "result": "maintenance-shell"
+      }
+    },
+    {
+      "number": 58,
+      "legacy_url": "https://www.hk.cntaiping.com/product/110860.html",
+      "affected_product_ids": [
+        "medical-china-taiping"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:32 UTC",
+        "result": "HTTP 200，但只返回維護外殼，沒有產品正文。",
+        "http_status": 200,
+        "format": "html",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "維護頁。S00016 可查政府條款，不等於查到即時報價。",
+      "navigation": [
+        "https://www.hk.cntaiping.com/"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:33+00:00",
+        "status": 200,
+        "bytes": 645,
+        "chars": 44,
+        "sha256": "e9e10aacf31d3f35e8bc124b50e52483553473b76b5f68b957fc770f07dc4c51",
+        "result": "maintenance-shell"
+      }
+    },
+    {
+      "number": 59,
+      "legacy_url": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
+      "affected_product_ids": [
+        "pet-bowtie",
+        "motor-bowtie"
+      ],
+      "exact_current_fields": {
+        "pet-bowtie": [
+          "source_urls[0]"
+        ],
+        "motor-bowtie": [
+          "source_urls[0]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:28 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "motor-bowtie",
+          "version": "保監局登記冊 2613802",
+          "role": "other",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        },
+        {
+          "product_id": "pet-bowtie",
+          "version": "保監局登記冊 2613802",
+          "role": "other",
+          "checked_at": "2026-12-28",
+          "source_status": "matches-current-official-link"
+        }
+      ],
+      "action": "公司登記唔係車保或寵物主約，兩項身份仍然待核。",
+      "navigation": [
+        "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/register_of_authorized_insurers.html"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:33+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 60,
+      "legacy_url": "https://www.kaifung.hk/insurance/home/",
+      "affected_product_ids": [
+        "home-china-taiping"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:37 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "中介產品頁唔代表在售；查居安心同款保單資料。",
+      "navigation": [
+        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
+        "https://www.cntaiping.com/upload/cms/hk/202406/13154033o5ao.pdf"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:33+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 61,
+      "legacy_url": "https://www.kaifung.hk/wp-content/download/brochure/home/taiping.pdf",
+      "affected_product_ids": [
+        "home-china-taiping"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:58:39 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊經紀 PDF 唔代替保險公司同版單張，需另查附加條件。",
+      "navigation": [
+        "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
+        "https://www.cntaiping.com/upload/cms/hk/202406/13154033o5ao.pdf"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:34+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 62,
+      "legacy_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper",
+      "affected_product_ids": [
+        "domestic-helper-qbe"
+      ],
+      "exact_current_fields": {
+        "domestic-helper-qbe": [
+          "source_urls[0]",
+          "citations[12].url",
+          "citations[40].url",
+          "citations[41].url",
+          "official_buy_url"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:30 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "domestic-helper-qbe",
+          "version": "QBE 香港 家庭傭工｜家傭全險計劃",
+          "role": "web",
+          "checked_at": "2026-12-26",
+          "source_status": "external"
+        }
+      ],
+      "action": "家傭計劃以 V5.2502 及同渠道文件為準，另渠道條款只供識別差異。",
+      "navigation": [
+        "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:34+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 63,
+      "legacy_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/home-insurance",
+      "affected_product_ids": [
+        "home-qbe"
+      ],
+      "exact_current_fields": {
+        "home-qbe": [
+          "source_urls[1]"
+        ]
+      },
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:27 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [
+        {
+          "product_id": "home-qbe",
+          "version": "QBE 香港 · 家居綜合保險",
+          "role": "web",
+          "checked_at": "2026-12-26",
+          "source_status": "external"
+        }
+      ],
+      "action": "家居產品頁配合同版家居主約；自選項目不當基本賠償。",
+      "navigation": [
+        "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:35+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 64,
+      "legacy_url": "https://www.qbe.com/hk/zh-hk/personal-insurance/motor-insurance",
+      "affected_product_ids": [
+        "motor-qbe"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:29 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "車保查現行主約及相應直銷簡介，不把宣傳保費作通用費率。",
+      "navigation": [
+        "https://hk-customer.qbe.com/motor/partner/MOTORDIR/lang/ZH"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:35+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    },
+    {
+      "number": 65,
+      "legacy_url": "https://www.wll.com.hk/tc/product/health/vhis",
+      "affected_product_ids": [
+        "medical-well-link-life"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:49 UTC",
+        "result": "連線未完成（非 HTTP 狀態）。",
+        "http_status": null,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "立橋人壽改查政府 S00040／F00042；級別與年度限額分開。",
+      "navigation": [
+        "https://secure2.wli.com.hk/insurance/publish/shopMall/tc/vhisDetail.html?refco=WL-PG",
+        "https://www.wli.com.hk/productWellProtectVHISF.jhtml",
+        "https://www.wli.com.hk/productWellProtectVHISS.jhtml"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:35+00:00",
+        "error": "ReadTimeout",
+        "result": "connection-error"
+      }
+    },
+    {
+      "number": 66,
+      "legacy_url": "https://www.yflife.com.hk/tc/products/health-protection/vhis",
+      "affected_product_ids": [
+        "medical-yf-life"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:51 UTC",
+        "result": "連線未完成（非 HTTP 狀態）。",
+        "http_status": null,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "萬通：S00025 另查標準計劃；F00020 十級只供續保。F00065、F00080 係其他系列，唔係同級替代品。",
+      "navigation": [
+        "https://www.yflife.com/tc/product/health/vhis-hongkong/",
+        "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-medical-plan/",
+        "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-plus-medical-plan/",
+        "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-prestige-medical-plan/",
+        "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-primechoice-medical-plan/"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:36+00:00",
+        "error": "ConnectionError",
+        "result": "connection-error"
+      }
+    },
+    {
+      "number": 67,
+      "legacy_url": "https://www.zurichcare.com.hk/UAf/uaf_ch/lib/pdf/G19006%20VHIS%20Brochure_CN_online.pdf",
+      "affected_product_ids": [
+        "medical-zurich"
+      ],
+      "exact_current_fields": {},
+      "field_snapshot_date": "2026-12-29",
+      "direct_observation": {
+        "checked_at_utc": "2026-12-28 13:59:55 UTC",
+        "result": "HTTP 403，未取得實質內容；不代表產品停售。",
+        "http_status": 403,
+        "format": "unavailable",
+        "sha256": null
+      },
+      "same_url_document_evidence": [],
+      "action": "舊冊只涉及指定產品；按 F00036 完整認可編號及生效組別查。",
+      "navigation": [
+        "https://www.zurich.com.hk/zh-hk/products/accident-and-health/zurich-vhis-series",
+        "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf"
+      ],
+      "recheck": {
+        "time": "2026-12-29T04:37:36+00:00",
+        "status": 403,
+        "result": "http-error"
+      }
+    }
+  ],
+  "product_lookup": {
+    "home-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "home-blue-cross"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/HomeSafeProtectionPlus_HMS2601_TNC.pdf",
+          "version": "HMS2601",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            32,
+            33,
+            34,
+            35,
+            38,
+            39
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "111a01e1f8c72effd576643ff47cbf38b00f5028eb7198cb63b9e01331905cb3"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/HomeSafe_Protection_Insurance_TnC.pdf",
+          "version": "HomeSafe (04/2024)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            13,
+            14,
+            15,
+            16,
+            20
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "cbfb7820947528cf433813fd36b6bfa1e48e772e0936ed2c855705d407fe592f"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafePlusProtectionBrochure_CHI_Leaflet_20251204.pdf",
+          "version": "MD231_DAP/09.2026",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "8cb8c33d830c655977ba03fa956f794482c2864f655698d5e2aca790f272002c"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/HomeSafe_Protection_Insurance_Direct_Leaflet.pdf",
+          "version": "MD147w/09.2026",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "24db48278a50d195f86bc6b009c59dbae301aba44bd8e277b665c01d92f13bd2"
+        }
+      ]
+    },
+    "pet-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "pet-blue-cross"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/LovePet_Insurance_TnC.pdf",
+          "version": "PCP/05/2024",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "7110a9378ddb4196dd308ca02b8e6cafba8d9a488280a7da085ed826bbe18e3d"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/LovePet_Leaflet.pdf",
+          "version": "MD195_DAP/11.2025",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "fa5ac10d95b19d8552f002d8498113422ff90ab0f8651ea4fbdab372d99ec785"
+        }
+      ]
+    },
+    "domestic-helper-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "domestic-helper-blue-cross"
+      },
+      "reviewed_at": "2026-12-29",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/MaidSafe_Insurance_TnC.pdf",
+          "version": "MaidSafe (04/2024)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "f713e4b9d6a9b3d82c5439f36be77ac80a66e53a32781bc32e62ff2fc4845044"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/MaidSafe_Insurance_Leaflet.pdf",
+          "version": "MD152_LAB/03.2024",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "b07908008a3ed93fd266a4268fd249ab34872c5cfd2a953b50a5794defd33823"
+        }
+      ]
+    },
+    "accident-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "accident-blue-cross"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/Personal_Accident_TnC.pdf",
+          "version": "PAH/01/2024",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "dcd5416874a8a9ccd7c5a7cb7fd8e5b9d70366f7dc0391df9594cc19b474a933"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/Personal_Accident_Leaflet_Chi.pdf",
+          "version": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "f652b974dcca9eea2284e4d78c137ce4b1303d3873973b7080b2c82bc8184840"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/Personal_Accident_Leaflet_Eng.pdf",
+          "version": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "1745953a9beb461ddbca3549920e392a73f5a5e0ce25666f5d1a1f3d91c5621c"
+        }
+      ]
+    },
+    "travel-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "travel-blue-cross"
+      },
+      "reviewed_at": "2026-12-27",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/TravelSmart_Insurance_TnC.pdf",
+          "version": "Travel Smart (11/2025)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            2,
+            6,
+            8,
+            9,
+            13,
+            15,
+            16,
+            18,
+            20,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            45,
+            46
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "61d965d1e9b25456b61aedb2753d13bba776ef53e0dd203412280ef4b842dfbc"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/TravelSmart_Leaflet_Chi.pdf",
+          "version": "MD156_DAP/11.2024",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "45d54540f8e9fc1ed6dcb92790784f39c160f8bdb59de7e9c4cd4a0eba778ae8"
+        },
+        {
+          "role": "other",
+          "official_url": "https://ap.bluecross.com.hk/Routing/document/general/ExcludedSanctionCountryList/ch",
+          "version": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "cc2ef043eff0ac98e6c33a74ffb2f8b65af20c2605b9106aafab3cfd12f38010"
+        },
+        {
+          "role": "other",
+          "official_url": "https://ap.bluecross.com.hk/shared/general/COVID19_Travel_202302_TC.pdf",
+          "version": "2023-02-01",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "bca3f0894860088547ec660c34334f1dbcf59b2834f983f7f17438be86c20bb6"
+        }
+      ]
+    },
+    "motor-axa": {
+      "register": "policies/axa.json",
+      "lookup": {
+        "id": "motor-axa"
+      },
+      "reviewed_at": "2026-12-27",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/aRb88rpReVYa4eX0_H424VC1-AXAiMotor-Policy-bilingual--VC11122-B_V1-N-H424-.pdf",
+          "version": "VC11122-B_V1 (N-H424)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "6e48bc62c7b1a674d0759afdcb981c13e0337808a6f248cd89b00718b6c6e4b6"
+        },
+        {
+          "role": "other",
+          "official_url": "https://www.axa.com.hk/imotor-faq-zh",
+          "version": "VC10321-FAQ-C (P-H700c)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "2adfab555a07374ebe7f694f6c3cb4eee3bf51cbc62706b8c0c352731d786826"
+        },
+        {
+          "role": "other",
+          "official_url": "https://www.axa.com.hk/imotor-optional-cover-zh",
+          "version": "VC10221-OC-C (P-H702c)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "0e779d29ebe7e5732a3748e2d0e3668a9af5536d5477f363d74a178d9a7f10e8"
+        },
+        {
+          "role": "other",
+          "official_url": "https://www.axa.com.hk/imotor-product-coverage-zh",
+          "version": "VC10221-PC-C (P-H701c)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "eb5fa39ee7b9784008dcd963153662aa25c852247397ab04712ffee2ce61c936"
+        }
+      ]
+    },
+    "motor-china-taiping": {
+      "register": "policies/china-taiping.json",
+      "lookup": {
+        "id": "motor-china-taiping"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://insudoc.com/dl/7002.pdf",
+          "version": "私用汽車保險單（未列適用日期的中介託管樣本）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_status": "distributor-copy-checked-against-issuer",
+          "sha256": "ed8ae78e0c5397eea759717b360a38a4297f6f1e9b687b0455f7f01a0e0c5418"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.asia.ccb.com/hongkong_tc/personal/insurance/doc/motor_insurance.pdf",
+          "version": "L-MV-JF-17-072019-2000",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "188590033c07cf1b4d7dbae1b1da2b9ad9bd11edee5bfa336a36faee72f150a7"
+        }
+      ]
+    },
+    "accident-generali": {
+      "register": "policies/generali.json",
+      "lookup": {
+        "id": "accident-generali"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_Provision_Generali_Personal_Accident_Insurance_Policy.pdf",
+          "version": "IPZ/202407",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "source_status": "distributor-copy-checked-against-issuer",
+          "sha256": "652bafdd1f529ee93b6d497907e7691d93227bc22bea3e7c114f9e8628f96409"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://sitecontent-prd.s3.ap-east-1.amazonaws.com/bravo/Product_leaflet/Product_leaflet_IPA.pdf",
+          "version": "AH/PAI/ENTC/JAN24",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            4,
+            6,
+            7,
+            8
+          ],
+          "source_status": "distributor-copy-checked-against-issuer",
+          "sha256": "7678a2b06c39b8cdbacb542a8f93c20cd93584cac26be36942d28852f0bb4ea3"
+        }
+      ]
+    },
+    "home-zurich": {
+      "register": "policies/zurich.json",
+      "lookup": {
+        "id": "home-zurich"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://info.zurich.com.hk/policy/ZHM-DIR-002-04-2023.pdf",
+          "version": "ZHM-DIR-002-07-2025",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "6b7ad4317109224778ad599ca0a8970714a87ba561007a692433f97d0ae380d2"
+        }
+      ]
+    },
+    "domestic-helper-zurich": {
+      "register": "policies/zurich.json",
+      "lookup": {
+        "id": "domestic-helper-zurich"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/domestic-helper-insurance/helpersafedhplan_tnc.pdf",
+          "version": "ZDH-002-06-2021",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "1ef454a3df9e9af6a325573b69e44e09cc0931feadb66a7fa247b033225a2d37"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/domestic-helper-insurance/helpersafedhplan_brochure_tc.pdf",
+          "version": "ZDH-003-05-2022C",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            4
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "0d55597a0a47de8e55de6fa53d678abc7d56dd4d68584e3d7750062f796021f1"
+        }
+      ]
+    },
+    "domestic-helper-generali": {
+      "register": "policies/generali.json",
+      "lookup": {
+        "id": "domestic-helper-generali"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://cms.generali.com.hk/file-library/4efab324-ef43-4ba0-a812-f540a2061f26/9_DomesticHelper.pdf",
+          "version": "DHIP / 202407",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "c43653225a369d5a63a204d52f37c06f0c24f0147062d70138284d8056375ed7"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.nova-insure.com/uploads/file/202502/DHI_Leaflet__Website_.pdf",
+          "version": "20190930_Domestic_Helper_final｜新域轉載",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "distributor-copy-checked-against-issuer",
+          "sha256": "4f013d039ce2a47376e5f1439bcbdd079786f357c3ead85d4001894b1ff5a341"
+        }
+      ]
+    },
+    "critical-illness-zurich-care": {
+      "register": "policies/zurich.json",
+      "lookup": {
+        "id": "critical-illness-zurich-care"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-care-critical-illness-insurance-plan/product_provision_ncb.pdf",
+          "version": "ZLI-DCI-PRO-LIT-01992-ET-1124｜NCB（60頁）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            8,
+            9,
+            15,
+            22,
+            24,
+            30,
+            32,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            46,
+            49,
+            51,
+            52,
+            53,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "ab6171c7de8b8b8143aafae0a39a16e4b4be9ef5f97f465b3d1867631dd277c6"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-care-critical-illness-insurance-plan/product_provision_pureplan.pdf",
+          "version": "ZLI-DCI-PRO-LIT-01992-ET-1124｜Pure（61頁）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            8,
+            9,
+            22,
+            24,
+            30,
+            31,
+            33,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            47,
+            50,
+            52,
+            53,
+            54,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "403c15a285e8e3d117284ca0305659983d17707213dda62bb8b4166e8be4490a"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-care-critical-illness-insurance-plan/product_factsheet_tc.pdf",
+          "version": "ZLI-DCI-PRO-1PB-01981-T-1124",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "8b33b18b1b3ec2d1d1efafdf12897acd81783a3e58d37ad4f1d6b56e2dda886c"
+        }
+      ]
+    },
+    "life-zurich-term": {
+      "register": "policies/zurich.json",
+      "lookup": {
+        "id": "life-zurich-term"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-term-life-insurance-plan/policy-provision-tc.pdf",
+          "version": "ZLI-DTL-PRO-LIT-01407-ET-1026",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "3ebab07bf1164a1c1490f7c6fc3fb18f8f260837b5b9f0b6d5076daf6822058d"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/life-insurance/zurich-term-life-insurance-plan/product_provision_en.pdf",
+          "version": "ZLI-DTL-PRO-LIT-01407-ET-1026 (EN)",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "4006264e54a5d1a7589fc1f18e06fbaeadf2eb4cd37c2fcc0c8845de630776ff"
+        }
+      ]
+    },
+    "travel-zurich": {
+      "register": "policies/zurich.json",
+      "lookup": {
+        "id": "travel-zurich"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf",
+          "version": "TSP-002-08-2026-01",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "af18caef1e7acf94ceb3e55d14a56fb5874e39734fb14c4828401fa2aba8492f"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://edge.sitecorecloud.io/zurichinsurf8c0-zwpshared-prod-d824/media/project/zurich-headless/hongkong/docs/individuals/travel-insurance/getzgo-travel-insurance-plan/getzgoplus-fs-cn-2026.pdf",
+          "version": "TSP-001-08-2026C-01",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "b3be3e3b37057ab3e9b52f0324dfe497a64b7cf53f8d8c6f803b042f57856800"
+        }
+      ]
+    },
+    "medical-china-taiping-life": {
+      "register": "policies/china-taiping-life.json",
+      "lookup": {
+        "id": "medical-china-taiping-life"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-PlanDoc-c.pdf",
+          "version": "S00039-01-000-02",
+          "cert": "S00039-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-07-07",
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            6,
+            9,
+            10,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            26,
+            27
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "57aec8bc10067d5af2658fcb03ca2ab37111810423ac098d994e537bbbd774ef"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00039/S00039-01-000-02-StandardPremium-Bilingual.pdf",
+          "version": "S00039-01-000-02",
+          "cert": "S00039-01-000-02",
+          "effective_date": "2021-07-07",
+          "plan_effective_date": "2021-07-07",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "772247d8bedc927e3ede94820cb6f6655f27ed218beed664d2b464536592c55e"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00052/F00052-01-000-01-PlanDoc-c.pdf",
+          "version": "F00052-01-000-01",
+          "cert": "F00052-01-000-01",
+          "effective_date": null,
+          "plan_effective_date": "2021-07-07",
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            6,
+            9,
+            10,
+            13,
+            15,
+            16,
+            17,
+            19,
+            20,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            38,
+            39
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "8ebbbcba7339e5d14960e68806f1e6bbe897a2702a1e656733b38d10de263938"
+        }
+      ]
+    },
+    "travel-allianz": {
+      "register": "policies/allianz.json",
+      "lookup": {
+        "id": "travel-allianz"
+      },
+      "reviewed_at": "2026-12-27",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://allianzprd-2025-wd-h4h7ckehdxgfe8e5.southeastasia-01.azurewebsites.net/media/hagm2lhe/20250919_azti21a_allianz-travel-insurance-policy-wording_final.pdf",
+          "version": "AZTI2.1A",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            7,
+            8,
+            9,
+            12,
+            15,
+            17,
+            18,
+            19,
+            22,
+            25,
+            26,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "75bd118f6a7f46a00ab7b04bea232f440702cc04dcee4827e78d612f68fbaa44"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://mhgprod.blob.core.windows.net/moneyhero/strapi-uploads/20251023_R2_AZTI_2_1_A_B2_C_Travel_Brochure_6a7bc53dde.pdf",
+          "version": "B2C-AZTI2.1A",
+          "cert": null,
+          "effective_date": "2025-12-16",
+          "plan_effective_date": null,
+          "checked_at": "2026-12-27",
+          "pages": [
+            4
+          ],
+          "source_status": "distributor-copy-checked-against-issuer",
+          "sha256": "580656d57488b5bafec92ef419f5e94d34933aa6f143d7af6977be7f4bf47ec9"
+        }
+      ]
+    },
+    "critical-illness-blue": {
+      "register": "policies/blue.json",
+      "lookup": {
+        "id": "critical-illness-blue"
+      },
+      "reviewed_at": "2026-12-27",
+      "state": "external-text-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.blue.com.hk/static/394556b70e27d72db99ccec131cc471c/WeCare_109-_Refundable_Critical_Illness_Protectior_EN_20260707_SPECIMEN.pdf",
+          "version": "BBNRCR00-PPEN-260707",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            15,
+            16,
+            17,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "source_status": "external",
+          "sha256": null
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.blue.com.hk/static/173393fc6f5b2cb19b47c8c52d1d74a4/ROPCI-Product_Summary-PSEN-20261112.pdf",
+          "version": "BBNRCR00-PSEN-20261112",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_status": "external",
+          "sha256": null
+        }
+      ]
+    },
+    "accident-blue": {
+      "register": "policies/blue.json",
+      "lookup": {
+        "id": "accident-blue"
+      },
+      "reviewed_at": "2026-12-29",
+      "state": "external-text-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.blue.com.hk/static/067cfa3bf0b7d82ccb1f75c307f4b817/PersonalAccident-PolicyProvision-EN.pdf",
+          "version": "TA3.PP.01",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "source_status": "external",
+          "sha256": null
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.blue.com.hk/static/23ac3556e43ae2d84e99bb1ac7ac3bae/WeCare_Personal_Accident_1_EN_20210518.pdf",
+          "version": "TA3.PS.01",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source_status": "external",
+          "sha256": null
+        },
+        {
+          "role": "other",
+          "official_url": "https://www.blue.com.hk/online/cms/global/pdf/sp/cn/PersonalAccident-PolicyProvision-SC.pdf",
+          "version": null,
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "source_status": "external",
+          "sha256": null
+        }
+      ]
+    },
+    "life-blue": {
+      "register": "policies/blue.json",
+      "lookup": {
+        "id": "life-blue"
+      },
+      "reviewed_at": "2026-12-27",
+      "state": "external-text-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.blue.com.hk/static/4e195a523606c35712eeb2095b2699d4/TL3_Policy_Provision_260519_EN.pdf",
+          "version": "BBNTLR31-PPEN-260519",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "source_status": "external",
+          "sha256": null
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.blue.com.hk/static/1ce9909a0d0ceed2d43ef4584a5ef205/TL3_Product_Summary_EN_20260519.pdf",
+          "version": "BBNTLR31-PSEN-260519",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": null,
+          "pages": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "source_status": "external",
+          "sha256": null
+        }
+      ]
+    },
+    "medical-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "medical-blue-cross"
+      },
+      "reviewed_at": "2026-12-27",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-PlanDoc-c.pdf",
+          "version": "S00032-01-000-02",
+          "cert": "S00032-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-27",
+          "pages": [
+            13,
+            16,
+            17,
+            20,
+            22,
+            23,
+            30,
+            31,
+            49
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "b08ebf825049405b6d17a764c6f56436950661fd1e3381c5e6ba2709773cc203"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00032/S00032-01-000-02-StandardPremium-Bilingual.pdf",
+          "version": "S00032-01-000-02",
+          "cert": "S00032-01-000-02",
+          "effective_date": "2026-01-01",
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-27",
+          "pages": [
+            1,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "753bf912aacadc3dd22aab832a5a5f7f401da198884b1623196fe686667fa593"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00014/F00014-01-000-02-PlanDoc-c.pdf",
+          "version": "F00014-01-000-02",
+          "cert": "F00014-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-27",
+          "pages": [
+            13,
+            16,
+            17,
+            20,
+            22,
+            23,
+            30,
+            31,
+            49,
+            50,
+            52
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "03becf3aa099f19d2dc75850587f18d99c7ea4a94319e5481eb2e232ab5f1803"
+        }
+      ]
+    },
+    "motor-blue-cross": {
+      "register": "policies/blue-cross.json",
+      "lookup": {
+        "id": "motor-blue-cross"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/SmartPro_Drive_Comprehensive_TC.pdf",
+          "version": "VAP2510A",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            5,
+            8,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            27,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "455ca1dbf9bc7a302e45e2f4dc256310b8ba510ebe6bb470f75a6e21150b8c0c"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://ap.bluecross.com.hk/shared/tncs/SmartPro_Drive_ThirdParty_TC.pdf",
+          "version": "VAP2510B",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            8,
+            14,
+            15,
+            16,
+            18,
+            19,
+            22,
+            27,
+            28
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "1211a74dc16051507101075e958aea0003d8dec54332d4c5fc5c20c3e9e3e0fa"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://ap.bluecross.com.hk/shared/leaflets/SmartPro%20Drive%20Brochure_Chi_BX_Final.pdf",
+          "version": "MD220_DAP/10.2025",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            4,
+            6,
+            7,
+            9
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "8bc9fff0576a98fb827cc9c0ba659cc8d2abd1bda0e1a4693988eaf6ec611011"
+        }
+      ]
+    },
+    "life-generali": {
+      "register": "policies/generali.json",
+      "lookup": {
+        "id": "life-generali"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "brochure",
+          "official_url": "https://www.generali.com.hk//file-library/1e700424-6f88-4851-863d-a1cce7c5549e/LionMasterInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+          "version": "RL/LMIP/ENTC/OCT26",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "7052d39bfa8f3fa52520baf54ff5c3a87d968cfaf25c650c0d0cdd7f92edb92a"
+        }
+      ]
+    },
+    "critical-illness-generali": {
+      "register": "policies/generali.json",
+      "lookup": {
+        "id": "critical-illness-generali"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "brochure",
+          "official_url": "https://www.generali.com.hk//file-library/6b64b86f-1184-4791-8472-bc0f990e37f6/LionGuardianPlusOneInsurancePlan_ProductBrochure_ENTC_OCT26.pdf",
+          "version": "RL/LGPIP/ENTC/OCT26",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "5fbb39dcdbaad4ea9c4932c1a77c838a0c6c6f7a58efd340f5f0e150dced7b34"
+        },
+        {
+          "role": "promotion",
+          "official_url": "https://www.generali.com.hk//file-library/4db86e36-9ae3-446c-9b0d-f84acd2a86cf/2026Q4Customerpromotionoffer_ENTC.pdf",
+          "version": "RL/PF/ENTC/OCT26",
+          "cert": null,
+          "effective_date": "2026-10-01",
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "08901744a4a6ff6a187dc46ee0a79781789674b8b0aa19601f25e300901036fd"
+        },
+        {
+          "role": "other",
+          "official_url": "https://www.generali.com.hk//file-library/cad77e7f-fcac-49db-bc24-59870941dcbb/LionGuardianPlusOneInsurancePlan-DesignatedHospitalsforSeverePsychiatricIllnessFlyer_ENTC_OCT26.pdf",
+          "version": "RL/DHF/LGPIP/ENTC/OCT26",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "3e49ef9158d02253f64975dda7e4cf7ce06c084d645024477097d423694ae7da"
+        }
+      ]
+    },
+    "travel-generali": {
+      "register": "policies/generali.json",
+      "lookup": {
+        "id": "travel-generali"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.generali.com.hk/file-library/2397afd2-6099-45e9-b657-59e9889a1ad1/.pdf",
+          "version": "BTJ/202505",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            5,
+            6,
+            8,
+            11,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "86ef4fad30ab252c4461d9a03b389d3777eff8f7c6ac7de4cb6145724ee810c2"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://cms.generali.com.hk/file-library/b144044a-864d-4189-a217-59bb17ead69b/BravoTravelProtector_brochure_0824_Eng_final.pdf",
+          "version": "AH/BTJ/EN/AUG24",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "b64aa0845236ace9bcf2e22e2216c07165c047dd2169bcc9fea900f6345ec85b"
+        }
+      ]
+    },
+    "home-china-taiping": {
+      "register": "policies/china-taiping.json",
+      "lookup": {
+        "id": "home-china-taiping"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "brochure",
+          "official_url": "https://www.cntaiping.com/upload/cms/hk/202406/13154033o5ao.pdf",
+          "version": "L-PL-JF-39-012021-X000",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "f78f33dd53c5c81e10e321717754c8ab7464f45f9655f3991bbf4a35f57ac6b7"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf",
+          "version": "L-EL-JF-062-032021-2000-ICBC",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "c2aeeef9c4b5a1c6f9679412674cda84e0ad662296587dd5163fe48305c3eff1"
+        }
+      ]
+    },
+    "domestic-helper-cntaiping": {
+      "register": "policies/china-taiping.json",
+      "lookup": {
+        "id": "domestic-helper-cntaiping"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "brochure",
+          "official_url": "https://www.icbcasia.com/SiteCollectionDocuments/ICBC/Resources/ICBC/haiwai/Asia/download/TC/2014/XxInsCNTPHelper.pdf",
+          "version": "L-EL-JF-29-102010-5000-ICBC",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "0599f22dfea49b6368eb63e91f4aabacded20d9340c57ce394b48bea8936c0de"
+        },
+        {
+          "role": "other",
+          "official_url": "https://www.cntaiping.com/upload/cms/hk/202409/131930375ii7.pdf",
+          "version": "DHI/PF-072013",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-24",
+          "pages": [
+            1,
+            3
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "d942b3a5ccbbe49123c1c5c03e4d908d576e62b50761fb8adaaa4ca6119573cd"
+        }
+      ]
+    },
+    "medical-china-taiping": {
+      "register": "policies/china-taiping.json",
+      "lookup": {
+        "id": "medical-china-taiping"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-PlanDoc-c.pdf",
+          "version": "S00016-01-000-02",
+          "cert": "S00016-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            5,
+            7,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            27,
+            28,
+            29
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "82eafeb0375ead8abf018727ea426ef2a1941a3a9584ec60dc574c6effaff935"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-01-000-02-StandardPremium-Bilingual.pdf",
+          "version": "S00016-01-000-02",
+          "cert": "S00016-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-04-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "8f88d820848b88ecfe08c47e5e49c4a59d7ab32d66082746677fcd9eaacb66c2"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-Hospital-Definition-c.pdf",
+          "version": "S00016 醫院釋義補充文件",
+          "cert": null,
+          "effective_date": "2023-04-01",
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "5a94f0196acc299d5510e1be30d6eaeb58fe2a83be0c8e40fd1c923f5e50ed20"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00016/S00016-VATGST-c.pdf",
+          "version": "S00016 增值稅及商品服務稅補充文件",
+          "cert": null,
+          "effective_date": "2021-11-30",
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "2b07867d837b018669690ea0c26a15cf39b37da5ac07586a9f95d79334294817"
+        }
+      ]
+    },
+    "pet-bowtie": {
+      "register": "policies/bowtie.json",
+      "lookup": {
+        "id": "pet-bowtie"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "unidentified-with-disclosures",
+      "anchors": [
+        {
+          "role": "other",
+          "official_url": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
+          "version": "保監局登記冊 2613802",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "bd2a5e6b81f60195a6ab30e19d21069167682e211227e797746cb4dba31b0f02"
+        }
+      ]
+    },
+    "motor-bowtie": {
+      "register": "policies/bowtie.json",
+      "lookup": {
+        "id": "motor-bowtie"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "unidentified-with-disclosures",
+      "anchors": [
+        {
+          "role": "other",
+          "official_url": "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/files/2613802.pdf",
+          "version": "保監局登記冊 2613802",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "bd2a5e6b81f60195a6ab30e19d21069167682e211227e797746cb4dba31b0f02"
+        }
+      ]
+    },
+    "domestic-helper-qbe": {
+      "register": "policies/qbe.json",
+      "lookup": {
+        "id": "domestic-helper-qbe"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "brochure",
+          "official_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/domestic-helper/domestic-helper-protector-plan-v2.pdf?rev=d4e381988a7544b58418211a0cfc39ee",
+          "version": "家傭全險 UWD.BDMH.V5.2502｜官網直接連結（9頁）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            4
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "593ac1696b21c69bff9a496445b9239763cd2bfe3ec9d49d89f9ea7acf696980"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/2026/dmh/dmhddh-q-2026-0_dmh_policy_wording.pdf?rev=-1",
+          "version": "DMHDDH-Q-2026-0（另渠道）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            7,
+            15
+          ],
+          "source_status": "official-comparison-only",
+          "sha256": "aa76926a5acaa0fc0e2b00b99f7078419800632ef69d8606e526033c38457f94"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/2026/dmh/summary_of_benefit_dmhmosb012026.pdf?rev=-1",
+          "version": "DMH-MSOB-012026I（另渠道）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "source_status": "official-comparison-only",
+          "sha256": "cb7ee85c9da7abb9f99d9070cf3a47c0fca016a4541a0ba7f55fafe26b4ce6b6"
+        }
+      ]
+    },
+    "home-qbe": {
+      "register": "policies/qbe.json",
+      "lookup": {
+        "id": "home-qbe"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/qtouch/business-insurance/0926/hk-home-plus-policy-wording.pdf",
+          "version": "HPKHPQ-Q-2026 · Home Plus Protection Package（47頁）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            36,
+            38,
+            39,
+            40,
+            41,
+            44
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "026b4e0406d7bf75708b8fc631b9f292d2dc4f6dc800468ba9aad6ea79ff0350"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/home/home-plus-brochure-final.pdf",
+          "version": "QBE 家居綜合保險 · 18頁中英冊（PDF製作 2026-09-21）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            5,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "f271cb7dd5cc206463532b8062c44d32b10841c15fe4b0298f7da9c7578c799c"
+        }
+      ]
+    },
+    "motor-qbe": {
+      "register": "policies/qbe.json",
+      "lookup": {
+        "id": "motor-qbe"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://hk-customer.qbe.com/motor/static/media/QBE_Motor_Supersurance_Policy_Wording_MVAQMV-Q-2026.a8d05520e8a9d4e59795.pdf",
+          "version": "MVAQMV-Q-2026 · 汽車超級保險（26頁）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            5,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "17f472f794a2565ea7640bedc27fb0cc9c0e799ca05e1aeeb980cc1ade8e29d8"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://hk-customer.qbe.com/motor/static/media/QBE_Motor_Supersurance_Brochure.b95db501d4b2f7114de3.pdf",
+          "version": "直銷報價頁簡介（製作 2026-01-20）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "3a5563e44c8cff64004566b555b4f022a5775626049112fe9d854bb26f73a067"
+        },
+        {
+          "role": "brochure",
+          "official_url": "https://www.qbe.com/media/qbe/asia/hongkong/files/personal-insurance/motor/qbe-motor-supersurance-brochure-1.pdf?rev=-1",
+          "version": "香港個人保險頁現連冊（製作 2026-02-06）",
+          "cert": null,
+          "effective_date": null,
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "023382f8f1540998c4f388d67288168052c76672c597104530f0c2b7a576f924"
+        }
+      ]
+    },
+    "medical-well-link-life": {
+      "register": "policies/well-link-life.json",
+      "lookup": {
+        "id": "medical-well-link-life"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-PlanDoc-c.pdf",
+          "version": "S00040-01-000-02",
+          "cert": "S00040-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2020-10-30",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            13,
+            14,
+            17,
+            18,
+            20,
+            21,
+            22,
+            24,
+            25,
+            32,
+            34,
+            35
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "a21f5097901f0b4c1907b62c7c4dec0efcb436066be56286b9df9fbb30974aa6"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00040/S00040-01-000-02-StandardPremium-Bilingual.pdf",
+          "version": "S00040-01-000-02",
+          "cert": "S00040-01-000-02",
+          "effective_date": "2019-10-31",
+          "plan_effective_date": "2020-10-30",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "e988f736947ebcef127ed63010046b28185f115ee2c797606f5e676794e0a950"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00042/F00042-01-000-02-PlanDoc-c.pdf",
+          "version": "F00042-01-000-02",
+          "cert": "F00042-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2020-10-30",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "193d62c3fc7f3fdb98dee2a6deb79485adf8f8aa8d58379d607075cb83390c45"
+        }
+      ]
+    },
+    "medical-yf-life": {
+      "register": "policies/yf-life.json",
+      "lookup": {
+        "id": "medical-yf-life"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-PlanDoc-c.pdf",
+          "version": "S00025-01-000-02",
+          "cert": "S00025-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            29,
+            30,
+            31
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "52890e8e1b46417e38ee50c78a0afb6b148d88de2371da07c66264fc82e62589"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/sp/S00025/S00025-01-000-02-StandardPremium-Bilingual.pdf",
+          "version": "S00025-01-000-02",
+          "cert": "S00025-01-000-02",
+          "effective_date": "2026-01-01",
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "8afbbb4263b32f5922015d74db3cd45d202299e48666d5d6cbeb52cd461ad8e5"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-PlanDoc-c.pdf",
+          "version": "F00020-01-000-03",
+          "cert": "F00020-01-000-03",
+          "effective_date": null,
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            28,
+            29,
+            31,
+            32,
+            35,
+            38,
+            39
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "25e343c0dba6b53a4bce1c929a28f5db81483f0a26d428ee6a8b4cc1260107ae"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00020/F00020-01-000-03-StandardPremium-Bilingual.pdf",
+          "version": "F00020-01-000-03",
+          "cert": "F00020-01-000-03",
+          "effective_date": "2026-01-01",
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "5bdf3709ecb5be5a9febcc635003dad3262658f0a93603e606881d408ead04fe"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-01-000-02-PlanDoc-c.pdf",
+          "version": "F00065-01-000-02",
+          "cert": "F00065-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            30,
+            31,
+            32,
+            33,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            51,
+            52
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "003fc6e0bb2a29f8c07ffaa2c2215071613d714201ed8b5d5b2a00727c1621cf"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00065/F00065-01-000-02-StandardPremium-Bilingual.pdf",
+          "version": "F00065-01-000-02",
+          "cert": "F00065-01-000-02",
+          "effective_date": "2026-01-01",
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "3dd4b3497ae7972832fc4dc2ddfa57b117837c3158f60a81cd3f7fb4eeb097d0"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-PlanDoc-c.pdf",
+          "version": "F00080-01-000-01",
+          "cert": "F00080-01-000-01",
+          "effective_date": null,
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            29,
+            30,
+            32,
+            33,
+            34,
+            37,
+            40,
+            41
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "de2f392d1b30998d6585fd2854065452d06e8c30f2299edf9a1c9defd7ecf757"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00080/F00080-01-000-01-StandardPremium-Bilingual.pdf",
+          "version": "F00080-01-000-01",
+          "cert": "F00080-01-000-01",
+          "effective_date": "2026-01-01",
+          "plan_effective_date": "2026-01-01",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "5a2fb8b41dc4b517f595703ef8382a511dc82cb8870e4d92f424509542f53c78"
+        }
+      ]
+    },
+    "medical-zurich": {
+      "register": "policies/zurich.json",
+      "lookup": {
+        "id": "medical-zurich"
+      },
+      "reviewed_at": "2026-12-28",
+      "state": "reviewed-with-disclosures",
+      "anchors": [
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf",
+          "version": "F00036-01-000-02",
+          "cert": "F00036-01-000-02",
+          "effective_date": null,
+          "plan_effective_date": "2021-03-19",
+          "checked_at": "2026-12-28",
+          "pages": [
+            4,
+            5,
+            13,
+            14,
+            15,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "9a8d5d1f45266cfce788a6502977e76d96197a107897b908ac925f4e2a7d58bd"
+        },
+        {
+          "role": "premium",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-StandardPremium-c.pdf",
+          "version": "F00036-01-000-02",
+          "cert": "F00036-01-000-02",
+          "effective_date": "2019-10-16",
+          "plan_effective_date": "2021-03-19",
+          "checked_at": "2026-12-28",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "128993f82e9a13035f6efae4387b55be89e212f6be3f71f1a279952465bdeaa6"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-Hospital-Definition-c.pdf",
+          "version": "醫院定義補充",
+          "cert": null,
+          "effective_date": "2023-01-01",
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "9fca04f1d966fcfad295187b5ad9b32d9d2cf17cebf117d48b1c53e0fad7ef2c"
+        },
+        {
+          "role": "policy",
+          "official_url": "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-VATGST-c.pdf",
+          "version": "稅項補充",
+          "cert": null,
+          "effective_date": "2022-01-01",
+          "plan_effective_date": null,
+          "checked_at": "2026-12-28",
+          "pages": [
+            1
+          ],
+          "source_status": "matches-current-official-link",
+          "sha256": "99985bd566d386739aa43dc97c2e87473e71ed00d3577e96286d0333007c500c"
+        }
+      ]
+    }
+  },
+  "navigation_scope": "可含銀行、政府、承保人或其他渠道，未涵蓋全部文件。索引可能來自快取，並非重新下載原件。",
+  "navigation_observations": {
+    "https://www.bluecross.com.hk/ch/HomeSafe-Protection-Insurance/Application": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/lovepet/Application": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/MaidSafe-Insurance/Application": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/Personal-Accident-Insurance/Application": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/Travel-Smart/Application": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.axa.com.hk/zh/car-insurance-protection": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.hk.cntaiping.com/product/110763.html": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.generali.com.hk/ZH_HK/accident-and-hospital-care/personal-accident-insurance-plan": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.zurich.com.hk/zh-hk/products/home/breezy-home-insurance-plan-householder": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.zurich.com.hk/zh-hk/products/home/helpersafe-insurance-plan": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.zurich.com.hk/en/products/home/helpersafe-insurance-plan": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.generali.com.hk/ZH_HK/home-and-domestic-helper/domestic-helper-insurance": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.zurich.com.hk/zh-hk/products/accident-and-health/critical-illness/zurich-care-critical-illness-insurance-plan": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.zurich.com.hk/zh-hk/products/term-life/zurich-term-life-insurance-plan": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.zurich.com.hk/zh-hk/products/travel/getzgoplus": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://info.zurich.com.hk/policy/TSP-002-08-2026-1.pdf": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://tplhk.cntaiping.com/products/105340.html": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://tplhk.cntaiping.com/products/105341.html": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://tplhk.cntaiping.com/upload/cms/tplhk/202309/12161922isv5.pdf": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.personal.allianz.com.hk/tc/travel-insurance-quote": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.blue.com.hk/en/wecare-109-refundable-critical-illness-insurance-plan": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.blue.com.hk/online/publish/hk/product/f2376f77e8814838a607aad403d8b465.html": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.blue.com.hk/en/wecare-term-life-protection-plan-3": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.bluecross.com.hk/ch/CareForYou-VHIS-Flexi/Information": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/CareForYou-VHIS-Standard/Information": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/CareForYou-VHIS-Super-Flexi/Information": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/Dynasty-VHIS/Information": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/VHIS/Comparison/InformationCompare": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/VHIS/love-yourself-vhis/Information": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.bluecross.com.hk/ch/SmartProDrive-Insurance/Application": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.generali.com.hk/ZH_HK/life-protection/lion-master-term-life-plan": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.generali.com.hk/ZH_HK/critical-illness-protection/lionguardian-plusone": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.generali.com.hk/ZH_HK/travel-and-study-aboard/bravo-travel-protector": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Asia/download/TC/2021/ICBC_APH_leaflet.pdf": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.cntaiping.com/upload/cms/hk/202406/13154033o5ao.pdf": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.hk.cntaiping.com/product/110856.html": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.hk.cntaiping.com/": {
+      "checked_at": "2026-12-29",
+      "result": "未讀到正文"
+    },
+    "https://www.ia.org.hk/tc/supervision/reg_insurers_lloyd/register_of_authorized_insurers.html": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.qbe.com/hk/zh-hk/personal-insurance/domestic-helper": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://hk-customer.qbe.com/home/partner/0000300/campaign/qbehome/lang/zh": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://hk-customer.qbe.com/motor/partner/MOTORDIR/lang/ZH": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://secure2.wli.com.hk/insurance/publish/shopMall/tc/vhisDetail.html?refco=WL-PG": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.wli.com.hk/productWellProtectVHISF.jhtml": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.wli.com.hk/productWellProtectVHISS.jhtml": {
+      "checked_at": "2026-12-29",
+      "result": "工具無法開啟"
+    },
+    "https://www.yflife.com/tc/product/health/vhis-hongkong/": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-medical-plan/": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-plus-medical-plan/": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-prestige-medical-plan/": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.yflife.com/tc/product/health/vhis-hongkong/taxvantage-primechoice-medical-plan/": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.zurich.com.hk/zh-hk/products/accident-and-health/zurich-vhis-series": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    },
+    "https://www.vhis.gov.hk/doc/certifiedplan/fp/F00036/F00036-01-000-02-PlanDoc-c.pdf": {
+      "checked_at": "2026-12-29",
+      "result": "可讀到索引內容"
+    }
+  }
+}

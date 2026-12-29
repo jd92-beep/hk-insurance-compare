@@ -106,7 +106,7 @@ export function scrollToCitation(num: number): void {
   else window.setTimeout(doScroll, 120);
 }
 
-/** 頁碼顯示：有頁碼 →「第 N 頁」，null →「官方網頁」 */
+/** 頁碼顯示：有頁碼 →「第 N 頁」，null →「網頁資料」 */
 export function pageLabel(page: number | null): string {
-  return page === null ? "官方網頁" : `第 ${page} 頁`;
+  return page === null ? "網頁資料" : `第 ${page} 頁`;
 }

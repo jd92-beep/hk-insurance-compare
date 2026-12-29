@@ -84,7 +84,7 @@ export default function PremiumSection({
           <p role="note" className="mt-3 text-sm text-ink-soft">產品資料尚未完成逐項核實；以下為站內保費資料，請向保險公司核對現行金額及條件。</p>
         )}
 
-        <PremiumExample product={exampleSource} tier={scopeName} />
+        <PremiumExample product={exampleSource} tier={scopeName} showHistory />
         {!repeatedTariff && (premiumRange || (scopeName && !hasScopedPremium)) && (
           <PremiumText product={exampleSource} className="mt-4 font-sans text-[18px] font-medium leading-[1.7] text-ink"
             text={premiumRange || "暫未有可確認屬於呢個計劃嘅公開保費。"} />

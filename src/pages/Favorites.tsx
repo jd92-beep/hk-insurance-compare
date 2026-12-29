@@ -25,7 +25,7 @@ import {
 import { useFavorites } from "@/providers/FavoritesProvider";
 import { useCompare, COMPARE_LIMIT } from "@/providers/CompareProvider";
 import { usePolicySet } from "@/hooks/use-policy-set";
-import { purchaseUrl } from "@/lib/product-availability";
+import { canOfferComparison, isReferenceOnlyProduct, purchaseUrl } from "@/lib/product-availability";
 import { quotePathway } from "@/lib/quote-pathway";
 import { getInsurerColor } from "@/lib/insurer-colors";
 import { DEFAULT_CATEGORIES } from "@/lib/categories";
@@ -100,12 +100,14 @@ export default function Favorites() {
     return favoriteProducts.filter((p) => p.category === activeCategory);
   }, [favoriteProducts, activeCategory]);
 
-  // 一鍵加入比較
+  // Exclude duplicate/unknown records before limiting the selection. An old
+  // saved comparison can still be read and its entries removed individually.
+  const eligible = filteredProducts.filter(canOfferComparison);
+  const batch = eligible.slice(0, COMPARE_LIMIT);
   const handleAddAllToCompare = () => {
-    if (filteredProducts.length === 0) return;
-    const canAdd = filteredProducts.slice(0, COMPARE_LIMIT);
-    compare.replace(canAdd.map((p) => p.id));
-    toastCompareToggle(`${canAdd.length} 份最愛計劃`, true);
+    if (!batch.length) return;
+    compare.replace(batch.map((p) => p.id));
+    toastCompareToggle(`${batch.length} 份最愛計劃`, true);
   };
 
   return (
@@ -139,12 +141,15 @@ export default function Favorites() {
               <button
                 type="button"
                 onClick={handleAddAllToCompare}
-                disabled={filteredProducts.length === 0}
+                disabled={!batch.length}
                 className="inline-flex min-h-11 items-center gap-1.5 rounded-xl bg-jade px-4 text-sm font-bold text-paper transition-colors hover:bg-ink disabled:opacity-50"
               >
                 <Scale size={16} aria-hidden="true" />
-                一鍵加入比較（前 {Math.min(filteredProducts.length, COMPARE_LIMIT)} 份）
+                {batch.length ? `一鍵加入比較（前 ${batch.length} 份）` : "未有可加入比較嘅計劃"}
               </button>
+              {eligible.length < filteredProducts.length && (
+                <span className="text-sm text-ink-soft">身份待核或重複記錄唔會加入比較。</span>
+              )}
               <AlertDialog>
                 <AlertDialogTrigger className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-3 text-sm font-bold text-ink-soft transition-colors hover:bg-red-wash hover:text-red">
                   <Trash2 size={16} aria-hidden="true" />清空所有
@@ -341,7 +346,7 @@ export default function Favorites() {
                           >
                             睇計劃詳情
                           </Link>
-                          <button
+                          {isCompared || canOfferComparison(product) ? <button
                             type="button"
                             onClick={(e) => {
                               e.stopPropagation();
@@ -359,12 +364,16 @@ export default function Favorites() {
                             )}
                           >
                             <Scale size={13} />
-                            <span>{isCompared ? "已加入比較" : "加入比較"}</span>
-                          </button>
+                            <span>{isCompared ? "移出比較" : "加入比較"}</span>
+                          </button> : (
+                            <span className="flex items-center justify-center text-sm text-ink-soft">
+                              {product.canonical_product_id ? "重複記錄" : "產品身份待核"}
+                            </span>
+                          )}
                         </div>
 
                         {/* 官方投保 / 報價 */}
-                        {!hideUnavailablePremium(product) && (product.plan_official_urls ? (
+                        {!hideUnavailablePremium(product) && !isReferenceOnlyProduct(product) && (product.plan_official_urls ? (
                           <Link to={detailHref + "#pd-tiers"} className="inline-flex min-h-11 items-center justify-center font-bold text-jade underline">
                             分計劃睇官網
                           </Link>

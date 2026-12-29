@@ -36,7 +36,12 @@
           "conditions": "2026年12月29日起，未輸入優惠碼，首年官網顯示總額。60歲顯示未找到符合要求的產品，沒有報價。59歲出價不代表滿60歲後仍受保。非續保價或承保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/accident/quote",
           "rows": 2,
-          "sha256": "9458ecdc9393e2838a02454811c486cfafa3869556489ecc4ff8d65189cd4650"
+          "sha256": "9458ecdc9393e2838a02454811c486cfafa3869556489ecc4ff8d65189cd4650",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -46,7 +51,12 @@
           "conditions": "2026年12月29日起，未輸入優惠碼，首年官網顯示總額。畫面列兩份成人計劃合計，原價 A／B 分別 HK$2,370／4,620，非家庭計劃。非續保價或承保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/accident/quote",
           "rows": 2,
-          "sha256": "94af356c1f80607acf19d4bfb4646215c06c02cd0858dc64abed8eb53312ee1f"
+          "sha256": "94af356c1f80607acf19d4bfb4646215c06c02cd0858dc64abed8eb53312ee1f",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[2]",
@@ -56,7 +66,12 @@
           "conditions": "2026年12月29日起，未輸入優惠碼，首年官網顯示總額。家庭原價同為 HK$3,440，輸入1–2名和3–8名子女所得折後總額不同。官網未說明差異成因，請按人數重報。非續保價或承保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/accident/quote",
           "rows": 8,
-          "sha256": "d4809c312e6f4368e11510a737d57338f0d596fbe39402e978a27f215e094bb4"
+          "sha256": "d4809c312e6f4368e11510a737d57338f0d596fbe39402e978a27f215e094bb4",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         }
       ],
       "certifications": {},
@@ -879,6 +894,9 @@
           "fields": [
             "citations[82]",
             "premium_notes",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
+            "premium_trials[2].trialOffer",
             "source_urls[5]"
           ],
           "pages": [],
@@ -1108,7 +1126,12 @@
           "conditions": "2026年12月29日生效，官網顯示的整期報價，無年齡欄，不能分開驗證30及60歲保費。自選2限投保時未滿45歲，60歲不適用。優惠條款寫首年，兩年試算不是續保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/domestichelper-insurance/quote",
           "rows": 14,
-          "sha256": "8152d88f60a3898e52cf9484ea3140056664a0fc206b826716648cf3d818c7fa"
+          "sha256": "8152d88f60a3898e52cf9484ea3140056664a0fc206b826716648cf3d818c7fa",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -1118,7 +1141,12 @@
           "conditions": "2026年12月29日生效，官網顯示的整期報價，無年齡欄，不能分開驗證30及60歲保費。自選2限投保時未滿45歲，60歲不適用。優惠條款寫首年，兩年試算不是續保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/domestichelper-insurance/quote",
           "rows": 14,
-          "sha256": "2f41a78fd665873cff8698dcf4dab24e40b6ed7f0b55b314c01b8a41472e9526"
+          "sha256": "2f41a78fd665873cff8698dcf4dab24e40b6ed7f0b55b314c01b8a41472e9526",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[2]",
@@ -1128,7 +1156,12 @@
           "conditions": "2026年12月29日生效，官網顯示的整期報價，無年齡欄，不能分開驗證30及60歲保費。自選2限投保時未滿45歲，60歲不適用。優惠條款寫首年，兩年試算不是續保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/domestichelper-insurance/quote",
           "rows": 14,
-          "sha256": "9c8c746d30652589c743f60b410064d083a56f7de7adf58808c0425967f3dd7e"
+          "sha256": "9c8c746d30652589c743f60b410064d083a56f7de7adf58808c0425967f3dd7e",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[3]",
@@ -1138,7 +1171,12 @@
           "conditions": "2026年12月29日生效，官網顯示的整期報價，無年齡欄，不能分開驗證30及60歲保費。自選2限投保時未滿45歲，60歲不適用。優惠條款寫首年，兩年試算不是續保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/domestichelper-insurance/quote",
           "rows": 14,
-          "sha256": "934dfc1531d3fcd420c8a405b7f3e513b619e2d36e5e22e0fad8a4fd4fcde688"
+          "sha256": "934dfc1531d3fcd420c8a405b7f3e513b619e2d36e5e22e0fad8a4fd4fcde688",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         }
       ],
       "certifications": {},
@@ -2212,6 +2250,10 @@
             "citations[112]",
             "citations[113]",
             "citations[114]",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
+            "premium_trials[2].trialOffer",
+            "premium_trials[3].trialOffer",
             "promo",
             "source_urls[6]"
           ],
@@ -2430,7 +2472,12 @@
           "conditions": "2026年12月29日起，多層住宅大廈，樓宇結構投保額為零。按少於50年樓齡試算，表單選「50年或以下」。首年55折，以官網實際顯示金額為準。優惠截至2026年12月31日，無投保人年齡欄，非續保價或承保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/home-insurance/quote",
           "rows": 10,
-          "sha256": "fc1278b5a9789110f8d4fc0ebd803f1c7893f206a1ea3dbd2ae9bd4bd9fde068"
+          "sha256": "fc1278b5a9789110f8d4fc0ebd803f1c7893f206a1ea3dbd2ae9bd4bd9fde068",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -2440,7 +2487,12 @@
           "conditions": "2026年12月29日起，多層住宅大廈，樓宇結構投保額為零。按少於50年樓齡試算，表單選「50年或以下」。首年55折，以官網實際顯示金額為準。附家傭版較直接以折後全額加0.1%少一至兩仙，畫面未列明計法。優惠截至2026年12月31日，無投保人年齡欄，非續保價或承保承諾。",
           "source": "https://insure.msig.hk/Direct/zh/home-insurance/quote",
           "rows": 10,
-          "sha256": "b086cfe8e3302d850810fb6b4a07ac952758ba231d9f3d93fb69281506ea80bd"
+          "sha256": "b086cfe8e3302d850810fb6b4a07ac952758ba231d9f3d93fb69281506ea80bd",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/zh/promotion/tc_20261201"
+          }
         }
       ],
       "certifications": {},
@@ -3605,6 +3657,8 @@
           "source_status": "external",
           "fields": [
             "citations[64]",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
             "promo",
             "source_urls[6]"
           ],
@@ -9260,7 +9314,12 @@
           "conditions": "2027年1月10至16日，香港出發往亞洲，個人單次，沒有加購自選保障。報價步驟不問年齡，30及60歲不能分開試算。無碼已享基本折扣，有碼為另一次試算，不可再扣。官網另註須加徵費，這裏照列報價畫面，未到結帳確認。",
           "source": "https://insure.msig.hk/direct/zh/travel-insurance",
           "rows": 6,
-          "sha256": "2f49ddd7b32728e9fac3ecdaebfbc6a0ec2085bef6d252112d76e2311eb5e1d0"
+          "sha256": "2f49ddd7b32728e9fac3ecdaebfbc6a0ec2085bef6d252112d76e2311eb5e1d0",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/en/promotion/tc_20261201"
+          }
         },
         {
           "field": "premium_trials[1]",
@@ -9270,7 +9329,12 @@
           "conditions": "2027年1月10日生效，由香港出發來回，個人首年年費，不代表續保費。報價步驟不問年齡，30及60歲不能分開試算。無碼已享基本折扣，有碼為另一次試算，不可再扣。官網另註須加徵費，這裏照列報價畫面，未到結帳確認。",
           "source": "https://insure.msig.hk/direct/zh/travel-insurance",
           "rows": 6,
-          "sha256": "c4847cd629447a6b26574159c3ee33d0b4482dd19c2cfa2aad4948d5dff4a53b"
+          "sha256": "c4847cd629447a6b26574159c3ee33d0b4482dd19c2cfa2aad4948d5dff4a53b",
+          "trial_offer": {
+            "valid_until": "2026-12-31",
+            "deadline_type": "promotion",
+            "source": "https://insure.msig.hk/Direct/en/promotion/tc_20261201"
+          }
         }
       ],
       "certifications": {},
@@ -11488,6 +11552,8 @@
           "source_status": "external",
           "fields": [
             "citations[87]",
+            "premium_trials[0].trialOffer",
+            "premium_trials[1].trialOffer",
             "promo",
             "source_urls[6]"
           ],

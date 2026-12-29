@@ -31,7 +31,15 @@ export interface PremiumSample {
   /** Inclusive HK end date for a displayed group offer. Not a per-person price. */
   groupOfferUntil?: string;
   /** The observed calculator result includes a dated offer. Never carry it into a later quote. */
-  trialOffer?: { validUntil: string; source: string; deadlineType?: "promotion" };
+  trialOffer?: {
+    validUntil: string;
+    source: string;
+    deadlineType?: "promotion";
+    /** One specific offer in a PDF that may contain several different periods. */
+    evidence?: string;
+  };
+  /** Discounted calculator result or listed price without a confirmed offer window. Product page history only. */
+  observationOnly?: true;
   /** A worked example in a brochure, not a general premium schedule. */
   illustration?: true;
   method: "official-calculator" | "published-table" | "form-default" | "official-display";
@@ -46,6 +54,8 @@ export interface PremiumSample {
     tier?: string;
     /** A verified extra duration/household in the rate grid, not a headline comparison price. */
     tariffOnly?: true;
+    /** Discounted cell next to an undiscounted price in the same printed table. */
+    tableOffer?: { validUntil: string; source: string };
     /** When a variant uses its own official quotation page. */
     source?: string;
     /** Reviewed PDF rows, keyed by the evidence version rather than a mutable array index. */

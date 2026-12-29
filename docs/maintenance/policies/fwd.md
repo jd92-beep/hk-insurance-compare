@@ -26,7 +26,7 @@
 | [F00072 · 醫家保醫療計劃](#policy-medical-fwd) | 2026-12-16 | 2026-12-16 | 2026-12-28 | 名冊在列<br>名冊已覆核，見限制 |
 | [S00036 · 確衛您醫療計劃](#policy-medical-fwd) | 2026-02-02 | 2026-02-02 | 2026-12-28 | 名冊在列<br>名冊已覆核，見限制 |
 | [智駕保Plus汽車保險（FWD 分銷）](#policy-motor-fwd)<br>條款版本：Additional Electric Vehicle Benefits（未印版日）、VPBP.2023.04<br>小冊子版本：VPFP.B.2024.07、MOT.HZMB.B.2024.001 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
-| [毛孩寵物保（富衛金融代理／保特保險承保）](#policy-pet-fwd)<br>條款版本：PET.2023.06<br>小冊子版本：PET.B.2024.05 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
+| [毛孩寵物保（富衛金融代理／保特保險承保）](#policy-pet-fwd)<br>條款版本：PET.2023.06<br>小冊子版本：PET.B.2024.05 | 未列明 | — | 2026-12-29 | 已覆核，見限制 |
 | [富衛「智員善」智．升補充醫療計劃](#policy-topup-fwd-supplementary)<br>條款版本：LBC EBMS V072026H<br>小冊子版本：EBeyond_EN (2026_0924) | 未列明 | 2026-07-06 | 2026-12-28 | 已覆核，見限制 |
 | [自寫意旅遊保（富衛金融代理／保特保險承保）](#policy-travel-fwd)<br>條款版本：TMT.2026.003、TMT(C).2026.003 等 3 項，詳見 JSON<br>小冊子版本：TMT.B.2026.003、TMT.B.2026.003 · 6頁 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
 
@@ -127,7 +127,7 @@
 | 優惠條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt6ae90c77cb63b6db/6a954bc48936818a253dd42f/tnc_helpercare_FLHPC10.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/helper-care-insurance/) | 文件版本：FLHPC10- 指定後綴；富衛頁列至2026-12-31<br>文件生效：未列明<br>優惠條款英文p3，預填FLHPC10D格式不同仍出價，不能保證優惠。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[47]、citations[48]、citations[49]、citations[74] 等 7 項，詳見 JSON<br>頁：3 |
 | 即時試算<br>— | [外部來源](https://ecommerce.bolttechinsurance.hk/zh-hk/domestic-helper-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=FLHPC10D) | 文件版本：2026-12-24 兩年期及一年期試算<br>文件生效：未列明<br>菲籍新保30歲及當日滿60歲，按整期列價，含及清空預填碼共8格。 | 查閱：2026-12-24<br>外部來源 | 欄位：premium_sample、premium_trials[0]、source_urls[1]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.fdh.labour.gov.hk/tc/employer_corner.html) | 文件版本：勞工處外籍家庭傭工僱主專區 · 醫療安排<br>文件生效：未列明<br>法定及合約責任有別於保險賠償額。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[16]、citations[61]、citations[62]、citations[63] 等 10 項，詳見 JSON<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/helper-care-insurance/) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[15]、citations[50]、key_terms[0]、official_buy_url 等 6 項，詳見 JSON<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/helper-care-insurance/) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[15]、citations[50]、key_terms[0]、official_buy_url 等 7 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/helper-care-insurance/en/) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[2]<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.labour.gov.hk/tc/faq/cap282b_whole.htm) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：citations[65]、citations[73]、key_terms[15]、source_urls[7]<br>頁：— |
 
@@ -244,7 +244,7 @@
 | 小冊子<br>— | [官方文件](https://bolttechinsurance.hk/brochure/EasyHomeCare.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/easy-home-insurance/) | 文件版本：AHEP.B.2024.04<br>文件生效：未列明<br>易安心家居保 p2、3 額度及未含徵費年費；p4 樓高樓齡問卷。中文摘要的60日不作全面不保。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[15]、citations[16]、citations[25]、citations[2] 等 23 項，詳見 JSON<br>頁：2、3、4 |
 | 優惠條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blt69eeaee1399741fb/64d4c71657aef9409f41f370/tnc_easyhomecare_ehome10.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/easy-home-insurance/) | 文件版本：EHOME10<br>文件生效：未列明<br>富衛保特指定新保首年9折；日期另查網頁。p3 列按折前計徵費，與試算相差0.04港元，勿覆寫實收。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[41]、citations[42]、citations[43]、citations[60] 等 8 項，詳見 JSON<br>頁：3 |
 | 即時試算<br>— | [外部來源](https://ecommerce.bolttechinsurance.hk/zh-hk/easy-home-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=EHOME10) | 文件版本：易安心線上試算（富衛轉介）<br>文件生效：未列明<br>樓高5層或以上、樓齡不超35年、實用至1000呎四組示例。租戶裝修頁列每年10萬、冊p2每件10萬，非兩個獨立上限。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[17]、citations[9]、coverage[7]、key_terms[2] 等 7 項，詳見 JSON<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/easy-home-insurance/) | 文件版本：富衛金融代理易安心家居保<br>文件生效：未列明<br>2026-12-24官網列優惠至12月31日。搜尋快取曾列11月30日；日後須重看。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[44]、official_buy_url、premium_notes、source_urls[0]<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/easy-home-insurance/) | 文件版本：富衛金融代理易安心家居保<br>文件生效：未列明<br>2026-12-24官網列優惠至12月31日。搜尋快取曾列11月30日；日後須重看。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[44]、official_buy_url、premium_notes、premium_trials[0].trialOffer 等 5 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/easy-home-insurance/en) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[2]<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](fwd.json) · [返回一覽](#一眼查版本)
@@ -569,7 +569,7 @@
 ## 毛孩寵物保（富衛金融代理／保特保險承保）
 
 - 產品 ID：`pet-fwd` · 類別：pet
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-28
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-29
 - 產品版本：保單 PET.2023.06；手冊 PET.B.2024.05（版本代碼不等於生效日）
 - 官方產品頁：[來源 1](https://www.fwd.com.hk/online-insurance/pets-insurance/)
 - [premium_sample](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) · 2026-12-28 · 美國短毛貓一隻 · 年繳 · 不加購 · 清空預填優惠碼（24 行；假設詳見 JSON）
@@ -578,7 +578,7 @@
 
 **本次變更**
 
-- 核實富衛金融代理、保特承保，同版保單PET.2023.06、費表PET.B.2024.05及20PET。逐級保留共保、限額、索償時限與除外。兩入口同列12月24日實測無碼24格及折扣9格。 保特承保、富衛代理：重取同一冊子、保單及優惠條款，核對三份雜湊及兩入口。逐項對齊第1E項、計劃3共用額、每宗共保、多寵物折扣，修正錯連下一列號碼的選區。 2026-12-28：同一份保特毛孩寵物保，富衛代理入口同步同渠道條款、證據及33格試算，非另一份保障或另一次公司覆核。 2026-12-28：因外站松鼠狗限額與手冊不同，另實試1歲松鼠狗三個級別，確認計劃3醫療表額與手冊相同。 2026-12-28：按富衛網頁及20PET細則為優惠試算獨立設限，香港時間2026年12月31日後隱藏優惠試算，不隱藏無碼例子。 2026-12-28：代理及承保兩入口按同版PET.2023.06補明具司法管轄權的香港法院判決限制，核對戰爭、恐怖行為、核責任及制裁除外。
+- 核實富衛金融代理、保特承保，同版保單PET.2023.06、費表PET.B.2024.05及20PET。逐級保留共保、限額、索償時限與除外。兩入口同列12月24日實測無碼24格及折扣9格。 保特承保、富衛代理：重取同一冊子、保單及優惠條款，核對三份雜湊及兩入口。逐項對齊第1E項、計劃3共用額、每宗共保、多寵物折扣，修正錯連下一列號碼的選區。 2026-12-28：同一份保特毛孩寵物保，富衛代理入口同步同渠道條款、證據及33格試算，非另一份保障或另一次公司覆核。 2026-12-28：因外站松鼠狗限額與手冊不同，另實試1歲松鼠狗三個級別，確認計劃3醫療表額與手冊相同。 2026-12-28：按富衛網頁及20PET細則為優惠試算獨立設限，香港時間2026年12月31日後隱藏優惠試算，不隱藏無碼例子。 2026-12-28：代理及承保兩入口按同版PET.2023.06補明具司法管轄權的香港法院判決限制，核對戰爭、恐怖行為、核責任及制裁除外。 2026-12-29：20PET 的12月31日優惠期限取自富衛產品公告；細則另列資格及取消安排，未據此推定須於優惠截止日前生效。
 
 **限制及待確認**
 
@@ -592,7 +592,7 @@
 | 小冊子<br>— | [官方文件](https://bolttechinsurance.hk/brochure/PetInsurance.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：PET.B.2024.05<br>文件生效：未列明<br>富衛金融分銷。第3頁年繳表未列費率生效日。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[1]、citations[23]、citations[24]、citations[25] 等 48 項，詳見 JSON<br>頁：3、4 |
 | 優惠條款<br>— | [官方文件](https://www.fwd.com.hk/images/v3/assets/blt563fac53dd3a847c/blta5a6898949266ceb/64cb889670c326b1df78768f/tnc_petcare_20pet.pdf)<br>[來源頁](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：20PET<br>文件生效：未列明<br>推廣期另核對富衛網頁，2026-12-24再核列至2026-12-31；不是保單版本。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[33]、citations[34]、citations[35]、citations[67] 等 8 項，詳見 JSON<br>頁：3 |
 | 即時試算<br>— | [外部來源](https://ecommerce.bolttechinsurance.hk/zh-hk/pet-insurance?utm_source=ifwd&utm_term=buynowbutton&pc=20PET) | 文件版本：保特網上試算（富衛分銷入口）<br>文件生效：未列明<br>2026-12-24 生效，單一美國短毛貓，不加購。8歲雖有手冊表價，2018-11和2018-12無網上報價；不能推斷所有渠道均拒保。重新試算時分開預填碼及清空兩組。 | 查閱：2026-12-24<br>外部來源 | 欄位：premium_sample、premium_trials[0]、premium_trials[1]、source_urls[1]<br>頁：— |
-| 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：毛孩寵物保富衛分銷頁／20PET<br>文件生效：未列明<br>保特香港承保。12月24日兩入口再核，20PET 網頁列優惠至2026-12-31，另查同頁最新推廣條款。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[37]、citations[64]、key_terms[13]、official_buy_url 等 6 項，詳見 JSON<br>頁：— |
+| 網頁<br>— | [外部來源](https://www.fwd.com.hk/online-insurance/pets-insurance/) | 文件版本：毛孩寵物保富衛分銷頁／20PET<br>文件生效：未列明<br>保特香港承保。12月24日兩入口再核，20PET 網頁列優惠至2026-12-31，另查同頁最新推廣條款。 | 查閱：2026-12-24<br>外部來源 | 欄位：citations[37]、citations[64]、key_terms[13]、official_buy_url 等 7 項，詳見 JSON<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](fwd.json) · [返回一覽](#一眼查版本)
 

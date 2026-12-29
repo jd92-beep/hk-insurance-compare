@@ -11,7 +11,7 @@
 | 產品／認可編號 | 條款或認可版本生效 | 費率生效 | 覆核日 | 狀態 |
 | --- | --- | --- | --- | --- |
 | [我的家居保險](#policy-home-chubb)<br>條款版本：中介存檔 · 09/2022（適用性待確認）<br>小冊子版本：MyHomeGuard 代理版 · 10/2022 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
-| [安達旅遊保險 TravelWell（單次／全年）](#policy-travel-chubb)<br>條款版本：HKTPA · 08/2025、HKTPS · 08/2025 | 未列明 | — | 2026-12-28 | 已覆核，見限制 |
+| [安達旅遊保險 TravelWell（單次／全年）](#policy-travel-chubb)<br>條款版本：HKTPA · 08/2025、HKTPS · 08/2025 | 未列明 | — | 2026-12-29 | 已覆核，見限制 |
 
 <a id="policy-home-chubb"></a>
 
@@ -52,7 +52,7 @@
 ## 安達旅遊保險 TravelWell（單次／全年）
 
 - 產品 ID：`travel-chubb` · 類別：travel
-- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-28
+- 狀態：active · 已覆核，見限制 · 覆核日：2026-12-29
 - 產品版本：安達香港 TravelWell 單次 HKTPS、全年 HKTPA 均為08/2025印行；個別保障期按保單資料頁及批單。
 - 官方產品頁：[來源 1](https://buy.chubbtravelinsurance.com/travelwellhk)
 - [premium_sample](https://buy.chubbtravelinsurance.com/travelwellhk) · 2026-12-26 · 單次旅程 · 2027年1月 · 0–64歲一人（日期含首尾兩日）（18 行；假設詳見 JSON）
@@ -62,7 +62,7 @@
 
 **本次變更**
 
-- 追蹤 TravelWell 香港專用報價，修正混用其他產品及環球郵輪上限；8個級別、140項保障，逐級列明延誤擇一、A(c)額外20%及限制。核對08/2025 HKTPS、HKTPA及261個PDF定位，官網試算日本、澳門、英國、郵輪與全年連徵費優惠價。 官網再取HKTPS及HKTPA與08/2025鏡像逐檔一致。分清全年A(d)正文及異文表格，補F至H節各級24小時通報起點、書面報告、折舊及授權修理、合併限額、同事故行李延誤及外地補證限制。 2026-12-26 安達TravelWell官方匿名試算14組，重新按級別對應34個費額。單次日本／澳門／英國、郵輪及全年均為當日折後連徵費，30／60只代表同一組別，不當作即時定價。 全年保單重複投保第22頁：不承擔保障的一份無息退費，不把這句誤作缺漏提示。重驗三個全年計劃及單次分頁隔離。 單次、郵輪及全年三張承保表的140行均固定至該行項目與限額，補明B醫療、D住院現金、F個人財物及O家居的列標，分開傷病覆診(i)／(ii)，不再採用相機分項、頁面總標或別行作定位。 2026-12-28：核對8個級別140行共367個限額及適用狀態。補充醫療合計、救援通知、燒傷比例、返港再住院、證件、取消及縮短、延誤互斥、車保、爆竊及郵輪合計限制。
+- 追蹤 TravelWell 香港專用報價，修正混用其他產品及環球郵輪上限；8個級別、140項保障，逐級列明延誤擇一、A(c)額外20%及限制。核對08/2025 HKTPS、HKTPA及261個PDF定位，官網試算日本、澳門、英國、郵輪與全年連徵費優惠價。 官網再取HKTPS及HKTPA與08/2025鏡像逐檔一致。分清全年A(d)正文及異文表格，補F至H節各級24小時通報起點、書面報告、折舊及授權修理、合併限額、同事故行李延誤及外地補證限制。 2026-12-26 安達TravelWell官方匿名試算14組，重新按級別對應34個費額。單次日本／澳門／英國、郵輪及全年均為當日折後連徵費，30／60只代表同一組別，不當作即時定價。 全年保單重複投保第22頁：不承擔保障的一份無息退費，不把這句誤作缺漏提示。重驗三個全年計劃及單次分頁隔離。 單次、郵輪及全年三張承保表的140行均固定至該行項目與限額，補明B醫療、D住院現金、F個人財物及O家居的列標，分開傷病覆診(i)／(ii)，不再採用相機分項、頁面總標或別行作定位。 2026-12-28：核對8個級別140行共367個限額及適用狀態。補充醫療合計、救援通知、燒傷比例、返港再住院、證件、取消及縮短、延誤互斥、車保、爆竊及郵輪合計限制。 2026-12-29：對照安達 TravelWell 直銷頁，12月26日單次及全年試算只對應12月10至29日優惠。屆滿後不再用作保費例子，不推算折前價格。
 
 **限制及待確認**
 
@@ -76,6 +76,6 @@
 | 條款<br>— | [官方文件](https://edocs.chubbtravelinsurance.com/app/documents/alias/HKTPS_PW_EN/download)<br>[來源頁](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html) | 文件版本：HKTPS · 08/2025<br>文件生效：未列明<br>TravelWell 單次保單印行月份，非旅程或個別保單生效日。普通、廣東及澳門、郵輪分列。 | 查閱：2026-12-28<br>核對時與官網相符 | 欄位：citations[0]、citations[100]、citations[102]、citations[103] 等 423 項，詳見 JSON<br>頁：3、4、5、6 等 32 項，詳見 JSON |
 | 網頁<br>— | [外部來源](https://buy.chubbtravelinsurance.com/travelwellhk) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：official_buy_url、premium_sample、premium_trials[0]、premium_trials[1] 等 6 項，詳見 JSON<br>頁：— |
 | 網頁<br>— | [外部來源](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-en/home/learn/our-products/what-is-covered.html) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[2]<br>頁：— |
-| 網頁<br>— | [外部來源](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：source_urls[1]<br>頁：— |
+| 網頁<br>— | [外部來源](https://hktravelwell.chubbtravelinsurance.com/travelwell/hk-zh/home.html) | 文件版本：未列明<br>文件生效：未列明 | 查閱：未列明<br>外部來源 | 欄位：premium_sample.trialOffer、premium_trials[0].trialOffer、premium_trials[1].trialOffer、premium_trials[2].trialOffer 等 5 項，詳見 JSON<br>頁：— |
 
 完整欄位、本機路徑及 SHA-256 請查看[本公司 JSON](chubb.json) · [返回一覽](#一眼查版本)

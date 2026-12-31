@@ -207,7 +207,7 @@ export default function Documents() {
       <HarbourBanner scene="documents" compact>
         <Breadcrumbs items={[{ label: "首頁", to: "/" }, { label: "PDF 中心" }]} />
         <h1>核對保單原文</h1>
-        <p>{officialOnly ? "揀一項保障或條款，查看已收錄摘錄及來源；選擇相同版本 PDF 後可定位。最新版本請向官方核對。" : "揀一項保障或條款，對照文件同頁碼。有已核對摘錄嘅文件會跳到高亮位置。最新版本請向官方核對。"}</p>
+        <p>{officialOnly ? "揀一項條款，有鏡像嘅文件會自動打開指定頁，標示已核對嘅原文。未能載入時，可選擇相同版本嘅本機檔案。" : "揀一項保障或條款，對照文件同頁碼。有已核對摘錄嘅文件會跳到高亮位置。最新版本請向官方核對。"}</p>
         <button
           type="button"
           onClick={() => setReplayTour((n) => n + 1)}

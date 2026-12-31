@@ -20,22 +20,62 @@ export async function loadVerifiedPdf(url: string, signal: AbortSignal): Promise
   if (!expected) throw new Error("此文件未列入本站版本清單，請使用來源原檔核對。");
   signal.throwIfAborted();
   const response = await fetch(url, {signal, mode:"same-origin", credentials:"same-origin", redirect:"error"});
-  if (!response.ok || !response.body) throw new Error("未能下載 PDF，請使用原檔連結或稍後重試。");
-  if (Number(response.headers.get("content-length")) > MAX_PDF_BYTES) {
-    await response.body.cancel(); throw new Error("PDF 超出安全閱讀大小，請使用原檔連結。");
+  return readVerifiedPdf(response, expected, signal);
+}
+
+// A trusted deployment setting, never a host or file name supplied by a link.
+// An empty setting uses a same-site mirror (including local static previews).
+export function mirrorPdfUrl(key: string): string | null {
+  const hash = mirroredPdfHash(key);
+  if (!hash) return null;
+  const origin = import.meta.env?.VITE_PDF_MIRROR_ORIGIN || "";
+  if (origin && !/^https:\/\/[a-z0-9.-]+$|^http:\/\/127\.0\.0\.1:\d+$/.test(origin)) return null;
+  return origin + "/policy-mirror/v1/" + hash + ".bin";
+}
+
+export async function loadMirrorPdf(key: string, signal: AbortSignal): Promise<Uint8Array<ArrayBuffer>> {
+  const url = mirrorPdfUrl(key);
+  const expected = mirroredPdfHash(key);
+  if (!url || !expected) throw new Error("未有可核對嘅 PDF 鏡像。");
+  const get = (part: string) => {
+    signal.throwIfAborted();
+    return fetch(part, { signal, mode: "cors", credentials: "omit", referrerPolicy: "no-referrer", redirect: "error" });
+  };
+  const response = await get(url);
+  // Large editions span two static assets. The server cannot choose a new
+  // destination; only the deterministic suffix below can be requested.
+  if (response.headers.get("X-PDF-Parts") === "2") {
+    return readVerifiedPdf(response, expected, signal, () => get(url + ".tail"));
   }
-  const reader = response.body.getReader(); const chunks: Uint8Array[] = []; let total = 0;
-  try {
-    while (true) {
-      signal.throwIfAborted();
-      const {done,value} = await reader.read();
-      if (done) break;
-      total += value.byteLength;
-      if (total > MAX_PDF_BYTES) throw new Error("PDF 超出安全閱讀大小，請使用原檔連結。");
-      chunks.push(value);
+  return readVerifiedPdf(response, expected, signal);
+}
+
+async function readVerifiedPdf(first: Response, expected: string, signal: AbortSignal, tail?: () => Promise<Response>) {
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  async function append(response: Response) {
+    if (!response.ok || !response.body || response.headers.get("content-type")?.includes("text/html")) {
+      await response.body?.cancel();
+      throw new Error("未能下載 PDF，請使用原檔連結或稍後重試。");
     }
-  } catch (error) { await reader.cancel().catch(() => {}); throw error; }
-  finally { reader.releaseLock(); }
+    if (Number(response.headers.get("content-length")) > MAX_PDF_BYTES - total) {
+      await response.body.cancel(); throw new Error("PDF 超出安全閱讀大小，請使用原檔連結。");
+    }
+    const reader = response.body.getReader();
+    try {
+      while (true) {
+        signal.throwIfAborted();
+        const {done,value} = await reader.read();
+        if (done) break;
+        total += value.byteLength;
+        if (total > MAX_PDF_BYTES) throw new Error("PDF 超出安全閱讀大小，請使用原檔連結。");
+        chunks.push(value);
+      }
+    } catch (error) { await reader.cancel().catch(() => {}); throw error; }
+    finally { reader.releaseLock(); }
+  }
+  await append(first);
+  if (tail) await append(await tail());
   const bytes = new Uint8Array(total); let offset = 0;
   for (const chunk of chunks) { bytes.set(chunk,offset); offset += chunk.byteLength; }
   signal.throwIfAborted(); await verifyPdfBytes(bytes,expected); signal.throwIfAborted();

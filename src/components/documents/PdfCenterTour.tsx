@@ -10,7 +10,7 @@ export const TOUR_KEY = "pdf-center-tour-v1";
 const STEPS = [
   { id: "picker", title: "① 揀文件", body: "先揀保險類別，再揀保險公司，最後揀產品。搵唔到？用上面嘅快速搜尋。" },
   { id: "entries", title: "② 揀條款", body: officialOnly ? "揀一項保障、條款或來源，查看收錄時的原文及頁碼。" : "揀一項保障、條款或來源。有 PDF 頁碼嘅站內文件會打開指定頁。" },
-  { id: "viewer", title: "③ 對原文", body: officialOnly ? "可先看已收錄摘錄，再到來源下載相同版本並選擇本機 PDF；核對版本後可定位原文。" : "已核對嘅摘錄會喺站內 PDF 高亮。其他來源可開原檔或到官方網站查閱。" },
+  { id: "viewer", title: "③ 對原文", body: officialOnly ? "本站會打開相同版本嘅 PDF 鏡像，跳到指定頁並標示已核對嘅原文。未有鏡像時可查閱摘錄，或下載原檔再揀本機 PDF。" : "已核對嘅摘錄會喺站內 PDF 高亮。其他來源可開原檔或到官方網站查閱。" },
 ] as const;
 
 const PAD = 10;

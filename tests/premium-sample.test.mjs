@@ -211,7 +211,9 @@ test("form without age inputs must not be turned into two age-specific quotes", 
 
 test("Touch Wood: age 55 must not be rendered or linked as a 60-year-old new applicant", () => {
   const p = parseInsuranceData(raw).products.find(p => p.id === "accident-bowtie");
-  const [standard, promotion] = premiumExamples(p);
+  // Check both sides of the Hong Kong expiry, not the machine's current date.
+  const [standard, promotion] = premiumExamples(p, undefined, new Date("2026-12-30T15:59:59.999Z"));
+  assert.deepEqual(premiumExamples(p, undefined, new Date("2026-12-30T16:00:00Z")), [standard]);
   assert.deepEqual(sampleColumns(standard), ["age30", "age55"]);
   assert.deepEqual(sampleColumns(promotion), ["age30", "age55"]);
   assert.deepEqual(standard.rows.map(r => [r.age30, r.age55, r.age60]), [[62, 92, undefined], [48, 63, undefined]]);

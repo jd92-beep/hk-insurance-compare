@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 const base = process.env.PDF_OFFICIAL_UI_BASE;
 const driver = process.env.PDF_UI_PLAYWRIGHT;
 
-test('public document centre: desktop/mobile excerpts, tour focus and stale links without private PDF requests', {skip: !base || !driver}, async () => {
+test('mirror offline: desktop/mobile excerpts, tour focus and stale links without private PDF requests', {skip: !base || !driver}, async () => {
   const {chromium} = await import(driver);
   const browser = await chromium.launch({headless:true});
   try {
@@ -14,6 +14,7 @@ test('public document centre: desktop/mobile excerpts, tour focus and stale link
       page.on('pageerror',error=>errors.push(String(error)));
       await page.route('**/*',route=>{
         const url=route.request().url();
+        if (new URL(url).pathname.startsWith('/policy-mirror/')) return route.abort();
         if (/\/docs\/brochures\/|\/api\/vhis-premium\//.test(url)) unexpected.push(url);
         return url.startsWith(`${base}/`) ? route.continue() : route.abort();
       });

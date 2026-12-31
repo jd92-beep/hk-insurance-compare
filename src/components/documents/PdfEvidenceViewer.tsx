@@ -1,6 +1,6 @@
 import { issuerPageMatch } from "@/lib/issuer-page";
 import { comparisonPdfCopy } from "@/lib/pdf-sources";
-import { loadVerifiedLocalPdf, loadVerifiedPdf, mirroredPdfHash } from "@/lib/pdf-integrity";
+import { mirrorPdfUrl, loadMirrorPdf, loadVerifiedLocalPdf, loadVerifiedPdf, mirroredPdfHash } from "@/lib/pdf-integrity";
 import { pdfViewerError, type PdfViewerError } from "@/lib/pdf-viewer-error";
 import { pdfTextHash, visiblePdfText } from "@/lib/pdf-visible-text";
 import { highlightRegion } from "@/lib/pdf-highlight-region";
@@ -47,8 +47,12 @@ interface ViewerProps {
   showOfficialLink?: boolean;
 }
 
+// Opt-in only. Retain just one successfully verified public file for repeat
+// clicks in this tab. Never persist a file or reuse a PDF.js transfer buffer.
+let remembered: { hash: string; file: File } | undefined;
+
 export default function PdfEvidenceViewer(props: ViewerProps) {
-  return <DocumentSession key={`${props.url}|${!!props.officialOnly}`} {...props} />;
+  return <DocumentSession key={`${props.url}|${!!props.officialOnly}|${!!props.sourcePageOnly}`} {...props} />;
 }
 function DocumentSession({ url, page, quote = "", highlightVerified = false, highlightSegments, scanRegions, coverageHeading, selectionKey,
   toolbarActions, documentMode = false, loadPdfBytes, officialOnly = false, officialUrl, sourcePageOnly = false, showOfficialLink = true }: ViewerProps) {
@@ -56,9 +60,13 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, hig
   const [error, setError] = useState<PdfViewerError | null>(null);
   const [attempt, setAttempt] = useState(0);
   const [zoom, setZoom] = useState(1);
-  const [localFile, setLocalFile] = useState<File | null>(null);
+  const [selection, setSelection] = useState<{ file: File; keep: boolean } | null>(() =>
+    officialOnly && remembered && remembered.hash === mirroredPdfHash(url)
+      ? { file: remembered.file, keep: true } : null);
+  const localFile = selection?.file;
+  const autoLoad = officialOnly && !!mirrorPdfUrl(url);
   useEffect(() => {
-    if (officialOnly && !localFile) return;
+    if (officialOnly && !localFile && !autoLoad) return;
     let active = true;
     const controller = new AbortController();
     let loading: ReturnType<typeof getDocument> | undefined;
@@ -68,20 +76,28 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, hig
       void loading?.destroy().catch(() => {});
     }, 30000);
     const bytesPromise = localFile ? loadVerifiedLocalPdf(localFile, url, controller.signal) :
+      officialOnly ? loadMirrorPdf(url, controller.signal) :
       documentMode && loadPdfBytes ? loadPdfBytes(controller.signal) : loadVerifiedPdf(url, controller.signal);
     bytesPromise.then(async bytes => {
-      const hash = !localFile && documentMode && loadPdfBytes ? await pdfTextHash(bytes) : mirroredPdfHash(url)!;
+      const hash = !officialOnly && !localFile && documentMode && loadPdfBytes ? await pdfTextHash(bytes) : mirroredPdfHash(url)!;
       if (!active || controller.signal.aborted) return;
       const { getDocument } = await import("./pdfjs-runtime");
       if (!active || controller.signal.aborted) return;
       loading = getDocument({ data: bytes, cMapUrl: "/pdfjs/cmaps/", cMapPacked: true, standardFontDataUrl: "/pdfjs/standard_fonts/", wasmUrl: "/pdfjs/wasm/" });
       const doc = await loading.promise;
-      if (active && !controller.signal.aborted) setPdf({ doc, hash });
+      if (active && !controller.signal.aborted) {
+        if (selection?.keep) remembered = { hash, file: selection.file };
+        setPdf({ doc, hash });
+      }
     })
-      .catch((reason: unknown) => { if (active) setError(pdfViewerError(reason, controller.signal.aborted)); })
+      .catch((reason: unknown) => {
+        if (!active) return;
+        if (localFile && remembered?.file === localFile) remembered = undefined;
+        setError(pdfViewerError(reason, controller.signal.aborted));
+      })
       .finally(() => window.clearTimeout(timeout));
     return () => { active = false; window.clearTimeout(timeout); controller.abort(); void loading?.destroy().catch(() => {}); };
-  }, [url, documentMode, loadPdfBytes, attempt, officialOnly, localFile]);
+  }, [url, documentMode, loadPdfBytes, attempt, officialOnly, autoLoad, localFile, selection]);
   const excerptReview: ReviewedExcerpt | undefined = highlightVerified ? {
     source: "", scope: "", checked_at: "",
     ...(Array.isArray(highlightSegments) ? { highlight_segments: highlightSegments as PdfQuoteSegments } :
@@ -92,21 +108,35 @@ function DocumentSession({ url, page, quote = "", highlightVerified = false, hig
   const localOption = <LocalPdfOpen page={page} fragments={fragments} verified={highlightVerified} heading={coverageHeading?.label} reviewedHeading={coverageHeading?.reviewedText} officialUrl={officialUrl}
     issuerReference={officialOnly && sourcePageOnly && highlightVerified ? issuerPageMatch(url, page, mirroredPdfHash(url), selectionKey) : null}
     comparisonCopy={officialOnly && sourcePageOnly && highlightVerified ? comparisonPdfCopy(url, page, mirroredPdfHash(url)) : null}
-    sourcePageOnly={sourcePageOnly} showOfficialLink={showOfficialLink} canVerify={!!mirroredPdfHash(url)} onSelect={file => {
-      setError(null); setPdf(null); setLocalFile(file);
+    sourcePageOnly={sourcePageOnly} showOfficialLink={showOfficialLink} canVerify={!!mirroredPdfHash(url)} onSelect={(file, keep) => {
+      setError(null); setPdf(null); setSelection({ file, keep });
     }} />;
-  if (officialOnly && !localFile && !pdf && !error) return <>{toolbarActions && <PdfToolbar actions={toolbarActions} />}{localOption}</>;
+  if (officialOnly && !autoLoad && !localFile && !pdf && !error) return <>{toolbarActions && <PdfToolbar actions={toolbarActions} />}{localOption}</>;
   if (!pdf || error) return <>
     {toolbarActions && <PdfToolbar actions={toolbarActions} />}
-    {error ? <><div className="p-6">
-      <p role="alert" className="text-red">{error.message}</p>
-      {error.retryable && !officialOnly && !localFile && <button type="button" className="mt-3 min-h-11 rounded-lg border border-line px-4 font-bold text-jade underline"
+    {error ? <><div className="shrink-0 px-4 pt-3 text-sm">
+      <p role="alert" className="text-red">{autoLoad && !localFile && error.retryable
+        ? "暫時載入唔到本站 PDF 鏡像。可重試，或用相同版本嘅本機檔案核對。"
+        : error.message}</p>
+      {error.retryable && !localFile && <button type="button" className="mt-3 min-h-11 rounded-lg border border-line px-4 font-bold text-jade underline"
         onClick={() => { setError(null); setPdf(null); setAttempt(value => value + 1); }}>重試載入 PDF</button>}
-    </div>{localOption}</> : <p role="status" className="p-6 text-ink-soft">{documentMode ? "正在載入 PDF…" : "正在核對 PDF 文件版本…"}</p>}
+    </div>{localOption}</> : autoLoad && !localFile ? <>
+      <div className="min-h-0 overflow-auto p-4" data-lenis-prevent>
+        <p role="status" className="text-sm text-ink-soft">正在核對 PDF 鏡像 · 第 {page} 頁</p>
+        {fragments.length > 0 && <blockquote className="mt-3 whitespace-pre-line break-words border-l-2 border-jade pl-3 text-sm">
+          {fragments.join(" … ")}
+        </blockquote>}
+      </div>
+    </> : <p role="status" className="p-6 text-ink-soft">{documentMode ? "正在載入 PDF…" : "正在核對 PDF 文件版本…"}</p>}
   </>;
   const officialHref = officialOnly && showOfficialLink ? officialPdfHref(officialUrl, page, sourcePageOnly) : null;
-  const selectedActions = officialHref ? <>{toolbarActions}<a href={officialHref} target="_blank" rel="noopener noreferrer"
-    className="inline-flex min-h-11 items-center px-2 font-bold text-jade underline">開啟官方來源</a></> : toolbarActions;
+  const selectedActions = <>{toolbarActions}
+    {selection?.keep && <button type="button" className="min-h-11 px-2 text-jade underline" onClick={() => {
+      if (remembered?.file === selection.file) remembered = undefined;
+      setSelection(null); setPdf(null); setError(null);
+    }}>清除本機檔案記憶</button>}
+    {officialHref && <a href={officialHref} target="_blank" rel="noopener noreferrer"
+    className="inline-flex min-h-11 items-center px-2 font-bold text-jade underline">開啟官方來源</a>}</>;
   return <SelectedReference key={JSON.stringify([selectionKey, page, quote, highlightVerified, highlightSegments, scanRegions, coverageHeading, documentMode])}
     pdf={pdf.doc} hash={pdf.hash} page={page} quote={quote} highlightVerified={highlightVerified} highlightSegments={highlightSegments} scanRegions={scanRegions}
     coverageHeading={coverageHeading} toolbarActions={selectedActions} documentMode={documentMode} zoom={zoom} setZoom={setZoom} />;

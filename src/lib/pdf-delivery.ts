@@ -1,4 +1,5 @@
 // The public build carries reviewed page references, not the private PDF
-// corpus. The dev server can exercise the exact same UI against local files.
+// corpus. Public links point to issuers; the viewer loads a separate,
+// hash-addressed mirror. Private development uses local originals.
 export const officialOnly = import.meta.env?.PROD === true ||
   import.meta.env?.VITE_PDF_DELIVERY === "official";

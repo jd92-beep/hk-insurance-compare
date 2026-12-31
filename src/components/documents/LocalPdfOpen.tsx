@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { officialPdfHref } from "@/lib/local-pdf-source";
 
 export default function LocalPdfOpen({ page, fragments, verified, heading, reviewedHeading, officialUrl, sourcePageOnly, comparisonCopy, issuerReference, showOfficialLink, canVerify, onSelect }: {
@@ -12,8 +13,9 @@ export default function LocalPdfOpen({ page, fragments, verified, heading, revie
   comparisonCopy?: { url: string; checked: string } | null;
   showOfficialLink?: boolean;
   canVerify: boolean;
-  onSelect: (file: File) => void;
+  onSelect: (file: File, keep: boolean) => void;
 }) {
+  const [keep, setKeep] = useState(false);
   const href = officialPdfHref(officialUrl, page, sourcePageOnly);
   const publisher = comparisonCopy && new URL(comparisonCopy.url).hostname;
   const isMoneyHero = publisher === "mhgprod.blob.core.windows.net";
@@ -42,15 +44,19 @@ export default function LocalPdfOpen({ page, fragments, verified, heading, revie
       </blockquote>
       <p className="mt-1 text-ink-soft">以上係收錄時嘅文字，並非 PDF 畫面高亮。文字間距經整理，表格欄位同註腳位置請參照原頁。</p>
     </div>}
-    <label className="mt-3 flex w-fit min-h-11 items-center rounded-lg border border-line bg-paper px-4 font-bold text-jade focus-within:ring-2 focus-within:ring-jade has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50">
+    {canVerify && <label className="mt-2 flex min-h-11 cursor-pointer items-center gap-2">
+      <input type="checkbox" checked={keep} onChange={e => setKeep(e.target.checked)} />
+      今個分頁記住呢份檔案，再撳同一份文件嘅條文時自動打開
+    </label>}
+    <label className="mt-1 flex w-fit min-h-11 items-center rounded-lg border border-line bg-paper px-4 font-bold text-jade focus-within:ring-2 focus-within:ring-jade has-[:disabled]:cursor-not-allowed has-[:disabled]:opacity-50">
       選擇本機 PDF
       <input type="file" accept="application/pdf,.pdf" className="sr-only" disabled={!canVerify} onChange={event => {
         const file = event.currentTarget.files?.[0];
         event.currentTarget.value = "";
-        if (file) onSelect(file);
+        if (file) onSelect(file, keep);
       }} />
     </label>
     {!canVerify && <p className="mt-2 text-ink-soft">此文件未有可核對的版本指紋，暫未能使用本機檔案定位。</p>}
-    <p className="mt-2 text-ink-soft">檔案只在此瀏覽器的記憶體處理，不會由本站上載；離開閱讀器後需重新選擇。請勿選用載有個人資料的保單。</p>
+    <p className="mt-2 text-ink-soft">檔案只在此瀏覽器的記憶體處理，不會由本站上載；{keep ? "只記住最後一份核對成功嘅檔案，重新載入或關閉分頁即清除。" : "離開閱讀器後需重新選擇。"}請勿選用載有個人資料的保單。</p>
   </section></div>;
 }

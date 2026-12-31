@@ -5,13 +5,14 @@ const base = process.env.PDF_OFFICIAL_UI_BASE;
 const driver = process.env.PDF_UI_PLAYWRIGHT;
 const skip = !base || !driver;
 
-test('official-only product and category links do not expose mirrors or invent page fragments', { skip }, async () => {
+test('mirror offline: product and category links preserve source pages without invented fragments', { skip }, async () => {
   const { chromium } = await import(driver);
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage({ viewport: { width: 1366, height: 900 } });
   const unexpected = [];
   await page.route('**/*', route => {
     const url = route.request().url();
+    if (new URL(url).pathname.startsWith('/policy-mirror/')) return route.abort();
     if (/\/docs\/brochures\/|\/api\/vhis-premium\//.test(url)) unexpected.push(url);
     return url.startsWith(`${base}/`) ? route.continue() : route.abort();
   });
@@ -55,6 +56,7 @@ test('on a narrow screen zoom follows the selected tariff cell, not just the age
   await page.route('**/*', route => {
     const request = route.request();
     const u = new URL(request.url());
+    if (u.pathname.startsWith('/policy-mirror/')) return route.abort();
     if (!['GET', 'HEAD'].includes(request.method()) || u.pathname.startsWith('/docs/brochures/')) {
       forbidden.push(request.method() + ' ' + u.pathname);
       return route.abort();
@@ -125,6 +127,8 @@ test('historical TravelWise sources keep distinct same-value rows and the scanne
   const forbidden = [];
   await page.route('**/*', route => {
     const req = route.request(), u = new URL(req.url());
+    // Exercise the manual fallback even on a build with a separate mirror.
+    if (req.method() === 'GET' && /^\/policy-mirror\/v1\/[a-f0-9]{64}\.bin$/.test(u.pathname)) return route.abort();
     // Block the site's fixed stylesheet without treating it as PDF traffic.
     if (req.method() === 'GET' && req.resourceType() === 'stylesheet' &&
         u.href === 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap') return route.abort();
